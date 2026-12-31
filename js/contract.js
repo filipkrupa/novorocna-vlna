@@ -1,7 +1,7 @@
 // contract.js — FROZEN shared definitions for "Dvanásť" (Twelve). Owner: architect. Nobody else edits this file.
 // Prose rules and every module API: ../../CONTRACT.md. Plain ES module, no dependencies, safe in workers and in Node.
 export const VERSION = '1.0.0';
-export const SIGNATURE = 'by Filip K. IMMPIX';       // burned into every clip and photo: centred, 10 % above the bottom edge
+export const SIGNATURE = 'by Immpix.com';       // burned into every clip and photo: centred, 10 % above the bottom edge
 export const YEAR = 2027;
 
 /* ───────── the twelve ───────── */

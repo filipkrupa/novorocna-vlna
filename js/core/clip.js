@@ -22,7 +22,7 @@ const loadMuxer = () => mbLoad || (mbLoad = import(asset('vendor/mediabunny/medi
 const FONT = 'ui-serif, "New York", Georgia, "Times New Roman", serif';
 /** Transparent strip as wide as the clip; the text baseline lies `base` px below its top. Drawn once per size. */
 export function renderSignature(W) {
-  const size = Math.round(W * 0.031), track = size * 0.07, pad = Math.ceil(size * 1.6);
+  const size = Math.round(W * 0.023), track = size * 0.07, pad = Math.ceil(size * 1.6);
   const c = document.createElement('canvas'); c.width = W; c.height = pad * 2 + size;
   const g = c.getContext('2d'), base = pad + size, chars = [...SIGNATURE];
   g.font = `500 ${size}px ${FONT}`; g.textBaseline = 'alphabetic'; g.textAlign = 'left'; g.lineJoin = 'round';

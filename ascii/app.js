@@ -57,7 +57,7 @@ function overlay() {
   const s = [clockText(target - Date.now()), CITIES[city][0], extra, live, lang, P.over.width].join('|'); if (s === said) return; said = s;
   const c = P.og, k = P.over.width / canvas.width, u = U * k; c.setTransform(1, 0, 0, 1, 0, 0); c.clearRect(0, 0, P.over.width, P.over.height); c.textAlign = 'center'; c.textBaseline = 'middle'; c.shadowColor = '#000'; c.shadowBlur = u * .012;
   const put = (x, y, z, col, w = 600) => { let f = u * z; c.font = `${w} ${f}px ${MONO}`; const m = c.measureText(x).width; if (m > u * .94) { f *= u * .94 / m; c.font = `${w} ${f}px ${MONO}`; } c.fillStyle = col; c.fillText(x, OX * k + u / 2, OY * k + u * y); };
-  const [n, la, lo] = CITIES[city]; put(SIGNATURE, CH * .9, .043, '#fff8e6', 700); put(`${n.toUpperCase()} ${Math.abs(la).toFixed(2)}${la < 0 ? 'S' : 'N'} ${Math.abs(lo).toFixed(2)}${lo < 0 ? 'W' : 'E'}`, 1.535, .028, '#aeb8d4'); put(clockText(target - Date.now()), .475, .036, '#ffd45e'); if (extra) put(extra, .53, .036, '#fff');
+  const [n, la, lo] = CITIES[city]; put(SIGNATURE, CH * .9, .028, '#fff8e6', 600); put(`${n.toUpperCase()} ${Math.abs(la).toFixed(2)}${la < 0 ? 'S' : 'N'} ${Math.abs(lo).toFixed(2)}${lo < 0 ? 'W' : 'E'}`, 1.542, .024, '#aeb8d4'); put(clockText(target - Date.now()), .475, .036, '#ffd45e'); if (extra) put(extra, .53, .036, '#fff');
   P.overlay();
 }
 
@@ -238,7 +238,7 @@ function frame(now) {
   stepShow(dt); if (cur >= 0) { TOYS[cur].step?.(dt); if (cur >= 0) TOYS[cur].draw?.(); }
   if (live && left < 10 && left > 0) big(g, String(Math.ceil(left)), .5, .82, .5 * (1 + .25 * (left % 1)), '#fff3c4');
   // quiet space under the small print
-  world(g); g.globalAlpha = .9; g.fillStyle = '#000'; g.fillRect(.18, CH * .9 - .032, .64, .064); g.fillRect(.12, 1.513, .76, .042); g.fillRect(.18, .449, .64, extra ? .108 : .052); g.globalAlpha = 1;
+  world(g); g.globalAlpha = .9; g.fillStyle = '#000'; g.fillRect(.34, CH * .9 - .024, .32, .048); g.fillRect(.17, 1.522, .66, .04); g.fillRect(.18, .449, .64, extra ? .108 : .052); g.globalAlpha = 1;
   overlay(); P.draw(time); clip.frame(); if (clip.full && clip.state === 'recording') stopRec();
   if (self.__a) { self.__a.frames++; }
 }

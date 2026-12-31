@@ -4,7 +4,7 @@ Novoročná AR appka v prehliadači mobilu. Hodiny s dvanástimi číslami, za k
 
 Slovensky, anglicky, španielsky, ukrajinsky. Bez inštalácie, účtu a sledovania. Obraz a zvuk ostávajú v telefóne.
 
-by Filip K. IMMPIX
+by Immpix.com
 
 ## Technika
 

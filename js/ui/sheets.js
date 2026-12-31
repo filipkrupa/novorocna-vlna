@@ -71,7 +71,7 @@ export function createSheets(h) {
     },
     preview: ({ file, hasAudio, link, linkText }) => { if (dlg.open) close(null); const f = filePart(file, hasAudio); return open('result', [x(), el('div', { class: 'cols' }, el('div', { class: 'slot' }, f.media), el('div', { class: 'txt' }, title(t(file.type.startsWith('image/') ? 'yourPhoto' : 'yourClip')), f.row, f.note)), link && linkPart(link, linkText)]); },
     language(now, pick) { return open('ask', [title(t('language')), el('div', { class: 'langs' }, ...LANGS.map(l => el('button', { type: 'button', class: 'btn' + (l === now ? '' : ' ghost'), lang: l, 'aria-pressed': String(l === now), text: NAMES[l], on: { click: () => { close(l); pick(l); } } })))]); },
-    about(opt) { const S = h.share(); return open('about', [x(), title(t('about')), para(t('privacy')), para(t('offline')), para(t('safety')), linkPart(h.appUrl(), t('shareAppText'), t('shareApp')), opt.any && btn(t('reset'), () => { close(null); opt.reset(); }, 'btn ghost'), para('by Filip K. IMMPIX', 'sig')]); },
+    about(opt) { const S = h.share(); return open('about', [x(), title(t('about')), para(t('privacy')), para(t('offline')), para(t('safety')), linkPart(h.appUrl(), t('shareAppText'), t('shareApp')), opt.any && btn(t('reset'), () => { close(null); opt.reset(); }, 'btn ghost'), para('by Immpix.com', 'sig')]); },
     help(url) { // in-app browsers: Instagram, TikTok, Messenger …
       const S = h.share(), ios = S.IS_IOS ?? /iPhone|iPad/.test(navigator.userAgent), b = ios ? 'Safari' : 'Chrome', note = el('p', { class: 'note', role: 'status' });
       const href = ios ? 'x-safari-' + url : 'intent://' + url.replace(/^https?:\/\//, '') + '#Intent;scheme=https;package=com.android.chrome;end';

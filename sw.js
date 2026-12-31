@@ -1,6 +1,6 @@
 // sw.js — offline (owner D). Shell: network first, so a new version arrives at once; cache when there is no (or a very slow) signal.
 // models/ and vendor/: cache first, stored on first use. Bump SHELL_V when files disappear, HEAVY_V when a heavy file changes.
-const SHELL_V = 'dvanast-7f5cca92b7', HEAVY_V = 'dvanast-velke-1', SLOW = 4000, ROOT = new URL('./', self.location).href;
+const SHELL_V = 'dvanast-5557b0d984', HEAVY_V = 'dvanast-velke-1', SLOW = 4000, ROOT = new URL('./', self.location).href;
 const G = ['obloha', 'ohnostroj', 'stretnutie', 'pozdrav', 'dirigent', 'sosovica', 'pozy', 'uvas', 'spev', 'siatie', 'kruh', 'polnoc', 'polnoc-data'].map(x => `js/games/${x}.js`);
 const CORE = ['scene', 'fx', 'genome', 'gl', 'camera', 'world', 'body', 'clip', 'share', 'link', 'audio', 'mic', 'i18n', 'shape', 'drones', 'perception/const', 'perception/geom', 'perception/heur', 'perception/seg', 'perception/seg.worker', 'perception/skyfix', 'worklets/tap.worklet'].map(x => `js/core/${x}.js`);
 const UI = ['clock', 'dom', 'hud', 'pictures', 'sheets', 'standins', 'strings'].map(x => `js/ui/${x}.js`);
