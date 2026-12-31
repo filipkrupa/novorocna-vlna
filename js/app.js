@@ -283,7 +283,7 @@ let micOff = null;                       // the game whose microphone the phone 
 document.addEventListener('visibilitychange', () => {
   if (document.hidden) { if (cur && mic.on) { micOff = cur; mic.stop(); } if (clip.state === 'recording') stopRec(); safe('audio', () => { if (audio.context?.state === 'running') quietly('audio', audio.context.suspend()); }); if (cur?.cam) safe('camera', () => camera.setActive(false)); }
   else { last = performance.now(); if (begun || cur) wake(); safe('audio', () => { if (audio.context && audio.context.state !== 'running') quietly('audio', audio.context.resume()); });
-    const c = cur; if (c?.cam && !safe('camera', () => camera.setActive(true), false)) quietly('camera', camera.start(c.needs.camera).then(v => { if (cur === c) scene.source = { el: v.el, w: 0, h: 0, mirror: v.mirror }; })); }
+    const c = cur; if (c?.cam && !safe('camera', () => camera.setActive(true), false)) quietly('camera', camera.start(c.needs.camera).then(v => { if (cur === c) scene.source = { el: v.el, w: 0, h: 0, mirror: v.mirror }; }));
     if (micOff && c && c === micOff) quietly('mic', mic.start()); micOff = null; }
 });
 function camEnded() { if (cur?.cam && !document.hidden) { cur.cam = null; cur.granted.camera = false; scene.source = null; hud.toast(t('cam_ended')); } }
