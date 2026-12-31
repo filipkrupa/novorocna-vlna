@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="sk">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; connect-src 'self' blob: data:; img-src 'self' blob: data:; media-src 'self' blob:; style-src 'self' 'unsafe-inline'; base-uri 'none'; form-action 'none'; object-src 'none'">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,interactive-widget=overlays-content">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#040509">
+<meta name="color-scheme" content="dark">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<title>PF 2027 · ASCII</title>
+<meta name="description" content="Ohňostroj zo znakov nad tvojím mestom. · Fireworks made of characters, over your city.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="PF 2027 · ASCII">
+<meta property="og:description" content="Ohňostroj zo znakov nad tvojím mestom. · Fireworks made of characters, over your city.">
+<meta property="og:image" content="https://filipkrupa.github.io/novorocna-vlna/ascii/og-ascii.jpg">
+<meta property="og:url" content="https://filipkrupa.github.io/novorocna-vlna/ascii/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../icon-192.png" type="image/png">
+<link rel="stylesheet" href="ascii.css">
+</head>
+<body data-phase="start">
+<canvas id="c" aria-label="PF 2027"></canvas>
+<header><button id="bBack" hidden aria-label="Späť">[&lt;]</button><p id="hint" role="status" aria-live="polite"></p><button id="bSound" aria-label="Zvuk">[♪]</button></header>
+<main id="start"><p id="line"></p><div class="row"><button id="bNear" class="hot"></button><button id="bGo"></button></div><p id="why" class="dim"></p><p id="langs" class="row"></p></main>
+<nav id="act" class="row"></nav>
+<footer id="bar" class="row"><button id="bMenu"></button><button id="bRec" class="rec"></button><button id="bPhoto"></button></footer>
+<section id="sheet" role="dialog" aria-modal="true" hidden></section>
+<p id="toast" role="status" hidden></p>
+<input id="file" type="file" accept="image/*" hidden>
+<noscript>JavaScript</noscript>
+<script type="module" src="app.js"></script>
+</body>
+</html>
