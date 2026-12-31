@@ -6,7 +6,7 @@ button{font:inherit;color:inherit;background:rgba(4,5,9,.82);border:1px solid #5
 button:active{background:var(--ink);color:var(--bg)}button:focus-visible,textarea:focus-visible{outline:2px solid var(--hot);outline-offset:2px}
 .hot,button[aria-pressed=true]{background:var(--hot);border-color:var(--hot);color:#0a0b10}.row{display:flex;gap:8px;flex-wrap:wrap;justify-content:center}.dim{color:var(--dim);font-size:13px}
 header{position:fixed;z-index:3;left:0;right:0;top:0;padding:calc(8px + env(safe-area-inset-top)) 8px 0;display:grid;grid-template-columns:56px minmax(0,1fr) 56px;align-items:center;text-align:center;pointer-events:none}
-header button{pointer-events:auto;border:0;padding:0;background:none}#bSound{grid-column:3}#hint{grid-column:2;grid-row:1;text-shadow:0 0 6px #000,0 0 3px #000}
+header button{pointer-events:auto;border:0;padding:0;background:none}#bSound{grid-column:3}#bAR{grid-column:1;grid-row:1;font-weight:700;border:1px solid var(--hot);background:rgba(4,5,9,.82);color:var(--hot);width:52px}#bBack{grid-row:1}#bSound{grid-row:1}#hint{grid-column:2;grid-row:1;text-shadow:0 0 6px #000,0 0 3px #000}
 #bBack{grid-column:1}
 footer,#act{position:fixed;z-index:3;left:8px;right:8px;bottom:calc(8px + env(safe-area-inset-bottom));flex-wrap:nowrap}
 footer.row{flex-wrap:nowrap}footer button{flex:0 1 128px}#act{bottom:auto;top:calc(54px + env(safe-area-inset-top));gap:6px}#act button{font-size:13px;padding:0 10px;flex:0 1 auto;overflow:hidden;text-overflow:ellipsis}#act:empty{display:none}

@@ -11,10 +11,12 @@ import { shareFile, downloadFile, canShare, shareLink, canShareLink, copy } from
 import { b64, unb64, crc8 } from '../js/core/link.js';
 import { SIGNATURE } from '../js/contract.js';
 
+// a gift made in the AR mode belongs there
+if (/^#[sfmgzk]/.test(location.hash)) location.replace('ar/' + location.search + location.hash);
 const $ = id => document.getElementById(id), TAU = Math.PI * 2, R = Math.random, CH = 16 / 9, WL = 1.455, SKY = .72;
 const clamp = (x, a = 0, b = 1) => x < a ? a : x > b ? b : x, mix = (a, b, t) => a + (b - a) * t, ease = t => 1 - (1 - t) ** 3, inout = t => t * t * (3 - 2 * t), pick = a => a[R() * a.length | 0];
 const store = { get(k) { try { return localStorage.getItem('pf-ascii-' + k); } catch (e) { return null; } }, set(k, v) { try { localStorage.setItem('pf-ascii-' + k, v); } catch (e) { /* private window */ } } };
-const PUBLIC = 'https://filipkrupa.github.io/novorocna-vlna/ascii/', framed = (() => { try { return self !== top; } catch (e) { return true; } })();
+const PUBLIC = 'https://filipkrupa.github.io/novorocna-vlna/', framed = (() => { try { return self !== top; } catch (e) { return true; } })();
 const query = new URLSearchParams(location.search), want = (query.get('lang') || store.get('lang') || navigator.language || 'en').slice(0, 2).toLowerCase();
 let lang = LANGS.includes(want) ? want : want === 'cs' ? 'sk' : 'en', t = T[lang];
 const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches, soft = () => lang === 'uk' || reduced;     // no bangs, no rockets, no flashes
@@ -162,8 +164,8 @@ const TOYS = [
   { open: () => citySheet(true) },
 ];
 let cur = -1;
-function leave() { if (cur >= 0) TOYS[cur].stop?.(); cur = -1; camOff(); extra = ''; actions([]); hint(''); $('bBack').hidden = true; }
-function play(i) { closeSheet(); leave(); if (TOYS[i].open) { TOYS[i].open(); return; } clearSky(); cur = i; $('bBack').hidden = false; hint(t.h[i]); TOYS[i].start?.(); }
+function leave() { if (cur >= 0) TOYS[cur].stop?.(); cur = -1; camOff(); extra = ''; actions([]); hint(''); $('bBack').hidden = true; $('bAR').hidden = framed; }
+function play(i) { closeSheet(); leave(); if (TOYS[i].open) { TOYS[i].open(); return; } clearSky(); cur = i; $('bBack').hidden = false; $('bAR').hidden = true; hint(t.h[i]); TOYS[i].start?.(); }
 
 /* ───────── interface ───────── */
 const el = (tag, props = {}, ...kids) => { const e = document.createElement(tag); for (const [k, v] of Object.entries(props)) if (k === 'on') e.onclick = v; else if (k in e) e[k] = v; else e.setAttribute(k, v); e.append(...kids); return e; };
@@ -175,7 +177,7 @@ function closeSheet() { $('sheet').hidden = true; $('sheet').replaceChildren(); 
 function menuSheet() {
   sheet(t.menu, el('ol', {}, ...t.m.map(([a, b], i) => el('li', {}, el('button', { on: () => play(i) }, el('i', {}, pad(i + 1)), el('b', {}, a), el('small', {}, b))))),
     el('div', { className: 'row' }, el('button', { on: () => { P.tint = (P.tint + 1) % 4; store.set('tint', P.tint); } }, t.colour), el('button', { on: () => { dense = { 80: 104, 104: 60, 60: 80 }[dense] || 80; store.set('dense', dense); resize(); } }, t.size), el('button', { on: () => citySheet(false) }, t.city)),
-    langRow(), el('p', { className: 'dim' }, t.privacy), ...(framed ? [] : [el('div', { className: 'row' }, el('button', { on: () => { location.href = '../?lang=' + lang; } }, t.full))]));
+    langRow(), el('p', { className: 'dim' }, t.privacy), ...(framed ? [] : [el('div', { className: 'row' }, el('button', { on: toAR, className: 'hot' }, t.full))]));
 }
 const langRow = () => el('div', { className: 'row' }, ...LANGS.map(l => el('button', { on: () => { setLang(l); if (!$('sheet').hidden) { closeSheet(); menuSheet(); } }, 'aria-pressed': String(l === lang) }, l === 'uk' ? 'UA' : l.toUpperCase())));
 function writeSheet(first, style = shown?.style || 'fire') {
@@ -196,7 +198,8 @@ function words() { document.documentElement.lang = lang; $('line').textContent =
 function begin() { if (live) return; live = true; document.body.dataset.phase = 'live'; time = Math.max(time, 2); reveal = 0; audio.unlock(); audio.setCalm(soft()); music(); clip.warm(); wake(); if (gift) { const q = gift; gift = null; setTimeout(() => { sayInSky(q.text, q.style, null); offer(q.text, q.style); }, 900); } else for (let i = 0; i < 3; i++) setTimeout(() => cur < 0 && rocket(.2 + i * .3, .62 + R() * .2), 700 + i * 380); }
 let lock = null; async function wake() { try { lock = await navigator.wakeLock.request('screen'); } catch (e) { /* not supported */ } }
 $('bNear').onclick = () => { audio.unlock(); if (gift) return begin(); $('bNear').disabled = true; find().then(() => { $('bNear').disabled = false; begin(); }); };
-$('bGo').onclick = begin; $('bMenu').onclick = menuSheet; $('bBack').onclick = leave;
+const toAR = () => { if (clip.state === 'recording') return; camOff(); mic.stop(); location.href = 'ar/?lang=' + lang; };
+$('bAR').onclick = toAR; $('bAR').hidden = framed; $('bGo').onclick = begin; $('bMenu').onclick = menuSheet; $('bBack').onclick = leave;
 $('bSound').onclick = () => { audio.unlock(); audio.setMuted(!audio.muted); words(); };
 $('bRec').onclick = async () => { if (clip.state === 'recording') return stopRec(); if (clip.state !== 'idle') return; try { await clip.start(); document.body.dataset.rec = '1'; } catch (e) { toast(t.noRec); } words(); };
 async function stopRec() { document.body.dataset.rec = ''; toast(t.busy); try { const r = await clip.stop(); $('toast').hidden = true; result(r.file); } catch (e) { toast(t.noRec); } words(); }
@@ -244,4 +247,5 @@ function frame(now) {
 }
 P.tint = clamp(+(store.get('tint') || 0) | 0, 0, 3); const saved = CITIES.findIndex(c => c[0] === store.get('city')); city = gift ? gift.city : saved >= 0 ? saved : byZone(); target = targetOf(city);
 if (query.has('dev')) self.__a = { frames: 0, play, setCity: i => { setCity(i); target = targetOf(i); }, sayInSky, burst, T: TOYS, get show() { return show; }, get cur() { return cur; }, makeLink, nearest, CITIES, get slow() { return slow; } };
+if (!framed && !query.has('dev') && 'serviceWorker' in navigator && isSecureContext) navigator.serviceWorker.register(new URL('../sw.js', import.meta.url)).catch(() => {});
 let rz = 0; addEventListener('resize', () => { clearTimeout(rz); rz = setTimeout(resize, 80); }); words(); resize(); requestAnimationFrame(frame);

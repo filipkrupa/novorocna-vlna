@@ -1,5 +1,5 @@
 // app.js — the house: start screen, clock, life of a magic, frame loop, recording, links, offline (owner D). See CONTRACT.md.
-import { bus, GAMES, LINK, TIERS, YEAR, rng, freshSeed, viewOf } from './contract.js';
+import { bus, GAMES, LINK, TIERS, YEAR, rng, freshSeed, viewOf, asset } from './contract.js';
 import { lang, setLang, tr, region } from './core/i18n.js';
 import { T, GAMES_T } from './ui/strings.js';
 import * as stand from './ui/standins.js';
@@ -300,8 +300,9 @@ function fromHash() { // hostile input: link.read checks it, we only map the typ
 addEventListener('hashchange', () => { if (location.hash.length > 2) { if (cur) leave(true); fromHash(); } });
 
 /* ───────── offline ───────── */
+document.getElementById('toAscii').addEventListener('click', e => { e.preventDefault(); location.href = '../?lang=' + document.documentElement.lang; });
 const canSW = !DEV && 'serviceWorker' in navigator && self === top && isSecureContext;
-if (canSW) navigator.serviceWorker.register('sw.js').then(r => r.update()).catch(() => {});
+if (canSW) navigator.serviceWorker.register(asset('sw.js')).then(r => r.update()).catch(() => {});
 
 /* ───────── start ───────── */
 async function boot() {
