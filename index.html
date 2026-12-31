@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="sk">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; worker-src 'self' blob:; connect-src 'self' blob: data:; img-src 'self' blob: data:; media-src 'self' blob:; style-src 'self' 'unsafe-inline'; base-uri 'none'; form-action 'none'; object-src 'none'">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,interactive-widget=overlays-content">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#070a14">
+<meta name="color-scheme" content="dark">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Dvanásť">
+<title>XII · Dvanásť</title>
+<meta name="description" content="Dvanásť čísel. Za každým je malé kúzlo. · Twelve numbers. A little magic behind each one.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="XII · Dvanásť">
+<meta property="og:description" content="Dvanásť čísel. Za každým je malé kúzlo. · Twelve numbers. A little magic behind each one.">
+<meta property="og:image" content="https://filipkrupa.github.io/novorocna-vlna/og.jpg">
+<meta property="og:url" content="https://filipkrupa.github.io/novorocna-vlna/">
+<link rel="canonical" href="https://filipkrupa.github.io/novorocna-vlna/">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="icon-192.png" type="image/png">
+<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="stylesheet" href="css/app.css">
+<link rel="modulepreload" href="js/app.js">
+<link rel="modulepreload" href="js/contract.js">
+</head>
+<body data-phase="start">
+<canvas id="c" aria-hidden="true"></canvas>
+<canvas id="face" aria-hidden="true"></canvas>
+
+<main id="start">
+  <button type="button" class="tool bLang corner" data-a="language" data-i="globe"><span class="langNow">SK</span></button>
+  <div class="low">
+    <p id="cd"><b id="cdBig"></b> <span id="cdSmall"></span></p>
+    <h1 data-t="line">Dvanásť čísel. Za každým je malé kúzlo.</h1>
+    <div id="choice">
+      <button type="button" class="btn" id="goSky"><span data-t="sky">Rozžiariť oblohu</span></button>
+      <button type="button" class="btn" id="goFlowers"><span data-t="flowers">Kvety potichu</span></button>
+    </div>
+    <p id="flash"></p>
+    <p class="sig">by Filip K. IMMPIX</p>
+  </div>
+</main>
+
+<main id="home" hidden>
+  <div id="room"></div>
+  <nav data-a="clock"><ol id="hours"></ol></nav>
+  <p id="now"><b id="nowBig"></b><span id="nowSmall"></span></p>
+  <div id="dock">
+    <div id="pick" aria-live="polite"><h2 id="pickTitle"></h2><p id="pickLine"></p></div>
+    <button type="button" class="btn" id="pickGo"><span data-t="open">Otvoriť</span></button>
+    <div id="tools">
+      <button type="button" class="tool" id="bQuiet" data-i="moon"><span data-t="quiet">Potichu</span></button>
+      <button type="button" class="tool bSound" data-i="sound"><span data-t="sound">Zvuk</span></button>
+      <button type="button" class="tool bLang" data-i="globe"><span data-t="language">Jazyk</span></button>
+      <button type="button" class="tool" id="bAbout" data-i="info"><span data-t="about">O appke</span></button>
+    </div>
+  </div>
+</main>
+
+<main id="gift" hidden><p data-t="gift">Niekto ti posiela kúsok oblohy</p></main>
+
+<main id="play" hidden>
+  <div id="meter" hidden><i></i></div>
+  <button type="button" class="round" id="bBack" data-a="back" data-i="back"></button>
+  <p id="score" role="status" hidden></p>
+  <button type="button" class="round bSound" id="bSnd" data-a="sound" data-i="sound"></button>
+  <p id="say" role="status" hidden></p>
+  <div id="thumb">
+    <p id="hint" role="status" hidden></p>
+    <div id="actions" hidden></div>
+    <div id="shoot">
+      <button type="button" class="round" id="bPhoto" data-a="photo" data-i="photo"></button>
+      <button type="button" id="bRec" data-a="rec" aria-pressed="false"><i></i></button>
+      <span id="recTime" hidden></span>
+    </div>
+  </div>
+</main>
+<div id="blink" aria-hidden="true"></div>
+<p id="toast" role="status" hidden></p>
+<dialog id="sheet"><div id="sheetBody"></div></dialog>
+<noscript><p class="nojs">Zapni JavaScript, aby sa hodiny rozsvietili. · Please turn on JavaScript.</p></noscript>
+<script type="module" src="js/app.js"></script>
+</body>
+</html>
