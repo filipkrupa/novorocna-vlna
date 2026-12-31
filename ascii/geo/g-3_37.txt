@@ -1,0 +1,2965 @@
+Central Java	East Java
+Yosowilangun	761	2314	0	1
+Wulung	1807	397	0	0
+Wuluhan	662	2550	0	1
+Sumberwudi	2000	1366	0	1
+Wlingi	922	1331	0	1
+Wedarijaksa	2318	72	0	0
+Watulimo	779	716	0	1
+Waru	2058	2550	0	1
+Wajak	898	1731	0	1
+Umbulsari	741	2445	0	1
+Ujungpangkah	2083	1555	0	1
+Tuwiri Wetan	2126	977	0	1
+Turen	827	1686	0	1
+Tunjungan	2079	370	0	0
+Tumpang	994	1764	0	1
+Tulungagung	934	903	7	1
+Tulangan Utara	1526	1650	7	1
+Tugu	973	636	0	1
+Tuban	2102	1065	7	1
+Trenggalek	924	706	7	1
+Trembulrejo	1980	307	0	0
+Trangkil	2337	75	0	0
+Tiris	1037	2402	0	1
+Tempeh Tengah	794	2176	0	1
+Tlogorejo	2290	17	0	0
+Tekung	826	2280	0	1
+Tayu	2460	52	7	0
+Tawun	2085	738	0	1
+Tanjungbumi	2109	2080	0	1
+Tanggulangin	1500	1700	7	1
+Tanggul	835	2453	1	1
+Tamberu	2102	2484	0	1
+Krajan Tambakrejo	597	1715	0	1
+Talun	909	1285	0	1
+Talok	813	1701	0	1
+Tolbuk Laok	2074	1838	0	1
+Tajinan	950	1682	0	1
+Suwaru	788	1609	0	1
+Suruhwadang	802	1105	0	1
+Suruhan Lor	845	789	0	1
+Surabaya	1751	1751	9	1
+Sumuragung	1780	2784	0	1
+Sumenep	1988	2860	7	1
+Sumberrojokrajan	756	1623	0	1
+Sumberpucung	841	1483	7	1
+Krajansumbermujur	863	2022	0	1
+Sumbermanjing Wetan	719	1690	0	1
+Sumbermanjing Kulon	699	1495	0	1
+Sumberkalong	915	2791	0	1
+Sumberjati	813	2880	0	1
+Sumberjambe	930	2900	0	1
+Sumberbaru	882	2389	0	1
+Sumber	2202	257	0	0
+Sulang Tengah	2194	381	0	0
+Sukowono	942	2834	0	1
+Sudimoro	780	375	0	1
+Sragen	1574	22	7	0
+Sokobanah	2110	2435	0	1
+Soko	1517	1427	7	1
+Sluke	2367	499	0	0
+Selorok	856	1526	0	1
+Slahung	965	414	0	1
+Sitiarjo	621	1681	0	1
+Singosari	1108	1666	8	1
+Silo	783	2854	0	1
+Sidoarjo	1552	1718	8	1
+Serang	692	1240	0	1
+Setol	2118	1430	0	1
+Senori	1984	724	0	1
+Senori	2129	959	0	1
+Senduro	906	2089	0	1
+Semboro Lor	810	2445	0	1
+Semanggi	1941	428	0	0
+Selorejo	861	1426	0	1
+Selopuro	855	1309	0	1
+Selokambang	857	2166	0	1
+Sekapuk	2046	1505	0	1
+Sidayu	2001	1564	0	1
+Sedan	2233	574	0	0
+Sarongan	458	2960	0	1
+Saronggi	1917	2828	0	1
+Sarangmeduro	2263	670	0	0
+Sepulu	2102	1959	0	1
+Sampang	1813	2239	7	1
+Sale	2138	604	0	0
+Sadang	2124	662	0	1
+Ruser	796	1023	0	1
+Rubaru	2042	2753	0	1
+Robatal	1999	2280	0	1
+Rembes	2096	1136	0	1
+Rembangan	2296	342	7	0
+Randuagung	928	2303	0	1
+Rambipuji	791	2609	0	1
+Purworejo	2213	922	0	1
+Pule	876	561	0	1
+Pujiharjo	632	1883	0	1
+Puger	630	2475	0	1
+Probolinggo	1246	2216	8	1
+Prigen	1317	1617	7	1
+Ponorogo	1132	462	7	1
+Pondokdalem	853	2430	0	1
+Poncokusumo	948	1810	0	1
+Pohgajih	845	1420	0	1
+Pohbango	2358	62	0	0
+Pogalankrajan	946	738	0	1
+Petung	793	2582	0	1
+Penanggal	858	2043	0	1
+Pati	2244	38	8	0
+Patemon	848	2454	0	1
+Petaunan	996	2977	0	1
+Pasuruan	1355	1907	8	1
+Pasongsongan	2111	2657	0	1
+Pasirian	786	2115	0	1
+Pasean	2107	2581	0	1
+Pasarbanggi	2301	394	0	0
+Pare	1232	1198	8	1
+Panti	832	2626	0	1
+Panolan	1775	533	0	0
+Panjerrejo	862	1018	0	1
+Pangkalan	2372	490	0	0
+Krajan Pangkah Kulon	2084	1554	0	1
+Panggungrejo	749	1279	0	1
+Panggul	751	455	0	1
+Pandan	2266	451	0	0
+Pandaan	1347	1688	7	1
+Pancur	2278	468	0	0
+Panarukan	1298	2918	7	1
+Pamotan	2239	490	0	0
+Pamekasan	1843	2475	7	1
+Pelem Satu	956	458	0	1
+Palang Utara	2098	1140	0	1
+Pakuniran	1191	2508	0	1
+Pakong	1969	2550	0	1
+Pakisaji	934	1598	7	1
+Pakel	846	826	0	1
+Pagelaran	803	1620	0	1
+Pagak	774	1528	0	1
+Pademawu	1814	2526	0	1
+Padangan	1846	615	0	1
+Pacitan	806	103	0	1
+Paciran	2123	1376	7	1
+Nyapar	2094	2832	0	1
+Nogosari	812	2294	0	1
+Ngunut	894	1016	7	1
+Ngrejo	899	1504	0	1
+Ngrayun	928	449	0	1
+Ngoro	1316	1258	7	1
+Nglongsor	953	662	0	1
+Ngliron	1894	426	0	0
+Nglengkir	2080	511	0	0
+Nginokrajan	2006	1065	0	1
+Ngebruk	850	1516	0	1
+Ngawi	1596	446	7	1
+Ngawen	1997	313	0	0
+Ngantru	990	925	0	1
+Nganjuk	1395	903	7	1
+Ngandang	2184	556	0	0
+Munjungan	697	579	0	1
+Mrayun	2124	588	0	0
+Montongsekar	2051	881	0	1
+Mondokan	2115	1025	0	1
+Mojosari	1481	1560	0	1
+Mojokerto	1534	1434	8	1
+Mojoagung	1433	1350	7	1
+Margoyoso	2407	65	0	0
+Margotuhu Kidul	2422	61	0	0
+Merakurak	2122	986	0	1
+Mendenrejo	1762	445	0	0
+Mayang	824	2796	0	1
+Manding	2047	2872	0	1
+Mander	2141	803	0	1
+Malang	1020	1630	9	1
+Maguan	929	1537	0	1
+Magetan	1343	331	0	1
+Maesan	977	2778	0	1
+Maduran	1996	1281	0	1
+Madiun	1370	524	8	1
+Lumajang	867	2225	8	1
+Lojejerkrajan	635	2496	0	1
+Lodoyo	839	1217	0	1
+Lodan Wetan	2215	609	0	0
+Leran	2356	471	0	0
+Lenteng	1972	2784	0	1
+Ledokombo	865	2875	0	1
+Lebak	2114	2785	0	1
+Lawang	1165	1695	8	1
+Lasem	2308	453	7	0
+Laren	2022	1296	0	1
+Lamongan	1883	1417	7	1
+Krian	1590	1579	7	1
+Kraksaan	1242	2396	7	1
+Kragan	2310	612	0	0
+Klepu Krajan	737	1733	0	1
+Klampis	2106	1904	0	1
+Klakah	1004	2253	6	1
+Kidal	978	1709	0	1
+Ketapang	2104	2281	0	1
+Kesamben	854	1366	0	1
+Kertosono	1417	1100	7	1
+Kerek	2105	887	0	1
+Kepanjen	870	1573	7	1
+Kencong	717	2367	7	1
+Kemiri	773	911	0	1
+Kembang	989	2963	0	1
+Kedungwaru	933	917	7	1
+Kedungtuban	1836	494	0	0
+Kedungpeluk	1518	1755	0	1
+Kedung	2401	44	0	0
+Kediri	1183	1017	8	1
+Kedewan	1964	638	0	1
+Kebomas	1833	1633	7	1
+Kasiyan	685	2469	0	1
+Karangturi	722	581	0	1
+Karangsono	773	2520	0	1
+Karangrejo	997	909	0	1
+Karanggeneng	2010	1374	0	1
+Karangdowo	2262	43	0	0
+Karangdowo	2209	895	0	1
+Karangasem	2244	582	0	0
+Karanganyar	2293	83	0	0
+Karangan	912	659	0	1
+Kapuan	1811	557	0	0
+Kampak	825	661	0	1
+Kamal	1832	1719	7	1
+Kalitengah	2005	1400	0	1
+Kalitelo	743	1434	0	1
+Kalipang	2276	654	0	0
+Kaliori	2298	248	0	0
+Kalijeruk	935	2339	0	1
+Kalidawir	819	972	0	1
+Kalibaru	710	2986	0	1
+Kalianget	1946	2942	7	1
+Kalangbret	947	865	0	1
+Kademangan	853	1144	0	1
+Juwana	2285	151	7	0
+Jombang	1454	1233	8	1
+Jojogan	2029	788	0	1
+Jepon	2027	480	0	0
+Jenggawah	734	2648	0	1
+Jember	828	2700	8	1
+Jelbuk	918	2759	0	1
+Jatiroto	878	2364	0	1
+Jatiroto	1117	117	7	0
+Jatirogo	2114	659	0	1
+Jarurejo	2100	885	0	1
+Jarangan	892	1446	0	1
+Japah	2058	290	0	0
+Japerejo	2250	450	0	0
+Jakenan	2238	164	0	0
+Jaken	2220	243	0	0
+Jabungsisir	1268	2469	0	1
+Guyangan	2340	99	0	0
+Gunem	2193	466	0	0
+Gulukguluk	1945	2675	0	1
+Gubugklakah Barat	977	1834	0	1
+Gresik	1846	1656	7	1
+Grawan	2233	291	0	0
+Gondanglegi Wetan	820	1641	0	1
+Gongdanglegi Kulon	825	1636	7	1
+Gondang	927	847	0	1
+Golokan	2022	1539	0	1
+Glonggong	2246	123	0	0
+Glondong	2208	892	0	1
+Gersikputih Tengah	1965	2956	0	1
+Gedog Wetan	800	1695	0	1
+Gedangan	1609	1727	7	1
+Garahan	788	2892	0	1
+Gapura	2003	2956	0	1
+Gangseyan	2057	1946	0	1
+Gandusari	870	704	0	1
+Gandusari	954	1303	0	1
+Ganding	1961	2689	0	1
+Gampengrejo	1236	1035	7	1
+Gampang	2044	1299	0	1
+Gambirono	801	2519	0	1
+Galis	1844	2554	0	1
+Gadang	988	1628	0	1
+Durenan	880	799	0	1
+Dukuhseti	2529	36	0	0
+Driyorejo	1634	1622	7	1
+Dresi Kulon	2289	269	0	0
+Drajat	2117	1388	0	1
+Dopang	2173	135	0	0
+Donomulyo	713	1427	0	1
+Dongko	812	575	0	1
+Domasan	855	976	0	1
+Diwek	1421	1231	7	1
+Dasun	2322	445	0	0
+Dasuk	2098	2814	0	1
+Danurejo	758	2072	0	1
+Dampit	788	1749	7	1
+Curahtakir	641	2752	0	1
+Curahnongko	599	2735	0	1
+Cungkal	793	1487	0	1
+Cumedak	900	2893	0	1
+Cepu	1852	591	7	0
+Caruban	1455	657	0	1
+Candipuro	812	2076	0	1
+Campurdarat	835	853	0	1
+Campor	2027	1885	0	1
+Bungkal	992	454	0	1
+Bunder	1813	2530	0	1
+Bulumanis Kidul	2387	69	0	0
+Bulu	2229	719	0	1
+Bulu	2141	406	0	0
+Buduran	1572	1723	7	1
+Brondong	2123	1291	0	1
+Berbek	1654	1764	0	1
+Boyolangu	882	894	7	1
+Bondowoso	1087	2821	7	1
+Bonang	2338	467	0	0
+Bojonegoro	1850	882	7	1
+Bogorejo	2060	519	0	0
+Bluto	1897	2810	0	1
+Blora	2030	419	7	0
+Blitar	902	1168	8	1
+Binangun	766	1336	0	1
+Besuk Kidul Krajan Satu	1216	2479	0	1
+Besuki Satu	791	775	0	1
+Besuki	1266	2698	7	1
+Batuputih	2084	2918	0	1
+Batu	1130	1528	8	1
+Batangan	2291	230	0	0
+Baratan	865	2730	0	1
+Bapoh	2290	56	0	0
+Banyuates	2103	2155	0	1
+Bantur	686	1581	0	1
+Banjarejo	1966	344	0	0
+Bangkalan	1955	1735	7	1
+Bangilan	2030	714	0	1
+Bangil	1401	1819	7	1
+Bangelan	898	1498	0	1
+Bandung	832	784	0	1
+Bancar	2217	781	0	1
+Balung	727	2539	0	1
+Balung	1267	2917	7	1
+Balong	2162	171	0	0
+Balearjo	804	1575	0	1
+Bakalan	890	1660	0	1
+Babat	1887	1164	7	1
+Arosbaya	2056	1839	0	1
+Arjasa	879	2747	0	1
+Ambuten	2112	2739	0	1
+Aenganyar	1810	2897	0	1
+Segorotambak	1633	1808	0	1
+Tambakoso	1654	1804	0	1
+Medokanayu	1674	1799	0	1
+Wonorejo	1689	1797	0	1
+Pocokan Satu	2026	1805	0	1
+Lancang	2048	1828	0	1
+Ngembo	2091	1502	0	1
+Ploso	1748	1763	0	1
+Gununganyar	1659	1782	0	1
+Panjangjiwo	1687	1764	0	1
+Semampir	1692	1780	0	1
+Wadungasri	1655	1768	0	1
+Wedoro	1649	1751	0	1
+Dares	1631	1762	0	1
+Semampir Barat	1628	1773	0	1
+Banjarkemuning	1613	1808	0	1
+Tambaksumur	1652	1773	0	1
+Buncitan	1604	1781	0	1
+Dukuhgisikcemandi	1610	1807	0	1
+Pepe	1598	1769	0	1
+Sawohan	1573	1770	0	1
+Damarsi	1582	1760	0	1
+Dukuh Tengah	1584	1754	0	1
+Pandansari	993	1562	0	1
+Balesari	967	1523	0	1
+Wadung	955	1592	0	1
+Tambaksari	945	1590	0	1
+Gading	898	1635	0	1
+Glanggang	918	1599	0	1
+Wonokerso	924	1611	0	1
+Golek	936	1612	0	1
+Kebonsari	982	1619	0	1
+Gedangan	989	1585	0	1
+Permanu	936	1579	0	1
+Kranggan	920	1569	0	1
+Mboto	909	1569	0	1
+Ngasem	905	1559	0	1
+Kesamben	936	1567	0	1
+Tumpangrejo	934	1515	0	1
+Kasembon	912	1670	0	1
+Krebet	906	1638	0	1
+Tangkilsari	940	1653	0	1
+Tutut	961	1643	0	1
+Kalisari	977	1648	0	1
+Sumbersuko	956	1668	0	1
+Plaosan	908	1518	0	1
+Palaan	895	1548	0	1
+Blobo	885	1597	0	1
+Boro Utara	898	1609	0	1
+Plandi	890	1514	0	1
+Tamiajeng	993	1720	0	1
+Kambingan	988	1710	0	1
+Bokor	995	1742	0	1
+Glagahdowo	982	1736	0	1
+Ngingit	971	1717	0	1
+Keden	965	1742	0	1
+Pajaran	965	1717	0	1
+Rambaan	954	1679	0	1
+Ngebruk	953	1737	0	1
+Argomulyo	950	1705	0	1
+Kasri	891	1677	0	1
+Pringu	905	1684	0	1
+Kidangbang	905	1705	0	1
+Sukoanyar	902	1716	0	1
+Bureng	880	1617	0	1
+Ngadilangkung	894	1576	0	1
+Ngantru	882	1568	0	1
+Putukrejo	874	1633	0	1
+Talangagung	875	1554	0	1
+Jatikerto	863	1538	0	1
+Penarukan	865	1579	0	1
+Ketawang	859	1644	0	1
+Urek-urek	858	1664	0	1
+Ganjaran	859	1615	0	1
+Senggreng	838	1516	0	1
+Panggungrejo	854	1561	0	1
+Mangunrejo	845	1556	0	1
+Tegalsari	835	1576	0	1
+Panggungrejo	854	1601	0	1
+Karangsuko	833	1599	0	1
+Pagedangan	841	1715	0	1
+Jambangan	838	1738	0	1
+Jeru	838	1675	0	1
+Sanankerto	849	1746	0	1
+Sananrejo	851	1718	0	1
+Tumpukrenteng	870	1695	0	1
+Sudimoro	876	1673	0	1
+Kedok	851	1695	0	1
+Talang Suko	859	1687	0	1
+Codo	871	1722	0	1
+Blayu	888	1735	0	1
+Tanggung	829	1677	0	1
+Putat Kidul	826	1645	0	1
+Sawahan	788	1667	0	1
+Kemulan	778	1657	0	1
+Sepanjang	830	1663	0	1
+Kademangan	786	1599	0	1
+Rejoyoso	783	1578	0	1
+Brongkal	819	1594	0	1
+Kanigorokrajan	815	1579	0	1
+Sedayu	820	1688	0	1
+Pojok	823	1721	0	1
+Undaan	804	1678	0	1
+Rembun	806	1712	0	1
+Pamotan	800	1735	0	1
+Majang Tengah	803	1721	0	1
+Tawangrejeni	777	1688	0	1
+Gopaan	1999	1511	0	1
+Sembungan Kidul	1994	1508	0	1
+Kalimati	1991	1500	0	1
+Raci Kulon	2000	1543	0	1
+Randuboto	1997	1581	0	1
+Dlemmer	1847	1861	0	1
+Kalanganyartambak	1601	1794	0	1
+Sedatigede	1623	1762	0	1
+Sedatiagung	1618	1758	0	1
+Gubengairlangga	1727	1757	0	1
+Gununganyartambak Tengah	1662	1802	0	1
+Kedungasem	1678	1779	0	1
+Jagirsidosermo	1693	1755	0	1
+Labansari	1740	1791	0	1
+Brongkalan	1742	1767	0	1
+Tenggilis Lama	1683	1763	0	1
+Ploso	917	60	0	1
+Krajan	881	30	0	1
+Torsobih	2000	2055	0	1
+Bringin	1995	903	0	1
+Waleran	1999	965	0	1
+Gesikan	2001	987	0	1
+Karangwungu	2000	1361	0	1
+Krajan Dermawuharjo	1994	1029	0	1
+Dempel	1999	1112	0	1
+Tlogosari	1001	2935	0	1
+Pabyongan	1007	809	0	1
+Barat	1950	2495	0	1
+Morsoksok	1792	2498	0	1
+Utara	1801	2497	0	1
+Utara	1832	2499	0	1
+Ombul	1849	2498	0	1
+Talok	1875	747	0	1
+Gemiring	2247	16	0	0
+Baran	2246	52	0	0
+Geritan	2248	60	0	0
+Ngangguk	2245	82	0	0
+Tlogocilik	2244	105	0	0
+Kijingan	2247	116	0	0
+Krajan Gajahmati	2238	46	0	0
+Guyangan	2136	120	0	0
+Ngapus	2057	245	0	0
+Tanggung	868	889	0	1
+Glodokan	873	910	0	1
+Wates	867	954	0	1
+Pandansari	873	983	0	1
+Sumberingin Kulon	873	990	0	1
+Selorejo	862	995	0	1
+Balesono	861	986	0	1
+Mirigambar	866	981	0	1
+Sambidoplang	862	966	0	1
+Pojok	858	893	0	1
+Sambirejo	855	950	0	1
+Brandil	855	956	0	1
+Tunggangri	851	966	0	1
+Salakan Lor	843	993	0	1
+Pelem	842	882	0	1
+Pagersari	837	924	0	1
+Jabon	835	965	0	1
+Ngejring	828	954	0	1
+Karangsonojabon	831	956	0	1
+Jatirejo	818	880	0	1
+Ngrejo	823	943	0	1
+Karangtalun Lor	820	969	0	1
+Nganggrek	819	983	0	1
+Tumpakjoho	814	914	0	1
+Kedungdowo	797	975	0	1
+Manding	786	983	0	1
+Tekik Wetan	775	957	0	1
+Tekikbanyuurip	778	951	0	1
+Darungan	778	938	0	1
+Tanggunggunung	781	876	0	1
+Krajan	773	884	0	1
+Kaligentong	772	990	0	1
+Jengglungharjo	759	896	0	1
+Padangan	871	1028	0	1
+Tenggur	868	1046	0	1
+Banjarsari Kidul	865	1057	0	1
+Tegalrejo	867	1066	0	1
+Pakisrejo	871	1078	0	1
+Blimbing	872	1085	0	1
+Tugu	859	1031	0	1
+Bendorubuh	862	1003	0	1
+Samir	853	1001	0	1
+Jatidowo	851	1049	0	1
+Sumberagung	855	1107	0	1
+Purwodadi	844	1078	0	1
+Sukorejo	843	1049	0	1
+Tenggong	843	1026	0	1
+Karangsono	846	1006	0	1
+Ngluweng Dua	832	1001	0	1
+Sumberjo	822	1107	0	1
+Demuk	810	1004	0	1
+Maron	803	1055	0	1
+Kebonsari	800	1069	0	1
+Panggungduwet	796	1032	0	1
+Panggunguni	797	1002	0	1
+Pakisaji	784	1056	0	1
+Bendosari	785	1108	0	1
+Sumberbendo	770	1012	0	1
+Lorejo	766	1119	0	1
+Kedungbanteng	762	1093	0	1
+Ngrejo	761	1081	0	1
+Miribanteng	764	1027	0	1
+Kromengan	870	1491	0	1
+Jatirejo	873	1489	0	1
+Ngreco	859	1449	0	1
+Sumberejo	865	1436	0	1
+Sukoanyar	861	1393	0	1
+Sembung	859	1383	0	1
+Krajan	866	1376	0	1
+Krajan	842	1492	0	1
+Bandung	841	1462	0	1
+Barisan	816	1425	0	1
+Kopral	818	1455	0	1
+Dadapan	794	1494	0	1
+Krajan	793	1465	0	1
+Sumbertimo	784	1404	0	1
+Sukomulyo	777	1380	0	1
+Krajan Dua Putukrejo	761	1459	0	1
+Krajan Satu	765	1434	0	1
+Kalipare	793	1466	0	1
+Wonosari	994	1353	0	1
+Ringinrejo	980	1254	0	1
+Slumbung	988	1345	0	1
+Purwosari	965	1323	0	1
+Baos	957	1324	0	1
+Sukosewu Satu	957	1296	0	1
+Sumberagung Satu	954	1277	0	1
+Tambakan	943	1298	0	1
+Sendung	945	1338	0	1
+Kotes	944	1285	0	1
+Sanan	932	1283	0	1
+Jajar	927	1296	0	1
+Tembalang	930	1335	0	1
+Plumbangan	923	1340	0	1
+Gogolatar	922	1304	0	1
+Kamulan	919	1291	0	1
+Sonogunting	916	1260	0	1
+Gogosuket	910	1294	0	1
+Pandean	907	1328	0	1
+Suru	907	1352	0	1
+Klemunan	902	1334	0	1
+Tulungrejo	888	1349	0	1
+Tegalrejo	887	1321	0	1
+Sragi	887	1298	0	1
+Wonorejo Dua	886	1287	0	1
+Tumpang	877	1254	0	1
+Jeblog Satu	881	1263	0	1
+Bendosewu	880	1273	0	1
+Duren	879	1283	0	1
+Bukur	879	1336	0	1
+Doko	918	1373	0	1
+Beru	913	1319	0	1
+Balerejo	970	1376	0	1
+Sumberingin	957	1465	0	1
+Ampelgading	953	1446	0	1
+Kalimanis	955	1437	0	1
+Resapombo	956	1419	0	1
+Tempursari Wetan	948	1489	0	1
+Bumirejo	941	1428	0	1
+Sidorejo	926	1380	0	1
+Kemiri Gede	924	1410	0	1
+Ringinrejo	917	1387	0	1
+Jambuwerkrajan	907	1463	0	1
+Sidomulyo	907	1449	0	1
+Cungkup	906	1426	0	1
+Tepas	902	1394	0	1
+Tapakrejo	891	1402	0	1
+Krandil	887	1493	0	1
+Kertorejo	892	1472	0	1
+Kepel	884	1429	0	1
+Pakel	891	1411	0	1
+Wonosari	972	1494	0	1
+Tanjung Timur	1813	499	0	0
+Pulo	1811	499	0	0
+Peting	1819	460	0	0
+Gayam	1780	456	0	0
+Mojorembun	1773	471	0	0
+Gondel	1771	495	0	0
+Menden	1753	455	0	0
+Temulus	1782	422	0	0
+Sumberrejo	1800	435	0	0
+Pilang	1799	393	0	0
+Kadengan	1816	388	0	0
+Ploso Wetan	1811	411	0	0
+Ngraho	1829	497	0	0
+Karangboyo	1871	600	0	0
+Ngroto	1874	605	0	0
+Caper	1865	612	0	1
+Ngelo	1865	605	0	0
+Demakan	1852	605	0	1
+Kuncen	1843	621	0	1
+Tambakkromo	1843	570	0	0
+Mulyorejo	1841	565	0	0
+Mernung	1846	548	0	0
+Seren	1843	538	0	0
+Kentongan	1835	561	0	0
+Nguken	1839	595	0	1
+Pengkok	1833	610	0	1
+Mersodo	1821	589	0	1
+Nglanjuk	1834	585	0	0
+Balangpule	1828	501	0	0
+Blimbing	1816	600	0	1
+Gempol	1817	614	0	1
+Sonorejo	1819	623	0	1
+Ngeper	1808	601	0	1
+Prangi	1813	584	0	1
+Sumberpitu	1815	582	0	0
+Tebon	1812	567	0	1
+Sugihwaras	1814	544	0	0
+Kemantren	1790	519	0	0
+Jetis	1786	518	0	0
+Klagen	1787	529	0	0
+Ketawang	1788	563	0	1
+Purwa	1777	544	0	1
+Ketuwan	1768	510	0	0
+Tapelan	1772	534	0	1
+Klempun	1771	584	0	1
+Pengkol	1765	593	0	1
+Pandan	1761	564	0	1
+Ngori	1763	546	0	1
+Mojorejo	1760	521	0	1
+Batokan	1857	613	0	1
+Sekaran	1873	652	0	1
+Suroh	1867	660	0	1
+Kliteh	1873	703	0	1
+Celangap	1863	726	0	1
+Cengungklung	1861	714	0	1
+Telumbung	1862	708	0	1
+Semanding	1856	686	0	1
+Besah	1864	639	0	1
+Kacangan Lor	1853	668	0	1
+Kembangan	1852	690	0	1
+Katur	1841	719	0	1
+Banjarjo	1842	627	0	1
+Ketawang	1834	626	0	1
+Tembeling	1836	651	0	1
+Dukuh Lor	1837	660	0	1
+Bulu	1834	675	0	1
+Ringintunggal	1830	712	0	1
+Gayam	1824	714	0	1
+Beged	1825	669	0	1
+Bonorejo	1817	679	0	1
+Dawung	1799	693	0	1
+Gapluk	1795	662	0	1
+Donan	1793	637	0	1
+Tinumpuk	1788	686	0	1
+Tlatah	1788	701	0	1
+Ngrejeng	1783	708	0	1
+Pelem	1759	707	0	1
+Mojosawit	1752	713	0	1
+Purwosari	1828	659	0	1
+Wonocolo	1949	670	0	1
+Ngrowo	1923	627	0	1
+Tambakmerak	1884	664	0	1
+Sendang	1993	731	0	1
+Wanglu Kulon	1980	731	0	1
+Wanglu Wetan	1976	733	0	1
+Leran	1978	719	0	1
+Medalem	1998	714	0	1
+Sarang	1969	701	0	1
+Banaran	1961	738	0	1
+Wonosari	1928	712	0	1
+Banyuurip	1937	698	0	1
+Kawengan	1929	681	0	1
+Ledok	1901	737	0	1
+Gotak	1891	742	0	1
+Sudah	1880	722	0	1
+Ngujung	1876	709	0	1
+Karuk	1889	727	0	1
+Malo	1893	732	0	1
+Blajo	1957	1393	0	1
+Kemendung	1954	1378	0	1
+Kemlagigede	1939	1391	0	1
+Bambang	1940	1397	0	1
+Baru	1947	1390	0	1
+Gowa	1951	1405	0	1
+Waru	1953	1405	0	1
+Gambuhan Kidul	1961	1398	0	1
+Canditunggal	1999	1420	0	1
+Depek	1993	1429	0	1
+Palangan	1995	1445	0	1
+Lembung Lor	1985	1425	0	1
+Mayong Tengah	1985	1437	0	1
+Wedeng	1954	1422	0	1
+Mlawe	1949	1423	0	1
+Karang Kulon	1949	1424	0	1
+Luntas	1939	1434	0	1
+Blawi	1950	1457	0	1
+Ladan	1936	1441	0	1
+Ngujung	1936	1419	0	1
+Jrebeng	1995	1466	0	1
+Baron	1987	1453	0	1
+Banjaranyar	1988	1462	0	1
+Watangan	1985	1484	0	1
+Sambopinggir	1978	1479	0	1
+Windu	1974	1488	0	1
+Magok	1961	1463	0	1
+Prioso Barat	1951	1489	0	1
+Kebon	1960	1472	0	1
+Calan	1952	1465	0	1
+Baturono	1954	1476	0	1
+Pompongan	1938	1471	0	1
+Duni	1930	1468	0	1
+Turi	1920	1382	0	1
+Getung	1922	1390	0	1
+Pagerwojo	1880	1402	0	1
+Made	1883	1391	0	1
+Tanjung	1885	1387	0	1
+Bilo	1889	1378	0	1
+Ngaglik Timur	1882	1413	0	1
+Tumenggungan	1885	1415	0	1
+Krian	1884	1419	0	1
+Kendaruan	1882	1422	0	1
+Jetis	1880	1420	0	1
+Deket Kulon	1882	1439	0	1
+Keset	1894	1428	0	1
+Glugu	1912	1426	0	1
+Balun	1912	1407	0	1
+Mlanggeng	1925	1430	0	1
+Rawaglagah	1923	1445	0	1
+Keputran	1909	1447	0	1
+Sugihwaras	1898	1444	0	1
+Gajah	1888	1453	0	1
+Bendungan	1882	1498	0	1
+Nginjen	1881	1474	0	1
+Semambung	1903	1459	0	1
+Kebon Tengah	1906	1467	0	1
+Dagangan	1909	1460	0	1
+Sampangan	1928	1459	0	1
+Bucu Lor	1927	1480	0	1
+Bucu Kidul	1924	1479	0	1
+Sudangan	1917	1496	0	1
+Mendogo Lor	1912	1492	0	1
+Plosobuden	1901	1496	0	1
+Began	1904	1481	0	1
+Mungli	1987	1386	0	1
+Lukrejo	1981	1394	0	1
+Deket Wetan	1882	1444	0	1
+Niwen	1000	1596	0	1
+Kenongo	991	1539	0	1
+Ardirejo	876	1573	0	1
+Bendo	928	1593	0	1
+Sukonolo Krajan	897	1617	0	1
+Wagir	987	1594	0	1
+Kepuh	994	1619	0	1
+Bumiayu	985	1635	0	1
+Sekarsari	963	1654	0	1
+Gunungsari	954	1694	0	1
+Watudakon	955	1628	0	1
+Sidomulyo	936	1643	0	1
+Sidoaji	913	1633	0	1
+Krapyak Kidul	906	1647	0	1
+Napel	891	1710	0	1
+Jambekumbu	899	2067	0	1
+Pasrukrajan Satu	881	2058	0	1
+Wonorejo	931	2071	0	1
+Burno	915	2072	0	1
+Krajanjambearum	883	2079	0	1
+Kandangan	933	2090	0	1
+Bedayutalang	930	2115	0	1
+Bedayu	929	2102	0	1
+Gasri	884	2112	0	1
+Wringinsari	875	2202	0	1
+Pakel	936	2128	0	1
+Wonoayu	923	2134	0	1
+Krajan	881	2129	0	1
+Pule	952	2140	0	1
+Sidomakmur	944	2145	0	1
+Tanjung	902	2156	0	1
+Sidomulyo	964	2157	0	1
+Krajan	922	2163	0	1
+Krajan	878	2167	0	1
+Sidorejo	990	2180	0	1
+Sekartanjung	970	2178	0	1
+Karangrejo	955	2176	0	1
+Krajan Satu	902	2187	0	1
+Antrukan	992	2198	0	1
+Darungan	958	2203	0	1
+Krajan	928	2201	0	1
+Krajan	922	2194	0	1
+Krajan	884	2202	0	1
+Makam	997	2215	0	1
+Taman	980	2217	0	1
+Krajan	970	2212	0	1
+Umpak	922	2210	0	1
+Krajan	898	2222	0	1
+Sidodadi	894	2219	0	1
+Krajan Satu	893	2211	0	1
+Darungan Lor	956	2234	0	1
+Srunikrajan	997	2235	0	1
+Krajan	971	2233	0	1
+Krajan	950	2236	0	1
+Krajan	922	2238	0	1
+Krajan Wetan	912	2242	0	1
+Sekarputih	880	2241	0	1
+Krajan Baru	912	2248	0	1
+Kajaran	915	2191	0	1
+Sukodono	895	2232	0	1
+Rogotrunan	881	2228	0	1
+Jalinan	746	2819	0	1
+Karangharjo	746	2836	0	1
+Sukmoilang	737	2858	0	1
+Baban Tengah	664	2851	0	1
+Sedati	1605	1767	0	1
+Watulumbung	1995	512	0	0
+Suruhan	1995	516	0	0
+Tirtoyudo	755	1816	0	1
+Tuliskriyo	866	1152	0	1
+Klampok	870	1162	0	1
+Minggirsari Dua	858	1170	0	1
+Karangsono	860	1206	0	1
+Jegu	849	1235	0	1
+Satrejan	857	1221	0	1
+Serut	857	1193	0	1
+Plosorejo	843	1171	0	1
+Tenggong	846	1133	0	1
+Dawuhan	832	1131	0	1
+Sumberjati	835	1146	0	1
+Darungan Satu	840	1177	0	1
+Kembangarum	841	1217	0	1
+Wonorejo	830	1218	0	1
+Sukorejo	828	1231	0	1
+Jinglong	834	1231	0	1
+Bacem	805	1232	0	1
+Klampok	818	1195	0	1
+Kedungbunder	822	1208	0	1
+Sutojayan	822	1216	0	1
+Sumberrejo	820	1238	0	1
+Wonotirto	775	1154	0	1
+Pasiraman	756	1129	0	1
+Sumberboto Satu	772	1147	0	1
+Becirto	774	1242	0	1
+Kanigoro	870	1219	0	1
+Tumpang Satu	994	1761	0	1
+Pandansari	930	1804	0	1
+Karanganyar	934	1757	0	1
+Nongkosewu	954	1764	0	1
+Wates	959	1768	0	1
+Krajan	987	1770	0	1
+Belung Satu	966	1769	0	1
+Wonorejo	955	1781	0	1
+Simpanganduwet	968	1797	0	1
+Kedampul	990	1813	0	1
+Krajan	981	1819	0	1
+Gaplek	871	2627	0	1
+Krajan Patemon	870	2742	0	1
+Plalangan	864	2710	0	1
+Jumerto	862	2688	0	1
+Serut	848	2638	0	1
+Sukorambi	843	2665	0	1
+Krajan Sukorambi	847	2667	0	1
+Kebonwaru Satu	847	2672	0	1
+Puring Kulon	851	2690	0	1
+Patrang	855	2720	0	1
+Tegalgede Kulon	845	2722	0	1
+Krajan Jember Lor	841	2705	0	1
+Dukuhmencek Lor	831	2649	0	1
+Kaliwates	818	2671	0	1
+Kepatihan	825	2703	0	1
+Sumberketangi	813	2738	0	1
+Kloncing	815	2727	0	1
+Telengsari	819	2692	0	1
+Sumberdangdang	816	2704	0	1
+Sumbersari Wetan	826	2718	0	1
+Krajan	814	2665	0	1
+Jubung	803	2637	0	1
+Mangli	809	2652	0	1
+Langsepan	792	2725	0	1
+Muktisari	793	2697	0	1
+Ajung	794	2656	0	1
+Krasak	779	2656	0	1
+Klompangan	766	2654	0	1
+Renes	769	2702	0	1
+Durenan	756	2654	0	1
+Bedadung	867	2760	0	1
+Ajung	867	2821	0	1
+Krajan Satu Plalangan	860	2833	0	1
+Tlogowetan	854	2755	0	1
+Karangsadang	857	2780	0	1
+Gambiran Wetan	845	2809	0	1
+Suren	834	2855	0	1
+Sumberpinang Satu	827	2818	0	1
+Pakusari	820	2777	0	1
+Sumberkejayan	823	2834	0	1
+Klayu Wetan	816	2801	0	1
+Kertosari	814	2762	0	1
+Sidomukti	795	2828	0	1
+Seputih	798	2784	0	1
+Karangkedawung	786	2772	0	1
+Sumberagung	759	2756	0	1
+Sumberpinang	844	2767	0	1
+Mulyorejo	1737	1784	0	1
+Pacarkeling	1742	1758	0	1
+Prapen	1685	1757	0	1
+Boto	1996	389	0	0
+Badong	1996	407	0	0
+Nglego	1999	446	0	0
+Nlorong	1999	463	0	0
+Palon	1994	486	0	0
+Klampok	1999	497	0	0
+Ngampon	1989	429	0	0
+Jepang Satu	1986	421	0	0
+Ngablak	1981	387	0	0
+Jomblang	1982	440	0	0
+Klopoduwur	1973	409	0	0
+Gumiring	1964	381	0	0
+Jatiklampok	1909	396	0	0
+Botoh	1908	472	0	0
+Temanjang	1907	393	0	0
+Galuk	1890	487	0	0
+Kromot	957	2303	0	1
+Sumbergebang	929	2325	0	1
+Krajan Kaliglagah	942	2365	0	1
+Krajan Satu	926	2334	0	1
+Krajan	906	2370	0	1
+Curahklapa	902	2319	0	1
+Pondoktelo	895	2283	0	1
+Purut	766	2109	0	1
+Krajanpagowan	870	2121	0	1
+Krajankertosari	864	2077	0	1
+Tambahrejo Krajan	851	2067	0	1
+Kloposawit Krajan	847	2082	0	1
+Besuk Selatan	846	2115	0	1
+Sumberrejo	813	2072	0	1
+Krajanjugosari	778	2060	0	1
+Sumberkardi	771	2103	0	1
+Jambesari	984	2384	0	1
+Gelang	910	2407	0	1
+Karangbayat	896	2420	0	1
+Pringgowirawan	877	2413	0	1
+Boreng	871	2260	0	1
+Blukon	862	2270	0	1
+Sukosari	872	2329	0	1
+Krajan Kidul Rojopolo	864	2326	0	1
+Krajan Dua Dawuan Wetan	851	2278	0	1
+Denok	850	2260	0	1
+Pandansari	850	2251	0	1
+Krajan Wonokerto	840	2260	0	1
+Krajan Tekung	824	2284	0	1
+Tegalsari	814	2287	0	1
+Darunban	807	2262	0	1
+Pondokrejo	793	2310	0	1
+Rowokangkung	806	2330	0	1
+Krajan Rowokangkung	806	2334	0	1
+Tulusmulyo	779	2258	0	1
+Gogosan	773	2252	0	1
+Karangsari	773	2262	0	1
+Darungan	751	2256	0	1
+Krajan Krai	760	2275	0	1
+Jombang	767	2303	0	1
+Kebonsari	754	2314	0	1
+Krajan Dua Padomasan	769	2319	0	1
+Sebaren	763	2349	0	1
+Slateng Dua	888	2892	0	1
+Sumberkenanga	997	2891	0	1
+Sukowono	989	2916	0	1
+Pringgondani	969	2898	0	1
+Jambearum	951	2924	0	1
+Rowosari	926	2927	0	1
+Karangsumber	916	2876	0	1
+Gunungmalang Satu	903	2901	0	1
+Mronjo	872	1282	0	1
+Siraman	857	1336	0	1
+Jabung	866	1265	0	1
+Mandesan	852	1293	0	1
+Kaulon	839	1281	0	1
+Ngembul	826	1332	0	1
+Umbuldamar	820	1356	0	1
+Ngadri	819	1362	0	1
+Rampalombo	802	1265	0	1
+Rejoso	803	1336	0	1
+Sambigede	795	1343	0	1
+Panggungasri	790	1296	0	1
+Birowo	777	1366	0	1
+Salamrejo	775	1315	0	1
+Panggungwinong	761	1288	0	1
+Sumberarum	751	1339	0	1
+Balong Wetan	1999	261	0	0
+Pecaren	1993	300	0	0
+Pruntusan	1996	347	0	0
+Sembungin	2000	368	0	0
+Balongrejo	1991	371	0	0
+Gondang	1989	319	0	0
+Punggursugih	1987	311	0	0
+Ketanggi	1984	316	0	0
+Karangtalun	1980	351	0	0
+Mojo Wetan	1969	368	0	0
+Talok	1971	305	0	0
+Jetak	1968	264	0	0
+Jepang	1976	257	0	0
+Karangtengah	1960	317	0	0
+Gapuk	1967	334	0	0
+Sendanggayam	1958	345	0	0
+Bacem	1953	356	0	0
+Sambirejo	1955	339	0	0
+Gesik	1954	334	0	0
+Muraharjo	1954	266	0	0
+Jagong	1952	253	0	0
+Plumbon	1947	292	0	0
+Kendayakan	1947	310	0	0
+Pipes	1935	285	0	0
+Jatiarum	756	2222	0	1
+Purwosari	871	2148	0	1
+Perjuangan	862	2182	0	1
+Laban	858	2204	0	1
+Kadipaten	864	2216	0	1
+Gedongsari	851	2199	0	1
+Pandanwangi	849	2248	0	1
+Sarirejo Satu	844	2199	0	1
+Grati Satu	847	2218	0	1
+Suko Dua	832	2187	0	1
+Besukan	830	2238	0	1
+Krajan Satu	819	2149	0	1
+Bedok Dua	813	2179	0	1
+Sumberbendo	813	2215	0	1
+Besukrejo	814	2239	0	1
+Recobanteng	801	2217	0	1
+Dompyong	784	2143	0	1
+Kebonsari	789	2170	0	1
+Krajan Tengah	786	2195	0	1
+Kebonan	784	2228	0	1
+Mujur Satu	781	2163	0	1
+Mentosari	780	2212	0	1
+Ketangi	777	2221	0	1
+Sukolilo	776	2236	0	1
+Kebonan	774	2132	0	1
+Pandean	770	2216	0	1
+Cengkok	759	2197	0	1
+Krajan Dua	756	2144	0	1
+Karangtengah	756	2179	0	1
+Kramat	869	2450	0	1
+Rowotengah	842	2388	0	1
+Klatakan	811	2489	0	1
+Tanggul Wetan	828	2471	0	1
+Darungan	842	2490	0	1
+Tanggul Kulon	835	2448	0	1
+Rowotengu	831	2426	0	1
+Sukoreno	752	2400	0	1
+Ngampelrejo	781	2377	0	1
+Wringinagung	792	2391	0	1
+Rejoagung	798	2417	0	1
+Semboropasar	789	2445	0	1
+Gadingrejo	764	2435	0	1
+Paleran	776	2495	0	1
+Sidomekar	789	2461	0	1
+Sengguruhkrajan	827	1550	0	1
+Sumuran	790	1554	0	1
+Banjarejokrajan	818	1625	0	1
+Bulupitukrajan	867	1602	0	1
+Kedungkrajan	852	1583	0	1
+Sukosarikrajan	839	1601	0	1
+Sidodadi	636	2656	0	1
+Krajan Suco	733	2750	0	1
+Sumber Tengah	740	2725	0	1
+Peji Satu	736	2706	0	1
+Gayasan Kulon	734	2663	0	1
+Tamansari	719	2723	0	1
+Tempurejo	701	2679	0	1
+Sruni	702	2637	0	1
+Andongsari	634	2634	0	1
+Jatisari	682	2635	0	1
+Sumberejo	658	2682	0	1
+Pontang Tengah	654	2638	0	1
+Sumbersalak	842	2883	0	1
+Sumberbulus Dua	858	2897	0	1
+Sidomulyo	775	2928	0	1
+Pengotaan	984	2779	0	1
+Pekauman Krajan Satu	999	2793	0	1
+Sumberkemuning	999	2835	0	1
+Sumberjeruk	991	2872	0	1
+Kalianyar Selatan	987	2829	0	1
+Kembangpasar	988	2864	0	1
+Kemirian	976	2834	0	1
+Kidulsawah	979	2826	0	1
+Tanahwulan	971	2759	0	1
+Pujerbaru	968	2762	0	1
+Gambangan	968	2769	0	1
+Sumur	970	2817	0	1
+Pocangan Krajan	970	2853	0	1
+Mengenkrajan	960	2851	0	1
+Karangmelok	959	2829	0	1
+Sumbersari Krajan Dua	966	2781	0	1
+Suger Lor Krajan Atas	962	2779	0	1
+Sumberpakem	952	2803	0	1
+Dawuhanmangli	949	2844	0	1
+Plereyan	952	2871	0	1
+Sumberpakem	944	2871	0	1
+Krajan Sumberdanti	948	2863	0	1
+Ragang	950	2829	0	1
+Sukokerto	945	2814	0	1
+Mojogemi	942	2797	0	1
+Suger Kidul Krajan Timur	946	2781	0	1
+Sukojember	941	2770	0	1
+Biting	927	2858	0	1
+Sumbergayam	926	2831	0	1
+Duklengkong	925	2799	0	1
+Sukowiryo	918	2775	0	1
+Sumberwaru	918	2825	0	1
+Sukosari	916	2841	0	1
+Sukorejo	917	2827	0	1
+Klole	916	2824	0	1
+Krajan Barat Jelbuk	914	2758	0	1
+Krajan Barat Candijati	902	2756	0	1
+Grugul	899	2792	0	1
+Sebanen	900	2822	0	1
+Klanceng	898	2751	0	1
+Krajan Dua Patempuran	892	2799	0	1
+Krajan Sumberanget	887	2844	0	1
+Krajan Ledokombo	880	2861	0	1
+Sumberketempah	883	2827	0	1
+Karangpeton	875	2781	0	1
+Biting	882	2762	0	1
+Adirejo	788	1639	0	1
+Putat Lor	844	1643	0	1
+Segaran	758	1631	0	1
+Tiang	998	888	0	1
+Tebokan	994	914	0	1
+Pulerejo	997	941	0	1
+Temenggungan	998	983	0	1
+Ngamba	985	986	0	1
+Tambakrejo	989	964	0	1
+Ngasinan	988	932	0	1
+Sembon	986	902	0	1
+Sukowidodo Barat	988	891	0	1
+Setonobendo	981	883	0	1
+Tamanan	977	893	0	1
+Pinggirsari	976	941	0	1
+Salam	974	976	0	1
+Balong	968	958	0	1
+Tapan	967	930	0	1
+Gendingsari	972	909	0	1
+Bungur	973	889	0	1
+Simo Satu	963	903	0	1
+Majan	961	902	0	1
+Mayangan	961	956	0	1
+Ngrawan	966	979	0	1
+Tawangrejo	964	994	0	1
+Kaliboto	957	980	0	1
+Bangoan	956	941	0	1
+Rejoagung	956	913	0	1
+Kanugrahan	950	900	0	1
+Batangsaren	946	881	0	1
+Sentulan	941	889	0	1
+Kedungtaman	945	911	0	1
+Bulusari	950	950	0	1
+Kedungdoro	942	950	0	1
+Pucung	947	973	0	1
+Sambirobyong	935	969	0	1
+Ringinagung	939	932	0	1
+Mekarsari	935	924	0	1
+Kepatihan	937	913	0	1
+Sembung	939	896	0	1
+Kauman	963	858	0	1
+Kutoanyar	932	890	0	1
+Tertek	930	892	0	1
+Karangwaru	930	898	0	1
+Tamanan	928	903	0	1
+Bago	932	909	0	1
+Ngrukem	921	979	0	1
+Jabalan	918	967	0	1
+Selojeneng	922	947	0	1
+Kudusan	922	927	0	1
+Jepun	925	911	0	1
+Serut	919	910	0	1
+Gedangsewu Selatan	924	889	0	1
+Pacet	921	882	0	1
+Tanggulangin	915	926	0	1
+Bendilmuning	908	942	0	1
+Sadar	909	952	0	1
+Pulosari	907	989	0	1
+Kromasan	903	979	0	1
+Setonokalong	907	963	0	1
+Kedungsinggil	901	916	0	1
+Ngipik	896	877	0	1
+Karanggayam	900	911	0	1
+Bayanan	897	913	0	1
+Doropayung	893	940	0	1
+Tambaksumber	896	952	0	1
+Sadeng	893	966	0	1
+Sumberjo Kulon	892	992	0	1
+Dukuh	891	976	0	1
+Dawuhan	886	947	0	1
+Wajak	891	915	0	1
+Genting	881	884	0	1
+Blimbing	876	884	0	1
+Pucung Kidul	879	904	0	1
+Sanggrahan Kidul	879	915	0	1
+Mojo	882	921	0	1
+Bendilwungu Lor	880	953	0	1
+Cangkringan	880	971	0	1
+Banyuanyar	734	2978	0	1
+Kalibaru Kulon	712	2979	0	1
+Tlogo	2491	23	0	0
+Krajan Bakalan	2495	43	0	0
+Gondosari	2476	21	0	0
+Winong	2480	37	0	0
+Pecinan	2468	55	0	0
+Pule	2466	25	0	0
+Bangkol	2466	7	0	0
+Baleber	2458	6	0	0
+Tayu Kulon	2465	43	0	0
+Gawanan	2466	49	0	0
+Belah Lor	2463	54	0	0
+Krajan Keboromo	2456	52	0	0
+Rowo	2451	40	0	0
+Kedungbang	2457	20	0	0
+Golong	2443	16	0	0
+Ketapang	2441	38	0	0
+Tunggulsari	2446	59	0	0
+Jepat Kidul	2443	52	0	0
+Ngetuk	2434	15	0	0
+Drajak	2430	33	0	0
+Krajan Kedungsari	2427	40	0	0
+Tanggung	2433	41	0	0
+Belahan	2428	60	0	0
+Semerak	2420	56	0	0
+Bancaran	2421	43	0	0
+Krajan Gajihan	2420	2	0	0
+Tunjungrejo	2404	66	0	0
+Krajan Waturoyo	2405	57	0	0
+Mrican	2406	41	0	0
+Pesagen	2397	13	0	0
+Kajen	2393	59	0	0
+Cibolek Kidul	2399	66	0	0
+Bulumanis Lor	2392	67	0	0
+Sekarjalak	2387	65	0	0
+Babatan	2389	54	0	0
+Sumber	2387	32	0	0
+Tegalarum	2390	11	0	0
+Pangkalan	2382	78	0	0
+Sidomukti	2375	53	0	0
+Bungasrejo	2257	123	0	0
+Batur Kidul	2243	136	0	0
+Genetan	2246	159	0	0
+Pagak Kulon	2242	215	0	0
+Plalangan	2245	226	0	0
+Kalimati	2241	238	0	0
+Kebonturi	2241	184	0	0
+Sempu	2238	151	0	0
+Daulan	2230	136	0	0
+Kemiri	2232	163	0	0
+Blingi	2226	186	0	0
+Lundo	2228	202	0	0
+Sobo	2232	215	0	0
+Taunan	2225	216	0	0
+Manjang Kidul	2225	243	0	0
+Ngulakan	2224	225	0	0
+Kemangi	2216	195	0	0
+Klumpit	2220	165	0	0
+Dersah	2216	156	0	0
+Mantingantengah	2224	142	0	0
+Sentul	2211	165	0	0
+Sumberan	2208	204	0	0
+Doyok	2213	249	0	0
+Barisan	2201	243	0	0
+Wungwung	2200	221	0	0
+Mojolampir	2200	209	0	0
+Gendolo	2200	196	0	0
+Tegalwero	2202	168	0	0
+Malangan	2197	134	0	0
+Ploso	2199	146	0	0
+Mantup	2196	246	0	0
+Boto	2190	195	0	0
+Karang Wetan	2188	175	0	0
+Pengilon	2182	156	0	0
+Terteg	2179	218	0	0
+Kletek	2166	223	0	0
+Palemgede	2169	179	0	0
+Bodeh	2164	132	0	0
+Manding	2163	136	0	0
+Mencon	2166	191	0	0
+Koro	2133	216	0	0
+Kedungbacin	2133	226	0	0
+Mantingan	2190	230	0	0
+Suwatu	2369	8	0	0
+Pohijo	2373	72	0	0
+Krajan Langenharjo	2370	85	0	0
+Tegalharjo	2359	26	0	0
+Krajan Tanjungrejo	2366	44	0	0
+Tapen	2361	82	0	0
+Krajan Karangwage	2356	71	0	0
+Kadilangu	2354	86	0	0
+Tlutup	2351	89	0	0
+Pasucen	2342	52	0	0
+Ketanen	2346	64	0	0
+Krandan	2348	83	0	0
+Geneng	2346	97	0	0
+Sanglur	2337	2	0	0
+Bagangan	2340	24	0	0
+Bantengan	2340	63	0	0
+Rejoso	2341	70	0	0
+Bonagung	2339	89	0	0
+Sambilawang	2340	103	0	0
+Krajan Kajar	2332	72	0	0
+Jetak Kulon	2326	91	0	0
+Jetak	2327	98	0	0
+Asempapan	2332	103	0	0
+Tlogoharum	2330	106	0	0
+Suwaduk	2319	60	0	0
+Pagerharjo	2321	85	0	0
+Kepoh	2325	104	0	0
+Tluwuk	2321	116	0	0
+Koroyo	2311	67	0	0
+Jontro	2308	71	0	0
+Dodol	2317	103	0	0
+Pentungan	2309	110	0	0
+Geneng Tengah	2315	122	0	0
+Regaloh	2302	25	0	0
+Ngurenrejo	2304	82	0	0
+Purwosari	2299	2	0	0
+Ngaliyan	2296	43	0	0
+Ngulaan	2297	66	0	0
+Kalangan	2295	106	0	0
+Kincir Wetan	2299	120	0	0
+Kebonagung	2288	67	0	0
+Karangnongko	2282	20	0	0
+Runting	2278	53	0	0
+Ngepungkrajan	2279	72	0	0
+Triwil	2280	99	0	0
+Rendole	2267	12	0	0
+Bongsri	2272	49	0	0
+Payang	2272	60	0	0
+Pondohan	2270	84	0	0
+Guwo	2270	106	0	0
+Ngarus	2259	33	0	0
+Pencil	2259	115	0	0
+Winong	2255	31	0	0
+Kaborongan	2254	39	0	0
+Parenggan	2253	43	0	0
+Sarirejo	2253	51	0	0
+Tambakromo	2274	68	0	0
+Lambangan	2252	68	0	0
+Widorokandang	2259	79	0	0
+Karangrowo	2255	89	0	0
+Ngurensiti	2301	86	0	0
+Krajan Tegalombo	2563	3	0	0
+Krajan Satu Kembang	2548	22	0	0
+Krajan Dukuhseti	2543	31	0	0
+Banyutowo	2542	46	0	0
+Krajan Kinanti	2512	41	0	0
+Krajan Grogolan	2515	23	0	0
+Krajan Alasdowo	2523	38	0	0
+Krajan Ngagel	2513	38	0	0
+Tunggulsari	2304	236	0	0
+Pacangaan	2303	234	0	0
+Kalisabuk	2307	129	0	0
+Plosojenar	2251	177	0	0
+Bakaran Kulon	2295	126	0	0
+Bakaran Wetan	2293	135	0	0
+Lengkong	2291	215	0	0
+Mangonan	2292	225	0	0
+Delok	2293	240	0	0
+Batursari	2291	231	0	0
+Jembangan	2289	211	0	0
+Bumimulyo	2291	201	0	0
+Ketitang Wetan	2289	190	0	0
+Raci	2288	181	0	0
+Kembang	2287	163	0	0
+Bendar	2291	156	0	0
+Bajomulyo	2289	152	0	0
+Kudukeras	2287	149	0	0
+Pajeksan	2286	145	0	0
+Kebonsawahan	2289	146	0	0
+Growong Lor	2288	141	0	0
+Dukutalit	2291	137	0	0
+Growong Kidul	2285	138	0	0
+Doropayung	2280	144	0	0
+Pulorejo	2278	147	0	0
+Kauman	2282	146	0	0
+Pekuwon	2276	161	0	0
+Ngening	2279	180	0	0
+Klayusiwalan	2278	200	0	0
+Kedalon	2278	227	0	0
+Ledok	2273	237	0	0
+Gunungsari	2269	234	0	0
+Bulumulyo	2267	199	0	0
+Ketip	2268	166	0	0
+Karangboyo	2268	153	0	0
+Kedungpancing	2275	146	0	0
+Jepuro	2272	145	0	0
+Tluwah	2269	144	0	0
+Bagu	2274	129	0	0
+Karang	2266	159	0	0
+Maguan	2258	238	0	0
+Jemblem	2250	240	0	0
+Kuniran	2256	232	0	0
+Trolu	2258	215	0	0
+Legok	2254	193	0	0
+Tlogomojo	2258	173	0	0
+Beringin	2256	154	0	0
+Sejomulyo	2257	143	0	0
+Druju	2254	130	0	0
+Ngelak	2308	268	0	0
+Dresen	2305	284	0	0
+Karangturi	2302	308	0	0
+Banyudono	2300	309	0	0
+Tireman Timur	2294	372	0	0
+Kabongan Lor	2295	357	0	0
+Kasingan	2293	352	0	0
+Rembang	2293	350	0	0
+Pandean	2296	348	0	0
+Kutoharjo	2294	345	0	0
+Pabean	2298	334	0	0
+Karanggeneng	2298	330	0	0
+Magersari	2298	325	0	0
+Mojo	2289	256	0	0
+Dresi Wetan	2287	276	0	0
+Karangsekar	2289	296	0	0
+Sawahan	2291	339	0	0
+Sumberejo	2288	340	0	0
+Sidowayah Lor	2289	349	0	0
+Kedungdoro	2283	346	0	0
+Kabongan Kidul	2292	358	0	0
+Sidowayah Kidul	2280	347	0	0
+Waru Selatan	2282	325	0	0
+Babadan	2278	295	0	0
+Sambiyan	2269	270	0	0
+Pengkol	2266	292	0	0
+Bangker	2268	329	0	0
+Pulo	2273	331	0	0
+Ketanggi	2268	340	0	0
+Ngotet Kidul	2269	358	0	0
+Weton	2267	370	0	0
+Nrondo	2260	368	0	0
+Mondoteko	2264	345	0	0
+Ngadem	2262	338	0	0
+Gingsir	2258	268	0	0
+Banggi	2253	291	0	0
+Kuangsan	2254	299	0	0
+Kebon	2250	351	0	0
+Lojigawaran	2258	359	0	0
+Wiroto	2242	255	0	0
+Tlogotunggal	2243	297	0	0
+Pentil	2250	308	0	0
+Trambalan	2240	325	0	0
+Pragu	2247	336	0	0
+Kebonagung	2248	345	0	0
+Majasem	2238	256	0	0
+Mojogajeh	2236	277	0	0
+Legok	2239	313	0	0
+Seren Barat	2241	331	0	0
+Pranti	2239	355	0	0
+Bogorame	2234	357	0	0
+Krajan Landoh	2237	371	0	0
+Megulung	2228	266	0	0
+Bulak	2226	300	0	0
+Sekararum	2223	257	0	0
+Jadi	2223	272	0	0
+Sudo	2212	324	0	0
+Kaliombo Wetan	2213	362	0	0
+Banyuurip	2196	269	0	0
+Tanjung Utara	2183	370	0	0
+Kedungtulup	2176	271	0	0
+Krikilan	2171	275	0	0
+Logung	2170	288	0	0
+Pelemsari	2168	312	0	0
+Lambangan Kulon	2165	359	0	0
+Lambangan Wetan	2171	367	0	0
+Ronggo	2159	256	0	0
+Pandansili	2163	291	0	0
+Pondokrejo Wetan	2164	324	0	0
+Ngrojo	2165	353	0	0
+Cabean	2158	356	0	0
+Ngaglik	2160	367	0	0
+Goge	2155	272	0	0
+Mlatirejo	2154	305	0	0
+Pinggan	2151	344	0	0
+Krajan Tengah Sendangmulyo	2147	322	0	0
+Karangasem	2149	364	0	0
+Kalinanas	2137	261	0	0
+Gaplokan	2105	272	0	0
+Ngiyono	2101	312	0	0
+Sumberejo	2086	312	0	0
+Tlogowungu	2068	278	0	0
+Karangori	2068	288	0	0
+Kalangan	2058	372	0	0
+Bogorejo	2062	328	0	0
+Pulo	2062	260	0	0
+Padaan	2056	299	0	0
+Wotbakah	2056	317	0	0
+Triteh	2041	362	0	0
+Beganjing	2043	297	0	0
+Ngrambitan	2037	307	0	0
+Pengkolrejo	2040	324	0	0
+Sembung	2030	369	0	0
+Tawangsari	2026	343	0	0
+Bocowanti	2029	320	0	0
+Wantil	2026	323	0	0
+Suren	2027	303	0	0
+Krocok	2027	275	0	0
+Pelem	2018	258	0	0
+Sambongrejo	2021	317	0	0
+Kedungringin	2012	356	0	0
+Pudak	2011	326	0	0
+Gotputuk	2011	306	0	0
+Plosorejo	2008	261	0	0
+Bradag	2007	295	0	0
+Berbak	2002	313	0	0
+Kembang	2002	352	0	0
+Sendangsari	2019	335	0	0
+Kulonkali	2010	375	0	0
+Trahan Wetan	2363	482	0	0
+Jurangjero	2354	483	0	0
+Dukoh	2351	474	0	0
+Ngenden	2331	459	0	0
+Logading	2332	474	0	0
+Kalilu	2318	488	0	0
+Ngodo	2309	415	0	0
+Gedongmulyo	2308	439	0	0
+Karangrejo	2309	453	0	0
+Bendan	2316	461	0	0
+Kajar	2309	477	0	0
+Mentoro Wetan	2301	490	0	0
+Ngargomulyo	2308	488	0	0
+Ngandangan	2305	464	0	0
+Belahan	2307	451	0	0
+Sambong	2305	435	0	0
+Tritunggal	2302	397	0	0
+Babagan	2300	440	0	0
+Jolotundo	2296	447	0	0
+Karangturi	2298	445	0	0
+Pandeyan	2299	451	0	0
+Warugunung	2292	457	0	0
+Criwik	2294	495	0	0
+Banyuurip	2289	498	0	0
+Pohlandak	2286	452	0	0
+Karasgede	2290	434	0	0
+Gandik	2279	376	0	0
+Padaran	2278	400	0	0
+Garang	2277	403	0	0
+Kasreman	2280	415	0	0
+Karaskepoh	2278	439	0	0
+Karanglo	2278	443	0	0
+Krajan Wuwur	2279	483	0	0
+Ngulangan	2282	487	0	0
+Kedung	2271	493	0	0
+Punggurharjo	2274	476	0	0
+Langkir	2270	466	0	0
+Gemblengmulyo	2267	468	0	0
+Doropayung	2275	435	0	0
+Ngangpo	2269	388	0	0
+Balong Kulon	2265	378	0	0
+Jeruk	2265	441	0	0
+Sumberagung	2263	478	0	0
+Sambongmulyo	2265	493	0	0
+Gayam	2253	478	0	0
+Tulung	2255	454	0	0
+Japeledok	2256	441	0	0
+Sendangagung	2255	425	0	0
+Langgar	2351	505	0	0
+Nggambel	2346	503	0	0
+Carian	2278	525	0	0
+Bendo	2341	534	0	0
+Pendok	2369	528	0	0
+Blimbing	2366	537	0	0
+Dadapan	2291	540	0	0
+Karangnongko	2250	537	0	0
+Sambong	2276	547	0	0
+Gerdu	2274	523	0	0
+Ngroto	2287	520	0	0
+Jatisari	2367	508	0	0
+Rakitan	2333	516	0	0
+Trenggulunan	2280	515	0	0
+Sidowayah	2264	503	0	0
+Johogunung	2282	502	0	0
+Dukuan	2308	544	0	0
+Culeng	2351	547	0	0
+Sendangmulyo	2361	552	0	0
+Sendang	2304	555	0	0
+Tanjungsari	2292	554	0	0
+Bogorejo	2272	560	0	0
+Juwen	2290	566	0	0
+Terjan	2306	564	0	0
+Krajan Woro	2330	564	0	0
+Krajan Sumurtawang	2336	566	0	0
+Sumbersari	2354	567	0	0
+Sendangwaru	2293	574	0	0
+Krajan Gandrirejo	2271	566	0	0
+Sulo	2269	573	0	0
+Kedungringin	2261	584	0	0
+Jambeyan	2271	581	0	0
+Sudan	2304	579	0	0
+Narukan	2306	583	0	0
+Sumurpule	2313	582	0	0
+Pandangan Kulon	2333	589	0	0
+Pandangan Wetan	2330	590	0	0
+Sumbergayam	2325	588	0	0
+Ngasinan	2286	587	0	0
+Menara	2272	592	0	0
+Plawangan	2326	594	0	0
+Balongmulyo	2319	601	0	0
+Kendalagung	2291	604	0	0
+Mojokerto	2267	609	0	0
+Balongteki	2254	617	0	0
+Kerep Wetan	2244	390	0	0
+Ringin	2245	464	0	0
+Segoro	2233	413	0	0
+Gondang	2242	428	0	0
+Sridadi	2238	488	0	0
+Kepohagung	2230	421	0	0
+Mlawat	2225	418	0	0
+Kembang	2229	431	0	0
+Sidorejo	2232	474	0	0
+Samaran	2225	476	0	0
+Kapasan	2223	379	0	0
+Mlagen	2217	424	0	0
+Tempaling	2224	447	0	0
+Korowelang	2210	418	0	0
+Tempel	2215	448	0	0
+Ngemplakrejo Lor	2211	455	0	0
+Pragen Selatan	2210	465	0	0
+Karangori Kidul	2204	400	0	0
+Sambong	2201	420	0	0
+Karanganyar	2205	428	0	0
+Gambiran	2201	495	0	0
+Ngemplak Kidul	2197	391	0	0
+Rukem	2197	415	0	0
+Demaan	2193	430	0	0
+Kulutan	2200	465	0	0
+Sidomulyo	2194	460	0	0
+Tegalsari	2190	380	0	0
+Kemadu	2184	382	0	0
+Pomahan	2186	413	0	0
+Panohan	2185	437	0	0
+Telgawah	2187	454	0	0
+Trembes	2190	490	0	0
+Ponjen	2163	386	0	0
+Jukung	2157	406	0	0
+Pesucen	2146	483	0	0
+Pasedan Dua	2137	382	0	0
+Kebon	2140	429	0	0
+Kadiwono	2140	431	0	0
+Timbrangan	2140	487	0	0
+Sendangmulyo	2186	446	0	0
+Kajar	2118	481	0	0
+Ngampel	2107	442	0	0
+Waru	2111	492	0	0
+Kemiren	2101	469	0	0
+Karangasem	2101	487	0	0
+Semanten	2085	383	0	0
+Geneng	2089	412	0	0
+Sitirejo	2089	434	0	0
+Medang	2086	440	0	0
+Ngadipurwo	2086	447	0	0
+Tempuran	2088	461	0	0
+Kalirejo	2077	434	0	0
+Karanggeneng	2075	450	0	0
+Jatirejo	2080	471	0	0
+Ngundaan	2074	398	0	0
+Tambaksari Satu	2066	431	0	0
+Bacem	2073	469	0	0
+Sarirejo	2067	481	0	0
+Karanganyar	2072	489	0	0
+Puledagel	2066	459	0	0
+Kawengan	2061	472	0	0
+Gombang	2059	486	0	0
+Karang	2062	497	0	0
+Weru	2052	418	0	0
+Patalan	2056	445	0	0
+Gendangdowo	2052	456	0	0
+Jembangan	2046	380	0	0
+Karangjati	2044	426	0	0
+Wonosari	2048	433	0	0
+Gersi	2043	457	0	0
+Maguwon	2034	377	0	0
+Kunden	2037	412	0	0
+Kauman	2031	408	0	0
+Tempelan	2034	416	0	0
+Tegalgunung	2039	419	0	0
+Nglaroh	2038	452	0	0
+Gondang	2037	463	0	0
+Nglarohgunung	2037	482	0	0
+Tutup	2029	390	0	0
+Kajangansawan	2030	400	0	0
+Potlot	2025	407	0	0
+Mlangsen	2026	415	0	0
+Bangkle	2029	431	0	0
+Jejerukrajan	2025	449	0	0
+Seso	2032	455	0	0
+Cangkringan	2023	458	0	0
+Jeponkrajan	2021	479	0	0
+Tempel	2023	496	0	0
+Jetis	2024	410	0	0
+Kedungjenar	2024	421	0	0
+Karangnongko	2013	397	0	0
+Sumurboto	2018	450	0	0
+Turirejo	2013	465	0	0
+Kemiri	2009	488	0	0
+Bangeran	2005	413	0	0
+Pelem	2002	433	0	0
+Dengok	2006	440	0	0
+Semampir	2012	483	0	0
+Prantaan	2054	498	0	0
+Pacing	2234	533	0	0
+Ngulahan	2239	527	0	0
+Bangunrejo	2225	515	0	0
+Bamban	2206	519	0	0
+Ukir	2196	512	0	0
+Rendeng	2190	514	0	0
+Tengger	2163	544	0	0
+Dowan	2160	504	0	0
+Suntri	2152	508	0	0
+Tegaldowo	2144	503	0	0
+Jatirego	2160	520	0	0
+Nglojo	2250	616	0	0
+Gobreh	2244	594	0	0
+Kedungdowo	2238	576	0	0
+Krajankaras	2222	557	0	0
+Mangseng	2221	566	0	0
+Gesikan	2222	571	0	0
+Sambirata	2214	574	0	0
+Krajan Lodan Kulon	2216	607	0	0
+Tanggulangin	2237	613	0	0
+Selo	2234	610	0	0
+Wonokerto	2147	585	0	0
+Kebonharjo	2136	625	0	1
+Krajan Sale	2138	607	0	0
+Joho	2134	586	0	0
+Krajanpondong	2247	564	0	0
+Pakis	2176	509	0	0
+Jurangjero	2096	500	0	0
+Krajan Jamprong	2040	616	0	1
+Jeruk	2061	507	0	0
+Jiworejo	2019	508	0	0
+Singonegoro	2022	524	0	0
+Banyubang	2050	524	0	0
+Gembol	2053	538	0	0
+Gayamdesa	2074	542	0	0
+Wanutengah	2075	530	0	0
+Blimbing	2088	535	0	0
+Gading Barat	2120	560	0	0
+Jinanten	2124	573	0	0
+Tahunan	2115	553	0	0
+Sendangrejo	2081	559	0	0
+Ketringan	2038	560	0	0
+Sukogunungkrajan	2060	595	0	1
+Jlodro	2073	584	0	1
+Kaliprak	2114	583	0	0
+Bancang	2115	599	0	0
+Tawaran	2090	611	0	1
+Karangharjo	2301	625	0	0
+Karanglincak	2299	628	0	0
+Karanganyar	2296	631	0	0
+Kebloran	2294	635	0	0
+Tanjungan	2292	636	0	0
+Bajingmeduro	2261	672	0	0
+Sendangmulyo	2263	668	0	0
+Karangmangu	2258	674	0	0
+Bajingjowo	2259	671	0	0
+Temperak	2255	679	0	0
+Krajandadapmulyo	2252	634	0	0
+Gonggang	2264	630	0	0
+Ngilengan	2277	633	0	0
+Banowan	2244	664	0	0
+Krajanbaturno	2234	651	0	0
+Babak	2231	643	0	0
+Krajanbonjor	2216	639	0	0
+Sampung	2216	652	0	0
+Tawangrejo	2207	652	0	0
+Kradenan	2233	710	0	1
+Banjarjo	2227	726	0	1
+Kelabang	2220	727	0	1
+Boncong	2228	736	0	1
+Bulumeduro	2228	730	0	1
+Siding	2201	731	0	1
+Jahulu	2189	746	0	1
+Jatisari	2175	739	0	1
+Kayen	2175	741	0	1
+Ngujuran	2176	693	0	1
+Weden	2170	679	0	1
+Tengger	2205	712	0	1
+Latsari	2222	692	0	1
+Tlogoagung	2222	670	0	1
+Ketodan	2150	642	0	1
+Wangi	2144	631	0	1
+Besowo	2149	656	0	1
+Bader	2133	655	0	1
+Dukuhdukuhan	2132	716	0	1
+Krojo	2140	687	0	1
+Karangtengah	2121	632	0	1
+Paseyan	2125	641	0	1
+Jombok	2118	646	0	1
+Krajan Demit	2107	690	0	1
+Purwosari	2112	662	0	1
+Wotsogo	2110	654	0	1
+Dingil	2095	709	0	1
+Jetis	2088	626	0	1
+Balong	2088	659	0	1
+Muruni	2087	675	0	1
+Ngijo	2081	686	0	1
+Ngancar	2078	668	0	1
+Tanggung	2064	693	0	1
+Karanggeneng	2061	672	0	1
+Banjarworo	2046	716	0	1
+Mundri	2044	710	0	1
+Nglateng Barat	2045	644	0	1
+Sumuragung	2036	713	0	1
+Kedungmulyo	2043	719	0	1
+Laju Kidul	2029	748	0	1
+Kejuron	2029	686	0	1
+Klakeh	2022	685	0	1
+Talok	2022	711	0	1
+Kablukan	2016	710	0	1
+Ngrojo	2018	717	0	1
+Kedungharjo	2022	723	0	1
+Krajan Weden	2020	722	0	1
+Ngembak	2220	768	0	1
+Sembungin	2205	754	0	1
+Sedandang	2183	763	0	1
+Pugoh	2190	770	0	1
+Mojoroto	2188	780	0	1
+Simo	2179	775	0	1
+Dikir	2131	778	0	1
+Sriwing	2175	791	0	1
+Plajan	2148	785	0	1
+Sruki	2193	810	0	1
+Cingklung	2189	812	0	1
+Pasatan	2177	815	0	1
+Belik	2170	811	0	1
+Gadon	2198	833	0	1
+Tanjang	2192	821	0	1
+Dukoh	2180	824	0	1
+Karangrejo	2198	836	0	1
+Tawangrejo	2198	843	0	1
+Kenanti	2198	849	0	1
+Klutuk	2182	839	0	1
+Pesantren	2185	844	0	1
+Mekarsari	2130	840	0	1
+Jamong	2198	855	0	1
+Sobontoro	2199	864	0	1
+Sumberejo	2189	870	0	1
+Ngulahan	2123	783	0	1
+Gemulung	2121	808	0	1
+Sidomulyo	2122	861	0	1
+Bawi Kulon	2068	873	0	1
+Tanggungrejo	2006	852	0	1
+Pandayan Dua	2003	787	0	1
+Tawangsari	2004	775	0	1
+Trantang	2110	816	0	1
+Sidonganti	2078	822	0	1
+Tengger	2082	849	0	1
+Guwoterus	2046	828	0	1
+Talangkembar	2043	859	0	1
+Mulyoagung	2035	788	0	1
+Ngablak	2027	795	0	1
+Nguluhan	2021	836	0	1
+Tanggir Timur	2019	759	0	1
+Ngluwuk	2122	875	0	1
+Sendang	2123	1002	0	1
+Margorejo	2108	877	0	1
+Sumberarum	2123	892	0	1
+Karangmulyo	2110	908	0	1
+Padasan	2096	904	0	1
+Temayang	2096	890	0	1
+Pucangan	2056	900	0	1
+Pakel	2043	897	0	1
+Bean	2036	901	0	1
+Jetak	2044	907	0	1
+Talun	2046	918	0	1
+Sambonggede	2125	984	0	1
+Kapu	2111	989	0	1
+Jadi	2040	992	0	1
+Pelang	2104	993	0	1
+Kasiman	2126	886	0	1
+Mliwang	2166	891	0	1
+Merkawang	2192	889	0	1
+Wadung	2186	985	0	1
+Karangasem	2194	892	0	1
+Temuji	2208	916	0	1
+Tlogowaru	2147	924	0	1
+Sumber	2140	983	0	1
+Tobo	2162	933	0	1
+Temandangjero	2137	933	0	1
+Pongpongan	2128	946	0	1
+Banaran	2138	957	0	1
+Sugihan	2159	951	0	1
+Suwalan	2157	981	0	1
+Remen	2226	963	0	1
+Sumurgeneng	2199	961	0	1
+Tuwiri Kulon	2127	972	0	1
+Borehbangle	2133	971	0	1
+Mentoso	2206	981	0	1
+Rawasan	2203	978	0	1
+Kuti	2121	1016	0	1
+Krajan Karangsari	2116	1039	0	1
+Paloh	2111	1054	0	1
+Karangsari	2115	1049	0	1
+Latsari	2107	1046	0	1
+Kranggan	2106	1053	0	1
+Kajongan	2107	1060	0	1
+Kutorejo	2106	1063	0	1
+Sendangharjo	2105	1068	0	1
+Kuncen	2102	1071	0	1
+Sukolilo	2104	1077	0	1
+Panyuran	2102	1088	0	1
+Krandenan	2098	1119	0	1
+Sumurgung	2092	1106	0	1
+Prambatan	2100	1094	0	1
+Kebonsari	2096	1064	0	1
+Sidomukti	2097	1058	0	1
+Merik	2098	1049	0	1
+Kembangbilo	2097	1028	0	1
+Sugiharjo	2099	1016	0	1
+Bonggol Satu	2099	1010	0	1
+Taraan	2095	1003	0	1
+Boto	2084	1002	0	1
+Tegalagung	2086	1050	0	1
+Karang	2091	1056	0	1
+Krajan Bejagung	2084	1064	0	1
+Gedongombo	2091	1065	0	1
+Semanding Barat	2074	1065	0	1
+Bejagung Kidul	2080	1064	0	1
+Pericik	2077	1052	0	1
+Jadikrajan	2071	1004	0	1
+Bandaran	2072	1057	0	1
+Banjarsari	2071	1099	0	1
+Dawung	2071	1112	0	1
+Kebondempet	2060	1100	0	1
+Penambangan	2062	1061	0	1
+Krajan Prunggahan Wetan	2062	1049	0	1
+Kowang Utara	2056	1086	0	1
+Krajan Genaharjo	2037	1071	0	1
+Gesing	2035	1109	0	1
+Drudikrajan	2023	1063	0	1
+Bakung Utara	746	1070	0	1
+Bakung	741	1073	0	1
+Sumberdadi	739	1064	0	1
+Apakbranjang	733	1019	0	1
+Plandirejo	733	1032	0	1
+Tumpakoyot	729	1041	0	1
+Kalimeneng	716	1090	0	1
+Kedunggajul	715	1076	0	1
+Tumpakkepuh	709	1107	0	1
+Gununggede	746	1170	0	1
+Ngadipuro	729	1231	0	1
+Kaligrenjeng	726	1129	0	1
+Tambakrejo	689	1143	0	1
+Balerejo	746	1300	0	1
+Sumbersih	675	1260	0	1
+Sukorejo	725	1361	0	1
+Ringinrejo	723	1348	0	1
+Kaligambir	721	1276	0	1
+Purworejo	732	1323	0	1
+Tulungrejo	730	1330	0	1
+Wates	746	1376	0	1
+Cendoro Utara	2071	1135	0	1
+Pucangkrajan	2078	1141	0	1
+Bogorejo	2092	1148	0	1
+Leran Kulon	2077	1151	0	1
+Ngimbang	2037	1144	0	1
+Leran Wetan	2077	1154	0	1
+Banjaranyar	2099	1154	0	1
+Karangagung Timur	2100	1168	0	1
+Wangun	2071	1166	0	1
+Sumberjo	2002	1167	0	1
+Karang Lor	2080	1171	0	1
+Pliwetan	2096	1172	0	1
+Tambakrejo	2100	1175	0	1
+Setro	2076	1188	0	1
+Sidomukti	2092	1197	0	1
+Labuhan	2116	1205	0	1
+Boho	2093	1209	0	1
+Brengkok	2104	1218	0	1
+Lembor	2072	1235	0	1
+Dateng	2024	1231	0	1
+Jabung	2004	1230	0	1
+Gelap	2025	1238	0	1
+Sendangharjo	2080	1241	0	1
+Tlogosari	719	1473	0	1
+Tugurejo Satu	711	1380	0	1
+Kalisangkrah Lor	715	1388	0	1
+Krajan Kulon Purworejo	713	1395	0	1
+Mentaraman Satu	695	1425	0	1
+Tempursarikrajan	698	1440	0	1
+Banjarejo	684	1483	0	1
+Tulungrejo	668	1494	0	1
+Krajan Kedungsalam	675	1450	0	1
+Blimbing	2124	1296	0	1
+Sedayulawas	2120	1273	0	1
+Tunggul	2124	1374	0	1
+Brangsi	2027	1367	0	1
+Sawo	2031	1375	0	1
+Sumurgayam	2115	1344	0	1
+Solokuro	2067	1356	0	1
+Karangwungu Lor	2004	1365	0	1
+Kaligerman	2002	1329	0	1
+Pilang	2012	1342	0	1
+Karangrejo	2007	1322	0	1
+Turi	2012	1304	0	1
+Kanugrahan	2008	1299	0	1
+Jangkungkusumo	2013	1285	0	1
+Pelangwot	2014	1279	0	1
+Sumberagung	2106	1295	0	1
+Sendangduwur	2104	1347	0	1
+Sendangagung	2101	1346	0	1
+Payaman	2083	1353	0	1
+Sugihan	2084	1327	0	1
+Dadapan	2078	1314	0	1
+Tebluru	2074	1321	0	1
+Tenggulun	2066	1336	0	1
+Karangtawar	2035	1339	0	1
+Godog	2037	1349	0	1
+Bulubrangsi	2037	1354	0	1
+Prijek	2028	1325	0	1
+Blumbang	2027	1309	0	1
+Gedangan	2031	1299	0	1
+Parengan	2018	1286	0	1
+Pangkatrejo	2019	1292	0	1
+Pringgoboyo	2019	1297	0	1
+Taman	2022	1315	0	1
+Tracal	2018	1338	0	1
+Jagran	2001	1354	0	1
+Klagen	2001	1351	0	1
+Sempolkrajan	745	1502	0	1
+Pandanrejokrajan	695	1504	0	1
+Bandungrejo	696	1512	0	1
+Sumberkertokrajan	731	1522	0	1
+Krajan Sumberbening	667	1542	0	1
+Krajan Srigonco	658	1562	0	1
+Pringgodanikrajan	726	1561	0	1
+Banturkrajan	693	1576	0	1
+Wonorejo	682	1574	0	1
+Gombangan	648	1588	0	1
+Krajan Rejosari	726	1599	0	1
+Ketangi	2252	408	0	0
+Banjaranyar	2122	1390	0	1
+Paloh	2122	1448	0	1
+Weru	2120	1451	0	1
+Sidokumpul	2118	1453	0	1
+Waru Lor	2117	1454	0	1
+Campurrejo	2116	1453	0	1
+Doudo	2044	1499	0	1
+Wotan	2041	1486	0	1
+Gedangan	2030	1496	0	1
+Sambogunung	2011	1498	0	1
+Babakbawo	2011	1487	0	1
+Saniwonorejo	2016	1491	0	1
+Madumulyorejo	2002	1448	0	1
+Kediren	2005	1406	0	1
+Karangcangkring	2015	1378	0	1
+Pangansalan	2008	1385	0	1
+Gedongkedoan	2014	1382	0	1
+Banyutengah	2108	1453	0	1
+Delegan	2099	1463	0	1
+Tlogosadang	2113	1443	0	1
+Watuguling	2081	1453	0	1
+Pantenan	2080	1438	0	1
+Ketanen	2075	1442	0	1
+Bluri	2085	1421	0	1
+Dagan	2084	1412	0	1
+Banyubang	2074	1415	0	1
+Takerharjo	2059	1412	0	1
+Siwalan	2061	1434	0	1
+Gampeng	2064	1453	0	1
+Sumurber	2051	1429	0	1
+Serah	2051	1444	0	1
+Sukodono	2041	1457	0	1
+Wonokerto	2032	1397	0	1
+Lowayu	2026	1419	0	1
+Petung	2027	1478	0	1
+Imaan	2015	1474	0	1
+Mojopetung	2020	1468	0	1
+Mentaras	2018	1447	0	1
+Tebuwung	2019	1440	0	1
+Jetis	2022	1432	0	1
+Bangeran	2018	1405	0	1
+Bulangan	2021	1392	0	1
+Kemantren	2125	1403	0	1
+Butungan	2006	1394	0	1
+Tiremenggal	2002	1426	0	1
+Prupuh	2087	1458	0	1
+Sumampir	2000	1444	0	1
+Canga’an	2078	1506	0	1
+Lasem	2011	1507	0	1
+Gupakan	2000	1509	0	1
+Kertosonopilang	2014	1521	0	1
+Asempapak	2005	1564	0	1
+Mojoasem	2003	1573	0	1
+Asemanis	2001	1576	0	1
+Kemeduran	2084	1558	0	1
+Banyulegi	2088	1531	0	1
+Gosari	2061	1510	0	1
+Kebonagung	2056	1532	0	1
+Karangrejo	2048	1555	0	1
+Ketapang	2041	1555	0	1
+Bolo	2038	1523	0	1
+Wadeng	2034	1514	0	1
+Sambipondok	2028	1525	0	1
+Glatik	2029	1539	0	1
+Srowo	2016	1564	0	1
+Purwodadi	2014	1562	0	1
+Sedagaran	2014	1565	0	1
+Pengulu	2013	1563	0	1
+Kauman	2010	1563	0	1
+Mriyunan	2010	1566	0	1
+Bunderan	2009	1561	0	1
+Wonocoyo Utara	749	454	0	1
+Nglebeng	744	454	0	1
+Krajan Ngrambingan	741	489	0	1
+Banjar	732	480	0	1
+Ngulung Wetan	707	487	0	1
+Bangil	864	395	0	1
+Sendang	856	439	0	1
+Depok	812	442	0	1
+Sunduk	812	418	0	1
+Ketanggung	805	382	0	1
+Sukorejo	753	380	0	1
+Ngangkruk	763	412	0	1
+Gayam	765	451	0	1
+Kertosono	782	450	0	1
+Ngromo	797	418	0	1
+Karangtengah	786	428	0	1
+Puyung	873	496	0	1
+Sidomulyo	865	481	0	1
+Plalar	816	485	0	1
+Banteng	794	482	0	1
+Sawahan	787	475	0	1
+Ngrencak	762	464	0	1
+Kebonagung	764	457	0	1
+Kebonsari	785	458	0	1
+Barang	782	467	0	1
+Gajahrejo Krajan	659	1649	0	1
+Gedangan	705	1652	0	1
+Sumbergesing Wetan	701	1660	0	1
+Krajan Sidodadi	630	1658	0	1
+Ringinsari Krajan	723	1675	0	1
+Argotirto Krajan	711	1688	0	1
+Sumbermanjing Krajan	740	1686	0	1
+Kedungbanteng Krajan	633	1713	0	1
+Krajan Harjokuncaran	736	1704	0	1
+Ringin Kembar	722	1728	0	1
+Donorejo	719	1742	0	1
+Sidomulyo Kulon	649	1744	0	1
+Wirotaman	747	1851	0	1
+Boncis	736	1870	0	1
+Sekarbanyu	737	1752	0	1
+Panggungsari	732	1808	0	1
+Sumberarum	733	1777	0	1
+Sumbersarikrajan	700	1841	0	1
+Sawur Tengah	698	1782	0	1
+Gampingan	692	1847	0	1
+Purwodadi Lor	646	1845	0	1
+Kaliuling	733	1951	0	1
+Tempursari	714	1979	0	1
+Krajan Pundungsari	721	1973	0	1
+Krajan Tempursari	709	1974	0	1
+Glagahan	703	1953	0	1
+Krajan Satu B Lebakharjo	698	1903	0	1
+Purorejo	696	1947	0	1
+Umbulsari	693	1950	0	1
+Tegalrejo	671	1951	0	1
+Sumberwongso	738	2225	0	1
+Sidomulyo	741	2271	0	1
+Wotgalih	730	2279	0	1
+Tanjungrejo Lor	734	2307	0	1
+Krajan Dua Keting	738	2327	0	1
+Igir-Igir	717	2336	0	1
+Sidomulyo	690	2332	0	1
+Kraton	700	2349	0	1
+Kepanjen	656	2373	0	1
+Krajan Tengah	984	380	0	1
+Krajan Tugurejo	964	389	0	1
+Broto	979	410	0	1
+Melikan	993	414	0	1
+Banggel	999	422	0	1
+Maron	994	422	0	1
+Krajan Menggare	986	417	0	1
+Dawang	965	415	0	1
+Krajan Caluk	962	397	0	1
+Krajan Senepo	957	393	0	1
+Klatakan	993	462	0	1
+Kudo	994	453	0	1
+Gabahan	981	453	0	1
+Beluk	996	447	0	1
+Nambak Tengah	991	446	0	1
+Bugis	980	444	0	1
+Tiron	970	454	0	1
+Munung	971	463	0	1
+Setono	992	432	0	1
+Krajan Mrayan	915	385	0	1
+Ngembel	911	415	0	1
+Krajan Selur	906	470	0	1
+Nglorogan	906	463	0	1
+Gununglincingkrajan	744	2430	0	1
+Karangduren Dua	728	2494	0	1
+Kebonsari	736	2448	0	1
+Kebonsari Kidul	723	2452	0	1
+Rejosarikrajan	720	2429	0	1
+Kesambilerenkrajan	721	2407	0	1
+Grendenkrajan Satu	666	2473	0	1
+Krebetkrajan	703	2397	0	1
+Wringintelu	713	2478	0	1
+Kedungsumurkrajan	713	2487	0	1
+Krajan A Wonorejo	714	2382	0	1
+Krajan C Wonorejo	710	2386	0	1
+Purwoharjokrajan Satu	683	2483	0	1
+Krajan Timur Mlokorejo	692	2459	0	1
+Ampeldentokrajan	692	2434	0	1
+Kebonan	688	2408	0	1
+Munengkrajan	664	2384	0	1
+Mojomulyokrajan	656	2430	0	1
+Mojosarikrajan	645	2447	0	1
+Krajan Puger Wetan	627	2479	0	1
+Kauman	628	2476	0	1
+Menampukrajan	669	2415	0	1
+Krajan Lor Gumelar	745	2552	0	1
+Sumberejo	603	2592	0	1
+Gunungsari	738	2566	0	1
+Lohong	729	2505	0	1
+Glundengankrajan	719	2557	0	1
+Tutul	716	2520	0	1
+Krajan Lor Balung Kulon	710	2529	0	1
+Balungkopi	710	2542	0	1
+Kemuning	708	2623	0	1
+Darungan	701	2508	0	1
+Krajan Kertonegoro	692	2615	0	1
+Penitik	675	2504	0	1
+Kebonsari	681	2527	0	1
+Karanganyarkrajan	679	2612	0	1
+Krajan Wetan Tanjungrejo	656	2568	0	1
+Sumberan	657	2606	0	1
+Kesilirkrajan	656	2582	0	1
+Bonsari	627	2604	0	1
+Sambiringkik	644	2538	0	1
+Dukuhsia	805	2618	0	1
+Curahlele Wetan	755	2546	0	1
+Gludug	861	2597	0	1
+Dukuh Dua	835	2561	0	1
+Andongsari	830	2550	0	1
+Kemuningsari	826	2603	0	1
+Gugut	816	2612	0	1
+Bangsalsari	797	2535	0	1
+Langkap	797	2556	0	1
+Jetis	799	2565	0	1
+Pecoro	791	2591	0	1
+Sukorejo	777	2529	0	1
+Bedadung Kulon	780	2608	0	1
+Rowotamtu	768	2581	0	1
+Gumawang	760	2569	0	1
+Kraton	615	2677	0	1
+Andongrejo	593	2741	0	1
+Kandangan	459	2971	0	1
+Watuagung	748	517	0	1
+Besuki	739	594	0	1
+Krajan Craken	704	544	0	1
+Ngulung Kulon	696	507	0	1
+Masaran	696	560	0	1
+Tawing	693	596	0	1
+Bendoroto	692	610	0	1
+Stasiun	959	2279	0	1
+Jambewangi	869	1306	0	1
+Kedungwungu	829	1303	0	1
+Gandekan	917	998	0	1
+Banteng	2403	16	0	0
+Tlogowungu	2293	14	0	0
+Puri	2251	25	0	0
+Bate	2005	687	0	1
+Awarawar	2228	936	0	1
+Mlangi	2001	1183	0	1
+Kujung	2013	1199	0	1
+Kranji	2122	1383	0	1
+Kuluran	2002	1412	0	1
+Dibee	2000	1390	0	1
+Mertani	2008	1376	0	1
+Wonodadi	841	455	0	1
+Sumbermanggis	746	1838	0	1
+Glagahwero	823	2619	0	1
+Silodakon	832	2502	0	1
+Jajar	707	629	0	1
+Krajan Sawahan	738	699	0	1
+Gading	708	697	0	1
+Margo Wetan	729	711	0	1
+Prigi	728	715	0	1
+Ketawang	720	726	0	1
+Krajan Puru	874	597	0	1
+Crabak	860	614	0	1
+Krajan Pakel	861	546	0	1
+Turi	854	535	0	1
+Krajan Joho	843	526	0	1
+Krajan Pringapus	824	605	0	1
+Mloko	832	578	0	1
+Krajan Dongko	813	581	0	1
+Krajan Siki	817	536	0	1
+Krajan Petung	804	562	0	1
+Krajan Ngerdani	803	611	0	1
+Karangsudo	777	529	0	1
+Salamwates	774	565	0	1
+Pandean	761	535	0	1
+Jatirejo	875	704	0	1
+Sukorejo	867	700	0	1
+Timahankrajan	851	654	0	1
+Wonorejo	853	695	0	1
+Jajarkrajan	846	705	0	1
+Wates	837	677	0	1
+Pojok	839	683	0	1
+Bogoran	818	661	0	1
+Kademangan	820	668	0	1
+Krajantalun Kulon	822	746	0	1
+Kradinan	816	750	0	1
+Nglampir	809	734	0	1
+Ngembel	809	699	0	1
+Senden	814	674	0	1
+Tanjung	800	640	0	1
+Karangrejokrajan	808	659	0	1
+Watuagung	803	716	0	1
+Sedayugunung	794	747	0	1
+Gelatik	790	684	0	1
+Gemaharjo	761	704	0	1
+Ponggok	762	686	0	1
+Sebo	757	704	0	1
+Wonokerto	877	601	0	1
+Tawang	885	603	0	1
+Sidem	903	583	0	1
+Krajan Tenggaran	911	550	0	1
+Gandu	911	603	0	1
+Krajan Pucanganak	973	610	0	1
+Krajan Gading	978	594	0	1
+Blumbang	978	579	0	1
+Krajan Nglinggis	960	602	0	1
+Gajah	954	602	0	1
+Krajan Suko Kidul	940	579	0	1
+Kembang	935	503	0	1
+Krajan Karanganyar	917	562	0	1
+Pule	963	502	0	1
+Jujur	992	736	0	1
+Sumberdadi	982	715	0	1
+Tegarenkrajan	976	644	0	1
+Prambonkrajan	975	669	0	1
+Sentul	977	736	0	1
+Ngares	971	708	0	1
+Krajan Winong	970	646	0	1
+Sukorejokrajan	959	644	0	1
+Banarankrajan	959	669	0	1
+Parakan	959	735	0	1
+Rejowinangun	952	733	0	1
+Surodakan	951	717	0	1
+Sumbergedong	947	708	0	1
+Ngantrukrajan	945	705	0	1
+Sumberkrajan	950	688	0	1
+Ngentrong	957	680	0	1
+Kebon	957	655	0	1
+Tumpuk	945	647	0	1
+Bendo	905	744	0	1
+Ngulankulonkrajan	937	742	0	1
+Tamanan	941	702	0	1
+Kelutan	934	704	0	1
+Krajan Kerjo	939	664	0	1
+Rejosari	928	675	0	1
+Wadi Kidul	924	742	0	1
+Ngepoh	922	719	0	1
+Sokobanteng	919	708	0	1
+Banjar	922	678	0	1
+Krayen	913	643	0	1
+Duwet	905	734	0	1
+Jatiprahu	904	691	0	1
+Jati	904	652	0	1
+Jatirejo	903	633	0	1
+Wonocoyo	898	722	0	1
+Suwaru	891	745	0	1
+Jugang	884	738	0	1
+Manggis	890	711	0	1
+Suko Wetan	889	680	0	1
+Soho	886	653	0	1
+Widoro	879	721	0	1
+Jedung	883	730	0	1
+Telan	868	796	0	1
+Gandong	858	792	0	1
+Sambi	848	798	0	1
+Gombang	842	804	0	1
+Sukoanyar	830	806	0	1
+Sidomulyo	822	809	0	1
+Kroyo	822	782	0	1
+Bagusan	822	764	0	1
+Kedungbuntung	829	767	0	1
+Bantengan	830	755	0	1
+Sebalor	839	760	0	1
+Mergayu	831	782	0	1
+Contong	828	785	0	1
+Suwaru	824	781	0	1
+Ngunggahan	823	788	0	1
+Mulyo	829	798	0	1
+Bakalan	830	792	0	1
+Singgit	846	776	0	1
+Nglempung	847	767	0	1
+Gambang	865	771	0	1
+Sanggar	858	774	0	1
+Soko	858	770	0	1
+Bulus	856	782	0	1
+Gesikan	872	865	0	1
+Dungkul	874	843	0	1
+Campok	874	827	0	1
+Sanan	862	834	0	1
+Genengan Kulon	870	836	0	1
+Ngrance	862	842	0	1
+Kasreman Wetan	854	841	0	1
+Pecuk	854	831	0	1
+Suwaluh	861	813	0	1
+Bangunmulyo	847	835	0	1
+Krenggan	834	838	0	1
+Sodo	834	825	0	1
+Gebang	824	817	0	1
+Gendingan	826	838	0	1
+Cerme Kidul	819	841	0	1
+Campurjanggang	838	858	0	1
+Bangus Kulon	857	861	0	1
+Ngayem	805	873	0	1
+Ngepoh Kidul	791	867	0	1
+Ngrejo	771	853	0	1
+Besole	776	819	0	1
+Ngentrong	791	826	0	1
+Sawo	798	834	0	1
+Gedangan	801	827	0	1
+Keboireng	788	769	0	1
+Turus	793	773	0	1
+Besuki Dua	784	783	0	1
+Welahan	791	784	0	1
+Kundung	807	777	0	1
+Boro	983	777	0	1
+Kedungcangkring	963	808	0	1
+Ngulan Wetan	937	752	0	1
+Tumpang	926	751	0	1
+Jungke	883	753	0	1
+Brongkah	886	776	0	1
+Cangkringan	893	798	0	1
+Randu	880	793	0	1
+Payaman	876	807	0	1
+Pandean	880	808	0	1
+Pakis	885	805	0	1
+Sendangkemulian	903	816	0	1
+Gador	909	810	0	1
+Sidem	920	812	0	1
+Sumberejo	928	802	0	1
+Blendis	940	825	0	1
+Kleben	949	840	0	1
+Bolorejo	947	862	0	1
+Irongganan	949	871	0	1
+Boneng	951	868	0	1
+Pucangan	962	846	0	1
+Srabah	961	849	0	1
+Mojasari	954	862	0	1
+Jabon	965	873	0	1
+Sendung	973	861	0	1
+Bebekan	939	873	0	1
+Ngrendeng	932	849	0	1
+Bendungan	929	846	0	1
+Bendo	927	867	0	1
+Dami	919	865	0	1
+Kiping	921	849	0	1
+Karangsari	929	825	0	1
+Karangtengah	914	823	0	1
+Sepatan	913	848	0	1
+Dukuh	907	850	0	1
+Gajah	907	856	0	1
+Gondosuli	905	860	0	1
+Gempolan Wetan	886	858	0	1
+Kendal	890	848	0	1
+Temenggungan	896	866	0	1
+Baruklinting Dua	904	825	0	1
+Nglengkong	892	835	0	1
+Jajar	891	819	0	1
+Tertek	878	815	0	1
+Jabung Wetan	1258	2487	0	1
+Tanjung Kidul	1279	2498	0	1
+Randumerak	1272	2481	0	1
+Jabungcandi Krajan	1266	2481	0	1
+Sidodadi	1261	2495	0	1
+Kalibuntu	1264	2417	0	1
+Kebonagung Krajan	1252	2449	0	1
+Bringinanom	1257	2454	0	1
+Parseh	1251	2461	0	1
+Alas Tengah Krajan	1251	2495	0	1
+Grujugan	1872	2538	0	1
+Trasak	1868	2524	0	1
+Tentenan	1870	2533	0	1
+Barajalan	1867	2535	0	1
+Toampar	1869	2542	0	1
+Larangan	1871	2547	0	1
+Pandiyan	1868	2558	0	1
+Tanahmerah	1866	2571	0	1
+Platok	1870	2579	0	1
+Raas	1875	2601	0	1
+Polagan Tengah	1861	2561	0	1
+Temorlorong	1866	2520	0	1
+Bulay	1857	2548	0	1
+Nampera	1842	2555	0	1
+Rongrongan	1849	2528	0	1
+Biris Daja	1846	2520	0	1
+Bulung	1842	2510	0	1
+Lobuk	1841	2519	0	1
+Tandes	1842	2541	0	1
+Lembung Tengah	1838	2562	0	1
+Plasah	1825	2554	0	1
+Murtajih	1833	2509	0	1
+Karangdalam	1811	2512	0	1
+Kebon	1815	2502	0	1
+Dorbuk Utara	1807	2504	0	1
+Mungging	1796	2532	0	1
+Jambul	1781	2531	0	1
+Mor Laok	1776	2515	0	1
+Bong	1774	2500	0	1
+Bangkal	1773	2530	0	1
+Pakel	998	906	0	1
+Tegalpakis	701	2993	0	1
+Jambean	2263	35	0	0
+Beran	2021	410	0	0
+Kalidawe	747	1012	0	1
+Pucanglaban	737	1015	0	1
+Ngeni	746	1210	0	1
+Mojorejo	739	1356	0	1
+Bibis	991	467	0	1
+Sumberbuncis	730	1882	0	1
+Badean	855	2595	0	1
+Curahkalong	827	2513	0	1
+Gunung	1985	2582	0	1
+Trebungonjur	1991	2514	0	1
+Grujugan	1971	2616	0	1
+Parengan Laok	1967	2592	0	1
+Patapan	1972	2508	0	1
+Duko	1964	2547	0	1
+Gungguh	1965	2560	0	1
+Ba’rigi	1960	2603	0	1
+Birsa	1954	2616	0	1
+Sumberaya Barat	1957	2592	0	1
+Kendal	1956	2587	0	1
+Sannip	1952	2584	0	1
+Sumberbatas	1950	2558	0	1
+Polay Atas	1934	2596	0	1
+Tonggakjati	1939	2528	0	1
+Sumberbendo	1934	2527	0	1
+Pogag	1936	2519	0	1
+Bakbatu	1917	2594	0	1
+Sumberngerjat	1911	2590	0	1
+Kadur	1907	2559	0	1
+Pancoran	1896	2520	0	1
+Daleman Tengah	1895	2591	0	1
+Gagah	1893	2595	0	1
+Mangkaan	1895	2609	0	1
+Kolor	1894	2617	0	1
+Sekolahan	1886	2583	0	1
+Taraban Timur	1885	2577	0	1
+Bertah	1885	2549	0	1
+Duwaktenggi	1889	2526	0	1
+Batuputih	1882	2552	0	1
+Panggulan	1881	2612	0	1
+Sendang Timur	1883	2621	0	1
+Palalang	1967	2573	0	1
+Budan Daja	1801	2895	0	1
+Dadap	1824	2925	0	1
+Gedugan Barat	1802	2933	0	1
+Angsana Timur	1909	2543	0	1
+Bangrat	1960	2640	0	1
+Masaran	1950	2626	0	1
+Pordapor Barat	1950	2636	0	1
+Sabitak	1912	2633	0	1
+Prengtale	1903	2640	0	1
+Banlapa	1967	2660	0	1
+Mrongi Daja	1903	2659	0	1
+Ketapang Daja	1887	2653	0	1
+Galis Dua	1887	2644	0	1
+Timurleke	1963	2677	0	1
+Batojaran	1906	2666	0	1
+Pragaan	1889	2660	0	1
+Masjid	1959	2686	0	1
+Duko	1951	2689	0	1
+Sumberkindagan	1938	2689	0	1
+Talambung Laok	1962	2702	0	1
+Naga	1956	2693	0	1
+Panggungdaja	1947	2693	0	1
+Barru	1906	2704	0	1
+Mangar	1985	2719	0	1
+Kebunan	1946	2708	0	1
+Karangjati	1948	2722	0	1
+Dajalorong	1939	2714	0	1
+Sumberpandan	1891	2717	0	1
+Biyan	1890	2723	0	1
+Jambumonyet	1964	2736	0	1
+Dajasongai	1955	2734	0	1
+Loaksongai	1949	2728	0	1
+Sasar	1917	2734	0	1
+Taman	1949	2745	0	1
+Solok	1931	2745	0	1
+Pesisir	1885	2751	0	1
+Sukarame	1783	2772	0	1
+Kalang Mangga	1775	2782	0	1
+Taman	1775	2797	0	1
+Lobuk	1871	2819	0	1
+Pagarbatu	1867	2861	0	1
+Padusan	2000	2875	0	1
+Patenongan	1999	2881	0	1
+Talbantal	1992	2879	0	1
+Pasarkayu	1973	2882	0	1
+Masjid	1962	2895	0	1
+Palebunan	1944	2879	0	1
+Bereklorong	1965	2907	0	1
+Cemara	1964	2895	0	1
+Penatu	1962	2899	0	1
+Karanganyar	1999	2918	0	1
+Mecadan	2000	2925	0	1
+Kebunkelapa	1956	2928	0	1
+Padurekso	1952	2942	0	1
+Sumurasin	1923	2940	0	1
+Talango	1937	2951	0	1
+Mandala	2000	2970	0	1
+Darmaayu	2000	2973	0	1
+Paobulan	2003	1842	0	1
+Timurembong	2004	1781	0	1
+Kalkal Barat	2003	1819	0	1
+Panjun	2006	1826	0	1
+Balung Barat	2030	1828	0	1
+Gintongan	2091	1865	0	1
+Kool Tengah	2080	1845	0	1
+Sebuh	2081	1856	0	1
+Trogan Barat	2076	1861	0	1
+Raas	2072	1846	0	1
+Mursaba	2028	1859	0	1
+Moarah Barat	2064	1841	0	1
+Lebak Timur	2060	1838	0	1
+Polongan Daja	2059	1865	0	1
+Karangasem Laok	2064	1863	0	1
+Makan	2052	1858	0	1
+Ketampak	2012	1787	0	1
+Ta’anyar	2050	1844	0	1
+Karangpao	2045	1851	0	1
+Tambeggan Satu	2046	1854	0	1
+Cendagah	2043	1853	0	1
+Berbeluk Timur	2037	1864	0	1
+Mangkon Daja	2040	1852	0	1
+Makamagung	2042	1848	0	1
+Dlemer	2037	1847	0	1
+Karangduwak	2021	1847	0	1
+Ombul Barat	2012	1835	0	1
+Kandang	2068	1879	0	1
+Basen	2039	1876	0	1
+Doroagung	2036	1876	0	1
+Batambak	2002	1981	0	1
+Sahplasah	2031	1998	0	1
+Baratleke	2049	1996	0	1
+Jeratmaling	2103	1996	0	1
+Masaran	2113	1987	0	1
+Pesisir	2111	1966	0	1
+Bator	2104	1902	0	1
+Balong	2106	1911	0	1
+Tenggun Dajah	2103	1918	0	1
+Birempa	2100	1924	0	1
+Laranganglintong	2104	1932	0	1
+Karang	2105	1939	0	1
+Jeleuk	2107	1964	0	1
+Marlabeng	2106	1984	0	1
+Lendan	2097	1971	0	1
+Rojing	2092	1883	0	1
+Bindang	2083	1961	0	1
+Glugur	2077	1914	0	1
+Ambat	2077	1888	0	1
+Bragang Tengah	2065	1906	0	1
+Nakajah	2054	1911	0	1
+Labang	2053	1958	0	1
+Longka	2054	1965	0	1
+Terbuh	2042	1906	0	1
+Palenggihan	2038	1928	0	1
+Pakes	2035	1985	0	1
+Koronganayam	2022	1941	0	1
+Torserajah	2020	1899	0	1
+Talon	2100	2001	0	1
+Rukgaruk	2046	2002	0	1
+Mandepa Barat	2011	2004	0	1
+Lobuk	2106	2124	0	1
+Timur	2114	2029	0	1
+Temana	2111	2045	0	1
+Pangalangan	2109	2062	0	1
+Dangkah	2092	2064	0	1
+Pedaringan	2098	2027	0	1
+Pakpak	2088	2024	0	1
+Korogan Timur	2068	2028	0	1
+Masjid	2080	2030	0	1
+Kerbuyan	2034	2029	0	1
+Sreseh	2049	2064	0	1
+Dangbigih	2030	2076	0	1
+Dangbigih	2013	2088	0	1
+Tanahmerah	2088	2106	0	1
+Sokadan	2083	2091	0	1
+Rangmanten	2110	2085	0	1
+Tebanah	2090	2078	0	1
+Karang Tengah	2112	2081	0	1
+Pajung	2102	2246	0	1
+Nepa	2104	2214	0	1
+Ramaram	2102	2171	0	1
+Sembung	2106	2150	0	1
+Mandeman Daya	2100	2156	0	1
+Kapasan	2100	2186	0	1
+Masaran	2088	2232	0	1
+Tlagah Timur	2085	2213	0	1
+Morbatoh	2083	2166	0	1
+Pandian	2084	2145	0	1
+Minian	2084	2139	0	1
+Korbukor	2077	2193	0	1
+Tebanah	2079	2204	0	1
+Tiara	2060	2134	0	1
+Sebegen	2052	2187	0	1
+Tapaan Timur	2048	2164	0	1
+Taposan	2042	2174	0	1
+Galis	2033	2221	0	1
+Tenggina Daya	2040	2197	0	1
+Bateke	2037	2175	0	1
+Baih	2029	2135	0	1
+Sumberbakti	2104	2274	0	1
+Duk Timur	2107	2287	0	1
+Gilin	2104	2313	0	1
+Tetean	2109	2351	0	1
+Kendung Timur	2082	2368	0	1
+Ragung	2057	2370	0	1
+Jalgung	2003	2281	0	1
+Derbing	2005	2259	0	1
+Dampol	2087	2251	0	1
+Taman	2090	2279	0	1
+Sorren Daya	2076	2261	0	1
+Kemereh	2058	2358	0	1
+Tengah	2053	2302	0	1
+Tengah	2059	2285	0	1
+Kemiri Daya	2030	2272	0	1
+Lekedalem	2021	2326	0	1
+Nanger	2016	2307	0	1
+Bungkeduk	2037	2378	0	1
+Batulenger Barat	2111	2383	0	1
+Bira	2100	2392	0	1
+Duwakkandung	2008	2386	0	1
+Kopok	2056	2406	0	1
+Palecenan	2044	2403	0	1
+Kombangan	2011	2406	0	1
+Pangtangis Dajah	2080	2426	0	1
+Kranjih	2065	2450	0	1
+Secang Barat	2026	2442	0	1
+Nongkesan	2072	2460	0	1
+Bukbatang	2104	2476	0	1
+Pandeyan	2101	2479	0	1
+Kalebun	2057	2484	0	1
+Nomih	2017	2486	0	1
+Lonpao Dajah	2101	2489	0	1
+Baban	2073	2491	0	1
+Sangoleng	2100	2514	0	1
+Brumbung Laok	2073	2516	0	1
+Rapas	2063	2512	0	1
+Timur Dajah	2103	2522	0	1
+Rokem Barat	2103	2532	0	1
+Danpateh	2071	2537	0	1
+Wakduwa’ Barat	2061	2527	0	1
+Pregi	2019	2540	0	1
+Tengah	2080	2536	0	1
+Tengah	2069	2552	0	1
+Telangi Satu	2055	2546	0	1
+Gunungtengah	2035	2552	0	1
+Oro Timur	2105	2571	0	1
+Laokgunung	2051	2582	0	1
+Lanpelan	2018	2599	0	1
+Masaran	2013	2595	0	1
+Toroy	2082	2609	0	1
+Langdulang	2049	2607	0	1
+Duko	2081	2622	0	1
+Paolasen	2001	2532	0	1
+Cangkreng	2033	1960	0	1
+Bandungan Timur	2037	2488	0	1
+Jepon	2088	2629	0	1
+Komes	2023	2633	0	1
+Bilamabuk	2015	2643	0	1
+Kokembang	2048	2649	0	1
+Den Timur	2037	2677	0	1
+Duwakbuter	2091	2685	0	1
+Langgulang	2073	2701	0	1
+Samparna	2013	2693	0	1
+Durbugan	2096	2706	0	1
+Pakis	2051	2698	0	1
+Pandan	2111	2728	0	1
+Candi	2087	2746	0	1
+Gunungtunggal	2081	2730	0	1
+Naekan	2074	2741	0	1
+Pedatar Timur	2058	2739	0	1
+Palampal	2033	2752	0	1
+Timursabah	2049	2756	0	1
+Salegading	2061	2754	0	1
+Naikan	2083	2753	0	1
+Bukabu	2099	2752	0	1
+Campor	2113	2759	0	1
+Daleman	2104	2761	0	1
+Ares Tengah	2109	2779	0	1
+Bata Tengah	2094	2778	0	1
+Gunong	2071	2781	0	1
+Keles Timur	2068	2774	0	1
+Dajalorong	2063	2769	0	1
+Bun Barat	2045	2780	0	1
+Burneh	2020	2778	0	1
+Tajan	2102	2791	0	1
+Kaceng	2086	2795	0	1
+Tengah	2072	2792	0	1
+Laok	2062	2802	0	1
+Daja	2050	2798	0	1
+Betangan	2106	2803	0	1
+Daja	2081	2813	0	1
+Banasare Barat	2037	2801	0	1
+Banakaja	2024	2801	0	1
+Korbak	2105	2818	0	1
+Gununglajang	2053	2833	0	1
+Kleker	2033	2824	0	1
+Keleleng	2011	2819	0	1
+Kombang	2102	2840	0	1
+Karangpocok	2079	2848	0	1
+Jungjungan	2066	2839	0	1
+Cangkreng	2029	2844	0	1
+Oro	2025	2837	0	1
+Bungereng	2093	2867	0	1
+Giring Barat	2033	2868	0	1
+Ganjur	2019	2860	0	1
+Senmasen	2011	2865	0	1
+Talondang	2121	2903	0	1
+Bulubarat	2123	2918	0	1
+Perreng	2124	2969	0	1
+Gunungpapan	2117	2956	0	1
+Gunung Timur	2116	2891	0	1
+Pandaringan Barat	2001	2891	0	1
+Canggetelo	2093	2882	0	1
+Panjeran	2088	2939	0	1
+Jurak Lao’	2093	2957	0	1
+Jurgang Timur	2086	2983	0	1
+Marang	2074	2891	0	1
+Teramu	2072	2903	0	1
+Kayukembang	2066	2981	0	1
+Noom Timur	2055	2944	0	1
+Togu	2043	2971	0	1
+Pangtinggi	2043	2879	0	1
+Jandir	2039	2994	0	1
+Ares Tengah	2027	2919	0	1
+Mandala	2013	2875	0	1
+Dikkodik	2014	2976	0	1
+Batujaran	2007	2903	0	1
+Dajalorong	2004	2933	0	1
+Kramat	2003	2940	0	1
+Ahadan	2003	2943	0	1
+Panggung	2002	2945	0	1
+Raas	2004	2950	0	1
+Banjeru	2001	2963	0	1
+Krajan Dua	975	2251	0	1
+Krajan Kulon	855	2183	0	1
+Wonojati	725	2654	0	1
+Sumberpandan	999	2785	0	1
+Jatian	980	2795	0	1
+Penanggungan	981	2778	0	1
+Winong	956	900	0	1
+Jati	944	959	0	1
+Pakel	932	989	0	1
+Prayan	921	895	0	1
+Kampunganyar	2489	36	0	0
+Kampunganyar	2449	51	0	0
+Jetak	2186	130	0	0
+Padas	2139	176	0	0
+Bringin	2289	32	0	0
+Tengger	2014	297	0	0
+Karanggeneng	2214	395	0	0
+Banyuurip	2185	419	0	0
+Sidomulyo	2007	1564	0	1
+Sidomulyo	2033	1551	0	1
+Sukorejo	2018	1500	0	1
+Sobo	718	511	0	1
+Gondang	969	561	0	1
+Jambu	966	638	0	1
+Gondang	954	657	0	1
+Wonokromo	944	849	0	1
+Jarakan	940	852	0	1
+Banaran	967	866	0	1
+Kramat	1300	2490	0	1
+Sumber Tengah	1959	2535	0	1
+Pakong Laok	1958	2557	0	1
+Batas Barat	1949	2543	0	1
+Tenggina	1946	2565	0	1
+Nangger	1967	2633	0	1
+Tengginan	1896	2629	0	1
+Lembanah	1896	2636	0	1
+Konkokon	1964	2685	0	1
+Karengan	1932	2959	0	1
+Gapurana Daya	1926	2988	0	1
+Kokop	2058	2030	0	1
+Tenggina	2001	2565	0	1
+Lebak	2112	2654	0	1
+Lenteng	2046	2739	0	1
+Ngasem	1204	1045	0	1
+Pamolokan	1999	2870	0	1
+Sitimerto	1232	1087	0	1
+Krajan Wetan Wonojoyo	1177	1079	0	1
+Krucil Timur	1057	2475	0	1
+Tambakrejo	1753	1756	0	1
+Buduan Ghejeh	1261	2727	0	1
+Giliketapang Krajan	1320	2254	0	1
+Krajan Satu	987	2296	0	1
+Krajan	987	2279	0	1
+Krajan Satu	902	2270	0	1
+Krajan Satu	913	2261	0	1
+Krajan Satu	877	2265	0	1
+Kebonan	791	2117	0	1
+Krajan	820	1373	0	1
+Krajan	867	2228	0	1
+Krajan	842	2223	0	1
+Krajan	803	2162	0	1
+Krajan	805	2200	0	1
+Ngablak	2069	373	0	0
+Jombang	743	2342	0	1
+Majan	932	844	0	1
+Tengah	1861	2509	0	1
+Barat	1956	2576	0	1
+Pesisir	1891	2672	0	1
+Pesisir	1890	2691	0	1
+Tengah	2006	2558	0	1
+Mandala	2071	2947	0	1
+Gapura	2053	2997	0	1
+Japan	1501	1420	6	1

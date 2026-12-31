@@ -1,0 +1,17 @@
+Amhara	Debub	Southern Red Sea	Tigray	Āfar
+Edd	1931	2694	6	2
+Adi Keyh	2844	377	6	1
+Wik’ro	1795	603	7	3
+Sek’ot’a	631	35	7	0
+Robīt	17	633	7	0
+Mek'ele	1497	475	8	3
+Maych’ew	787	542	7	3
+Lalibela	32	48	7	0
+Korem	506	523	7	3
+Intich’o	2279	150	7	3
+Idaga Hamus	2187	564	7	3
+Dolo	1499	637	7	3
+Arerti	1950	1667	7	4
+Alamata	416	560	7	3
+Ādīgrat	2277	462	8	3
+Mehoni	799	644	7	4

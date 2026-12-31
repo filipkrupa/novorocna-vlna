@@ -1,0 +1,57 @@
+Michigan	Wisconsin
+Atlantic Mine	2097	1372	5	0
+Baraga	1779	1511	5	0
+Calumet	2247	1546	4	0
+Caspian	1064	1367	5	0
+Crystal Falls	1098	1666	5	0
+Dollar Bay	2120	1488	5	0
+Eagle River	2414	1704	3	0
+Escanaba	745	2935	6	0
+Gladstone	853	2978	6	0
+Gwinn	1281	2559	5	0
+Hancock	2127	1419	6	0
+Harvey	1495	2646	5	0
+Houghton	2122	1431	6	0
+Hubbell	2173	1571	5	0
+Iron Mountain	820	1934	6	0
+Iron River	1093	1358	5	0
+Ishpeming	1489	2332	6	0
+Kingsford	795	1928	6	0
+L'Anse	1757	1547	5	0
+Lake Linden	2194	1593	5	0
+Laurium	2237	1557	5	0
+Marquette	1544	2605	7	0
+Menominee	108	2386	6	0
+Negaunee	1499	2388	6	0
+Norway	787	2096	5	0
+Ontonagon	1871	686	5	0
+Quinnesec	806	2012	5	0
+Republic	1407	2024	4	0
+South Range	2070	1357	5	0
+Stephenson	415	2392	5	0
+Trowbridge Park	1557	2563	5	0
+Wakefield	1475	60	5	0
+West Ishpeming	1484	2299	5	0
+Antigo	140	848	6	1
+Coleman	65	1966	4	1
+Crandon	572	1097	5	1
+Crivitz	232	1992	5	1
+Eagle River	917	756	5	1
+Florence	922	1748	4	1
+Lac du Flambeau	970	108	5	1
+Laona	565	1326	4	1
+Marinette	100	2369	6	1
+Merrill	181	317	6	1
+Middle Inlet	292	2008	5	1
+Nashville	523	975	5	1
+Niagara	771	2005	5	1
+Peshtigo	54	2251	5	1
+Rhinelander	637	588	6	1
+Sister Bay	187	2879	5	1
+Three Lakes	798	837	4	1
+Tomahawk	471	270	5	1
+Wabeno	439	1340	4	1
+Wausaukee	371	2048	4	1
+Woodruff	896	301	5	1
+K. I. Sawyer Air Force Base	1332	2634	5	0
+Maine	27	310	5	1

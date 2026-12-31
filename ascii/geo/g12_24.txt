@@ -1,0 +1,9 @@
+Badakhshan	Gilgit-Baltistan	Gorno-Badakhshan	Khyber Pakhtunkhwa
+Khandūd	951	318	6	0
+Nagir	275	2720	0	1
+Gahkuch	177	1764	6	1
+Buni	273	259	7	3
+Karimabad	327	2661	6	1
+Aliabad	307	2615	0	1
+Barishal	322	2695	5	1
+Murghob	2170	1967	6	2

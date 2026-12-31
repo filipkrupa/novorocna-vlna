@@ -1,0 +1,18 @@
+	Cuando Province	Cubango	Kavango East	Kavango West
+Xamavera	95	2440	0	1
+Mavinga	2207	2364	6	1
+Luengue	1298	2258	0	1
+Dirico	16	2778	0	1
+Cutuile	2881	2999	0	1
+Cunjamba	2628	2139	0	1
+Rito	1308	1088	0	2
+Nancova	1610	987	0	2
+Maué	1085	1313	0	2
+Cuíto Cuanavale	2835	1174	0	1
+Cuangar	389	622	0	2
+Calai	111	1771	6	2
+Bondo Caíla	683	350	0	2
+Baixo Longa	2287	640	0	2
+Mavengue	860	1618	0	0
+Rundu	82	1773	7	3
+Nkurenkuru	358	620	5	4

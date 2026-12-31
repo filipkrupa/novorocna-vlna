@@ -1,0 +1,27 @@
+Cunene	Huíla	Kunene Region	Namibe	Omusati Region
+Xangongo	1256	2975	7	0
+Virei	2273	950	7	3
+Quihita	2620	1964	0	1
+Otchindjau	1497	1924	0	0
+Naulila	798	2681	0	0
+Mossamedes	2804	152	8	3
+Mucope	1614	2888	0	0
+Jau	2777	1515	0	1
+Iona	1117	570	0	3
+Humpata	2990	1377	0	1
+Humbe	1314	2903	7	0
+Huila	2950	1544	0	1
+Chitado	687	1905	0	0
+Chibia	2817	1699	6	1
+Chibemba	2247	2076	0	1
+Chiange	2263	1892	0	1
+Capangombe	2903	1136	0	3
+Cainde	2502	1370	0	3
+Cahama	1714	2310	7	0
+Sacomar	2879	149	0	3
+Palanca	2956	1451	0	1
+Oncócua	1344	1423	0	0
+Tsandi	257	2886	5	4
+Ruacana	572	2415	5	2
+Outapi	496	2984	6	4
+Okanguati	564	1273	5	2

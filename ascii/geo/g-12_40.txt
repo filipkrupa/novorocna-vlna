@@ -1,0 +1,5 @@
+Western Australia
+Ravensthorpe	2417	47	4	0
+Hopetoun	2049	126	5	0
+Esperance	2141	1892	6	0
+Sinclair	2137	1872	5	0

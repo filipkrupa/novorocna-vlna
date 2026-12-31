@@ -1,0 +1,44 @@
+Rostov	Volgograd Oblast
+Zhirnovsk	2979	2779	6	1
+Yërzovka	937	2646	6	1
+Yelan’	2949	1737	6	1
+Volzhsky	786	2780	8	1
+Volgograd	714	2498	9	1
+Vodstroy	842	2558	6	1
+Uryupinsk	2806	9	7	1
+Svetlyy Yar	474	2785	6	1
+Surovikino	610	857	7	1
+Srednyaya Akhtuba	710	2867	6	1
+Sovetskaya	1009	122	5	0
+Slashchevskaya	1860	336	5	1
+Serafimovich	1576	732	6	1
+Sebrovo	2098	1298	6	1
+Rudnya	2806	2556	6	1
+Peschanka	678	2590	4	1
+Ol’khovka	1859	2562	0	1
+Oblivskaya	536	501	6	0
+Novyy Rogachik	677	2061	6	1
+Novonikolayevskiy	2974	360	6	1
+Novoanninskiy	2528	675	6	1
+Nizhniy Chir	360	1087	6	1
+Mikhaylovka	2062	1233	7	1
+Medveditskiy	2785	2713	5	1
+Log	1484	1861	5	1
+Linëvo	2888	2831	6	1
+Kumylzhenskaya	1882	586	6	1
+Krasnyy Yar	2697	2728	6	1
+Krasnoslobodsk	707	2577	6	1
+Kotovo	2316	2810	7	1
+Kletskaya	1314	1063	6	1
+Preobrazhenskaya	2741	1053	6	1
+Kalach-na-Donu	691	1526	7	1
+Ilovlya	1300	1984	6	1
+Gumrak	783	2382	6	1
+Gorodishche	803	2475	7	1
+Frolovo	1769	1654	7	1
+Dubovka	1056	2829	6	1
+Danilovka	2358	2115	6	1
+Chernyshkovskiy	424	229	6	1
+Bereslavka	625	2045	6	1
+Alekseyevskaya	2291	185	6	1
+Oktyabr’skiy	655	1804	5	1

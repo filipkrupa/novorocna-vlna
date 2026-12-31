@@ -1,0 +1,20 @@
+Buryatiya Republic	Zabaykalskiy (Transbaikal) Kray
+Zaigrayevo	831	259	6	0
+Ust’-Barguzin	2411	1031	6	0
+Turka	1949	222	5	0
+Tarbagatay	176	1097	5	1
+Petrovsk-Zabaykal’skiy	276	847	7	1
+Onokhoy	926	60	6	0
+Novopavlovka	219	1216	6	1
+Novokizhinginsk	619	1601	5	0
+Novaya Bryan’	715	261	6	0
+Nikol’sk	190	326	5	0
+Kizhinga	849	1907	6	0
+Khorinsk	1162	1780	6	0
+Khonkholoy	130	227	5	0
+Khilok	359	2462	6	1
+Il’ka	721	525	5	0
+Barguzin	2617	1632	6	0
+Balyaga	155	915	5	1
+Bada	389	1860	6	1
+Sagan-Nur	344	445	6	0

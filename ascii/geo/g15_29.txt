@@ -1,0 +1,33 @@
+Bayan-Ölgii Province	Heilongjiang	Xinjiang
+Xirikxiy	2356	1018	0	2
+Xemirxek	2796	966	0	2
+Temeke	2222	2743	6	2
+Qahurt	1334	2592	5	2
+Kürti	2200	2305	6	2
+Koktokay	2217	2817	6	2
+Kalatongke	1856	2698	0	2
+Hongdun	2724	1218	0	2
+Haramgai	1657	774	0	2
+Fuyun	1992	2521	7	2
+Fuhai	2109	488	0	2
+Dure	1512	1534	6	2
+Dulayti	2766	83	6	2
+Beitun	2352	821	7	2
+Awiytan	2725	1051	0	2
+Jinshanlu	2850	1133	8	2
+Egiztobe	2859	5	6	2
+Kostik	2787	331	6	2
+Alakak	2745	498	6	2
+Balbagay	2518	742	0	2
+Jetaral	2098	445	0	2
+Kokagax	2017	688	0	2
+Turgun	1979	2843	6	2
+A’erda	2133	508	0	1
+Qiganjidie	1864	716	0	1
+Kalabulegen	1414	1685	6	2
+Handegate	2769	1380	0	2
+Lasite	2890	1110	0	2
+Kalaxilike	2729	459	6	2
+Sa’erhusong	2494	542	0	1
+Kezilexilike	1178	2927	6	2
+Ulaan Khat	2983	2842	0	0

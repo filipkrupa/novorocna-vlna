@@ -1,0 +1,4 @@
+Central Province	National Capital
+Port Moresby	2523	151	8	1
+Manumu	2929	571	4	0
+Kwikila	2182	660	0	0

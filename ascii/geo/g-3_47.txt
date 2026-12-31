@@ -1,0 +1,5 @@
+Southern Highlands Province	Western Province
+Morehead	289	637	5	1
+Mendi	2852	2656	7	0
+Kiunga	2878	291	6	1
+Ialibu	2718	2994	6	0

@@ -1,0 +1,3 @@
+Alaska
+Noorvik	838	967	4	0
+Selawik	604	1993	5	0

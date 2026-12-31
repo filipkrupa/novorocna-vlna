@@ -1,0 +1,124 @@
+	An Giang	Ca Mau	Kampong Cham	Kampong Chhnang	Kampong Speu Province	Kampong Thom	Kampot	Kandal	Kep	Koh Kong	Phnom Penh	Preah Sihanouk	Siem Reap	Takeo	Trat
+Phnom Penh	2562	2916	9	11
+Boeng Kak Muoy	2579	2898	6	11
+Ta Khmau	2483	2950	7	8
+Takeo	1991	2785	9	14
+Srae Ambel	2122	1754	0	10
+Andoung Tuek	2184	1464	5	10
+Phumĭ Yoŭl Toŭng	2282	2738	7	14
+Phumĭ Véal Tônsay	2696	2581	7	5
+Phumĭ Véal Srê	1981	2778	7	14
+Phumĭ Trâpeăng Môntrei	1696	2577	5	7
+Bak Khlang	2569	955	0	10
+Reaksmei Sameakki	2602	2176	6	5
+Stueng Chhay	1942	1797	5	10
+Phumĭ Srê Kăn	1666	2606	5	7
+Srae Chan	2983	2375	5	4
+Siem Reab	2400	2864	6	13
+Samraong Kraom	1719	2572	5	7
+Roluos	2442	2867	5	11
+Phumĭ Prey Chék	1654	2571	5	7
+Preaek Khsach	2251	1069	5	10
+Ou Krasar	1555	2288	6	9
+Krang Pongro	2447	2803	6	11
+Koun Sat	1601	2280	6	7
+Kong Noy	2439	2838	5	11
+Kandoeng	2292	2841	7	14
+Kampong Seila	2092	1901	0	10
+Doun Yay	1780	2444	6	7
+Dak Por	2450	2189	5	5
+Daeum Doung	1703	2649	5	7
+Sdach Kong Khang Cheung	1606	2553	6	7
+Chrouy Pras	2354	1097	5	10
+Chhuk	1836	2455	0	7
+Chealea	2910	2930	6	3
+Bet Trang	1607	1622	6	12
+Anlong Romiet	2422	2803	6	8
+Angkoul	1467	2386	6	9
+Ângkôr Chey	1825	2651	6	7
+Phumĭ Ângkôr Borei	1995	2975	6	14
+Ampov Prey	2387	2880	6	8
+Ŏdŏngk	2823	2744	6	6
+Kep	1483	2317	7	9
+Koh Kong	2615	984	7	10
+Veal Sbov	2535	2976	6	11
+Longveaek	2869	2754	6	4
+Dangkao	2509	2891	7	11
+Batheay	2989	2942	0	3
+Kampot	1610	2181	7	7
+Kampong Trach	1558	2468	0	7
+Kampong Speu	2453	2521	7	5
+Sihanoukville	1609	1530	7	12
+Kâmlôt	2466	1713	5	10
+Odongk	2683	2699	0	5
+Ângk Tasaôm	2013	2673	6	14
+Âmleăng	2800	2344	5	4
+Smach Mean Chey	2547	1036	7	10
+Mondul Seima	2624	950	0	10
+Phum Ti Muoy	2527	987	5	10
+Botum Sakor	2187	1471	0	10
+Mittakpheap	1623	1525	0	12
+Ou Bak Roteh	2150	1983	5	10
+Thma Bang	2629	1530	0	10
+Chum Kiri	1925	2422	0	7
+Angkor Meas	1769	2376	6	7
+Damnak Sokram	1742	2451	6	7
+Kampot	1604	2256	0	7
+Damnak Chang’aeur	1530	2369	0	9
+L’ang	1745	2346	6	7
+Phnum Sruoch	2385	2372	0	5
+Thpong	2754	2427	0	5
+Sdach Kong Khang Lech	1630	2536	6	7
+Voat Angk Khang Cheung	1743	2518	6	7
+Voat Angk Khang Tboung	1721	2530	6	7
+Kiri Vongs	1638	2873	0	14
+Trapeang Sala Khang Lech	1717	2600	6	7
+Trapeang Sala Khang Kaeut	1704	2620	6	7
+Tuk Meas Khang Kaeut	1665	2609	6	7
+Banteay Meas Khang Kaeut	1625	2654	6	7
+Banteay Meas	1668	2560	0	7
+Sak Sampov	2458	2859	5	11
+Spean Thma	2467	2891	5	11
+Kouk Trab	2405	2846	6	8
+Kandal Stueng	2414	2826	0	8
+Ta Khmau	2446	2946	0	8
+Svay Rumpea	2213	2576	6	5
+Otdam Souriya	2064	2706	6	14
+Tram Kak	2012	2676	0	14
+Basedth	2149	2536	0	5
+Mukh Kampul	2736	2977	0	8
+Ponhea Lueu	2656	2867	0	11
+Chrang Chamreh Muoy	2630	2885	7	11
+Ruessei Kaev	2624	2909	0	11
+Ovlaok	2568	2753	6	11
+Dangkao	2562	2856	0	11
+Boeng Kak Pir	2573	2890	7	11
+Mean Chey	2533	2937	0	11
+Andoung Thma	1670	1797	6	12
+Prey Nob	1709	1821	0	12
+Haong Samnam	2571	2234	6	5
+Aoral	2688	2130	0	5
+Chrak Khley	1685	2526	5	7
+Ream	1585	1647	6	12
+Tien	2440	2846	5	8
+Kak	2196	2537	6	5
+Khlong Yai	2777	887	7	15
+Ban Hat Lek	2656	907	6	15
+Ban Bang Bao	2973	312	4	15
+Ko Kut	2658	542	0	15
+Ko Kood	2656	541	5	15
+Tịnh Biên	1596	2937	8	1
+Dương Đông	1217	1959	6	1
+Kiên Lương	1286	2646	0	1
+Hòn Đất	1185	2930	0	1
+Hà Tiên	1383	2488	8	1
+Hàm Ninh	1181	2048	7	1
+Ba Chúc	1494	2907	6	1
+An Thới	1019	2015	5	1
+Phu Quoc	1224	1972	8	1
+Thứ Mười Một	611	2947	0	1
+U Minh	413	2974	6	2
+Trần Văn Thời	77	2979	7	2
+Kiên Hải	973	2847	7	1
+Phú Quốc	1287	2010	8	1
+Thổ Châu	303	1475	5	0

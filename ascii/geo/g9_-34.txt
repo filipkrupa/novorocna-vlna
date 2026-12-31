@@ -1,0 +1,95 @@
+Coahuila	Nuevo León	Tamaulipas	Texas
+Nuevo Laredo	476	2484	8	2
+Hidalgo	790	2123	5	0
+Colombia	703	2240	4	1
+Primero de Mayo	237	776	5	0
+Lamadrid	51	204	5	0
+Minas de Barroterán	652	716	6	0
+Paso del Tío Pío	1479	1097	4	0
+Santa María	983	575	4	0
+Madero del Río	2226	1174	4	0
+Zaragoza	1493	1078	6	0
+Villa Unión	1222	1274	6	0
+Villa Union	1217	1283	6	0
+Juárez	607	1273	5	0
+Escobedo	234	587	4	0
+Santa María	2242	1145	5	0
+San Juan de Sabinas	929	696	5	0
+San José de Aura	588	627	5	0
+San Buenaventura	62	451	7	0
+Sacramento	3	275	5	0
+Sabinas	856	883	7	0
+Río Bravo	1312	1083	5	0
+Rancherías	817	608	4	0
+Progreso	428	1011	5	0
+Piedras Negras	1700	1476	8	0
+Palaú	892	577	6	0
+Nueva Rosita	937	783	7	0
+Nava	1421	1234	7	0
+Nadadores	28	406	6	0
+Morelos	1407	1111	6	0
+Ciudad Melchor Múzquiz	879	484	7	0
+Los Álamos	1356	1054	5	0
+Las Esperanzas	742	648	5	0
+Lampazos de Naranjo	25	1496	6	1
+Jiménez	2070	1321	5	0
+Guerrero	1309	1621	5	0
+Cloete	923	824	6	0
+Anáhuac	241	1867	6	1
+Ciudad Acuña	2323	1048	8	0
+Allende	1341	1149	7	0
+Abasolo	182	572	5	0
+El Campanario y Oradel	473	2380	6	2
+Colonia Venustiano Carranza	1639	1443	6	0
+Centro de Readaptación Social Piedras Negras	1773	1397	5	0
+Valle Dorado	647	728	5	0
+Fraccionamiento Villa Real	1694	1416	5	0
+Asherton	1442	2240	5	3
+Bandera	2727	2926	5	3
+Batesville	1951	2382	5	3
+Big Wells	1573	2431	5	3
+Cactus	907	2606	5	3
+Carrizo Hill	1504	2171	4	3
+Carrizo Springs	1522	2139	6	3
+Cotulla	1437	2765	6	3
+Crystal City	1677	2172	6	3
+D'Hanis	2331	2720	5	3
+El Cenizo	352	2507	5	3
+Encinal	1041	2646	4	3
+Gardendale	1517	2784	5	3
+Hondo	2347	2859	6	3
+Knippa	2295	2363	4	3
+La Pryor	1941	2150	5	3
+Larga Vista	499	2570	5	3
+Laredo	506	2492	8	3
+Leakey	2729	2239	4	3
+Medina	2797	2754	5	3
+North Pearsall	1915	2904	4	3
+Pearsall	1892	2905	6	3
+Pueblo Nuevo Colonia	494	2690	4	3
+Ranchos Penitas West	674	2389	4	3
+Ranchos Penitas West Colonia	675	2397	4	3
+Rio Bravo	364	2520	6	3
+Sabinal	2317	2534	5	3
+San Ygnacio	43	2560	4	3
+Uvalde	2210	2214	6	3
+Uvalde Estates	2165	2168	5	3
+Dilley	1667	2829	6	3
+Brackettville	2311	1582	5	3
+Camp Wood	2669	1988	4	3
+Cienegas Terrace	2367	1056	5	3
+Del Rio	2363	1103	7	3
+Eagle Pass	1709	1500	7	3
+Eidson Road	1677	1513	6	3
+Elm Creek	1774	1508	5	3
+Fort Clark Springs	2306	1578	5	3
+Las Quintas Fronterizas	1691	1531	5	3
+Las Quintas Fronterizas Colonia	1691	1531	5	3
+Radar Base	1858	1470	5	3
+Rosita North	1656	1578	6	3
+Rosita South	1624	1572	5	3
+Seco Mines	1747	1503	4	3
+Val Verde Park	2375	1168	5	3
+Laughlin Air Force Base	2357	1216	5	3
+Siesta Acres	1758	1510	5	3
+Pueblo Nuevo	489	2690	4	3

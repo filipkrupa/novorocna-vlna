@@ -1,0 +1,14 @@
+Troms
+Skjervøy	1031	2971	5	0
+Ivgobahta	391	2267	4	0
+Olderdalen	604	2533	4	0
+Lyngseidet	576	2219	5	0
+Tromsø	649	955	7	0
+Tromsdalen	650	1017	6	0
+Storsteinnes	241	1234	5	0
+Moen	130	612	5	0
+Lenvik	443	156	6	0
+Hansnes	967	1628	4	0
+Andselv	66	516	5	0
+Sørreisa	145	153	0	0
+Hatteng	271	1959	0	0

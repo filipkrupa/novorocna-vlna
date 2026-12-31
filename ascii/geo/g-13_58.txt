@@ -1,0 +1,145 @@
+Auckland	Bay of Plenty	Manawatu-Wanganui	Northland	Waikato Region
+Whitianga	2167	1700	6	4
+Whitford	2067	967	5	0
+Whangaparaoa	2367	767	6	0
+Whangamata	1800	1867	6	4
+Wellsford	2717	517	5	0
+Warkworth	2600	667	6	0
+Waiuku	1752	735	6	0
+Waitoa	1383	1633	5	4
+Waitakere	2149	545	5	0
+Wairakei	367	2100	4	4
+Waimauku	2250	500	5	0
+Waihi Beach	1600	1933	5	1
+Waiatarua	2067	583	5	0
+Waharoa	1233	1767	5	4
+Turangi	10	1808	6	4
+Tuakau	1730	944	6	4
+Tokoroa	767	1867	6	4
+Tirau	1017	1750	5	4
+Te Poi	1117	1833	5	4
+Te Kauwhata	1600	1150	6	4
+Taupo	317	2083	7	4
+Taupiri	1388	1191	5	4
+Tairua	1983	1850	5	4
+Silverdale	2381	678	5	0
+Riverhead	2250	600	5	0
+Reporoa	564	2341	4	1
+Rangiriri	1569	1130	5	4
+Ramarama	1850	950	5	0
+Raglan	1200	883	6	4
+Pukekohe East	1800	950	7	0
+Port Waikato	1610	728	5	4
+Pokeno	1755	1020	6	4
+Pirongia	1000	1200	5	4
+Piopio	533	1017	4	4
+Piha	2050	467	5	0
+Pauanui	1983	1867	5	4
+Patumahoe	1817	833	5	0
+Parnell	2133	783	6	0
+Paremoremo	2233	667	5	0
+Parakai	2350	433	5	0
+Paengaroa	1183	2417	5	1
+Otumoetai	1328	2139	6	1
+Otorohanga	817	1200	5	4
+Oropi	1161	2161	5	1
+Orewa	2419	679	6	0
+Oratia	2083	617	5	0
+Opaheke	1917	967	5	0
+Omokoroa	1352	2035	6	1
+Ohinemutu	850	2283	5	1
+Ngongotaha	917	2200	6	1
+Ngatea	1717	1500	5	4
+Murupara	533	2700	5	1
+Muriwai Beach	2163	433	5	0
+Maungaturoto	2900	367	5	3
+Matata	1117	2750	4	1
+Maramarua	1750	1233	5	4
+Maraetai	2117	1050	5	0
+Manukau City	2007	880	8	0
+Mangere	2032	799	7	0
+Mangawhai	2883	567	5	3
+Mamaku	900	2083	5	1
+Maketu	1233	2450	5	1
+Leigh	2717	817	5	0
+Kumeu	2233	567	6	0
+Kihikihi	967	1350	6	4
+Kerepehi	1700	1533	4	4
+Kawhia	933	817	4	4
+Kawerau	900	2700	6	1
+Kaukapakapa	2383	500	5	0
+Katikati	1450	1917	6	1
+Kaiwaka	2833	450	4	3
+Kaharoa	1005	2235	5	1
+Huia	2002	567	4	0
+Howick	2106	932	6	0
+Homai	1983	883	6	0
+Hamurana	967	2267	5	1
+Hamilton	1217	1283	8	4
+Greerton	1275	2133	6	1
+Favona	2067	800	6	0
+Edgecumbe	1017	2833	5	1
+Drury	1900	950	5	0
+Dairy Flat	2333	650	6	0
+Coromandel	2239	1496	5	4
+Colville	2367	1467	5	4
+Clevedon	2000	1050	5	0
+Claudelands	1217	1283	6	4
+Campbells Bay	2254	760	5	0
+Bombay	1833	983	5	0
+Bethlehem	1305	2109	6	1
+Beachlands	2117	1000	6	0
+Awakeri	1000	2900	5	1
+Avondale	2117	700	7	0
+Auckland	2151	763	9	0
+Athenree	1533	1917	4	1
+Albany	2283	700	6	0
+Mission Bay	2145	832	6	0
+Bayswater	2184	773	5	0
+Belmont	2193	786	5	0
+Takapuna	2208	776	6	0
+Tauranga	1314	2167	8	1
+Mount Maunganui	1358	2186	6	1
+Paeroa	1633	1667	6	4
+Waihi	1617	1833	6	4
+Papakura	1935	942	7	0
+Whakatane	1041	2985	6	1
+Thames	1862	1540	6	4
+Helensville	2322	450	5	0
+Takanini	1961	928	6	0
+Papatoetoe	2032	840	7	0
+Otahuhu	2062	840	6	0
+Manurewa	1982	880	7	0
+Otara	2052	870	7	0
+Pakuranga	2117	917	6	0
+New Lynn	2093	687	7	0
+Onehunga	2082	780	6	0
+Mount Eden	2118	762	6	0
+Remuera	2120	798	7	0
+Newmarket	2130	776	5	0
+Oneroa	2222	1010	5	0
+Ostend	2202	1040	5	0
+Te Kuiti	664	1170	6	4
+Taumarunui	122	1260	6	2
+Te Aroha	1472	1710	6	4
+Morrinsville	1352	1520	6	4
+Matamata	1189	1762	6	4
+Putaruru	952	1780	6	4
+Acacia Bay	297	2031	5	4
+Cambridge	1122	1440	6	4
+Te Awamutu	992	1330	6	4
+Rotorua	861	2245	7	1
+Mangawhai Heads	2912	570	5	3
+Snells Beach	2592	720	6	0
+Te Puke	1222	2330	6	1
+Ngaruawahia	1333	1156	6	4
+Temple View	1179	1226	5	4
+Huntly	1442	1160	6	4
+Unsworth Heights	2246	721	6	0
+Schnapper Rock	2245	695	6	0
+Oteha Valley	2280	718	6	0
+Te Puru	1953	1520	5	4
+Clarks Beach	1858	715	5	0
+Windsor Park	2260	742	6	0
+Rosedale	2249	707	6	0
+Victoria	858	2251	5	1

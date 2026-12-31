@@ -1,0 +1,51 @@
+Pará	Tocantins
+Xambioá	2589	2464	6	1
+Tupiratins	606	2884	5	1
+Tupirama	27	2812	5	1
+São Geraldo do Araguaia	2599	2445	7	0
+Santa Maria das Barreiras	128	1287	7	0
+Riachinho	2562	2862	6	1
+Pequizeiro	406	2066	6	1
+Pedro Afonso	33	2825	6	1
+Pau d'Arco	1460	1628	6	1
+Nova Olinda	1368	2578	6	1
+Itaporã do Tocantins	429	2311	5	1
+Guaraí	166	2490	7	1
+Goianorte	224	2068	6	1
+Couto Magalhães	639	1822	6	1
+Conceição do Araguaia	736	1730	7	0
+Xambioá	2589	2469	0	0
+Bom Jesus do Tocantins	35	2834	6	1
+Arapoema	1342	1936	6	1
+Araguanã	2419	2356	6	1
+Araguaína	1809	2793	8	1
+Araguacema	196	1444	6	1
+Ananás	2635	2927	6	1
+Aragominas	1840	2472	6	1
+Bernardo Sayão	1126	2112	6	1
+Brasilândia do Tocantins	613	2519	5	1
+Carmolândia	1967	2604	5	1
+Colméia	271	2235	6	1
+Itapiratins	616	2889	5	1
+Juarina	881	1935	5	1
+Presidente Kennedy	461	2494	5	1
+Santa Fé do Araguaia	1844	2297	6	1
+Colinas do Tocantins	941	2525	7	1
+Muricilândia	1854	2390	5	1
+Piraquê	2226	2703	5	1
+Água Azul do Norte	2209	533	7	0
+Bandeirantes do Tocantins	1244	2416	5	1
+Bannach	1652	604	6	0
+Canaã dos Carajás	2476	1148	7	0
+Cumaru do Norte	1175	227	7	0
+Curionópolis	2898	1402	6	0
+Eldorado dos Carajás	2896	1645	7	0
+Floresta do Araguaia	1446	1288	7	0
+Parauapebas	2932	1098	8	0
+Pau d'Arco	1167	956	6	0
+Piçarra	2562	2128	6	0
+Redenção	971	969	7	0
+Rio Maria	1689	952	6	0
+Sapucaia	2053	1318	6	0
+Xinguara	1902	1056	7	0
+Água Azul do Norte	2193	516	0	0

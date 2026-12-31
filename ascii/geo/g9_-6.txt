@@ -1,0 +1,603 @@
+Canarias
+Zarza	1236	1536	0	0
+Zamorano	1457	1638	0	0
+Vueltas	1082	667	0	0
+Vista Ramos	1321	1582	0	0
+Viña Vieja	1528	1788	0	0
+Vilaflor	1156	1364	5	0
+Vicácaro	1125	1427	0	0
+Vergara	1116	2402	0	0
+Vera de Erque	1173	1255	0	0
+Velhoco	1683	217	0	0
+Vega de San Mateo	1009	2467	6	0
+Valverde	806	84	6	0
+Valsequillo de Gran Canaria	986	2503	6	0
+Valleseco	1043	2424	6	0
+Vallehermosa	1179	733	5	0
+Valle Grande	1513	1757	0	0
+Valle de San Lorenzo	1088	1341	0	0
+Valle de Jaqua	1501	1794	0	0
+Valleguerra	1517	1617	0	0
+Valle de Arriba	1307	1197	0	0
+Valle Crispin	1516	1762	0	0
+Valle Brosque	1518	1773	0	0
+Urbanización Rodazul	1403	1676	0	0
+Triana	1647	89	0	0
+Trevejos	1139	1338	0	0
+Trasmontaña	1134	2482	0	0
+Trapiche	1135	2461	0	0
+Tosca de Ana María	1417	1550	0	0
+Topo Negro	1326	1598	0	0
+Tonaso	1316	1597	0	0
+Todoque	1610	98	0	0
+Casas deTirma	1031	2276	0	0
+Tiñor	789	68	0	0
+Timagada	972	2373	0	0
+Tijoco de Arriba	1167	1283	0	0
+Tijoco de Abajo	1150	1250	0	0
+Tijarafe	1700	50	5	0
+Tiguerorte	1559	207	0	0
+Tigalate	1553	197	0	0
+Tigaiga	1367	1433	0	0
+Tesbabo	815	46	0	0
+Teror	1061	2451	6	0
+Tenteniguada	982	2475	0	0
+Tenoya	1113	2506	0	0
+Teno	1333	1150	0	0
+Tenagua	1718	251	0	0
+Temisas	909	2493	0	0
+Telde	992	2581	8	0
+Tejina	1535	1641	0	0
+Tejeda	995	2385	5	0
+Tegueste	1522	1659	6	0
+Tazacorte	1642	66	6	0
+Taucho	1150	1283	0	0
+Tasartico	927	2198	0	0
+Tasarte	926	2240	0	0
+Tanque	1356	1220	5	0
+Tamaraceite	1099	2528	6	0
+Tamaimo	1269	1177	0	0
+Tamaide	1400	1517	0	0
+Tamaide	1100	1400	0	0
+Tamaduste	822	105	0	0
+Tajuya	1631	96	0	0
+Tajace de Abajo	745	47	0	0
+Taidía	927	2448	0	0
+Taibique	703	19	0	0
+Tahodio	1483	1750	0	0
+Taguluche	1135	669	0	0
+Taganana	1567	1783	2	0
+Tafira Baja	1071	2550	0	0
+Tafira	1047	2534	0	0
+Tacoronte	1477	1590	7	0
+Taco	1446	1704	0	0
+Taco	1349	1178	0	0
+Taborno	1550	1750	0	0
+Soria	907	2331	0	0
+Sombrera	1217	1550	0	0
+Sobradillo	1439	1677	0	0
+Seima	1067	850	0	0
+Sauzal	1467	1583	6	0
+Sardina	1151	2304	0	0
+Sardina	848	2532	0	0
+San Vicente	1383	1433	0	0
+Santidad	1100	2488	0	0
+Santiago del Teide	1294	1184	6	0
+Santa Úrsula	1426	1511	6	0
+Santa María del Mar	1425	1696	0	0
+Santa María de Gracia	1467	1733	0	0
+Santa Lucía	1725	252	0	0
+Santa Lucía	912	2459	7	0
+Santa Cruz de Tenerife	1468	1745	8	0
+Santa Cruz de la Palma	1684	236	6	0
+Santa Catalina	1391	1341	0	0
+Santa Brígida	1032	2496	6	0
+San Simón	1595	227	0	0
+San Sebastián de la Gomera	1092	887	6	0
+San Roque	1000	2550	0	0
+San Pedro de Daute	1367	1250	0	0
+San Pedro	1661	210	0	0
+San Pedro	1081	2328	0	0
+San Nicolás	989	2219	6	0
+San Miguel de Geneto	1459	1675	0	0
+San Miguel	1387	1461	0	0
+San Miguel De Abona	1098	1383	6	0
+San Luis	1519	1646	0	0
+San Lorenzo	1077	2523	0	0
+San Juan del Reparo	1358	1242	0	0
+San Juan de la Rambla	1393	1350	6	0
+Playa de San Juan	1182	1183	6	0
+San Jerónimo	1392	1447	0	0
+San Isidro	1416	1680	0	0
+San Isidro	1135	2339	0	0
+San Isidro	1076	1442	7	0
+San Francisco de Paula	1050	2563	0	0
+San Fernando	1090	2416	0	0
+San Felipe	1371	1279	0	0
+San Felipe	1145	2405	0	0
+La Laguna	1485	1680	8	0
+San Borondón	1634	68	0	0
+San Bartolomé de Tirajana	925	2427	7	0
+San Bartolomé de Geneto	1467	1700	0	0
+San Antonio	1650	233	0	0
+San Andrés	1798	241	0	0
+San Andrés	1503	1806	0	0
+San Andrés	1500	1817	0	0
+San Andrés	771	46	0	0
+Samarines	1310	1618	0	0
+Salazones	1500	1800	0	0
+Sabina Alta	1233	1544	0	0
+Sabina	1587	215	0	0
+Ruigómez	1333	1217	0	0
+Roque Negro	1533	1783	0	0
+Risco Blanco	939	2442	0	0
+Realejo Bajo	1384	1415	0	0
+Realejo Alto	1376	1414	7	0
+Ramonal	1494	1756	0	0
+Quise	1046	743	0	0
+Puntallana	1733	267	5	0
+Punta Larga	1360	1631	0	0
+Puntagorda	1775	23	5	0
+Punta del Hidalgo	1562	1667	0	0
+Punta Brava	1409	1433	0	0
+Puerto Naos	1586	90	5	0
+Puerto de Santiago	1237	1157	4	0
+Puerto de las Nieves	1103	2289	0	0
+Puerto de la Madera	1499	1583	0	0
+Puerto de la Estaca	783	100	0	0
+Puerto de la Cruz	1417	1449	7	0
+Puerto de Güimar	1295	1624	0	0
+Puerto	1652	54	0	0
+Portela Baja	1317	1167	0	0
+Portela Alta	1317	1167	0	0
+Portalina	1383	1367	0	0
+Poris de Abona	1151	1568	0	0
+Pocito Santo	1357	1629	0	0
+Playa de Santiago	1030	802	5	0
+Pico de Viento	1099	2347	0	0
+Pedro Álvarez	1519	1676	0	0
+Pájara	1284	1597	0	0
+Orotava	1789	224	0	0
+Nuestra Señora del Rosario	1417	1667	0	0
+Niaza	1343	1609	0	0
+Muñoz	1527	1805	0	0
+Moya	1111	2417	6	0
+Montijos	1362	1482	0	0
+Monte de Breña	1628	221	0	0
+Montañeta	1471	1593	0	0
+Montaña Alta	1085	2380	0	0
+Monagas	1066	2429	0	0
+Mogán	884	2275	7	0
+Mocanal	817	67	0	0
+Miranda de Abajo	1649	212	0	0
+Melenara	986	2623	0	0
+Medio Camino	1329	1616	0	0
+Mazo	1609	222	6	0
+Maspalomas	761	2414	7	0
+Masca	1304	1158	4	0
+Marzagán	1038	2575	0	0
+María Jiménez	1510	1768	0	0
+Malpaíses	1567	233	0	0
+Los Valles	1489	1716	0	0
+Los Toscales de la Viuda	1333	1633	0	0
+Los Tableros	1533	1805	0	0
+Los Sitios	891	2446	0	0
+Los Silos	1366	1184	6	0
+Los Sauces	1803	224	0	0
+Los Riveroles	1733	50	0	0
+Los Quemados	1467	167	0	0
+Los Pinos	1550	1700	0	0
+Los Pasitos	1498	1781	0	0
+Los Paredes	1831	210	0	0
+Los Marantes	1819	209	0	0
+Los Llanos de Aridane	1659	82	7	0
+Los Llanos	1317	1233	0	0
+Los Llanos	754	53	0	0
+Los Juncos	1397	1663	0	0
+Los Guirres	1296	1618	0	0
+Los Gavilanes	1172	1505	0	0
+Los Cristianos	1050	1280	2	0
+Los Carrizales	1318	1143	0	0
+Los Campitos	1483	1736	0	0
+Los Barros	1658	117	0	0
+Los Banquitos	1526	1841	0	0
+Los Baldíos	1467	1672	0	0
+Los Ángeles	1467	1583	0	0
+Los Aceviños	1145	773	0	0
+Lomo Pelado	1438	1629	0	0
+Lomo Oscuro	1585	223	0	0
+Lomo Machín	1817	167	0	0
+Lomo de Mena	1270	1580	0	0
+Lomo de Masca	1283	1167	0	0
+Lomo de los Berros	1518	1761	0	0
+Lomo del Molino	1343	1617	0	0
+Lomo de las Canteras	1499	1791	0	0
+Lomo de las Bodegas	1562	1844	0	0
+Lomo de la Cruz	1529	1842	0	0
+Lomo de Arico	1167	1517	6	0
+Lomo Blanco	1126	2435	0	0
+Lomo Bermejo	1537	1843	0	0
+Lomo Alto	1400	1667	0	0
+Lomito Fragoso y Honduras	1100	833	0	0
+Lomito del Llano	1517	1850	0	0
+Lodero	1615	233	0	0
+Lo del Gato	1082	780	0	0
+Llano del Moro	1441	1667	0	0
+Ledas de Arriba	1633	233	0	0
+La Victoria de Acentejo	1432	1538	6	0
+La Verada	1783	33	0	0
+La Vera	1383	1368	0	0
+La Vera	1397	1443	0	0
+La Tosca	1829	184	0	0
+La Torre	750	67	0	0
+La Tierra del Trigo	1354	1197	0	0
+Las Zocas	1067	1417	0	0
+Las Vegas	1143	1452	0	0
+Las Valeras	1330	1615	0	0
+La Suerte del Espino	1410	1681	0	0
+Las Tres Palmas	1132	2402	0	0
+Las Toscas	1516	1605	0	0
+Las Rosas	1431	1625	0	0
+Las Rosas	1374	1357	0	0
+Las Rosas	766	46	0	0
+Las Palomas	1426	1671	0	0
+Las Palomas	1117	1467	0	0
+Las Palmas de Gran Canaria	1102	2584	8	0
+Las Palmas	1582	1834	0	0
+Las Palmas	1333	1167	0	0
+Las Nieves	1683	233	0	0
+Las Montañetas	802	109	0	0
+Las Mercedes	1520	1705	0	0
+Mederos	988	2204	0	0
+Las Manchas	1597	117	0	0
+Las Manchas	1262	1205	0	0
+Las Llanadas	1353	1416	0	0
+Las Ledas	1800	233	0	0
+Las Lagunetas	1317	1217	0	0
+Las Lagunetas	1003	2425	0	0
+Las Indias	1502	139	0	0
+Las Galletas	1000	1350	4	0
+Las Fuentes	1183	1283	0	0
+Las Cuevecitas	1359	1603	0	0
+Las Cuevas de Aguaite	1483	1733	0	0
+Las Crucitas	1353	1607	0	0
+Las Cruces	1368	1209	0	0
+Las Cruces	1326	1613	0	0
+Las Chumberas	1465	1692	0	0
+Las Casillas	994	2490	0	0
+Los Cercados	914	2372	0	0
+Las Casas de Afur	1553	1749	0	0
+Las Casas	715	24	0	0
+Las Carboneras	1552	1722	0	0
+Las Canteras	1514	1770	0	0
+Las Canteras	1515	1691	0	0
+Las Cañadas	1320	1622	0	0
+Las Caletas	1499	171	0	0
+Las Cabezadas	1680	60	0	0
+Las Cabezadas	1494	1742	0	0
+Las Aguas	1395	1358	0	0
+La Sabinita	1180	1502	0	0
+La Rosa	1624	218	0	0
+La Resbala	1433	1567	0	0
+La Rambla	1393	1379	0	0
+La Rajita	1050	717	0	0
+Puerto de Mogán	818	2235	0	0
+La Playa de Arguineguín	756	2319	0	0
+La Perdoma	1378	1450	0	0
+La Pedrera	1483	1767	0	0
+La Paz	1413	1469	0	0
+La Ovejera	1439	1724	0	0
+La Orotava	1391	1477	7	0
+La Montañita	1517	1817	0	0
+La Montañeta	1339	1243	0	0
+La Montaña	1633	250	0	0
+La Monja	1437	1672	0	0
+La Medida	1280	1592	0	0
+La Matanza de Acentejo	1452	1553	6	0
+La Mancha de los Cardos	1517	1783	0	0
+La Mancha Blanca	1550	1883	0	0
+La Luz	1367	1467	0	0
+La Laja	1109	808	0	0
+La Juncia	1333	1217	0	0
+La Hoya	1081	1384	0	0
+La Higuerita	1469	1707	0	0
+La Higuerilla	998	2349	0	0
+La Hidalga	1332	1605	0	0
+La Guancha	1373	1348	6	0
+La Galga	1767	238	0	0
+La Fuentecilla	1413	1657	0	0
+La Fortaleza	1504	1740	0	0
+La Florida	1390	1494	0	0
+La Esquinita	1667	67	0	0
+La Esperanza	1451	1631	0	0
+La Era de la Casa	1302	1589	0	0
+La Degollada	1550	1867	0	0
+La Degollada	1181	1512	0	0
+La Culata	974	2402	0	0
+La Cuesta	1820	220	0	0
+La Cuesta	1468	1714	0	0
+La Cuesta	764	54	0	0
+La Costa	1317	1615	0	0
+Lugarejos	1044	2329	0	0
+La Corujera	1415	1507	0	0
+La Concepción	1156	1251	0	0
+La Cisnera	1162	1488	0	0
+La Caridad	1491	1614	0	0
+La Cardonera	1315	1630	0	0
+La Cantera	1117	1467	0	0
+La Caleta	800	117	0	0
+La Caldera	1660	102	0	0
+Juncalillo	1039	2360	0	0
+Juan Grande	808	2528	0	0
+Jinámar	1033	2583	0	0
+Jerduñe	1091	806	0	0
+Jedey	1586	119	0	0
+Jarales	805	26	0	0
+Jama	1109	1353	0	0
+Jagua	1292	1606	0	0
+Isora	747	53	0	0
+Ingenio	919	2566	7	0
+Inchereda	1117	883	0	0
+Igueste	1524	1842	0	0
+Igueste	1382	1622	0	0
+Igualero	1099	746	0	0
+Ifonche	1133	1317	0	0
+Icoro	1367	1600	0	0
+Icor	1203	1543	0	0
+Icod el Alto	1367	1400	0	0
+Icod de los Vinos	1372	1288	7	0
+Huertecillas	1091	2437	0	0
+Huertas del Palmar	1081	2462	0	0
+Hoyo del Barrio	817	83	0	0
+Hoyagrande	1789	77	0	0
+Hoya Grande	1133	1250	0	0
+Hoya Fría	1434	1702	0	0
+Hoya de Pineda	1114	2362	0	0
+Hoya del Cerco	1310	1610	0	0
+Hoya de la Plata	1313	1610	0	0
+Hernando	1342	1591	0	0
+Hermigua	1168	809	5	0
+Herjos del Tanque	1326	1194	0	0
+Güimar	1311	1587	6	0
+Guía de Isora	1212	1221	7	0
+Guia	1140	2367	6	0
+Guía	1440	1537	0	0
+Guayedra	1082	2294	0	0
+Guarrajo	1348	1611	0	0
+Guardaya	1005	2386	0	0
+Guarazoca	811	26	0	0
+Guancha de Abajo	1367	1333	0	0
+Guamasa	1483	1650	0	0
+Granadilla de Abona	1119	1424	7	0
+Genovés	1366	1256	0	0
+Garafía	1817	67	5	0
+Garachico	1778	235	6	0
+Garachico	1374	1237	6	0
+Gando	950	2606	0	0
+Gallegos	1825	160	0	0
+Gáldar	1147	2350	7	0
+Fuencaliente de la Palma	1492	155	5	0
+Fregenal	1305	1590	0	0
+Firgas	1107	2437	6	0
+Finca Las Mesas	1494	1714	0	0
+Fátaga	887	2435	0	0
+Fasnia	1236	1561	5	0
+Escalona	1119	1329	0	0
+Los Giles	1115	2525	0	0
+Erque	1085	731	0	0
+Erjos	1317	1217	0	0
+Erese	814	38	0	0
+El Volcán de Arafo	1331	1598	0	0
+El Toscón	970	2339	0	0
+El Toscal	1482	1719	0	0
+El Tablero	1421	1678	0	0
+El Tablado	1829	122	0	0
+El Socorro	1328	1635	0	0
+El Sauce	1378	1473	0	0
+El Roque	1749	27	0	0
+El Roque	1507	1799	0	0
+El Roque	1092	1366	0	0
+El Risco	1046	2275	0	0
+El Río	1141	1476	0	0
+El Rincón	1413	1481	0	0
+El Rincón	1009	2386	0	0
+El Retamar	1279	1185	0	0
+El Puerto	1399	1666	0	0
+El Puertito	1550	1667	0	0
+El Pueblo	1767	17	0	0
+El Portezuelo	1498	1641	0	0
+El Pinillo	1717	50	0	0
+El Pinar	1665	131	0	0
+El Pilar	1423	1682	0	0
+El Pie de la Cuesta	902	2292	0	0
+El Paso	1650	117	6	0
+El Palmital	1103	2405	0	0
+El Palmar	1836	68	0	0
+El Mudo	1842	81	0	0
+El Molledo	1286	1185	0	0
+El Mesón	1522	1792	0	0
+El Médano	1046	1464	5	0
+El Mantillo	1523	1844	0	0
+El Malpaís	1250	1200	0	0
+El Majuelo	1004	2378	0	0
+El Llanito	1652	216	0	0
+El Juncal	955	2350	0	0
+El Jaral	1202	1243	0	0
+El Guincho	1367	1283	0	0
+El Guincho	1054	1263	0	0
+El Gánigo	1683	83	0	0
+El Espinillo	986	2353	0	0
+El Escobonal	1261	1570	0	0
+El Durazno	1404	1467	0	0
+El Draguito	1113	1434	0	0
+El Draguillo	1577	1824	0	0
+El Chorrillo	982	2342	0	0
+El Charco	1517	150	0	0
+El Cercado	1116	715	0	0
+El Cedro	1129	780	0	0
+El Carretón	1328	1617	0	0
+El Calderillo del Agua	1439	1718	0	0
+El Cabrito	1050	867	0	0
+El Bueno	1208	1515	0	0
+El Balo	1358	1604	0	0
+El Amparo	1354	1286	0	0
+El Abrigo	1029	1406	0	0
+Echedo	834	77	0	0
+Dragonal	1067	2538	0	0
+Cuevas del Palmar	1333	1200	0	0
+Cueva Grande	991	2432	0	0
+Cueva Bermeja	1496	1784	0	0
+Cubaba	1167	700	0	0
+Cruz Santa	1367	1467	0	0
+Cruz Grande	1354	1218	0	0
+Corcovados	1626	223	0	0
+Ciudad de Waque	1467	1617	0	0
+Chirche	1218	1239	0	0
+Chiquenge	1335	1601	0	0
+Chío	1235	1203	0	0
+Chinamada	1561	1709	0	0
+Chimiche	1129	1471	0	0
+Chiguergue	1225	1217	0	0
+Charco del Pino	1108	1406	0	0
+Chamorga	1569	1839	0	0
+Chajaco	1359	1615	0	0
+Chabaica	1318	1582	0	0
+Cerrogordo	1350	1267	0	0
+Castro	1082	1441	0	0
+Castillo del Romeral	800	2539	0	0
+Casas del Monte	800	50	0	0
+Casas de Abajo	1525	1845	0	0
+Casaquemada	1713	44	0	0
+Casa Nueva	1650	67	0	0
+Casablanca	1317	1617	0	0
+Casablanca	1127	2443	0	0
+Carrizal	912	2594	7	0
+Candelaria	1355	1627	7	0
+Callejones	1602	231	0	0
+Caleta de Interián	1372	1212	0	0
+La Calera	1098	667	0	0
+Cabo Verde	1138	2415	0	0
+Cabo Blanco	1068	1327	0	0
+Buzanada	1069	1345	0	0
+Buenavista del Norte	1375	1139	6	0
+Buenavista de Arriba	1675	212	0	0
+Buenavista de Abajo	1669	220	0	0
+Breña Baja	1630	210	6	0
+Breña Alta	1650	217	6	0
+Breña	1634	213	0	0
+Botazo	1667	204	0	0
+Boca del Valle	1492	1771	0	0
+Betenama	817	67	0	0
+Bermúdez	1795	224	0	0
+Benchijigua	1092	782	0	0
+Bence	1350	1615	0	0
+Belgara Baja	750	0	0	0
+Batán de Arriba	1538	1716	0	0
+Batán de Abajo	1545	1702	0	0
+Barrial	1655	132	0	0
+Barranco Hondo	1403	1650	0	0
+Barranco Grande	1434	1694	0	0
+Barlovento	1827	196	5	0
+Banda de las Rosas	1154	729	0	0
+Bajamar	1554	1654	0	0
+Azano	1555	1784	0	0
+Atogo	1060	1412	0	0
+Arure	1132	676	0	0
+Arucas	1120	2477	7	0
+Artenara	1021	2353	5	0
+Artedara	848	2431	0	0
+Arona	1100	1319	7	0
+Aripe	1215	1232	0	0
+Cruce de Arinaga	877	2572	5	0
+Arico Viejo	1182	1520	0	0
+Arico el Nuevo	1177	1517	0	0
+Arguayo	1250	1217	0	0
+Arguamul	1197	704	0	0
+Argual	1650	83	0	0
+Arecida	1683	52	0	0
+Araya	1360	1604	0	0
+Arafo	1340	1578	6	0
+Alojera	1164	671	0	0
+Almáciga	1570	1802	0	0
+Aldea Blanca del Llano	1060	1366	0	0
+Aldea Blanca	842	2527	0	0
+Alcalá	1202	1172	0	0
+Alajeró	1062	759	5	0
+Agulo	1188	803	5	0
+Agüimes	905	2554	7	0
+Aguatona	935	2570	0	0
+Aguamansa	1359	1504	0	0
+Agua-García	1464	1592	0	0
+Agua de Fontanales	1057	2393	0	0
+Agaete	1100	2300	6	0
+Adelantado	1488	1590	0	0
+Adeje	1123	1274	7	0
+Solana	988	2341	0	0
+Acojeja	1195	1234	0	0
+Acardece	1138	687	0	0
+Tarajalillo	783	2484	0	0
+San Agustin	771	2465	0	0
+Playa del Ingles	757	2421	6	0
+Puerto Rico	789	2290	6	0
+Meloneras	743	2392	0	0
+Playa Paraiso	1122	1225	0	0
+Playa de las Américas	1064	1270	5	0
+Sonnenland	762	2399	0	0
+Taurito	814	2247	0	0
+Patalavaca	770	2310	0	0
+Los Cancajos	1649	241	0	0
+Costa del Silencio	1004	1359	0	0
+Callao Salvaje	1130	1217	0	0
+El Varadero	1226	1162	0	0
+La Caleta	1098	1248	0	0
+Vecindario	846	2555	6	0
+Fañabé	1090	1267	0	0
+Golf del Sur	1026	1394	1	0
+Campo Internacional	752	2409	0	0
+La Laguna	1614	89	0	0
+Guargacho	1035	1362	0	0
+Los Gigantes	1244	1158	5	0
+Los Realejos	1385	1417	7	0
+San Nicolas	1606	100	0	0
+La Punta	1672	57	0	0
+Las Caletillas	1375	1638	0	0
+El Pinar de El Hierro	720	31	0	0
+Guaza	1035	1316	0	0
+La Restinga	641	18	4	0
+Bahia Feliz	782	2481	0	0
+Pedregales	1666	94	0	0
+Playa de Fanabé	1087	1265	0	0
+Lomo de Balo	1118	692	0	0
+Pozo Izquierdo	825	2576	0	0
+El Salobre	774	2373	0	0
+Pasito Blanco	748	2374	0	0
+Barranco del Pilnar	1070	2383	0	0
+Amadores	792	2278	0	0
+Igueste de Candelaria	1381	1627	0	0
+Los Palmitos	837	2386	0	0
+Palm-Mar	1023	1298	0	0
+Anzo de Galdar	1130	2359	0	0
+Chayofa	1074	1304	0	0
+El Tablero	769	2395	0	0
+Cho	1047	1340	0	0
+La Sorrueda	888	2464	0	0
+La Puntilla	1092	663	0	0
+Las Hayas	1129	710	0	0
+Cruz de Tejeda	1006	2400	0	0
+El Ortigal bajo - La Laguna	1478	1630	0	0
+Valle Gran Rey	1085	666	0	0
+Costa Adeje	1078	1270	0	0
+Los Cardones	979	2216	0	0
+Barrio Los Menores	1141	1244	0	0
+La Tejita	1036	1443	0	0
+Montaña la Data	789	2387	0	0
+Arinaga	858	2606	0	0
+Playa del Hombre	996	2624	0	0
+La Garita	1007	2621	0	0
+La Estrella	1013	2618	0	0
+Tinizara	1744	32	0	0
+Las Tricias	1782	35	0	0
+Lomo Quiebre	823	2239	0	0
+Las Cañadas del Teide	1295	1434	0	0
+La Cruz de Firgas	1100	2447	0	0
+La Atalaya	1028	2521	0	0

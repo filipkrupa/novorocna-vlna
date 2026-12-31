@@ -1,0 +1,4 @@
+Krasnoyarsk Krai
+Yeniseysk	1451	2172	7	0
+Pirovskoye	630	2264	5	0
+Lesosibirsk	1235	2484	7	0

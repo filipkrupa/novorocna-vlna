@@ -1,0 +1,54 @@
+Buenos Aires	Cordoba	La Pampa	San Luis
+Villa Valeria	1659	1079	5	1
+Villa Reducción	2799	2138	5	1
+Villa Huidobro	1162	1413	6	1
+Vicuña Mackenna	2082	1609	6	1
+Viamonte	2254	2903	5	1
+Unión	846	54	5	3
+Ucacha	2968	2493	6	1
+Trenel	302	1867	5	2
+Speluzzi	450	2179	5	2
+Serrano	1528	2462	5	1
+Jovita	1481	2056	6	1
+Santa Eufemia	2824	2717	5	1
+San Basilio	2502	1685	5	1
+Sampacho	2615	1277	6	1
+Río Cuarto	2870	1647	8	1
+Realicó	962	1754	6	2
+Rancul	932	1316	5	2
+Pascanas	2875	2960	5	1
+Parera	853	1498	5	2
+Mattaldi	1518	1828	5	1
+La Toma	2946	377	6	3
+Las Higueras	2906	1712	6	1
+Las Acequias	2719	2024	5	1
+La Maruja	326	1060	5	2
+La Carlota	2580	2703	6	1
+Laboulaye	1873	2609	7	1
+Justo Daract	2139	818	6	3
+Italó	1208	2219	5	1
+Intendente Alvear	765	2408	6	2
+Ingeniero Luiggi	612	1533	6	2
+Huinca Renancó	1159	1625	6	1
+Huanchillas	2333	2364	5	1
+General Villegas	967	2985	7	0
+General Pico	341	2242	7	2
+General Levalle	1993	2077	6	1
+Fortín Olavarría	297	2976	5	0
+Embajador Martini	613	1717	5	2
+Eduardo Castex	84	1704	6	2
+Del Campillo	1624	1504	5	1
+Coronel Moldes	2378	1403	6	1
+Chazón	2921	2724	5	1
+Charras	2976	1954	5	1
+Caleufú	406	1441	5	2
+Buena Esperanza	1242	746	5	3
+Hipólito Bouchard	1276	2493	5	1
+Bernardo Larroudé	974	2418	5	2
+Banderaló	985	2624	5	0
+Arata	361	1644	5	2
+Alta Italia	666	1883	5	2
+Alejandro Roca	2647	2283	6	1
+Adelia María	2368	1979	6	1
+Achiras	2823	1006	5	1
+Villa Mercedes	2324	542	7	3

@@ -1,0 +1,29 @@
+Loreto
+Tamanco	150	683	0	0
+Saquena	1333	1483	6	0
+Santa Isabel	233	483	0	0
+San Regis	1489	1096	5	0
+San Juan	2224	1719	7	0
+San José de Saramuro	1282	78	5	0
+San Joaquín de Omaguas	1729	1588	4	0
+Requena	939	1150	7	0
+Puerto Enrique	80	159	4	0
+Parinari	1433	567	0	0
+Nauta	1494	1420	6	0
+Iquitos	2252	1747	8	0
+Iberia	333	850	0	0
+Francisco de Orellana	2586	2231	5	0
+Concordia	1433	217	0	0
+Bretaña	733	717	0	0
+Aucayo	2138	1848	5	0
+Huanta	2512	2948	5	0
+Zúngaro Cocha	2170	1644	5	0
+Gallito	2165	1846	4	0
+Manacamiri	2280	1717	4	0
+Genaro Herrera	1093	1332	0	0
+Sapuena	1234	1375	4	0
+Santa María de Ojeal	2397	1833	4	0
+Varillal	2119	1656	5	0
+Samito	2142	1417	4	0
+San Juan	2115	1433	0	0
+Indiana	2500	1949	0	0

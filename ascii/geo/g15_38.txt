@@ -1,0 +1,5 @@
+East Aimak	Inner Mongolia	Sühbaatar
+Uliastai	550	2833	0	1
+Altan Hil	200	1500	0	1
+Dzüünbulag	1953	1294	0	0
+Chonogol	900	1367	0	2

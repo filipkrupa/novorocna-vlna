@@ -1,0 +1,9 @@
+Amazonas
+Urucurituba	2871	1845	7	0
+Nova Olinda do Norte	2108	905	7	0
+Maués	2616	2281	7	0
+Itacoatiara	2857	1556	8	0
+Careiro da Várzea	2803	173	7	0
+Borba	1609	411	7	0
+Autazes	2420	869	7	0
+Purupuru	2616	283	0	0

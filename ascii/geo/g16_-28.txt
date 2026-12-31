@@ -1,0 +1,6 @@
+Ontario
+Cochrane	1067	2967	6	0
+Hearst	1684	333	6	0
+Kapuskasing	1417	1567	6	0
+Smooth Rock Falls	1283	2367	5	0
+Timmins	467	2667	7	0

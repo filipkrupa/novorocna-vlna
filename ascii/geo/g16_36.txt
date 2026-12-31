@@ -1,0 +1,5 @@
+Central Aimak	Hentiy	Zabaykalskiy (Transbaikal) Kray
+Onon	617	2600	0	1
+Eg	683	2183	0	1
+Bulag	200	483	0	0
+Krasnyy Chikoy	2364	756	6	2

@@ -1,0 +1,9 @@
+Khabarovsk	Sakhalin Oblast
+Val	1338	2064	5	1
+Tungor	2389	1955	5	1
+Okha	2595	1953	7	1
+Nogliki	797	2136	6	1
+Mgachi	48	1273	5	1
+Lazarev	1225	514	5	0
+Katangli	707	2228	5	1
+Ekhabi	2510	1970	4	1

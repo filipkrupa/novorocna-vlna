@@ -1,0 +1,414 @@
+Kaluga Oblast	Moscow	Moscow Oblast	Ryazan Oblast	Tula Oblast	Tver Oblast	Vladimir Oblast	Yaroslavl Oblast
+Novozavidovskiy	2550	433	6	5
+Zvenigorod	1734	859	6	2
+Zhukovsky	1595	2120	7	2
+Zhukov	1024	742	6	0
+Zhukovka	2483	1517	5	2
+Zhukovka	2050	2000	4	2
+Zhostovo	2017	1650	4	2
+Zhilëvo	1014	2011	5	2
+Zhiletovo	692	22	5	0
+Zheleznodorozhnyy	1744	2017	8	2
+Zhavoronki	1649	1101	5	2
+Zelenogradskiy	2100	1917	5	2
+Zelenograd	1983	1181	8	1
+Zavidovo	2533	533	6	5
+Zavety Il’icha	2043	1852	7	2
+Zaraysk	763	2881	7	2
+Zaprudnya	2567	1433	6	2
+Zaokskiy	730	1397	6	4
+Zagoryanskiy	1932	1958	6	2
+Yushkovo	1557	972	7	2
+Yurovo	1504	2375	5	2
+Yurkino	2733	1600	4	2
+Yershovo	1769	859	6	2
+Yermolino	2149	1491	5	2
+Yermolino	1195	595	6	0
+Yel’digino	2117	1817	5	2
+Yasnogorsk	481	1698	6	4
+Yasnaya Polyana	69	1524	5	4
+Yamkino	1921	2404	5	2
+Yam	1488	1745	5	2
+Yakovlevskoye	1442	1948	6	2
+Yakhroma	2301	1458	6	2
+Vysokovsk	2317	550	6	2
+Vysokinichi	909	931	5	0
+Vostryakovo	1399	1808	6	2
+Voskresensk	1313	2691	7	2
+Volodarskogo	1503	1942	5	2
+Vlasikha	1684	1197	0	2
+Vishnyakovskiye Dachi	1765	2133	5	2
+Vinogradovo	1947	1538	6	2
+Vinogradovo	1427	2536	5	2
+Vilenka	269	2917	5	3
+Vidnoye	1552	1709	7	2
+Vereya	1615	2039	6	2
+Vereya	1345	172	6	2
+Verbilki	2533	1600	6	2
+Venëv	351	2263	6	4
+Vatutinki	1496	1330	6	1
+Uzunovo	539	2617	5	2
+Udel’naya	1636	2045	6	2
+Tula	196	1618	8	4
+Tuchkovo	1601	468	6	2
+Troshkovo	1602	2412	5	2
+Troitskoye	1300	2533	6	2
+Troitsk	1485	1307	7	1
+Tomilino	1656	1947	7	2
+Teryayevo	2170	125	5	2
+Tarusa	725	1172	6	0
+Tarasovka	1957	1843	5	2
+Taldom	2731	1528	6	2
+Sychëvo	1958	228	5	2
+Sychëvo	1062	2714	5	2
+Sverdlovskiy	1910	2150	6	2
+Svatkovo	2383	2217	5	2
+Suvorov	122	497	7	4
+Stupino	897	2068	7	2
+Strunino	2373	2583	6	6
+Stromyn’	2043	2483	6	2
+Strakhovo	736	1265	4	4
+Stolbovaya	1250	1492	6	2
+Stepanshchino	1249	2528	4	2
+Staraya Kupavna	1808	2181	7	2
+Spas-Zaulok	2483	567	5	2
+Solnechnogorsk	2175	971	7	2
+Sofrino	2150	1933	6	2
+Snegiri	1889	1024	5	2
+Skoropuskovskiy	2367	2167	6	2
+Skolkovo	1688	1368	5	2
+Skhodnya	1948	1298	6	2
+Novosin’kovo	2377	1329	6	2
+Shvartsevskiy	92	1991	6	4
+Sheremet’yevskiy	1976	1494	6	2
+Shemëtovo	2528	2075	6	2
+Shcherbinka	1498	1558	7	1
+Shchyolkovo	1925	1972	8	2
+Shchëkino	7	1506	7	4
+Sharapova Okhota	1038	1479	4	2
+Shaburnovo	2550	1933	5	2
+Severo-Zadonsk	35	2402	6	4
+Severnyy	2733	1650	6	2
+Serpukhov	920	1416	8	2
+Sergiyev Posad	2312	2139	8	2
+Serebryanyye Prudy	475	2728	6	2
+Semkhoz	2283	2067	5	2
+Selyatino	1515	977	6	2
+Savvinskaya Sloboda	1723	803	5	2
+Saltykovka	1767	1935	6	2
+Sakharovo	2899	50	6	5
+Rzhavki	2016	1227	6	2
+Ruza	1702	193	6	2
+Rumyantsevo	1973	534	6	2
+Rozhdestveno	1854	1049	5	2
+Rogachëvo	2432	1161	5	2
+Rodniki	1652	2067	5	2
+Revyakino	365	1662	5	4
+Reutov	1763	1863	7	2
+Reshetnikovo	2450	567	5	2
+Redkino	2648	297	6	5
+Rechitsy	1598	2471	5	2
+Raysemënovskoye	1008	1335	5	2
+Ramenskoye	1563	2242	7	2
+Rakhmanovo	1744	2611	5	2
+Radumlya	2069	1150	5	2
+Radchenko	2680	372	5	5
+Pyatovskiy	689	56	5	0
+Pushkino	1995	1829	8	2
+Pushchino	834	1611	7	2
+Purshevo	1721	2033	5	2
+Protvino	868	1216	7	2
+Proletarskiy	1022	1390	6	2
+Pravdinskiy	2060	1863	6	2
+Povarovo	2067	1050	6	2
+Popovo	1075	1667	5	2
+Podyachevo	2263	1249	5	2
+Podolsk	1424	1555	8	2
+Pirogovskiy	1978	1734	6	2
+Pirogovo	1983	1733	4	2
+Petrovskaya	1550	1783	7	2
+Petrovo-Dal’neye	1747	1173	5	2
+Pesochenskiy	174	110	4	4
+Peski	1216	2763	5	2
+Peshki	2133	1067	5	2
+Bakhchivandzhi	1883	2083	5	2
+Pereslavl’-Zalesskiy	2739	2860	7	7
+Peremyshl’	264	160	5	0
+Novo-Peredelkino	1645	1336	8	1
+Pavlovskiy Posad	1782	2650	7	2
+Pavlovskaya Sloboda	1815	1082	6	2
+Pavlovichi	2567	1700	5	2
+Panskoye	1031	392	4	0
+Ozherel’ye	792	2266	6	2
+Ozëry	860	2551	7	2
+Ostrovtsy	1587	2006	5	2
+Orud’yevo	2433	1533	5	2
+Orsha	2912	229	5	5
+Orekhovo-Zuyevo	1812	2992	8	2
+Opalikha	1826	1253	6	2
+Oktyabr’skiy	1608	1977	6	2
+Oktyabr’skiy	227	2894	6	3
+Odintsovo	1670	1277	8	2
+Obukhovo	1833	2273	6	2
+Obninsk	1110	612	8	0
+Nudol’	2100	517	5	2
+Novyy Milet	1707	2058	4	2
+Novyy Byt	1059	1613	5	2
+Novoye Selo	1556	2195	4	2
+Novoye	2603	2629	4	7
+Novoye	1631	2920	5	2
+Novoshchapovo	2373	799	5	2
+Novopodrezkovo	1940	1344	6	2
+Novopetrovskoye	1993	472	6	2
+Novo-Nikol’skoye	2567	1533	5	2
+Novomoskovsk	11	2291	8	4
+Novokharitonovo	1596	2515	5	2
+Novoivanovskoye	1704	1365	6	2
+Novogurovskiy	468	1337	5	4
+Grebnevo	1951	2080	5	2
+Novaya Kupavna	1815	2109	5	2
+Noginsk	1865	2449	8	2
+Nikolina Gora	1734	1044	6	2
+Nemchinovka	1723	1361	6	2
+Nekrasovskiy	2087	1498	6	2
+Nazar'yevo	1674	1040	5	2
+Naro-Fominsk	1388	733	7	2
+Nakhabino	1849	1178	7	2
+Mytishchi	1911	1730	8	2
+Muranovo	2183	1900	6	2
+Mukhanovo	2509	2321	4	2
+Mstikhino	559	128	5	0
+Mozhaysk	1502	27	7	2
+Moscow	1752	1618	9	1
+Monino	1842	2194	7	2
+Molokovo	1562	1865	5	2
+Mikhnëvo	1127	1955	6	2
+Meshcherino	1196	2360	6	2
+Mendeleyevo	2033	1217	6	2
+Melikhovo	1114	1648	6	2
+Medvezh’i Ozëra	1869	1986	5	2
+Marishkino	1356	2614	4	2
+Marfino	2072	1559	6	2
+Marfino	1703	1383	5	2
+Mamontovka	1981	1820	6	2
+Malyshevo	1495	2354	5	2
+Maloyaroslavets	1015	472	7	0
+Malino	1112	2174	6	2
+Malaya Dubna	1878	2954	5	2
+Malakhovka	1648	2025	6	2
+Lyubuchany	1251	1550	5	2
+Lyubertsy	1677	1893	8	2
+Lytkarino	1577	1912	7	2
+L’vovskiy	1319	1523	6	2
+Lugovaya	2050	1483	5	2
+Lozhki	2094	1109	5	2
+Losino-Petrovskiy	1870	2193	7	2
+Lopatinskiy	1341	2724	6	2
+Lobnya	2027	1468	7	2
+Lipki	326	1520	6	4
+Likino-Dulevo	1708	2954	7	2
+Lesnyye Polyany	1967	1867	5	2
+Lesnoy Gorodok	1639	1208	6	2
+Lesnoy	2067	1917	6	2
+Leninskiy	287	1457	6	4
+Yubileyny	1933	1833	7	2
+Kvashenki	2800	1550	5	2
+Kuznetsovo	1505	2343	5	2
+Kurovskoye	1582	2920	6	2
+Kupavna	1746	2131	6	2
+Kudinovo	999	253	5	0
+Kubinka	1580	704	7	2
+Krivtsovo	2150	883	5	2
+Kremenki	886	1120	6	0
+Kratovo	1597	2177	6	2
+Krasnyy Oktyabr’	2117	2883	6	6
+Krasnozavodsk	2448	2215	6	2
+Krasnoye	432	2636	4	2
+Krasnogorsk	1819	1330	7	2
+Krasnoarmeysk	2100	2133	7	2
+Kraskovo	1658	1980	6	2
+Kozlovo	2510	273	6	5
+Kotel’niki	1654	1862	6	2
+Kostrovo	1894	695	5	2
+Kostino	2033	1917	5	2
+Korenëvo	1672	2008	6	2
+Konstantinovo	2550	2033	5	2
+Konobeyevo	1408	2663	6	2
+Konakovo	2702	773	7	5
+Kommunarka	1569	1490	6	1
+Kolyubakino	1668	532	5	2
+Kolomna	1071	2784	8	2
+Kokoshkino	1599	1171	6	1
+Klin	2332	729	7	2
+Klimovsk	1364	1530	7	2
+Kirzhach	2153	2855	7	6
+Kimry	2875	1360	7	5
+Khot'kovo	2257	1995	7	2
+Khorlovo	1333	2814	6	2
+Khimki	1900	1428	8	2
+Khanino	211	623	5	4
+Kashira	848	2182	7	2
+Karinskoye	1710	689	5	2
+Karabanovo	2311	2703	6	6
+Kamenka	2179	1307	4	2
+Kamenetskiy	14	2221	5	4
+Kaluga	531	270	8	0
+Korolev	1914	1826	8	2
+Kabanovo	1748	2935	7	2
+Izoplit	2626	222	6	5
+Ivanteyevka	1971	1921	7	2
+Istra	1920	869	7	2
+Imeni Vorovskogo	1732	2324	6	2
+Imeni Tsyurupy	1496	2651	6	2
+Il’inskoye	2967	1183	5	5
+Il’inskiy Pogost	1478	2909	6	2
+Il’inskiy	1619	2118	6	2
+Iksha	2173	1503	5	2
+Igumnovo	1619	2303	5	2
+Ignatovo	2171	1539	4	2
+Gzhel’	1610	2394	6	2
+Gritsovskiy	138	2160	6	4
+Gorodnya	2706	318	6	5
+Gorki Vtoryye	1726	1163	5	2
+Gorki-Leninskiye	1509	1776	5	2
+Golitsyno	1609	982	6	2
+Glebovskoe	2650	2700	4	7
+Fryazino	1961	2046	7	2
+Fryazevo	1733	2465	7	2
+Fryanovo	2133	2450	6	2
+Fosforitnyy	1329	2895	6	2
+Firsanovka	1954	1241	5	2
+Filimonki	1558	1347	5	1
+Ferzikovo	519	757	6	0
+Fedurnovo	1755	2047	5	2
+Fëdortsevo	2683	2150	5	2
+Emmaus	2775	126	5	5
+Elektrougli	1724	2209	7	2
+Elektrostal’	1786	2457	8	2
+Elektrogorsk	1884	2786	7	2
+Dzerzhinskiy	1629	1844	7	2
+Dydyldino	1533	1750	4	2
+Dugna	408	852	5	0
+Dubrovitsy	1440	1487	6	2
+Dubna	2740	1186	7	2
+Dubna	154	961	6	4
+Druzhba	1886	1743	6	2
+Drezna	1742	2848	6	2
+Dorokhovo	1551	374	6	2
+Domodedovo	1442	1754	7	2
+Dolgoye Lëdovo	1861	1974	5	2
+Dolgoprudnyy	1950	1502	7	2
+Dmitrovskoye	1755	1123	4	2
+Dmitrov	2345	1520	7	2
+Detchino	809	307	6	0
+Demikhovo	1797	2884	6	2
+Dedovsk	1869	1122	7	2
+Dedenëvo	2243	1518	6	2
+Davydovo	1609	2861	6	2
+Danki	918	1570	5	2
+Chernogolovka	2001	2365	7	2
+Chornoye	1746	2069	6	2
+Cherkizovo	1976	1788	5	2
+Cherepet’	118	379	5	4
+Cherëmushki	1665	1561	8	1
+Chepelëvo	1184	1493	4	2
+Chekhov	1146	1462	7	2
+Chekalin	97	245	5	4
+Chashnikovo	2033	1167	5	2
+Bykovo	1636	2080	6	2
+Bykovo	1621	2080	5	2
+Bunyatino	2404	1247	5	2
+Bronnitsy	1421	2262	6	2
+Brëkhovo	1934	1189	5	2
+Bratovshchina	2050	1883	5	2
+Borovsk	1203	491	6	0
+Orekhovo-Borisovo Yuzhnoye	1633	1733	0	1
+Borisovo	1420	46	5	2
+Bol’shoye Gryzlovo	800	1639	5	2
+Bol'shiye Vyazëmy	1621	976	6	2
+Bol’shiye Dvory	1820	2645	6	2
+Bol’shaya Brembola	2747	2916	4	7
+Bolokhovo	84	1829	6	4
+Bogoslovo	2017	2067	4	2
+Bogorodskoye	2550	1883	6	2
+Bogorodskoye	2500	2183	6	2
+Bobrovo	1528	1615	6	2
+Belyy Gorodok	2965	1513	5	5
+Belyye Stolby	1331	1854	6	2
+Belyaninovo	1941	1664	5	2
+Belousovo	1095	673	6	0
+Beloozyorskiy	1460	2444	6	2
+Barybino	1268	1893	6	2
+Barvikha	1742	1279	6	2
+Barsuki	265	1487	5	4
+Balashikha	1795	1948	8	2
+Balakirevo	2506	2843	6	6
+Balabanovo	1182	661	7	0
+Avchurino	457	429	5	0
+Ateptsevo	1324	750	5	2
+Ashukino	2167	1950	6	2
+Ashitkovo	1452	2595	5	2
+Arsaki	2380	2475	5	6
+Arkhangel’skoye	1788	1300	5	2
+Aprelevka	1552	1080	6	2
+Andreyevskoye	1555	1926	7	2
+Andreyevka	1980	1135	6	2
+Aleksin	505	1067	7	4
+Aleksandrov	2397	2714	7	6
+Alabushevo	2017	1150	5	2
+Alabino	1527	1010	4	2
+Ageyevo	159	469	6	4
+Kurovskoye	543	3	5	0
+Il’inskoye	1249	1958	6	2
+Rozhdestvenskiy	296	1570	6	4
+Vorotynsk	428	46	6	0
+Chupryakovo	1553	627	5	2
+Mamyri	1604	1477	4	1
+Drozhzhino	1524	1589	7	2
+Razvilka	1592	1741	6	2
+Vnukovo	1612	1296	7	1
+Moskovskiy	1599	1355	6	1
+Zhitnevo	1342	1915	5	2
+Raduzhnyy	1137	2728	5	2
+Biorki	1053	2609	5	2
+Pervomayskiy	1067	2665	5	2
+Kurilovo	1373	1377	5	2
+Lopatino	1528	1647	6	2
+Izmaylovo	1564	1643	5	2
+Krasnoznamensk	1595	1052	7	2
+Shishkin Les	1413	1189	6	1
+Posëlok Mar’ino	1550	1320	5	2
+Mosrentgen	1618	1466	6	1
+Zarech’ye	1687	1392	6	2
+Usovo-Tupik	1730	1220	5	2
+Povedniki	1970	1600	5	2
+Zdravnitsa	1960	1733	4	2
+Kievskiy	1430	867	6	2
+Obolensk	977	1224	6	2
+Peresvet	2423	2176	6	2
+Shevlyakovo	2397	860	5	2
+Noginsk-9	2067	2500	6	2
+Vostochnoe Degunino	1880	1558	7	1
+Dzerzhinsky	1627	1858	7	2
+Rybnoye	2413	1622	5	2
+Podosinki	2208	1547	5	2
+Avtopoligon	2350	1323	5	2
+Budenovetc	2380	1628	5	2
+Semenkovo	2425	2259	5	2
+Gorshkovo	2376	1412	5	2
+Orevo	2430	1466	5	2
+Ol'yavidovo	2503	1752	5	2
+LMS	1314	1185	6	1
+Krasnaya Pahra	1432	1270	5	1
+Poselok Turisticheskogo pansionata "Klyazminskoe	1995	1672	5	2
+Obruchevo	1659	1523	7	1
+Vniissok	1656	1212	6	2
+Rybkhoz	1789	2134	5	2
+Melchevka	2466	1395	4	2
+Zagorskie Dali	2391	1992	5	2
+Im. Telmana Posyolok	1564	2039	5	2
+Loza	2259	2214	5	2
+Voskhod	1975	456	0	2
+Zvëzdnyy Gorodok	1878	2113	6	2
+Molodëzhnyy	1327	786	0	2
+gorod Solnetchnogorsk	2186	976	7	2

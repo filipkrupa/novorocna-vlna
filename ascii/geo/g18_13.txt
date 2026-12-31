@@ -1,0 +1,122 @@
+	Ivanovo Oblast	Kurgan Oblast	Moscow Oblast	Ryazan Oblast	Vladimir Oblast	Yaroslavl Oblast
+Sasovo	333	2917	0	0
+Sasovo	354	2920	7	4
+Kosterevo	1930	614	6	5
+Zolotkovo	1528	2105	5	5
+Zakharovo	368	277	5	4
+Yur’yev-Pol’skiy	2505	679	7	5
+Yurtsovo	1318	196	5	3
+Yelat’ma	968	2751	5	4
+Yegor’yevsk	1380	41	7	3
+Vozhd’ Proletariata	1438	304	4	3
+Vorsha	2049	1080	5	5
+Vol’ginskiy	1948	239	6	5
+Vladimir	2139	1400	8	5
+Vereya	1774	98	5	3
+Velikodvorskiy	1250	1668	5	5
+Urshel’skiy	1678	1217	6	5
+Tuma	1148	1554	6	4
+Tugolesskiy Bor	1551	824	5	3
+Teykovo	2859	1540	7	1
+Syntul	1003	2297	5	4
+Suzdal’	2424	1450	6	5
+Sudogda	1952	1874	6	5
+Stepantsevo	2131	2703	5	5
+Stavrovo	2133	1013	6	5
+Starozhilovo	233	909	6	4
+Spassk-Ryazanskiy	408	1377	6	4
+Spas-Klepiki	1138	1180	6	4
+Solotcha	790	833	5	4
+Sobinka	1990	1021	7	5
+Shuya	2849	2387	7	1
+Shilovo	320	1880	6	4
+Shaturtorf	1567	421	5	3
+Shatura	1573	534	7	3
+Shatsk	24	2717	6	4
+Sel’nikovo	1136	160	5	3
+Savinskaya	1370	992	5	3
+Savino	2593	2213	6	1
+Rybnoye	725	513	6	4
+Ryazan’	627	704	9	4
+Roshal’	1669	875	7	3
+Radovitskiy	1128	796	5	3
+Putyatino	160	2117	5	4
+Pronsk	114	599	6	4
+Polyany	718	829	6	4
+Pokrov	1918	172	6	5
+Pitelino	578	2810	5	4
+Petushki	1927	461	6	5
+Petrovskiy	2642	1320	5	1
+Palekh	2801	2857	6	1
+Orgtrud	2183	1615	6	5
+Novyye Gorki	2725	2060	5	1
+Novoye Leushino	2807	1514	5	1
+Novomichurinsk	38	748	7	4
+Novki	2364	2087	5	5
+Nikologory	2141	2992	6	5
+Nerl’	2663	1389	5	1
+Murmino	604	1055	5	4
+Mstera	2379	2920	6	5
+Misheronskiy	1719	738	6	3
+Mikhaylov	232	29	6	4
+Mezinovskiy	1504	1359	5	5
+Melenki	1336	2627	6	5
+Melekhovo	2277	2293	6	5
+Lukhovitsy	942	25	0	3
+Lukhovitsy	977	44	7	3
+Lezhnevo	2775	1892	6	1
+Lesnoy	212	1471	6	4
+Lashma	932	2144	5	4
+Lakinsk	2019	948	6	5
+Kuz’minskoye	867	659	4	4
+Kurlovo	1433	1485	6	5
+Krasnyy Tkach	1472	80	5	3
+Krasnyy Oktyabr’	2103	2384	5	5
+Krasnyy Mayak	2049	2368	5	5
+Krasnyy Bogatyr’	2015	2130	5	5
+Krasnaya Poyma	1001	80	5	3
+Krasnaya Gorbatka	1877	2755	6	5
+Kovrov	2358	2319	8	5
+Kommunar	2112	1447	5	5
+Kolobovo	2702	2342	5	1
+Kol’chugino	2304	377	7	5
+Kokhma	2932	2095	7	1
+Kitovo	2866	2282	5	2
+Kiritsy	286	1357	5	4
+Kideksha	2424	1521	6	5
+Kholuy	2577	2867	5	1
+Kerva	1612	577	5	3
+Kasimov	944	2403	7	4
+Kameshkovo	2349	1999	6	5
+Izhevskoye	557	1875	5	4
+Ivanovo	3000	1973	8	1
+Ivanishchi	1774	1427	5	5
+Imeni Vorovskogo	1724	2119	5	5
+Il’inskoye-Khovanskoye	2973	766	5	1
+Gus’-Zheleznyy	1058	2166	5	4
+Gus’-Khrustal’nyy	1612	1650	7	5
+Gusevskiy	1662	1563	5	5
+Golovino	1961	1425	5	5
+Gavrilov Posad	2559	1120	6	1
+Erleks	1602	1385	4	5
+Dobryatino	1505	2319	5	5
+Dmitrovskiy Pogost	1313	834	5	3
+Chuchkovo	270	2447	6	4
+Cherusti	1550	1011	5	3
+Bogolyubovo	2191	1523	6	5
+Berendeyevo	2601	22	5	6
+Beloomut	945	339	6	3
+Belaya Rechka	2285	407	5	5
+Bavleny	2394	565	5	5
+Baksheyevo	1709	877	5	3
+Bagramovo	723	452	5	4
+Avsyunino	1565	123	6	3
+Arkhipovka	2663	2254	5	1
+Ardab’yevo	1064	2657	4	4
+Anopino	1698	1667	5	5
+Andreyevo	1947	2151	6	5
+Muromtsevo	1931	1907	5	5
+Ivanovskoye	2868	31	5	6
+Kolenovo	2954	192	4	6
+Raduzhnyy	2004	1339	6	5
+Snopok Noviy	1770	160	5	3

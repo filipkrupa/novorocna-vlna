@@ -1,0 +1,24 @@
+Gansu	Heilongjiang
+Dangchengwan	500	2041	0	0
+Yuanquan	1500	2800	0	0
+Yangjiaqiao	1126	1664	0	0
+Xihu	1538	1991	0	0
+Wudun	1170	1805	0	0
+Tashi	1263	2980	0	0
+Qili	1115	1609	0	0
+Mengjiaqiao	1181	1616	0	0
+Liuyuan	2102	2502	0	0
+Huangqu	1278	1703	0	0
+Guazhou	1464	2671	0	0
+Dunhuang	1167	1683	8	0
+Dongbatu	1063	2706	0	0
+Sanwei	1151	1701	0	0
+Suzhou	1164	1640	0	0
+Lüjiabao	1190	1702	0	0
+Guojiabao	1196	1765	0	0
+Zhuanqukou	1247	1742	0	0
+Nancha	1410	2663	0	0
+Huancheng	1528	2766	0	0
+Shazhou	1138	1662	0	0
+Hongliuwan	632	1337	0	0
+Duobagou	752	482	0	1

@@ -1,0 +1,24 @@
+Alagoas
+Satuba	2437	176	7	0
+São Miguel dos Milagres	2734	627	6	0
+São Luís do Quitunde	2682	439	7	0
+Santa Luzia do Norte	2397	178	6	0
+Roteiro	2167	22	6	0
+Rio Largo	2522	147	7	0
+Porto de Pedras	2842	705	6	0
+Porto Calvo	2955	602	7	0
+Pilar	2403	43	7	0
+Passo de Camaragibe	2762	507	6	0
+Paripueira	2535	448	6	0
+Murici	2693	57	7	0
+Messias	2617	158	6	0
+Matriz de Camaragibe	2848	467	7	0
+Marechal Deodoro	2290	105	7	0
+Maragogi	2988	778	7	0
+Maceió	2334	265	9	0
+Joaquim Gomes	2867	252	6	0
+Japaratinga	2912	742	6	0
+Flexeiras	2802	219	6	0
+Coqueiro Seco	2362	197	6	0
+Barra de São Miguel	2160	92	6	0
+Barra de Santo Antônio	2595	493	6	0

@@ -1,0 +1,8 @@
+East Kalimantan	North Kalimantan
+Ujoh Bilang	550	1250	0	0
+Long Pujungan	2588	1795	0	1
+Longnawang	1789	901	0	1
+Data Dian	2017	1259	0	1
+Long Peso	2690	2785	0	1
+Long Bang	2848	2905	0	1
+Sungaiboh	1639	1233	0	1

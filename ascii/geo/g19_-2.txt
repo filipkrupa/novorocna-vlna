@@ -1,0 +1,68 @@
+Scotland
+Wick	1439	2906	6	0
+Ullapool	899	840	5	0
+Thurso	1593	2474	6	0
+Tain	812	1945	5	0
+Stromness	1965	2704	5	0
+Strathpeffer	585	1458	5	0
+Rothes	526	2793	5	0
+Rosemarkie	592	1885	4	0
+Portgordon	664	2986	5	0
+North Kessock	503	1752	5	0
+Newtonmore	66	1879	5	0
+Nairn	581	2120	6	0
+Muir of Ord	520	1541	5	0
+Milton	339	1495	5	0
+Mallaig	3	169	5	0
+Lossiemouth	721	2717	6	0
+Lhanbryde	635	2782	5	0
+Lairg	1024	1600	5	0
+Kyle of Lochalsh	284	289	4	0
+Kirkhill	477	1587	4	0
+Kinloss	635	2430	5	0
+Kingussie	80	1948	5	0
+Inverness	479	1776	7	0
+Invergordon	689	1833	6	0
+Hopeman	707	2566	5	0
+Helmsdale	1117	2347	4	0
+Halkirk	1512	2508	5	0
+Grantown on Spey	331	2391	5	0
+Golspie	973	2022	5	0
+Garmouth	665	2891	4	0
+Fortrose	581	1867	5	0
+Fort Augustus	143	1318	4	0
+Forres	610	2379	6	0
+Fochabers	614	2901	5	0
+Findhorn	657	2392	5	0
+Evanton	664	1660	5	0
+Elgin	649	2682	7	0
+Dufftown	446	2873	5	0
+Drumnadrochit	334	1520	5	0
+Dornoch	880	1971	5	0
+Dingwall	595	1573	6	0
+Croy	517	1967	4	0
+Cromarty	681	1966	5	0
+Conon Bridge	566	1563	5	0
+Castletown	1593	2612	5	0
+Burghead	701	2510	5	0
+Brora	1010	2148	5	0
+Broadford	242	89	5	0
+Bowertower	1533	2683	4	0
+Boat of Garten	250	2244	4	0
+Beauly	483	1539	5	0
+Ballater	50	2962	5	0
+Balintore	755	2088	5	0
+Avoch	569	1823	5	0
+Aviemore	196	2174	5	0
+Auldearn	575	2196	4	0
+Ardersier	567	1962	5	0
+Alness	696	1745	6	0
+Charlestown of Aberlour	471	2775	5	0
+Nethy Bridge	265	2344	4	0
+Smithton	480	1849	5	0
+Culloden	487	1859	6	0
+Balloch	492	1883	5	0
+Milton of Leys	451	1824	5	0
+Mosstodloch	625	2878	5	0
+Maryburgh	574	1558	5	0
+Westhill	473	1851	6	0

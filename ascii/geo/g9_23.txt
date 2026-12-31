@@ -1,0 +1,42 @@
+Balochistan	Punjab	Sindh
+Adilpur	937	319	6	2
+Zahir Pir	1813	1523	7	1
+Yazman	2121	2745	7	1
+Ubauro	1164	731	7	2
+Shujaabad	2881	2293	8	1
+Shahr Sultan	2575	2022	6	1
+Saddiqabad	1309	1127	8	1
+Rojhan	1687	954	6	1
+Rajanpur	2104	1330	7	1
+Rahim Yar Khan	1420	1303	8	1
+Pano Aqil	856	111	8	2
+Mirpur Mathelo	1021	549	7	2
+Lodhran	2534	2632	8	1
+Kot Samaba	1552	1468	7	1
+Kohlu	2903	231	6	0
+Khanpur	1647	1657	8	1
+Khanpur Mahar	841	413	7	2
+Khangarh	2914	2161	7	1
+Khairpur	1064	704	7	2
+Kashmor	1433	584	7	2
+Kandhkot	1246	180	7	2
+Kahror Pakka	2624	2914	7	1
+Jatoi Shimali	2518	1845	7	1
+Jampur	2642	1595	8	1
+Jalalpur Pirwala	2505	2222	8	1
+Ghotki	1004	316	8	2
+Ghauspur	1139	82	7	2
+Dunyapur	2803	2743	7	1
+Dhanot	2580	2752	6	1
+Dera Bugti	2036	158	6	0
+Dajal	2558	1376	8	1
+Barkhan	2898	526	6	0
+Bahawalpur	2398	2675	9	1
+Alipur	2382	1911	7	1
+Ahmadpur East	2143	2258	8	1
+Ali Pur	1516	1123	6	1
+Adam Sohaba	1364	1194	6	1
+Allah Abad	1933	1967	6	1
+Noorabad	848	540	5	2
+Daharki	1054	702	7	2
+Zahir Peer Mamay Wala	2177	2354	7	1

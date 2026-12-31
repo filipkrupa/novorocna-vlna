@@ -1,0 +1,11 @@
+	Abai Region	Zhetysu Region
+Zhansugurov	397	1503	0	2
+Usharal	1169	2943	0	2
+Taldykorgan	16	374	8	2
+Sarykamys	2783	717	6	0
+Sarqant	413	1917	7	2
+Mulaly	451	315	4	2
+Matay	900	720	6	2
+Lepsi	1234	940	5	2
+Ayagoz	2964	2434	7	1
+Aqtoghay	1951	1676	6	1

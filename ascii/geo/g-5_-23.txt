@@ -1,0 +1,6 @@
+Beni Department	La Paz Department
+Santa Rosa de Yacuma	923	2207	6	0
+Rurrenabaque	559	1472	6	0
+Reyes	705	1664	6	0
+Ixiamas	1232	872	6	1
+San Borja	148	2250	7	0

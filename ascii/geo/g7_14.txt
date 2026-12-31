@@ -1,0 +1,4 @@
+'Asir Region	Mecca Region	Riyadh Region
+Al Khurmah	911	31	7	1
+Afif	2907	917	7	2
+Ranyah	250	848	7	0

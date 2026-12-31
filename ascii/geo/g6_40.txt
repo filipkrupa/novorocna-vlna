@@ -1,0 +1,90 @@
+Cagayan Valley	Cordillera	Ilocos
+Vintar	228	647	6	2
+Uyugan	2350	1938	5	0
+Tapel	289	2029	5	0
+Tabug	34	549	5	2
+Solsona	93	770	5	2
+Sarrat	157	647	6	2
+Santa Teresita	247	1913	5	0
+Santa Praxedes	567	1000	6	0
+Santa Maria	141	1665	5	0
+Santa Marcela	283	1433	0	1
+Santa Cruz	516	1311	5	0
+Santa Ana	470	2148	6	0
+San Nicolas	172	595	7	2
+San Lorenzo	132	630	5	2
+Sanchez-Mira	562	1232	7	0
+Sabtang	2336	1872	5	0
+Quiling	68	544	5	2
+Paddaya	324	1739	6	0
+San Vicente	507	2150	5	0
+Piddig	166	718	5	2
+Pattao	247	1815	5	0
+Pasuquin	333	618	6	2
+Paoay	62	522	5	2
+Pamplona	466	1341	5	0
+Palagao Norte	44	1719	5	0
+Pagudpud	562	787	6	2
+Padong	54	754	5	2
+Paddaya	313	1768	5	0
+Namuac	611	1166	5	0
+Nagbacalan	116	523	5	2
+Nabannagan West	72	1536	5	0
+Maxingal	215	1668	5	0
+Maura	354	1650	6	0
+Marcos	52	690	0	2
+Mahatao	2416	1947	5	0
+Magapit	137	1669	6	0
+Mabuttal East	376	1515	5	0
+Luna	326	1354	0	1
+Lucban	336	1431	5	0
+Lasam	65	1601	6	0
+Laoag	198	596	8	2
+Kabugao	17	1182	5	1
+Ivana	2370	1915	5	0
+Itbud	2367	1961	4	0
+Itbayat	2787	1842	5	0
+Guiddam	335	1466	5	0
+Gonzaga	259	1995	6	0
+Gattaran	62	1644	5	0
+Flora	216	1418	6	1
+Dumalneg	525	809	0	2
+Dingras	103	697	6	2
+Davila	473	576	5	2
+Currimao	18	488	0	2
+Claveria	607	1083	6	0
+Catayauan	161	1653	6	0
+Casambalangan	376	2127	5	0
+Carasi	199	868	5	2
+Capissayan Sur	51	1818	5	0
+Camalaniugan	274	1675	0	0
+Calog Norte	364	1385	5	0
+Callaguip	71	487	5	2
+Calaoagan	43	1723	5	0
+Calanasan	255	1034	0	1
+Cabiraoan	324	2086	5	0
+Cabaritan East	418	1489	6	0
+Burgos	517	645	0	2
+Bukig	309	1618	5	0
+Buguey	288	1833	5	0
+Bisagu	329	1629	5	0
+Binalan	328	1545	5	0
+Bil-Loca	87	569	5	2
+Batac City	55	565	7	2
+Basco	2449	1970	6	0
+Barong	58	734	5	2
+Bangui	538	767	5	2
+Bangag	297	1561	5	0
+Ballesteros	413	1515	6	0
+Bagumbayan	194	1663	5	0
+Bagu	424	1356	5	0
+Backiling	287	1585	5	0
+Bacarra	253	612	6	2
+Baay	119	575	5	2
+Aparri	357	1641	7	0
+Allacapan	226	1556	5	0
+Alannay	61	1586	5	0
+Adams	467	900	5	2
+Abulug	445	1453	5	0
+Macanaya	345	1645	6	0
+Punta	358	1635	6	0

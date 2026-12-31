@@ -1,0 +1,6 @@
+Banaadir	Lower Shabeelle	Middle Shabele
+Mogadishu	2037	344	9	0
+Mahaddayweyne	2973	535	6	2
+Jawhar	2781	500	7	2
+Cadale	2760	1322	6	2
+Afgooye	2138	121	7	1

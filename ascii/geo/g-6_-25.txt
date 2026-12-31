@@ -1,0 +1,82 @@
+Arequipa	Ayacucho
+Yauca	2339	473	0	0
+Yanaquihua	2225	2124	4	0
+Viraco	2343	2475	0	0
+Velinga	2726	1978	3	0
+Urasqui	1968	1826	4	0
+Uñón	2272	2567	4	0
+Toro	2736	2071	4	0
+Tomepampa	2827	2169	4	0
+Tocota	2341	909	3	0
+Tipán	2277	2498	4	0
+Taurisma	2825	2150	4	0
+Tauria	2646	1768	4	0
+Santa Rita de Siguas	1504	2913	6	0
+Santa Isabel de Sihuas	1679	2899	0	0
+San José de Ushua	2775	1773	3	1
+San José	1382	2263	0	0
+San Jacinto	1409	2293	5	0
+San Gregorio	1427	2284	0	0
+Sancos	2937	1048	4	1
+Sayla	2680	1778	0	0
+Quilcata	2754	1549	4	1
+Quilca	1283	2575	4	0
+Quicacha	2374	1202	4	0
+Pullo	2790	1173	4	1
+Puyca	2941	2308	4	0
+Puerto de Lomas	2431	150	0	0
+Pausa	2720	1654	0	1
+Pampacolca	2287	2426	0	0
+Oyolo	2821	1815	4	1
+Orcopampa	2734	2658	6	0
+Ocoña	1567	1892	0	0
+Mungui	2817	2094	4	0
+Mollendo	977	2985	7	0
+Marcabamba	2849	1658	4	1
+Machaguay	2351	2494	4	0
+Lluta	1985	2986	6	0
+La Planchada	1599	1778	4	0
+La Pampa	1386	2301	0	0
+Lampa	2816	1651	4	1
+Bella Unión	2550	342	0	0
+Jaquí	2523	558	0	0
+Ispacas	2242	2081	5	0
+Islay (Matarani)	1004	2899	6	0
+Iray	2146	2370	4	0
+Iquipi	2060	1869	4	0
+Incuyo	2751	1429	5	1
+Huaynacotas	2873	2190	5	0
+Huancarqui	1904	2527	0	0
+Huambo	2270	2892	4	0
+El Cardo	1397	2273	5	0
+Cotahuasi	2787	2111	0	0
+Cosos	1942	2513	4	0
+Corire	1776	2529	0	0
+Corculla	2738	1800	4	1
+Coracora	2967	1217	6	1
+Colta	2837	1706	4	1
+Chuquibamba	2162	2346	0	0
+Chumpi	2905	1252	0	1
+Choco	2423	2871	4	0
+Chilcaymarca	2714	2622	0	0
+Chichas	2453	2081	4	0
+Charcana	2759	1929	4	0
+Chala	2134	753	0	0
+Chachas	2499	2730	4	0
+Camaná	1376	2289	6	0
+Cahuacho	2494	1521	4	0
+Ayo	2318	2726	4	0
+Ayahuasi	2853	2257	4	0
+Atiquipa	2204	636	3	0
+Atico	1791	1378	4	0
+Arirahua	2335	2063	5	0
+Aplao	1924	2506	0	0
+Andaray	2203	2139	4	0
+Andahua	2501	2643	0	0
+San Javier de Alpabamba	2943	1678	3	1
+Alca	2865	2235	4	0
+Achanizo	2195	1033	4	0
+Acarí	2576	386	6	0
+Salamanca	2495	2166	4	0
+El Pedregal	1637	2808	7	0
+Pararca	2783	1536	0	1

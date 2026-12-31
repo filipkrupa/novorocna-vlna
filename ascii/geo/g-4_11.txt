@@ -1,0 +1,32 @@
+Mbeya	Muchinga	Njombe	Northern Region	Ruvuma	Songwe
+Karonga	2067	933	7	3
+Chitipa	2298	270	7	3
+Rumphi	981	857	7	3
+Nkhata Bay	393	1291	6	3
+Mzuzu	534	1021	8	3
+Mzimba	100	600	7	3
+Livingstonia	1394	1108	6	3
+Tukuyu	2750	650	7	0
+Njombe	2651	1772	7	2
+Mwaya	2450	950	6	0
+Mtwango	2983	1800	6	2
+Mlangali	2217	1517	6	2
+Masoko	2667	750	6	0
+Mahanje	2067	2333	6	4
+Kyela	2417	850	7	0
+Kiwira	2827	542	7	0
+Katumba	2767	617	8	0
+Kandete	2850	800	6	0
+Itumba	2600	183	6	5
+Ipinda	2517	900	6	0
+Ilembo	2750	383	5	0
+Tingi	700	2033	6	4
+Songea	1317	2650	8	4
+Mbinga	1067	2017	7	4
+Mbamba Bay	717	1767	6	4
+Matiri	1250	1900	6	4
+Maposeni	1417	2400	7	4
+Manda	1533	1583	6	2
+Liuli	917	1633	6	4
+Kigonsera	1200	2050	7	4
+Chama	787	152	6	1

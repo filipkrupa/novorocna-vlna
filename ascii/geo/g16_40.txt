@@ -1,0 +1,31 @@
+Inner Mongolia
+Zhalantun	9	2737	8	0
+Yuanlin	1885	1387	0	0
+Yitulihe	2635	1568	0	0
+Yakeshi	1283	733	8	0
+Xiniqi	2385	1698	0	0
+Woniuhe	101	2658	0	0
+Wenkutu	1446	2484	0	0
+Tulihe	2484	1674	0	0
+Sugehe	167	1233	0	0
+Shangkuli	2256	462	0	0
+Sanhe	2449	105	0	0
+Muyuan	1401	1124	0	0
+Mianduhe	1100	1033	0	0
+E’erguna	2224	171	7	0
+Keyihe	2639	2497	0	0
+Genhe	2783	1517	7	0
+Derbur	2992	1058	0	0
+Balin	310	2326	0	0
+Xingong	1290	706	0	0
+Xinghua	14	2698	0	0
+Haolibao	2735	1470	0	0
+Hake	1187	70	0	0
+Chuoyuan	304	1314	0	0
+Kudu’er	2030	1614	0	0
+Meitian	1501	1450	0	0
+Wu’erqihan	1578	1389	0	0
+Wunu’er	864	1240	0	0
+Halasu	112	2419	0	0
+Elunchun Minzu	174	2363	0	0
+Boketu	757	1910	0	0

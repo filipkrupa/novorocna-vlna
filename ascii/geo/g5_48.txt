@@ -1,0 +1,8 @@
+Saipan
+Saipan	212	1755	7	0
+Capitol Hill Village	208	1753	5	0
+Garapan	211	1720	5	0
+Chalan Laulau Village	181	1714	5	0
+Chalan Piao village	141	1700	5	0
+Fananganan village	205	1728	5	0
+I Liyang	193	1717	5	0

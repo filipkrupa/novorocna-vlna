@@ -1,0 +1,4 @@
+Ennedi-Est	Ennedi-Ouest	Wadi Fira
+Iriba	117	1250	7	2
+Fada	2192	581	6	1
+Amdjarass	1067	1835	7	0

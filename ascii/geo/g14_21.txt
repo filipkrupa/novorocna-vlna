@@ -1,0 +1,5 @@
+Kyzylorda	Navoiy Region
+Tasbuget	2770	2555	6	0
+Qyzylorda	2853	2509	8	0
+Belköl	2814	2588	5	0
+Uchquduq Shahri	150	552	0	1

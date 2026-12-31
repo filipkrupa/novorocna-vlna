@@ -1,0 +1,27 @@
+Bamako	Koulikoro	Ségou
+Toubakoura	1464	1617	7	1
+Sokolo	2733	2878	6	2
+Siribala Coro	2043	2893	7	2
+Sirakoro Méguétana	564	1084	7	1
+Sibi	376	663	7	1
+Sagala	2113	2271	0	2
+Ségou	1440	2741	8	2
+Molodo	2237	2977	0	2
+Markala	1684	2926	7	2
+Moribabougou	687	1136	7	1
+Koulikoro	863	1440	7	1
+Koula	1114	1348	0	1
+Kolokani	1574	967	7	1
+Kènènkoun	1106	1757	0	1
+Kati	741	932	8	1
+Pèlèngana	1427	2778	7	2
+Fana	779	2044	7	1
+Faladié	1137	664	5	1
+Doumba	1104	1389	0	1
+Dougabougou	1820	2879	7	2
+Dioïla	487	2197	7	1
+Barouéli	1077	2169	0	2
+Banamba	1548	1552	7	1
+Bamako	609	1025	9	0
+Dialakorodji	704	1035	7	1
+Sangarébougou	706	1097	7	1

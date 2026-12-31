@@ -1,0 +1,108 @@
+KwaZulu-Natal	Lubombo Region	Mpumalanga	Shiselweni
+Nsoko	2971	1942	5	1
+Nhlangano	2888	1198	6	3
+Lavumisa	2690	1892	5	3
+Hluti	2779	1587	6	3
+Westbrook	408	1165	5	0
+Weenen	1151	77	6	0
+Waterval	2217	267	5	0
+Wasbank	1687	107	5	0
+Wartburg	568	576	0	0
+Wakkerstroom	2645	144	6	2
+Waay Hoek	1467	100	5	0
+Vryheid	2230	792	8	0
+Utrecht	2341	322	6	0
+eMdloti	337	1121	5	0
+Ulundi	1665	1416	7	0
+Tugela Ferry	1254	451	0	0
+Tugela	821	1417	5	0
+Tongaat	426	1116	7	0
+Sundumbili	866	1398	6	0
+KwaDukuza	672	1290	8	0
+Shakaskraal	551	1215	7	0
+Saint Lucia	1624	2412	5	0
+Richmond	128	272	7	0
+Richards Bay	1217	2038	8	0
+Pongola	2622	1619	5	0
+Solomon Linda	1446	426	5	0
+Pinetown	179	887	8	0
+Piet Retief	2993	813	7	2
+Pietermaritzburg	383	393	9	0
+Paulpietersburg	2576	817	6	0
+Nqutu	1788	675	6	0
+Nongoma	2090	1648	6	0
+Nondweni	1808	820	6	0
+Nkandla	1379	1091	6	0
+New Hanover	645	528	6	0
+Ndwedwe	483	927	0	0
+Mtunzini	1043	1754	5	0
+Mtubatuba	1582	2185	7	0
+Mpumalanga	187	636	8	0
+Mpophomeni	432	186	7	0
+Mondlo	2017	718	7	0
+eMkhuze	2379	2034	6	0
+Mkuze	2384	2039	0	0
+Melmoth	1413	1398	6	0
+Mahlabatini	1741	1441	5	0
+Louwsburg	2421	1289	6	0
+Lidgetton	560	100	6	0
+La Mercy	361	1131	5	0
+KwaMbonambi	1402	2089	5	0
+Kranskop	1033	867	5	0
+Jozini	2570	2067	0	0
+Ingwavuma	2867	1997	5	0
+Inanda	386	928	6	0
+Howick	522	231	7	0
+Hopewell	208	396	6	0
+Hluhluwe	1981	2268	6	0
+Hlobane	2283	1001	6	0
+Hlabisa	1855	1877	5	0
+Hilton	445	301	5	0
+Greytown	936	593	7	0
+Glencoe	1822	147	7	0
+KwaGingindlovu	973	1582	5	0
+Felixton	1170	1891	5	0
+eSikhaleni	1129	1900	7	0
+Eshowe	1114	1470	6	0
+Empangeni	1238	1893	7	0
+Ekuvukeni	1532	155	6	0
+Durban	142	1029	9	0
+Dundee	1833	234	7	0
+Dirkiesdorp	2826	405	5	2
+Darnall	733	1358	6	0
+Dannhauser	1985	57	6	0
+Dalton	659	631	5	0
+Coronation	2333	1050	6	0
+Cato Ridge	267	583	6	0
+Camperdown	271	543	5	0
+Botha’s Hill	282	733	5	0
+Berea	148	993	6	0
+Ballitoville	461	1214	7	0
+Babanango	1623	1085	5	0
+Albert Falls	560	433	6	0
+Mandeni	853	1414	7	0
+Trust Feed	600	543	6	0
+Ntuzuma	261	949	8	0
+Ncotshane	2658	1580	7	0
+Tongaat Beach	386	1153	6	0
+Cool Air	636	634	5	0
+Hlalanathi	2509	2183	5	0
+Loss	1895	821	5	0
+Ocean Drive-In	410	1147	5	0
+Thembalethu	2383	2028	5	0
+Hambanathi	446	1105	5	0
+Drummond	244	690	5	0
+Randgate	1601	2218	5	0
+Glen Mill	706	1140	5	0
+Mpungamhlophe	1733	1253	5	0
+Emona	446	1097	5	0
+Greylands	472	1154	5	0
+Ashburton	333	455	5	0
+Emaqeleni	1074	1707	5	0
+Ezibomvu	1910	779	5	0
+Nkongolwane	2311	1039	5	0
+Hazelmere	403	1044	6	0
+Kgwaripe	1630	2349	6	0
+Frischgewaagd	2610	955	6	0
+KwaNgema	2989	486	5	2
+Ngema Tribal Trust	2927	542	6	2

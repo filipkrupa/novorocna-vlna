@@ -1,0 +1,9 @@
+Lakshadweep
+Kavaratti	1567	642	6	0
+Kalpeni	1083	1643	6	0
+Andrott	1812	1674	6	0
+Amini	2114	719	6	0
+Agatti	1835	182	6	0
+Kadmat	2225	775	6	0
+Kiltan	2486	1004	6	0
+Chetlat	2688	710	5	0

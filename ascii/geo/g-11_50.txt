@@ -1,0 +1,113 @@
+New South Wales
+Wingham	1133	2370	6	0
+Whitebridge	26	1716	5	0
+Werris Creek	1651	649	5	0
+Wauchope	1542	2726	6	0
+Walcha	2015	1593	5	0
+Vacy	468	1569	4	0
+Uralla	2359	1501	5	0
+Upper Lansdowne	1289	2466	4	0
+Tuncurry	826	2499	6	0
+Tinonee	1064	2414	5	0
+Teralba	33	1600	5	0
+Telegraph Point	1675	2801	4	0
+Tea Gardens	336	2154	5	0
+Tarro	200	1667	5	0
+Taree	1089	2454	6	0
+Tamworth	1910	929	7	0
+Stuarts Point	2179	2993	5	0
+Stroud	596	1967	5	0
+Smithtown	1986	2945	4	0
+Singleton	433	1166	6	0
+Scone	950	869	6	0
+Sancrox	1568	2801	4	0
+Raworth	267	1617	5	0
+Raleigh	2560	2971	4	0
+Rainbow Flat	967	2483	4	0
+Quirindi	1492	679	5	0
+Port Macquarie	1569	2909	7	0
+Phillip	1867	850	5	0
+Paxton	94	1285	5	0
+Paterson	394	1616	5	0
+Old Bar	1031	2588	6	0
+Nundle	1535	1126	4	0
+North Haven	1363	2814	5	0
+Newcastle	70	1780	8	0
+Nambucca	2367	2983	6	0
+Nabiac	902	2376	5	0
+Muswellbrook	739	890	6	0
+Murrurundi	1236	836	5	0
+Mulbring	95	1485	4	0
+Moore	2007	910	5	0
+Moonbi	1982	1071	5	0
+Millfield	111	1261	5	0
+Merriwa	861	356	5	0
+Manilla	2253	720	5	0
+Maitland	267	1557	7	0
+Macksville	2292	2920	5	0
+Loomberah	1717	1019	4	0
+Camden Haven	1355	2795	5	0
+Kundabung	1791	2832	4	0
+Kootingal	1941	1054	5	0
+Kew	1364	2727	5	0
+Kendall	1367	2704	5	0
+Kempsey	1921	2831	6	0
+Holmesville	83	1583	5	0
+Heddon Greta	198	1513	5	0
+Hawks Nest	332	2178	5	0
+Harrington	1117	2659	5	0
+Guyra	2783	1668	5	0
+Gunnedah	2019	258	6	0
+Green Hill	1941	2802	5	0
+Gloucester	992	1963	5	0
+Glenreagh	2947	2979	5	0
+Frederickton	1963	2875	5	0
+Forster	819	2517	6	0
+Failford	908	2446	4	0
+Duri	1786	822	4	0
+Dungog	596	1752	5	0
+Dunbogan	1350	2817	5	0
+Dorrigo	2659	2714	5	0
+Denman	612	689	5	0
+Curlewis	1883	267	5	0
+Cundletown	1106	2521	5	0
+Crescent Head	1811	2973	5	0
+Coopernook	1175	2611	4	0
+Clarence Town	416	1778	5	0
+Cessnock	168	1356	7	0
+Bundarra	2828	1076	4	0
+Bulahdelah	593	2212	5	0
+Broke	249	1104	4	0
+Bowraville	2350	2851	5	0
+Boggabri	2290	41	5	0
+Blair Athol	2350	200	5	0
+Beresfield	200	1650	5	0
+Bellingen	2547	2899	6	0
+Beechwood	1564	2677	4	0
+Barraba	2615	609	5	0
+Armidale	2499	1666	7	0
+Aldavilla	1918	2768	5	0
+Aberdeen	834	890	5	0
+Morpeth	267	1633	5	0
+New Lambton	72	1708	6	0
+Lovedale	229	1365	4	0
+Smiths Lake	620	2503	5	0
+Bonny Hills	1409	2839	5	0
+Coomba Park	762	2457	4	0
+Diamond Beach	956	2535	5	0
+Fingal Bay	250	2171	5	0
+Hallidays Point	934	2501	4	0
+Lake Cathie	1448	2855	5	0
+Scotts Head	2252	2996	5	0
+Wallabi Point	1005	2568	4	0
+Lansdowne	1217	2535	4	0
+North Rothbury	307	1344	5	0
+Collombatti	2019	2825	4	0
+Nulkaba	190	1348	4	0
+West Kempsey	1942	2828	6	0
+Singleton Heights	458	1161	6	0
+Black Head	928	2535	5	0
+Wattle Ponds	480	1194	5	0
+Cliftleigh	209	1515	5	0
+Kearsley	146	1399	5	0
+Chisholm	241	1635	6	0

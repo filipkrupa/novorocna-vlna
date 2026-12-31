@@ -1,0 +1,117 @@
+Beni Mellal-Khenifra	Casablanca-Settat	Drâa-Tafilalet	Marrakesh-Safi	Souss-Massa
+Setti Fatma	1225	1322	7	3
+Youssoufia	2246	471	7	3
+Touama	1535	1507	0	3
+Tlet Sidi Bouguedra	2255	19	5	3
+Tlet Ighoud	1860	118	5	3
+Tizguine	1228	684	0	3
+Tiout	389	304	0	4
+Timoulilt	2204	2533	0	0
+Tifni	1628	2059	0	0
+Telouet	1289	1762	0	2
+Taznakht	578	1797	6	2
+Tazemmourt	409	171	0	4
+Taroudant	470	123	7	4
+Taounza	2094	2394	0	0
+Tameslouht	1495	902	6	3
+Tamallalt	1819	1486	6	3
+Taliouine	529	1087	6	4
+Talat-n-Ya’qoub	989	811	6	3
+Tahannout	1352	1050	6	3
+Tabount	903	2084	7	2
+Tabia	2030	2200	0	0
+Tabia	35	123	0	4
+Tabant	1653	2590	0	0
+Souq at Tlata des Loulad	2995	1880	6	1
+Souq Sebt Oulad Nemma	2297	2297	7	0
+Souq Al Had Bradya	2449	2463	6	0
+Foum Jam’a	1962	2016	6	0
+Skoura	1063	2448	6	2
+Skhour Rehamna	2482	1085	6	3
+Sidi Zouine	1669	655	6	3
+Sidi Smai’il	2825	489	6	1
+Sidi Rahhal	1650	1527	6	3
+Sidi Moussa	2272	1799	0	3
+Sidi Lamine	2908	2949	0	0
+Sidi Jaber	2390	2579	6	0
+Sidi Bou Othmane	1902	1058	6	3
+Sidi Bou Lanouar	2860	2120	6	0
+Sidi Bennour	2652	572	7	1
+Sidi Abdallah	2535	1168	0	3
+Aç-çahrij	1805	1854	5	3
+Oulad Yaïch	2435	2676	6	0
+Oulad Saïd	2968	1187	5	1
+Oulad Embarek	2272	2550	6	0
+Oulad Barhil	640	531	7	4
+Oulad Ayad	2200	2200	7	0
+Oukaïmedene	1206	1139	6	3
+Oued Zem	2863	2426	8	0
+Ouarzazate	919	2107	7	2
+Moulay Brahim	1288	1032	5	3
+Marrakesh	1634	1000	9	3
+Ifrane	1702	2651	6	0
+Lake Lalla Takerkoust	1362	866	6	3
+Khouribga	2881	2094	8	0
+Kasba Tadla	2598	2732	7	0
+Jamaat Shaim	2347	158	6	3
+Isseksi	2230	2723	0	0
+Ighram	89	540	6	4
+Imi-n-Tanout	1172	153	7	3
+Iguidi	838	1097	0	4
+Zerkten	1445	1608	0	3
+Oulad Frej	2960	773	6	1
+Had Abdallah Rhiat	1519	1163	5	3
+Guisser	2766	1502	5	1
+Foum Zguid	88	2129	6	4
+Al Fqih Ben Çalah	2502	2312	8	0
+El Ksiba	2573	2981	7	0
+Zemamra	2623	298	6	1
+El Kelaa des Srarhna	2051	1589	8	3
+Kelaat Mgouna	1246	2867	6	2
+Al Brouj	2505	1808	7	1
+Arbaa Laaounate	2743	805	6	1
+Ouaoula	1870	2250	0	0
+Demnate	1734	1995	7	0
+Dar Ould Zidouh	2312	2095	6	0
+Chichaoua	1544	237	7	3
+Echemmaia Est	2081	375	7	3
+Bzou	2092	1952	6	0
+Boulaouane	2860	944	0	1
+Beni Mellal	2337	2650	8	0
+Ben Guerir	2241	1046	7	3
+Azilal	1962	2429	7	0
+Azgour	1138	685	0	3
+Assads	230	140	0	4
+Asni	1247	1021	6	3
+Arazane	503	394	0	4
+Aoulouz	673	819	6	4
+Amizmiz	1217	768	6	3
+Amerzgane	1044	1790	0	2
+Amalou	192	251	0	4
+Ait Yazza	502	201	6	4
+Ait Ourir	1565	1338	7	3
+Agdz	694	2554	6	2
+Agadir Melloul	225	1204	0	4
+Afourer	2207	2462	6	0
+Adassil	1108	509	0	3
+Adar	141	628	0	4
+Abadou	1579	1687	0	3
+Tidili Mesfioua	1466	1388	0	3
+Boujniba	2900	2225	6	0
+Sidi Abdallah Ghiat	1523	1167	0	3
+Tamansourt	1755	890	7	3
+Aghmat	1422	1199	5	3
+Sidi Ahmed	2208	509	6	3
+Sebt El Maarif	2501	425	5	1
+Loudaya	1633	751	6	3
+Zawit Al Bour	675	826	0	4
+Ighram Laalam	2524	2850	6	0
+Ouaouizeght	2159	2646	6	0
+Hattane	2841	2200	6	0
+Bejaâd	2771	2608	7	0
+Oulad Amrane	2393	480	5	1
+Ras El Aïn	2983	1602	6	1
+Oulad M'Rah	2913	1736	6	1
+M'Nabha	1867	818	5	3
+Méchouar-Kasba	1601	1013	6	3
+Laâttaouia	1835	1686	7	3

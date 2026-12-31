@@ -1,0 +1,29 @@
+Hokkaido	Sakhalin Oblast
+Wakkanai	409	674	7	0
+Toyotomi	102	775	6	0
+Oshidomari	242	211	5	0
+Makubetsu	371	821	7	0
+Kafukamura	302	41	5	0
+Horonobe	17	851	5	0
+Hamatonbetsu	133	1383	6	0
+Rishiri Town	159	196	5	0
+Karibetsu	248	1126	5	0
+Yuzhno-Sakhalinsk	1954	1736	8	1
+Yablochnyy	2152	1057	5	1
+Vzmor’ye	2850	1516	5	1
+Uglezavodsk	2324	1633	5	1
+Troitskoye	1920	1638	5	1
+Tomari	2766	1066	6	1
+Sokol	2244	1754	5	1
+Sinegorsk	2172	1518	5	1
+Shebunino	1428	858	5	1
+Pravda	1941	1008	5	1
+Novikovo	1365	2367	5	1
+Nevel’sk	1680	856	6	1
+Korsakov	1634	1783	7	1
+Kholmsk	2046	1049	7	1
+Gornozavodsk	1561	842	6	1
+Dolinsk	2328	1796	6	1
+Chekhov	2450	992	6	1
+Bykov	2318	1566	6	1
+Aniva	1716	1532	6	1

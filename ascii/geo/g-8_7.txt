@@ -1,0 +1,7 @@
+Ghanzi	Kgalagadi	Kweneng
+Lehututu	85	830	5	1
+Kang	325	1788	6	1
+Hukuntsi	1	780	6	1
+Ghanzi	2302	646	6	0
+Dutlwe	17	2900	5	2
+Dekar	2467	933	5	0

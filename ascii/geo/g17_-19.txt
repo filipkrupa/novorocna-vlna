@@ -1,0 +1,4 @@
+Newfoundland and Labrador
+L'Anse-au-Loup	517	169	4	0
+St. Anthony	370	1403	5	0
+St. Lunaire-Griquet	517	1535	4	0

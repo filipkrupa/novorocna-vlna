@@ -1,0 +1,5 @@
+Eastern Cape
+Wesley	2681	340	5	0
+Peddie	2799	114	6	0
+Hamburg	2710	475	5	0
+East London	2985	912	8	0

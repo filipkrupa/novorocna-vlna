@@ -1,0 +1,214 @@
+Barisal Division	Dhaka Division	Khulna Division	Odisha	West Bengal
+Sātkhira	1708	2072	8	2
+Pirojpur	1580	2975	7	0
+Morrelgonj	1456	2856	7	2
+Mathba	1286	2959	7	0
+Kushtia	2903	2119	8	2
+Kālīganj	2410	2138	7	2
+Jhingergācha	2111	2091	7	2
+Sarankhola	1310	2791	7	2
+Bhātpāra Abhaynagar	2015	2439	7	2
+Kālia	2043	2631	7	2
+Bagerhat	1657	2791	8	2
+Narail	2155	2495	7	2
+Tungipara	1900	2903	8	1
+Tola Nurpur	2201	2184	6	2
+Shyāmnagar	2244	2194	5	2
+Shāhānpur	2753	2108	5	2
+Sāntala	2207	2177	5	2
+Samonta Bazar	2248	1784	6	2
+Salta	2249	2207	4	2
+Rāmkrishnapur	2222	2257	5	2
+Rahelāpur	2226	2220	5	2
+Phultala	1717	2512	7	2
+Nātna	2755	2015	4	2
+Mirāpur	2231	2186	5	2
+Kismat Rājāpur	2252	2247	5	2
+Kismat Ināyetpur	2243	2207	5	2
+Kifājtnagar	2239	2206	4	2
+Khojārhāt	2228	2197	5	2
+Kesabpur	1907	2220	7	2
+Kāyetkhāli	2210	2247	5	2
+Kashimpur	2232	2202	6	2
+Indurkani	1488	2969	5	0
+Ichhāli	2229	2241	5	2
+Hatalia	1468	2994	5	0
+Hashimpur	2218	2235	5	2
+Ghona	2227	2181	5	2
+Farīdpur	2606	2841	8	1
+Dihi Kanejpur	2216	2199	5	2
+Daulatdihi	2233	2173	6	2
+Dakshin Māgura	2778	2008	5	2
+Dākātia	2204	2196	5	2
+Dahārpāra	2243	2184	5	2
+Bijaynagar	2216	2181	5	2
+Nachnapāra	1172	2969	6	2
+Bamangrām	2769	2024	5	2
+Bahālnagar	2249	2197	4	2
+Āsānnagar	2744	2038	5	2
+Arpāra	2762	2021	5	2
+Khulna	1810	2564	9	2
+Jessore	2170	2214	8	2
+Taluker Char Doani	1140	2941	7	2
+Manoharpur	2235	2241	5	2
+Jalkar	2214	2269	5	2
+Ujalpur	2806	1624	6	2
+Nowlamary	2673	1989	5	2
+Char Para	2766	2106	5	2
+Magura	2487	2416	0	2
+Lakshmipur	2760	2120	6	2
+Bhanga	2392	2984	7	1
+Jessore Cantonment	2184	2176	6	2
+Uluberiya	1476	1099	8	4
+Titāgarh	1743	1373	8	4
+Tarakeswar	1886	1014	7	4
+Tamlūk	1301	926	7	4
+Tāki	1589	1933	7	4
+Rajpur Sonarpur	1438	1432	8	4
+Sonāmukhi	2305	413	7	4
+Siuri	2908	528	7	4
+Singur	1809	1229	7	4
+Shyamnagar	1833	1367	8	4
+Shrīrāmpur	1753	1342	8	4
+Shāntipur	2247	1433	8	4
+Sānkrāil	1550	1225	7	4
+Sainthia	2948	680	7	4
+Rishra	1724	1346	8	4
+Rānīganj	2616	131	8	4
+Rānāghāt	2176	1567	7	4
+Rāmjībanpur	1828	609	6	4
+Pātuli	2553	1265	6	4
+Pātrasāer	2197	533	6	4
+Pānihāti	1691	1374	8	4
+Pandua	2075	1286	7	4
+Navadwīp	2407	1369	8	4
+Naihāti	1894	1415	8	4
+Muragācha	2536	1394	6	4
+Memāri	2176	1097	7	4
+Medinīpur	1421	323	8	4
+Māyāpur	1417	1117	6	4
+Mahīshādal	1186	981	6	4
+Madhyamgram	1689	1446	8	4
+Madanpur	2006	1492	6	4
+Krishnanagar	2406	1491	8	4
+Konnagar	1705	1344	7	4
+Khardah	1719	1378	8	4
+Kharar	1722	678	6	4
+Kharagpur	1340	325	8	4
+Kātoya	2646	1133	7	4
+Karīmpur	2976	1619	6	4
+Kāndi	2959	1040	7	4
+Kāmārhāti	1671	1375	8	4
+Kalyani	1976	1434	7	4
+Kālna	2219	1363	7	4
+Kalaīkunda	1339	226	5	4
+Kakdwip	879	1191	7	4
+Kānchrāpāra	1960	1428	8	4
+Jaynagar Majilpur	1175	1420	7	4
+Jāmuria	2705	79	8	4
+Jaleshwar	802	222	7	3
+Jagatballabhpur	1680	1111	6	4
+Hugli	1909	1397	8	4
+Haringhāta	1965	1575	6	4
+Howrah	1577	1319	9	4
+Hālīsahar	1932	1419	8	4
+Hābra	1842	1656	8	4
+Guskhara	2493	735	7	4
+Gobārdānga	1877	1755	7	4
+Ghātāl	1662	734	7	4
+Fort Gloster	1504	1183	6	4
+Egra	899	538	7	4
+Durgapur	2516	308	9	4
+Dam Dam	1633	1423	8	4
+Dubrājpur	2790	376	7	4
+Digha	628	520	5	4
+Diamond Harbour	1193	1190	7	4
+Chandrakona	1733	517	7	4
+Chandannagar	1862	1368	8	4
+Canning	1314	1665	7	4
+Kolkata	1563	1363	9	4
+Bolpur	2663	697	7	4
+Bishnupur	2074	320	7	4
+Bhātpāra	1866	1401	8	4
+Bhadreswar	1824	1338	8	4
+Beliātor	2321	221	6	4
+Beldānga	2934	1260	7	4
+Basirhat City	1661	1855	8	4
+Baruipur	1365	1433	7	4
+Barjora	2428	290	6	4
+Barddhamān	2256	857	8	4
+Bārāsat	1722	1482	8	4
+Bārākpur	1766	1363	8	4
+Bānsbāria	1954	1401	8	4
+Bānkura	2232	72	8	4
+Bangaon	2046	1831	8	4
+Bāli	1649	1341	8	4
+Bāli Chak	1365	553	6	4
+Bakreswar	2883	373	5	4
+Budge Budge	1483	1182	7	4
+Baidyabāti	1785	1326	8	4
+Bagulā	2337	1641	7	4
+Badūria	1744	1787	7	4
+Arāmbāgh	1883	783	7	4
+Āmta	1583	1010	6	4
+Āmlāgora	1846	336	6	4
+Ahmadpur	2830	687	6	4
+Contai	780	749	7	4
+Haldia	1060	1110	8	4
+Srirāmpur	1948	1020	6	4
+Haripur	1936	1232	6	4
+Kesabpur	1968	1263	6	4
+Bāgnān	1933	1139	6	4
+Rāmnagar	1778	1246	6	4
+Begampur	1731	1258	6	4
+Jhingra	1699	1108	5	4
+Bankul	1669	1116	6	4
+Harinārāyanpur	1600	1112	5	4
+Parbatipur	1663	1222	6	4
+Bhandārdaha	1615	1192	6	4
+Dumjor	1620	1246	6	4
+Krishnapur	1670	1269	6	4
+Bankra	1603	1278	7	4
+Chakapara	1632	1349	7	4
+Mahiari	1588	1235	6	4
+Masila	1581	1233	6	4
+Dhulagari	1582	1171	7	4
+Pānchla	1537	1138	7	4
+Sāhāpur	1524	1167	6	4
+Raghudebbati	1526	1196	6	4
+Gobindapur	1593	1091	6	4
+Islāmpur	1574	1058	6	4
+Pujali	1468	1145	7	4
+Maheshtala	1509	1253	8	4
+Monoharpur	1108	1079	7	4
+Solap	1128	1159	6	4
+Gopālpur	1618	1751	6	4
+Aistala	2180	1580	7	4
+Ashoknagar Kalyangarh	1864	1637	8	4
+Bahula	2652	165	6	4
+Gangadharpur	1760	1220	6	4
+Sahispur	2065	1611	5	4
+Joka	1453	1302	6	4
+Harina Pashdal Bar	902	706	5	4
+Joka	1487	969	6	4
+Jonka	1690	988	5	4
+Bamunpara	1663	1080	6	4
+Ichhapur	1632	1117	5	4
+Hafezpur	1660	1104	5	4
+Chandul	1669	1107	5	4
+Sadipara	1676	1131	4	4
+Ichhanagari	1687	1100	6	4
+Kamalapur	1674	1144	5	4
+Goalpota	1679	1105	5	4
+Telihati	1697	1114	5	4
+Dhasa	1642	1087	5	4
+Godaria	1671	1128	5	4
+Nimabalia	1646	1106	5	4
+Rampur	1639	1124	5	4
+Badebalia	1644	1120	5	4
+Chak Sadat	1674	1071	5	4
+Ramanathbati	1652	1105	5	4
+Naikuli	1668	1100	5	4
+Narendrapur	1648	1072	6	4
+Anantabati	1637	1146	6	4
+Cooper's Camp	2166	1589	7	4

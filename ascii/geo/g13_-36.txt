@@ -1,0 +1,99 @@
+Colorado	Wyoming
+Applewood	758	2838	6	0
+Arvada	803	2913	8	0
+Aspen	191	1182	6	0
+Aspen Park	539	2705	5	0
+Avon	631	1478	6	0
+Bailey	406	2527	6	0
+Basalt	369	967	6	0
+Berkley	804	2974	6	0
+Blue River	430	1956	5	0
+Bow Mar	628	2950	5	0
+Breckenridge	482	1962	6	0
+Broomfield	921	2913	7	0
+Carbondale	402	789	6	0
+Cattle Creek	458	737	4	0
+Central City	802	2486	5	0
+Coal Creek	906	2623	5	0
+Collbran	241	39	4	0
+Columbine	588	2931	7	0
+Columbine Valley	601	2968	5	0
+Dillon	630	1957	5	0
+Dotsero	650	940	4	0
+Eagle	655	1171	6	0
+Edgewater	753	2936	6	0
+Edwards	645	1406	6	0
+El Jebel	395	910	6	0
+Eldorado Springs	932	2723	4	0
+Evergreen	633	2683	6	0
+Fairplay	225	1998	4	0
+Fraser	945	2183	5	0
+Frisco	574	1902	5	0
+Genesee	686	2727	5	0
+Georgetown	706	2302	5	0
+Glenwood Springs	551	675	6	0
+Golden	756	2779	7	0
+Gypsum	647	1048	6	0
+Idaho Springs	742	2486	5	0
+Indian Hills	617	2763	5	0
+Ken Caryl	576	2888	7	0
+Keystone	599	2024	5	0
+Kittredge	655	2700	5	0
+Lafayette	994	2910	7	0
+Lakewood	705	2919	8	0
+Leadville	251	1707	5	0
+Littleton	613	2983	7	0
+Louisville	978	2868	7	0
+Minturn	586	1569	5	0
+Mountain View	774	2944	4	0
+Nederland	961	2489	5	0
+New Castle	573	464	6	0
+Paragon Estates	982	2825	5	0
+Rifle	535	217	6	0
+Roxborough Park	474	2915	6	0
+Sheridan	647	2975	6	0
+Sherrelwood	838	2999	6	0
+Silt	549	344	5	0
+Silverthorne	632	1926	6	0
+Snowmass Village	213	1062	5	0
+Superior	953	2831	6	0
+Twin Lakes	825	2995	6	0
+Vail	640	1626	6	0
+Westminster	837	2963	8	0
+Wheat Ridge	766	2923	7	0
+Winter Park	892	2237	5	0
+Allenspark	1194	2474	4	0
+Altona	1134	2717	4	0
+Berthoud	1308	2919	6	0
+Boulder	1015	2729	8	0
+Campion	1349	2922	5	0
+Craig	1515	454	6	0
+Erie	1050	2950	7	0
+Estes Park	1377	2478	6	0
+Fort Collins	1585	2916	8	0
+Granby	1086	2061	5	0
+Hayden	1495	743	5	0
+Hot Sulphur Springs	1073	1897	4	0
+Kremmling	1059	1611	5	0
+Laporte	1626	2861	5	0
+Lazy Acres	1093	2667	5	0
+Longmont	1167	2898	7	0
+Loveland	1398	2925	7	0
+Lyons	1225	2729	5	0
+Meeker	1037	87	5	0
+Niwot	1104	2829	6	0
+Oak Creek	1275	1042	5	0
+Pine Brook Hill	1050	2685	5	0
+Steamboat Springs	1485	1168	6	0
+Walden	1732	1716	4	0
+Wellington	1704	2991	6	0
+Hanna	2870	1438	5	1
+Laramie	2311	2409	7	1
+Rawlins	2791	761	6	1
+Saratoga	2455	1194	5	1
+Gunbarrel	1063	2829	6	0
+Leadville North	258	1699	5	0
+Downieville-Lawson-Dumont	765	2382	4	0
+West Pleasant View	733	2821	6	0
+Upper Bear Creek	624	2582	5	0
+Dakota Ridge	616	2861	7	0

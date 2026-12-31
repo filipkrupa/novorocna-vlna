@@ -1,0 +1,53 @@
+Jalisco	Nayarit
+Tebelchia	2861	2868	4	0
+Yelapa	2488	2552	5	0
+Valle de Banderas	2807	2752	6	1
+Ursulo Galván	2952	2659	4	1
+Tomatlán	1937	2750	6	0
+Sayulita	2867	2561	5	1
+San Rafael de los Moreno	2122	2805	4	0
+San Mateo	1577	2914	4	0
+Lo de Marcos	2952	2645	5	1
+San Juan de Abajo	2815	2807	6	1
+San Ignacio	2846	2579	4	1
+San Francisco	2902	2587	5	1
+Puerto Vallarta	2617	2770	8	0
+Pérula	1590	2876	5	0
+Monteón	2989	2702	5	1
+Mezcales	2730	2717	7	1
+Lázaro Cárdenas	1829	2839	4	0
+Las Juntas	2700	2757	6	0
+La Gloria	1942	2629	5	0
+La Desembocada	2729	2844	4	0
+La Cumbre	1875	2667	5	0
+La Cruz de Loreto	2008	2545	5	0
+José María Morelos	1678	2815	5	0
+Ixtapa	2716	2795	7	0
+Higuera Blanca	2797	2531	5	1
+Gargantillo	2017	2655	5	0
+El Tule	2028	2756	5	0
+El Tuito	2320	2676	5	0
+Tequesquite	2066	2700	5	0
+El Ranchito	2733	2849	5	0
+El Colorado	2770	2844	5	0
+Campo Acosta	1770	2752	5	0
+Bucerías	2758	2664	6	1
+Boca Mismaloya	2529	2713	5	0
+Boca de Tomatlán	2512	2686	4	0
+Aguamilpa	2921	2971	4	1
+El Colomo	2870	2844	5	0
+San José del Valle	2764	2772	7	1
+El Porvenir	2754	2758	6	1
+San Vicente	2749	2750	6	1
+Mezcalitos	2713	2718	5	1
+Las Jarretaderas	2692	2726	6	1
+Nuevo Vallarta	2702	2706	5	1
+José María Pino Suárez (Nuevo Nahuapa)	1949	2672	5	0
+Corral del Risco (Punta de Mita)	2774	2483	5	1
+Banus Vallarta (Verde Vallarta)	2716	2777	5	0
+San Clemente de Lima	2737	2729	5	1
+Tondoroque	2745	2706	4	1
+Las Juntas y los Veranos	2480	2705	4	0
+El Zancudo	2780	2847	4	0
+Llano de los Laureles	2309	2687	4	0
+Cruz de Huanacaxtle	2754	2623	5	1

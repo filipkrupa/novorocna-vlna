@@ -1,0 +1,14 @@
+Khartoum
+Omdurman	645	2478	9	0
+Burri Al Drayssah	604	2567	0	0
+Khartoum North	649	2535	9	0
+Khartoum	552	2532	9	0
+Burri Al Shreef	604	2581	0	0
+Nasir Extension	594	2565	0	0
+Al Manshiya	594	2580	0	0
+Al Giref Gharb	567	2583	0	0
+Burri Al Lamab	601	2575	0	0
+Burri Al Mahas	606	2560	0	0
+Riyadh	583	2568	0	0
+ِAl Taif	566	2571	0	0
+Garden City	611	2565	0	0

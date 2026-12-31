@@ -1,0 +1,5 @@
+Kouilou	Nyanga	Pointe-Noire
+Pointe-Noire	1224	2864	9	2
+Loango	1344	2810	0	0
+Loandjili	1244	2858	7	2
+Mayumba	2568	1655	6	1

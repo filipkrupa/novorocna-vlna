@@ -1,0 +1,10 @@
+Alaska
+Diamond Ridge	2676	1442	5	0
+Fox River	2858	2042	4	0
+Fritz Creek	2736	1705	5	0
+Happy Valley	2947	1268	4	0
+Homer	2642	1451	6	0
+Kodiak	789	595	6	0
+Womens Bay	682	331	5	0
+Anchor Point	2777	1169	5	0
+Kodiak Station	766	400	5	0

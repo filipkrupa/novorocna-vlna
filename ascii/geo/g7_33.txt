@@ -1,0 +1,50 @@
+Loungnamtha	Phôngsali	Shan State	Yunnan
+Xuelin	2023	558	6	3
+Mengka	1750	483	6	3
+Wendong	2167	900	6	3
+Shangyun	2052	828	7	3
+Mengsuo	1602	551	0	3
+Mengmeng	2465	802	0	3
+Menglang	1562	910	7	3
+Mengdong	2162	202	0	3
+Gengma	2523	379	0	3
+Yunjinghong	1015	1798	8	3
+Menghai	953	1435	0	3
+Weiyuan	2468	1684	0	3
+Pu'er	1789	1975	8	3
+Qianliu	1900	1200	7	3
+Ning’er	2041	2037	8	3
+Mengwang	1450	2383	6	3
+Menglie	1560	2868	0	3
+Mengla	462	2564	7	3
+Meng’a	1199	1417	7	3
+Lincang	2880	1095	8	3
+Lianzhu	2408	2710	0	3
+Enle	2960	2083	0	3
+Dashan	2002	1115	6	3
+Liushun	1628	1724	0	3
+Nayun	1332	561	0	3
+Mengman	1322	1888	6	3
+Laba	1511	639	6	3
+Fudong	2123	1000	6	3
+Ankang	2183	744	6	3
+Donghe	1924	1069	6	3
+Donghui	1441	800	6	3
+Fazhanhe	1334	1173	6	3
+Fubang	1904	803	7	3
+Huimin	1261	1083	6	3
+Jiujing	1447	975	6	3
+Mujia	1991	635	6	3
+Nanling	1711	996	7	3
+Nuofu	1220	700	6	3
+Nuozhadu	1578	1269	7	3
+Zhutang	1715	807	7	3
+Muang Sing	192	2148	7	0
+Ban Boun-Nua	636	2903	6	1
+Ban Botèn	176	2666	5	0
+Pangkham	1179	167	6	2
+Möng Yang	848	677	8	2
+Möng Pawk	1006	311	5	2
+Kēng Tung	631	927	8	2
+Möng Yawng	179	1358	7	2
+Möng La	671	1013	7	2

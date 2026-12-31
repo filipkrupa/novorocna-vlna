@@ -1,0 +1,62 @@
+Benguela	Huambo	Huíla	Namibe
+Chinjenje	2175	2928	0	1
+Quipungo	181	2535	7	2
+Quilengues	925	2076	0	2
+Negola	860	2494	0	2
+Monte Belo	2581	2392	0	0
+Mamué	1200	1118	0	3
+Lucira	1134	525	0	3
+Lubango	83	1492	9	2
+Lola	695	1607	0	3
+Lobito	2636	1536	8	0
+Impulo	1098	1677	0	2
+Hoque	337	1898	0	2
+Ganda	1984	2635	7	0
+Dombe Grande	2048	1102	7	0
+Dinde	730	1693	0	2
+Cubal do Lumbo	2687	2126	6	0
+Cubal	1961	2246	7	0
+Chongoroi	1426	1941	6	0
+Chingo	780	896	0	3
+Chila	2931	2487	0	0
+Chicungo	123	2191	0	2
+Chicuma	2809	2126	0	0
+Tchicuaqueia	384	2302	0	2
+Chicomba	867	2917	6	2
+Catumbela	2570	1547	7	0
+Catengue	1970	1738	0	0
+Cacimbas	930	1590	0	3
+Capupa	1558	2280	0	0
+Capunda Cavilongo	33	1983	0	2
+Camucuio	886	1241	7	3
+Caluquembe	1133	2433	7	2
+Caitou	517	1083	0	3
+Caimbambo	1978	2003	6	0
+Caiave	2164	1990	0	0
+Cacula	504	2116	0	2
+Bolonguera	1455	1577	0	0
+Bocoio	2530	2137	8	0
+Biópio	2533	1737	0	0
+Bibala	233	1349	6	3
+Bentiaba	742	391	0	3
+Benguela	2423	1403	9	0
+Balombo	2646	2772	8	0
+Baía Farta	2396	1197	8	0
+Babaera	2101	2805	0	0
+Canjala	2990	1970	0	0
+Chindumbo	2532	2946	0	0
+Praia Bebe	2590	1503	6	0
+Chinjenje	2068	2992	0	1
+Camboio	2073	2099	6	0
+Iambala	1634	2503	0	0
+Camuine	1240	2342	0	0
+Uaba	1126	2890	0	2
+Mauengue	652	2261	0	2
+Viti Vivali	563	2041	0	2
+Zone (Zona) E	2433	1411	0	0
+Maca Mombolo	2860	2704	0	0
+Navegantes	2410	1391	8	0
+Viangombe	1968	2126	0	0
+Canhamela	1742	2088	0	0
+Chiaca	2291	2842	0	1
+Caluquembe	1213	2689	0	2

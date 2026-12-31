@@ -1,0 +1,12 @@
+Chobe	Matabeleland North	Southern Province	Western Province	Zambezi Region
+Kasane	198	1160	6	0
+Katima Mulilo	495	276	7	4
+Bukalo	282	530	4	4
+Sesheke	524	297	7	3
+Namwala	2250	2438	6	2
+Livingstone	158	1854	8	2
+Kazungula	206	1275	6	2
+Kalomo	974	2484	7	2
+Choma	1191	2988	7	2
+Itezhi-Tezhi	2263	2042	7	2
+Victoria Falls	67	1831	7	1

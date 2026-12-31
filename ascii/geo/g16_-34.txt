@@ -1,0 +1,35 @@
+Manitoba	North Dakota	Saskatchewan
+Boissevain	1231	1944	5	0
+Brandon	1847	2047	7	0
+Carberry	1869	2640	5	0
+Carnduff	1174	204	5	2
+Deloraine	1191	1505	5	0
+Killarney	1183	2336	5	0
+Langenburg	2850	282	5	2
+Melita	1268	1003	5	0
+Minnedosa	2245	2156	5	0
+Moosomin	2143	333	5	2
+Neepawa	2229	2534	6	0
+Rivers	2031	1760	5	0
+Shoal Lake	2438	1408	4	0
+Souris	1617	1739	5	0
+Virden	1851	1067	5	0
+Shilo	1806	2354	5	0
+Belcourt	839	2255	5	1
+Cando	487	2790	5	1
+Minnewaukan	71	2748	4	1
+Rolette	661	2158	4	1
+Rolla	858	2382	5	1
+Rugby	369	2004	5	1
+Shell Valley	798	2135	5	1
+Berthold	313	263	4	1
+Bottineau	827	1554	5	1
+Burlington	275	571	5	1
+Dunseith	813	1939	5	1
+Minot	233	704	7	1
+Mohall	763	487	5	1
+Surrey	236	867	5	1
+Towner	346	1595	4	1
+Velva	56	1071	5	1
+Minot Air Force Base	421	661	6	1
+Green Acres	838	2310	4	1

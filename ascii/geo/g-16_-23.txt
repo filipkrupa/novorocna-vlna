@@ -1,0 +1,7 @@
+Chubut	Santa Cruz
+Rada Tilly	2075	1446	6	0
+Pico Truncado	1201	1042	7	1
+Las Heras	1459	68	7	1
+Comodoro Rivadavia	2137	1506	8	0
+Cañadón Seco	1442	1389	5	1
+Caleta Olivia	1552	1477	7	1

@@ -1,0 +1,11 @@
+Kyzylorda	Turkistan
+Zhangaqorghan	1907	1246	7	0
+Turkistan	1295	2257	8	1
+Chernak	1400	2024	0	1
+Shaul’der	791	2372	0	1
+Kentau	1517	2505	7	1
+Shiyeli	2171	734	7	0
+Qogham	828	2281	5	1
+Ashchysay	1554	2898	6	1
+Arys	430	2809	7	1
+Shalqīya	2009	1411	6	0

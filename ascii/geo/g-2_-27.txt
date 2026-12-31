@@ -1,0 +1,299 @@
+Amazonas	Azuay	Cajamarca Department	El Oro	Lambayeque	Loja	Morona-Santiago Province	Piura	Tumbes	Zamora Chinchipe
+Zaruma	2308	1387	6	3
+Zamora	1936	2049	6	9
+Zambi	2086	1464	0	5
+Yantzaza	2167	2239	6	9
+Vilcabamba	1739	1777	0	5
+Veintiocho de Mayo	2364	2073	0	9
+Valladolid	1449	1868	0	9
+Urdaneta	2395	1789	0	5
+Tutupali	2471	2049	0	9
+Tendales	2878	1154	0	3
+Taquil	2110	1711	0	5
+Sigsig	2949	2204	0	1
+Selva Alegre	2449	1655	0	5
+Saraguro	2375	1761	0	5
+Santiago	2206	1718	0	5
+Santa Rosa	2544	1036	7	3
+San Sebastián de Yuluc	2629	1562	0	5
+San Roque	2273	1331	0	3
+San Pedro de La Bendita	2057	1565	0	5
+San Pablo de Tenta	2402	1712	0	5
+San Lucas	2263	1737	0	5
+San Juan Bosco	2881	2469	0	6
+San Antonio	2018	1335	0	5
+Sabanilla	2034	1943	0	9
+Puerto Bolívar	2734	1003	6	3
+Portovelo	2284	1381	6	3
+Piñas Grande	2332	1304	0	3
+Piñas	2320	1318	6	3
+Piedras	2363	1085	0	3
+Pasaje	2674	1193	7	3
+El Paraíso de Celén	2399	1661	0	5
+Palanda	1350	1868	0	9
+Paccha	2412	1334	0	3
+San Felipe de Oña	2530	1846	0	1
+Olmedo	2066	1354	0	5
+Nueva Tarqui	2541	2336	0	6
+Las Nieves	2658	1885	0	1
+Nambacola	1859	1569	0	5
+Nabón	2661	1934	0	1
+Morales	2281	1457	0	3
+Marcabelí	2216	1088	6	3
+San Antonio de Manú	2514	1589	0	5
+Malvas	2341	1373	0	3
+Malacatos	1781	1740	0	5
+Machala	2741	1041	8	3
+Macará	1618	1055	6	5
+Los Encuentros	2240	2352	0	9
+Loja	2007	1796	8	5
+La Victoria de Imbana	2153	1880	0	9
+La Tingue	2089	1421	0	5
+La Paz	2299	2103	0	9
+La Bocana	2311	1097	0	3
+La Avanzada	2462	1041	0	3
+Huertas	2393	1368	0	3
+Huaquillas	2525	769	7	3
+Yamana	2000	1302	0	5
+Guizhaguiña	2307	1448	0	3
+El Güismi	2443	2436	0	9
+Guayquichuma	2177	1426	0	5
+Guanazán	2541	1508	0	3
+Gualel	2230	1624	0	5
+Gualaquiza	2596	2419	6	6
+Guadalupe	2153	2111	0	9
+Guabo	2756	1171	7	3
+Gonzanamá	1769	1565	0	5
+Girón	2840	1852	0	1
+Gima	2809	2042	0	1
+El Rosario	2215	1394	0	5
+El Pangui	2374	2412	0	9
+El Cisne	2149	1574	0	5
+Curtincapa	2269	1451	0	3
+Cumbaratza	2006	2133	0	9
+Colaisaca	1682	1307	0	5
+Chuquiribamba	2158	1655	0	5
+Chilla	2542	1419	0	3
+Chicaña	2273	2253	0	9
+Chantaco	2121	1671	0	5
+Changaimina	1778	1476	0	5
+Chaguarpamba	2122	1355	0	5
+Celica	1897	1044	6	5
+Catamayo	2013	1642	6	5
+Catacocha	1950	1350	6	5
+Casacay	2677	1277	0	3
+Cariamanga	1672	1444	6	5
+Cangonamá	2035	1297	0	5
+Buenavista	2108	1284	0	5
+Buena Vista	2637	1155	0	3
+Bella María	2500	1108	0	3
+Balsas	2239	1176	6	3
+Ayapamba	2389	1322	0	3
+Arenillas	2446	933	7	3
+Loma de Franco	2657	1207	0	3
+San Pedro de Vilcabamba	1757	1778	0	5
+El Porvenir del Carmen	1453	1965	0	9
+La Susaya	2323	1309	0	3
+Torata	2398	1113	0	3
+Chiguinda	2771	2280	0	6
+San Francisco del Vergel	1322	1954	0	9
+Chile	1711	1497	0	5
+Amarillos	2128	1307	0	5
+Uzhcurrumi	2677	1405	0	3
+Sinsao	2336	1417	0	3
+San José	2372	1345	0	3
+Salvias	2362	1452	0	3
+Puerto Jelí	2586	1005	0	3
+Muluncay	2364	1364	0	3
+Milagro	2372	1339	0	3
+Bella María	2239	1152	0	3
+Arcapamba	2352	1383	0	3
+Cordoncillo	2408	1352	0	3
+Zorritos	2320	322	6	8
+Yamango	819	1249	5	7
+Viduque	750	339	4	7
+Vice	583	217	6	7
+Vaquería	2294	548	4	8
+Tunal	787	1321	4	7
+Tumbes	2444	557	7	8
+Tamboya	834	1223	4	7
+Tambo Grande	1073	655	7	7
+Tamarindo	1123	27	0	7
+Talanquera	829	934	4	7
+Talandracas	891	937	4	7
+Tacarpo	603	1603	4	7
+Tablazo Norte	616	236	6	7
+Tabaconas	685	1717	4	2
+Suyo	1486	998	5	7
+Surpampa	1572	1071	4	7
+Sullana	1096	315	8	7
+Sondorillo	661	1571	4	7
+Sondor	685	1589	5	7
+Sojo	1099	184	0	7
+Singo	715	1518	5	7
+Sinchao	583	333	0	7
+Sechura	443	178	7	7
+Sausal	917	795	5	7
+Sapillica	1221	1018	5	7
+Sapalache	849	1565	4	7
+Santo Domingo	971	1124	0	7
+Santa Paula	1044	471	4	7
+Santa Elena	676	224	5	7
+San Rafael	1008	404	5	7
+San Pedro	912	965	4	7
+San Juan de la Virgen	2373	569	5	8
+San José de Lourdes	895	2086	0	2
+San José del Alto	535	1982	0	2
+San Jacinto	1157	124	0	7
+San Jacinto	2358	552	0	8
+San Ignacio	854	1999	6	2
+San Felipe	230	1686	4	2
+San Cristóbal	590	1413	4	7
+Sancor	1015	835	5	7
+Sallique	343	1684	5	2
+Salitral	1143	319	6	7
+Salala	888	1535	4	7
+Riecito	1282	490	4	7
+Querecotillo	1162	354	7	7
+Punta Arena	1025	463	5	7
+Pundin	776	1499	4	7
+Puente de Los Serranos	1216	390	5	7
+Pueblo Nuevo	283	1117	6	4
+Pueblo Nuevo	762	1009	5	7
+Potrerillo	1300	898	4	7
+Pomahuaca	68	1770	0	2
+Piura La Vieja	848	926	4	7
+Piura	818	343	9	7
+Pedregal Chico	699	305	5	7
+Pedregal	758	1015	4	7
+Paltashaco	897	1113	4	7
+Papayal	2429	765	0	8
+Pampa Elera Baja	1303	852	4	7
+Palo Blanco	598	1194	4	7
+Palo Blanco	946	912	4	7
+Paimas	1373	1055	0	7
+Pacaipampa	1005	1332	0	7
+Onza de Oro	512	254	4	7
+Olmos	15	1255	6	4
+Oidor	2278	541	4	8
+Ocoto Bajo	1072	592	4	7
+Ocoto Alto	1047	607	5	7
+Namballe	996	1911	0	2
+Morropón	813	1029	6	7
+Montero	1369	1171	0	7
+Mitupampa	670	1519	4	7
+Miraflores	835	386	5	7
+Matapalo	2318	801	4	8
+La Matanza	787	909	6	7
+Marcavelica	1122	295	7	7
+Malingas	1047	749	5	7
+Macacará	1082	140	4	7
+La Viña	953	844	5	7
+La Unión	598	258	7	7
+Las Lomas	1347	753	6	7
+La Peña	2331	546	4	8
+La Peca	389	2565	7	0
+La Pareja	690	1265	5	7
+La Noria	1204	255	4	7
+La Legua - San Jacinto	764	341	6	7
+Huangala	1159	401	6	7
+La Huaca	1088	40	6	7
+La Horca	1221	407	5	7
+Lagunas	1211	1156	4	7
+La Arena	653	289	0	7
+Juzgara	707	1525	5	7
+Jilili	1417	1203	4	7
+Jambur	1392	1055	5	7
+Jamalca	133	2738	0	0
+Jaén	293	2192	7	2
+Jacocha	808	1470	4	7
+Insculas	244	1141	4	4
+Huasimal	848	833	5	7
+Huarmaca	434	1478	0	7
+Huancacarpa Alto	866	1476	4	7
+Huancabamba	761	1549	6	7
+Garbanzal	2389	565	5	8
+Frias	1070	1052	0	7
+Espindola	1356	1508	4	7
+El Parco District	376	2524	0	0
+El Papayo	1003	684	5	7
+Dos Pueblos	550	233	0	7
+Cumbibirá	705	267	5	7
+Cumba	67	2337	0	0
+Culqui	1368	995	4	7
+Coronado	530	267	5	7
+Coletas	1149	999	4	7
+Colasay	21	1931	5	2
+Chusis	477	187	4	7
+Chulucanas	907	838	7	7
+Choros	100	2306	4	2
+Chontalí	354	1912	0	2
+Chirinos	695	2102	0	2
+Chiriaco	840	2711	0	0
+Chipe	1193	2697	5	0
+Chalaco	591	239	4	7
+Chalaco	959	1204	0	7
+Cerezal	941	367	4	7
+Catacaos	733	317	7	7
+Casa Blanqueada	2263	546	5	8
+Canchaque	624	1390	5	7
+Cancas	2053	58	0	8
+Cañaveral	2058	349	4	8
+Callejones	968	719	4	7
+Caleta Cruz	2362	408	0	8
+Cajaruro	264	2574	6	0
+Cachaquito	1566	1026	4	7
+Buenos Aires	733	1032	6	7
+Bernal	550	250	6	7
+Bellavista	334	2321	6	2
+Bellavista	1110	319	0	7
+Balcones de Talandracas	912	925	4	7
+Bagua Grande	244	2559	7	0
+Bagua	367	2466	0	0
+Ayabaca	1360	1285	6	7
+Aramango	584	2564	0	0
+Alto de la Cruz	654	230	5	7
+Alamor	1520	601	4	7
+Aguas Verdes	2519	755	6	8
+La Coipa	607	2094	0	2
+Zapotal	602	2295	4	2
+Shumba Alto	431	2185	4	2
+San Pedrillo	1095	711	4	7
+Fátima	928	889	4	7
+Belen	970	837	4	7
+Coyona	699	1385	4	7
+La Floresta	427	2194	4	2
+San Pedro	404	2426	4	0
+Las Pirias	373	2147	5	2
+Linderos	309	2199	5	2
+Siempre Viva	253	2332	4	0
+Nuevo Horizonte	164	2474	4	0
+Jorobamba	147	2386	4	0
+Las Mónicas	1070	715	4	7
+Pampa Elera Alta	1294	880	5	7
+Pueblo Libre	1058	743	5	7
+Puerta Pulache	1259	841	5	7
+Sinchi Roca	1118	565	4	7
+Naranjitos	182	2724	4	0
+Chosgón	70	2991	5	0
+La Breita	1743	114	6	7
+Papayal	1922	263	6	8
+Huaypira	1355	462	4	7
+Miraflores	1158	311	4	7
+La Quebrada	1037	417	5	7
+Progreso Bajo	1045	484	5	7
+Tutumberos	658	2554	4	0
+Nueva Esperanza	2358	393	4	8
+Zarumilla	2497	727	6	8
+Cruz Blanca	2332	576	5	8
+Cabuyal	2283	563	5	8
+Chapaya	812	1574	4	7
+Ulpamache	677	1494	4	7
+Huabal	387	2100	5	2
+San Lorenzo	460	2177	4	2
+Oxahuay	1445	1215	4	7
+Pona Alta	102	2636	4	0
+San Martin	814	331	8	7
+Nuevo Sullana	1079	273	6	7
+Huarango	727	2224	0	2
+Santa Rosa	566	2433	0	2

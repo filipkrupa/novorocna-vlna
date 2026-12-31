@@ -1,0 +1,19 @@
+Central Sulawesi	Gorontalo
+Toli-Toli	1040	818	8	0
+Tinabogan	782	526	0	0
+Tilamuta	527	2346	0	1
+Payunga	563	2952	0	1
+Molobulahe	633	2575	0	1
+Marisa	466	1939	0	1
+Limboto	627	2978	0	1
+Lemito	542	1571	0	1
+Kwandang	835	2915	0	1
+Isimu	645	2861	0	1
+Buol	1156	1438	0	0
+Bunobogu	1041	1613	0	0
+Bokat	1088	1502	0	0
+Bangkir	780	228	0	0
+Kali	1162	1429	0	0
+Lamadong	1118	1414	0	0
+Ogotua	959	264	0	0
+Sidomulyo	650	2615	0	1

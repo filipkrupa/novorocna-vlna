@@ -1,0 +1,10 @@
+Almaty Region	Karaganda	Zhambyl
+Saryshaghan	1118	1613	6	1
+Mynaral	443	1655	5	2
+Moyynty	2220	1354	5	1
+Gülshat	1630	2356	5	1
+Balqash	1845	2982	7	1
+Aqshataū	2989	2058	6	1
+Akbakay	129	672	5	2
+Ülken	209	1951	6	0
+Priozersk	1031	1702	6	1

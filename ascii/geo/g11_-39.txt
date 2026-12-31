@@ -1,0 +1,80 @@
+Arizona	California	Nevada
+Bluewater	1169	2735	5	0
+Bouse	933	2994	5	0
+Bullhead City	2148	2432	7	0
+Cienega Springs	1189	2775	5	0
+Desert Hills	1554	2628	5	0
+Dolan Springs	2592	2727	5	0
+Ehrenberg	604	2475	5	0
+Golden Valley	2223	2777	6	0
+Kingman	2189	2947	7	0
+Lake Havasu City	1484	2678	7	0
+Mohave Valley	1933	2411	5	0
+Parker	1150	2711	5	0
+Quartzsite	664	2770	5	0
+Willow Valley	1912	2393	5	0
+Aguanga	443	135	5	1
+Anza	555	326	5	1
+Baker	2265	926	5	1
+Banning	926	124	7	1
+Beaumont	929	23	7	1
+Bermuda Dunes	743	711	6	1
+Big Bear City	1261	155	6	1
+Big Bear Lake	1244	89	6	1
+Big River	1140	2639	5	1
+Blythe	610	2404	6	1
+Borrego Springs	256	625	5	1
+Cabazon	918	213	5	1
+Calipatria	126	1486	6	1
+Cathedral City	780	535	7	1
+Cherry Valley	973	23	6	1
+Coachella	680	826	7	1
+Desert Hot Springs	962	496	7	1
+Desert Shores	404	960	5	1
+East Hemet	740	61	6	1
+Fort Irwin	2263	315	6	1
+Garnet	927	523	6	1
+Hemet	748	27	7	1
+Idyllwild	740	281	5	1
+Indian Wells	718	657	6	1
+Indio	721	783	7	1
+Indio Hills	831	769	5	1
+Joshua Tree	1135	687	6	1
+Julian	79	398	5	1
+La Quinta	663	690	7	1
+Lucerne Valley	1444	32	6	1
+Mecca	572	922	6	1
+Mesa Verde	606	2269	5	1
+Morongo Valley	1047	419	5	1
+Needles	1848	2386	6	1
+Niland	240	1481	5	1
+Oak Glen	1049	52	4	1
+Oasis	466	901	6	1
+Palm Desert	723	623	7	1
+Palm Springs	830	455	7	1
+Ramona	42	132	7	1
+Rancho Mirage	740	587	6	1
+Ripley	525	2344	4	1
+Salton City	299	1044	6	1
+San Diego Country Estates	7	216	6	1
+San Jacinto	784	41	7	1
+Sky Valley	890	647	5	1
+Thermal	640	861	5	1
+Thousand Palms	820	610	6	1
+Twentynine Palms	1136	946	7	1
+Valle Vista	748	107	6	1
+Vista Santa Rosa	628	782	5	1
+Westmorland	37	1379	5	1
+Yermo	1905	180	4	1
+Yucca Valley	1114	568	7	1
+Boulder City	2979	2168	6	2
+Laughlin	2168	2427	6	2
+Sandy Valley	2817	1368	5	2
+Searchlight	2465	2080	4	2
+Arizona Village	1853	2416	5	0
+Parker Strip	1219	2802	4	0
+Desert Edge	924	559	6	1
+Idyllwild-Pine Cove	744	274	6	1
+New Kingman-Butler	2265	2968	6	0
+Golden Shores	1782	2522	5	0
+Walnut Creek	2131	2873	4	0

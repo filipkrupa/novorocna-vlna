@@ -1,0 +1,398 @@
+Chandigarh	Haryana	Himachal Pradesh	Jammu and Kashmir	Punjab	Uttar Pradesh	Uttarakhand
+Yol	2164	1196	6	2
+Yamuna Nagar	128	2284	8	1
+Urmar	1681	635	7	4
+Una	1465	1269	6	2
+Uggi	1215	431	6	4
+Udhampur	2924	136	7	3
+Tīra Sujānpur	1834	1505	6	2
+Theog	1122	2358	6	2
+Talwāra	1938	887	7	4
+Sundarnagar	1535	1905	7	2
+Sunām	129	799	7	4
+Sultanpur	1215	196	6	4
+Srīgobindpur	1689	478	6	4
+Solan	909	2109	7	2
+Sohāna	689	1707	6	4
+Sirhind	643	1384	7	4
+Shimla	1104	2167	8	2
+Shām Churāsi	1500	749	6	4
+Shāhkot	1082	337	6	4
+Shāhābād	168	1870	7	1
+Seoni	1237	2119	5	2
+Sarna	2263	583	6	4
+Sarka Ghāt	1699	1735	6	2
+Sarāhan	1510	2794	5	2
+Santokhgarh	1352	1318	6	2
+Sangrūr	245	845	7	4
+Sanaur	302	1458	7	4
+Samrāla	836	1193	7	4
+Sāmba	2562	120	7	3
+Samāna	154	1199	7	4
+Sāha	312	1977	6	1
+Sādhaura	385	2222	6	1
+Sabāthu	975	1991	6	2
+Rurka Kalān	1123	700	6	4
+Ropar	969	1527	7	4
+Rohru	1203	2755	6	2
+Rāmpura	256	241	7	4
+Rāmpur	1449	2631	6	2
+Rāmnagar	2807	311	6	3
+Rāmgarh	649	1889	6	1
+Rajpura	479	1593	7	4
+Rājgarh	851	2301	5	2
+Rāipur Rāni	586	2022	6	1
+Rāikot	650	600	7	4
+Rāhon	1053	1119	6	4
+Radaur	27	2152	6	1
+Qadian	1822	377	7	4
+Pinjaur	799	1918	7	1
+Phillaur	1019	791	7	4
+Phagwāra	1225	774	8	4
+Patiāla	336	1392	8	4
+Pathānkot	2275	653	8	4
+Parol	2346	434	6	3
+Pāonta Sāhib	437	2625	7	2
+Pāndoh	1669	2054	6	2
+Pālampur	2115	1557	6	2
+Pail	721	1060	6	4
+Nūrpur Kalān	1167	1483	6	4
+Nūrpur	2301	885	6	2
+Nūrmahal	1097	594	6	4
+Nohan	1034	1571	6	4
+Nawanshahr	1125	1116	7	4
+Narot Mehra	2267	565	6	4
+Nārkanda	1257	2461	5	2
+Naraingarh	478	2128	7	1
+Nangal	1390	1376	7	4
+Nālāgarh	1042	1723	6	2
+Nakodar	1126	475	7	4
+Nāhan	560	2294	7	2
+Nagrota	2057	1091	6	2
+Nagar	2138	2174	5	2
+Nādaun	1783	1343	6	2
+Nābha	376	1153	7	4
+Mustafābād	202	2149	6	1
+Morinda	790	1499	7	4
+Mukeriān	1954	617	7	4
+Mubārikpur	615	1856	6	4
+Moga	814	169	8	4
+Maur	83	250	7	4
+Mani Mājra	714	1838	6	1
+Mandi	1712	1933	7	2
+Manāli	2257	2175	6	2
+Māler Kotla	531	879	8	4
+Malaudh	633	936	6	4
+Malakpur	2275	588	6	4
+Mehatpur	1049	476	6	4
+Mahalpur	1362	1038	6	4
+Mcleodganj	2240	1325	6	2
+Māchhīwāra	916	1200	7	4
+Ludhiana	912	854	9	4
+Laungowāl	194	681	7	4
+Kyelang	2572	2024	6	2
+Kūrāli	834	1577	7	4
+Kulu	1958	2108	7	2
+Kotla	2250	1033	6	2
+Kotkhai	1117	2539	5	2
+Kot Īsa Khān	947	138	6	4
+Kot Fatah	113	87	6	4
+Nagrota Bagwān	2107	1377	6	2
+Kharar	746	1647	7	4
+Khanna	705	1222	8	4
+Khamānon Kalān	817	1355	6	4
+Kathua	2369	525	7	3
+Kasauli	899	1966	6	2
+Kartārpur	1443	498	7	4
+Kapurthala Town	1380	381	7	4
+Kangra	2091	1263	6	2
+Kālka	840	1941	7	2
+Kalanaur	2012	151	6	4
+Jutogh	1100	2117	5	2
+Jalandhar	1326	579	9	4
+Jubbal	1109	2651	5	2
+Jogindarnagar	1987	1789	6	2
+Jawāla Mukhi	1875	1320	6	2
+Jandiāla Gurū	1562	28	7	4
+Jandiāla	1159	618	7	4
+Jagraon	788	474	7	4
+Jagādhri	167	2304	8	1
+Ismāilābād	117	1669	6	1
+Hoshiārpur	1537	913	8	4
+Hirānagar	2455	272	6	3
+Harbatpur	439	2741	6	6
+Hariāna	1635	839	6	4
+Hamīrpur	1684	1525	6	2
+Halwāra	725	643	6	4
+Hājipur	1977	754	6	4
+Hadiāya	328	502	6	4
+Gurdaspur	2039	403	7	4
+Ghanaur	331	1612	6	4
+Ghanaula	1025	1603	6	4
+Ghumārwīn	1442	1715	6	2
+Ghagga	20	1104	6	4
+Garhshankar	1215	1141	6	4
+Garhdiwāla	1741	756	6	4
+Gagret	1658	1061	6	2
+Fatehābād	1381	100	6	4
+Dorāha	800	1024	7	4
+Dirba	72	996	6	4
+Dīnānagar	2137	473	7	4
+Dhūri	368	868	7	4
+Dhilwan	1514	346	6	4
+Dharamsala	2220	1320	7	2
+Dharmkot	946	232	6	4
+Dhāriwāl	1956	324	7	4
+Dhanaula	282	573	7	4
+Dera Gopipur	1879	1219	6	2
+Derā Nānak	2037	28	6	4
+Daulatpur	2056	1261	5	2
+Daulatpur	1789	992	6	2
+Dasūya	1817	653	7	4
+Dalhousie	2552	947	6	2
+Dagshai	884	2052	5	2
+Vikāsnagar	469	2773	6	6
+Chuāri Khās	2431	1014	6	2
+Chiman	94	688	6	4
+Chīka	49	1343	7	1
+Chhachhrauli	245	2360	6	1
+Chaupāl	946	2588	5	2
+Changar Talai	1453	1523	5	2
+Chandigarh	736	1788	9	0
+Chāmkor	897	1415	6	4
+Chamba	2555	1126	7	2
+Chakrāta	704	2864	5	6
+Būriya	159	2358	6	1
+Bungal	2314	749	6	4
+Bilga	1050	654	6	4
+Bilaur	2614	605	6	3
+Bilaspur	1330	1757	6	2
+Bilāspur	305	2304	6	1
+Bhulath Gharbi	1543	508	6	4
+Bhogpur	1554	643	6	4
+Bhīkhi	59	535	6	4
+Bhawānīgarh	267	1039	7	4
+Bhādson	507	1247	6	4
+Bhadaur	477	330	6	4
+Bhadarwāh	2979	717	6	3
+Behat	172	2614	6	5
+Begowāl	1612	521	6	4
+Batāla	1809	203	8	4
+Basi	689	1401	7	4
+Basi	588	1845	7	4
+Barnāla	375	549	8	4
+Banūr	554	1719	6	4
+Banjār	1639	2341	5	2
+Banga	1189	995	7	4
+Bālāchor	1061	1302	7	4
+Bakloh	2479	919	5	4
+Bagha Purana	688	98	7	4
+Badhni Kalān	681	291	6	4
+Bāba Bakāla	1555	264	6	4
+Arki	1152	1967	5	2
+Anandpur	1239	1503	6	4
+Amloh	608	1232	6	4
+Ambāla	361	1798	8	1
+Alāwalpur	1432	656	6	4
+Chīma	685	1086	6	4
+Ishanpur	639	1118	5	4
+Chhutmalpur	32	2753	6	5
+Adampur	1432	715	7	4
+Panchkula	695	1850	8	1
+Chowari	2432	1012	5	2
+Dariya	699	1818	6	0
+Chandīman	732	1899	6	1
+Zerakpur	656	1821	7	4
+Dappar	521	1816	6	4
+Mīrpur	612	1853	6	4
+Bhankarpur	606	1836	6	4
+Mohali	680	1722	8	4
+Baddi	958	1791	7	2
+Parwanoo	837	1961	6	2
+Bhagta	476	98	6	4
+Nagar	1042	837	5	4
+Aur	1068	1002	6	4
+Longowal	198	682	7	4
+Lohiān	1162	210	6	4
+Malsiān	1130	350	6	4
+Jalandhar Cantonment	1294	620	7	4
+Naina Devi	1306	1536	5	2
+Bhuntar	1860	2150	6	2
+Jākhri	1490	2697	6	2
+Arhāl	1209	2700	5	2
+Mājra	451	2037	6	1
+Kakar Mājra	483	2025	5	1
+Barāra	215	2040	7	1
+Kansāpur	145	2266	6	1
+Sisauli	143	2260	7	1
+Bārhi Mājra	114	2305	6	1
+Bhucho Mandi	213	97	6	4
+Tapa	298	369	7	4
+Behār	987	526	5	4
+Akālgarh	760	646	6	4
+Mūllānpur	855	661	6	4
+Baddowāl	861	747	6	4
+Bhattiān	961	829	6	4
+Pratāp Singhwāla	928	779	6	4
+Tharīke	867	782	6	4
+Jodhan	796	756	6	4
+Gil	847	864	7	4
+Bhamiān Kalān	919	942	6	4
+Sānehwāl	841	985	7	4
+Chuhal	1595	968	6	4
+Amargarh	462	1014	6	4
+Lāhauran Bara	397	1156	6	4
+Rurki	370	1474	6	4
+Kotla Nihang	953	1538	6	4
+Mulānpur	800	1744	6	4
+Nīlpur	469	1580	6	4
+Lālru	492	1799	7	4
+Kānwāla	348	1794	6	1
+Kardhān	318	1866	6	1
+Nanhera	319	1848	6	1
+Bablāi	357	1879	7	1
+Boh	381	1880	6	4
+Tūndla	380	1857	6	1
+Jāndli	357	1796	6	1
+Bariyār	2064	435	5	4
+Bahrāmpur	2131	396	6	4
+Tibri	2003	451	6	4
+Deb	2704	567	5	3
+Dhāki	2257	626	6	4
+Daulatpur	2267	633	6	4
+Manwāl	2303	676	6	4
+Sujānpur	2316	607	7	4
+Ghoh	2330	675	6	4
+Thariāl	2354	607	6	4
+Jugiāl	2368	678	6	4
+Lakhanpur	2385	597	5	3
+Kot	2400	722	6	4
+Mamun	2282	698	7	4
+Indpur	2153	727	6	2
+Shakar	1972	64	6	4
+Rāya	1542	236	6	4
+Khilchiān	1552	172	6	4
+Fateh Nangal	1945	319	6	4
+Budha Thēh	1518	301	6	4
+Husainpur	1312	322	6	4
+Kadūpur	1391	410	5	4
+Addi	1237	391	5	4
+Bal Kohna	1188	387	5	4
+Pandori Khās	1100	443	5	4
+Bhodipur	1130	398	4	4
+Akbarpur Kalān	1039	406	5	4
+Bulanda	1045	429	5	4
+Bhullar	1103	397	5	4
+Khurampur	1051	471	5	4
+Angi Kiri	1043	469	5	4
+Adarmān	1021	465	5	4
+Tut	1164	447	5	4
+Sangowāl	1010	486	5	4
+Alowāl	1156	497	5	4
+Bila Nawāb	1148	432	4	4
+Mālri	1166	466	5	4
+Bal Hukmi	1123	439	4	4
+Behjoga	1938	815	6	4
+Lit	1804	769	4	4
+Daduwāl	1208	670	5	4
+Kang Sahbu	1216	515	5	4
+Bajuha Khurd	1197	576	5	4
+Bajuha Kalān	1199	587	5	4
+Lakhanpal	1179	658	5	4
+Samrai	1179	632	6	4
+Dhāliwāl	1171	595	5	4
+Boparai	1169	515	5	4
+Shankar	1148	532	6	4
+Dhesiān Kāhna	1148	692	5	4
+Nathewāl	1163	692	5	4
+Sunār Khurd	1157	703	5	4
+Surja	1132	740	4	4
+Pabwān	1122	616	5	4
+Sarih	1142	562	5	4
+Sharakpur	1141	508	5	4
+Bhandal Būta	1124	576	4	4
+Chuheki	1116	598	5	4
+Sidhu Hari Singh	1112	633	4	4
+Pāsla	1102	685	5	4
+Dhanda	1116	748	5	4
+Jājā Kalān	1092	734	5	4
+Rūpowāl	1088	700	5	4
+Shāmpur	1078	659	4	4
+Sagarpur	1088	637	5	4
+Gumtāli	1069	637	5	4
+Sangha Khālsa	1096	547	4	4
+Ajtāni	1053	533	5	4
+Sherpur	1043	594	5	4
+Partābpura	1044	711	5	4
+Khela	1039	691	4	4
+Thammānwāl	1024	674	4	4
+Bāghela	1005	521	5	4
+Gorsiān Nihāl	1026	580	5	4
+Bhandal Himmat	1123	578	5	4
+Pandori Jāgīr	1089	540	4	4
+Bāth	1078	504	5	4
+Mithra	1118	652	5	4
+Aujla	1053	679	5	4
+Nat	1085	553	5	4
+Chachoke	1197	775	6	4
+Khotran	1201	801	6	4
+Dosanjh Kalān	1173	842	6	4
+Paddi Khālsa	1172	786	5	4
+Chachrāri	1163	778	5	4
+Takhar	1158	765	5	4
+Chak Dhotrān	1134	764	4	4
+Mahal	1140	790	5	4
+Kot Garewāl	1152	840	5	4
+Anihar	1147	849	5	4
+Ladhar Khurd	1146	900	4	4
+Chhokrān	1089	906	5	4
+Moron	1086	917	5	4
+Garhi Māhān Singh	1114	879	5	4
+Apra	1086	879	6	4
+Thalla	1053	863	5	4
+Kang Jāgīr	1085	829	5	4
+Phalpota	1098	826	5	4
+Samrāri	1098	856	5	4
+Dhuleta	1117	829	5	4
+Rūrka Khurd	1121	795	5	4
+Akalpur	1054	760	5	4
+Atti	1087	810	5	4
+Ashaur	1026	867	5	4
+Gorāya	1124	772	6	4
+Saloh	1106	1132	6	4
+Rawālsar	1631	1835	5	2
+Gobindgarh	671	1302	7	4
+Balaungi	731	1694	6	4
+Shamshi	1866	2147	6	2
+Rampura Phul	276	243	7	4
+Badian	338	354	5	4
+Vijaypur	2565	19	6	3
+Khuda Alisher	775	1812	6	0
+Behlana	678	1801	6	0
+Mauli Jagran	692	1826	6	0
+HMT Pinjore	785	1909	6	1
+Bir Ghaghar	709	1889	6	1
+Farakhpur	133	2243	6	1
+Ambala Sadar	335	1863	8	1
+Bhota	1608	1564	5	2
+Sabathu Cantonment	975	1992	5	2
+Mehatpur Basdehra	1407	1342	6	2
+Yol Cantonment	2184	1382	6	2
+Gorah Salathian	2605	42	6	3
+Bashohli	2500	816	6	3
+Rathian	2895	131	6	3
+Rehambal	2898	68	6	3
+Chomon	1427	736	5	4
+Raipur Rasulpur	1402	594	6	4
+Sansarpur	1269	620	6	4
+Khambra on Nakodar Road	1274	557	6	4
+Dhin	1266	609	6	4
+Sarai Khas	1409	511	6	4
+Rail	999	1468	6	4
+Sufipind	1277	639	6	4
+Ahmedgarh	677	826	7	4
+Naya Gaon	775	1793	7	4
+Lit	1497	484	5	4
+Aujla Dhak	1139	895	5	4
+Shakargarh	2264	160	8	4
+Fazilpur	2176	66	7	4

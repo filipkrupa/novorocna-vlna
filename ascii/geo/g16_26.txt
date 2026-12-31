@@ -1,0 +1,6 @@
+Abai Region
+Semey	2421	2250	8	0
+Karaaul	945	1255	6	0
+Kurchatov	2756	542	6	0
+Borodulikha	2718	2930	6	0
+Besqaraghay	2887	1482	6	0

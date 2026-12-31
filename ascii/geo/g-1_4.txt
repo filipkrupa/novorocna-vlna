@@ -1,0 +1,26 @@
+Cuvette-Ouest	Haut-Ogooué	Lékoumou	Ngouni	Niari	Ogooué-Lolo	Plateaux
+Zanaga	150	1826	6	2
+Mossendjo	50	704	6	4
+Mbinda	892	871	6	4
+Lékana	675	2600	6	6
+Kellé	2935	2500	6	0
+Ewo	2125	2816	6	0
+Djambala	455	2753	6	6
+Divenié	323	86	6	4
+Pana	1328	630	5	5
+Okondja	2345	1675	6	1
+Ngwoni	1500	1792	5	1
+Ndindi	1239	20	5	3
+Mounana	1592	1159	6	1
+Moanda	1433	1199	7	1
+Malinga	582	223	5	3
+Lékoni	1416	2259	6	1
+Lastoursville	2183	708	6	5
+Koulamoutou	1863	464	7	5
+Franceville	1367	1584	8	1
+Boumango	773	1614	5	1
+Akiéni	1825	1876	6	1
+Bakoumba	1173	1021	6	1
+Bongoville	1353	1863	5	1
+Onga	2240	2306	5	1
+Aboumi	2345	2138	5	1

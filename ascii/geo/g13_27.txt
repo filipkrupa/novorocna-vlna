@@ -1,0 +1,17 @@
+Xinjiang
+Xinhe	2547	1610	0	0
+Shayar	2223	1778	0	0
+Sairam	2766	1147	0	0
+Qiman	2538	1911	0	0
+Qarqi	2584	366	0	0
+Xincheng	2715	1932	8	0
+Kizil	2821	1435	0	0
+Bay	2792	864	0	0
+Ālā'ĕr	1542	266	8	0
+Yengimahalla	2346	1651	0	0
+Payxambabazar	2451	1577	0	0
+Hongqi	2442	1861	0	0
+Alakaga	2547	1766	0	0
+Daqiao	2631	555	0	0
+Tamutuo Gelake	2340	1430	0	0
+Youludu Sibage	2552	1392	0	0

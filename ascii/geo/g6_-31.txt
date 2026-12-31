@@ -1,0 +1,216 @@
+Campeche	Tabasco	Yucatán
+Ulumal	1273	2377	5	0
+Tinún	1964	2774	5	0
+Tepakán	2397	2959	5	0
+Tenabo	2040	2774	6	0
+Tankuché	2508	2757	5	0
+Tamulté de las Sabanas	160	216	6	1
+Silvituc	642	2729	5	0
+Sihochac	1501	2416	5	0
+Seybaplaya	1640	2314	6	0
+Simón Sarlat	342	193	5	1
+Santa Rosa	2606	2911	5	2
+Santa María Acú	2547	2837	5	2
+Santa Isabel	333	905	4	0
+Santa Cruz Ex-Hacienda	2398	2760	5	0
+Santa Cruz Pueblo	2334	2897	5	0
+San Rafael	2704	2842	5	2
+San Isidro	633	1950	4	0
+San Antonio Sahcabchén	2307	2862	5	0
+Sabancuy	971	1821	6	0
+Pustunich	1143	2519	4	0
+Pomuch	2137	2826	6	0
+Pocboc	2237	2897	5	0
+Pixoyal	934	2401	4	0
+Pich	1486	2882	5	0
+Paso Real de la Victoria	137	125	5	1
+Paraíso	2676	2883	4	2
+Palizada	255	909	5	0
+Oxiacaque	215	54	5	1
+Olcuatitán	190	39	5	1
+Nunkiní	2401	2851	6	0
+Nohakal	1654	2664	5	0
+Nilchí	1846	2729	5	0
+Maxcanú	2586	2998	6	2
+Matamoros	585	2353	5	0
+Macultepec	143	140	6	1
+Lerma	1804	2399	6	0
+La Victoria	591	368	5	1
+Constancia y Venecia	435	175	5	1
+Kochol	2619	2841	5	2
+San Francisco Kobén	1915	2585	5	0
+Jonuta	90	862	6	1
+Isla Aguada	787	1510	6	0
+Hool	1514	2555	5	0
+Hecelchakán	2177	2866	6	0
+Hampolol	1927	2611	5	0
+Halachó	2479	2918	6	2
+Frontera	535	354	7	1
+Francisco I. Madero	468	262	4	1
+Escárcega	609	2255	7	0
+Dzitnup	2184	2892	5	0
+Dzitbalché	2320	2943	6	0
+Ciudad del Carmen	646	1170	8	0
+Cinco de Febrero	856	2367	5	0
+Chunkanán	2245	2759	5	0
+Chunchucmil	2644	2786	5	2
+Chiná	1769	2505	6	0
+Chicbul	775	2076	5	0
+Chan Laguna	481	2791	4	0
+Champotón	1342	2277	7	0
+Cepeda	2508	2890	5	2
+Celestún	2860	2603	6	2
+Campeche	1841	2483	8	0
+Calkiní	2371	2949	6	0
+Bécal	2442	2972	6	0
+Bacabchén	2289	2943	5	0
+Atasta	619	896	5	0
+Ignacio Allende	383	156	5	1
+Nuevo Centla	623	475	5	1
+La Estrella	604	419	5	1
+Benito Juárez	450	181	4	1
+Gobernador Cruz	434	127	5	1
+Fronterita	419	173	4	1
+Benito Juárez	426	197	5	1
+Jalapita	415	5	5	1
+La Unión	412	118	4	1
+San Juan	409	22	5	1
+Vicente Guerrero	389	105	6	1
+Potrerillo	350	162	4	1
+Ribera Alta 1ra. Sección	342	459	4	1
+José María Pino Suárez	304	782	5	1
+Tucta	194	5	5	1
+Jiménez	160	67	5	1
+Guatacalca	167	22	5	1
+El Zapote	150	44	5	1
+La Ceiba	144	222	5	1
+Miramar	135	240	5	1
+Medellín y Madero Segunda Sección	114	146	6	1
+Lomitas	65	39	6	1
+Saloya 2da. Sección	53	64	5	1
+El Cedro	27	52	6	1
+Medellín y Pigua 1ra. Sección	29	87	4	1
+Acachapan y Colmena 2da. Sección (La Arena)	47	175	5	1
+El Corozal	2	248	5	1
+Sacrificio	82	862	4	1
+Constitución	154	1423	4	1
+Pucnachén	2366	2781	5	0
+Santa Cruz	2204	2883	5	0
+Castamay	1838	2568	5	0
+Bethania	1908	2633	5	0
+Chemblás	1920	2644	4	0
+Suc-Tuc	1712	2963	5	0
+Alfredo V. Bonfil	1529	2818	5	0
+Pocyaxum	1729	2649	4	0
+Xkeulil	1629	2370	5	0
+Villa Madero	1528	2301	6	0
+La Joya	1480	2327	5	0
+Santo Domingo Kesté	1500	2489	6	0
+Moquel	1353	2327	4	0
+Yohaltún	1013	2686	4	0
+Carrillo Puerto	1094	2477	5	0
+José María Morelos y Pavón	1093	2278	4	0
+Aquiles Serdán (Chuiná)	964	2286	5	0
+Revolución	904	2268	4	0
+San Pablo Pixtún	1134	2268	5	0
+Ignacio Gutiérrez	899	2057	4	0
+Colonia Emiliano Zapata	665	689	5	0
+Nuevo Progreso	622	708	6	0
+San Antonio Cárdenas	615	776	6	0
+Puerto Rico	621	1061	4	0
+La Cristalina	729	1945	5	0
+Nuevo Progreso Dos	620	2085	4	0
+Abelardo L. Rodríguez	727	2095	5	0
+Plan de Ayala	777	2070	5	0
+Oxcabal	864	2034	4	0
+José de la Cruz Blanco	622	2215	4	0
+Miguel Colorado	785	2345	5	0
+Justicia Social	622	2614	5	0
+Centenario	651	2714	5	0
+Pablo García	619	2859	4	0
+Constitución	626	2864	5	0
+Altamira de Zináparo	581	2744	5	0
+El Lechugal	602	2576	4	0
+La Libertad	570	2487	5	0
+División del Norte	530	2234	5	0
+Haro	444	2209	5	0
+La Victoria	491	2076	5	0
+Nueva Chontalpa	477	1907	4	0
+Mamantel	525	1910	5	0
+El Aguacatal	213	1489	5	0
+Conquista Campesina	179	1712	4	0
+El Naranjo	22	1872	5	0
+Benito Juárez Uno	276	1901	5	0
+Luna	296	2100	4	0
+Miguel Alemán	242	2046	5	0
+Pejelagarto	189	2004	5	0
+Venustiano Carranza	146	1972	4	0
+Pablo García	77	2075	4	0
+Nueva Rosita	294	2262	5	0
+Coahuila	2665	2830	4	2
+Santo Domingo	2600	2883	5	2
+Dzidzibachi	2570	2873	5	2
+Cuch Holoch	2436	2902	5	2
+Don Samuel	360	2143	5	0
+Xbonil	636	2833	4	0
+Xbacab	941	2278	5	0
+Pomoca	50	69	6	1
+Bosque de Saloya	16	42	6	1
+La Selva	23	37	6	1
+Fraccionamiento Ocuiltzapotlán Dos	109	132	6	1
+Samarkanda	42	90	5	1
+Buena Vista 1ra. Sección	144	250	5	1
+Constitución	73	128	5	1
+Anacleto Canabal 3ra. Sección	18	10	5	1
+Ignacio Zaragoza	401	41	5	1
+El Tigre	102	58	5	1
+Brisas del Carrizal	16	29	5	1
+Lagartera 1ra. Sección	63	114	5	1
+Caparroso	345	196	5	1
+Tikinmul	1766	2777	5	0
+Chichicastle 1ra. Sección	304	569	5	1
+Corriente 1ra. Sección	158	6	5	1
+Acachapan y Colmena 3ra. Sección	49	222	5	1
+Álvaro Obregón (Santa Cruz)	394	200	5	1
+Jolochero 2da. Sección	120	202	5	1
+La Manga 2da. Sección (El Jobal)	19	131	5	1
+Banderas (Guatacalca 2da. Sección)	152	101	5	1
+Licenciado Gustavo Díaz Ordaz (18 de Marzo)	632	1997	5	0
+La Sábana	445	116	5	1
+Los Sauces	33	83	5	1
+Álvaro Obregón 2da. Sección (El Lechugal)	393	209	5	1
+Tierra Amarilla 3ra. Sección	66	102	5	1
+Melchor Ocampo	1374	2773	5	0
+Gregorio Méndez Magaña	416	114	5	1
+Lázaro Cárdenas	412	38	5	1
+El Alambrado	161	209	5	1
+Francisco I. Madero 1ra. Sección	118	151	5	1
+Quetzal Edzná	1458	2895	5	0
+Laguna Grande	820	2710	5	0
+San José	246	692	5	1
+Isla Arena	2691	2547	5	0
+La Manga	145	234	5	1
+Manuel Buendía Téllez Girón	24	28	4	1
+Aztlán 5ta. Sección (Palomillal)	124	356	4	1
+Isla Guadalupe	216	57	4	1
+Adolfo López Mateos	416	47	4	1
+Carlos Rovirosa 1ra. Sección	569	355	4	1
+Pital Nuevo	599	1968	4	0
+Chilapa 1ra. Sección (Margen Izquierda)	216	311	4	1
+La Pimienta	428	111	4	1
+La Loma	169	194	4	1
+Aparceros	12	33	4	1
+Carlos A. Madrazo	425	25	4	1
+Rovirosa	159	233	4	1
+Ciudad del Sol	1478	2297	4	0
+Francisco Villa	404	120	4	1
+José María Morelos y Pavón	415	151	4	1
+Ribera Alta 2da. Sección (Salsipuedes)	357	491	4	1
+San José del Carmen	421	211	4	1
+General Francisco J. Mújica	224	1939	4	0
+Kikab	1289	2791	4	0
+General Ortiz Ávila	968	2274	4	0
+Maya Tecún II	1165	2494	5	0
+Maya Tecún I	1153	2494	5	0
+Chicozapote	212	83	4	1
+Candelaria	187	1960	6	0

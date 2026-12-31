@@ -1,0 +1,17 @@
+Diana	Sava	Sofia
+Sambava	733	2167	7	1
+Sadjoavato	2383	1350	6	0
+Maromandia	783	83	7	2
+Mahalina	2467	817	5	0
+Iharan̈a	1650	2000	7	1
+Bealanana	457	750	7	2
+Antsohimbondrona	1917	850	7	0
+Antsiranana	2683	1292	8	0
+Antalaha	100	2279	7	1
+Hell-Ville	1603	267	7	0
+Andapa	350	1650	7	1
+Ampahana	250	2217	7	1
+Ambodivoara	667	1983	6	1
+Ambilobe	1800	1050	7	0
+Ambarakaraka	1500	867	6	0
+Ambanja	1331	453	7	0

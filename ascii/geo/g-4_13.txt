@@ -1,0 +1,23 @@
+Cabo Delgado Province	Lindi	Mtwara
+Mocímboa da Praia	648	1352	7	0
+Mueda	337	551	7	0
+Mocímboa	683	1350	7	0
+Tandahimba	1250	633	7	2
+Nyangao	1667	283	6	1
+Newala Kisimani	1050	283	7	2
+Newala	1067	300	7	2
+Nanyamba	1317	833	7	2
+Nanhyanga	1200	550	6	2
+Nanganga	1617	150	6	2
+Namikupa	1167	600	6	2
+Namalenga	1050	100	6	2
+Mtwara	1733	1183	8	2
+Mtama	1700	367	6	1
+Mingoyo	1895	619	6	1
+Mahuta	1133	450	6	2
+Madimba	1600	1333	6	2
+Lulindi	1183	133	6	2
+Luchingu	1100	333	7	2
+Lindi	2003	716	7	1
+Kitangari	1350	333	6	2
+Kitama	1283	733	6	2

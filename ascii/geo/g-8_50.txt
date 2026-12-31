@@ -1,0 +1,29 @@
+Queensland
+Yeppoon	873	744	6	0
+The Caves	817	467	4	0
+Tanby	767	750	4	0
+Rockhampton	620	506	7	0
+Parkhurst	700	517	5	0
+Mount Morgan	355	389	5	0
+Lakes Creek	638	576	4	0
+Gracemere	562	457	6	0
+Gladstone	151	1258	7	0
+Farnborough	909	741	4	0
+Etna Creek	783	467	5	0
+Emu Park	743	827	5	0
+Cawarral	733	667	5	0
+Burua	50	1217	5	0
+Boyne Island	52	1353	6	0
+Bondoola	833	683	4	0
+Beecher	100	1200	5	0
+Barmaryee	867	717	5	0
+Alton Downs	700	350	5	0
+Zilzie	711	798	5	0
+Kinka Beach	775	797	5	0
+Tannum Sands	53	1367	6	0
+Bouldercombe	429	470	5	0
+Mulambin	812	789	5	0
+Rosslyn	834	778	4	0
+Gladstone Central	157	1249	5	0
+Taroomball	827	744	5	0
+Glendale	742	471	5	0

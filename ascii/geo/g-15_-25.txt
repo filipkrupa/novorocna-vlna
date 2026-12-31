@@ -1,0 +1,7 @@
+Aysén	Los Lagos Region
+Quellón	1882	1383	7	1
+Puerto Cisnes	253	2303	6	0
+Dalcahue	2622	1350	6	1
+Chonchi	2376	1225	6	1
+Chaitén	2084	2294	5	1
+Castro	2528	1227	7	1

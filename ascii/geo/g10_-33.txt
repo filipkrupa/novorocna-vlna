@@ -1,0 +1,315 @@
+Texas
+Rankin	2206	2293	4	0
+Buda	85	1160	6	0
+Addison	2962	2171	6	0
+Aledo	2696	1398	5	0
+Alvarado	2407	1788	6	0
+Ames	1521	1221	5	0
+Annetta	2709	1324	5	0
+Annetta North	2719	1324	4	0
+Annetta South	2668	1339	4	0
+Arlington	2736	1892	8	0
+Austin	267	1257	9	0
+Azle	2895	1454	6	0
+Balch Springs	2729	2377	7	0
+Bardwell	2269	2304	4	0
+Bartlett	795	1574	5	0
+Barton Creek	285	1131	5	0
+Bastrop	110	1685	6	0
+Bedford	2844	1857	7	0
+Bee Cave	309	1055	6	0
+Bellmead	1594	1891	6	0
+Belton	1056	1536	7	0
+Benbrook	2673	1539	7	0
+Bertram	744	944	5	0
+Beverly	1525	1858	5	0
+Beverly Hills	1522	1846	5	0
+Blanco	98	579	5	0
+Blooming Grove	2092	2284	5	0
+Blue Mound	2857	1661	5	0
+Blue Ridge	1276	2259	5	0
+Breckenridge	2756	98	6	0
+Bremond	1165	2323	5	0
+Brenham	167	2602	6	0
+Briar	2995	1457	6	0
+Briarcliff	407	956	5	0
+Bristol	2462	2430	4	0
+Bruceville-Eddy	1305	1748	5	0
+Brownwood	1709	9	6	0
+Brushy Creek	514	1260	7	0
+Bryan	674	2630	7	0
+Buchanan Dam	740	569	5	0
+Buchanan Lake Village	851	551	4	0
+Buckholts	873	1875	4	0
+Buffalo	1464	2942	5	0
+Burleson	2542	1679	7	0
+Burnet	758	772	6	0
+Caldwell	531	2307	6	0
+Calvert	978	2326	5	0
+Cameron	853	2023	6	0
+Camp Swift	191	1708	6	0
+Carrollton	2954	2110	8	0
+Cedar Hill	2588	2044	7	0
+Cedar Park	505	1180	7	0
+Center	1511	2575	6	0
+Chilton	1280	1936	5	0
+Cisco	2388	21	6	0
+Cleburne	2348	1613	7	0
+Clifton	1782	1423	5	0
+College Station	628	2666	8	0
+Colleyville	2881	1845	7	0
+Comanche	1897	396	6	0
+Combine	2588	2491	5	0
+Coolidge	1754	2350	5	0
+Coppell	2955	1985	7	0
+Copperas Cove	1124	1097	7	0
+Corsicana	2095	2531	7	0
+Cottonwood Shores	556	676	5	0
+Crandall	2628	2544	5	0
+Crawford	1534	1557	5	0
+Crowley	2579	1637	6	0
+Dallas	2783	2193	9	0
+Dalworthington Gardens	2703	1845	5	0
+Dawson	1894	2285	5	0
+De Leon	2111	464	5	0
+DeCordova	2430	1305	5	0
+DeSoto	2590	2143	7	0
+Dripping Springs	190	913	5	0
+Dublin	2085	658	5	0
+Duncanville	2652	2092	7	0
+Eagle Mountain	2893	1556	6	0
+Early	1742	54	5	0
+Eastland	2402	182	6	0
+Edgecliff Village	2658	1657	5	0
+Elgin	350	1630	6	0
+Elmo	2722	2835	5	0
+Ennis	2329	2375	6	0
+Euless	2837	1918	7	0
+Eustace	2307	2993	5	0
+Everman	2631	1711	6	0
+Fairfield	1725	2835	5	0
+Farmers Branch	2927	2104	7	0
+Fate	2942	2619	6	0
+Ferris	2534	2334	5	0
+Florence	841	1206	5	0
+Forest Hill	2672	1731	6	0
+Forney	2748	2528	6	0
+Fort Gates	1400	1292	5	0
+Fort Worth	2725	1679	9	0
+Franklin	1026	2515	5	0
+Fredericksburg	275	128	6	0
+Frost	2080	2193	4	0
+Garfield	187	1442	5	0
+Garland	2913	2361	8	0
+Garrett	2363	2345	5	0
+Gatesville	1435	1256	6	0
+Georgetown	633	1323	7	0
+Gholson	1701	1784	5	0
+Giddings	183	2064	6	0
+Glen Rose	2235	1245	5	0
+Glenn Heights	2549	2143	6	0
+Godley	2449	1473	5	0
+Goldthwaite	1450	429	5	0
+Golinda	1378	1917	4	0
+Gorman	2214	329	5	0
+Graford	2938	753	4	0
+Granbury	2442	1206	6	0
+Grand Prairie	2746	2002	8	0
+Grandview	2270	1821	5	0
+Granger	718	1557	5	0
+Granite Shoals	589	616	6	0
+Grapevine	2934	1922	7	0
+Groesbeck	1524	2466	6	0
+Gun Barrel City	2335	2849	6	0
+Hallsburg	1539	2044	4	0
+Haltom City	2800	1731	7	0
+Hamilton	1704	876	5	0
+Harker Heights	1084	1340	7	0
+Haslet	2975	1652	5	0
+Hearne	879	2407	6	0
+Heath	2837	2525	6	0
+Hempstead	97	2922	6	0
+Hewitt	1462	1804	6	0
+Hico	1983	966	5	0
+Hillsboro	2011	1870	6	0
+Hilltop Lakes	1079	2796	5	0
+Holland	878	1598	5	0
+Hornsby Bend	247	1417	6	0
+Horseshoe Bay	544	626	5	0
+Hubbard	1848	2203	5	0
+Hudson Bend	417	1071	5	0
+Hudson Oaks	2757	1293	5	0
+Hurst	2823	1829	7	0
+Hutchins	2649	2287	6	0
+Hutto	543	1453	7	0
+Irving	2814	2051	8	0
+Italy	2184	2115	5	0
+Itasca	2160	1850	5	0
+Jarrell	825	1396	5	0
+Jewett	1362	2856	5	0
+Johnson City	277	588	5	0
+Jonestown	495	1077	5	0
+Joshua	2462	1612	6	0
+Kaufman	2589	2691	6	0
+Keene	2397	1676	6	0
+Keller	2935	1748	7	0
+Kemp	2443	2770	5	0
+Kennedale	2647	1774	6	0
+Kempner	1081	997	5	0
+Kerens	2133	2772	5	0
+Killeen	1117	1272	8	0
+Kingsland	658	559	6	0
+Lacy-Lakeview	1629	1897	6	0
+Lago Vista	460	1012	6	0
+Laguna Park	1859	1620	5	0
+Lake Worth	2805	1555	6	0
+Lakeside	2822	1507	5	0
+Lakeway	364	1020	6	0
+Lampasas	1064	818	6	0
+Lancaster	2592	2244	7	0
+Leander	579	1147	7	0
+Lexington	419	1988	5	0
+Liberty Hill	665	1077	5	0
+Little River-Academy	986	1641	5	0
+Llano	759	325	5	0
+Log Cabin	2222	2978	4	0
+Lometa	1217	607	5	0
+Lorena	1387	1784	5	0
+Lost Creek	295	1156	6	0
+Lott	1204	1963	5	0
+Mabank	2367	2899	5	0
+Malakoff	2170	2988	5	0
+Manchaca	141	1167	5	0
+Manor	341	1443	6	0
+Mansfield	2563	1858	7	0
+Marble Falls	578	725	6	0
+Marlin	1306	2102	6	0
+Mart	1542	2166	5	0
+Maypearl	2313	1988	5	0
+McDade	284	1762	4	0
+McGregor	1444	1591	6	0
+McLendon-Chisholm	2842	2619	5	0
+Meadowlakes	562	701	5	0
+Meridian	1923	1343	5	0
+Mesquite	2767	2401	8	0
+Mexia	1680	2518	6	0
+Midlothian	2482	2006	7	0
+Milford	2125	2055	5	0
+Mineral Wells	2808	887	6	0
+Moody	1308	1639	5	0
+Morgans Point Resort	1148	1537	6	0
+Mountain City	37	1113	4	0
+Mustang Ridge	57	1309	5	0
+Nash	2266	2187	5	0
+Navasota	388	2912	6	0
+Niederwald	9	1272	4	0
+Nolanville	1079	1394	6	0
+Normangee	1030	2885	4	0
+North Richland Hills	2834	1771	7	0
+Northcrest	1637	1900	5	0
+Oak Grove	2535	2681	4	0
+Oak Leaf	2520	2145	5	0
+Oak Ridge	2657	2738	4	0
+Oak Trail Shores	2489	1166	5	0
+Ovilla	2527	2114	6	0
+Palmer	2431	2332	5	0
+Palo Pinto	2767	701	4	0
+Pantego	2714	1844	5	0
+Payne Springs	2278	2933	5	0
+Pecan Acres	2970	1525	6	0
+Pecan Hill	2487	2214	4	0
+Pecan Plantation	2360	1324	6	0
+Pelican Bay	2921	1482	5	0
+Pflugerville	439	1380	7	0
+Pine Island	58	2963	5	0
+Plum Grove	2196	2011	5	0
+Point Venture	379	1004	5	0
+Post Oak Bend City	2632	2686	4	0
+Quinlan	2910	2864	5	0
+Ranger	2470	321	5	0
+Red Oak	2518	2196	6	0
+Rendon	2576	1759	6	0
+Reno	2944	1423	5	0
+Rice	2244	2501	5	0
+Richardson	2948	2270	8	0
+Richland Hills	2816	1772	6	0
+Riesel	1475	2077	5	0
+Rio Vista	2233	1626	5	0
+Rising Star	2096	36	5	0
+River Oaks	2777	1606	6	0
+Robinson	1468	1885	6	0
+Rockdale	655	1999	6	0
+Rockwall	2931	2540	7	0
+Rogers	932	1773	5	0
+Rollingwood	277	1209	5	0
+Rosebud	1073	2021	5	0
+Round Rock	508	1321	8	0
+Rowlett	2903	2436	7	0
+Royse City	2975	2668	6	0
+Sachse	2976	2405	7	0
+Saginaw	2860	1636	7	0
+Salado	947	1461	5	0
+San Leanna	146	1182	4	0
+San Saba	1196	282	5	0
+Sansom Park	2806	1597	6	0
+Scurry	2519	2619	5	0
+Seagoville	2640	2462	6	0
+Serenada	689	1307	5	0
+Seven Points	2320	2787	5	0
+Shady Hollow	165	1138	6	0
+Shamrock	2599	2112	5	0
+Smithville	9	1841	6	0
+Snook	489	2535	4	0
+Somerville	346	2472	5	0
+Southlake	2941	1866	7	0
+Sparks	929	1640	6	0
+Springtown	2966	1316	5	0
+Stephenville	2221	798	7	0
+Stonewall	236	336	4	0
+Strawn	2552	502	4	0
+Sunnyvale	2797	2439	6	0
+Sunrise Beach Village	600	590	5	0
+Talty	2683	2614	5	0
+Taylor	571	1591	6	0
+Teague	1627	2716	5	0
+Temple	1098	1657	7	0
+Terrell	2736	2725	6	0
+The Hills	348	1015	5	0
+Thornton	1411	2428	4	0
+Thorndale	614	1794	5	0
+Thrall	590	1703	5	0
+Tolar	2389	1079	5	0
+Tool	2268	2830	5	0
+Trinidad	2144	2909	5	0
+Trophy Club	2998	1816	6	0
+Troy	1207	1697	5	0
+Valley Mills	1659	1528	5	0
+Venus	2433	1897	5	0
+Volente	434	1096	4	0
+Waco	1549	1853	8	0
+Walnut Springs	2058	1251	5	0
+Watauga	2858	1745	7	0
+Waxahachie	2387	2152	7	0
+Weatherford	2759	1203	7	0
+Wells Branch	446	1321	6	0
+West	1802	1908	5	0
+West Lake Hills	298	1198	5	0
+West Tawakoni	2894	2971	5	0
+Westlake	2991	1805	5	0
+Westover Hills	2745	1586	5	0
+Westworth	2757	1589	5	0
+White Settlement	2760	1542	6	0
+Whitney	1952	1679	5	0
+Willow Park	2763	1349	6	0
+Wills Point	2709	2992	5	0
+Wilmer	2589	2315	6	0
+Windemere	459	1339	5	0
+Woodcreek	28	889	5	0
+Woodway	1506	1795	6	0
+Wortham	1788	2538	5	0
+Wyldwood	129	1527	5	0
+Cresson	2533	1382	5	0
+Fort Cavazos	1135	1224	7	0
+Travis Ranch	2804	2527	5	0
+Circle D-KC Estates	161	1765	5	0
+Western Lake	2623	1188	5	0

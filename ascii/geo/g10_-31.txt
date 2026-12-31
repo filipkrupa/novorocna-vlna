@@ -1,0 +1,262 @@
+Louisiana	Mississippi
+Monticello	2597	1606	6	0
+Abita Springs	479	2960	5	0
+Addis	354	1735	6	0
+Albany	504	2418	5	0
+Alexandria	1311	555	7	0
+Amite	727	2491	6	0
+Arcadia	2549	80	5	0
+Arnaudville	398	1068	5	0
+Baker	588	1832	6	0
+Ball	1415	588	6	0
+Banks Springs	2082	907	5	0
+Basile	485	404	5	0
+Bastrop	2778	1089	6	0
+Batchelor	840	1338	5	0
+Baton Rouge	443	1813	8	0
+Bawcomville	2470	833	5	0
+Bayou Goula	210	1831	4	0
+Belle Rose	50	1959	5	0
+Bernice	2822	342	5	0
+Bordelonville	1105	1093	4	0
+Boyce	1390	331	5	0
+Breaux Bridge	274	1101	6	0
+Broussard	147	1039	6	0
+Brownsfield	547	1879	6	0
+Brownsville	2487	846	6	0
+Brusly	394	1746	5	0
+Bunkie	953	817	6	0
+Cade	87	1095	5	0
+Calhoun	2513	642	4	0
+Carencro	317	951	6	0
+Carville	217	1904	5	0
+Catahoula	215	1291	5	0
+Cecilia	337	1147	5	0
+Central	554	1963	7	0
+Chatham	2306	550	4	0
+Cheneyville	1015	713	4	0
+Choudrant	2530	486	5	0
+Church Point	403	785	6	0
+Claiborne	2516	808	6	0
+Clarks	2027	861	5	0
+Clayton	1723	1457	4	0
+Clinton	866	1984	5	0
+Colfax	1519	293	5	0
+Columbia	2105	922	4	0
+Convent	21	2170	4	0
+Cottonport	984	947	5	0
+Covington	475	2900	6	0
+Crescent	248	1713	5	0
+Crowley	214	625	6	0
+Delhi	2458	1507	5	0
+Denham Springs	487	2042	6	0
+Deville	1357	835	5	0
+Donaldsonville	101	2006	6	0
+Dubach	2699	343	5	0
+Duson	236	815	5	0
+Edgard	43	2440	5	0
+Egan	237	494	4	0
+Elizabeth	869	207	4	0
+Elton	481	304	5	0
+Epps	2604	1522	5	0
+Erwinville	531	1592	5	0
+Estherwood	181	536	5	0
+Eunice	494	582	6	0
+Farmerville	2773	594	6	0
+Ferriday	1630	1445	5	0
+Fifth Ward	1130	827	5	0
+Folsom	630	2813	5	0
+Fordoche	596	1383	5	0
+Forest Hill	1042	469	5	0
+Franklinton	847	2845	6	0
+French Settlement	296	2204	5	0
+Gardere	346	1860	6	0
+Garyville	56	2381	5	0
+Gilbert	2049	1342	4	0
+Glenmora	977	415	5	0
+Gonzales	239	2080	6	0
+Grambling	2528	286	6	0
+Gramercy	47	2310	5	0
+Grand Coteau	420	953	5	0
+Grand Point	61	2247	5	0
+Grayson	2050	891	4	0
+Greensburg	831	2328	4	0
+Greenwood	545	1893	5	0
+Grosse Tete	411	1566	4	0
+Gueydan	26	492	5	0
+Hammond	505	2537	7	0
+Harrisonburg	1772	1178	4	0
+Hayes	109	80	5	0
+Henderson	313	1210	5	0
+Hessmer	1060	879	5	0
+Independence	636	2497	5	0
+Inniswold	405	1917	6	0
+Iota	331	504	5	0
+Jackson	837	1782	6	0
+Jena	1683	866	5	0
+Jennings	222	343	6	0
+Jonesboro	2241	284	6	0
+Jonesville	1627	1182	5	0
+Kentwood	938	2491	5	0
+Killian	359	2414	5	0
+Killona	6	2517	5	0
+Kinder	485	149	5	0
+Krotz Springs	537	1247	5	0
+Lafayette	224	980	8	0
+Lake Arthur	81	328	5	0
+Lake Providence	2805	1829	5	0
+Lakeshore	2535	970	5	0
+Laplace	67	2519	7	0
+Lawtell	519	815	5	0
+Lecompte	1095	600	5	0
+Lemannville	109	2080	5	0
+Leonville	470	1022	5	0
+Livingston	502	2252	5	0
+Livonia	559	1444	5	0
+Loreauville	57	1263	5	0
+Lutcher	40	2301	5	0
+Madisonville	404	2843	5	0
+Mamou	634	581	5	0
+Mandeville	358	2934	6	0
+Mangham	2309	1225	4	0
+Mansura	1058	951	5	0
+Maringouin	491	1480	5	0
+Marion	2902	758	5	0
+Marksville	1128	934	6	0
+Maurice	109	875	5	0
+Melville	693	1256	5	0
+Mer Rouge	2775	1207	4	0
+Mermentau	190	417	4	0
+Merrydale	501	1892	6	0
+Midway	1692	848	5	0
+Milton	104	923	5	0
+Minorca	1579	1518	5	0
+Monroe	2509	881	7	0
+Montgomery	1667	109	5	0
+Montz	7	2531	5	0
+Moreauville	1035	1024	5	0
+Morganza	739	1406	4	0
+Morse	122	502	5	0
+Natalbany	546	2514	5	0
+New Iberia	4	1181	7	0
+New Roads	702	1564	6	0
+Newellton	2073	1759	5	0
+Oak Grove	2861	1612	5	0
+Oak Hills Place	360	1912	6	0
+Oakdale	816	340	6	0
+Oberlin	620	237	5	0
+Old Jefferson	383	1983	6	0
+Olla	1903	757	5	0
+Opelousas	534	918	6	0
+Ossun	276	888	5	0
+Parks	214	1168	4	0
+Paulina	26	2287	5	0
+Pine Prairie	784	575	5	0
+Pineville	1322	566	6	0
+Pitkin	936	64	4	0
+Plaquemine	290	1765	6	0
+Ponchatoula	439	2559	6	0
+Port Allen	452	1790	6	0
+Port Barre	560	1046	5	0
+Port Vincent	334	2150	5	0
+Prairieville	303	2028	7	0
+Rayne	235	732	6	0
+Rayville	2477	1245	5	0
+Reddell	674	574	5	0
+Reserve	54	2448	6	0
+Richmond	2388	1818	4	0
+Richwood	2449	915	5	0
+Ridgecrest	1603	1472	4	0
+Roanoke	237	253	4	0
+Rosedale	441	1548	5	0
+Roseland	765	2488	5	0
+Ruston	2523	362	7	0
+Saint Francisville	780	1624	5	0
+Saint Gabriel	258	1901	6	0
+Saint Joseph	1918	1767	5	0
+Saint Martinville	125	1167	6	0
+Scott	236	905	6	0
+Shenandoah	401	1999	6	0
+Sicily Island	1847	1344	4	0
+Simmesport	984	1200	5	0
+Simsboro	2535	212	5	0
+Slaughter	717	1859	5	0
+Sorrento	184	2141	5	0
+Start	2487	1141	5	0
+Sterlington	2696	914	5	0
+Sunset	411	932	5	0
+Swartz	2569	1015	6	0
+Tallulah	2408	1813	6	0
+Tangipahoa	876	2488	5	0
+Tickfaw	578	2516	5	0
+Union	87	2095	5	0
+Urania	1864	704	5	0
+Ventress	682	1592	5	0
+Vidalia	1565	1574	6	0
+Village Saint George	362	1933	6	0
+Ville Platte	688	728	6	0
+Walker	488	2139	6	0
+Wallace	43	2333	4	0
+Wallace Ridge	1710	1173	4	0
+Washington	616	943	5	0
+Waterproof	1805	1617	4	0
+Watson	576	2047	5	0
+Welcome	59	2132	5	0
+Welsh	236	177	5	0
+West Ferriday	1640	1427	5	0
+West Monroe	2518	852	6	0
+White Castle	170	1853	5	0
+Wilson	920	1884	4	0
+Winnfield	1926	359	6	0
+Winnsboro	2163	1279	6	0
+Wisner	1981	1344	5	0
+Woodworth	1147	503	5	0
+Zachary	649	1844	6	0
+Youngsville	100	1010	6	0
+Anguilla	2974	2175	4	1
+Beechwood	2328	2173	5	1
+Bogue Chitto	1439	2548	4	1
+Bolton	2349	2540	4	1
+Brookhaven	1579	2559	6	1
+Bude	1463	2150	5	1
+Byram	2179	2755	6	1
+Canton	2613	2963	6	1
+Centreville	1090	1932	5	1
+Cleary	2165	2819	5	1
+Clinton	2342	2678	7	1
+Cloverdale	1498	1579	4	1
+Crystal Springs	1987	2643	6	1
+Edwards	2330	2394	5	1
+Fayette	1712	1939	5	1
+Flora	2543	2691	5	1
+Florence	2153	2869	6	1
+Flowood	2310	2861	6	1
+Gloster	1197	1978	5	1
+Hazlehurst	1860	2604	6	1
+Hermanville	1959	2160	4	1
+Jackson	2299	2815	8	1
+Kearney Park	2589	2685	5	1
+Liberty	1158	2188	4	1
+Lynchburg	2440	2451	5	1
+Madison	2462	2885	7	1
+Magnolia	1143	2541	5	1
+Mayersville	2902	1949	4	1
+McComb	1244	2547	6	1
+Meadville	1472	2103	4	1
+Monticello	1554	2893	5	1
+Morgantown	1573	1652	5	1
+Natchez	1560	1597	6	1
+Pearl	2275	2868	7	1
+Port Gibson	1961	2016	5	1
+Raymond	2259	2577	5	1
+Richland	2239	2842	6	1
+Ridgeland	2428	2868	7	1
+Rolling Fork	2907	2122	5	1
+Summit	1284	2532	5	1
+Terry	2096	2706	5	1
+Tylertown	1116	2858	5	1
+Utica	2110	2377	5	1
+Vicksburg	2353	2122	7	1
+Wesson	1701	2602	5	1
+Woodville	1105	1700	5	1
+Yazoo City	2855	2594	6	1

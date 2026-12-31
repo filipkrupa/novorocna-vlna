@@ -1,0 +1,298 @@
+Baja California Sur	Sinaloa	Sonora
+Venustiano Carranza	2423	1970	4	2
+Juan de la Barrera	2408	1905	5	2
+Melchor Ocampo	2532	1824	5	2
+El Saneal	2911	1612	5	2
+Las Guayabas	2898	1311	4	2
+Gustavo Díaz Ordaz	1267	2904	5	1
+Playa Colorada	1290	2675	5	1
+San José de la Brecha	1340	2561	5	1
+Rodolfo Sánchez Taboada (Las Lagunitas)	1436	2728	4	1
+Las Brisas	1491	2754	5	1
+Francisco R. Serrano	1534	2782	5	1
+El Serranito	1558	2769	4	1
+Choipa	1626	2688	4	1
+Herculano de la Rocha	1628	2691	4	1
+El Progreso	1432	2408	5	1
+El Sacrificio	1426	2370	5	1
+El Caracol	1493	2254	5	1
+Roberto Barrios	1527	2385	5	1
+Gabriel Leyva Solano	1662	2363	7	1
+Utatave (Mautillos)	1614	2451	4	1
+Ranchito de Castro	1587	2582	5	1
+Las Parritas	1619	2377	5	1
+La Presita	1708	2415	5	1
+Adolfo Ruiz Cortines	1704	2281	6	1
+El Huitusi	1510	2221	5	1
+Miguel Alemán	1615	2196	5	1
+Lázaro Cárdenas	1600	2033	5	1
+Cubiri de Portelas	1787	2740	5	1
+El Pueblito (El Realito)	1839	2858	4	1
+Ejido Abelardo L. Rodríguez	1723	2474	4	1
+Santa Teresita	1770	2340	4	1
+Playa Segunda	1809	2570	4	1
+Tobobampo	1816	2350	5	1
+Tres Garantías	1885	2282	5	1
+Macoyahui	2058	2217	5	1
+La Arrocera	1820	2139	4	1
+Cinco de Mayo	1850	2041	5	1
+El Carricito	1975	2068	5	1
+Benito Juárez (Vinatería)	1974	2127	5	1
+Lázaro Cárdenas	2049	2202	5	1
+El Refugio	1996	1700	5	1
+San Pablo	2052	1722	4	1
+Chihuahuita	2155	1945	5	1
+Tepic	2252	2065	4	1
+Revolución Mexicana	2311	2057	4	1
+Yavaros	2705	1480	5	2
+Tultita	1444	2947	4	1
+Ejido Tosalibampo	1981	1887	5	1
+Topolobampo	1601	1950	6	1
+Tehueco	2296	2254	5	1
+Tamazula	1446	2545	5	1
+Sibajahui	2149	2263	4	1
+Sinaloa de Leyva	1822	2777	6	1
+Sinahuisa	2912	1562	5	2
+Santa Ana	2590	2615	4	1
+San Rafael	1493	2695	5	1
+San Pedro	2523	2526	4	1
+San Pedro Guasave	1537	2544	5	1
+San Miguel Zapotitlán	1948	1953	6	1
+San Lorenzo Viejo	1953	1699	5	1
+San Javier	2672	2540	5	1
+San Isidro	1428	2885	5	1
+San Fernando	1558	2390	5	1
+San Blas	2082	2239	6	1
+San Antonio	1544	2447	4	1
+Sahuaral de Otero	2884	1267	5	2
+Sahuaral	2926	1334	5	2
+Pueblo Viejo	1614	2584	5	1
+Primero de Mayo	1740	2065	5	1
+Pozo Dulce	2845	1247	5	2
+Portugués de Gálvez	1727	2604	5	1
+El Pochotal	1995	2156	5	1
+Las Playitas	2986	1385	5	2
+Plan de Ayala (Campo Cinco)	1769	1959	5	1
+El Pitahayal	1470	2633	5	1
+Batury	1272	2758	5	1
+Palos Verdes	1379	2542	5	1
+La Palma	2033	2140	5	1
+El Opochi	1818	2797	5	1
+Ejido Ohuira	1717	2022	5	1
+Norotillos	1651	2685	5	1
+Nío	1625	2600	5	1
+Estación Naranjo	1806	2519	6	1
+Nacaveba	1762	2956	5	1
+Mulanjey	2169	2270	4	1
+Moroncárit	2735	1384	5	2
+Mocorúa	2958	1269	4	2
+Mochipaco	2937	1343	5	2
+Mochicahui	1951	2070	6	1
+Ejido Mayocoba	1939	1778	5	1
+Masiaca	2764	1765	5	2
+San José Masiaca	2746	1754	4	2
+Maripita	1854	2823	4	1
+Maripa	1864	2842	5	1
+El Marcol	1497	2485	5	1
+Macapule	1886	1852	5	1
+Los Taxtes	1916	2065	5	1
+Los Suárez	1951	1808	4	1
+Los Mochis	1791	2002	8	1
+Los Capomos	2424	2483	4	1
+Estación Capomas	1601	2777	5	1
+Los Ángeles	1602	2519	6	1
+Llano Grande	1752	2915	5	1
+La Unión	2820	1392	6	2
+La Trinidad	1733	2516	6	1
+Las Quemazones	1686	2548	5	1
+Las Parras	2839	1283	4	2
+Las Moras	1658	2543	5	1
+Las Milpas	2797	1229	4	2
+Las Juntas de Chamicari	1683	2577	4	1
+Las Higueras de los Natoches	1956	2023	5	1
+Las Grullas Margen Derecha	1878	1662	5	1
+Las Grullas Margen Izquierda	1854	1671	5	1
+Las Estacas	2264	2237	4	1
+Las Bocas	2590	1667	5	2
+La Sábila	2765	1375	5	2
+Las Américas	1586	2690	5	1
+La Reforma	1082	2944	6	1
+La Pichihuila	1540	2697	4	1
+La Paz	142	687	8	0
+La Palma	1383	2841	5	1
+La Noria	1709	2508	5	1
+La Esperanza	1348	2813	5	1
+La Escalera	1633	2528	4	1
+Constancia	1966	2097	6	1
+Caimanero	1607	2559	5	1
+La Brecha	1370	2581	5	1
+Júpare	2803	1298	5	2
+Jahuara Primero (Los Leyva)	2003	2087	4	1
+El Huitchaca	2881	1307	4	2
+Huepaco	1984	2139	5	1
+Huatabampo	2826	1358	7	2
+Higuera de Zaragoza	1969	1698	6	1
+Guasavito	1553	2565	5	1
+Guasave	1568	2531	7	1
+Guamúchil	1459	2923	7	1
+Guadalupe	2621	2679	4	1
+Jitzámuri	2215	1736	5	1
+Juan José Ríos	1757	2176	7	1
+Flor Azul	1869	1991	5	1
+Felipe Ángeles	1868	1959	5	1
+Etchoropo	2770	1317	5	2
+Etchojoa	2911	1375	6	2
+La Escalera	2777	1349	4	2
+El Zopilote	1748	2650	5	1
+El Salitre	1437	2868	5	1
+El Sabino	1687	2608	5	1
+El Riíto de Mazaray	2749	1353	4	2
+Ranchito de Zavala	1718	2678	4	1
+El Ranchito	1966	2051	4	1
+El Porvenir	1932	1903	5	1
+El Guayabo	1941	1860	5	1
+El Fuerte	2417	2382	6	1
+El Ébano	1324	2816	5	1
+El Coyote	1673	2759	5	1
+El Colorado	1759	1685	5	1
+El Caro	2868	1285	4	2
+El Caimán	1869	2662	4	1
+El Burrión	1540	2590	6	1
+El Bule	1884	1709	4	1
+El Alamito	1844	2521	4	1
+El Aguajito	1959	1671	5	1
+Mochis	1827	1948	5	1
+Ejido Louisiana	1803	1936	5	1
+Gambino	1651	2613	5	1
+Dos de Abril	1912	2060	5	1
+Dieciocho de Marzo	1860	1915	5	1
+La Despensa	1992	1728	5	1
+Cubiri del Amole	1398	2563	4	1
+Cuatro Milpas	1890	2109	5	1
+Cruz Blanca	1670	2626	5	1
+Costa Azul	1102	2863	5	1
+Corerepe	1628	2285	5	1
+Jopopaco	2738	1727	4	2
+Compuertas	1842	1981	6	1
+Cohuibampo	1942	1840	5	1
+Chorohui	1517	2538	4	1
+Choix	2709	2675	6	1
+Chinobampo	2389	2636	5	1
+Charay	2021	2169	5	1
+Sebampo	2879	1428	5	2
+Casa Blanca	1432	2575	5	1
+Capomos	1409	2871	5	1
+Canutillo	2373	2374	4	1
+Ejido Benito Juárez	1774	1967	5	1
+Camajoa	1988	2144	5	1
+Buenavista	1863	2880	4	1
+Buenavista	1473	2442	5	1
+La Bocana	2886	1331	5	2
+Boca del Río	1287	2503	4	1
+La Bebelama	1477	2510	5	1
+Basconcobe	2954	1330	5	2
+Bacobampo	2982	1347	6	2
+Barotén	2401	2347	5	1
+Bamoa	1706	2654	5	1
+Bajósori	2687	2606	5	1
+La Bajada del Monte	2337	2300	4	1
+Bacorehuis	2319	1914	5	1
+Bachomobampo Número Dos	1739	1854	5	1
+Bachoco	1696	2187	5	1
+Bachantahui	2773	1367	4	2
+Bacabachi	2895	1608	5	2
+Baburía	1842	2796	5	1
+Antonio Rosales	1902	2056	5	1
+Angostura	1366	2839	6	1
+El Amole	1387	2561	4	1
+Alhuey	1378	2870	5	1
+Ahome	1920	1827	6	1
+Agua Nueva	1885	1906	4	1
+Agua de las Arenas	1861	2289	5	1
+Agua Caliente Grande (De Gastélum)	2538	2652	5	1
+Agua Blanca	1876	2884	4	1
+Cinco de Mayo (Agua Blanca)	1634	2417	4	1
+Agiabampo Uno	2366	1855	5	2
+Adolfo Ruíz Cortínes	1750	2250	6	1
+Chametla	99	626	5	0
+El Sargento	84	1006	5	0
+Villa Tres Cruces	2906	1332	4	2
+Navobaxia	2834	1328	4	2
+Loma de Moroncarit	2752	1326	4	2
+Guayparín	2967	1353	5	2
+El Riíto	2778	1368	4	2
+San Antonio	2760	1400	4	2
+Buayums	2863	1566	5	2
+Chirajobampo	2897	1596	5	2
+El Centenario	102	586	6	0
+Alfonso G. Calderón (Poblado Siete)	2065	1980	5	1
+Genaro Estrada	1936	2604	5	1
+Nuevo San Miguel	1963	1946	5	1
+Cerrillos (Campo 35)	1878	2099	5	1
+El Varal (San Sebastián Número Uno)	1643	2575	5	1
+Gabriel Leyva Velázquez	1791	2437	5	1
+Heriberto Valdez Romero (El Guayabo)	1941	1863	5	1
+Ricardo Flores Magón	1741	2004	5	1
+Campo la Arrocera	1845	2082	5	1
+San Isidro	1977	1749	5	1
+Colonia 24 de Febrero	1647	2351	5	1
+Gabriel Leyva Solano (Zapotillo Dos)	1883	1991	5	1
+Javier Rojo Gómez	1495	2623	5	1
+Orba (Infiernito)	1689	2637	5	1
+Buen Retiro (El Retiro)	1462	2522	5	1
+Alfredo V. Bonfil (Siete Ejidos)	1643	2767	5	1
+CERESO Nuevo	1891	1958	5	1
+Ladrilleras de Ocoro	1598	2551	5	1
+Vallejo (Porvenir Vallejo)	1883	1926	5	1
+Concentración 5 de Febrero	1856	2371	5	1
+Terahuito	1551	2679	5	1
+El Huitussi y Anexos (El Huitussito)	1644	2308	5	1
+Ejido Figueroa	1680	2344	5	1
+Cubiri de la Cuesta	1753	2717	5	1
+Carboneras	1711	2627	5	1
+Kilómetro 26 (Las Panguitas)	1884	2202	5	1
+El Campesino	1696	2314	5	1
+Bolsa de Tosalibampo Dos	2103	1810	5	1
+Gabriel Leyva Velázquez (La Escalera)	1449	2803	5	1
+Vicente Guerrero	1482	2630	5	1
+Colonia 6 de Mayo	1698	2688	5	1
+La Genoveva	1863	2087	4	1
+Plan de San Luis	1773	1938	4	1
+Goros Pueblo	1954	1922	4	1
+Rosendo G. Castro	1635	1946	4	1
+Cubiri de la Capilla	1786	2698	4	1
+Las Crucecitas	1581	2562	4	1
+El Uno	1859	2090	4	1
+Pueblo Nuevo Luis Echeverría	1812	2138	4	1
+Estación Acatita	1306	2966	4	1
+Bacaporobampo	1908	1984	4	1
+Ranchito de Inzunza	1644	2532	4	1
+San Sebastián Número Dos	1674	2602	4	1
+La Chuparrosa	1539	2455	4	1
+Mulanjey (Estación Vega)	2169	2270	4	1
+17 de Octubre	2798	1298	4	2
+Palo Verde	2313	2069	4	1
+San Gabriel	1530	2525	4	1
+El Taballal	1413	2957	4	1
+Ruiz Cortines Número Uno	1746	2303	4	1
+Macapul (Almacenes)	1886	1866	4	1
+Cubiri de la Máquina	1816	2716	4	1
+Lázaro Cárdenas	2300	2076	4	1
+Las Playas (La Palma)	1396	2577	4	1
+El Cuitabón	1619	2566	4	1
+Cuchilla de Cachoana	1878	1889	4	1
+La Sabanilla (Campo Preciado)	1557	2489	4	1
+Estación Hoyancos (Estación el Fuerte)	2367	2406	4	1
+Héroes Mexicanos	1767	2249	4	1
+Campo Seco (Tres de Mayo)	2011	2173	4	1
+El Platanito	1551	2686	4	1
+Cruz Blanca	1450	2726	4	1
+Emigdio Ruiz	2375	1990	4	1
+Colonia 12 de Agosto	2230	2058	4	1
+Agiabampo Número Dos	2324	1904	4	2
+Las Colonias (Colonia Ángel Flores)	1407	2642	4	1
+Kilómetro 19	1929	2150	4	1
+Estación Bamoa	1707	2687	6	1
+San Pedro Paredes	1532	2560	5	1
+Cubiri de la Loma	1763	2728	4	1
+Bolsa de Tosalibampo Uno	2111	1827	4	1

@@ -1,0 +1,12 @@
+Devonshire	Hamilton	Hamilton city	Paget	Saint George	Saint Georgeʼs	Sandys	Smithʼs	Southampton	Warwick
+Somerset	2298	1132	5	6
+Saint George	2382	1322	5	4
+Hamilton	2295	1217	5	2
+Devonshire Parish	2306	1243	6	0
+Smith's Parish	2314	1261	6	7
+Hamilton Parish	2342	1270	6	1
+St George's Parish	2372	1302	6	5
+Paget Parish	2280	1217	6	3
+Warwick Parish	2266	1191	6	9
+Southampton Parish	2252	1145	6	8
+Sandys Parish	2296	1131	6	6

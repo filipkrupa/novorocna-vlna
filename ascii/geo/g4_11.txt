@@ -1,0 +1,23 @@
+Al Jazirah	Al Qaḑārif	Sennar
+Wad Medani	2401	520	8	0
+Umm Shawkah	1317	767	7	2
+Singa	1148	931	8	2
+Sennar	1569	567	8	2
+Rufā‘a	2760	368	7	0
+Maiurno	1417	667	7	2
+Kināna	2036	171	7	2
+Khashm al Qirbah	2967	2917	7	1
+Jalqani	449	1219	6	2
+Doka	1517	2767	7	1
+As Sūkī	1317	883	7	2
+Al Qadarif	2035	2383	8	1
+Al Masallamiyya	2575	337	6	0
+Al Hilāliyya	2940	234	6	0
+Al Ḩawātah	1417	1633	7	1
+Al Hasaheisa	2753	298	7	0
+Ad Dindar	1200	1167	6	2
+Najaru	2472	248	5	0
+Nagaro	2474	249	5	0
+Ad-Dindar	1334	1093	7	2
+Al-Fashaqah	2397	2867	7	1
+Al-Fāw	2108	1092	7	1

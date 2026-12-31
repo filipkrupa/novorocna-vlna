@@ -1,0 +1,6 @@
+Florida
+Apalachicola	2726	2014	5	0
+Carrabelle	2853	2336	5	0
+Eastpoint	2737	2121	5	0
+Mexico Beach	2948	1580	5	0
+Port Saint Joe	2812	1697	5	0

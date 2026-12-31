@@ -1,0 +1,62 @@
+Al Jawf Region	Amman	Daraa	Irbid	Karak	Mafraq	Ma’an	Northern Borders Region	Suwayda	Zarqa
+Umm al Qiţţayn	2314	628	6	5
+Umm al Jimāl	2329	368	0	5
+Samā as Sirḩān	2469	244	0	5
+Saḩāb	1870	5	7	1
+Şabḩā	2327	502	6	5
+Rujm ash Shāmī al Gharbī	1837	5	0	1
+Qaşr al Ḩallābāt	2096	332	5	9
+Ḩawshā	2451	99	0	5
+Bal‘amā	2236	88	0	5
+Zarqa	2073	88	9	9
+Muthallath al Azraq	1833	815	0	9
+Al Azraq ash Shamālī	1882	830	6	9
+Ar Ruwayshid	2502	2204	0	5
+Ar Ruşayfah	2017	33	0	9
+Ar Ramthā	2559	8	8	3
+Al Qaţrānah	1251	49	6	4
+Manshīyat Banī Ḩasan	2371	79	0	5
+Mafraq	2343	208	7	5
+Al Jafr	318	178	5	6
+Al Hāshimīyah	2129	121	0	9
+Al Ḩamrā’	2440	153	6	5
+Al Khālidīyah	2179	303	0	5
+Al Muwaqqar	1815	109	0	1
+Russeifa	2018	46	8	9
+Muthallath Şabḩā	2260	468	0	5
+Muthallath Jāmi‘at Āl al Bayt	2346	234	0	5
+Az̧ Z̧ulayl	2121	280	7	9
+Dayr al Kahf	2275	839	0	5
+Ruwaished	2504	2201	6	5
+Turaif	1673	2664	7	7
+Ţurayf	1672	2663	7	7
+Ţubarjal	500	2216	7	0
+Qurayyat	1332	1343	8	0
+‘Arīqah	2890	483	0	8
+Ţafas	2737	67	7	2
+Shaykh Miskīn	2827	161	7	2
+Shaqqā	2898	697	6	8
+Shahbā	2852	628	6	8
+Şamād	2476	521	5	2
+Şalkhad	2492	711	6	8
+Şalākhid	2871	573	6	8
+Jāsim	2991	61	7	2
+Qanawāt	2754	614	6	8
+Nawá	2886	39	7	2
+Al Muzayrīb	2711	28	0	2
+Malaḩ	2507	854	0	8
+Khirbat Ghazālah	2734	205	0	2
+Al Jīzah	2570	315	0	2
+Izra‘	2867	251	6	2
+Ghaşam	2546	375	5	2
+Dhībbīn	2437	563	0	8
+Dar‘ā	2619	102	7	2
+Dā‘il	2754	131	7	2
+Buşrá ash Shām	2517	482	5	2
+As-Suwayda	2709	570	7	8
+Al Mazra‘ah	2782	478	0	8
+Al Qurayyā	2543	598	6	8
+Al Mushannaf	2744	776	0	8
+Al Musayfirah	2633	340	6	2
+Al Ḩirāk	2749	306	7	2
+Al Ghāriyah	2393	651	0	8

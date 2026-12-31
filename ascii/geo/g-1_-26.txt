@@ -1,0 +1,37 @@
+Loreto	Morona-Santiago Province	Napo	Orellana Province	Pastaza Province	Sucumbíos
+Tiputini	2212	2471	0	3
+Tena	2004	187	6	2
+Tarapoa	2876	1654	0	5
+Taisha	660	540	0	1
+Shushufindi	2814	1355	0	5
+Sardinas	2616	163	0	2
+Santa Clara	1736	113	0	4
+San Sebastián del Coca	2661	994	0	3
+San Pedro de Los Cofanes	2862	1147	0	5
+Puerto Napo	1958	206	0	2
+Puerto Francisco de Orellana	2550	1003	7	3
+Palora	1299	34	6	1
+Nuevo Rocafuerte	2074	2598	4	3
+Montalvo	951	991	0	4
+Limoncocha	2589	1376	0	5
+La Joya de Los Sachas	2706	1144	0	3
+Fátima	1572	1	0	4
+El Eno	2933	1121	0	5
+El Chaco	2661	189	0	2
+Diez de Agosto	1542	94	0	4
+Cuyabeno	2735	2108	0	5
+Boca Suno	2302	859	7	3
+Archidona	2090	192	6	2
+Arajuno	1767	312	0	4
+Ahuano	1941	454	0	2
+Rumipamba	2916	1014	0	3
+Siete de Julio	2814	1218	0	5
+Pacayacu	2959	1414	0	5
+El Paraíso	2774	1152	0	3
+San Vicente	2696	1464	0	5
+Pañacocha	2549	1931	0	5
+El Reventador	2954	471	0	5
+Aguas Negras	2869	1700	0	5
+Huamboya	1054	9	0	1
+Pantoja	2036	2819	4	0
+Nuevo Andoas	192	1545	4	0

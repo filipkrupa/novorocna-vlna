@@ -1,0 +1,10 @@
+Canarias
+Tigaday	752	2980	0	0
+Sabinosa	750	2900	0	0
+Merese	749	2976	0	0
+Los Mocanes	761	2996	0	0
+Los Llanillos	753	2964	0	0
+Las Toscas	750	2983	0	0
+Guinea	772	2996	0	0
+Frontera	754	2996	6	0
+El Golfo	759	2981	0	0

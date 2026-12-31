@@ -1,0 +1,22 @@
+	Biombo	Bissau	Bolama	Cacheu	Oio	Quinara	Tombali
+Tite	2783	2600	5	0
+Safim	2950	2350	5	1
+Reino de Bandim	2850	2400	7	2
+Reino de Antula	2900	2417	7	2
+Quinhámel	2887	2144	6	1
+Quelele	2867	2367	7	2
+Prábis	2802	2261	5	1
+Plaque	2883	2383	7	2
+Pefiné	2872	2406	6	0
+Nhacra	2967	2450	5	5
+Fulacunda	2777	2828	5	6
+Empada	2550	2767	5	0
+Cumeré	2900	2467	4	0
+Contumo	2850	2383	7	2
+Catió	2283	2745	6	7
+Caió	2929	1797	5	4
+Cacine	2117	2983	5	7
+Bubaque	2283	2167	6	3
+Bolama	2577	2524	6	3
+Bissau	2864	2402	8	2
+Bedanda	2350	2883	5	0

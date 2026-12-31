@@ -1,0 +1,3 @@
+New South Wales
+Cobar	1503	1834	6	0
+Bourke	2910	1936	5	0

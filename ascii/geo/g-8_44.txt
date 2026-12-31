@@ -1,0 +1,6 @@
+Northern Territory
+Alice Springs	303	1884	7	0
+Hermannsburg	57	778	4	0
+Desert Springs	284	1888	5	0
+Ilparpa	248	1818	4	0
+Anmatjere	1750	1415	4	0

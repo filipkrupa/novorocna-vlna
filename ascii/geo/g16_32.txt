@@ -1,0 +1,16 @@
+Arkhangai Province	Dzabkhan	Khövsgöl Province	Republic of Tyva
+Tsahir	80	2852	0	0
+Tosontsengel	757	2284	6	1
+Sharga	1800	2800	0	2
+Oygon	986	543	0	1
+Övögdiy	643	1619	0	1
+Hödrögö	873	963	0	1
+Halban	1529	1741	0	2
+Dzuunmod	220	1374	0	1
+Chandmanĭ	50	250	0	1
+Bayan-Uhaa	719	2792	0	1
+Altraga	2179	2972	0	2
+Altay	1703	359	0	1
+Altanbulag	1307	342	0	1
+Asgat	1511	799	0	1
+Kungurtug	2598	1525	5	3

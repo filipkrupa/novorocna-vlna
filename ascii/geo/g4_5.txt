@@ -1,0 +1,11 @@
+Barh el Gazel	Batha	Far North	Hadjer-Lamis	Kanem	N’Djaména
+Kousséri	77	31	8	2
+Yao	849	2557	6	1
+Salal	2844	2225	6	0
+N'Djamena	107	44	9	5
+Moussoro	1644	1490	7	0
+Mondo	1782	535	5	4
+Massakory	998	732	7	3
+Massaguet	476	436	7	3
+Mao	2123	312	7	4
+Bokoro	378	2059	7	3

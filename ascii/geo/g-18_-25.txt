@@ -1,0 +1,5 @@
+Region of Magallanes	Santa Cruz
+Yacimientos Río Turbio	2464	2662	6	1
+28 de Noviembre	2416	2786	6	1
+Río Turbio	2464	2663	6	1
+Puerto Natales	2270	2494	6	0

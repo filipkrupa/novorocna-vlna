@@ -1,0 +1,202 @@
+Alabama	Florida	Louisiana	Mississippi
+Bay Minette	883	2227	6	0
+Bayou La Batre	404	1751	5	0
+Bellamy	2449	1866	4	0
+Bellefontaine	494	1896	4	0
+Plateau	736	1939	5	0
+Brent	2937	2835	6	0
+Brewton	1105	2928	6	0
+Butler	2090	1778	5	0
+Camden	1991	2709	5	0
+Castleberry	1299	2978	4	0
+Centreville	2946	2883	5	0
+Chatom	1465	1746	5	0
+Chickasaw	764	1925	6	0
+Citronelle	1091	1772	6	0
+Creola	892	1960	5	0
+Daphne	604	2096	7	0
+Dauphin Island	255	1890	5	0
+Demopolis	2518	2164	6	0
+East Brewton	1093	2937	5	0
+Elberta	414	2402	5	0
+Eutaw	2841	2112	5	0
+Excel	1428	2659	4	0
+Fairhope	523	2097	6	0
+Flomaton	1000	2739	5	0
+Foley	407	2316	6	0
+Forkland	2648	2117	4	0
+Frisco City	1433	2599	5	0
+Grand Bay	476	1658	5	0
+Greensboro	2704	2404	5	0
+Grove Hill	1709	2223	5	0
+Gulf Shores	246	2299	6	0
+Jackson	1509	2106	6	0
+Leroy	1505	2015	5	0
+Lillian	413	2563	5	0
+Linden	2306	2202	5	0
+Lisman	2169	1717	4	0
+Livingston	2584	1813	5	0
+Loxley	618	2247	5	0
+Magnolia Springs	400	2224	5	0
+Marion	2632	2681	5	0
+Millry	1634	1687	4	0
+Mobile	694	1957	8	0
+Monroeville	1528	2675	6	0
+Moundville	2998	2370	5	0
+Mount Vernon	1085	1987	5	0
+Orange Beach	294	2426	6	0
+Perdido Beach	341	2495	4	0
+Pine Hill	1980	2412	5	0
+Point Clear	474	2081	5	0
+Prichard	739	1921	7	0
+Robertsdale	554	2288	6	0
+Saraland	821	1929	6	0
+Satsuma	853	1944	6	0
+Selma	2407	2979	7	0
+Semmes	778	1741	6	0
+Silverhill	545	2248	5	0
+Spanish Fort	675	2085	6	0
+Summerdale	488	2300	5	0
+Theodore	548	1825	6	0
+Thomasville	1913	2264	6	0
+Tillmans Corner	589	1818	6	0
+Uniontown	2450	2486	5	0
+Wilmer	823	1639	4	0
+York	2486	1704	5	0
+Allentown	763	2958	5	1
+Bagdad	599	2968	6	1
+Bellview	462	2685	7	1
+Brent	469	2764	7	1
+Century	973	2736	5	1
+Chumuckla	777	2763	5	1
+East Milton	615	2978	6	1
+East Pensacola Heights	429	2820	7	1
+Ensley	519	2727	7	1
+Ferry Pass	510	2788	7	1
+Gonzalez	582	2709	6	1
+Goulding	443	2778	6	1
+Gulf Breeze	357	2836	6	1
+Jay	953	2849	4	1
+Milton	632	2960	6	1
+Molino	724	2686	5	1
+Myrtle Grove	421	2693	6	1
+Oriole Beach	374	2909	5	1
+Pace	599	2839	7	1
+Pensacola	421	2783	7	1
+Point Baker	690	2946	5	1
+Tiger Point	379	2944	5	1
+Wallace	677	2820	5	1
+Warrington	384	2725	6	1
+West Pensacola	427	2720	7	1
+Bogalusa	791	151	6	2
+Eden Isle	229	201	6	2
+Lacombe	314	57	6	2
+Pearl River	376	252	5	2
+Slidell	275	219	7	2
+Arnold Line	1335	627	5	3
+Bay Saint Louis	309	670	6	3
+Bay Springs	1979	713	5	3
+Beaumont	1169	1080	5	3
+Belmont	1569	1516	5	3
+Big Point	587	1518	4	3
+Biloxi	396	1115	7	3
+Bogue Chitto	2831	1068	5	3
+Brandon	2273	14	7	3
+Buckatunna	1539	1471	4	3
+Carriere	617	347	6	3
+Carthage	2733	464	6	3
+Coldwater	2715	786	5	3
+Collins	1645	445	5	3
+Collinsville	2498	1154	5	3
+Columbia	1252	162	6	3
+Conehatta	2451	715	5	3
+D'Iberville	426	1109	6	3
+De Kalb	2768	1349	5	3
+De Lisle	379	736	5	3
+Decatur	2439	892	5	3
+Deemer	2745	882	5	3
+Diamondhead	395	636	6	3
+Ellisville	1604	804	6	3
+Enterprise	2174	1169	4	3
+Escatawpa	487	1448	5	3
+Forest	2365	526	6	3
+Foxworth	1238	131	4	3
+Gautier	386	1388	6	3
+Glendale	1365	694	5	3
+Goodman	2970	88	5	3
+Gulf Hills	430	1158	6	3
+Gulf Park Estates	392	1239	6	3
+Gulfport	367	907	7	3
+Hattiesburg	1327	710	7	3
+Heidelberg	1887	1016	4	3
+Helena	495	1504	5	3
+Hickory	2318	974	4	3
+Hickory Hills	457	1361	5	3
+Hillsboro	2459	489	5	3
+Holly Springs	1316	22	6	3
+Hurley	661	1506	5	3
+Kiln	409	565	5	3
+Latimer	535	1133	6	3
+Laurel	1694	869	6	3
+Leakesville	1156	1442	5	3
+Long Beach	350	847	6	3
+Lucedale	925	1410	5	3
+Lumberton	1001	548	5	3
+Lyman	495	874	5	3
+Magee	1874	266	6	3
+Marion	2417	1352	5	3
+Mendenhall	1962	130	5	3
+Meridian	2364	1296	7	3
+Morton	2354	345	5	3
+Moss Point	412	1466	6	3
+Mount Olive	1761	345	5	3
+Nellieburg	2407	1223	5	3
+New Augusta	1203	963	4	3
+Newton	2321	837	5	3
+Nicholson	477	306	5	3
+Ocean Springs	411	1172	6	3
+Pascagoula	366	1444	7	3
+Pass Christian	316	752	6	3
+Pearl River	2783	772	5	3
+Pearlington	247	389	5	3
+Pelahatchie	2313	202	5	3
+Petal	1347	740	6	3
+Philadelphia	2772	883	6	3
+Picayune	526	322	6	3
+Pickens	2884	29	5	3
+Polkville	2194	307	5	3
+Poplarville	840	466	5	3
+Prentiss	1599	133	5	3
+Purvis	1143	590	5	3
+Quitman	2040	1272	5	3
+Raleigh	2033	478	5	3
+Rawls Springs	1381	629	5	3
+Redwater	2767	463	4	3
+Richton	1349	1060	5	3
+Sandersville	1787	965	5	3
+Saucier	636	865	5	3
+Scooba	2828	1524	4	3
+Sharon	1790	901	5	3
+Saint Martin	438	1132	6	3
+Standing Pine	2680	546	4	3
+State Line	1436	1526	4	3
+Stonewall	2132	1207	5	3
+Sumrall	1417	458	5	3
+Taylorsville	1830	572	5	3
+Toomsuba	2418	1493	5	3
+Tucker	2713	946	4	3
+Union	2572	879	5	3
+Vancleave	540	1312	6	3
+Wade	642	1430	5	3
+Walnut Grove	2590	542	5	3
+Waveland	287	624	6	3
+Waynesboro	1675	1354	6	3
+West Gulfport	404	906	7	3
+West Hattiesburg	1319	625	6	3
+Wiggins	858	865	6	3
+Atmore	1024	2506	6	0
+Axis	930	1973	5	0
+Selmont-West Selmont	2378	2993	5	0
+Meridian Station	2550	1382	5	3
+Midway	406	2994	6	1
+Hide-A-Way Lake	565	360	5	3

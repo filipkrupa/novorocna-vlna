@@ -1,0 +1,51 @@
+Karelia	Leningradskaya Oblast'	North Karelia	South Karelia	St. Petersburg
+Uukuniemi	1787	8	4	3
+Tuupovaara	2484	627	5	2
+Tohmajärvi	2183	383	6	2
+Kitee	2100	150	6	2
+Kiihtelysvaara	2495	251	5	2
+Ilomantsi	2672	933	6	2
+Eno	2805	154	6	2
+Yukki	110	285	4	1
+Yanis’yarvi	1891	948	5	0
+Vyartsilya	2176	693	5	0
+Vsevolozhsk	15	673	7	1
+Veshkelitsa	1921	2812	4	0
+Vaskelovo	396	354	6	1
+Toksovo	153	516	6	1
+Syas’stroy	137	2569	6	1
+Suoyarvi	2088	2373	6	0
+Sosnovo	551	214	6	1
+Sortavala	1712	710	7	0
+Shcheglovo	28	753	5	1
+Sertolovo	144	202	7	1
+Salmi	1370	1852	6	0
+Ruskeala	1932	589	5	0
+Romanovka	44	714	6	1
+Priozërsk	1040	139	6	1
+Porosozero	2719	2727	5	0
+Pitkyaranta	1574	1479	6	0
+Pesochnyy	123	164	6	4
+Pargolovo	81	276	6	4
+Osel’ki	205	497	5	1
+Olonets	981	2973	6	0
+Novoye Devyatkino	64	483	6	1
+Novaya Ladoga	102	2302	6	1
+Murino	48	452	6	1
+Lyaskelya	1763	1006	5	0
+Luppolovo	154	280	5	1
+Lisiy Nos	17	20	6	4
+Levashovo	104	207	5	4
+Leskolovo	263	455	6	1
+Lakhdenpokh’ya	1520	198	6	0
+Kuz’molovskiy	109	491	6	1
+Kuyvozi	319	436	5	1
+Kolchanovo	16	2588	5	1
+Khelyulya	1739	689	5	0
+Kharlu	1809	938	5	0
+Issad	67	2343	5	1
+Garbolovo	341	496	6	1
+Borisova Griva	89	977	5	1
+Beloostrov	151	2	5	4
+Agalatovo	219	274	6	1
+Bugry	71	392	6	1

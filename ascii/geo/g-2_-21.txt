@@ -1,0 +1,15 @@
+Amazonas
+Novo Aripuanã	879	2620	7	0
+Manicoré	191	1700	7	0
+Manaus	2898	2975	9	0
+Manaquiri	2683	2650	6	0
+Manacapuru	2700	2379	8	0
+Codajás	2163	943	7	0
+Caapiranga	2672	1791	6	0
+Beruri	2102	1627	7	0
+Anori	2227	1356	6	0
+Anamã	2420	1596	6	0
+Iranduba	2715	2814	7	0
+Careiro	2232	2631	7	0
+Colônia Boa Vista	2703	2559	0	0
+Manaquiri	2572	2541	6	0

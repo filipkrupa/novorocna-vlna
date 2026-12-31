@@ -1,0 +1,23 @@
+Kostanay	Kurgan Oblast	North Kazakhstan	Tyumen Oblast
+Yavlenka	345	2457	6	2
+Troyebratskiy	443	80	5	0
+Presnovka	669	1149	0	2
+Mamlyutka	939	2539	0	2
+Andreyevka	518	2277	4	2
+Zavodoukovsk	2503	547	7	3
+Yurginskoye	2819	1393	6	3
+Yalutorovsk	2653	300	7	3
+Uporovo	2312	270	6	3
+Petukhovo	1069	1902	6	1
+Omutinskoye	2468	1642	6	3
+Novaya Zaimka	2486	924	6	3
+Shchuch’ye	1364	93	6	1
+Mokrousovo	1809	771	6	1
+Makushino	1205	1251	6	1
+Lebyazh’ye	1274	495	6	1
+Golyshmanovo	2399	2376	6	3
+Chastoozer’ye	1565	1910	0	1
+Berdyuzh’ye	1805	2317	0	3
+Aromashevo	2868	2645	6	3
+Armizonskoye	1949	1684	6	3
+Desyatova	2256	2908	4	3

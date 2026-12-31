@@ -1,0 +1,4 @@
+Northwest Territories
+Hay River	816	1200	5	0
+Yellowknife	2454	2628	7	0
+Behchokǫ̀	2803	954	5	0

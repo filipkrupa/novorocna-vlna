@@ -1,0 +1,10 @@
+Inner Mongolia
+Xilin Hot	1967	2033	8	0
+Ming’antu	303	993	0	0
+Naran Bulag	2633	117	0	0
+Duolun	187	2489	0	0
+Bayan Tug	2917	650	0	0
+Bayan Bulag	2233	1950	0	0
+Bieligutai	2030	980	0	0
+Shangdu	250	2008	0	0
+Xilinhot	1939	2070	8	0

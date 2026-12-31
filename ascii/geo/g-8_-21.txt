@@ -1,0 +1,12 @@
+Boquerón Department	Formosa	Salta
+Santa María	1847	191	5	2
+Los Blancos	390	405	5	2
+Ingeniero Guillermo N. Juárez	101	1145	6	1
+General Mosconi	815	693	5	1
+Coronel Juan Solá	533	117	6	2
+Alto de la Sierra	1258	502	5	2
+Santa Victoria Este	1726	287	5	2
+La Merced	1766	320	5	2
+Filadelfia	1661	2968	7	0
+Colonia Neuland	1333	2883	5	0
+Villa Choferes del Chaco Sub-urbano	1528	2947	0	0

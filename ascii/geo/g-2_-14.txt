@@ -1,0 +1,114 @@
+Ceará	Piauí
+Viçosa do Ceará	2438	908	7	0
+Várzea Alegre	650	1617	7	0
+Varjota	1806	1523	6	0
+Uruoca	2686	1443	6	0
+Uruburetama	2375	2492	7	0
+Umirim	2323	2650	7	0
+Ubajara	2146	1079	7	0
+Turaru	2400	2567	6	0
+Trairi	2722	2731	7	0
+Tianguá	2268	1008	7	0
+Tejuçuoca	2011	2419	6	0
+São João dos Inhamuns	0	1717	7	0
+Tamboril	1168	1679	7	0
+Solonópole	267	2992	6	0
+Sobral	2314	1650	8	0
+Senador Sá	2649	1537	6	0
+Senador Pompeu	412	2628	7	0
+São Miguel do Tapuio	496	677	6	1
+São Luís do Curu	2330	2757	6	0
+São José do Divino	2190	167	0	1
+São João da Serra	486	101	6	1
+São Benedito	1951	1135	7	0
+Santa Quitéria	1668	1843	7	0
+Santana do Acaraú	2539	1788	7	0
+Santa Cruz dos Milagres	200	41	5	1
+Milton Brandão	1297	551	6	1
+Reriutaba	1858	1418	6	0
+Quixeramobim	801	2707	7	0
+Quixadá	1029	2985	7	0
+Poranga	1255	1074	6	0
+Piripiri	1727	223	7	1
+Pires Ferreira	1753	1355	6	0
+Piracuruca	2072	291	7	1
+Piquet Carneiro	196	2582	6	0
+Pentecoste	2207	2730	7	0
+Pedro II	1575	541	7	1
+Pedra Branca	546	2283	7	0
+Paramoti	1903	2761	6	0
+Paraipaba	2561	2852	7	0
+Paracuru	2590	2969	7	0
+Pacujá	2020	1302	6	0
+Novo Oriente	466	1226	7	0
+Nova Russas	1293	1437	7	0
+Mucambo	2091	1253	6	0
+Morrinhos	2771	1875	7	0
+Moraújo	2533	1319	6	0
+Monsenhor Tabosa	1211	1937	6	0
+Mombaça	257	2373	7	0
+Miraíma	2431	2030	6	0
+Milhã	325	2806	6	0
+Meruoca	2458	1545	6	0
+Massapê	2477	1657	7	0
+Martinópole	2774	1303	6	0
+Marco	2876	1853	7	0
+Madalena	1143	2423	7	0
+Lagoa de São Francisco	1607	399	6	1
+Juazeiro do Piauí	826	292	6	1
+Juá dos Vieiras	2467	700	6	0
+Jardim	2536	2943	6	0
+Itatira	1471	2378	7	0
+Itapipoca	2506	2421	8	0
+Itapagé	2313	2414	7	0
+Irauçuba	2254	2217	7	0
+Ipueiras	1458	1281	7	0
+Ipu	1678	1289	7	0
+Ipaporanga	1100	1241	6	0
+Independência	604	1691	7	0
+Ibiapina	2077	1111	7	0
+Hidrolândia	1592	1596	7	0
+Guaraciaba do Norte	1833	1252	7	0
+Groaíras	2087	1617	6	0
+Granja	2880	1174	7	0
+Graça	1954	1247	6	0
+General Sampaio	1947	2546	6	0
+Frecheirinha	2240	1184	6	0
+Forquilha	2202	1739	7	0
+Croatá	1584	1095	6	0
+Crateús	822	1331	7	0
+Quiterianópolis	156	1298	7	0
+Coreaú	2449	1343	7	0
+Cocal dos Alves	2399	557	6	1
+Cocal	2528	443	7	1
+Choró	1157	2859	6	0
+Chaval	2966	756	6	0
+Caxingó	2582	104	6	1
+Catunda	1352	1799	6	0
+Castelo do Piauí	678	447	7	1
+Carnaubal	1833	1057	6	0
+Cariré	2049	1527	6	0
+Caridade	1768	2807	6	0
+Capitão de Campos	1543	57	6	1
+Canindé	1641	2688	7	0
+Buriti dos Montes	688	903	6	1
+Buriti dos Lopes	2825	133	7	1
+Brasileira	1870	218	0	1
+Bom Princípio do Piauí	2808	356	6	1
+Boa Viagem	872	2268	7	0
+Bela Cruz	2949	1832	7	0
+Barroquinha	2981	864	6	0
+Assunção do Piauí	137	951	6	1
+Aratuba	1582	2955	6	0
+Ararendá	1247	1167	6	0
+Apuiarés	2051	2568	6	0
+Amontada	2638	2168	7	0
+Alcântaras	2411	1454	6	0
+Caraúbas do Piauí	2524	157	6	1
+Cocal de Telha	1441	28	6	1
+Deputado Irapuan Pinheiro	83	2732	6	0
+Domingos Mourão	1746	730	6	1
+Jatobá do Piauí	1229	182	6	1
+Novo Santo Antônio	712	67	5	1
+São João da Fronteira	2044	742	6	1
+Sigefredo Pacheco	1086	268	6	1

@@ -1,0 +1,136 @@
+Chihuahua
+San Rafael	489	110	5	0
+San Isidro (Los Hoyos)	1878	1766	5	0
+San Ignacio	747	2813	4	0
+Páramo de Morelos	1432	814	4	0
+Los García	1355	2572	5	0
+Lázaro Cárdenas	2112	973	5	0
+Lázaro Cárdenas	1390	2376	6	0
+La Garita	1146	2419	4	0
+Constitución	2921	1204	5	0
+Julimes	1424	2572	5	0
+Independencia	2090	458	5	0
+Ignacio Zaragoza	2643	236	5	0
+Ignacio Allende	2591	277	5	0
+Colonia Felipe Ángeles	1386	2487	5	0
+Francisco I. Madero	2706	196	4	0
+Benito Juárez	2164	1044	5	0
+Las Alvareñas	1125	2661	5	0
+Adolfo López Mateos	1467	700	6	0
+Yoquivo	19	463	5	0
+López	2	2966	0	0
+Valle de Zaragoza	451	2192	5	0
+Puerto del Toro	963	2771	4	0
+Valle del Rosario	319	1705	4	0
+Urique	212	84	5	0
+Tutuaca	1028	1463	5	0
+El Torreón	1323	2585	4	0
+Tomochi	1354	155	5	0
+Colonia Terrazas	1237	2534	5	0
+Temósachic	1954	170	5	0
+Tacuba	1351	525	4	0
+Sisoguichi	785	503	5	0
+Saucillo	1030	2707	6	0
+Santo Tomás	1683	427	4	0
+Santa María	22	2990	4	0
+Santa Gertrudis (La Hacienda)	778	2270	5	0
+Santa Catalina de Villela	2183	1026	4	0
+Santa Ana	2031	528	5	0
+San Lorenzo	2814	924	5	0
+San Juanito	972	399	6	0
+San José Babícora	2251	252	4	0
+San Guillermo	1586	2069	5	0
+San Francisco de Conchos	588	2666	4	0
+San Francisco de Borja	901	1317	5	0
+Samachique	300	460	5	0
+Santa Cruz de Rosales	1187	2444	6	0
+Rodrigo M. Quevedo	2921	479	5	0
+San Andrés	1547	1496	4	0
+Orranteño	1183	2661	5	0
+Rancho de Santiago	1350	817	4	0
+Peña Blanca	2290	289	5	0
+Pedernales	1412	892	4	0
+Pachera	1282	599	5	0
+Norogachi	275	870	5	0
+Nonoava	472	1265	5	0
+Nicolás Bravo	2351	67	5	0
+Namiquipa	2251	587	5	0
+Naica	857	2508	6	0
+Pedro Meoqui	1268	2519	7	0
+Matachí	1843	245	5	0
+Maguarichi	859	6	5	0
+Las Varas	1154	2658	5	0
+Las Puentes	1292	2547	5	0
+Parritas	990	2766	4	0
+Cruces	2433	611	5	0
+La Regina	1414	2548	5	0
+La Quemada	1846	979	5	0
+La Pinta	2231	329	4	0
+La Paz	1205	1529	4	0
+La Mesa	1770	2032	4	0
+La Junta	1479	670	6	0
+La Cruz	863	2803	5	0
+Kilómetro Noventa y Nueve	1127	2420	5	0
+Huejotitán	56	1822	4	0
+Guapalayna	178	106	4	0
+Guadalupe Victoria	1333	2572	5	0
+San Nicolás de Carretas	1250	1490	5	0
+Valentín Gómez Farías	2358	261	6	0
+Santa Isabel	1343	1632	5	0
+El Tule	54	1734	5	0
+El Terrero	2181	613	5	0
+El Sauz	2050	1748	5	0
+El Molino	2192	594	5	0
+El Molino	1166	2462	5	0
+San Lorenzo	1154	1523	4	0
+Cusihuiriachi	1238	1167	3	0
+Cuauhtémoc	1406	1133	8	0
+Creel	753	365	6	0
+Santiago de Coyame	2462	2905	4	0
+Corraleño de Juárez	812	2832	4	0
+Estación Consuelo	1332	2406	5	0
+Congregación Ortíz	1254	2481	5	0
+Estación Conchos	976	2711	5	0
+Colonia Nicolás Bravo (Kilómetro Noventa y Dos)	1092	2472	5	0
+Colonia Emiliano Zapata	1371	2388	6	0
+Colonia Esperanza	1447	2546	4	0
+Colonia Abraham González (La Quemada)	1207	2593	5	0
+Ciudad Guerrero	1549	516	6	0
+Ciudad Delicias	1190	2530	8	0
+Santa Rosalía de Camargo	679	2828	7	0
+Chihuahua	1635	1911	9	0
+Carichí	917	944	5	0
+San Buenaventura	2843	539	6	0
+Borjas	1531	580	4	0
+Bocoyna	841	411	5	0
+Benito Juárez	2751	65	6	0
+Batopilas de Manuel Gómez Morín	27	261	5	0
+Basúchil	1522	599	5	0
+Barranco Blanco	1438	2388	5	0
+Bachíniva	1765	746	5	0
+Santa Eulalia	1595	2112	6	0
+Colonia Anáhuac	1484	1255	6	0
+Alta Vista	718	2801	5	0
+Juan Aldama	1838	2088	6	0
+Los Álamos de Cerro Prieto	1189	901	4	0
+Abraham González	1977	571	4	0
+Estación la Cruz	826	2812	5	0
+Estación Saucillo	1025	2682	5	0
+Abdenago C. García	2992	448	5	0
+Colonia Revolución	1242	2556	6	0
+Miguel Hidalgo	1154	2606	5	0
+Colonia Campesina	1140	2473	5	0
+Octaviano López	3	2967	5	0
+Ninguno [CERESO]	1610	2060	5	0
+Boquilla de Babisas (La Boquilla de Conchos)	549	2596	5	0
+Colonia Vicente Guerrero	1034	2685	5	0
+Ex-Hacienda Delicias	1186	2471	5	0
+Loma Chica	1116	2657	4	0
+Salón de Actos (Ampliación Cuarenta y Siete)	1497	2451	4	0
+Colonia Vicente Guerrero	1198	2571	4	0
+Campo Número Dos	1448	1056	4	0
+Granjas el Venado	1754	1119	4	0
+Guadalupe Victoria (Santa Lucía)	1393	1209	4	0
+Sáenz	1499	648	4	0
+Colonia Margarita Maza de Juárez	1757	1108	4	0
+Colonia San José	1385	2559	4	0

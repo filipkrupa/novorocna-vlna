@@ -1,0 +1,28 @@
+Amhara	Debub	Gash-Barka	Tigray
+Himora	2304	606	7	2
+Āreza	2927	2566	6	1
+Mendefera	2887	2815	6	1
+Badme	2727	1803	5	2
+Mai-Mne	2554	2503	0	1
+Tikil Dingay	984	1044	7	0
+Sheraro	2401	1934	7	3
+Metemma	955	155	7	0
+Maksenyit	383	1550	7	0
+K’ola Diba	424	1325	7	0
+Inda Silasē	2103	2283	8	3
+Indabaguna	1949	2184	7	3
+Ibnat	133	2050	7	0
+Gonder	600	1467	8	0
+Debark’	1156	1898	7	0
+Dabat	984	1765	7	0
+Āykel	550	1067	7	0
+Amba Giorgis	769	1624	7	0
+Aksum	2121	2723	7	3
+Adwa	2163	2899	7	3
+Ādīs Zemen	117	1783	7	0
+Ābīy Ādī	1561	2974	7	3
+Ābderafī	1733	450	7	0
+Abala	2233	1000	7	3
+May Cadera	2073	568	7	3
+Adebaye	2202	760	7	3
+Dedebit	2070	1763	6	3

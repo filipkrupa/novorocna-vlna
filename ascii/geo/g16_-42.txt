@@ -1,0 +1,104 @@
+British Columbia	Washington
+Ardmore	639	2531	5	0
+Bowen Island	1385	2664	6	0
+Bowser	1445	1311	5	0
+Brentwood Bay	583	2547	6	0
+Campbell River	2016	755	7	0
+Cassidy	1050	2114	5	0
+Cedar	1116	2147	5	0
+Central Saanich	566	2581	6	0
+Chemainus	916	2281	5	0
+Colwood	433	2514	6	0
+Comox	1683	1064	6	0
+Coombs	1300	1581	5	0
+Courtenay	1687	1006	7	0
+Crofton	866	2347	5	0
+Cumberland	1616	964	6	0
+Dashwood	1366	1481	5	0
+Deep Cove	683	2533	5	0
+Delta	1089	2947	8	0
+Denman Island	1533	1180	5	0
+Duncan	783	2297	7	0
+East Sooke	366	2316	5	0
+East Wellington	1174	1983	5	0
+Esquimalt	436	2588	6	0
+Fanny Bay	1490	1188	5	0
+French Creek	1341	1645	5	0
+Gabriola	1170	2150	6	0
+Ganges	853	2500	6	0
+Gibsons	1395	2494	6	0
+Halfmoon Bay	1513	2091	5	0
+Heriot Bay	2101	787	4	0
+Honeymoon Bay	817	1833	4	0
+Hornby Island	1534	1331	5	0
+Keating	567	2600	5	0
+Koksilah	767	2317	6	0
+Ladysmith	990	2183	6	0
+Lake Cowichan	825	1945	5	0
+Langdale	1434	2520	5	0
+Langford	450	2497	7	0
+Lions Bay	1452	2762	5	0
+Maple Bay	816	2381	5	0
+Metchosin	383	2464	6	0
+Mill Bay	650	2450	6	0
+Nanaimo	1166	2060	7	0
+North Cowichan	841	2314	7	0
+North Saanich	666	2581	6	0
+North Vancouver	1316	2931	7	0
+Oak Bay	450	2697	6	0
+Oyster River	1867	867	5	0
+Parksville	1319	1684	6	0
+Pemberton Heights	1331	2892	5	0
+Port Alberni	1241	1197	7	0
+Powell River	1833	1476	6	0
+Puntledge	1673	971	5	0
+Qualicum Beach	1348	1558	6	0
+Richmond	1170	2863	8	0
+Roberts Creek	1424	2352	5	0
+Royston	1647	1053	5	0
+Saanich	550	2631	8	0
+Saanichton	600	2583	5	0
+Saltair	950	2231	5	0
+Sechelt	1475	2241	6	0
+Sidney	650	2597	6	0
+Sliammon	1897	1392	5	0
+Sooke	375	2272	6	0
+Squamish	1699	2844	7	0
+Tillicum	450	2600	6	0
+Ucluelet	942	454	5	0
+Union Bay	1584	1114	5	0
+Vancouver	1250	2881	9	0
+Victoria	436	2648	8	0
+Victoria-Fraserview	1217	2933	7	0
+View Royal	458	2547	6	0
+Welcome Beach	1480	2108	5	0
+Whisky Creek	1308	1494	5	0
+Youbou	866	1797	5	0
+Tofino	1153	93	5	0
+Madeira Park	1620	1977	5	0
+Quathiaski Cove	2052	780	4	0
+Cowichan Bay	734	2383	5	0
+Nanoose Bay	1272	1807	6	0
+West Vancouver	1329	2840	7	0
+Shawnigan Lake	651	2355	6	0
+Lantzville	1245	1925	6	0
+Myrtle Point	1798	1518	4	0
+Fairwinds	1276	1872	5	0
+North Oyster/Yellow Point	1048	2166	5	0
+South Pender Harbour	1622	1975	5	0
+Denman Island Trust Area	1552	1201	5	0
+Six Mile	458	2539	5	0
+Englishman River South	1282	1718	5	0
+Cherry Point	712	2441	4	0
+Riley Park	1243	2907	7	0
+Harewood	1147	2053	6	0
+Greektown	1264	2824	6	0
+Highlands	516	2497	5	0
+Bell Hill	56	2915	5	1
+Carlsborg	91	2828	5	1
+Friday Harbor	534	2983	5	1
+Neah Bay	367	1378	5	1
+Point Roberts	985	2922	5	1
+Port Angeles	118	2569	7	1
+Sequim	80	2898	6	1
+Port Angeles East	107	2628	5	1

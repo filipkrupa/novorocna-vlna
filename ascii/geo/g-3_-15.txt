@@ -1,0 +1,72 @@
+Maranhão	Piauí
+Várzea Grande	2455	2754	6	1
+Uruçuí	1771	444	7	1
+Sucupira do Norte	2523	808	6	0
+Socorro do Piauí	1137	2497	6	1
+São Miguel do Fidalgo	1416	2629	5	1
+São José do Peixe	1506	2436	5	1
+São João dos Patos	2505	1298	7	0
+São João do Piauí	642	2753	7	1
+São Francisco do Piauí	1749	2457	6	1
+São Francisco do Maranhão	2749	2130	6	0
+São Félix de Balsas	1917	187	6	0
+São Domingos do Azeitão	2187	356	6	0
+Rio Grande do Piauí	1224	1865	6	1
+Regeneração	2769	2313	6	1
+Raposa	2483	817	6	0
+Porto Alegre do Piauí	2029	802	5	1
+Pavussu	1034	1778	5	1
+Pastos Bons	2398	923	6	0
+Passagem Franca	2820	1216	6	0
+Paraibano	2567	1016	6	0
+Palmeira do Piauí	274	763	6	1
+Pajeú do Piauí	1144	2179	0	1
+Paes Landim	1222	2744	6	1
+Oeiras	1975	2869	7	1
+Nova Iorque	2266	956	6	0
+Nazaré do Piauí	2027	2328	6	1
+Mirador	2629	637	7	0
+Marcos Parente	1879	1109	6	1
+Manoel Emídio	987	1128	6	1
+Landri Sales	1734	1070	6	1
+Jerumenha	1912	1490	6	1
+Itaueira	1397	1974	6	1
+Sebastião Leal	1430	935	0	1
+Guadalupe	2209	1429	0	1
+Francisco Ayres	2377	2307	6	1
+Francinópolis	2604	2738	6	1
+Floriano	2233	1977	7	1
+Flores do Piauí	1209	2073	6	1
+Ribeira do Piauí	1308	2287	6	1
+Eliseu Martins	903	1336	6	1
+Elesbão Veloso	2798	2860	6	1
+Cristino Castro	182	776	6	1
+Santa Rosa do Piauí	2203	2721	6	1
+Colônia do Piauí	1771	2822	0	1
+Colinas	2974	751	7	0
+Canto do Buriti	890	2056	7	1
+Canavieira	1312	1279	5	1
+Cajazeiras do Piauí	2207	2606	5	1
+Brejo do Piauí	793	2165	6	1
+Bertolínia	1359	1049	6	1
+Benedito Leite	1777	442	6	0
+Barão de Grajaú	2244	1976	6	0
+Arraial	2345	2468	6	1
+Angical do Piauí	2914	2261	6	1
+Amarante	2757	2155	6	1
+Antônio Almeida	1781	803	5	1
+Barra dAlcântara	2483	2886	6	1
+Colônia do Gurguéia	818	1208	6	1
+Fernando Falcão	2849	98	6	0
+Jardim do Mulato	2901	2370	6	1
+João Costa	510	2583	5	1
+Lagoa do Mato	2953	1474	6	0
+Nova Santa Rita	926	2950	6	1
+Pedro Laurentino	932	2715	5	1
+Santa Luz	46	871	6	1
+Santo Antônio dos Milagres	2953	2290	5	1
+Sucupira do Riachão	2589	1454	6	0
+Tamboril do Piauí	600	2086	5	1
+Tanque do Piauí	2400	2718	5	1
+Alvorada do Gurguéia	552	1133	6	1
+Coronel José Dias	174	2521	6	1

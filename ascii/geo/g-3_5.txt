@@ -1,0 +1,76 @@
+Cuanza Norte	Kwango	Luanda Norte	Malanje	Uíge
+Nzagi	615	301	7	0
+Uíge	1391	61	8	4
+Uamba	1680	1167	0	4
+Nsosso	2102	317	0	4
+Terreiro	568	106	0	0
+Tango	906	635	0	0
+Sanza Pombo	1685	1002	7	4
+Milunga	2075	1349	0	4
+Samba Lucala	10	584	0	0
+Samba Cajú	238	408	0	0
+Quisseque	1121	216	0	4
+Quipedro	2104	879	0	4
+Quinguengue	1360	1958	0	3
+Quimbele	2477	1216	0	4
+Quihuhu	1246	1592	0	3
+Quiculungo	481	312	0	0
+Quibocolo	2726	67	0	4
+Puri	1305	654	6	4
+Negage	1241	272	7	4
+Mucaba	1738	78	0	4
+Milando	185	2555	0	3
+Micanda	486	1364	0	3
+Mateus	1427	121	0	4
+Massau	1769	1921	0	4
+Massango	966	1343	0	4
+Marimba	640	2023	0	3
+Maquela do Zombo	2943	110	7	4
+Mangando	953	2127	0	3
+Macolo	1915	1729	0	4
+Macocola	2017	1135	0	4
+Luremo	485	2827	0	2
+Luinga	532	609	0	0
+Lemba	225	2244	0	3
+Kunda dya Baze	92	2053	6	3
+Icoca	2801	1196	0	4
+Dombo wa Zanga	444	886	0	3
+Dimuca	1113	507	0	4
+Quitexe	1060	41	0	4
+Dambi	1232	173	0	4
+Damba	2321	131	6	4
+Cuilo Pombo	1797	723	0	4
+Cuilo Futa	2575	729	0	4
+Cuale	646	1160	0	3
+Cazombo	268	371	7	0
+Cateco Cangola	540	826	0	3
+Cariamba	401	198	0	0
+Cangola	1041	864	0	4
+Camatambo	2495	315	0	4
+Camabatela	812	375	7	0
+Cuango Calumbo	1323	107	6	4
+Caiongo	1261	913	0	4
+Caculo Cabaça	245	271	0	0
+Cabombo	790	1636	0	3
+Bungo	1560	385	0	4
+Buenga-Sul	2052	862	0	4
+Nova Esperança	2267	888	0	4
+Bolongongo	536	248	0	0
+Bindo	847	210	0	0
+Béu	2770	467	0	4
+Bengo	764	888	0	4
+Cambo Suinginge	188	1786	0	3
+Lucunga	1432	275	0	4
+Banza Damba	2112	15	6	4
+Mbanji ya Ngola	562	1670	0	3
+Banga	270	167	0	0
+Alfândega	1463	838	0	4
+Aldeía Nova	385	110	0	0
+Máua	719	312	0	0
+Cambundi	1531	2038	6	3
+Cassanje Calucala	89	2644	0	2
+Cafunfo	233	2996	7	2
+Vista Alegre	1394	761	0	4
+Kiwaba Nzoji	54	1508	0	3
+Kasongo-Lunda	2522	1817	7	1
+Matari (Kwango)	2837	2644	7	1

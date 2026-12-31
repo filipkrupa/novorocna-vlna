@@ -1,0 +1,28 @@
+Almaty	Almaty Region	Chuy Region	Issyk-Kul	Naryn Region	Zhetysu Region
+Balykchy	460	1187	7	3
+Tossor	169	2441	5	3
+Tokmok	842	301	7	2
+Chuy	820	282	0	2
+Kyzyl-Tuu	185	1674	5	3
+Kochkor	216	757	0	4
+Kadzhi-Say	141	2178	6	3
+Ivanovka	888	85	6	2
+Cholpon-Ata	649	2082	6	3
+Kemin	786	692	6	2
+Boz-Beshik	432	2952	6	3
+Bokombayevskoye	118	1993	6	3
+Kyzyl-Asker	742	332	4	2
+Rot-Front	721	104	5	2
+Uzunagach	1223	1319	0	1
+Turgen	1401	2593	6	1
+Talghar	1302	2238	7	1
+Saryozek	2362	2973	6	5
+Konayev	1867	2063	7	1
+Pervomayka	1374	1940	6	0
+Esik	1355	2452	7	1
+Otegen Batyra	1418	2022	6	1
+Burunday	1356	1855	7	1
+Bakanas	2806	1275	6	1
+Almaty	1252	1912	9	0
+Kazakhstan	1520	2775	5	1
+Jıbek joly	1375	1624	6	1

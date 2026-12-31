@@ -1,0 +1,7 @@
+Komi
+Vuktyl	848	310	6	0
+Synya	2372	1039	5	0
+Puteyets	2172	91	5	0
+Pechora	2135	200	0	0
+Pechora	2147	224	7	0
+Kozhva	2107	46	5	0

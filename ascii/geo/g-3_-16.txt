@@ -1,0 +1,45 @@
+Maranhão	Piauí	Tocantins
+Tocantinópolis	2671	584	7	2
+São Raimundo das Mangabeiras	1978	2519	6	0
+São Bento do Tocantins	2980	98	6	2
+Santa Terezinha do Tocantins	2565	327	0	2
+Santa Luzia	1357	783	7	0
+Sambaíba	1860	2654	6	0
+Ribeiro Gonçalves	1442	2758	6	1
+Riachão	1638	1383	7	0
+Porto Franco	2662	601	7	0
+Estreito	2444	559	7	0
+Palmeirante	1140	74	6	2
+Nazaré	2628	336	6	2
+Loreto	1916	2859	6	0
+Itacajá	608	232	6	2
+Goiatins	1290	686	6	2
+Fortaleza dos Nogueiras	2036	1823	6	0
+Formosa da Serra Negra	2555	1811	6	0
+Filadélfia	1664	510	6	2
+Carolina	1664	538	7	0
+Bom Jardim	1983	1517	6	0
+Balsas	1468	1964	8	0
+Babaçulândia	1795	243	6	2
+Angico	2611	136	5	2
+Campos Lindos	1006	1132	6	2
+Centenário	49	664	5	2
+Palmeiras do Tocantins	2388	454	6	2
+Recursolândia	272	757	5	2
+Santa Maria do Tocantins	225	253	0	2
+Wanderlândia	2151	37	6	2
+Cachoeirinha	2880	79	0	2
+Darcinópolis	2293	251	6	2
+Aguiarnópolis	2438	534	6	2
+Baixa Grande do Ribeiro	1150	2786	6	1
+Barra do Ouro	1311	317	6	2
+Campestre do Maranhão	2828	636	6	0
+Feira Nova do Maranhão	2040	1314	6	0
+Lajeado Novo	2811	965	6	0
+Luzinópolis	2818	144	5	2
+Nova Colinas	1880	1738	6	0
+Santa Maria do Tocantins	203	205	5	2
+São João do Paraíso	2539	943	6	0
+São Pedro dos Crentes	2174	1468	6	0
+Tasso Fragoso	525	2257	6	0
+Barra do Ouro	1287	325	0	2

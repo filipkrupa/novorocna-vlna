@@ -1,0 +1,687 @@
+	Rostov	Volgograd Oblast	Voronezh Oblast	Донецька область	Луганська область
+Novo-Voznesenovka	57	831	0	5
+Зоринівка	1476	1024	4	5
+Zorykivka	1403	838	5	5
+Znamenka	462	261	0	5
+Zhuravs’ke	1257	1073	0	5
+Zhovte	649	109	5	5
+Zemlyane	628	215	2	5
+Zelekivka	1191	850	0	5
+Zelenyy	1387	128	0	5
+Zakhidne	400	53	3	5
+Zamostya	573	70	0	5
+Zaaydarivka	1565	101	5	5
+Yuvileyne	556	183	6	5
+Yezhachiy	1305	1094	0	5
+Євсуг	1206	314	5	5
+Yesaulivka	51	24	0	5
+Yasenivs’kyy	164	220	0	5
+Vysochynivka	1707	550	0	5
+Vyskochkin	817	50	0	5
+Vyskochka	835	68	0	5
+Vrubivs’kyy	436	106	5	5
+Voytove	848	184	0	5
+Voroshilovo	151	828	0	5
+Володарськ	125	592	5	5
+Volnukhyne	341	282	4	5
+Vovkodayeve	1067	298	0	5
+Volchiy	1500	417	0	5
+Vodyanoye	393	124	0	5
+Vodyanoy	366	722	0	5
+Vlasivka	275	854	0	5
+Vlasovka	205	347	0	5
+Vyshneve	25	215	0	5
+Vynohradne	1396	406	0	5
+Vesele	1511	828	0	5
+Vesela Tarasivka	514	79	5	5
+Vesela Hora	710	255	5	5
+Verkhnya Vil’khova	752	548	0	5
+Verkhnyaya Loshchina	717	617	0	5
+Verkhnya Krasnyanka	270	506	4	5
+Verkhn’oharasymivka	274	930	0	5
+Verkhn’oderevechka	199	724	0	5
+Verkhniy Nahol’chyk	86	89	0	5
+Верхній Мінченок	882	475	0	5
+Verkhne-Studenetskiy	1400	300	0	5
+Verkhn’obohdanivka	1039	483	0	5
+Velykots’k	1348	1033	5	5
+Великий Суходіл	428	882	0	5
+Velikiy Log	417	550	0	5
+Velykyy Loh	260	554	4	5
+Велика Чернігівка	962	420	5	5
+Vasil’yevka	9	195	0	5
+Varvarovka	260	640	0	5
+Валуйське	669	535	0	5
+Valiyivka	518	492	3	5
+Успенка	391	163	6	5
+Урало-Кавказ	321	801	5	5
+Tsarivka	886	60	0	5
+Trudove	1069	12	0	5
+Tretyakivka	1120	585	0	5
+Trembacheve	1726	141	0	5
+Tyshkivka	1466	495	0	5
+Tets’ke	1137	190	0	5
+Ternove	1086	420	0	5
+Ternivka	1614	487	0	5
+Тепле	836	421	0	5
+Tatsyne	67	213	0	5
+Весела Тарасівка	528	93	5	5
+Talove	312	667	5	5
+Sychivka	1439	591	0	5
+Dovzhansk	76	647	7	5
+Sutagan	485	18	0	5
+Sukhoy	1383	950	0	5
+Sukhodil’s’k	351	726	7	5
+Sukhodil	575	577	4	5
+Sukhodil	589	41	0	5
+Pysarivka	1502	81	0	5
+Stril’tsivka	1303	853	0	5
+Степне	1681	337	0	5
+Stepnoye	400	133	0	5
+Старий Айдар	727	149	4	5
+Starobel’skiy	1517	450	0	5
+Stanytsya Luhans’ka	662	484	6	5
+Spasovskiy	1212	1004	0	5
+Spartak	216	331	0	5
+Скородна	1496	488	0	5
+Skorodna	1367	517	0	5
+Syze	599	628	0	5
+Shulikivka	1316	493	4	5
+Shpotyne	1180	195	0	5
+Shmidta	400	386	0	5
+Shyshkove	643	223	4	5
+Shyrokyy	831	636	0	5
+Shirokiy	421	739	0	5
+Верхня Шевирівка	263	707	0	5
+Shovkova Protoka	305	255	4	5
+Shelestivka	1488	917	0	5
+Shekhovo	217	198	0	5
+Shchotove	181	114	0	5
+Sharapkino	83	633	0	5
+Syevero-Hundorivs’kyy	373	883	0	5
+Syevernyy	354	919	0	5
+Sergeyevskiy	985	163	0	5
+Sen’kove	1152	256	0	5
+Semykozivka	1241	571	5	5
+Simeikyne	326	534	5	5
+Shchastya	738	230	6	5
+Zbirne	487	115	4	5
+Samsonivka	370	621	5	5
+Sadky	1306	253	0	5
+Sabivka	579	145	5	5
+Риб’янцеве	1478	24	0	5
+Rudivka	1632	572	0	5
+Ровеньки	83	377	7	5
+Rozsokhuvate	1543	640	0	5
+Розкішне	490	279	6	5
+Rohove	1624	40	0	5
+Rogalik	789	252	0	5
+Rodakove	559	25	6	5
+Reshetilovka	950	767	0	5
+Rebrykove	211	285	0	5
+Razdolinovka	519	278	0	5
+Rayhorodka	820	76	0	5
+Rayivka	684	184	4	5
+Rassypnoy	640	181	0	5
+Rafaylivka	118	201	0	5
+P”yatyhorivka	351	393	3	5
+Provallya	148	829	0	5
+Prosyane	1592	664	0	5
+Proletarskyi	134	256	0	5
+Prokhladne	144	685	0	5
+Popovka	394	598	0	5
+Popivka	368	927	0	5
+Pogorelov	654	532	0	5
+Podgornyy	573	615	0	5
+Підгірне	391	888	0	5
+Pluzhnyy	750	133	0	5
+Pluhatar	1231	740	0	5
+Pivnivka	1434	878	0	5
+Petrivs’ke	1335	140	0	5
+Petrovskiy	1100	600	0	5
+Petrovka	883	867	0	5
+Petrivka	807	269	0	5
+Petrovka	483	283	0	5
+Petrovka	455	764	0	5
+Pishchane	756	359	0	5
+Pershozvanivka	338	426	5	5
+Попівка	1080	614	4	5
+Первомайка	289	783	0	5
+Peredil’s’ke	755	150	0	5
+Pavlovka	484	512	0	5
+Pavlivka	132	542	0	5
+Павленкове	1709	79	0	5
+Pas’kovo	715	638	0	5
+Макарів Яр	577	717	5	5
+Pantyukhyne	1755	447	0	5
+Pan’kivka	703	351	3	5
+Осинове	1564	67	0	5
+Osikovo	1667	383	0	5
+Orlovka	424	630	0	5
+Orikhove	40	168	0	5
+Orikhivka	291	203	5	5
+Vil’khove	676	573	0	5
+Ol’khovka	178	790	0	5
+Ohul’chans’k	527	663	0	5
+Obozne	733	312	4	5
+Nozdrivka	1018	669	0	5
+Novo-Uspenka	400	217	0	5
+Novosvitlivka	493	507	5	5
+Novostril’tsivka	1322	916	0	5
+Novospasivka	1265	786	0	5
+Lysevka	840	832	0	5
+Novosëlovka	583	100	0	5
+Новорозсош	1532	235	0	5
+Новопсков	1533	118	6	5
+Novopavlivka	409	72	4	5
+Omel’kove	1137	86	0	5
+Novomykil’s’ke	1348	844	0	5
+Новолимарівка	1277	602	0	5
+Novokyyivka	585	667	3	5
+Novogorodishche	1433	250	0	5
+Новодеркул	1129	625	0	5
+Novodar”yivka	77	477	0	5
+Novobulakhivka	298	87	4	5
+Новобіла	1770	182	0	5
+Новоайдар	963	4	6	5
+Novohannivka	436	526	5	5
+Novooleksandrivka	1135	284	0	5
+Novooleksandrivka	262	637	5	5
+Novaya Kondrashevka	679	463	0	5
+Nyzhnya Vil’khova	733	580	0	5
+Nizhnyaya Loshchina	702	581	0	5
+Nyzhn’oderevechka	216	774	0	5
+Nyzhniy Nahol’chyk	16	71	0	5
+Нижній Мінченок	846	463	0	5
+Plotyna	798	487	0	5
+Nyzhn’oteple	798	351	0	5
+Nizhne-Bogdanovka	900	333	0	5
+Nyzhn’obaranykivka	1092	824	0	5
+Mykil’s’ke	1536	959	0	5
+Nikol’skoye	133	850	0	5
+Nikol’skiy	1400	217	0	5
+Mykolayivka	590	522	5	5
+Mykyshivka	246	950	0	5
+Vodyanolypove	1545	865	0	5
+Nagolny	33	533	0	5
+Nahol’no-Tarasivka	1	477	5	5
+Mozhnyakivka	1660	61	0	5
+Морозівка	1462	898	0	5
+Отаманівка	346	652	7	5
+Musiyivka	1233	850	0	5
+Myrne	400	133	0	5
+Myrne	285	650	4	5
+Мілове	1376	1136	6	5
+Mykhaylyuky	991	302	0	5
+Mykhaylivka	923	54	0	5
+Mykhaylivka	871	275	0	5
+Mykhaylivka	66	248	0	5
+Melkiy	867	17	0	5
+Медвежанка	173	519	0	5
+Mechetka	176	343	0	5
+Matviyivka	41	564	0	5
+Марківка	1525	570	6	5
+Малий Суходіл	365	842	0	5
+Malomykolayivka	310	27	5	5
+Malokreninskiy	117	33	0	5
+Malynove	720	426	0	5
+Novoomel’kove	1173	131	0	5
+Makedonivka	234	294	4	5
+Makarove	679	518	0	5
+Lyse	477	586	4	5
+Lutuhyne	404	213	6	5
+Луганськ	568	306	8	5
+Lozove	1355	283	0	5
+Lopaskyne	669	31	0	5
+Lobychev	661	115	0	5
+Lobacheve	556	500	4	5
+Lytvynivka	1310	448	0	5
+Lytvynove	1851	200	0	5
+Lypove	409	721	0	5
+Lymarivka	1324	596	0	5
+Lyman	664	254	3	5
+Lesnoye	383	165	0	5
+Lisna Polyana	1523	473	0	5
+Valianivske	71	553	5	5
+Леніна	429	146	5	5
+Lashinovka	917	400	0	5
+Larionov	868	824	0	5
+Lymarivka	1593	728	0	5
+Kuryache	175	604	0	5
+Kuryachivka	1386	620	0	5
+Kruzhylivka	582	796	0	5
+Kruta Hora	658	142	3	5
+Krupchans’ke	1570	434	0	5
+Kruhlyk	305	141	4	5
+Kryz’ke	1454	630	0	5
+Kreydyane	1453	328	0	5
+Khrystove	728	344	3	5
+Krepi	1917	517	0	0
+Kripens’kyy	77	58	6	5
+Красний Яр	298	479	3	5
+Krasnyy Pakhar’	887	170	0	5
+Krasnyy Kavkaz	740	660	0	5
+Krasnyy Derkul	852	825	0	5
+Krasnyy	663	307	0	5
+Krasne Pole	1669	518	0	5
+Krasne	374	502	4	5
+Krasnopol’ye	983	417	0	5
+Тепле	312	563	6	5
+Сорокине	293	733	7	5
+Krasnodars’kyy	297	971	0	5
+Krasna Talivka	863	847	5	5
+Chervona Polyana	248	114	0	5
+Kozlove	1863	166	0	5
+Kozakivka	220	24	0	5
+Kozabelovka	70	328	0	5
+Korolivka	216	919	0	5
+Kopani	1242	394	3	5
+Кононівка	1332	630	0	5
+Kondrashevskaya Staraya	667	450	0	5
+Komsomolskyi	125	673	0	5
+Komisarivka	470	502	4	5
+Kolyadivka	1083	195	5	5
+Kovpakove	200	115	0	5
+Kovpaky	1091	17	0	5
+Kolesnykivka	672	682	0	5
+Klyuchevoye	383	167	0	5
+Кленовий	119	459	5	5
+Kirovo	1267	600	0	5
+Kyrnosove	1218	972	0	5
+Khutor Knyazhev	850	250	0	5
+Khryashchivka	574	617	0	5
+Khrystoforivka	169	17	0	5
+Kas’kivka	1676	583	0	5
+Kartushyne	185	255	0	5
+Karshino	66	271	0	5
+Karayashnyk	1371	229	0	5
+Karavan-Solodkyy	1422	310	0	5
+Komyshne	716	669	0	5
+Kam”yane	168	165	5	5
+Кам’янка	1637	364	0	5
+Kam”yanka	244	387	4	5
+Kalmykivka	1275	859	0	5
+Kalinovaya	917	685	0	5
+Kalininskyi	19	592	4	5
+Кабичівка	1457	735	0	5
+Izvaryne	288	896	5	5
+Ivanovka	1433	700	0	5
+Ivanivka	501	764	0	5
+Imeni Voroshilova	465	351	0	5
+Kalynivka	98	488	4	5
+Imeni Engel’sa	403	397	0	5
+Artema	789	308	5	5
+Illivka	546	729	0	5
+Ignat’yevka	737	131	0	5
+Gurkin	727	710	0	5
+Grakovo	997	524	0	5
+Hirnyk	70	194	5	5
+Hirne	277	602	4	5
+Golubovka	543	135	0	5
+Vyshneve	1243	92	0	5
+Hlafirivka	392	301	4	5
+Heras’kivka	1607	541	4	5
+Harasymivka	791	700	0	5
+Heorhiyivka	423	253	6	5
+Гаврилівка	267	767	0	5
+Harmashivka	1353	625	0	5
+Ганусівка	1703	370	0	5
+Fabrychne	479	323	5	5
+Enhelsove	300	615	5	5
+Dzerzhynskyi	46	439	6	5
+Dubivs’kyy	63	121	0	5
+Dubivka	207	607	3	5
+Дружне	395	759	4	5
+Dovzhans’kyy	45	652	0	5
+Донцівка	1596	270	0	5
+Dovhe	643	32	0	5
+Dmytrivka	926	159	0	5
+Davydo-Mykil’s’ke	506	828	0	5
+Данилівка	1117	624	0	5
+Chuhynka	922	667	5	5
+Chervonyy Zhovten’	921	350	0	5
+Вознесенівка	78	787	6	5
+Червона Зірка	1255	1203	3	5
+Chernov	285	352	0	5
+Cheremkhov	1467	383	0	5
+Chelyuskinets’	432	198	5	5
+Budenovka	518	544	0	5
+Brusivka	1330	401	0	5
+Bondarne	1433	379	0	5
+Бондареве	1380	189	0	5
+Бондарівка	1401	635	0	5
+Velykokam”yanka	142	439	0	5
+Bolotnyy	1567	1133	0	5
+Болотене	606	595	0	5
+Bokove-Platove	120	22	0	5
+Bokove	233	428	3	5
+Bezghynove	924	11	0	5
+Berezove	1398	142	0	5
+Berezivka	9	533	0	5
+Біле	495	51	6	5
+Bilovods'k	1208	590	6	5
+Biloskelyuvate	449	650	0	5
+Bilorichens’kyy	447	102	5	5
+Білолуцьк	1695	24	5	5
+Bakhmutivka	868	53	0	5
+Azarivka	337	65	0	5
+Aydar	1683	500	0	5
+Artëmovskiy Rayon	567	333	0	5
+Antratsyt	116	89	7	5
+Andriyivka	355	493	3	5
+Oleksiyivka	1012	174	0	5
+Oleksandrivs’k	586	189	6	5
+Олександрівка	977	737	0	5
+Oleksandrivka	78	747	0	5
+Khomyns’ke	1566	1091	0	5
+Solonivka	1594	1059	0	5
+Blahodatne	1590	1061	0	5
+Nizhnyaya Dubrova	1589	1097	0	5
+Chervona Zorya	1577	1026	0	5
+Dibrivnyy	1548	1062	0	5
+Tserkovnyy	1562	1099	0	5
+Kolyadovka	1573	1155	0	5
+Bolotnyy	1584	1122	0	5
+Dibrova	1586	1095	0	5
+Verkhnyaya	1597	1102	0	5
+Ternovoy	1606	1126	0	5
+Zorinovka	1473	1024	0	5
+Bondarivka	1407	1043	0	5
+Travneve	1389	1095	0	5
+Brusovka	1389	1007	0	5
+Yasnopromins’ke	1345	1115	0	5
+Vershinka	1339	1173	0	5
+Lozovaya	1261	1045	0	5
+Zhuravka	1259	1070	0	5
+Berezovo-Yarsk	1253	1141	0	5
+Berezovo	1247	1010	0	5
+Yars’ke	1228	1099	0	5
+Lozovitskiy	1226	1099	0	5
+Dubovyy	1216	1016	0	5
+Gorodishchenskiy	1209	1094	0	5
+Chervonyy Prapor	1289	1157	0	5
+Zhelobok	23	7	0	5
+Glubokaya Balka	13	7	0	4
+Fominovka	117	113	0	5
+Vodyanoy	43	111	0	5
+Dubivs’kyy	83	149	0	5
+Les’kyne	96	214	0	5
+Illinka	91	222	0	5
+Svitle	1797	83	0	5
+Zalisne	1848	131	0	5
+Shapran	1837	134	0	5
+Koshary	109	256	0	5
+Zapadnyy	1752	142	0	5
+Lozy	99	287	4	5
+Kuban’	1653	33	3	5
+Prishchepino	76	274	0	5
+Tevyasheve	1605	38	0	5
+Ulyanivka	9	367	4	5
+Novaya Lyubimovka	15	380	0	5
+Rozdol’ne	1302	13	0	5
+Stepove	1258	145	0	5
+Khvorostyane	1515	55	0	5
+Ikove	1522	90	0	5
+Rovenetskiy	69	457	0	5
+Kyseleve	41	524	0	5
+Lipovoye	1545	862	0	5
+Sklyarov	97	505	0	5
+Fedorivka	111	521	0	5
+Ustynivka	95	547	0	5
+Malovedmezhe	91	531	0	5
+Rytykove	15	568	0	5
+Rozdollya	1333	779	0	5
+Kreydyane	1300	660	0	5
+Kondryuche	32	623	0	5
+Anan’yivka	60	711	0	5
+Talyy	47	711	0	5
+Mukhin	49	727	0	5
+Pervomayskiy	61	793	0	5
+Pervomays’ke	1689	461	0	5
+Horodyshche	1055	649	5	5
+Baranykivka	1151	847	0	5
+Nizhnebaranikovka	1117	819	0	5
+Nova Ukrayina	1391	516	0	5
+Solone	1736	349	0	5
+Fartukivka	1547	457	0	5
+Markivs’ke	1488	406	0	5
+Lobasove	1432	446	0	5
+Honcharove	1233	433	1	5
+Parneve	1209	405	4	5
+Terekhovo	1318	265	0	5
+Antonivka	1290	214	0	5
+Tarabany	1339	266	0	5
+Horodyshche	1430	251	0	5
+Mel’nykove	157	35	0	5
+Karakash	136	116	0	5
+Lobovskiy	166	102	0	5
+Zelenyy Kurhan	191	137	0	5
+Millerovo	151	166	0	5
+Fedoskin	194	226	0	5
+Kruglik	185	197	0	5
+Krasnyi Kolos	145	209	0	5
+Shlyakhtin	183	344	0	5
+Dubovka	154	339	0	5
+Imeni Karla Marksa	143	404	0	5
+Shlyakhtino	189	448	0	5
+Kartushinskiy	186	464	0	5
+Mykolayivka	165	467	0	5
+Teplinskoye	144	480	0	5
+Fominovka	129	425	0	5
+Borodino	205	535	0	5
+Greko-Vishnevetskiy	161	605	0	5
+Dubovaya	134	617	0	5
+Vasil’yevskiy	127	622	0	5
+Bobrykivka	133	722	0	5
+Mayak	129	768	0	5
+Sredniy	131	804	0	5
+Krasnoluchskiy	232	20	0	5
+Orlivs’ke	252	28	0	5
+Finogeyeva	239	180	0	5
+Golubovochka	237	294	0	5
+Paliyivka	239	415	4	5
+Imeni Rozy-Lyuksemburg	291	402	0	5
+Zhurovka	222	449	0	5
+Plakidno	233	469	0	5
+Dolzhik	219	533	0	5
+Dikarev	238	544	0	5
+Vodyanoy	267	559	0	5
+Verkhn’oshevyrivka	271	716	0	5
+Fomovka	270	799	0	5
+Chashchevatka	212	845	0	5
+Petro-Mykolayivka	359	325	4	5
+Verkhnya Orikhivka	358	342	3	5
+Karla Libknekhta	336	362	3	5
+Novo-Klinovo	303	424	0	5
+Chervonnoye	376	500	0	5
+Ivanovka	365	618	0	5
+Komyshuvakha	451	27	2	5
+Imeni Kalinina	444	57	0	5
+Voroshilovskiy	427	111	0	5
+Ionovka	412	119	0	5
+Kutserbovka	410	199	0	5
+Vasil’yevka	477	335	0	5
+Menchekur	435	273	0	5
+Leninfel’d	393	424	0	5
+Draylinden	398	456	0	5
+Novoannovka	455	509	0	5
+Katerynivka	459	526	3	5
+Nadezhdino	476	671	0	5
+Habun	451	683	0	5
+Verkhniy Gabun	432	688	0	5
+Novyy Vyselok	409	739	0	5
+Davydovka	511	176	0	5
+Rozsokhuvate	1548	1063	0	5
+Burchak-Mykhaylivka	570	518	4	5
+Kopani	483	689	0	5
+Skubriy	526	703	0	5
+Vodotok	486	700	0	5
+Panteliyivka	492	723	0	5
+Novodachne	590	12	3	5
+Podgornoye	601	197	0	5
+Chkalova	638	401	0	5
+Goryanka	711	179	0	5
+Glinyanyy	708	283	0	5
+Tsvitni Pisky	666	274	3	5
+Vortentsy	711	379	0	5
+Makarov	699	489	0	5
+Yuhanivka	681	712	0	5
+Raygorodka	795	107	0	5
+Vol’nyy	771	118	0	5
+Heyivka	767	120	0	5
+Nikishin	817	278	0	5
+Seredn’oteple	819	374	0	5
+Verkhnyaya Gerasimovka	764	724	0	5
+Demenkove	903	58	0	5
+Industriya	887	576	0	5
+Nizhnyaya Chuginka	944	701	0	5
+Industriya	855	960	0	5
+Zolotarivka	905	793	0	5
+Preobrazhenskiy	977	176	0	5
+Donetskiy	967	167	0	5
+Krasnaya Nauka	972	362	0	5
+Krepy	932	508	0	5
+Industriya	951	579	0	5
+Heras’kivs’ke	1647	528	0	5
+Radhospnyy	1677	234	0	5
+Oleksiivka	1429	1058	0	5
+Dzerzhyns’ke	1301	974	0	5
+Zarichne	1338	961	0	5
+Uzlissya	1175	785	0	5
+Pobyeda	1043	112	0	5
+Vesele	1302	181	0	5
+Sychans’ke	1432	400	0	5
+Stepove	1124	383	0	5
+Zakhidne	1302	285	0	5
+Orikhove	1239	184	0	5
+Vitrohon	1149	744	0	5
+Uzlissya	1167	808	0	5
+Komuna	1467	591	0	5
+Hayove	542	136	4	5
+Komsomolets	445	57	4	5
+Yasne	399	92	4	5
+Ushakivka	398	27	4	5
+Myrne	364	80	2	5
+Zakhidne	285	20	0	5
+Lisne	196	19	0	5
+Stepove	186	63	0	5
+Chapayevka	137	209	0	5
+Zelenodil’s’ke	211	213	0	5
+Lisne	352	213	4	5
+Novofedorivka	354	300	4	5
+Petro-Mykolayivka	358	327	0	5
+Verbivka	150	338	0	5
+Novoukrayinka	125	308	0	5
+Antrakop	22	542	0	5
+Utkyne	40	598	0	5
+Kondryuche	30	625	0	5
+Shakhtars’ke	56	554	0	5
+Valyanivs’k	69	520	0	5
+Korobkyne	134	405	0	5
+Nahirne	176	477	0	5
+Pokrovka	114	498	0	5
+Velykovedmezhe	98	503	0	5
+Batyr	171	700	0	5
+Radhospnyi	240	686	2	5
+Нижня Шевирівка	269	678	0	5
+Shyroke	314	580	0	5
+Svitlychne	283	571	0	5
+Radianske	335	586	4	5
+Novosimeykyne	344	620	4	5
+Hlyboke	313	467	3	5
+Zahidnyy	300	809	0	5
+Porichchya	267	792	0	5
+Bilen’ke	354	898	4	5
+Nyzhnya Harasymivka	304	970	0	5
+Cheremshyne	169	853	0	5
+Zymivnyky	100	816	0	5
+Panchenkove	42	771	0	5
+Radisne	450	758	0	5
+Talove	859	960	0	5
+Blahovishchenka	906	1023	0	5
+Vil’ne	954	758	0	5
+Kozachyy	888	577	0	5
+Rozkvit	954	577	4	5
+Stepove	778	575	0	5
+Khryashchuvate	517	425	5	5
+Vyshnevyy Dil	537	490	3	5
+Berehove	579	630	2	5
+Khoroshylove	564	735	0	5
+Prydorozhnye	391	593	4	5
+Vydno-Sofiyivka	451	511	3	5
+Ternove	453	412	3	5
+Peremozhne	395	387	4	5
+Klyuchove	379	247	3	5
+Metalist	622	282	5	5
+Stukalova Balka	644	296	4	5
+Pryvitne	666	309	4	5
+Teplychne	584	228	5	5
+Dzerzhyns’ke	560	221	5	5
+Nahirnyy	107	152	0	5
+Dubova Balka	33	387	0	5
+Pryvil’ne	1219	400	3	5
+Derkul’s’ke	995	694	0	5
+Horodnye	1164	590	0	5
+Krynychne	1301	1100	0	5
+Pshenychne	697	509	0	5
+Honcharivka	330	797	0	5
+Kalynnyk	127	790	0	5
+Zverevo	27	1123	7	1
+Zhirnov	171	2126	6	1
+Masalovka	405	1259	6	1
+Zabolotovka	2278	314	5	3
+Vorontsovka	2613	1355	6	3
+Vorobyovka	2648	1950	0	3
+Vëshenskaya	1631	2725	6	1
+Verkhniy Mamon	2164	1389	6	3
+Uglerodovskiy	146	1064	5	1
+Uglegorskiy	243	2253	5	1
+Tatsinskaya	194	2280	6	1
+Tarasovskiy	730	1364	6	1
+Staraya Stanitsa	346	1294	6	1
+Sinegorskiy	14	1845	6	1
+Sholokhovskiy	281	2046	6	1
+Rossosh’	2196	566	7	3
+Podgornoye	2430	634	6	3
+Podgorenskiy	2410	642	6	3
+Petropavlovka	2100	1882	0	3
+Pavlovsk	2454	1124	7	3
+Ostrogozhsk	2866	78	7	3
+Ol’khovatka	2279	294	6	3
+Nizhniy Mamon	2194	1508	6	3
+Nizhniy Kislyay	2854	1173	6	3
+Nikolayev	18	2736	4	1
+Nekhayevskaya	2408	2749	6	2
+Nagibin	1567	1553	4	1
+Muzhich’ye	2748	2072	5	3
+Morozovsk	351	2829	7	1
+Mitrofanovka	1971	694	6	3
+Milyutinskaya	628	2669	5	1
+Millerovo	925	1400	7	1
+Losevo	2677	1049	6	3
+Liski	2982	504	7	3
+Likhoy	127	1206	5	1
+Likhovskoy	152	1179	6	1
+Krasnovka	818	1092	6	1
+Kozlovka	2862	1452	5	3
+Korotoyak	2988	184	5	3
+Koksovyy	197	1643	6	1
+Kazanskaya	1791	2147	6	1
+Kashary	1040	2004	6	1
+Kantemirovka	1704	858	6	3
+Kamensk-Shakhtinsky	318	1259	7	1
+Kamenka	2714	425	6	3
+Kalach	2425	2016	7	3
+Gukovo	51	930	7	1
+Gornyatskiy	296	1924	6	1
+Glubokiy	527	1331	6	1
+Donetsk	337	952	7	1
+Chertkovo	1384	1152	6	1
+Bystrogorskiy	208	2141	6	1
+Buturlinovka	2826	1598	7	3
+Bokovskaya	1227	2830	6	1
+Boguchar	1935	1554	6	3
+Belogor’ye	2490	1010	5	3
+Belaya Kalitva	179	1779	7	1
+Almaznyy	45	1045	5	1
+Pervoye Maya	2891	593	6	3

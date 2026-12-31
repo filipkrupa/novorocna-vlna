@@ -1,0 +1,11 @@
+Gangwon-do	Gyeongsangbuk-do
+Heunghae	109	345	7	1
+Yeonil	4	319	7	1
+Yeongdeok	414	370	0	1
+Santyoku	1441	171	7	0
+Pohang	29	365	8	1
+Cheongsong gun	434	57	7	1
+Donghae City	1544	107	8	0
+Cheongha	198	339	0	1
+Singwang	129	264	0	1
+Dodong-ri	1495	1904	6	1

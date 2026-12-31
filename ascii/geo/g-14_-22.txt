@@ -1,0 +1,11 @@
+Rio Negro
+Viedma	1185	3000	7	0
+Sierra Grande	395	643	6	0
+San Antonio Oeste	1268	1052	6	0
+Lamarque	2575	298	6	0
+Guardia Mitre	1572	2326	5	0
+General Conesa	1896	1544	6	0
+Fray Luis Beltrán	2686	240	6	0
+Darwin	2797	260	5	0
+Coronel Belisle	2813	46	5	0
+Choele Choel	2711	339	6	0

@@ -1,0 +1,82 @@
+Colorado	New Mexico
+Alamosa	1469	2130	6	0
+Antonito	1079	1991	5	0
+Bayfield	1226	402	5	0
+Buena Vista	2842	1869	5	0
+Cañon City	2441	2758	6	0
+Cedaredge	2902	74	5	0
+Center	1753	1891	5	0
+Conejos	1088	1980	3	0
+Creede	1849	1074	4	0
+Crested Butte	2870	1012	5	0
+Cripple Creek	2747	2822	5	0
+Del Norte	1679	1647	5	0
+Durango	1275	120	6	0
+Florence	2390	2881	6	0
+Green Mountain Falls	2935	2983	4	0
+Gunnison	2546	1075	6	0
+Hotchkiss	2800	281	5	0
+Howard	2449	2165	5	0
+Ignacio	1115	367	5	0
+La Jara	1275	2040	5	0
+La Veta	1505	2992	5	0
+Lake City	2030	685	4	0
+Lincoln Park	2429	2780	5	0
+Loghill Village	2195	221	4	0
+Manassa	1174	2062	5	0
+Monte Vista	1579	1852	6	0
+Montrose	2478	124	6	0
+Mount Crested Butte	2905	1040	5	0
+Mountain Village	1931	144	5	0
+Olathe	2605	18	5	0
+Orchard City	2828	29	5	0
+Ouray	2023	329	5	0
+Pagosa Springs	1269	990	5	0
+Penrose	2425	2977	5	0
+Poncha Springs	2513	1923	5	0
+Ridgway	2153	238	5	0
+Saguache	2087	1858	4	0
+Salida	2535	2001	6	0
+San Luis	1201	2576	4	0
+Sanford	1258	2095	5	0
+Silver Cliff	2135	2554	4	0
+Silverton	1812	335	4	0
+Stratton	2748	2850	4	0
+Telluride	1937	188	5	0
+Westcliffe	2135	2534	4	0
+Williamsburg	2382	2848	4	0
+Woodland Park	2994	2943	6	0
+Angel Fire	393	2715	5	1
+Arroyo Seco	517	2431	5	1
+Aztec	822	7	6	1
+Bloomfield	711	15	6	1
+Cedar Hill	937	110	5	1
+Chama	903	1421	5	1
+Chamita	70	1903	5	1
+Chili	105	1850	4	1
+Chimayo	4	2053	5	1
+Dixon	199	2111	5	1
+Dulce	934	1001	5	1
+El Duende	74	1880	4	1
+El Rito	343	1811	5	1
+Hernandez	63	1881	5	1
+La Villita	103	1952	5	1
+Los Luceros	110	1953	5	1
+Navajo	946	937	5	1
+Peñasco	169	2314	4	1
+Questa	704	2405	5	1
+Ranchos de Taos	359	2391	5	1
+San Jose	39	1902	4	1
+San Juan	52	1932	4	1
+Santa Teresa	153	1321	5	1
+Talpa	341	2403	5	1
+Taos Pueblo	439	2456	5	1
+Taos	407	2427	6	1
+Tierra Amarilla	700	1450	4	1
+Truchas	44	2188	4	1
+Velarde	159	2025	4	1
+Paonia	2868	408	5	0
+Cuba	22	1042	5	1
+Alamosa East	1477	2158	5	0
+Cascade-Chipita Park	2944	2998	5	0
+Ohkay Owingeh	51	1931	5	1

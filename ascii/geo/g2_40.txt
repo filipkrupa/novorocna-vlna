@@ -1,0 +1,101 @@
+Autonomous Region in Muslim Mindanao	Northern Mindanao	Zamboanga Peninsula
+Zamboanga	910	2074	9	2
+Vitali	1371	2289	6	2
+Tungawan	1508	2371	5	2
+Tuburan	644	2274	6	0
+Titay	1812	2534	6	2
+Tipo-Tipo	581	2179	5	0
+Tigtabon	896	2167	5	2
+Tigbao	1428	2328	5	2
+Tampilisan	2017	2683	5	2
+Talusan	1427	2810	6	2
+Taluksangay	954	2184	6	2
+Talisayan	987	1927	6	2
+Tagasilay	1303	2259	5	2
+Patikul	89	1105	0	0
+Tabiauan	28	1894	5	0
+Sumisip	420	1971	6	0
+Siraway	1585	2140	6	2
+Siocon	1706	2135	7	2
+Sinubong	1028	1925	5	2
+Sindangan	2238	2997	6	2
+Sibuco	1291	2066	5	2
+Siay	1696	2863	5	2
+Siari	2325	2988	5	2
+Semut	664	2219	5	0
+Santa Clara	678	2060	6	0
+Salug	2115	2783	6	2
+Recodo	952	1964	7	2
+Quinipot	1180	2220	5	2
+Payao	1587	2803	6	2
+Patawag	2106	2621	5	2
+Simbahan	303	584	6	0
+Pandan Niog	228	563	5	0
+Palomoc	1915	2583	5	2
+Olutanga	1311	2846	6	2
+Naga	1770	2751	6	2
+Muti	1276	2280	5	2
+Mercedes	959	2148	6	2
+Manicahan	1019	2201	6	2
+Maluso	543	1875	7	0
+Malayal	1208	1942	5	2
+Mabuhay	1418	2837	5	2
+Lumbayan	947	2141	5	2
+Lintangan	1216	1952	5	2
+Limpapa	1120	1911	6	2
+Limaong	1361	2366	5	2
+Liloy	2114	2659	6	2
+Tairan Camp	640	1840	5	0
+Lamitan City	650	2130	6	0
+Labuan	1100	1904	6	2
+Labason	2069	2522	0	2
+Kipit	2046	2532	5	2
+Kawayan	1538	2873	5	2
+Kansipati	1	1234	6	0
+Kalawit	2067	2517	6	2
+Kagay	9	907	5	0
+Kabasalan	1797	2765	0	2
+Jolo	52	1002	8	0
+City of Isabela	704	1971	7	0
+Ipil	1784	2586	6	2
+Imelda	1647	2953	6	1
+Gutalac	1982	2405	0	2
+Guiong	419	2026	5	0
+Ganyangan	1679	2909	5	2
+Dawa-Dawa	1468	2837	5	2
+Curuan	1205	2233	6	2
+Culianan	980	2147	6	2
+Colonia	644	2157	5	0
+Caracal	2127	2845	5	2
+Calabasa	1246	2234	5	2
+Cabaluay	1001	2180	5	2
+Bunguiao	1104	2196	6	2
+Buenavista	1236	2255	6	2
+Bolong	1098	2239	6	2
+Begang	691	2017	5	0
+Baunu-Timbangan	5	994	5	0
+Bangkal	67	1067	5	0
+Balas	688	2138	5	0
+Leon Postigo	2155	2931	6	2
+Anuling	36	1007	6	0
+Alicia	1514	2930	5	2
+Tolosa	1032	2161	5	2
+Sangali	1069	2201	6	2
+Lamisahan	1071	2158	5	2
+Dulian	1121	2179	5	2
+Landang Laum	969	2249	5	2
+Talabaan	941	2172	5	2
+Tablas	629	2175	5	0
+Mangusu	1326	2278	5	2
+Sibulao	1324	2239	5	2
+Batu	1753	2829	5	2
+Laparay	1404	2817	5	2
+Monching	1716	2866	6	2
+Dalangin	1851	2578	5	2
+Tigpalay	1495	2345	6	2
+Katipunan	1582	2831	6	2
+Buansa	26	961	5	0
+Kajatian	31	992	6	0
+Bato Bato	34	946	6	0
+Sionogan	5	949	5	0
+Al-Barka	486	2176	7	0

@@ -1,0 +1,143 @@
+Federal District	Goiás
+Vianópolis	1258	2484	6	1
+Varjão	955	1369	5	1
+Urutaí	536	2798	5	1
+Uruana	2496	1317	6	1
+Turvânia	1386	866	6	1
+Trindade	1351	1511	8	1
+Taquaral de Goiás	1946	1397	6	1
+Silvânia	1333	2387	7	1
+Senador Canedo	1292	1907	8	1
+São Miguel do Passa Quatro	943	2336	0	1
+São Luís de Montes Belos	1475	628	7	1
+São Francisco de Goiás	2069	1739	6	1
+Santa Helena de Goiás	186	403	7	1
+Santa Cruz de Goiás	684	2518	5	1
+Santa Bárbara de Goiás	1422	1302	6	1
+Rubiataba	2836	1197	7	1
+Rio Verde	202	72	8	1
+Rianápolis	2553	1490	6	1
+Rialma	2685	1416	6	1
+Pontalina	475	1553	6	1
+Pires do Rio	700	2721	7	1
+Pirenópolis	2149	2039	7	1
+Piracanjuba	697	1983	7	1
+Petrolina de Goiás	1905	1662	6	1
+Paraúna	1052	551	6	1
+Palminópolis	1204	835	6	1
+Palmelo	676	2577	5	1
+Palmeiras de Goiás	1195	1074	7	1
+Padre Bernardo	2835	2716	7	1
+Orizona	969	2704	6	1
+Novo Brasil	1966	289	5	1
+Nova Veneza	1629	1677	6	1
+Nova América	2978	1104	5	1
+Nerópolis	1594	1781	7	1
+Nazário	1418	1118	6	1
+Mossâmedes	1873	785	6	1
+Morrinhos	269	1901	7	1
+Moiporá	1454	261	5	1
+Mimoso de Goiás	2941	2838	0	1
+Marzagão	19	2360	5	1
+Mairipotaba	701	1509	5	1
+Leopoldo de Bulhões	1381	2256	6	1
+Jussara	2135	132	6	1
+Joviânia	194	1387	6	1
+Jaupaci	1822	47	5	1
+Jaraguá	2243	1666	7	1
+Jandaia	951	854	6	1
+Ivolândia	1398	206	5	1
+Itauçu	1799	1392	6	1
+Itapuranga	2438	1051	7	1
+Itapirapuã	2177	387	6	1
+Itaguaru	2242	1366	6	1
+Itaberaí	1980	1190	7	1
+Israelândia	1682	92	5	1
+Ipameri	278	2840	7	1
+Inhumas	1642	1504	7	1
+Hidrolândia	1038	1772	7	1
+Guapó	1169	1468	6	1
+Goiás	2066	860	7	1
+Goianira	1504	1574	7	1
+Goiânia	1321	1746	9	1
+Goianésia	2682	1883	7	1
+Goianápolis	1489	1976	6	1
+Gama	1975	2929	8	0
+Firminópolis	1418	695	6	1
+Fazenda Nova	1817	220	6	1
+Edéia	662	1069	6	1
+Damolândia	1747	1630	5	1
+Cromínia	713	1619	6	1
+Cristianópolis	801	2294	5	1
+Corumbá de Goiás	2076	2191	6	1
+Córrego do Ouro	1706	452	5	1
+Ceres	2692	1402	7	1
+Ceilândia	2191	2869	8	0
+Caturaí	1553	1506	6	1
+Carmo do Rio Verde	2646	1292	6	1
+Campo Limpo de Goiás	1707	1909	6	1
+Caldas Novas	256	2372	7	1
+Cachoeira de Goiás	1332	353	5	1
+Brazlândia	2321	2803	7	0
+Brazabrantes	1569	1611	6	1
+Bonfinópolis	1382	2037	6	1
+Bela Vista de Goiás	1027	2047	7	1
+Avelinópolis	1534	1242	5	1
+Aurilândia	1318	535	5	1
+Aragoiânia	1088	1549	6	1
+Araçu	1642	1319	6	1
+Anicuns	1539	1038	6	1
+Anápolis	1673	2047	8	1
+Americano do Brasil	1745	1017	6	1
+Aloândia	273	1520	5	1
+Abadiânia	1796	2293	6	1
+Abadia de Goiás	1243	1562	6	1
+Acreúna	604	623	7	1
+Adelândia	1585	834	5	1
+Águas Lindas de Goiás	2238	2718	8	1
+Alexânia	1918	2493	7	1
+Aparecida de Goiânia	1177	1756	9	1
+Araguapaz	2909	368	6	1
+Buriti de Goiás	1819	569	5	1
+Caldazinha	1286	1998	6	1
+Campestre de Goiás	1238	1306	6	1
+Cezarina	1028	1224	6	1
+Cocalzinho de Goiás	2206	2224	7	1
+Edealina	576	1337	6	1
+Faina	2554	639	6	1
+Guaraíta	2386	976	5	1
+Heitoraí	2281	1171	5	1
+Indiara	862	1012	6	1
+Itaguari	2081	1396	6	1
+Jesúpolis	2049	1626	5	1
+Matrinchã	2556	254	6	1
+Maurilândia	29	661	6	1
+Morro Agudo de Goiás	2679	943	5	1
+Nova Glória	2857	1429	6	1
+Novo Gama	1941	2961	8	1
+Ouro Verde de Goiás	1780	1807	6	1
+Porteirão	185	836	6	1
+Professor Jamil	751	1758	5	1
+Rio Quente	226	2227	6	1
+Sanclerlândia	1802	686	6	1
+Santa Isabel	2702	1573	5	1
+Santa Rita do Novo Destino	2865	1880	5	1
+Santa Rosa de Goiás	1915	1506	5	1
+Santo Antônio da Barra	439	366	6	1
+Santo Antônio de Goiás	1516	1689	6	1
+Santo Antônio do Descoberto	2060	2745	7	1
+São João da Paraúna	1185	590	5	1
+São Patrício	2650	1182	5	1
+Turvelândia	147	698	6	1
+Vicentinópolis	265	1195	6	1
+Vila Propício	2543	2111	6	1
+Terezópolis de Goias	1519	1908	6	1
+Santa Maria	1969	2971	8	0
+Riacho Fundo II	2102	2953	8	0
+Riacho Fundo	2116	2984	7	0
+Samambaia	2118	2896	8	0
+Águas Claras	2160	2973	8	0
+Ipiranga de Goiás	2827	1328	5	1
+Gameleira de Goiás	1513	2354	5	1
+Rio Quente	191	2239	0	1
+Recanto das Emas	2091	2936	8	0

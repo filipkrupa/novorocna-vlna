@@ -1,0 +1,14 @@
+Gracias a Dios Department	North Caribbean Coast	San Andres y Providencia	South Caribbean Coast
+Santa Isabel	1382	2631	6	2
+San Andrés	579	2300	7	2
+The Mountain	1374	2639	5	2
+Auka	2941	168	5	0
+Waspán	2742	28	6	1
+Puerto Cabezas	2035	611	7	1
+Prinzapolka	1407	435	4	1
+Pearl City	343	329	6	3
+Kukra Hill	241	255	0	3
+Krukira	2168	692	5	1
+Karawala	931	423	0	3
+South End	170	959	6	3
+Bluefields	13	236	7	3

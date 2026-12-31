@@ -1,0 +1,97 @@
+Bahia	Minas Gerais
+Virgem da Lapa	1196	2657	6	1
+Veredinha	601	2264	6	1
+Varzelândia	2299	972	6	1
+Várzea da Palma	402	266	7	1
+Ubaí	1715	222	6	1
+Turmalina	714	2270	7	1
+Taiobeiras	2192	2767	7	1
+Serranópolis de Minas	2189	2129	6	1
+São João do Paraíso	2686	2986	7	1
+São João do Pacuí	1458	484	6	1
+São João da Ponte	2071	992	7	1
+São João da Lagoa	1147	648	6	1
+São Francisco	2051	136	7	1
+Salinas	1830	2710	7	1
+Rubelita	1593	2737	6	1
+Rio Pardo de Minas	2390	2460	7	1
+Riacho dos Machados	1994	1951	6	1
+Santo Antônio do Retiro	2657	2378	6	1
+Porteirinha	2257	1972	7	1
+Pirapora	655	58	7	1
+Pedras de Maria da Cruz	2393	609	6	1
+Patis	1924	918	6	1
+Olhos d'Água	603	1427	6	1
+Mortugaba	2977	2632	6	0
+Montezuma	2828	2503	6	1
+Montes Claros	1265	1138	8	1
+Monte Azul	2845	2125	7	1
+Mirabela	1737	836	6	1
+Minas Novas	781	2410	7	1
+Senador Modestino Gonçalves	52	1777	6	1
+Mato Verde	2603	2134	6	1
+Mamonas	2950	2051	6	1
+Malacacheta	158	2923	6	1
+Lontra	2097	695	6	1
+Leme do Prado	917	2307	6	1
+Lassance	113	422	6	1
+Lagoa dos Patos	1017	418	5	1
+Juramento	1152	1413	6	1
+Josenópolis	1453	2485	5	1
+Joaquim Felício	242	828	6	1
+Jequitaí	764	554	6	1
+Januária	2521	635	7	1
+Janaúba	2198	1691	7	1
+Itamarandiba	143	2141	7	1
+Itacarambi	2898	908	6	1
+Itacambira	935	1691	6	1
+Indaiabira	2508	2803	6	1
+Ibiracatu	2336	836	6	1
+Ibiaí	1139	86	6	1
+Guaraciama	986	1327	6	1
+Grão Mogol	1434	2107	6	1
+Glaucilândia	1150	1303	5	1
+Gameleiras	2918	1876	6	1
+Fruta de Leite	1883	2472	6	1
+Francisco Sá	1524	1512	7	1
+Francisco Badaró	1008	2648	6	1
+Engenheiro Navarro	720	1050	6	1
+Cristália	1282	2134	6	1
+Coronel Murta	1381	2818	6	1
+Coração de Jesus	1315	635	7	1
+Cônego Marinho	2706	582	6	1
+Claro dos Poções	920	791	6	1
+Chapada do Norte	907	2459	6	1
+Carbonita	473	1984	6	1
+Capelinha	309	2484	7	1
+Campo Azul	1496	189	5	1
+Buritizeiro	649	38	7	1
+Buenópolis	127	820	6	1
+Brasília de Minas	1794	567	7	1
+Botumirim	1139	1990	6	1
+Bonito de Minas	2677	243	6	1
+Bocaiúva	892	1185	7	1
+Berilo	1048	2534	6	1
+Barreiro do Jaíba	2385	1408	6	1
+Aricanduva	133	2443	6	1
+Araçuaí	1150	2930	7	1
+Água Boa	4	2611	6	1
+Luislândia	1883	411	6	1
+Icaraí de Minas	1782	97	6	1
+Setubinha	398	2837	6	1
+Capitão Enéas	1676	1289	6	1
+Catuti	2642	2037	6	1
+Francisco Dumont	685	766	6	1
+Franciscópolis	40	2991	6	1
+Jaíba	2662	1326	7	1
+Japonvar	2005	730	6	1
+Jenipapo de Minas	917	2742	6	1
+José Gonçalves de Minas	1093	2396	6	1
+Nova Porteirinha	2198	1699	6	1
+Novorizonte	1983	2592	6	1
+Padre Carvalho	1636	2485	6	1
+Pai Pedro	2483	1935	6	1
+Quem-Quem	1996	1467	5	1
+Vargem Grande do Rio Pardo	2597	2693	6	1
+Verdelândia	2411	1397	6	1
+Angelândia	273	2727	6	1

@@ -1,0 +1,119 @@
+Buenos Aires	Buenos Aires F.D.	Colonia	Entre Rios	Río Negro Department	San José Department	Soriano
+Zárate	1904	976	7	0
+Villa Paranacito	2286	1342	6	3
+Villa de Mayo	1499	1318	7	0
+Valentín Alsina	1329	1591	7	0
+Verónica	613	2662	0	0
+Uribelarrea	876	1108	5	0
+Tristán Suárez	1110	1432	7	0
+Tortuguitas	1525	1246	7	0
+Tigre	1574	1420	7	0
+Suipacha	1231	313	6	0
+Sarandí	1318	1654	7	0
+San Vicente	975	1576	7	0
+Santos Lugares	1397	1459	7	0
+San Pedro	2321	334	7	0
+San Miguel del Monte	561	1193	7	0
+San Justo	1319	1436	8	0
+San Isidro	1530	1479	7	0
+San Antonio de Padua	1337	1302	7	0
+San Antonio de Areco	1749	531	7	0
+San Andrés de Giles	1553	556	6	0
+Saladillo	361	221	7	0
+Roque Pérez	599	665	6	0
+Remedios de Escalada de San Martín	1274	1603	7	0
+Ranchos	484	1681	0	0
+Quilmes	1279	1745	8	0
+Puerto Ibicuy	2247	822	6	3
+Pontevedra	1251	1298	7	0
+Pilar	1541	1086	7	0
+Open Door	1509	925	6	0
+Olivos	1491	1520	0	0
+Norberto de la Riestra	727	224	6	0
+Navarro	994	722	6	0
+Muñiz	1444	1293	7	0
+Morón	1349	1378	7	0
+Monte Chingolo	1270	1646	7	0
+Merlo	1335	1273	8	0
+Mercedes	1349	569	7	0
+Máximo Paz	1063	1381	6	0
+Haedo	1358	1408	7	0
+Marcos Paz	1218	1162	0	0
+Manuel J. Cobo	125	2103	6	0
+Magdalena	920	2486	6	0
+Luján	1434	885	7	0
+Los Polvorines	1497	1294	7	0
+Lomas de Zamora	1243	1597	8	0
+Lobos	815	902	7	0
+Lima	1955	804	6	0
+Larroque	2965	1000	6	3
+La Plata	1079	2046	8	0
+Lanús	1292	1609	8	0
+Laferrere	1250	1415	8	0
+Ituzaingó	1340	1334	0	0
+Isidro Casanova	1300	1413	8	0
+Hurlingham	1410	1371	7	0
+Gualeguaychú	2992	1482	7	3
+Gualeguay	2859	687	7	3
+Ciudad del Libertador General San Martín	1422	1461	0	0
+General Rodríguez	1393	1048	0	0
+General Pacheco	1547	1357	7	0
+General Las Heras	1073	1053	0	0
+General Belgrano	232	1506	6	0
+San Juan Bautista	1191	1724	0	0
+Ezeiza	1146	1475	8	0
+Ensenada	1139	2088	7	0
+El Palomar	1382	1398	7	0
+Don Torcuato	1505	1373	7	0
+Domselaar	928	1712	6	0
+Chascomús	423	1988	7	0
+Ceibas	2501	1200	5	3
+Castelar	1349	1359	8	0
+Caseros	1393	1436	0	0
+Carmen de Areco	1623	177	6	0
+Capitán Sarmiento	1829	209	6	0
+Capilla del Señor	1708	899	6	0
+Cañuelas	946	1238	7	0
+Canning	1136	1498	6	0
+Campana	1837	1041	7	0
+Burzaco	1174	1605	7	0
+Buenos Aires	1387	1623	9	1
+Coronel Brandsen	832	1763	7	0
+Berisso	1129	2117	7	0
+Berazategui	1235	1787	8	0
+Bella Vista	1435	1310	7	0
+Belén de Escobar	1654	1206	0	0
+Baradero	2188	495	7	0
+Banfield	1254	1606	7	0
+Guernica	1084	1619	0	0
+Avellaneda	1340	1633	8	0
+San Miguel	1457	1288	8	0
+Moreno	1366	1209	8	0
+Santa Catalina - Dique Lujan	1616	1293	5	0
+Adrogué	1200	1616	7	0
+La Unión	1124	1458	7	0
+Ingeniero Pablo Nogués	1522	1293	7	0
+Villa Sarmiento	1366	1430	6	0
+José C. Paz	1485	1232	8	0
+Colonia Valdense	1660	2738	5	2
+Tarariras	1734	2381	6	2
+Villa Soriano	2602	1678	5	6
+Santa Teresa	1567	2283	5	2
+Santa Catalina	2209	2512	5	6
+Rosario	1683	2650	6	2
+Palmitas	2493	2199	5	6
+Ombúes de Lavalle	2062	2190	5	2
+Nueva Palmira	2130	1588	6	2
+Nueva Helvecia	1700	2767	6	2
+Miguelete	1994	2352	5	2
+Mercedes	2748	1970	7	6
+Juan L. Lacaze	1581	2547	6	2
+José Enrique Rodó	2304	2468	5	6
+Fray Bentos	2883	1689	7	4
+Florencio Sánchez	2122	2628	5	2
+Ecilda Paullier	1642	2951	5	5
+Dolores	2470	1783	6	6
+Colonia del Sacramento	1537	2160	7	2
+Carmelo	2000	1716	6	2
+Cardona	2130	2630	6	6
+Agraciada	2190	1733	4	6

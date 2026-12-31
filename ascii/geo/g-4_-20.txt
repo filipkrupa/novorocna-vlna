@@ -1,0 +1,18 @@
+Mato Grosso
+Porto dos Gaúchos	465	2586	6	0
+Apiacás	2456	2551	6	0
+Aripuanã	1824	551	7	0
+Castanheira	867	1398	6	0
+Colniza	2591	975	7	0
+Cotriguaçu	2098	1432	6	0
+Juara	745	2480	7	0
+Juína	580	1245	7	0
+Juruena	1682	1641	6	0
+Nova Bandeirantes	2150	2189	6	0
+Nova Monte Verde	2018	2465	6	0
+Novo Horizonte do Norte	587	2648	5	0
+Colniza	2545	782	0	0
+Juruena	1670	1498	0	0
+Novo Horizonte do Norte	610	2683	0	0
+Nova Monte Verde	2020	2533	0	0
+Apiacás	2438	2610	0	0

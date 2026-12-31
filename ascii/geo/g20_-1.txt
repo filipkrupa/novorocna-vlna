@@ -1,0 +1,6 @@
+Scotland
+Scalloway	138	1723	5	0
+Sandwick	0	1750	5	0
+Lerwick	153	1856	6	0
+Brae	396	1647	5	0
+Symbister	342	1975	5	0

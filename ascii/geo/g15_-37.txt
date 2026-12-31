@@ -1,0 +1,27 @@
+Montana
+Absarokee	520	1557	5	0
+Belt	2386	74	4	0
+Big Timber	835	1045	5	0
+Billings	783	2499	8	0
+Bridger	296	2086	5	0
+Columbus	637	1748	5	0
+Fort Benton	2818	333	5	0
+Gardiner	32	294	5	0
+Harlowton	1436	1166	5	0
+Hays	2989	2306	5	0
+Joliet	485	2030	4	0
+Laurel	669	2228	6	0
+Lewistown	2062	1572	6	0
+Livingston	662	439	6	0
+Lockwood	819	2585	6	0
+Park City	633	2082	5	0
+Pray	380	318	4	0
+Pryor	430	2467	4	0
+Red Lodge	186	1753	5	0
+Roundup	1445	2458	5	0
+Ryegate	1297	1741	4	0
+Shepherd	944	2658	4	0
+Stanford	2154	782	4	0
+White Sulphur Springs	1548	98	5	0
+Winnett	2003	2648	4	0
+Worden	960	2839	4	0

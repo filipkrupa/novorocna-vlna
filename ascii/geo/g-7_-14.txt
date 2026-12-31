@@ -1,0 +1,132 @@
+Bahia	Espírito Santo	Minas Gerais	Rio de Janeiro
+Vitória	681	1662	8	1
+Vila Velha	670	1708	8	1
+Viana	610	1504	7	1
+Venda Nova do Imigrante	673	866	0	1
+Varre-Sai	69	131	6	3
+Vargem Alta	329	993	7	1
+Tumiritinga	2021	355	6	2
+Taparuba	1241	384	5	2
+Serra	871	1692	9	1
+São Roque do Canaã	1261	1342	0	1
+São Mateus	2280	2141	8	1
+São José do Mantimento	995	255	5	2
+São José do Divino	2521	611	5	2
+São João do Manteninha	2279	840	6	2
+São Geraldo do Baixio	2100	640	5	2
+São Gabriel da Palha	1982	1463	7	1
+São Félix de Minas	2409	512	5	2
+São Domingos do Norte	1855	1378	6	1
+Santa Teresa	1064	1400	7	1
+Santa Rita do Itueto	1640	620	6	2
+Santana do Manhuaçu	892	75	6	2
+Santa Leopoldina	899	1470	6	1
+Rio Novo do Sul	137	1064	6	1
+Rio Bananal	1735	1667	6	1
+Resplendor	1674	745	6	2
+Reduto	781	17	6	2
+Alto Jequitibá	572	35	6	2
+Pocrane	1380	363	6	2
+Piúma	162	1278	7	1
+Pescador	2643	402	5	2
+Pinheiros	2587	1785	0	1
+Pancas	1775	1149	6	1
+Ouro Verde de Minas	2929	730	6	2
+Nova Venécia	2289	1599	7	1
+Nova Módica	2563	499	5	2
+Mutum	1200	562	7	2
+Muqui	48	654	6	1
+Muniz Freire	536	587	6	1
+Mucurici	2907	1484	6	1
+Mucuri	2914	2449	7	0
+Pedro Canário	2703	2047	0	1
+Montanha	2873	1637	6	1
+Mendes Pimentel	2339	595	6	2
+Martins Soares	743	123	6	2
+Marilândia	1587	1458	6	1
+Marechal Floriano	587	1317	6	1
+Mantenópolis	2137	877	6	1
+Mantena	2218	1020	7	2
+Manhumirim	642	42	7	2
+Linhares	1609	1928	8	1
+Laranja da Terra	1101	943	6	1
+Lajinha	849	377	7	2
+João Neiva	1242	1614	6	1
+Jetibá	979	1319	6	1
+Jerônimo Monteiro	211	605	6	1
+Jampruca	2537	196	6	2
+Jaguaré	2094	1924	7	1
+Iúna	654	464	7	1
+Itueta	1604	774	6	2
+Itarana	1126	1125	6	1
+Itanhomi	1828	135	6	2
+Itambacuri	2969	315	7	2
+Itaguaçu	1198	1144	6	1
+Itabirinha	2434	767	6	2
+Irupi	655	359	6	1
+Ipanema	1199	287	7	2
+Divino de São Lourenço	380	317	6	1
+Imbé de Minas	1402	30	6	2
+Iconha	207	1189	6	1
+Ibitirama	459	333	6	1
+Ibiraçu	1168	1630	6	1
+Ibatiba	766	489	7	1
+Guarapari	328	1498	8	1
+Guaçuí	224	321	7	1
+Governador Valadares	2149	51	8	2
+Governador Lindenberg	1747	1540	6	1
+Goiabeira	2018	778	5	2
+Galiléia	2001	462	6	2
+Fundão	1066	1595	6	1
+Frei Inocêncio	2435	86	6	2
+Frei Gaspar	2934	571	6	2
+Espera Feliz	350	93	7	2
+Ecoporanga	2627	1169	7	1
+Durandé	797	202	6	2
+Domingos Martins	637	1341	7	1
+Dores do Rio Preto	311	155	6	1
+Divino das Laranjeiras	2222	520	6	2
+Cuparaque	2031	901	6	2
+Conselheiro Pena	1828	528	7	2
+Conceição do Castelo	632	756	6	1
+Conceição de Ipanema	1072	306	6	2
+Conceição da Barra	2407	2268	7	1
+Colatina	1461	1369	8	1
+Chalé	956	312	6	2
+Central de Minas	2238	694	6	2
+Castelo	396	815	7	1
+Cariacica	736	1580	8	1
+Alto Caparaó	556	129	6	2
+Caparaó	477	96	6	2
+Campanário	2763	274	5	2
+Caiana	304	75	6	2
+Capitão Andrade	1929	136	6	2
+Cachoeiro de Itapemirim	151	887	8	1
+Brejetuba	854	710	6	1
+Boa Esperança	2460	1704	6	1
+Barra de São Francisco	2245	1109	7	1
+Baixo Guandu	1481	984	7	1
+Ataléia	2956	890	6	2
+Aracruz	1180	1727	7	1
+São Sebastião do Anta	1502	18	0	2
+Anchieta	194	1354	7	1
+Alvarenga	1583	271	6	2
+Alto Rio Novo	1944	983	6	1
+Alpercata	2010	10	6	2
+Alfredo Chaves	365	1250	6	1
+Alegre	236	467	7	1
+Aimorés	1504	936	7	2
+Águia Branca	2017	1260	6	1
+Afonso Cláudio	926	876	7	1
+Água Doce do Norte	2453	1021	6	1
+Atilio Vivacqua	86	802	6	1
+Mathias Lobato	2422	91	5	2
+Nova Belém	2525	983	5	2
+Pedro Canário	2970	1849	7	1
+Pinheiros	2630	1787	7	1
+Ponto Belo	2876	1459	6	1
+Santa Maria de Jetibá	973	1257	7	1
+Sooretama	1803	1902	7	1
+Vila Pavão	2385	1389	6	1
+Vila Valério	2002	1611	6	1
+Nova Belém	2507	896	0	2

@@ -1,0 +1,7 @@
+Isfahan	Semnan	South Khorasan Province	Yazd Province
+Torūd	2428	1015	5	1
+Tabas	596	2924	7	3
+Khūr	775	1083	6	0
+Īrāj	458	869	4	0
+‘Eshqābād	1366	2930	6	2
+Chūpānān	616	379	5	0

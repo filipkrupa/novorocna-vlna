@@ -1,0 +1,5 @@
+Alaska
+Chevak	1528	2414	5	0
+Hooper Bay	1531	1903	5	0
+Scammon Bay	1843	2418	4	0
+Toksook Bay	534	2896	4	0

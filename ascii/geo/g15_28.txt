@@ -1,0 +1,33 @@
+East Kazakhstan	Heilongjiang	Xinjiang
+Xiaoguai	129	1045	0	2
+Xazgat	1343	2235	0	2
+Liushujie	1089	1689	0	2
+Tost	2274	2128	0	2
+Tiechanggou	1167	428	0	2
+Karjaw	2191	2398	0	2
+Karamay	585	887	8	2
+Jeminay	2500	1618	0	2
+Hoxtolgay	1519	2002	7	2
+Hoboksar	1795	1727	0	2
+Burqin	2703	2864	7	2
+Baikouquan	918	1475	0	2
+Baijiantan	693	1139	7	2
+Yushikalasu	1710	45	0	2
+Motge	1813	1797	0	2
+Qagan Hol	1817	1955	0	2
+Topterek	2434	1871	0	2
+Besterek	2304	1880	0	2
+Oymak	2878	2990	6	2
+Xalxikay	2523	2216	0	2
+Emalgolin Mongolzuxiang	1671	7	0	2
+Sanping	619	1057	0	1
+Jinlong	577	992	0	1
+Shiqiao	3	292	0	1
+Kalayemule	1755	360	0	1
+Lamazhao	1256	344	0	1
+Bayinaobao	1845	2136	0	1
+Tiebukenwusan	1804	1452	0	1
+Kunlunlu	576	918	0	2
+Zhongxinglu	694	1138	0	2
+Zaysan	2467	871	6	0
+Tughyl	2725	206	6	0

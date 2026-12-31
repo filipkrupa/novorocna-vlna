@@ -1,0 +1,23 @@
+Mato Grosso	Mato Grosso do Sul
+Várzea Grande	2353	867	8	0
+São Pedro da Cipa	1999	2079	6	0
+Santo Antônio do Leverger	2134	923	6	0
+Rondonópolis	1529	2364	8	0
+Primavera do Leste	2448	2698	0	0
+Poxoréu	2163	2611	7	0
+Poconé	1743	377	7	0
+Nossa Senhora do Livramento	2225	654	6	0
+Dom Aquino	2190	2079	6	0
+Lucas	1667	1067	7	0
+Jangada	2764	511	6	0
+Jaciara	2035	2032	7	0
+Itiquira	791	2850	6	0
+Cuiabá	2404	903	9	0
+Chapada dos Guimarães	2539	1250	7	0
+Barão de Melgaço	1806	1032	6	0
+Acorizal	2795	634	6	0
+Campo Verde	2453	1831	7	0
+Juscimeira	1949	2116	6	0
+Pedra Preta	1377	2526	6	0
+São José do Povo	1535	2745	5	0
+Sonora	423	2242	6	1

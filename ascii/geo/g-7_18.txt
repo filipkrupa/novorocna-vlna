@@ -1,0 +1,10 @@
+Reunion
+Sainte-Suzanne	94	1608	7	0
+Sainte-Marie	103	1551	7	0
+Saint-Denis	118	1450	8	0
+Saint-André	37	1650	7	0
+Le Port	62	1294	7	0
+La Possession	71	1335	7	0
+La Montagne	111	1423	6	0
+La Mare	102	1533	5	0
+Bras-Panon	3	1678	6	0

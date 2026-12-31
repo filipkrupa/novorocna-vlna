@@ -1,0 +1,15 @@
+Pavlodar Region
+Zhelezinka	2539	313	6	0
+Uspenka	1907	2418	0	0
+Pavlodar	1276	1969	8	0
+Mayqayyng	460	802	6	0
+Lugansk	1643	2334	5	0
+Leninskiy	1253	1782	6	0
+Akkuly	470	2779	5	0
+Aqtoghay	2009	985	0	0
+Kalkaman	953	1027	6	0
+Terengköl	2066	1105	6	0
+Irtyshsk	2334	458	6	0
+Aksu	1040	1927	7	0
+Ekibastuz	724	323	8	0
+Koktobe	530	2471	5	0

@@ -1,0 +1,17 @@
+Kasai	Luanda Norte	Lunda Sul
+Sombo	255	2983	0	2
+Lucapa	581	2745	8	1
+Lóvua	1658	2172	0	1
+Dundo	1634	2816	8	1
+Chitato	1655	2820	0	1
+Chitato	1700	2733	8	1
+Capaia	664	2217	0	1
+Camissombo	844	2656	0	1
+Caita	1195	2700	0	1
+Muvulege	17	768	0	1
+Cuilo	764	1526	7	1
+Caungula	578	636	0	1
+Camaxilo	662	911	0	1
+Caluango	732	1699	0	1
+Mussungue	1586	2791	0	1
+Tshikapa	2584	2800	9	0

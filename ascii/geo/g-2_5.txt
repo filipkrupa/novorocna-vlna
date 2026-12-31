@@ -1,0 +1,14 @@
+Bas-Congo	Brazzaville	Kinshasa	Kwilu	Mai-Ndombe	Pool	Uíge
+Sacandica	22	957	0	6
+Cuilo Camboso	84	1513	0	6
+Mushie	2983	1922	7	4
+Masi-Manimba	1225	2891	7	3
+Kinshasa	1672	314	9	2
+Kasangulu	1417	166	7	0
+Inkisi	869	54	8	0
+Bandundu Province	2683	2381	8	3
+Masina	1616	391	8	2
+Ngabé	2785	1174	5	5
+Brazzaville	1734	283	9	1
+Boukiéro	1801	285	4	1
+Abala	2640	476	5	5

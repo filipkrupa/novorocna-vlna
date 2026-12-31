@@ -1,0 +1,4 @@
+Androy	Atsimo-Andrefana
+Tranovaho	1700	2967	6	0
+Itampolo	2317	1950	7	1
+Ampanihy	2306	2746	7	1

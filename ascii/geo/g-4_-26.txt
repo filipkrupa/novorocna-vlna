@@ -1,0 +1,450 @@
+Ancash	Callao	Huánuco Department	Junin	Lima region	Pasco	Ucayali
+Yungay	2862	256	6	0
+Yungar	2622	408	4	0
+Yaután	2488	4	0	0
+Yarumayo	1995	1531	0	2
+Yanas	2285	1251	5	2
+Yanama	2979	529	4	0
+Yacus	2015	1495	0	2
+Vicos	2672	448	4	0
+Uco	2812	1072	5	0
+Tingo María	2705	2004	7	2
+Tinco	2729	322	4	0
+Ticapampa	2243	555	0	0
+Tarica	2606	425	0	0
+Tantamayo	2608	1280	4	2
+Succha	2177	350	4	0
+Singa	2613	1187	0	2
+Sillapata	2242	1226	4	2
+Shupluy	2783	306	4	0
+Shunqui	2269	1217	4	2
+Shilla	2769	374	5	0
+Santa María del Valle	2137	1831	0	2
+San Marcos	2475	843	0	0
+San Luis	2917	650	0	0
+Rondos	2016	1311	4	2
+Rondobamba	2977	1021	4	2
+Recuay	2278	544	0	0
+Ranrahirca	2827	277	5	0
+Rahuapampa	2641	921	0	0
+Quivilla	2401	1275	0	2
+Puños	2503	1115	0	2
+Punchao	2538	1180	0	2
+Pueblo Libre	2889	198	0	0
+Ponto	2674	996	0	0
+Pira	2418	292	4	0
+Paucas	2848	1102	5	0
+Pariahuanca	2635	419	4	0
+Pariacoto	2441	109	0	0
+Panao	2102	2007	0	2
+Pampas	2333	167	4	0
+Pamparomas	2927	18	4	0
+Pachas	2293	1229	0	2
+Pacayhua	2010	1471	5	2
+Olleros	2333	534	0	0
+Obas	2205	1334	0	2
+Naranjillo	2751	2006	0	2
+Molino	2088	1985	0	2
+Mirgas	2921	907	4	0
+Miraflores	2506	1181	0	2
+Marcará	2677	396	0	0
+Mancos	2809	287	0	0
+Malvas	2070	342	4	0
+Llata	2583	1217	6	2
+La Unión	2173	1198	6	2
+Las Palmas	2616	1995	0	2
+La Merced	2265	383	4	0
+Jircan	2753	1282	4	2
+Jangas	2598	424	0	0
+Huayán	2125	292	4	0
+Huata	2984	139	4	0
+Huari	2653	829	6	0
+Huaraz	2474	471	8	0
+Huarapa	2230	1793	4	2
+Huánuco	2071	1760	8	2
+Huántar	2548	825	5	0
+Huanchay	2267	167	4	0
+Huallanca	2102	1059	0	0
+Huacllán	2202	325	4	0
+Huachis	2590	900	5	0
+Huacchis	2800	1212	4	0
+Huacaybamba	2962	1047	0	2
+Huacachi	2684	1064	5	0
+Coris	2167	250	4	0
+Colcabamba	2405	191	4	0
+Codo del Pozuzo	2327	2538	5	2
+Cochapetí	2013	354	4	0
+Cochabamba	2506	141	4	0
+Churubamba	2174	1867	4	2
+Chuquis	2323	1295	5	2
+Chupán	2253	1351	0	2
+Chingas	2881	1008	5	0
+Chavinillo	2142	1391	0	2
+Chavin de Pariarca	2577	1229	5	2
+Chaglla	2156	2097	0	2
+Chacas	2838	634	0	0
+Catac	2200	567	0	0
+Cascapara	2774	284	4	0
+Carhuaz	2718	355	6	0
+Caraz	2952	190	6	0
+Cajamarquilla	2367	258	4	0
+Cahuac	2147	1370	0	2
+Arancay	2828	1251	4	2
+Anta	2643	402	4	0
+Amashca	2761	354	5	0
+Aija	2219	390	5	0
+Aguaytía	2962	2491	6	6
+Aczo	2848	1011	4	0
+Acopampa	2706	374	5	0
+Acomayo	2199	1928	0	2
+Pueblo Nuevo	2921	1937	0	2
+Yauli	287	2526	5	3
+Yauli	334	1913	0	3
+Yangas	305	1153	4	4
+Yanahuanca	1483	1501	6	5
+Yanacancha	1759	1354	7	2
+Vinto Bajo	1311	305	4	4
+Vinchos	1560	1716	4	5
+Villa Rica	1261	2730	6	5
+Vilcabamba	643	2371	4	3
+Vilcabamba	1522	1552	0	5
+Ventanilla	125	882	0	1
+Végueta	977	356	6	4
+Upaca	1329	264	4	4
+Ulcumayo	1033	2122	0	3
+Trapiche	280	1036	4	4
+Tomay Kichwa	1923	1788	0	2
+Tinyahuarco	1232	1725	6	5
+Ticllos	1748	809	4	0
+Tarma	581	2310	7	3
+Tápuc	1545	1538	0	5
+Tapo	609	2436	0	3
+Tapacocha	1990	432	4	0
+Surco	116	1560	5	4
+Supe	1203	287	6	4
+Sumbilca	592	1180	4	4
+Suitucancha	213	2063	4	3
+Sincos	109	2613	0	3
+Shelby	1189	1776	5	5
+Sayán	867	805	6	4
+Santiago de Tuna	16	1475	4	4
+Santiago de Chilcas	1561	634	4	0
+Santa Rosa de Ocopa	123	2705	0	3
+Santa Rosa	201	827	0	4
+Santa Eulalia	99	1337	0	4
+Santa Cruz de Andamarca	805	1366	4	4
+Santa Cruz	940	1070	4	4
+Santa Ana de Tusi	1528	1645	0	5
+San Ramón	876	2643	6	3
+San Rafael	1662	1817	0	2
+San Pedro de Pillao	1563	1503	0	5
+San Pedro de Cajas	749	2139	6	3
+San Miguel de Cauri	1862	1377	6	2
+San Mateo	241	1699	0	4
+San Luis de Shuaro	1112	2713	5	3
+San Lorenzo	153	2619	0	3
+San Juan de Lanca	125	1455	3	4
+San Juan de Iris	317	1475	5	4
+San Jeronimo De Tunan	44	2716	6	3
+San Cristóbal	265	1937	5	3
+San Buenaventura	511	1338	3	4
+San Bartolomé	89	1470	5	4
+San Antonio de Rancas	1313	1751	0	5
+San Antonio de Ocopa	164	2709	4	3
+San Agustin	10	2756	6	3
+Río Seco	1090	2707	4	3
+Ricardo Palma	80	1344	6	4
+Raquía	1842	530	4	0
+Raján	1613	781	4	0
+Queropalca	1818	1197	5	2
+Supe Puerto	1199	257	6	4
+Pozuzo	1933	2467	0	5
+Pomachaca	616	2312	4	3
+Pomacancha	261	2376	3	3
+Pirca	766	1344	4	4
+Perené	1051	2774	6	3
+Paucar	1630	1555	4	5
+Pativilca	1300	217	6	4
+Pariamarca	507	1371	4	4
+Parco	199	2457	4	3
+Pararín	1950	346	4	0
+Paramonga	1333	167	7	4
+Pancan	251	2514	4	3
+Pampas Chico	1885	602	4	0
+Pallanchacra	1585	1764	0	5
+Palcamayo	705	2226	0	3
+Palca	654	2431	0	3
+Pacllón	1766	928	5	0
+Pachascucho	245	2465	4	3
+Paccho	1043	1068	4	4
+Paccha	146	2493	4	3
+Paccha	526	2040	0	3
+Pacaraos	814	1353	4	4
+Paca	291	2482	5	3
+Oyón	1332	1228	6	4
+Oxapampa	1422	2598	6	5
+Orcotuna	31	2692	6	3
+Ondores	916	1853	5	3
+Ocros	1597	603	5	0
+Ninacaca	1150	1883	0	5
+Asentamiento Humano Nicolas de Pierola	64	1294	6	4
+Naván	1161	989	4	4
+Muquiyauyo	186	2545	0	3
+Muqui	166	2565	0	3
+Mosca	1657	1708	5	2
+Morococha	412	1937	6	3
+Monobamba	639	2673	4	3
+Molinos	262	2554	5	3
+Mito	63	2661	4	3
+Matucana	150	1600	6	4
+Margos	1994	1478	0	2
+Marco	259	2437	0	3
+Marcapomacocha	593	1664	4	3
+Marca	1912	525	4	0
+Maray	1064	1166	4	4
+Mangas	1631	897	4	0
+Mallay	1277	1128	4	4
+Llocllapampa	183	2376	4	3
+Llipa	1619	793	4	0
+Llacllin	1931	379	5	0
+Llaclla	1701	854	4	0
+Leticia	623	2248	0	3
+Laraos	335	1461	0	4
+La Quinua	1383	1821	5	5
+La Oroya	481	2101	7	3
+Lampian	763	1161	4	4
+La Merced	939	2665	0	3
+La Huaca	473	801	4	4
+Lachaqui	447	1373	5	4
+Junín	841	2007	6	3
+Julcan	240	2564	5	3
+Jivia	1976	1321	4	2
+Jecuán	531	729	5	4
+Jauja	224	2503	7	3
+Jucul	1051	1255	4	4
+Ingenio	110	2734	5	3
+Independencia	10	954	6	4
+Ihuari	811	1049	4	4
+San Agustin de Huayopampa	647	1176	4	4
+Huayllay	996	1635	0	5
+Huayllapampa	1945	465	4	0
+Huayhuay	277	2095	0	3
+Huaura	930	401	7	4
+Huasta	1876	854	4	0
+Huasahuasi	735	2353	6	3
+Huaros	593	1425	4	4
+Huaripampa	192	2529	0	3
+Huariaca	1558	1810	0	5
+Huaral	505	792	7	4
+Huanza	343	1497	0	4
+Huanchay	1469	578	3	0
+Huancaní	136	2586	0	3
+Huancabamba	1650	2467	0	5
+Huamantanga	500	1251	4	4
+Huamali	193	2576	0	3
+Hualmay	904	386	7	4
+Huayllacayán	1755	565	4	0
+San Lorenzo de Huachupama	282	1415	0	4
+Huachón	1364	2051	0	5
+Huacho	883	394	7	4
+Huacar	1840	1763	0	2
+Quichas	1423	1233	4	4
+Goyllarisquizga	1526	1591	0	5
+Gorgorillo	1665	874	4	0
+Gorgor	1417	967	0	4
+San Miguel de Eneñas	1252	2783	5	5
+Cruz Blanca	903	407	0	4
+Cotaparaco	2006	412	4	0
+Corpanqui	1715	801	4	0
+Copa	1612	920	4	4
+Copa	1628	513	4	0
+Congas	1664	558	4	0
+Concho	275	2429	0	3
+Conchamarca	1962	1785	4	2
+Concepción	82	2686	6	3
+Comas	282	2918	5	3
+Colpas	1731	1586	4	2
+Cochas	340	2898	4	3
+Cochas	1966	1498	5	2
+Cochamarca	1138	871	4	4
+Cocachacra	89	1460	5	4
+San Pedro de Chunan	274	2514	4	3
+Chosica	57	1291	7	4
+Chontabamba	1417	2517	0	5
+Chicla	294	1732	0	4
+Chaupimarca	1593	1538	7	5
+Chaulán	1944	1515	0	2
+Chasquitambo	1687	384	0	0
+Chancay	429	733	7	4
+Chaclla	260	1353	0	4
+Chaclacayo	17	1233	0	4
+Chacapalpa	267	2244	4	3
+Cerro de Pasco	1334	1747	7	5
+Cayna	1728	1611	5	2
+Cauri	1858	1375	0	2
+Carhuamayo	1083	1967	6	3
+Santa Barbara de Carhuacayan	796	1714	4	3
+Carampoma	339	1486	0	4
+Caral	1111	496	4	4
+Carac	808	1220	4	4
+Carabayllo	147	962	0	4
+Canta	533	1376	0	4
+Canis	1662	829	4	0
+Canchayllo	198	2282	5	3
+Callahuanca	172	1384	0	4
+Caleta Vidal	1145	297	5	4
+Caleta de Carquín	908	373	6	4
+Caldera	914	541	4	4
+Cajamarquilla	1646	801	4	0
+Cajacay	1845	560	4	0
+Buena Vista	454	746	5	4
+Boza	415	796	5	4
+Barranca	1250	233	7	4
+Baños	1923	1265	0	2
+Aucallama	442	819	0	4
+Ataura	199	2560	0	3
+Atacocha	1427	1785	5	5
+Arahuay	378	1331	4	4
+Aquia	1925	855	5	0
+Apata	145	2647	0	3
+Andajes	1207	1091	4	4
+Ambo	1869	1795	6	2
+Ambar	1267	733	4	4
+Acos	726	1179	4	4
+Acolla	268	2454	6	3
+Acobamba	647	2338	0	3
+Aco	43	2630	0	3
+Aco	1503	759	4	0
+Acas	1542	673	4	0
+San Juan de La Libertad	749	2309	5	3
+Patay	690	2430	4	3
+Andabamba	1993	1756	5	2
+Tiambra	762	2310	4	3
+Caujul	1195	1021	4	4
+Ochonga	683	2244	4	3
+Sacsamarca	585	2277	4	3
+Calca	696	2287	5	3
+Muruhuay	651	2347	5	3
+Huaracayo	648	2373	5	3
+Huaylla	1851	1810	4	2
+Quio	1784	1628	5	2
+Angasmarca	1758	1769	5	2
+Carhuacatac	554	2306	4	3
+Chacos	1641	1830	4	2
+Chinchán	1525	1849	4	5
+Yarusyacán	1510	1803	5	5
+Huayo	1510	1628	4	5
+Yanacocha	1529	1498	4	5
+Cacachaqui	165	1625	5	4
+San José de Andaychagua	249	1988	4	3
+El Sol	956	408	5	4
+Huacoy	144	992	4	4
+Iscozacín	1814	2850	0	5
+Ciudad Constitución	2135	2992	4	5
+Pariacolca	2678	7	4	0
+Huacho	2694	50	4	0
+Llacta	2970	172	4	0
+Ichic Huaylas	2963	185	4	0
+Cullashpampa	2986	190	4	0
+Acobamba	2856	259	4	0
+Tumpa	2826	334	5	0
+Matacoto	2823	253	4	0
+Carhuac	2738	308	4	0
+Mishqui	2741	340	4	0
+Toma	2727	332	4	0
+Maya	2712	322	4	0
+Chavin	2568	465	4	0
+Aco	2632	435	4	0
+Copa Chico	2720	433	4	0
+Hualcán	2744	386	4	0
+Yanahuanca	1509	1483	0	5
+Raura	1549	1248	4	2
+Esperanza Baja	562	776	5	4
+Miricharo	986	2988	4	3
+San Juan de Cacazú	1344	2885	4	5
+Santa Lucía	2876	1979	4	2
+Cayumba	2517	2052	5	2
+Pumahuasi	2815	2047	0	2
+Pampamarca	2295	1297	4	2
+Choras	2090	1394	0	2
+Llata	2450	1184	0	2
+Jacas Grande	2460	1264	4	2
+Marias	2394	1294	0	2
+Huancayoc	2495	1002	4	0
+Pampas del Carmen	2421	1204	4	2
+Cruz Pampa	2288	1227	4	2
+Cochabamba	2198	1185	4	2
+San Cristobal de Jacas Chico	2114	1497	4	2
+Huanchán	2057	1508	4	2
+Cayhuayna	2041	1751	0	2
+Ancomarca	2013	1935	4	2
+Cucho	2105	1981	5	2
+Tambillo	2133	1960	0	2
+Utao	2239	1787	5	2
+Vilcabamba	2215	1823	5	2
+Cochabamba	2214	1840	5	2
+Pachachupan	2211	1898	5	2
+Huiyán	2153	1999	4	2
+Huancapallac	2106	1585	0	2
+Cayrán	2019	1716	4	2
+Paucarbamba	2055	1777	0	2
+Maco	514	2449	5	3
+Yuracmayo	530	2475	4	3
+Ricrán	457	2477	5	3
+Ullusca	180	2489	4	3
+Huaricolca	488	2348	0	3
+Yauyos	219	2501	0	3
+Janjaillo	235	2389	3	3
+El Rosario	215	2325	4	3
+Santa Rosa de Sacco	449	2057	6	3
+Masma Chicche	214	2618	4	3
+Sausa	207	2516	0	3
+Huertas	240	2531	4	3
+Mucllo	381	2910	4	3
+Palo Seco	95	2673	4	3
+Paccha	4	2791	5	3
+Vicso	28	2645	4	3
+Aramachay	83	2587	4	3
+Casacancha	95	2743	4	3
+Alayo	114	2701	4	3
+Masma	213	2571	5	3
+El Mantaro	178	2609	0	3
+Matahuasi	106	2656	0	3
+Hualhuas	29	2749	0	3
+Saño	43	2743	0	3
+Quilcas	64	2740	0	3
+Quichuay	110	2714	0	3
+Santo Domingo del Prado	102	2682	0	3
+Yanamuclo	126	2620	5	3
+Andas	374	2891	4	3
+La Nueva Esperanza	166	2672	4	3
+Curimarca	424	2667	4	3
+Acopalca	12	2898	4	3
+Huanchar	126	2681	4	3
+San Juan de Rontoy	2825	997	0	0
+Rapayan	2795	1239	5	0
+Anra	2765	1074	4	0
+Quipran	2504	1227	4	2
+Urpish	2724	1275	4	2
+Cochabamba	2905	1163	4	2
+Yanas	2841	1202	5	0
+Viscas	2855	1159	5	0
+Vicas	288	1398	4	4
+Corcona	90	1420	5	4
+Paucartambo	1227	2189	6	5
+Centenario	2483	470	7	0
+Yanacancha	1334	1745	7	5
+Pilcomayo	2953	189	6	0
+Paragsha- San Andres - Jose Carlos Mariategui	1329	1729	6	5
+Pampas Grande	2345	173	0	0
+Vicco	1159	1764	0	5
+Boquerón	2940	2364	0	6
+Chaccho	2940	941	0	0
+Acochaca	2885	632	0	0
+Masin	2634	903	0	0
+Cajay	2674	842	0	0
+Chaná	2597	989	0	0
+Chacabamba	2099	1389	4	2
+Castillo Grande	2722	1991	6	2
+San Pablo de Pillao	2213	2001	5	2
+Ticlacayán	1466	1836	5	5

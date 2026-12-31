@@ -1,0 +1,12 @@
+Inner Mongolia	Ningxia
+Wuhai	684	1816	8	0
+Wuda	499	1712	8	0
+Ulan	94	2980	0	0
+Huinong	233	1769	8	1
+Shitanjing	234	1344	7	1
+Qabqir	616	1874	0	0
+Lasengmiao	323	1836	0	0
+Dawukou	42	1396	8	1
+Bayinsai	500	1720	0	0
+Beijie	223	1766	0	1
+Bayan Nur	1741	2386	9	0

@@ -1,0 +1,404 @@
+Georgia	North Carolina	South Carolina	Tennessee
+Polkville	2418	2357	4	1
+Alto	1467	426	5	0
+Appling	546	1683	0	0
+Arcade	1078	438	5	0
+Athens	961	622	8	0
+Auburn	1014	172	6	0
+Augusta	471	2025	7	0
+Baldwin	1492	463	5	0
+Bethlehem	932	286	4	0
+Blairsville	1876	42	4	0
+Blythe	293	1798	4	0
+Bogart	949	465	5	0
+Bowman	1205	969	5	0
+Braselton	1109	237	6	0
+Canon	1346	890	5	0
+Carnesville	1370	765	4	0
+Clarkesville	1613	475	5	0
+Clayton	1878	599	5	0
+Clermont	1478	226	5	0
+Cleveland	1597	237	6	0
+Colbert	1038	787	4	0
+Comer	1064	875	5	0
+Commerce	1204	543	6	0
+Cornelia	1511	473	6	0
+Country Club Estates	989	590	6	0
+Covington	597	140	6	0
+Crawford	883	845	5	0
+Crawfordville	554	1104	4	0
+Dacula	989	102	6	0
+Dahlonega	1533	15	6	0
+Danielsville	1124	779	4	0
+Dearing	413	1615	4	0
+Demorest	1565	455	5	0
+Eatonton	327	612	6	0
+Elberton	1112	1131	6	0
+Evans	534	1869	7	0
+Flovilla	254	101	4	0
+Flowery Branch	1185	75	6	0
+Forsyth	34	62	6	0
+Franklin Springs	1285	856	5	0
+Gainesville	1298	176	7	0
+Gibson	233	1405	4	0
+Gray	10	466	5	0
+Grayson	894	44	5	0
+Greensboro	576	818	5	0
+Grovetown	450	1802	6	0
+Gumlog	1492	903	5	0
+Hardwick	68	777	6	0
+Harlem	415	1687	5	0
+Hartwell	1353	1068	6	0
+Helen	1701	268	4	0
+Hephzibah	314	1903	6	0
+Hiawassee	1949	243	5	0
+Homer	1334	501	5	0
+Hoschton	1096	239	5	0
+Indian Springs	243	79	5	0
+Jackson	295	34	6	0
+Jefferson	1117	428	6	0
+Jefferson	449	688	6	0
+Kingston	480	1921	4	0
+Lavonia	1436	893	5	0
+Lawrenceville	956	12	7	0
+Lexington	870	888	4	0
+Lincolnton	792	1521	5	0
+Loganville	839	99	6	0
+Louisville	2	1589	5	0
+Lula	1388	334	5	0
+Madison	596	532	6	0
+Martinez	517	1924	7	0
+Maysville	1253	438	5	0
+Milledgeville	80	768	6	0
+Monroe	795	287	6	0
+Monticello	305	317	5	0
+Mount Airy	1519	499	5	0
+Mount Zion	361	992	5	0
+Mountain City	1918	615	5	0
+Newborn	517	304	5	0
+Nicholson	1114	568	5	0
+North High Shoals	820	494	4	0
+Oakwood	1228	116	6	0
+Oakwood	548	26	5	0
+Oxford	619	133	5	0
+Porterdale	575	106	5	0
+Raoul	1450	406	5	0
+Reed Creek	1446	1075	5	0
+Royston	1287	890	5	0
+Russell	979	300	5	0
+Rutledge	626	388	5	0
+Social Circle	656	282	6	0
+Sparks	88	1262	5	0
+Sparta	276	1024	5	0
+Statham	965	403	5	0
+Thomson	471	1495	6	0
+Tignall	868	1259	4	0
+Toccoa	1577	668	6	0
+Union Point	616	925	5	0
+Walnut Grove	743	148	5	0
+Warrenton	407	1338	5	0
+Washington	737	1261	6	0
+Watkinsville	863	591	5	0
+Waynesboro	90	1984	6	0
+Winder	993	280	6	0
+Winterville	967	722	5	0
+Wrens	208	1608	5	0
+Yonah	1641	246	4	0
+Young Harris	1933	153	5	0
+Alexander Mills	2311	2141	4	1
+Andrews	2202	176	5	1
+Asheville	2601	1446	7	1
+Avery Creek	2463	1417	5	1
+Balfour	2347	1528	5	1
+Barker Heights	2311	1556	5	1
+Belmont	2243	2963	6	1
+Belwood	2477	2477	5	1
+Bent Creek	2509	1392	5	1
+Bessemer City	2285	2716	6	1
+Bethlehem	2826	2693	6	1
+Biltmore Forest	2534	1472	5	1
+Black Mountain	2618	1679	6	1
+Boger City	2481	2787	4	1
+Boiling Springs	2254	2333	6	1
+Brevard	2233	1266	6	1
+Bryson City	2431	551	5	1
+Burnsville	2917	1699	5	1
+Cajahs Mountain	2835	2459	5	1
+Canton	2533	1163	6	1
+Caroleen	2281	2204	4	1
+Catawba	2707	2924	4	1
+Cherokee	2474	685	5	1
+Cherryville	2379	2621	6	1
+Claremont	2715	2854	5	1
+Cliffside	2238	2230	4	1
+Clyde	2533	1089	5	1
+Columbus	2253	1803	5	1
+Connelly Springs	2743	2487	5	1
+Conover	2707	2781	6	1
+Cove Creek	2606	989	5	1
+Cramerton	2239	2925	6	1
+Cullowhee	2314	823	6	1
+Dallas	2317	2824	6	1
+Dana	2329	1625	5	1
+Denver	2531	2970	5	1
+Drexel	2758	2396	5	1
+East Flat Rock	2280	1578	6	1
+Edneyville	2394	1659	5	1
+Ellenboro	2329	2241	5	1
+Etowah	2318	1406	6	1
+Fairview	2514	1604	5	1
+Fallston	2429	2499	4	1
+Flat Rock	2271	1558	5	1
+Fletcher	2431	1499	6	1
+Forest City	2334	2135	6	1
+Franklin	2182	618	6	1
+Fruitland	2397	1607	5	1
+Gamewell	2869	2404	6	1
+Gastonia	2262	2813	7	1
+Glen Alpine	2729	2221	5	1
+Granite Falls	2797	2569	6	1
+Grover	2175	2550	4	1
+Hayesville	2046	182	4	1
+Hazelwood	2469	996	5	1
+Hendersonville	2319	1539	6	1
+Hickory	2733	2659	7	1
+Hiddenite	2904	2909	4	1
+High Shoals	2403	2798	5	1
+Highlands	2053	801	5	1
+Hildebran	2714	2578	5	1
+Hoopers Creek	2439	1533	5	1
+Horse Shoe	2343	1443	5	1
+Hot Springs	2893	1169	4	1
+Hudson	2848	2504	5	1
+Icard	2727	2529	5	1
+Iron Station	2442	2844	5	1
+Kings Mountain	2245	2659	6	1
+Kingstown	2351	2388	4	1
+Lake Junaluska	2528	1040	5	1
+Lake Lure	2428	1795	5	1
+Laurel Park	2314	1507	5	1
+Lawndale	2414	2437	4	1
+Lenoir	2914	2461	6	1
+Light Oak	2285	2523	4	1
+Lincolnton	2474	2745	6	1
+Longview	2729	2617	6	1
+Lowell	2268	2897	5	1
+Lowesville	2417	2989	5	1
+Maggie Valley	2518	902	5	1
+Maiden	2576	2788	5	1
+Marion	2684	1991	6	1
+Mars Hill	2827	1451	5	1
+Marshall	2797	1316	5	1
+McAdenville	2259	2925	4	1
+Mills River	2388	1433	6	1
+Montreat	2644	1697	5	1
+Morganton	2745	2315	6	1
+Mount Holly	2298	2984	6	1
+Mountain Home	2370	1507	5	1
+Mountain View	2683	2631	5	1
+Newton	2670	2779	6	1
+Northlakes	2782	2625	5	1
+Old Fort	2629	1819	5	1
+Patterson Springs	2235	2485	4	1
+Pumpkin Center	2519	2859	5	1
+Ranlo	2286	2870	5	1
+Rhodhiss	2774	2569	5	1
+Robbinsville	2323	193	4	1
+Rosman	2144	1179	4	1
+Royal Pines	2470	1498	6	1
+Rutherford College	2748	2477	5	1
+Rutherfordton	2369	2043	6	1
+Salem	2699	2303	5	1
+Saluda	2236	1651	4	1
+Sawmills	2825	2525	6	1
+Shelby	2292	2464	7	1
+South Gastonia	2219	2794	6	1
+Spindale	2360	2071	6	1
+Spruce Pine	2915	1935	5	1
+Saint Stephens	2765	2727	6	1
+Stanley	2359	2903	5	1
+Stony Point	2863	2953	5	1
+Swannanoa	2598	1600	6	1
+Sylva	2374	774	5	1
+Taylorsville	2922	2824	5	1
+Tryon	2208	1762	5	1
+Tryon	2340	2678	5	1
+Valdese	2741	2437	6	1
+Valley Hill	2298	1517	5	1
+Waynesville	2489	1011	6	1
+Weaverville	2697	1439	6	1
+West Canton	2538	1142	5	1
+West Marion	2658	1975	5	1
+White Plains	2234	2602	5	1
+Woodfin	2633	1418	6	1
+Abbeville	1178	1621	6	2
+Aiken	560	2280	7	2
+Allendale	8	2692	5	2
+Anderson	1503	1350	7	2
+Arcadia	1958	2009	5	2
+Arial	1846	1358	5	2
+Bamberg	297	2965	5	2
+Barnwell	245	2641	6	2
+Batesburg	908	2453	6	2
+Batesburg-Leesville	910	2463	6	2
+Belton	1523	1506	6	2
+Belvedere	531	2055	6	2
+Berea	1885	1544	6	2
+Blackville	358	2729	5	2
+Blacksburg	2121	2484	5	2
+Boiling Springs	135	2569	6	2
+Boiling Springs	2047	2018	6	2
+Buffalo	1726	2317	5	2
+Burnettown	511	2148	5	2
+Calhoun Falls	1092	1404	5	2
+Campobello	2116	1850	4	2
+Cayce	966	2926	6	2
+Centerville	1532	1296	6	2
+Central	1724	1219	6	2
+Chapin	1166	2650	5	2
+Chesnee	2148	2139	5	2
+Chester	1705	2786	6	2
+City View	1862	1568	5	2
+Clearwater	497	2108	6	2
+Clemson	1683	1163	6	2
+Clifton	1980	2182	4	2
+Clinton	1473	2119	6	2
+Clover	2111	2774	6	2
+Columbia	1001	2965	8	2
+Converse	1992	2165	4	2
+Cowpens	2017	2196	5	2
+Denmark	323	2858	5	2
+Due West	1333	1612	5	2
+Duncan	1938	1855	5	2
+Dunean	1825	1581	5	2
+Easley	1830	1398	7	2
+East Gaffney	2080	2367	5	2
+Edgefield	790	2070	6	2
+Ehrhardt	97	2986	4	2
+Enoree	1657	2035	4	2
+Eureka Mill	1718	2806	5	2
+Fair Play	1511	1015	4	2
+Fairforest	1957	1990	5	2
+Five Forks	1805	1770	6	2
+Fountain Inn	1689	1804	6	2
+Gaffney	2072	2350	6	2
+Gantt	1800	1576	6	2
+Gaston	817	2899	5	2
+Gayle Mill	1702	2760	5	2
+Gilbert	924	2606	4	2
+Gloverville	526	2170	5	2
+Golden Grove	1734	1556	5	2
+Graniteville	564	2192	5	2
+Gray Court	1608	1887	5	2
+Greenville	1853	1606	7	2
+Greenwood	1195	1838	7	2
+Greer	1939	1773	7	2
+Honea Path	1447	1608	5	2
+Homeland Park	1471	1329	6	2
+India Hook	2007	2978	5	2
+Inman	2047	1910	5	2
+Inman Mills	2042	1896	5	2
+Irmo	1086	2817	6	2
+Iva	1306	1336	5	2
+Jackson	325	2212	5	2
+Joanna	1415	2188	5	2
+Johnston	832	2199	5	2
+Jonesville	1836	2319	5	2
+Judson	1833	1572	5	2
+Lake Secession	1285	1405	5	2
+Lake Wylie	2108	2957	6	2
+Landrum	2175	1811	5	2
+Langley	518	2156	5	2
+Laurens	1499	1986	6	2
+Leesville	917	2487	5	2
+Lexington	982	2764	7	2
+Liberty	1788	1308	5	2
+Lyman	1948	1873	5	2
+Mauldin	1779	1690	7	2
+Mayo	2084	2140	5	2
+McCormick	913	1707	5	2
+Murphys Estates	601	2056	5	2
+New Ellenton	422	2314	5	2
+Newberry	1275	2381	6	2
+Newport	1990	2899	6	2
+Ninety Six	1175	1976	5	2
+Norris	1760	1246	5	2
+North	616	2898	5	2
+North Augusta	502	2035	7	2
+Northlake	1566	1316	6	2
+Pacolet	1899	2238	5	2
+Pacolet Mills	1923	2257	5	2
+Parker	1851	1547	6	2
+Pelion	763	2755	4	2
+Pendleton	1652	1216	5	2
+Pickens	1883	1293	5	2
+Piedmont	1702	1535	6	2
+Pineridge	910	2895	5	2
+Powdersville	1792	1507	6	2
+Promised Land	1129	1763	4	2
+Prosperity	1209	2467	5	2
+Red Bank	932	2762	6	2
+Reidville	1863	1886	4	2
+Ridge Spring	845	2338	5	2
+Rock Hill	1925	2975	7	2
+Roebuck	1880	2034	5	2
+Saint Andrews	1043	2899	7	2
+Saluda	1002	2228	5	2
+Sans Souci	1878	1576	6	2
+Saxon	1961	2033	5	2
+Seneca	1686	1047	6	2
+Seven Oaks	1049	2854	6	2
+Sharon	1951	2659	4	2
+Simpsonville	1737	1746	7	2
+Six Mile	1807	1179	4	2
+South Congaree	911	2864	5	2
+Southern Shops	1986	2005	6	2
+Spartanburg	1950	2068	7	2
+Springdale	959	2891	5	2
+Springfield	497	2721	4	2
+Startex	1928	1901	5	2
+Swansea	738	2902	5	2
+Taylors	1920	1704	7	2
+Tega Cay	2024	2972	6	2
+Tigerville	2068	1632	5	2
+Travelers Rest	1968	1557	6	2
+Union	1715	2376	6	2
+Utica	1678	1068	5	2
+Valley Falls	2016	2025	6	2
+Wade Hampton	1904	1667	7	2
+Wagener	652	2639	5	2
+Walhalla	1765	936	6	2
+Ware Shoals	1398	1753	5	2
+Warrenville	551	2196	5	2
+Welcome	1827	1561	6	2
+Wellford	1951	1894	5	2
+West Columbia	993	2926	6	2
+West Pelzer	1645	1530	5	2
+Westminster	1665	903	5	2
+Whitmire	1503	2389	5	2
+Williamston	1618	1522	6	2
+Williston	403	2580	5	2
+Winnsboro	1381	2914	5	2
+Winnsboro Mills	1362	2915	5	2
+Woodruff	1740	1963	6	2
+York	1994	2758	6	2
+Alcoa	2790	26	6	3
+Eagleton Village	2795	68	6	3
+Fair Garden	2902	587	4	3
+Gatlinburg	2715	488	6	3
+Knoxville	2961	79	8	3
+Maryville	2756	30	7	3
+Newport	2967	812	6	3
+Pigeon Forge	2788	446	6	3
+Pittman Center	2759	604	4	3
+Rockford	2828	59	5	3
+Sevierville	2868	438	6	3
+Seymour	2891	275	6	3
+Wildwood	2804	129	5	3
+Slater-Marietta	2035	1507	5	2
+Watts Mills	1516	2014	5	2
+Lake Murray of Richland	1120	2736	6	2
+Monarch Mill	1716	2415	5	2
+Oak Grove	981	2857	6	2
+Firing Range	438	1309	5	0
+West Warrenton	412	1325	5	0

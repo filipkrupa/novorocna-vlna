@@ -1,0 +1,24 @@
+Arroyo	Cabo Rojo	Guayama	Guayanilla	Guánica	Juana Díaz	Lajas	Peñuelas	Salinas	Santa Isabel
+Arroyo	2966	2939	6	0
+Buena Vista	2996	2948	5	0
+Central Aguirre	2954	2777	5	8
+Coquí	2974	2773	5	8
+Corazón	2993	2915	5	2
+Fuig	2988	2084	5	4
+Guánica	2972	2092	6	4
+Guayama	2984	2886	7	2
+Indios	2994	2181	5	3
+Jauca	2969	2634	5	9
+Jobos	2955	2835	5	2
+La Parguera	2975	1953	5	6
+Las Ochenta	2985	2682	5	8
+Maria Antonia	2978	2111	5	4
+Palmas	2987	2975	5	0
+Parcelas Peñuelas	2999	2659	5	9
+Playita	2961	2710	4	8
+Playita Cortada	2985	2561	5	9
+Pole Ojea	2975	1815	5	1
+Potala Pastillo	2991	2503	6	5
+Salinas	2977	2702	6	8
+Santa Isabel	2966	2595	6	9
+Tallaboa	2995	2284	5	7

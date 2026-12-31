@@ -1,0 +1,7 @@
+British Columbia
+Houston	400	2330	5	0
+Kitimat	52	347	6	0
+New Hazelton	1246	1408	4	0
+Smithers	780	1826	6	0
+Telkwa	697	1947	5	0
+Terrace	516	397	7	0

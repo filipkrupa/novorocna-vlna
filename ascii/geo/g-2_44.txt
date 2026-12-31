@@ -1,0 +1,10 @@
+Central Papua	Maluku	West Papua
+Tual	371	752	7	1
+Tanusan	2866	1647	0	2
+Langgur	333	738	0	1
+Kwantisore	2735	2906	0	0
+Kiruru	2061	2970	0	2
+Kaimana	2336	1765	0	2
+Dobo	239	2234	7	1
+Elat	342	971	0	1
+Bofuer	2989	1763	0	2

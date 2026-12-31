@@ -1,0 +1,81 @@
+Artigas	Corrientes	Entre Rios	Paysandú Department	Rio Grande do Sul	Río Negro Department	Salto Department	Santa Fe
+María Grande	1335	100	6	2
+Villa Mantero	602	1254	5	2
+Villa Hernandarias	1769	15	6	2
+Villaguay	1132	973	7	2
+Villa Elisa	837	1599	6	2
+Villa del Rosario	2204	2088	5	2
+Urdinarrain	309	1112	6	2
+Ubajay	1205	1685	5	2
+Tabossi	1198	64	5	2
+Sauce de Luna	1760	782	5	2
+Sauce	2914	1213	0	1
+Santa Elena	2056	212	6	2
+Santa Anita	826	1215	5	2
+Santa Ana	2099	2068	5	2
+San Salvador	1375	1495	6	2
+Villa San Justo	554	1565	5	2
+San José de Feliciano	2615	1250	6	2
+San Javier	2419	70	6	7
+San Gustavo	2310	601	5	2
+Rosario del Tala	699	861	6	2
+Puerto Yeruá	1467	1985	5	2
+Pueblo Libertador	2780	610	6	1
+Pronunciamiento	655	1557	5	2
+Piedras Blancas	1814	48	5	2
+Nogoyá	606	210	7	2
+Monte Caseros	2748	2365	7	1
+Mocoretá	2382	2033	6	1
+Maciá	827	599	6	2
+Lucas González	616	469	6	2
+Los Conquistadores	2410	1531	5	2
+Los Charrúas	1830	1814	5	2
+Colonia Libertad	2957	2178	5	1
+La Paz	2258	355	7	2
+La Criolla	1731	1891	5	2
+Juan Pujol	2581	2144	5	1
+Herrera	566	1368	5	2
+Hasenkamp	1488	165	6	2
+Gobernador Mansilla	455	643	5	2
+Gilbert	464	1066	5	2
+General Galarza	280	604	6	2
+General Campos	1477	1594	5	2
+Federal	2044	1220	6	2
+Federación	2009	2082	6	2
+Esquina	2985	471	7	1
+El Pingo	1418	106	5	2
+Villa Domínguez	1014	1038	5	2
+Conscripto Bernardi	1953	916	5	2
+Concordia	1608	1983	8	2
+Concepción del Uruguay	515	1768	7	2
+Colonia Elía	329	1675	5	2
+Colón	777	1856	7	2
+Chajarí	2245	2018	7	2
+Caseros	535	1523	5	2
+Bovril	1656	553	6	2
+Basavilbaso	628	1121	6	2
+Aldea San Antonio	377	1295	5	2
+Barra do Quaraí	2793	2445	6	4
+Young	302	2373	6	5
+Tomás Gomensoro	2571	2564	5	0
+San Javier	335	1867	5	5
+San Félix	654	1899	5	3
+Salto	1612	2040	8	6
+Quebracho	1065	2099	5	3
+Porvenir	607	2030	5	3
+Estación Porvenir	629	2146	5	3
+Piedras Coloradas	628	2391	5	3
+Paysandú	683	1919	7	3
+Nuevo Berlín	20	1941	5	5
+Guichón	642	2802	6	3
+Villa Constitución	1931	2151	5	6
+Colonia Lavalleja	1906	2977	5	6
+Chapicuy	1340	2112	5	3
+Bella Unión	2740	2401	6	0
+Belén	2213	2224	5	6
+Baltasar Brum	2281	2674	5	0
+Algorta	579	2611	5	5
+Albisu	1616	2185	4	6
+Ingeniero Agrónomo Alfredo Mones Quintela	2626	2336	4	0
+Cuareim	2775	2432	5	0
+Gallinal	1115	2520	4	3

@@ -1,0 +1,23 @@
+Qinghai
+Zhoinda	200	1031	0	0
+Zadoi	770	742	0	0
+Xiwu	130	1347	0	0
+Xiangride	2993	1886	0	0
+Qingshuihe	804	1136	0	0
+Madoi	2025	372	0	0
+Machali	1933	2233	0	0
+Lab	272	1142	0	0
+Kugri	2659	2410	0	0
+Huashixia	2117	2800	0	0
+Huanghe	1567	2317	0	0
+Yushu	1	1009	8	0
+Gyairong	270	422	0	0
+Barun	2929	1416	0	0
+Bagan	898	521	0	0
+Linxin	602	62	0	0
+Zhalinghu	2085	1908	0	0
+Heihe	1797	2129	0	0
+Dongfeng	1090	227	0	0
+Gaduo	675	697	0	0
+Xiangjia	2939	1929	0	0
+Anchong	466	633	0	0

@@ -1,0 +1,46 @@
+Rio Grande do Norte
+Touros	801	539	7	0
+Taipu	378	403	6	0
+São Pedro	102	366	6	0
+São Paulo do Potengi	105	237	6	0
+São Miguel	533	633	6	0
+São Miguel do Gostoso	877	363	6	0
+São Gonçalo do Amarante	207	671	8	0
+Santa Maria	160	305	6	0
+Santa Luzia	689	525	6	0
+Ruy Barbosa	119	65	5	0
+Rio do Fogo	727	617	6	0
+Riachuelo	185	175	6	0
+Vila Punaú	637	585	5	0
+Poço Branco	377	337	6	0
+Pedra Grande	850	121	5	0
+Parnamirim	84	737	8	0
+Parazinho	777	162	6	0
+Natal	205	791	9	0
+Maxaranguape	483	744	6	0
+Pureza	533	444	6	0
+Macaíba	142	646	7	0
+Golandim	672	491	5	0
+João Câmara	463	180	7	0
+Jardim de Angicos	346	31	5	0
+Ielmo Marinho	176	447	6	0
+Carnaubinha	785	565	5	0
+Extremoz	294	693	7	0
+Ceará-Mirim	366	574	7	0
+Carnaubal	750	450	4	0
+Cajueiro	848	483	6	0
+Caiçara do Rio do Vento	240	2	5	0
+Bom Jesus	16	419	6	0
+Boa Cica	719	433	5	0
+Bento Fernandes	306	180	6	0
+Barcelona	49	74	6	0
+Baixa do QuinQuim	782	383	5	0
+Assentamento Aracati	688	336	5	0
+Lagoa do Sal	849	460	5	0
+Boqueirão	773	459	5	0
+Santo Antônio	665	278	5	0
+Zabelê	626	262	5	0
+Vila Assis	762	414	5	0
+Cajá	598	230	4	0
+Perobas	747	605	5	0
+Punaú	648	578	5	0

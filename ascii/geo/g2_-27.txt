@@ -1,0 +1,355 @@
+Coclé	Colón	Darién	Embera	Herrera Province	Los Santos Province	Panamá	Panamá Oeste Province	Veraguas Province
+Las Zangüengas	2958	1130	0	7
+Vista Hermosa	2527	625	5	0
+Vista Alegre	2929	1300	6	7
+Villa Rosario	2780	1126	6	7
+Villa Carmen	2803	1132	5	7
+Veracruz	2893	1377	6	7
+Vaquilla	2696	802	5	0
+Vallerriquito	1622	683	4	5
+Valle Rico	1620	649	4	5
+Ualá	2986	2939	4	2
+Turega	2612	805	4	0
+Tres Quebradas	1840	593	4	5
+Toza	2345	359	4	0
+Tonosí	1407	561	5	5
+Toabré	2651	679	4	0
+Tebario	1719	25	4	8
+Tavidal Arriba	2674	826	4	0
+Tambo	2662	706	4	0
+Pueblo Nuevo	2154	2756	0	2
+San Pedro	2795	1445	5	6
+Sorá	2635	991	4	7
+Sófre	2619	781	4	0
+Setegantí	2294	2911	0	2
+Santo Domingo	1749	759	5	5
+Santiago de Veraguas	2100	17	7	8
+Santa Rosa Número Uno	2868	902	0	7
+Santa Rita	2860	1120	5	7
+Santa Rita	2496	810	0	0
+Santa María	2114	335	5	4
+Santa Fé	2658	2841	5	2
+Santa Clara	2382	891	4	0
+Santa Ana Arriba	1935	636	5	5
+San Pedro	2726	778	4	0
+San Miguel	2457	2063	5	6
+San José	2535	1076	5	7
+San José	2466	196	3	8
+San José	1955	152	4	4
+San José	1677	757	4	5
+San Francisco	2992	1492	0	6
+San Francisco	2245	26	5	8
+San Carlos	2473	1044	5	7
+San Antonio	2072	70	0	8
+Sajalices	2682	1132	5	6
+Sabana Grande	1881	362	4	4
+Sabana Grande	1839	634	4	5
+Río Hondo	1714	643	3	5
+Río Hato	2379	834	6	0
+Río Grande	2432	513	5	0
+Río Congo	2967	1240	5	7
+Rincón Hondo	1842	397	4	4
+Rincón de Las Palmas	2555	746	5	0
+Quebrada del Rosario Arriba	1718	261	0	4
+Punta Alegre	2295	2746	4	2
+Puerto Piña	1583	2822	5	2
+Puerto Caimito	2874	1284	6	7
+Pueblo Nuevo	2391	795	5	0
+Potuga	2066	379	5	4
+Portobelillo	2017	402	4	4
+Ponuga	1883	23	4	8
+Pocrí	2256	454	6	0
+Pocrí	1660	881	4	5
+Playa Leona	2789	1228	4	7
+Piedras Gordas	2639	489	4	0
+Piedras Gordas	2526	90	3	8
+Pesé	1909	386	5	4
+Perales	1777	679	4	5
+Penonomé	2519	643	6	0
+Peñas Chatas	2018	198	4	4
+Peña Blanca	1720	716	5	5
+Pedasí	1530	973	5	5
+Paritilla	1629	826	4	5
+Parita	1996	480	5	4
+París	2053	446	5	4
+Paraíso	1687	841	4	5
+Panama City	2994	1480	8	6
+Palo Verde	2388	803	4	0
+Palmira	1663	643	3	5
+Pajonal Abajo	2585	736	4	0
+Olá	2420	349	4	0
+Ocú	1945	223	6	4
+Nuevo Arraiján	2926	1280	6	7
+Nueva Gorgona	2555	1126	5	7
+Nueva Arenosa	2870	1003	4	7
+Nuestro Amo	2448	406	4	0
+Nuario	1527	680	3	5
+Natá	2336	479	6	0
+La Montañuela	2024	143	4	8
+Monjarás	2372	134	4	8
+Monagrillo	1983	567	6	4
+Mogollón	1649	543	3	5
+Miraflores	2625	723	5	0
+Membrillo	2583	780	5	0
+Mata Ahogado	2628	903	4	7
+Mariabé	1583	936	0	5
+Machuca	2626	454	4	0
+Macaracas	1732	446	5	5
+Los Uveros	2534	606	5	0
+Los Santos	1934	588	6	5
+Los Pozos	1788	354	4	4
+Los Olivos	1919	512	4	5
+Los Llanitos	2599	907	4	7
+Los Higos	2206	140	3	8
+Los Hatillos	1935	462	4	4
+Los Cerros de Paja	1721	329	3	4
+Los Cerritos	1800	394	4	4
+Los Castillos	1987	381	4	4
+Los Canelos	2122	295	5	4
+Los Boquerones	2082	147	5	8
+Los Asientos	1518	867	4	5
+Los Ángeles	1885	645	4	5
+Llano Sánchez	2201	295	4	0
+Llano Marín	2488	671	5	0
+Llano Largo	1909	576	5	5
+Llano Grande	2635	560	4	0
+Llano Grande	2628	1069	4	6
+Llano Grande	2455	770	0	0
+Llano Grande	1974	291	4	4
+Llano de Santa Rosa	2761	1137	5	7
+Llano de Piedra	1666	437	5	5
+Llano de La Cruz	1956	359	4	4
+Llano Bonito	1974	579	6	4
+Llano Abajo	1794	592	4	5
+Limón de Tijeras	1823	84	3	4
+Lídice	2749	1090	6	6
+Leones Arriba	1770	149	3	4
+La Yeguada	2432	143	3	8
+La Tronosa	1436	410	3	5
+La Trinidad	1916	296	3	4
+La Tiza	1753	712	5	5
+Las Uvas	2461	1004	4	7
+Las Trancas	1736	627	4	5
+Las Tablas	1766	722	6	5
+Las Sabanas	2583	320	3	0
+Las Palmitas	1767	710	5	5
+Las Palmas	1683	503	2	5
+La Sonadora	2553	671	4	0
+Las Ollas Arriba	2813	1099	0	7
+Las Ollas Abajo	2842	1095	4	7
+Las Minas	2642	600	4	0
+Las Minas	1799	254	5	4
+La Mata	2472	904	4	0
+Las Marias	2890	780	3	0
+Las Lajas	2553	1067	5	7
+Las Huacas del Quije	2467	249	4	0
+Las Guabas	2388	552	4	0
+Las Guabas	1911	195	4	4
+Las Guabas	1815	498	4	5
+Las Delicias	2541	634	4	0
+Las Cruces	1827	570	5	5
+Las Colinas	2550	917	5	7
+Las Cabras	1877	452	0	4
+Las Barreras	2105	3	4	8
+Salitrosa	2211	363	5	0
+La Raya de Santa María	2166	184	5	8
+La Raya de Calobre	2221	174	4	8
+Pitaloza Arriba	1642	331	4	4
+La Pita	2815	1154	4	7
+La Pintada	2596	553	5	0
+La Pasera	1798	696	4	5
+La Palma	2405	2860	5	2
+La Palma	1729	618	5	5
+La Palma	1692	808	5	5
+La Mitra	2843	1216	6	7
+La Miel	1560	673	3	5
+La Mesa	1662	381	4	5
+La Mata	2089	120	5	8
+La Loma	2166	364	5	0
+Quebro	1439	114	3	8
+La Laja	1734	749	4	5
+La Laguna	2606	953	4	7
+La Laguna	2341	271	3	8
+Lajamina	1590	868	4	5
+La Guinea	2343	2070	3	6
+La Espigadilla	1888	611	5	5
+La Esmeralda	2268	2075	4	6
+La Ermita	2461	929	4	7
+La Ensenada	2366	2154	3	6
+La Enea	1832	727	5	5
+La Colorada	2980	1081	5	7
+La Colorada	2015	16	5	8
+La Colorada	1828	443	4	5
+La Chorrera	2878	1220	7	7
+La Carrillo	1970	118	0	8
+La Candelaria	2439	510	5	0
+La Cabuya	1985	236	0	4
+La Arena	1969	538	6	4
+La Arena	1751	408	4	4
+Juan Díaz	2461	715	5	0
+Jaqué	1518	2837	5	2
+Hato Montaña	2919	1261	5	7
+Guzmán	2523	414	4	0
+Las Guías Abajo	2198	243	4	8
+Guayabito	2550	987	3	7
+Guararé Arriba	1808	641	4	5
+Guararé	1820	719	5	5
+Guadalupe	2861	1188	6	7
+Guabas Arriba	2468	738	4	0
+Gonzalo Vásquez	2420	2548	0	6
+Gatú	2528	43	0	8
+Garachiné	2067	2636	5	2
+Flores	1487	594	4	5
+Espavé	2663	1127	5	7
+El Toro	1753	131	4	4
+El Sesteadero	1746	749	5	5
+El Roble	2169	340	5	0
+El Rincón	2120	385	5	4
+El Retiro	2477	843	4	0
+El Potrero	2522	479	4	0
+El Potrero	2385	199	4	8
+El Peñón	2351	26	4	8
+El Pedregoso	1940	362	4	4
+El Pedregoso	1695	673	4	5
+Pedernal	2145	216	4	8
+El Pájaro	1947	426	0	4
+El Nance	2471	1034	4	7
+El Muñoz	1676	679	4	5
+El Manantial	1784	758	4	5
+El Macano	1688	595	3	5
+El Limón	2059	228	0	4
+Líbano	2619	1168	4	7
+El Higo	2450	963	4	7
+El Hato	1796	617	4	5
+El Guásimo	1809	473	4	5
+Farallón	2357	863	5	0
+El Espino de Santa Rosa	2093	176	5	8
+El Espino Amarillo	1676	564	0	5
+El Espino	2839	1153	5	7
+El Espino	2485	979	0	7
+El Espino	2195	40	4	8
+El Espinal	1867	678	0	5
+Entradero	2567	787	5	0
+El Ejido	1917	618	5	5
+El Cristo	2254	380	5	0
+El Cortezo	2346	413	5	0
+El Cortezo	1429	367	4	5
+El Copé	2620	416	5	0
+El Copé	2439	320	4	0
+El Coco	2877	1192	6	7
+El Coco	2396	646	5	0
+El Cocla	2322	82	3	8
+El Cocal	1738	721	5	5
+El Chirú	2403	810	4	0
+El Cedro	1687	342	4	4
+El Carate	1732	705	4	5
+El Capurí	1726	356	3	4
+El Caño	2408	483	5	0
+El Cañafístulo	1621	768	4	5
+El Calabacito	1721	403	3	4
+Cacao	2760	987	4	7
+El Cacao	1449	596	4	5
+El Bebedero	1414	543	0	5
+El Barrito	1959	52	4	8
+El Barrero	2156	310	4	0
+El Barrero	1934	480	0	4
+Alto de Capira	2737	1117	4	7
+Curundú	2971	1454	6	6
+Cucunatí	2579	2744	4	2
+El Congo	2443	579	5	0
+Coclecito	2810	444	0	1
+Coclé	2465	585	5	0
+Ciruelito	2456	550	4	0
+Ciricito de Los Sotos	2976	907	4	7
+Churuquita Grande	2599	729	5	0
+Churuquita Chiquita	2573	723	5	0
+Churubé Abajo	2399	458	5	0
+Chupampa	2077	222	4	4
+Chupá	1802	427	0	5
+Chumical	1846	263	4	4
+Chitré	1960	571	6	4
+Chimán	2716	2367	5	6
+Chiguirí Arriba	2675	811	4	0
+Chigoré	2530	649	5	0
+Chepillo	2954	1871	4	6
+Chepigana	2284	2958	0	2
+Chame	2581	1116	5	7
+Cerro Silvestre	2940	1320	0	7
+Cerro Largo	1839	169	4	4
+Cerro Campana	2707	1088	4	6
+Cermeño	2742	1156	5	7
+Capira	2758	1122	5	7
+Capellanía	2302	447	5	0
+Canto del Llano	2123	36	6	8
+Cañazas	2901	2775	4	6
+Cañazas Abajo	2147	281	5	8
+Cañaveral	2517	570	5	0
+Cañas	1448	737	4	5
+Cambutal	1266	513	4	5
+Calobre	2321	159	5	8
+Calidonia	2967	1464	0	6
+Caimito	2816	1053	5	7
+Caimito	2625	761	5	0
+Cabuya	2577	1077	4	7
+Cabuya	2547	832	3	0
+Cabuya	2031	369	4	4
+Caballero	2545	803	3	0
+Burunga	2962	1328	0	7
+Buen Retiro	2418	765	4	0
+Buenos Aires	2631	1052	4	7
+Brujas	2586	2469	4	6
+Boquerón	2244	142	3	8
+Boca de Parita	2011	549	5	4
+Bijagual	2374	739	5	0
+Bella Vista	2985	1475	0	6
+Bella Vista	1743	766	5	5
+Bejuco	2605	1113	6	7
+Bayano	1638	615	4	5
+Barranco Colorado	2388	363	3	0
+Barnizal	2405	222	3	8
+Balboa	2948	1433	5	6
+Bajos de Güera	1544	374	0	5
+Bajo Corral	1606	741	4	5
+Bahía Honda	1709	549	3	5
+Ave María	1325	546	3	5
+Atalaya	2044	75	5	8
+Arraiján	2940	1360	7	7
+Arosemena	2973	1035	3	7
+Arenas	1370	141	3	8
+Antón	2397	735	6	0
+Ancón	2960	1449	7	6
+Altos de Güera	1531	379	0	5
+Alto de La Estancia	2592	824	5	0
+Aguas Blancas	2507	692	5	0
+Aguadulce	2241	460	6	0
+Agua Buena	1837	600	5	5
+Pásiga	2941	2091	3	6
+Ipetí Chocó	2970	2485	4	6
+Jingurudo	1877	2916	0	3
+Sambú	2025	2791	4	2
+Puerto Indio	2022	2795	4	2
+Howard	2939	1409	5	6
+Villa Lourdes	1810	528	4	5
+Cedro Arriba	1781	469	3	5
+San Juan Bautista	1965	584	6	4
+Oria Arriba	1507	794	3	5
+Las Tablas Abajo	1794	747	4	5
+Tortí	2922	2602	5	6
+Barriales	2594	2616	0	2
+Platanillo	2820	2617	0	2
+Zapallal	2649	2871	5	2
+Quebrada Honda	2636	2888	4	2
+Villa Darién	2545	2992	4	2
+Agua Fría Número Uno	2860	2802	0	2
+Bayamón	1968	2784	4	3
+Unión Santeña	2835	2351	4	6
+Contadora	2625	1963	4	6
+Quebrada del Rosario	1712	258	3	4
+Los Pollos	2407	843	5	0
+San Miguel Centro	2744	815	5	0
+San Juan de Dios	2551	774	4	0
+Marica Abajo	2543	593	5	0
+Monte Claro	2929	1332	4	7
+La Cresta	2638	1120	4	7
+Cerro El Castillo	2961	1321	4	7
+Ciricito Abajo	2820	931	0	7

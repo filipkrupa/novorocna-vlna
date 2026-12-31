@@ -1,0 +1,5 @@
+	Karaganda	Zhetysu Region
+Ushtobe	253	2983	7	2
+Sayaq	2000	2267	6	1
+Karabas	1533	1200	5	0
+Ozernyy	1807	36	5	1

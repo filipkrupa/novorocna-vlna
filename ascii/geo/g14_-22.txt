@@ -1,0 +1,67 @@
+Nova Scotia
+Albro Lake	2684	2419	6	0
+Annapolis Royal	2743	482	4	0
+Barrington	1563	438	6	0
+Beaver Bank	2825	2319	6	0
+Bedford	2726	2333	7	0
+Beechville	2636	2318	5	0
+Boutiliers Point	2666	2049	5	0
+Bridgetown	2843	711	5	0
+Bridgeview	2671	2344	5	0
+Bridgewater	2379	1481	6	0
+Burnside	2702	2399	6	0
+Chester	2542	1761	5	0
+Clyde River	1633	518	4	0
+Convoy Place	2668	2386	6	0
+Cow Bay	2631	2568	5	0
+Dartmouth	2671	2423	8	0
+Digby	2622	241	5	0
+Eastern Passage	2617	2518	6	0
+East Preston	2722	2582	5	0
+Enfield	2943	2464	6	0
+English Corner	2733	2218	5	0
+Fall River	2817	2385	6	0
+Green Acres	2595	2401	5	0
+Greenwood	2974	1068	6	0
+Hammonds Plains	2734	2224	6	0
+Harrietsfield	2570	2365	5	0
+Hebbville	2350	1468	5	0
+Herring Cove	2570	2432	5	0
+Hubbards	2642	1946	4	0
+Hubley	2673	2178	5	0
+Kearney Lake	2687	2315	5	0
+Kingston	2992	1059	5	0
+Lake Echo	2733	2618	5	0
+Lantz	2983	2518	5	0
+Lawrencetown	2660	2633	5	0
+Lawrencetown	2884	833	4	0
+Liverpool	2036	1280	5	0
+Lunenburg	2378	1683	5	0
+Mahone Bay	2449	1618	5	0
+Middle Sackville	2817	2285	6	0
+Middleton	2943	930	5	0
+Mineville	2692	2625	5	0
+Mount Uniacke	2900	2168	5	0
+Musquodoboit Harbour	2783	2851	5	0
+North Preston	2746	2535	5	0
+Porters Lake	2738	2687	5	0
+Port Wallace	2699	2452	6	0
+Preston	2716	2566	5	0
+Shad Bay	2523	2213	5	0
+Shelburne	1763	676	5	0
+Sherwood Heights	2675	2332	4	0
+Springfield Lake	2813	2255	5	0
+Spryfield	2612	2382	6	0
+Stillwater Lake	2699	2165	5	0
+Tam O'Shanter Ridge	2689	2473	5	0
+Terence Bay	2470	2278	4	0
+Thornhill	2603	2389	5	0
+Timberlea	2662	2254	6	0
+Upper Hammonds Plains	2754	2158	5	0
+Upper Sackville	2819	2240	5	0
+Waverley	2783	2401	5	0
+Windsor	2983	1868	6	0
+Windsor Junction	2789	2358	5	0
+Halifax	2643	2423	8	0
+Lower Sackville	2776	2321	7	0
+Brookside	2554	2276	5	0

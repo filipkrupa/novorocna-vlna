@@ -1,0 +1,8 @@
+East
+Vopnafjörður	2757	172	4	0
+Seyðisfjörður	2260	994	4	0
+Neskaupstaður	2148	1316	5	0
+Eskifjörður	2073	985	5	0
+Egilsstaðir	2267	605	5	0
+Fáskrúðsfjörður	1931	981	4	0
+Reyðarfjörður	2032	782	5	0

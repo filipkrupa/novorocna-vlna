@@ -1,0 +1,282 @@
+North Carolina	Virginia	West Virginia
+Alamance	35	1514	5	0
+Arlington	227	167	5	0
+Bermuda Run	4	578	5	0
+Boonville	233	292	5	0
+Burlington	96	1562	7	0
+Butner	132	2243	6	0
+Clemmons	22	618	7	0
+Creedmoor	122	2314	6	0
+Danbury	409	794	4	0
+Dobson	396	277	5	0
+East Bend	217	487	4	0
+Eden	488	1233	6	0
+Efland	81	1831	5	0
+Elkin	244	152	6	0
+Elon	103	1493	6	0
+Flat Rock	512	430	5	0
+Franklinton	102	2542	5	0
+Germanton	263	769	5	0
+Gibsonville	106	1458	6	0
+Glen Raven	119	1516	5	0
+Gorman	37	2177	5	0
+Graham	69	1599	6	0
+Green Level	121	1656	5	0
+Greensboro	73	1208	8	0
+Haw River	92	1636	5	0
+Henderson	330	2601	6	0
+Hillsborough	75	1900	6	0
+Hillsdale	5	561	5	0
+Jonesville	239	155	5	0
+Kernersville	120	926	7	0
+King	281	641	6	0
+Lewisville	97	581	6	0
+Louisburg	99	2699	5	0
+Madison	385	1041	5	0
+Mayodan	412	1033	5	0
+McLeansville	107	1341	5	0
+Mebane	96	1733	6	0
+Mount Airy	499	393	6	0
+Norlina	446	2802	5	0
+Oak Ridge	173	1011	6	0
+Ossipee	172	1489	4	0
+Oxford	311	2409	6	0
+Pilot Mountain	387	531	5	0
+Pinnacle	329	567	5	0
+Pleasant Hill	257	117	5	0
+Reidsville	355	1336	6	0
+Rougemont	218	2074	5	0
+Roxboro	394	2017	6	0
+Rural Hall	240	707	5	0
+Sedalia	67	1379	4	0
+South Henderson	308	2593	5	0
+Stokesdale	237	1021	6	0
+Stoneville	467	1093	5	0
+Summerfield	209	1095	6	0
+Swepsonville	21	1639	5	0
+Thurmond	367	72	5	0
+Toast	500	374	5	0
+Tobaccoville	238	629	5	0
+Walkertown	175	847	6	0
+Wallburg	10	861	5	0
+Walnut Cove	295	858	5	0
+Warrenton	398	2845	5	0
+Wentworth	400	1226	5	0
+White Plains	446	367	5	0
+Whitsett	71	1436	4	0
+Winston-Salem	100	756	8	0
+Woodlawn	110	1705	5	0
+Yadkinville	135	340	5	0
+Yanceyville	404	1664	5	0
+Youngsville	25	2526	5	0
+Altavista	1112	1714	5	1
+Amherst	1585	1949	5	1
+Apple Mountain Lake	2924	2899	5	1
+Appomattox	1357	2175	5	1
+Arrington	1684	2099	4	1
+Bassett	759	1010	5	1
+Basye	2807	2208	5	1
+Bedford	1334	1477	6	1
+Blacksburg	1230	586	7	1
+Blairs	680	1627	5	1
+Blue Ridge	1378	1193	5	1
+Blue Ridge Shores	2105	2975	5	1
+Boydton	668	2612	4	1
+Bracey	600	2857	5	1
+Bridgewater	2382	2023	6	1
+Brightwood	2422	2806	5	1
+Broadway	2613	2201	6	1
+Brookneal	1050	2056	5	1
+Buchanan	1527	1320	5	1
+Buckingham	1550	2444	0	1
+Buena Vista	1734	1646	6	1
+Cana	590	328	5	1
+Cave Spring	1228	987	7	1
+Cedar Bluff	1264	1065	5	1
+Charlotte Court House	1057	2362	4	1
+Charlottesville	2029	2523	7	1
+Chase City	799	2542	5	1
+Chatham	826	1602	5	1
+Chatmoss	657	1188	5	1
+Chester Gap	2853	2865	5	1
+Christiansburg	1130	591	7	1
+Clarksville	624	2443	5	1
+Clifton Forge	1816	1176	6	1
+Cloverdale	1357	1092	5	1
+Cluster Springs	621	2078	5	1
+Collinsville	715	1085	6	1
+Concord	1343	2025	5	1
+Covington	1793	1006	6	1
+Craigsville	2079	1617	5	1
+Crewe	1173	2877	5	1
+Crimora	2154	2150	5	1
+Crozet	2070	2299	6	1
+Cumberland	1496	2755	4	1
+Daleville	1410	1087	5	1
+Danville	586	1605	7	1
+Dayton	2415	2061	5	1
+Dooms	2109	2142	5	1
+Drakes Branch	993	2399	4	1
+Dublin	1106	315	5	1
+East Lexington	1793	1575	5	1
+Edinburg	2821	2434	5	1
+Elkton	2408	2376	5	1
+Elliston	1217	767	5	1
+Esmont	1831	2393	4	1
+Fairlawn	1776	1018	5	1
+Fairlawn	1148	422	5	1
+Farmville	1302	2608	6	1
+Ferrum	923	987	5	1
+Fieldale	700	1061	5	1
+Fincastle	1499	1123	4	1
+Fishersville	2099	2031	6	1
+Floyd	911	680	4	1
+Forest	1364	1710	6	1
+Fort Chiswell	947	59	5	1
+Front Royal	2918	2806	6	1
+Galax	661	76	6	1
+Glasgow	1634	1550	5	1
+Glenvar	1274	866	5	1
+Gordonsville	2137	2812	5	1
+Greenville	2003	1844	5	1
+Gretna	954	1641	5	1
+Grottoes	2267	2174	5	1
+Halifax	766	2072	5	1
+Hampden Sydney	1242	2540	5	1
+Harrisonburg	2450	2131	7	1
+Harriston	2217	2168	5	1
+Henry Fork	966	1130	5	1
+Hillsville	763	265	5	1
+Hollins	1341	1057	6	1
+Hollymead	2117	2558	6	1
+Horse Pasture	628	1049	5	1
+Hot Springs	2000	1168	5	1
+Hurt	1093	1704	5	1
+Ivanhoe	840	33	4	1
+Ivy	2057	2403	5	1
+Jolivue	2110	1927	5	1
+Kenbridge	962	2875	5	1
+Keysville	1040	2517	5	1
+La Crosse	700	2900	4	1
+Lake Monticello	1923	2665	6	1
+Laurel Park	682	1207	4	1
+Laymantown	1366	1142	5	1
+Lexington	1784	1557	6	1
+Louisa	2025	2996	5	1
+Lovingston	1760	2129	4	1
+Lunenburg	961	2734	4	1
+Luray	2665	2541	6	1
+Lynchburg	1414	1858	7	1
+Lyndhurst	2029	2055	5	1
+Madison	2380	2743	4	1
+Madison Heights	1431	1877	6	1
+Martinsville	692	1127	6	1
+Massanetta Springs	2400	2166	6	1
+Massanutten	2410	2262	5	1
+Maurertown	2930	2536	5	1
+Max Meadows	970	50	4	1
+Merrimac	2453	2921	5	1
+Merrimac	1190	574	5	1
+Monterey	2412	1419	3	1
+Montvale	1385	1269	4	1
+Motley	1070	1659	5	1
+Mount Hermon	678	1578	6	1
+Mount Jackson	2746	2358	5	1
+Mount Sidney	2257	2041	4	1
+Mountain Road	760	2013	5	1
+Narrows	1332	189	5	1
+Narrows	1205	1041	5	1
+Nellysford	1890	2128	5	1
+New Castle	1500	889	4	1
+New Hope	2198	2094	5	1
+New Market	2648	2329	5	1
+North Shore	1082	1342	5	1
+Oak Level	815	1064	5	1
+Orange	2245	2889	6	1
+Palmyra	1861	2737	3	1
+Pannill Fork	709	987	5	1
+Patrick Springs	642	805	5	1
+Pearisburg	1327	263	5	1
+Pembroke	1320	361	5	1
+Penhook	982	1372	5	1
+Prices Fork	1210	510	5	1
+Pulaski	1048	220	6	1
+Radford	1132	424	6	1
+Rich Creek	1382	177	5	1
+Ridgeway	577	1142	4	1
+Ridgeway	989	1517	5	1
+Riner	1067	559	5	1
+Riverdale	687	2100	5	1
+Roanoke	1271	1059	8	1
+Rocky Mount	998	1108	6	1
+Round Hill	2560	2842	4	1
+Ruckersville	2233	2631	5	1
+Rustburg	1277	1899	5	1
+Salem	1293	945	7	1
+Scottsville	1799	2504	4	1
+Selma	1807	1152	4	1
+Shawsville	1168	745	5	1
+Shenandoah	2485	2375	5	1
+Shenandoah Farms	2982	2924	5	1
+Shenandoah Shores	2960	2857	5	1
+Sherando	1981	2046	4	1
+Shipman	1724	2161	4	1
+Skyland Estates	2923	2918	5	1
+South Boston	699	2099	6	1
+South Hill	727	2871	6	1
+Stanardsville	2297	2560	4	1
+Stanley	2575	2497	5	1
+Stanleytown	744	1037	5	1
+Staunton	2150	1927	7	1
+Strasburg	2989	2641	6	1
+Stuart	641	734	5	1
+Stuarts Draft	2030	1966	6	1
+Timberlake	1321	1742	6	1
+Timberville	2639	2226	5	1
+Union Hall	1019	1314	5	1
+Verona	2202	1992	6	1
+Victoria	995	2773	5	1
+Villa Heights	697	1096	4	1
+Villa Heights	1295	1022	5	1
+Vinton	1281	1103	6	1
+Warm Springs	2046	1209	3	1
+Washington	2713	2841	3	1
+Waynesboro	2068	2111	7	1
+Weber City	1755	2716	5	1
+West Lynchburg	1403	1822	7	1
+Westlake Corner	1123	1301	5	1
+Weyers Cave	2288	2087	5	1
+Woodlawn	722	177	5	1
+Woodstock	2882	2494	6	1
+Alderson	1726	358	5	2
+Beverly	2841	1125	4	2
+Buckhannon	2994	768	6	2
+Cowen	2410	442	4	2
+Craigsville	2331	347	5	2
+East Dailey	2780	1109	4	2
+Elkins	2926	1153	6	2
+Fairlea	1781	543	5	2
+Franklin	2643	1669	4	2
+Gassaway	2673	225	5	2
+Glenville	2934	162	5	2
+Hinton	1674	111	5	2
+Junior	2979	1050	4	2
+Lewisburg	1802	554	6	2
+Marlinton	2223	905	5	2
+Mill Creek	2731	1030	4	2
+Nettie	2218	314	4	2
+Peterstown	1397	201	4	2
+Petersburg	2993	1876	5	2
+Rainelle	1969	233	5	2
+Richwood	2225	467	5	2
+Ronceverte	1750	537	5	2
+Rupert	1963	310	5	2
+Summersville	2281	147	5	2
+Sutton	2665	290	5	2
+Union	1592	456	4	2
+Webster Springs	2479	587	5	2
+White Sulphur Springs	1797	702	5	2
+Belmont Estates	2453	2080	5	1
+Twin Lakes	2249	2556	5	1
+Plum Creek	1130	499	5	1
+Pantops	2034	2545	5	1

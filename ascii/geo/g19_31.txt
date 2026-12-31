@@ -1,0 +1,9 @@
+Krasnoyarsk Krai
+Yuzhno-Yeniseyskiy	1784	1629	5	0
+Taseyevo	217	1894	6	0
+Strelka	1073	34	6	0
+Razdolinsk	1418	1616	5	0
+Predivinsk	63	437	5	0
+Ordzhonikidze	1458	2459	5	0
+Motygino	1184	1693	6	0
+Kazachinskoye	699	281	6	0

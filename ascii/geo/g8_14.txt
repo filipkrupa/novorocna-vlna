@@ -1,0 +1,23 @@
+Al-Qassim Region	Riyadh Region
+‘Uqlat aş Şuqūr	1829	201	6	0
+Unaizah	2088	1964	0	0
+Unaizah	2100	2000	8	0
+Dukhnah	1356	1623	6	0
+Buraydah	2326	1975	9	0
+Az Zulfī	2299	2815	8	1
+Ayn Ibn Fuhayd	2772	2207	6	0
+Sājir	1183	2600	6	1
+Ar Rass	1869	1497	7	0
+‘Uyūn al Jiwā’	2498	1631	6	0
+Al Mithnab	1860	2222	7	0
+Al Khabrā’	2072	1625	6	0
+Al Bukayrīyah	2139	1658	7	0
+Adh Dhibiyah	2027	1157	6	0
+Ad Dawādimī	508	2392	7	1
+Wed Alnkil	1427	834	5	0
+Al Fuwayliq	2444	1252	6	0
+Al Badā’i‘ al Wusţá	1985	1737	7	0
+Ain AlBaraha	758	1774	5	1
+Alrmtheiah	743	955	5	0
+Al Mulaydā’	2318	1785	6	0
+Riyāḑ al Khabrā’	2067	1553	7	0

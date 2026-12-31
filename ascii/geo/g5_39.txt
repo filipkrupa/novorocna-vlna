@@ -1,0 +1,52 @@
+Central Luzon	Ilocos
+Zaragoza	1387	2944	6	1
+Biay	740	2907	5	0
+Uacon	679	2940	5	0
+Toritori	1238	2996	5	1
+Tiep	1238	2861	5	1
+Taltal	588	2945	6	0
+Tagudin	1081	2954	5	1
+Santa Cruz	765	2909	7	0
+San Lorenzo	486	2962	5	0
+Salaza	454	2955	6	0
+Sablig	1269	2988	5	1
+Ranao	1208	2816	5	1
+Polo	1196	2949	5	1
+Pangapisan	1216	2957	5	1
+Palauig	435	2904	5	0
+Masinloc	536	2950	7	0
+Malabon	636	2938	5	0
+Macabuboni	1191	2780	5	1
+Mabini	1070	2939	5	1
+Lucero	1405	2912	5	1
+Lucapon	700	2932	6	0
+Lipay	456	2921	5	0
+Liozon	399	2933	5	0
+Infanta	826	2908	5	1
+Ilioilio	962	2766	5	1
+Iba	328	2978	7	0
+Guisguis	793	2977	5	0
+Eguia	906	2886	5	1
+Dasol	990	2883	6	1
+Cayungnan	1133	2838	5	1
+Catuday	1292	2806	5	1
+Cato	836	2915	6	1
+Carot	1345	2980	5	1
+Cabungan	1340	2995	5	1
+Caabiangan	1087	2924	5	1
+Burgos	1058	2865	0	1
+Bued	1161	2999	5	1
+Bolitoc	739	2877	5	0
+Bolinao	1388	2892	0	1
+Bulawin	417	2956	5	0
+Binabalian	1420	2928	5	1
+Banog Sur	1165	2898	5	1
+Bani	1185	2861	0	1
+Bani	582	2933	5	0
+Bangan-Oda	1109	2831	5	1
+Balingasay	1357	2856	5	1
+Anda	1289	2950	5	1
+Amuñgan	365	2958	6	0
+Aloleng	1131	2782	5	1
+Alaminos	1156	2981	6	1
+Agno	1116	2799	5	1

@@ -1,0 +1,18 @@
+Dzabkhan	Republic of Tyva	Uvs Province
+Tsetserleg	1271	1858	0	2
+Tsalgar	1717	267	0	2
+Tooromt	2467	583	0	2
+Tegsh	751	3000	0	0
+Sharbulag	817	100	0	2
+Nuga	317	2117	0	0
+Tsagaanhayrhan	1400	1233	0	2
+Jargalant	1307	2448	0	2
+Hungiy	517	1294	0	0
+Holboo	589	2433	0	0
+Dzür	1658	2793	0	0
+Dzel	1907	786	0	2
+Bugat	1533	817	0	2
+Baruunturuun	1660	1404	0	2
+Altan	117	2717	0	0
+Samagaltay	2601	2000	5	1
+Erzin	2260	2162	5	1

@@ -1,0 +1,17 @@
+Garissa County	Kilifi County	Lamu	Lower Juba	Tana River County
+Witu	611	1438	6	2
+Mokowe	763	1846	6	2
+Masalani	1306	1170	7	4
+Marereni	140	1151	6	1
+Lamu	728	1902	7	2
+Kipini	474	1526	6	4
+Ijara	1405	1514	6	0
+Hola	1517	1033	7	4
+Garsen	734	1110	6	4
+Garissa	2547	646	8	0
+Faza	944	2112	5	2
+Bura	1906	942	6	0
+Mpeketoni	611	1698	6	2
+Bura Tana	1807	840	6	4
+Kaambooni	1362	2587	7	3
+Buur Gaabo	1781	2837	5	3

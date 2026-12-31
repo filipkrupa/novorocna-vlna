@@ -1,0 +1,18 @@
+Caraga
+Union	757	110	5	0
+Tigao	209	176	5	0
+Tandag	78	199	7	0
+Tago	21	232	6	0
+Santa Monica	1020	38	5	0
+San Isidro	937	89	0	0
+San Benito	958	7	5	0
+Pilar	865	99	5	0
+Mabahin	186	171	5	0
+Lanuza	234	64	5	0
+General Luna	784	157	0	0
+Gamut	4	170	5	0
+Dapa	756	52	6	0
+Cortes	280	191	5	0
+Carmen	226	17	5	0
+Burgos	266	188	5	0
+Buenavista	115	161	5	0

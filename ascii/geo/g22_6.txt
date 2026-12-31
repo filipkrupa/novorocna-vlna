@@ -1,0 +1,9 @@
+Norrbotten	Troms
+Setermoen	2861	349	5	1
+Vuollerim	430	2624	4	0
+Malmberget	1175	2655	6	0
+Koskullskulle	1183	2750	5	0
+Kiruna	1856	2225	6	0
+Jukkasjärvi	1850	2617	4	0
+Gällivare	1134	2653	6	0
+Jokkmokk	607	1823	5	0

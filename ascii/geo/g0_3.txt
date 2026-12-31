@@ -1,0 +1,40 @@
+Centro Sur	Djibloho	Estuaire	Kié-Ntem	Litoral	South	Wele-Nzas	Woleu-Ntem
+Sangmélima	2933	2983	7	5
+Olamzé	2217	2083	6	5
+Mvangué	2967	2517	5	5
+Maan	2350	1617	5	5
+Kribi	2937	908	7	5
+Ébolowa	2900	2150	8	5
+Ambam	2383	2283	7	5
+Akom II	2783	1567	6	5
+Oyem	1600	2579	7	7
+Owendo	291	505	7	2
+Ntoum	391	761	7	2
+Mitzic	782	2549	6	7
+Médouneu	1016	1796	5	7
+Libreville	392	454	9	2
+Kango	172	1109	6	2
+Iboundji	870	586	5	2
+Cocobeach	1000	582	5	2
+Bitam	2076	2501	7	7
+Akanda	607	329	7	2
+Río Campo	2338	822	5	4
+Nsok	1130	2266	6	6
+Nsang	2025	1946	5	3
+Ncue	2016	1471	5	3
+Mongomo	1627	2313	6	6
+Mikomeseng	2136	1613	6	3
+Mbini	1583	615	6	4
+Machinda	1883	951	5	4
+Evinayong	1437	1551	6	0
+Ebebiyin	2152	2330	7	3
+Cogo	1084	693	6	4
+Bitica	1426	623	5	4
+Bicurga	1581	1467	5	0
+Bata	1864	766	8	4
+Ayene	1856	1690	5	6
+Añisoc	1866	1769	6	6
+Acurenam	1032	1649	5	0
+Aconibe	1297	1937	6	6
+Abaamang	1676	1631	6	6
+Ciudad de la Paz	1592	1824	5	1

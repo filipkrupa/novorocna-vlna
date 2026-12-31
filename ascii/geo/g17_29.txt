@@ -1,0 +1,27 @@
+Altai	Khakasiya Republic	Kuzbass
+Vershina Tei	2269	2560	6	1
+Turochak	1260	123	6	0
+Temirtau	2138	454	6	2
+Tayzhina	2668	436	6	2
+Tashtyp	1799	2894	6	1
+Tashtagol	1768	888	7	2
+Spassk	1747	754	5	2
+Sosnovka	2668	153	5	2
+Sheregesh	1921	987	6	2
+Pritomskiy	2772	608	6	2
+Osinniki	2604	332	7	2
+Novokuznetsk	2758	136	9	2
+Myski	2716	797	7	2
+Mundybash	2211	298	6	2
+Mezhdurechensk	2690	1062	8	2
+Malinovka	2417	278	6	2
+Kuzedeyevo	2331	202	5	2
+Kaltan	2528	276	7	2
+Chugunash	1873	782	4	2
+Chistogorskiy	2983	384	6	2
+Biyka	925	652	4	0
+Biskamzha	2450	2527	5	1
+Balykcha	285	718	5	0
+Artybash	793	276	5	0
+Abagur	2731	253	6	2
+Iogach	782	263	5	0

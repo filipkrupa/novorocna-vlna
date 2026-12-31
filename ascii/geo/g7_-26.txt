@@ -1,0 +1,15 @@
+Camagüey	Exuma	Holguín Province	Las Tunas Province	Ragged Island
+George Town	2516	2213	6	1
+Duncan Town	1191	2274	3	4
+Sibanicú	236	474	6	0
+Santa Lucía	29	2007	0	2
+Puerto Padre	196	1396	7	3
+Nuevitas	544	735	7	0
+Najasa	72	256	0	0
+Minas	488	391	7	0
+Manatí	311	1065	6	3
+Jesús Menéndez	162	1522	7	3
+Guáimaro	54	651	7	0
+Gibara	110	1870	7	2
+Camagüey	381	83	8	0
+Jimaguayú	242	174	7	0

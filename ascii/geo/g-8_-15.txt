@@ -1,0 +1,228 @@
+Minas Gerais	Rio de Janeiro	São Paulo
+Volta Redonda	1477	896	8	1
+Volta Grande	2229	2461	6	0
+Visconde do Rio Branco	2990	2159	7	0
+Vila Militar	1138	1603	6	1
+Vassouras	1596	1337	7	1
+Valença	1754	1300	7	1
+Ubá	2880	2057	8	0
+Três Rios	1883	1791	7	1
+Trajano de Morais	1937	2934	6	1
+Tocantins	2825	1982	6	0
+Tiradentes	2890	822	6	0
+Teresópolis	1583	2022	8	1
+Tanguá	1270	2286	7	1
+Tamoios	1283	2969	7	1
+Tabuleiro	2641	1752	6	0
+Sumidouro	1950	2325	6	1
+Simão Pereira	2036	1688	5	0
+Silveiras	1336	147	6	2
+Silveirânia	2841	1785	5	0
+Silva Jardim	1349	2608	7	1
+Serranos	2110	490	5	0
+Seropédica	1256	1292	7	1
+Seritinga	2091	481	5	0
+Senhora dos Remédios	2972	1417	6	0
+Senador Cortes	2199	2054	5	0
+Saquarema	1101	2530	7	1
+Sapucaia	2005	2086	6	1
+São Vicente de Minas	2288	556	6	0
+São Thomé das Letras	2278	15	6	0
+São Sebastião do Rio Verde	1782	24	5	0
+São Sebastião do Alto	2043	2865	6	1
+São Pedro da Aldeia	1161	2897	8	1
+São José do Vale do Rio Preto	1848	2077	7	1
+São José do Barreiro	1355	422	6	2
+São João Nepomuceno	2460	1989	7	0
+São João de Meriti	1196	1628	8	1
+São João del Rei	2864	738	7	0
+São Gonçalo	1173	1946	8	1
+Santos Dumont	2543	1447	7	0
+Santo Antônio de Pádua	2461	2820	7	1
+Ritápolis	2974	676	6	0
+Santa Rita de Jacutinga	1851	905	6	0
+Santana do Garambéu	2399	896	5	0
+Santana do Deserto	2050	1834	6	0
+Santana de Cataguases	2713	2443	5	0
+Santa Maria Madalena	2045	2992	6	1
+Santa Bárbara do Monte Verde	2041	1298	5	0
+Rodeiro	2800	2135	6	0
+Rochedo de Minas	2370	1980	5	0
+Rio Preto	1911	1172	6	0
+Rio Pomba	2725	1821	6	0
+Rio Novo	2523	1874	6	0
+Rio de Janeiro	1094	1818	9	1
+Rio das Flores	1832	1414	6	1
+Rio Claro	1277	864	6	1
+Rio Bonito	1291	2390	7	1
+Ressaquinha	2938	1237	6	0
+Resende	1531	553	8	1
+Recreio	2475	2531	6	0
+Queluz	1461	226	6	2
+Queimados	1284	1445	8	1
+Quatis	1593	742	6	1
+Prados	2942	920	6	0
+Pouso Alto	1806	28	6	0
+Porto Real	1580	710	7	1
+Piraúba	2724	1974	6	0
+Piraí	1371	1102	7	1
+Pinheiral	1487	999	7	1
+Piedade do Rio Grande	2531	804	6	0
+Piau	2491	1677	5	0
+Petrópolis	1495	1821	8	1
+Pequeri	2166	1879	5	0
+Pedro Teixeira	2294	1254	5	0
+Patrocínio do Muriaé	2848	2785	6	0
+Paty do Alferes	1571	1581	7	1
+Passa Vinte	1791	766	5	0
+Passa Quatro	1610	33	6	0
+Paraty	782	287	6	1
+Paraíba do Sul	1842	1707	7	1
+Paracambi	1392	1291	7	1
+Palma	2625	2686	6	0
+Paiva	2711	1584	5	0
+Oliveira Fortes	2661	1544	5	0
+Olaria	2139	1063	5	0
+Nova Iguaçu	1241	1549	9	1
+Nova Friburgo	1718	2469	8	1
+Niterói	1117	1896	8	1
+Nilópolis	1192	1586	8	1
+Nazareno	2784	389	6	0
+Muriaé	2869	2634	8	0
+Barão do Monte Alto	2755	2764	6	0
+Miraí	2805	2386	6	0
+Miracema	2588	2803	7	1
+Minduri	2318	396	6	0
+Miguel Pereira	1546	1531	7	1
+Mercês	2806	1659	6	0
+Mendes	1473	1267	6	1
+Matias Barbosa	2131	1681	6	0
+Maripá de Minas	2303	2037	5	0
+Maricá	1081	2181	8	1
+Mar de Espanha	2133	1990	6	0
+Mangaratiba	1040	959	7	1
+Magé	1347	1959	8	1
+Madre de Deus de Minas	2517	670	6	0
+Macuco	2016	2747	6	1
+Luminárias	2489	97	6	0
+Lima Duarte	2157	1207	6	0
+Liberdade	1971	680	6	0
+Leopoldina	2468	2357	7	0
+Lavrinhas	1429	98	6	2
+Lavras	2755	0	8	0
+Laranjal	2626	2523	6	0
+Laje do Muriaé	2794	2877	6	1
+Juiz de Fora	2236	1650	9	0
+Japeri	1357	1347	8	1
+Itutinga	2702	342	6	0
+Itumirim	2683	129	6	0
+Itatiaia	1504	437	7	1
+Itaocara	2331	2924	7	1
+Itanhandu	1704	65	6	0
+Itamonte	1716	130	6	0
+Itamarati de Minas	2583	2184	5	0
+Itaguaí	1148	1225	8	1
+Itaboraí	1256	2141	8	1
+Ipanema	1016	1797	7	1
+Ingaí	2599	83	5	0
+Ijaci	2830	75	6	0
+Iguaba Grande	1161	2771	7	1
+Ibituruna	2848	252	5	0
+Santa Rita de Ibitipoca	2437	1085	5	0
+Belmiro Braga	2051	1585	5	0
+Ibertioga	2570	1037	6	0
+Guiricema	2992	2282	6	0
+Guidoval	2848	2203	6	0
+Guarará	2268	1962	5	0
+Guarani	2648	1953	6	0
+Guapimirim	1463	2018	7	1
+Goianá	2463	1798	6	0
+Freguesia	1210	1828	7	1
+Eugenópolis	2901	2813	6	0
+Ewbank da Câmara	2449	1491	6	0
+Estrela Dalva	2258	2539	5	0
+Engenheiro Paulo de Frontin	1450	1322	6	1
+Duque de Caxias	1214	1688	9	1
+Duas Barras	1949	2478	6	1
+Dores de Campos	2891	977	6	0
+Dona Euzébia	2684	2189	6	0
+Desterro do Melo	2853	1482	5	0
+Descoberto	2540	2032	6	0
+Cunha	926	40	7	2
+Cruzília	2161	192	6	0
+Cruzeiro	1427	29	7	2
+Coronel Pacheco	2412	1734	5	0
+Coronel Xavier Chaves	2976	777	5	0
+Cordeiro	1971	2639	7	1
+Chiador	1997	1942	5	0
+Chácara	2328	1778	5	0
+Caxambu	2023	68	7	0
+São Sebastião da Vargem Alegre	2928	2362	0	0
+Cataguases	2611	2303	7	0
+Conceição da Barra de Minas	2871	527	5	0
+Casimiro de Abreu	1519	2796	7	1
+Carvalhos	1999	539	6	0
+Carrancas	2512	358	6	0
+Carmo	2066	2391	6	1
+Cantagalo	2019	2632	7	1
+Cachoeiras de Macacu	1538	2347	7	1
+Cabo Frio	1113	2974	8	1
+Bom Sucesso	2967	242	6	0
+Bom Jardim de Minas	2053	809	6	0
+Bom Jardim	1848	2581	7	1
+Bocaina de Minas	1832	605	6	0
+Bicas	2275	1941	6	0
+Bias Fortes	2394	1243	5	0
+Belford Roxo	1236	1601	9	1
+Barroso	2813	1024	7	0
+Barra Mansa	1456	829	8	1
+Barra do Piraí	1530	1174	8	1
+Barbacena	2774	1226	8	0
+Bananal	1316	677	6	2
+Baependi	2041	110	6	0
+Santo Antônio do Aventureiro	2241	2185	0	0
+Astolfo Dutra	2685	2138	6	0
+Arraial do Cabo	1034	2972	7	1
+Argirita	2390	2164	5	0
+Areias	1420	303	5	2
+Areal	1769	1894	6	1
+Araruama	1127	2657	8	1
+Arapeí	1326	552	5	2
+Arantina	2089	744	5	0
+Aracitaba	2657	1622	5	0
+Aperibé	2379	2897	6	1
+Antônio Prado de Minas	2982	2890	5	0
+Antônio Carlos	2682	1253	6	0
+Angra dos Reis	993	682	8	1
+Andrelândia	2260	691	6	0
+Alto Rio Doce	2974	1589	6	0
+Além Paraíba	2112	2296	7	0
+Alagoa	1829	358	5	0
+Aiuruoca	2024	397	6	0
+Zumbi	1178	1824	5	1
+Cordovil	1175	1696	7	1
+Leblon	1016	1777	7	1
+Botafogo	1049	1818	7	1
+Leme	1038	1832	6	1
+Acari	1175	1659	7	1
+São Conrado	1003	1730	6	1
+Comendador Levy Gasparian	1971	1795	6	1
+Universidade Rural	1234	1309	7	1
+Alfredo Vasconcelos	2855	1223	6	0
+Santa Bárbara do Tugúrio	2754	1441	6	0
+Santa Cruz de Minas	2880	777	6	0
+Barra da Tijuca	1002	1635	8	1
+Rocinha	1011	1751	7	1
+Vidigal	1005	1760	6	1
+Santo Cristo	1101	1799	6	1
+Gamboa	1102	1807	6	1
+Cidade Nova	1088	1800	6	1
+Estácio	1082	1796	7	1
+Cacuia	1190	1809	6	1
+Moneró	1203	1801	6	1
+Catete	1075	1819	7	1
+Santa Teresa	1082	1812	7	1
+Saúde	1102	1815	5	1
+Taquara	1074	1620	8	1
+São Pedro	1577	2034	7	1
+Vila Sarapui	1248	1701	0	1

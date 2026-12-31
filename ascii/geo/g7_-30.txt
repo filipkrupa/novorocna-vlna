@@ -1,0 +1,86 @@
+Quintana Roo	Yucatán
+Yobain	234	885	5	1
+Yaxkukul	62	581	5	1
+Yaxché de Peón	44	245	5	1
+Xcanatún	78	369	5	1
+Ucú	32	254	5	1
+Uci	127	732	5	1
+Tizimín	143	1848	7	1
+Tixkuncheil	80	602	5	1
+Tixkokob	1	605	6	1
+Tixcancal	35	2149	5	1
+Timul	193	610	5	1
+Teya	51	927	5	1
+Tepakan	49	961	5	1
+Temax	151	1061	6	1
+Tamanché	139	359	4	1
+Telchac Puerto	341	735	5	1
+Telchac Pueblo	203	731	5	1
+Tekat	97	526	4	1
+Tekanto	10	893	5	1
+Tekal de Venegas	16	1053	5	1
+Tanya	111	752	5	1
+Suma de Hidalgo	86	852	5	1
+Sucopó	162	1953	5	1
+Sucilá	157	1685	6	1
+Sitpach	28	480	5	1
+Sinanche	226	815	5	1
+Sierra Papacal	124	270	5	1
+San Ignacio	160	345	5	1
+San Francisco Manzanilla	253	977	4	1
+San Felipe	563	1767	5	1
+San Crisanto	353	828	4	1
+Sacapuc	166	645	4	1
+Río Lagartos	594	1842	5	1
+Progreso	282	337	7	1
+Panabá	297	1730	6	1
+Nolo	9	577	5	1
+Muxupip	43	670	5	1
+Motul	96	717	7	1
+Mocochá	107	547	5	1
+Loché	389	1854	5	1
+Komchén	104	339	6	1
+Kini	136	683	5	1
+Ixil	154	518	6	1
+Hunucmá	16	123	7	1
+Espita	11	1693	6	1
+El Cuyo	516	2321	5	1
+Dzoncauich	129	1109	5	1
+Dzityá	51	320	5	1
+Dzilam González	281	1070	6	1
+Dzilam de Bravo	392	1106	5	1
+Dzidzantun	249	958	6	1
+Dzemul	211	691	5	1
+Cosgaya	98	293	4	1
+Conkal	75	481	6	1
+Colonia Yucatán	213	2276	5	1
+Chuburná	257	202	5	1
+Cholul	43	442	6	1
+Cholul Cantón	11	709	6	1
+Chicxulub Puerto	296	401	6	1
+Chicxulub Pueblo	137	484	6	1
+Chelem	269	257	5	1
+San Pedro Chacabal	135	807	5	1
+Chablekal	96	423	5	1
+Caucel	16	293	6	1
+Cansahcab	158	898	6	1
+Calotmul	20	1823	5	1
+Buctzotz	202	1206	6	1
+Bokoba	8	821	5	1
+Baca	109	601	6	1
+Las Coloradas	607	2010	5	1
+Dzonot Carretero	403	2122	5	1
+Xcunyá	133	387	5	1
+Mesatunych	76	797	4	1
+Kopte	55	769	4	1
+Holcá	91	1731	4	1
+Chiquilá	433	2664	5	0
+Solferino	352	2571	5	0
+San Angel	235	2568	5	0
+Kantunilkín	102	2514	6	0
+Isla Holbox	523	2622	5	0
+Campestre Flamboyanes	210	342	6	1
+La Ceiba	91	371	5	1
+Kaxatah	95	746	5	1
+Kancabal	110	741	4	1
+El Porvenir	78	2999	4	0

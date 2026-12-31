@@ -1,0 +1,79 @@
+	Eastern Cape	Free State	KwaZulu-Natal	Mohale's Hoek District	Qacha's Nek District	Quthing
+Quthing	2600	700	7	6
+Qacha’s Nek	2885	1689	7	5
+Phamong	2752	801	6	4
+Mpharane	2983	550	5	0
+Mount Moorosi	2727	871	6	6
+Mohale's Hoek	2849	477	7	4
+Mphaki	2806	1130	5	6
+Ketane	2927	859	5	4
+Zastron	2698	84	6	2
+Willowvale	734	1507	5	1
+Mthatha	1411	1784	8	1
+Ugie	1802	1234	6	1
+Tyusha	235	318	5	1
+Tsomo	963	820	5	1
+Tsolo	1692	1755	6	1
+Teko Springs	623	1303	5	1
+Ntabankulu	2041	2303	6	1
+Stutterheim	429	424	7	1
+Rietvlei	2489	2826	5	1
+Qumbu	1837	1871	6	1
+Port Saint John’s	1377	2545	6	1
+Ngqamakhwe	804	938	5	1
+Ngqeleni	1327	2033	5	1
+Mqanduli	1181	1762	5	1
+Mount Frere	2098	1992	6	1
+Tlokoeng	2307	1506	6	1
+Mount Ayliff	2192	2366	6	1
+Mdantsane	67	777	8	1
+Matatiele	2656	1812	6	3
+Maclear	1929	1352	6	1
+Lusikisiki	1638	2573	6	1
+Libode	1457	2016	6	1
+Lady Grey	2289	216	6	1
+Lady Frere	1297	233	7	1
+Komga	423	892	6	1
+Kokstad	2453	2424	7	3
+Qonce	119	394	7	1
+Centane	494	1316	5	1
+Keiskammahoek	318	150	5	1
+Kei Road	295	547	5	1
+Kei Mouth	318	1376	5	1
+Indwe	1533	333	6	1
+Ilinge	1023	43	6	1
+Dutywa	904	1305	6	1
+Harding	2424	2884	6	3
+Hanover	181	481	5	1
+Gonubie	56	1015	7	1
+Franklin	2683	2452	5	3
+Frankfort	270	466	5	1
+Flagstaff	1920	2495	6	1
+Ngcobo	1325	997	6	1
+Elliotdale	1037	1684	5	1
+Khowa	1667	850	6	1
+Dordrecht	1628	49	6	1
+Dimbaza	165	217	7	1
+Creighton	2973	2840	0	3
+Cofimvaba	999	580	6	1
+Clydesdale	2702	2938	6	1
+Cintsa Mouth West	155	1116	5	1
+Cedarville	2616	2042	6	3
+Cathcart	702	144	6	1
+Cala	1476	695	6	1
+Butterworth	669	1150	7	1
+Bizana	2141	2854	6	1
+Bhisho	153	442	8	1
+Ntabozuko	117	582	5	1
+Barkly East	2032	596	6	1
+Maluti	2738	1792	6	1
+Santombe	2184	2362	5	1
+Mkukwini	1029	434	5	1
+Ngabangu	371	398	5	1
+Ducats	72	904	6	1
+Phakamisa	67	457	6	1
+Ilitha	108	530	6	1
+Ndevana	92	510	6	1
+Ibisikululwa	2589	2892	5	3
+Cacadu	1298	233	0	1
+Ekhephini	2032	593	0	1

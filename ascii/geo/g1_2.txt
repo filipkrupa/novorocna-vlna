@@ -1,0 +1,147 @@
+Abia State	Akwa Ibom State	Anambra	Bayelsa State	Bioko Norte	Bioko Sur	Cross River State	Delta	Ebonyi State	Enugu State	Imo State	Rivers State	South-West
+Mundemba	1948	2872	6	12
+Bamusso	1459	2903	7	12
+Santiago de Baney	699	2908	5	4
+Rebola	717	2833	6	4
+Moca	333	2667	5	5
+Riaba	383	2762	5	5
+Malabo	756	2782	8	4
+Luba	457	2555	6	5
+Yenagoa	1927	268	8	3
+Uyo	2051	1934	8	1
+Utu Etim Ekpo	2005	1610	0	1
+Ozoro	2547	226	0	7
+Uruobo-Okija	2900	843	6	2
+Urualla	2854	1099	0	10
+Uquo	1658	2059	0	1
+Ukpor	2942	929	0	2
+Umuneke-Ngor	2336	1152	0	10
+Umuelemai	2688	1243	0	10
+Umuahia	2525	1495	8	0
+Ughelli	2490	4	7	7
+Ugep	2809	2081	8	6
+Uga	2936	1079	7	2
+Sagbama	2159	197	0	3
+Port Harcourt	1777	1013	9	11
+Patani	2229	191	6	7
+Ozubulu	2958	853	7	2
+Ozezebiri	1773	199	7	3
+Owerri	2484	1033	9	10
+Afor-Oru	2541	1268	0	10
+Oron	1822	2235	0	1
+Orodo	2617	1033	6	10
+Orlu	2796	1035	6	10
+Oporoma	1806	80	0	3
+Opobo	1514	1538	0	11
+Ikot Abasi	1569	1553	0	1
+Omoku	2344	657	6	11
+Oleh	2462	206	0	7
+Okwe	2777	1218	0	10
+Okrika	1742	1084	8	11
+Okoroete	1541	1749	0	1
+Okopedi	1849	2126	0	1
+Oko Ita	2192	1895	0	1
+Okigwe	2829	1351	8	10
+Okehi	2139	1139	0	11
+Ohafia-Ifigh	2615	1812	7	0
+Oguta	2710	809	7	10
+Ogu	1722	1199	0	11
+Odukpani	2134	2338	0	6
+Odot	1831	2038	0	1
+Odoro Ikpe	2358	1752	0	1
+Obonoma	1711	791	7	11
+Obiaruku	2847	153	6	7
+Nung Udoe	1917	1963	0	1
+Nto Edino	2257	1576	0	1
+Isiokpo	2002	873	0	11
+Nkwerre	2759	1104	7	10
+Mkpat Enin	1735	1749	0	1
+Nguzu Edda	2755	1817	0	8
+Ngo	1484	1414	0	11
+Nembe	1537	403	0	3
+Mgbidi	2732	889	0	10
+Mbalano	2734	1502	0	0
+Kwale	2708	434	7	7
+Kpor	1653	1284	0	11
+Kaiama	2120	301	0	3
+Itu	2464	1331	0	10
+Itu	2201	1984	7	1
+Itigidi	2891	2022	0	6
+Isiokolo	2596	0	0	7
+Ikot Nakanda	1884	2484	0	6
+Ikot Ibritam	1812	1614	0	1
+Ikot Ekpene	2182	1715	8	1
+Afaha Ikot Ebak	2125	1657	0	1
+Ikom	2967	2706	7	6
+Ikang	1790	2532	6	6
+Iho	2582	1099	6	10
+Ihiala	2855	859	7	2
+Idu	2030	2017	0	1
+Etinan	1843	1853	6	1
+Esuk Oron	1803	2253	8	1
+Enwang	1656	2252	0	1
+Umunze	2967	1237	0	2
+Emuoha	1884	860	0	11
+Elele	2101	814	7	11
+Eket	1642	1924	7	1
+Effraya	2859	2723	0	6
+Eberi	2091	1234	0	11
+Ebem Ohafia	2631	1830	0	0
+Dikenafai	2770	1155	0	10
+Degema	1748	766	0	11
+Calabar	1959	2327	9	6
+Buguma	1736	862	8	11
+Twon-Brass	1312	241	6	3
+Bori	1676	1365	6	11
+Bonny	1452	1171	6	11
+Bende	2559	1634	7	0
+Awo-Idemili	2826	934	0	10
+Arochukwu	2389	1912	6	0
+Amaigbo	2730	1115	0	10
+Amassoma	1970	109	6	3
+Umundugba	2676	1072	0	10
+Amaigbo	2789	1838	8	0
+Akwete	1887	1357	0	0
+Ake-Eze	2917	1676	6	9
+Akamkpa	2312	2355	0	6
+Akankpa	2126	2190	6	6
+Ahoada	2083	650	6	11
+Akpet Central	2621	2102	0	6
+Afikpo	2893	1935	7	8
+Afam	1790	1312	0	11
+Afaha Offiong	1862	1906	0	1
+Abua	1858	645	0	11
+Abraka	2790	105	6	7
+Abonnema	1732	772	0	11
+Aboh	2548	526	0	7
+Abak	1982	1789	6	1
+Aba	2107	1367	9	0
+Degema Hulk	1761	750	6	11
+Abat	1617	1866	0	1
+Urua Inyang	2023	1539	0	1
+Ibiaku Ntok Okpo	2309	1711	0	1
+Umumma	2757	946	0	10
+Akinima	2085	466	0	11
+Umuguma	2468	966	0	10
+Isiaka	2863	1546	0	8
+Nwaorieubi	2582	1017	0	10
+Aboh	2476	1272	0	10
+Egbema	2544	761	0	10
+Isinweke	2620	1350	0	10
+Nnenasa	2733	1014	0	10
+Oke-Ikpe	1913	1319	0	0
+Osisioma	2160	1322	0	0
+Omoba	2243	1406	0	0
+Okpuala-Ngwa	2357	1388	0	0
+Nkwoagu Isuochi	2991	1394	0	0
+Isiala Oboro	2406	1568	0	0
+Ogbia	1688	315	9	3
+Upenekang	1571	1980	0	1
+Ikot Edibon	1770	1931	0	1
+Ikot Akpa Nkuk	1872	1565	0	1
+Eyofin	1752	2231	0	1
+Urue Offong	1753	2168	0	1
+Saakpenwa	1717	1263	0	11
+Nchia	1793	1121	0	11
+Rumuodomaya	1893	1002	0	11
+Apumiri	2514	1448	0	0

@@ -1,0 +1,7 @@
+Alaska	British Columbia
+Masset	11	2853	5	1
+Kake	2976	1053	4	0
+Klawock	1552	1904	5	0
+Petersburg	2812	2044	5	0
+Wrangell	2471	2623	5	0
+Craig	1476	1852	5	0

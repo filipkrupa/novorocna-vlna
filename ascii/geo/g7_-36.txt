@@ -1,0 +1,220 @@
+Durango	Nayarit	Sinaloa
+Ojo de Agua de Palmillas	1620	2396	5	2
+Cristo Rey	1582	2276	5	2
+Tecualilla	1767	2328	5	2
+Isla del Bosque	1733	2154	6	2
+Chilillos	1997	2159	4	2
+El Ejido Tablón Número Uno (Las Cruces Cuatas)	2076	2013	4	2
+La Guásima	1940	1882	4	2
+La Petaca	2427	2196	5	2
+Santa Lucía	2438	2147	4	2
+El Huajote	2129	1941	5	2
+San Francisquito	2243	1747	5	2
+Escamillas	2272	1753	5	2
+Concordia	2287	1936	6	2
+La Concepción	2395	1831	5	2
+El Tecomate de la Noria	2667	1962	4	2
+Piaxtla de Abajo	2833	1340	5	2
+Celestino Gazca Villaseñor	2819	1120	5	2
+Elota	2970	1288	5	2
+El Saladito	2869	1152	5	2
+El Mil Diez	2800	2612	5	0
+San Jerónimo	2813	2453	5	0
+Zavala	2351	1885	4	2
+Sauta	721	2857	5	1
+Zacualpan	248	2834	6	1
+Yago	837	2936	6	1
+Villa Unión	2190	1781	6	2
+Villa Juárez	689	2610	5	1
+Villa Hidalgo	741	2769	6	1
+Vicente Guerrero (El Mogote)	1003	2621	4	1
+Valle Lerma	812	2897	5	1
+Valle Morelos	841	2718	5	1
+Vado de San Pedro	947	2820	5	1
+Tuxpan	942	2701	7	1
+Tepuxta	2412	1800	4	2
+Teponahuaxtla	1225	2811	4	1
+Tecuala	1398	2543	6	1
+Teacapán	1540	2262	6	2
+Siqueros	2341	1759	5	2
+Sentispac	805	2654	5	1
+Sayulilla	1439	2609	5	1
+San Vicente	950	2703	6	1
+Santiago Ixcuintla	811	2792	6	1
+Santa Fe	1035	2927	4	1
+Santa Cruz	982	2398	5	1
+San Miguel	1335	2716	5	1
+San Lorenzo	940	2920	5	1
+San Juan Bautista	1145	2903	5	1
+San Juan	2879	1676	4	2
+San Ignacio	2940	1575	6	2
+San Felipe Aztatán	1384	2581	6	1
+San Cayetano	1453	2315	5	1
+San Blas	541	2712	6	1
+San Andrés	913	2429	5	1
+Ruiz	951	2855	6	1
+El Rosario	1990	2146	6	2
+Rosamorada	1123	2796	5	1
+Rincón de Guayabitos	24	2732	5	1
+Reforma Agraria	662	2804	4	1
+Quimichis	1361	2461	5	1
+El Quemado	2534	1520	5	2
+Puerta de Mangos	718	2664	5	1
+La Puerta de la Lima	96	2817	4	1
+Puerta Azul	830	2829	5	1
+El Puente	850	2753	5	1
+Pueblo Nuevo	772	2691	4	1
+Pozo de Villa	832	2697	4	1
+Potrerillos	2028	2055	5	2
+Pericos	1049	2646	5	1
+La Peñita de Jaltemba	38	2750	6	1
+Paso Real del Bejuco	1020	2813	4	1
+Paredones (La Punta de la Laguna)	872	2792	4	1
+El Paranal (Arocha)	275	2919	4	1
+Palmito del Verde	1659	2229	5	2
+El Palmito	2562	2163	5	2
+Novillero	1381	2338	5	1
+Navarrete	649	2885	5	1
+Mojarritas	753	2940	4	1
+San Bernardino de Milpillas Chico	2383	2849	5	0
+Milpas Viejas	1365	2525	5	1
+Mesillas	2246	1952	5	2
+Mecatán	536	2881	5	1
+Mazatlán	2222	1581	8	2
+Mayorquín	907	2435	5	1
+Malpica	2254	1869	4	2
+El Madrigaleño	685	2669	5	1
+Los Otates	703	2624	5	1
+Otates y Cantarranas	332	2818	5	1
+Los Corchos	734	2527	5	1
+Llano Grande	2864	2794	5	0
+Llano Grande de Milpillas Chico	2410	2957	4	0
+El Papalote	776	2827	4	1
+Laureles y Góngora (El Limón)	655	2614	4	1
+Unión de Corrientes	976	2569	5	1
+Las Varas	180	2864	6	1
+Las Pilas	1034	2837	4	1
+Las Piedras	202	2908	4	1
+Las Higueras	2053	2044	4	2
+La Presa	799	2799	6	1
+La Peña	2570	2624	4	0
+La Palma	491	2823	5	1
+La Noria de San Antonio	2507	1686	5	2
+Lima de Abajo	100	2804	5	1
+La Libertad	592	2826	5	1
+San Francisco de Lajas	2118	2898	4	0
+La Higuerita	899	2457	5	1
+La Goma	717	2725	4	1
+La Cruz	2921	1108	6	2
+La Ciudad	2733	2309	5	0
+La Boquita	1000	2657	5	1
+Banderas del Águila	2926	2659	5	0
+La Bajada	504	2841	4	1
+Jalcocotán	480	2901	6	1
+Ixtapa de la Concepción	307	2843	5	1
+Pozo de Ibarra	866	2720	5	1
+Huaristemba	661	2843	5	1
+Huajicori	1637	2680	5	1
+Heroico Batallón de San Blas	905	2839	4	1
+La Guásima	1406	2612	5	1
+Guadalupe Victoria	680	2672	5	1
+Gavilán Grande	799	2707	5	1
+Escuinapa de Hidalgo	1835	2222	7	2
+El Walamo	2141	1754	5	2
+El Verde	2364	1865	5	2
+El Venado	944	2998	5	1
+El Tizate	802	2883	5	1
+El Tambor	747	2965	4	1
+El Tamarindo	958	2768	5	1
+El Salto	2778	2640	7	0
+Pueblo Nuevo	2384	2629	7	0
+El Salado	2899	1163	4	2
+El Roble	2925	1181	4	2
+El Roble	2246	1794	5	2
+El Resbalón	1395	2699	5	1
+El Recreo	2446	1467	4	2
+El Recodo	2407	1787	4	2
+El Quelite	2559	1532	5	2
+Pescadero	1188	2674	5	1
+Rancho Nuevo	896	2440	5	1
+El Malinal	370	2976	4	1
+El Llano	418	2821	5	1
+El Limón	842	2680	4	1
+El Jicote	726	2942	5	1
+El Habal	2350	1582	5	2
+El Castillo	2195	1662	5	2
+El Capomo	114	2879	5	1
+El Botadero	754	2714	5	1
+El Bajío	2307	1782	4	2
+Palmar de Cuautla	1220	2353	5	1
+El Cuarenteño	457	2970	4	1
+Coyotitán	2794	1399	5	2
+El Corte	720	2756	5	1
+Copala	2395	2067	4	2
+La Concha (La Concepción)	1532	2547	5	2
+Cofradía de Cuyutlán	1056	2885	5	1
+Coamiles	923	2747	5	1
+Cinco de Mayo	691	2913	4	1
+Chilapa	1032	2770	5	1
+Chele	2204	2108	4	2
+Chavarría Nuevo	2648	2408	4	0
+Chametla	1878	2043	5	2
+Ceuta	2902	1072	5	2
+Cerritos	781	2729	4	1
+El Capomal	838	2879	5	1
+Campo de los Limones	803	2582	4	1
+Cacalotán	2068	2158	5	2
+Barrón	2123	1724	5	2
+Aután	690	2693	5	1
+Aticama	484	2803	5	1
+Apoderado	1908	2076	5	2
+Amapa	784	2746	5	1
+Agua Verde	1892	2026	6	2
+Acaponeta	1490	2639	6	1
+El Tigre	1503	2537	5	1
+San José de Gracia	1481	2622	5	1
+Llano de la Cruz	1434	2624	4	1
+Camalotita	1405	2568	5	1
+La Presa	1343	2606	5	1
+El Arrayán	1334	2590	5	1
+El Recodo	1522	2657	5	1
+Atotonilco	1388	2517	5	1
+El Filo	1380	2541	5	1
+El Limón	1305	2552	5	1
+Los Medina	1003	2643	4	1
+San Andrés Milpillas	1862	2881	4	1
+Mojocuautla (Adjuntas)	1084	2960	4	1
+Paramita	1139	2808	5	1
+El Aguaje	1504	2484	4	1
+El Centenario	1511	2636	4	1
+Pajaritos	1457	2471	5	1
+Paso Hondo	1396	2439	4	1
+Río Viejo	1393	2465	5	1
+Llano del Tigre	1128	2695	5	1
+Colonia Emiliano Zapata	829	2780	5	1
+La Yerba	522	2950	5	1
+Campamento Morelos	601	1487	4	1
+Fraccionamiento los Ángeles	2188	1670	6	2
+Colonia Paraíso Escondido	53	2762	5	1
+Palma Grande	993	2611	5	1
+El Pozole	1915	2087	5	2
+Ejido Cajón Ojo de Agua Número Dos	1900	2029	5	2
+Pueblo Nuevo	2991	1044	5	2
+Cañada del Tabaco	710	2646	5	1
+Empaque Tarriba	2900	1069	5	2
+Los Pozos	2009	1847	5	2
+Puerta de Palapares	1103	2369	5	1
+Ejido Gregorio Vázquez Moreno (San Joachín)	1966	1864	5	2
+Francisco Villa (El Retiro)	1221	2671	5	1
+Tayoltita	2862	1135	5	2
+Mesa de San Pedro	2392	2404	5	0
+El Vainillo	2206	1739	5	2
+Campamento Aserradero	681	1396	5	1
+Estación Nanchi (Peñasquillo)	799	2936	5	1
+El Matadero	1997	1952	4	2
+Estación Coyotes (José María Morelos)	2864	2685	4	0
+San Miguel Número Dos (El Quemado)	829	2609	4	1
+Campamento CICA (Bugambilias)	671	1371	4	1
+Lomas de Monterrey	2255	1743	4	2
+Vado del Cora (Estación Pani)	737	2994	4	1
+Potrerillos	2453	2172	4	2

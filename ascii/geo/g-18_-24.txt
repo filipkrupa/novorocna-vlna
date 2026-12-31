@@ -1,0 +1,5 @@
+Region of Magallanes	Santa Cruz
+Río Gallegos	2375	2748	7	1
+Punta Arenas	837	1091	8	0
+Porvenir	704	1634	6	0
+Cámeron	360	2353	0	0

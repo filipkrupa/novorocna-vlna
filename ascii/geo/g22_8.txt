@@ -1,0 +1,8 @@
+Lapland
+Tervola	83	800	5	0
+Sodankylä	1417	2600	6	0
+Saarenkylä	519	1767	6	0
+Rovaniemi	499	1689	7	0
+Nivavaara	533	1833	5	0
+Kittilä	1665	894	6	0
+Levi	1805	796	4	0

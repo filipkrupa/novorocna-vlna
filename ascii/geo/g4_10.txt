@@ -1,0 +1,19 @@
+Al Jazirah	North Kordofan	White Nile
+Wad az Zāki	2462	2206	6	2
+Umm Ruwaba	906	1216	7	1
+Um Jar Al Gharbiyya	1801	2408	6	2
+Tandaltī	1017	1867	7	2
+Rabak	1181	2740	8	2
+Marabba	350	2183	6	2
+Kosti	1163	2663	8	2
+Bārah	1700	367	6	1
+Ar Rahad	717	650	7	1
+El Obeid	1184	217	8	1
+Al Qiţena	2865	2367	6	2
+Al Manāqil	2246	2989	8	0
+Al Kiremit al ‘Arakiyyīn	2348	2944	6	0
+Al Kawa	1746	2500	6	2
+Ad Douiem	2001	2312	7	2
+Al Jazeera Aba	1319	2613	7	2
+ALdinigila wad dhahi	1882	2377	6	2
+Al-Quṭaynah	2728	2269	7	2

@@ -1,0 +1,60 @@
+Kansas	Oklahoma	Texas
+Ashland	1189	2234	5	0
+Bucklin	1547	2366	5	0
+Coldwater	1269	2673	5	0
+Ellis	2938	2439	5	0
+Greensburg	1603	2707	5	0
+Haviland	1619	2894	4	0
+Hays	2879	2673	7	0
+Jetmore	2084	2107	5	0
+Kinsley	1923	2590	5	0
+La Crosse	2531	2691	5	0
+Larned	2181	2901	6	0
+Ness City	2453	2093	5	0
+Spearville	1850	2243	5	0
+Victoria	2853	2852	5	0
+Wilroads Gardens	1724	2067	4	0
+Arnett	135	2225	4	1
+Buffalo	836	2370	5	1
+Laverne	710	2107	5	1
+Mooreland	439	2795	5	1
+Shattuck	276	2117	5	1
+Vici	150	2702	5	1
+Woodward	434	2610	6	1
+Dighton	2482	1533	5	0
+Deerfield	1980	867	4	0
+Dodge City	1753	1983	7	0
+Elkhart	1008	110	5	0
+Fowler	1386	1804	4	0
+Garden City	1972	1127	7	0
+Gove	2958	1511	3	0
+Holcomb	1986	1011	5	0
+Hugoton	1175	650	6	0
+Johnson	1571	249	5	0
+Lakin	1941	745	5	0
+Leoti	2480	641	5	0
+Liberal	1043	1079	7	0
+Meade	1286	1660	5	0
+Minneola	1443	1985	4	0
+Plains	1260	1407	5	0
+Satanta	1437	1028	5	0
+Scott City	2483	1093	6	0
+Sharon Springs	2898	248	5	0
+Syracuse	1981	246	5	0
+Sublette	1482	1156	5	0
+Tribune	2470	247	5	0
+Ulysses	1581	645	6	0
+Beaver	816	1480	5	1
+Forgan	907	1461	4	1
+Goodwell	595	363	5	1
+Guymon	683	518	6	1
+Hooker	860	787	5	1
+Texhoma	505	217	5	1
+Tyrone	954	935	5	1
+Booker	453	1463	5	2
+Perryton	400	1197	6	2
+Spearman	198	808	5	2
+Sunray	17	175	5	2
+Cimarron	1807	1652	5	0
+Gruver	265	594	5	2
+Montezuma	1596	1557	5	0

@@ -1,0 +1,88 @@
+Maule Region	Mendoza	O'Higgins Region	Santiago Metropolitan	Valparaiso
+Tupungato	2631	2852	6	1
+Tunuyán	2419	2985	7	1
+San Carlos	2225	2957	6	1
+Malargüe	522	2415	7	1
+La Consulta	2266	2880	6	1
+Yerbas Buenas	252	415	5	0
+Viña del Mar	2975	448	8	4
+Villa Alemana	2952	627	7	4
+Villa Alegre	327	256	6	0
+Valparaíso	2964	370	8	4
+Tiltil	2917	1071	6	3
+Teno	1129	838	6	0
+Talca	577	350	8	0
+Talagante	2336	1073	7	3
+San Vicente de Tagua Tagua	1561	922	7	2
+Santiago	2543	1352	9	3
+Santa Cruz	1361	634	7	2
+San Rafael	694	481	6	0
+San José de Maipo	2361	1647	6	3
+San Javier	405	271	7	0
+San Francisco de Mostazal	2018	1290	6	2
+San Clemente	462	513	7	0
+San Bernardo	2408	1300	8	3
+San Antonio	2405	393	7	4
+Sagrada Familia	1001	616	6	0
+Romeral	1039	876	6	0
+Santo Domingo	2364	373	6	4
+Requínoa	1714	1183	6	2
+Rengo	1594	1142	7	2
+Renca	2598	1294	8	3
+Rauco	1075	683	6	0
+Rancagua	1831	1259	8	2
+Quinta de Tilcoco	1645	1035	6	2
+Quilpué	2952	558	8	4
+Quilicura	2632	1286	8	3
+Puente Alto	2388	1424	9	3
+Providencia	2569	1395	0	3
+Pirque	2364	1426	5	3
+Pichilemu	1617	0	6	2
+Pichidegua	1645	712	6	2
+Peumo	1613	824	6	2
+Peralillo	1522	520	6	2
+Pencahue	607	199	6	0
+Peñalolén	2532	1466	8	3
+Peñaflor	2394	1124	7	3
+Pelarco	616	555	6	0
+Paredones	1352	101	5	2
+Palmilla	1407	636	5	2
+Paine	2192	1259	7	3
+Padre Hurtado	2432	1194	7	3
+Olivar	1790	1181	5	2
+Nancagua	1348	803	6	2
+Molina	886	718	7	0
+Melipilla	2311	785	7	3
+Maule	478	311	6	0
+María Pinto	2483	878	5	3
+Marchihue	1602	381	5	2
+Maipú	2486	1235	8	3
+Machalí	1819	1351	7	2
+Longaví	35	316	7	0
+Lolol	1263	389	5	2
+Linares	153	407	7	0
+Limache	2987	739	7	4
+Las Cabras	1710	694	6	2
+Lampa	2714	1124	8	3
+Isla de Maipo	2253	1102	6	3
+Hualañe	1025	197	6	0
+Graneros	1931	1273	7	2
+El Tabo	2545	333	6	4
+El Quisco	2602	306	6	4
+El Monte	2320	1015	7	3
+Doñihue	1774	1035	6	2
+Curicó	1017	761	8	0
+Curacaví	2602	873	6	3
+Coya	1794	1469	5	2
+Coltauco	1712	916	6	2
+Colina	2796	1325	8	3
+Colbún	305	594	6	0
+Codegua	1964	1331	6	2
+Chimbarongo	1288	957	7	2
+Chépica	1273	727	6	2
+Casablanca	2683	597	7	4
+Cartagena	2446	392	6	4
+Buin	2267	1257	7	3
+Algarrobo	2630	323	6	4
+La Pintana	2417	1366	8	3
+Lo Prado	2556	1274	8	3

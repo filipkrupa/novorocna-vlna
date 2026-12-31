@@ -1,0 +1,14 @@
+Amazonas	Amazonas Department	Loreto
+Tabatinga	1769	2061	7	0
+Benjamin Constant	1624	1968	7	0
+Atalaia do Norte	1633	1808	6	0
+Puerto Nariño	2211	1644	5	1
+Leticia	1789	2061	7	1
+Ramón Castilla	1739	2043	6	2
+Pebas	2671	145	0	2
+Caballococha	2094	1484	6	2
+Puerto Alegría	1879	1947	4	2
+San Isidro	2135	647	4	2
+Monte Israel	2116	558	6	2
+San António	2189	429	5	2
+Islandia	1647	1959	0	2

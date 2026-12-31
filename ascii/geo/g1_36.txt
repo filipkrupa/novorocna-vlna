@@ -1,0 +1,8 @@
+Riau Islands
+Tanjung	1015	343	0	0
+Sedanau	794	29	0	0
+Ranai	938	384	0	0
+Sabang Mawang Barat	633	113	0	0
+Cemaga	783	365	0	0
+Harapan Jaya	875	303	0	0
+Ranai Kota	940	378	6	0

@@ -1,0 +1,51 @@
+La Rioja	Mendoza	San Juan	San Luis
+Villa Basilio Nievas	1450	267	6	2
+Villa Santa Rosa	1255	686	6	2
+Villa Paula de Sarmiento	1507	462	6	2
+Villa Mercedes	2892	297	5	2
+Villa Media Agua	1017	575	6	2
+Villa Krause	1433	467	0	2
+Villa Independencia	1375	686	5	2
+Villa General Roca	334	2549	4	3
+Villa El Salvador	1547	596	6	2
+Villa Aberastain	1342	420	0	2
+Ulapes	1427	2763	0	0
+Tama	2493	2470	0	0
+Santa Lucía	1459	502	7	2
+Villa General San Martín	1560	480	7	2
+San Juan	1463	474	8	2
+San José de Jáchal	2758	253	6	2
+San Francisco del Monte de Oro	400	2873	5	3
+Villa San Agustín	2365	1532	6	2
+Rodeo del Medio	5	314	6	1
+Rivadavia	1468	403	0	2
+Tupelí	1164	642	5	2
+Primero de Mayo	733	583	5	1
+Pocito	1317	417	7	2
+Patquía	2953	2120	0	0
+Olta	2370	2733	0	0
+Nueve de Julio	1331	610	6	2
+Mendoza	111	154	8	1
+Malanzán	2195	2396	0	0
+Maipú	15	212	6	1
+Los Berros	1047	346	6	2
+Las Heras	150	159	0	1
+Jocolí	416	334	5	1
+Godoy Cruz	75	156	0	1
+Villa Tulumaya	279	404	6	1
+Costa de Araujo	242	599	6	1
+Los Corralitos	99	302	6	1
+Tres de Mayo	320	361	5	1
+Chimbas	1507	467	7	2
+Chepes	1656	2411	0	0
+Chapanay	17	533	5	1
+Chamical	2641	2686	6	0
+Caucete	1349	718	7	2
+La Primavera	78	329	5	1
+Albardón	1563	474	7	2
+Puente de Hierro	134	326	6	1
+Villa Don Bosco	1447	661	5	2
+Villa Borjas	1188	672	6	2
+Barrio Sadop	1466	602	5	2
+Colonia Segovia	152	286	6	1
+Rawson	1418	458	8	2

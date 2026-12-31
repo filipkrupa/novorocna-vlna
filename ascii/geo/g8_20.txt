@@ -1,0 +1,40 @@
+Balochistan	Sistan and Baluchestan
+Ramīn	1273	757	6	1
+Sīrkān	2829	2641	5	1
+Tīskūpān	1322	756	4	1
+Ţīs	1357	621	6	1
+Sarbāz	2632	1258	5	1
+Rāsak	2237	1399	6	1
+Qaşr-e Qand	2248	752	7	1
+Qaşr-e Qand	2232	739	0	1
+Poshot	1093	1357	5	1
+Pīshīn	2079	1754	6	1
+Pīr Sohrāb	1734	876	5	1
+Pasābandar	1067	1412	5	1
+Pārūd	2370	1290	5	1
+Nīkshahr	2226	214	6	1
+Negūr	1389	1138	6	1
+Mokht	2150	104	5	1
+Konārak	1360	400	7	1
+Kambel-e Soleymān	1379	875	5	1
+Kahīr	1588	128	5	1
+Jahlīār	1476	361	4	1
+Īrafshān	2687	1932	5	1
+Ītk	2605	1242	4	1
+Hīchān	2351	75	5	1
+Shahrak-e Maskūnī-ye Gawātar	1164	1497	4	1
+Gabūlān	1499	454	4	1
+Espakeh	2840	173	6	1
+Berīs	1170	1161	6	1
+Bānsont	1526	300	5	1
+Chabahar	1292	643	7	1
+Āshār	2679	1670	6	1
+Afshān	2651	1691	5	1
+Pozm-e Tīāb	1357	316	5	1
+Komb-e Morādābād	1284	698	6	1
+Kāfeh Bālūchī	2742	1562	5	1
+Tump	2101	2366	7	0
+Pishukan	1124	2067	7	0
+Jiwani	1049	1746	7	0
+Gwadar	1122	2325	7	0
+Shooli Bazar	1568	2144	5	0

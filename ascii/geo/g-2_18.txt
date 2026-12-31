@@ -1,0 +1,21 @@
+	Anse Boileau	Anse Royale	Anse-aux-Pins	Baie Lazare	Baie Sainte Anne	Beau Vallon	Bel Ombre	Cascade	Glacis	Grand Anse Mahe	Grand Anse Praslin	La Digue and Inner Islands	La Rivière Anglaise	Pointe La Rue	Port Glaud	Roche Caiman	Takamaka
+Victoria	1380	1455	7	13
+Takamaka	1233	1500	5	17
+Port Glaud	1337	1418	5	15
+Grand'Anse	1333	1467	6	10
+La Digue	1645	1835	6	12
+Cascade	1331	1500	6	8
+Bel Ombre	1383	1417	6	7
+Beau Vallon	1379	1430	6	6
+Anse Royale	1267	1517	6	2
+Anse Boileau	1283	1483	6	1
+Baie Sainte Anne	1680	1753	6	5
+Grand'Anse	1669	1722	6	11
+Anse aux Pins	1314	1522	6	3
+Pointe La Rue	1327	1513	6	14
+Baie Lazare	1250	1475	6	4
+La Passe	1652	1833	0	12
+Glacis	1424	1437	6	9
+Roche Caïman	1360	1469	6	16
+Perseverance	1396	1464	6	0
+English River	1386	1455	6	13

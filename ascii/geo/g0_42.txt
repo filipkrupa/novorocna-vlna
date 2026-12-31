@@ -1,0 +1,20 @@
+Maluku	North Maluku
+Weda	330	1874	0	1
+Tongutisungi	1498	1556	0	1
+Tobelo	1728	2009	7	1
+Ternate	791	1384	8	1
+Susupu	1151	1432	0	1
+Subaim	1120	2133	0	1
+Sofifi	737	1559	7	1
+Mafa	47	1890	0	1
+Maba	701	2292	6	1
+Jambula	758	1318	0	1
+Jailolo	1065	1468	0	1
+Galela	1823	1789	6	1
+Daruba	2050	2294	7	1
+Kota Ternate	783	1367	0	0
+Petani	329	2653	0	1
+Buli	685	2291	0	1
+Basiong	773	1375	0	1
+Malifud	364	1423	0	1
+Guruafin	101	1434	0	1

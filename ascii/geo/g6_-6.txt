@@ -1,0 +1,8 @@
+	Dakhlet Nouadhibou	Nouakchott North	Nouakchott South	Nouakchott West
+Nouâmghâr	1356	1486	6	1
+Nouakchott	86	2021	9	0
+Nouadhibou	2942	962	8	1
+Ksar	99	2043	7	4
+Arafat	46	2028	0	3
+Tevragh Zeina	99	2012	7	4
+Dar Naim	108	2073	7	2

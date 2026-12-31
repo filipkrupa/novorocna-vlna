@@ -1,0 +1,15 @@
+Khanty-Mansia
+Vysokiy Mys	1227	137	6	0
+Surgut	1258	1418	8	0
+Russkinskiye	2154	1601	5	0
+Nefteyugansk	1100	603	8	0
+Lokosovo	1133	2817	6	0
+Belyy Yar	1265	1241	6	0
+Barsovo	1253	1188	6	0
+Lyantor	1619	155	7	0
+Kogalym	2265	2479	7	0
+Pyt-Yakh	750	858	7	0
+Singapay	1155	661	5	0
+Fedorovskiy	1606	1714	7	0
+Solnechniy	1279	1181	6	0
+Ult-Ugun	1506	2216	5	0

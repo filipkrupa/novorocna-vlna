@@ -1,0 +1,9 @@
+Karas Region	Northern Cape
+Warmbad	1554	736	6	0
+Karasburg	1983	748	6	0
+Grünau	2266	380	4	0
+Ariamsvlei	1881	1836	5	0
+Kakamas	1227	2615	6	1
+Augrabies	1367	2350	5	1
+Pofadder	872	1395	5	1
+Cillie	1260	2589	5	1

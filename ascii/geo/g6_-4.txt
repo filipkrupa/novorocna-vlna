@@ -1,0 +1,4 @@
+Adrar	Tagant
+Tidjikja	556	573	6	1
+Tîchît	441	2506	5	1
+Ouadane	2928	379	5	0

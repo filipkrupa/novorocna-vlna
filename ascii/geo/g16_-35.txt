@@ -1,0 +1,29 @@
+Montana	North Dakota	Saskatchewan
+Balgonie	2483	732	5	2
+Bienfait	1143	2195	4	2
+Carlyle	1633	2732	5	2
+Esterhazy	2650	2916	5	2
+Estevan	1133	2016	6	2
+Fort Qu'Appelle	2767	1199	5	2
+Grenfell	2417	2066	5	2
+Indian Head	2533	1332	5	2
+Kipling	2100	2366	5	2
+Lumsden	2650	132	5	2
+Melville	2936	2183	6	2
+Oxbow	1233	2832	5	2
+Pilot Butte	2480	581	5	2
+Regina	2450	382	8	2
+Regina Beach	2791	20	5	2
+Southey	2933	499	5	2
+Wawota	1900	2966	4	2
+Weyburn	1667	1149	6	2
+White City	2433	632	5	2
+Culbertson	144	483	5	0
+Plentywood	775	438	5	0
+Bowbells	803	2754	4	1
+Crosby	914	1705	5	1
+Kenmare	675	2917	5	1
+Ray	344	1835	5	1
+Stanley	317	2610	5	1
+Tioga	397	2062	5	1
+Williston	147	1382	7	1

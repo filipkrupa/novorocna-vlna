@@ -1,0 +1,57 @@
+Bengo	Benguela	Cuanza Norte	Icolo e Bengo Province	Kwanza Sul	Luanda
+Zenza do Itombe	2713	2211	0	2
+Quilombo quía Puto	2917	2713	0	2
+São Pedro da Quilemba	2317	2791	0	2
+N'dalatando	2702	2912	8	2
+Muxima	2480	1958	6	0
+Massangano	2372	2258	0	2
+Golungo Alto	2867	2767	7	2
+Dondo	2315	2428	7	2
+Demba Chio	2148	2037	0	0
+Dange ya Menha	2468	2653	0	2
+Cêrca	2941	2569	0	2
+Catete	2894	1688	0	3
+Cassoneca	2757	1853	0	0
+Canhoca	2750	2683	0	2
+Cambondo	2837	2664	0	2
+Calumbo	2853	1419	9	0
+Caculo Cahango	2699	2068	0	0
+Cabuta	2164	2863	0	4
+Cabo Ledo	2344	1239	0	0
+Bom Jesus	2833	1567	0	0
+Barra do Cuanza	2691	1137	0	5
+Ucu Seles	588	2307	7	4
+Sumbe	794	1844	8	4
+Cassanje	942	2954	0	4
+Quirimbo	1326	2258	0	4
+Quilenda	533	2133	6	4
+Quicombo	681	1817	0	4
+Quibala	1266	2980	7	4
+Porto Amboim	1267	1768	7	4
+Gangula	995	1913	0	4
+Munenga	1977	2637	0	4
+Mumbondo	1801	2120	0	0
+Gungo	187	2149	0	4
+Gabela	1149	2380	8	4
+Egito Praia	38	1764	0	1
+Ebo	950	2717	6	4
+Ebo	955	2695	0	4
+Dumbi	312	2853	0	4
+Dala Cachibo	1535	2646	0	4
+Cunjo	842	2564	0	4
+Condé	1155	2676	0	4
+Conda	891	2336	7	4
+Chindumbo	50	2467	7	1
+Capunda	867	2467	7	4
+Capolo	1609	1986	0	4
+Calulo	1999	2895	7	4
+Botera	384	2263	0	4
+Boa Entrada	1135	2330	0	4
+Assango	1018	2411	0	4
+Amboíva	473	2737	0	4
+Atóme	252	2498	0	4
+Quixinge	2039	2424	0	0
+Quilenda	1359	2336	0	4
+Zango	2988	1384	8	5
+Ramiros	2937	1046	8	5
+Caxicane	2779	1725	0	0

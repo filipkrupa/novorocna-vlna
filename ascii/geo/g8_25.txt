@@ -1,0 +1,129 @@
+Madhya Pradesh	Rajasthan	Uttar Pradesh
+Uniāra	2153	215	6	1
+Uniāra	1915	1026	6	1
+Udpura	734	975	6	1
+Tonk	2166	788	8	1
+Todaraisingh	2024	482	7	1
+Todabhim	2917	1817	7	1
+Tālera	1316	733	6	1
+Suwāsra	70	652	6	0
+Sunel	371	957	6	1
+Suket	646	1042	7	1
+Sītāmau	15	353	6	0
+Sironj	103	2691	7	0
+Sir Muttra	2515	2372	6	1
+Singoli	967	300	6	0
+Shivpuri	1424	2662	8	0
+Sheopur	1665	1696	7	0
+Shāmgarh	188	639	7	0
+Sawai Madhopur	2023	1344	8	1
+Sawar	1756	223	7	1
+Sapotra	2293	1752	6	1
+Sangod	927	1286	7	1
+Sāmbhar	2908	191	7	1
+Sabalgarh	2249	2408	7	0
+Rāwatbhāta	930	592	7	1
+Ratangarh	817	117	6	0
+Rāmpura	467	440	6	0
+Rāmganj Mandi	646	943	7	1
+Rājgarh	8	1733	7	0
+Rāghogarh	443	2198	7	0
+Pirāwa	155	1027	6	1
+Phulera	2874	242	7	1
+Panth Pīplia	195	6	6	0
+Niwai	2361	918	7	1
+Narwar	1644	2913	7	0
+Nārāyangarh	271	50	6	0
+Naraina	2791	206	6	1
+Nainwa	1771	850	7	1
+Morena	2499	2995	8	0
+Morak	727	956	6	1
+Manohar Thāna	240	1802	6	1
+Māngrol	1331	1510	7	1
+Mandsaur	72	70	8	0
+Māndalgarh	1194	72	7	1
+Manāsa	478	141	7	0
+Mālpura	2284	365	7	1
+Māchalpur	128	1317	6	0
+Leteri	60	2409	6	0
+Lālsot	2560	1329	7	1
+Lākheri	1672	1177	7	1
+Kumbhrāj	373	2048	7	0
+Kukdeshwar	483	268	6	0
+Kota	1183	839	9	1
+Kolāras	1219	2612	7	0
+Khilchipur	39	1578	6	0
+Khānpur	732	1396	6	1
+Khairāgarh	2944	2818	7	2
+Khairābād	660	931	6	1
+Kaithoon	1124	972	7	1
+Keshorai Pātan	1293	939	7	1
+Kekri	1971	150	7	1
+Kawāi	756	1735	6	1
+Karauli	2498	2028	7	1
+Kāpren	1405	1074	7	1
+Kānota	2871	948	6	1
+Kailāras	2305	2616	7	0
+Jora	2342	2809	7	0
+Jobner	2973	388	6	1
+Jhālrapātan	542	1172	7	1
+Jhālāwār	596	1165	7	1
+Jaipur	2920	788	9	1
+Jahāzpur	1620	276	7	1
+Jagnair	2864	2602	6	2
+Isāgarh	839	2883	6	0
+Indargarh	1728	1190	6	1
+Hindaun	2734	2035	8	1
+Guna	647	2311	8	0
+Garot	323	652	6	0
+Gangāpur	2472	1717	8	1
+Dhaulpur	2693	2880	8	1
+Deoli	1757	380	7	1
+Dekan	706	104	6	0
+Dausa	2890	1336	7	1
+Chhabra	665	1844	7	1
+Chechat	767	883	6	1
+Chaksu	2605	948	7	1
+Chāchaura	176	2000	7	0
+Būndi	1439	637	8	1
+Bijrauni	933	2644	6	0
+Bijolia	1161	323	6	1
+Bijaipur	2051	2371	6	0
+Bhawāni Mandi	416	836	7	0
+Bhānpura	513	747	7	0
+Begūn	983	0	7	1
+Bayāna	2908	2290	7	1
+Basi	2831	1049	7	1
+Baroda	1500	1650	6	0
+Chhipa Barod	624	1708	6	1
+Bāri	2647	2616	7	1
+Bārān	1100	1517	8	1
+Bāonlī	2326	1228	6	1
+Bānskhoh	2831	1152	6	1
+Bakāni	286	1237	6	1
+Badarwās	975	2565	6	0
+Atru	877	1661	6	1
+Ashoknagar	576	2731	7	0
+Āron	381	2417	7	0
+Anta	1150	1300	7	1
+Alīgarh	1965	1083	6	1
+Aklera	413	1567	7	1
+Net	1585	571	5	1
+Borkhera	1521	640	5	1
+Gandhīsāgar Colony	690	567	6	0
+Bagru	2811	547	7	1
+Jirapur	21	1376	7	0
+Soyatkalan	189	1178	6	0
+Lateri	61	2410	6	0
+Mahu Khurd	2469	1733	6	1
+Sātalkheri	652	998	6	1
+Kumbhkot	618	1001	6	1
+Kherlīganj	881	1668	6	1
+Bāda	2065	22	7	1
+Sarwar	2243	129	7	1
+Jora Khurd	2489	2976	7	0
+Jhundpura	2347	2501	6	0
+Bagrāna	2885	932	6	1
+Sumerganj Mandi	1730	1231	5	1
+Budhpura	1113	458	6	1
+Banasthali	2404	870	6	1

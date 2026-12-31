@@ -1,0 +1,53 @@
+Assam	Kachin State	Sagaing Region	Shan State	Yunnan
+Zhefang	267	2283	7	4
+Zhedao	819	2276	0	4
+Zhangfeng	191	1802	7	4
+Tengyue	995	2513	8	4
+Shangpa	2919	2952	7	4
+Ruidian	1532	2409	7	4
+Qushi	1217	2600	7	4
+Yingjiang	710	1937	7	4
+Mengmao	1	1865	8	4
+Mangshi	453	2570	7	4
+Luzhang	1973	2823	0	4
+Longshan	601	2704	7	4
+Liuku	1851	2856	7	4
+Jietou	1427	2653	7	4
+Houqiao	1324	2278	7	4
+Heshun	1017	2467	6	4
+Gudong	1342	2483	7	4
+Tuantian	711	2653	6	4
+Zhonghe	1056	2400	7	4
+Menghuan	435	2584	7	4
+Fengping	397	2518	7	4
+Nongzhang	616	1882	7	4
+Taiping	661	1853	7	4
+Beihai	1080	2577	7	4
+Hehua	970	2394	7	4
+Mangbang	932	2670	7	4
+Mazhan	1211	2484	7	4
+Mingguang	1493	2542	7	4
+Puchuan	703	2570	7	4
+Qingshui	939	2460	6	4
+Wuhe	859	2668	7	4
+Xinhua	753	2483	6	4
+Longling County	587	2689	8	4
+Lushui	1823	2859	8	4
+Sarupathar	2206	810	6	0
+Si In	245	1292	5	1
+Shwegu	227	791	7	1
+Panglong	101	2313	7	3
+Ngar Bat Gyi	177	805	5	1
+Nanyun	2980	169	5	2
+Myitkyina	1383	1396	7	1
+Mohnyin	778	369	7	1
+Mogaung	1305	935	7	1
+Lakang	661	1189	7	1
+Katha	175	341	7	2
+Indaw	221	142	6	2
+Hpākān	1614	315	7	1
+Hopin	991	527	7	1
+Bhamo	253	1234	7	1
+Danai	2359	720	7	1
+Tha Yet Kone	828	365	5	1
+Taik Tee	2271	70	5	2

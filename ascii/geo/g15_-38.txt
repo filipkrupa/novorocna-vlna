@@ -1,0 +1,50 @@
+Idaho	Montana
+Salmon	176	104	5	0
+Anaconda	1129	1058	6	1
+Belgrade	776	2823	6	1
+Big Sky	285	2632	5	1
+Black Eagle	2525	2722	5	1
+Boulder	1237	1879	5	1
+Bozeman	680	2961	7	1
+Butte	1004	1465	7	1
+Cascade	2271	2299	4	1
+Choteau	2812	1816	5	1
+Churchill	751	2696	5	1
+Clancy	1465	2014	5	1
+Clinton	1769	287	5	1
+Deer Lodge	1396	1270	5	1
+Dillon	216	1362	6	1
+East Helena	1590	2084	5	1
+East Missoula	1871	55	5	1
+Ennis	349	2270	5	1
+Fairfield	2615	2020	5	1
+Four Corners	660	2815	5	1
+Gallatin Gateway	592	2802	5	1
+Great Falls	2500	2699	7	1
+Helena	1593	1964	7	1
+King Arthur Park	667	2877	5	1
+Lincoln	1955	1318	5	1
+Manhattan	857	2668	5	1
+Missoula	1872	6	7	1
+Montana City	1538	2067	5	1
+Philipsburg	1332	706	5	1
+Seeley Lake	2179	515	5	1
+Sheridan	455	1803	4	1
+Sun Prairie	2537	2519	5	1
+Three Forks	892	2448	5	1
+Townsend	1319	2479	5	1
+Ulm	2431	2493	5	1
+Vaughn	2561	2454	4	1
+Virginia City	294	2054	4	1
+Walkerville	1034	1464	4	1
+Warm Springs	1181	1215	5	1
+Whitehall	871	1903	5	1
+Bonner-West Riverside	1877	113	5	1
+Malmstrom Air Force Base	2505	2817	5	1
+Helena Valley Northeast	1699	2048	5	1
+Helena Valley Northwest	1729	1937	5	1
+Helena Valley Southeast	1615	2078	6	1
+Helena Valley West Central	1663	1940	6	1
+Helena West Side	1597	1887	5	1
+South Hills	1557	2002	4	1
+The Silos	1389	2414	4	1

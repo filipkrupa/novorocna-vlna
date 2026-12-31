@@ -1,0 +1,5 @@
+Haapai	Vavau
+Tefisi	2370	2986	4	1
+Pangai	1185	2646	5	0
+Longomapu	2355	2942	4	1
+Fangale’ounga	1247	2677	5	0

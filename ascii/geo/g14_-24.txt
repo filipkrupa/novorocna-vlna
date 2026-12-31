@@ -1,0 +1,654 @@
+Connecticut	Maine	Massachusetts	New Hampshire	Rhode Island	Vermont
+North Andover	699	865	7	2
+Revere	408	988	7	2
+Alfred	1476	1282	5	1
+Berwick	1266	1135	5	1
+Hope	2265	2841	5	1
+Rockland	2104	2891	6	1
+Union	2211	2726	5	1
+Dalton	2416	305	5	3
+Stark	2601	575	4	3
+Quinebaug	24	50	5	0
+Aberdeen	345	850	5	2
+Abington	105	1055	6	2
+Acton	485	567	7	2
+Allston	358	874	7	2
+Amesbury	858	1070	6	2
+Andover	658	863	6	2
+Arlington	415	844	7	2
+Ashburnham	636	92	6	2
+Ashby	678	180	5	2
+Ashland	261	537	6	2
+Ashmont	283	931	7	2
+Auburn	195	164	6	2
+Auburndale	347	751	6	2
+Avon	131	959	6	2
+Ayer	561	410	5	2
+Back Bay	350	913	6	2
+Beacon Hill	359	932	6	2
+Beaconsfield	337	859	6	2
+Bedford	491	724	6	2
+Bellevue	288	855	6	2
+Bellingham	87	525	6	2
+Belmont	396	821	7	2
+Bemis	369	796	6	2
+Berlin	381	363	5	2
+Beverly	558	1120	7	2
+Beverly Cove	553	1146	7	2
+Billerica	558	731	7	2
+Blackstone	18	459	6	2
+Bolton	433	392	6	2
+Boston	358	940	9	2
+Boxborough	491	471	6	2
+Boxford	661	1003	5	2
+Boylston	392	296	6	2
+Brighton	350	844	7	2
+Brockton	83	982	7	2
+Brookline	332	879	7	2
+Burlington	505	804	7	2
+Cambridge	375	894	8	2
+Canton	158	855	7	2
+Carlisle	529	650	6	2
+Charlestown	378	938	7	2
+Charlton	136	30	6	2
+Chelmsford	600	633	7	2
+Chelsea	392	967	7	2
+Chestnut Hill	331	834	7	2
+Clarendon Hills	275	876	6	2
+Clinton	417	317	6	2
+Cochituate	321	636	6	2
+Cohasset	242	1196	6	2
+Concord	460	651	6	2
+Coolidge Corner	346	876	6	2
+Cordaville	269	476	5	2
+Danvers	575	1070	7	2
+Dedham	242	834	7	2
+Dorchester	297	925	7	2
+Douglas	54	260	6	2
+Dover	246	717	5	2
+Dracut	670	698	7	2
+Dudley	45	70	6	2
+Dunstable	675	517	5	2
+Duxbury	42	1328	6	2
+East Boston	375	961	7	2
+East Bridgewater	33	1041	6	2
+East Cambridge	367	920	6	2
+East Douglas	72	287	5	2
+East Pepperell	665	427	5	2
+East Somerville	387	916	6	2
+Easton	25	871	7	2
+Essex	632	1217	5	2
+Everett	408	946	7	2
+Fairmount	251	885	6	2
+Faneuil	356	837	5	2
+Fitchburg	583	198	7	2
+Foxborough	65	752	6	2
+Framingham	279	584	7	2
+Framingham Center	297	563	7	2
+Franklin	83	603	7	2
+Gardner	575	2	7	2
+Gloucester	614	1337	7	2
+Grafton	207	314	6	2
+Grove Hall	311	925	6	2
+Groveland	760	969	6	2
+Hamilton Worcester	256	232	6	2
+Hanson	75	1120	6	2
+Hanover	113	1188	6	2
+Harvard	500	417	6	2
+Haverhill	776	923	7	2
+Highland	285	843	6	2
+Hingham	242	1110	6	2
+Holbrook	155	991	6	2
+Holden	352	137	6	2
+Holliston	200	576	6	2
+Hopedale	131	459	6	2
+Hopkinton	229	477	5	2
+Hudson	392	434	6	2
+Hull	302	1092	6	2
+Hyde Park	256	876	7	2
+Ipswich	679	1159	6	2
+Jeffries Point	365	967	6	2
+Lancaster	456	327	6	2
+Lawrence	707	837	7	2
+Leicester	246	91	6	2
+Leominster	525	240	7	2
+Lexington	447	775	7	2
+Lincoln	426	696	6	2
+Littleton Common	546	525	5	2
+Lowell	633	684	8	2
+Lunenburg	595	275	5	2
+Lynn	467	1051	7	2
+Lynnfield	539	952	6	2
+Malden	425	934	7	2
+Manchester-by-the-Sea	578	1231	6	2
+Mansfield	33	781	7	2
+Marblehead	500	1142	7	2
+Marlborough	346	448	7	2
+Marshfield	92	1294	6	2
+Marshfield Hills	146	1260	5	2
+Mattapan	272	913	7	2
+Maynard	433	550	6	2
+Medfield	188	694	6	2
+Medford	418	894	7	2
+Medway	142	603	6	2
+Melrose	458	934	7	2
+Mendon	106	448	6	2
+Merrimac	831	998	6	2
+Methuen	726	809	7	2
+Middleton	595	984	6	2
+Milford	140	484	7	2
+Millbury	194	240	6	2
+Millis	168	642	6	2
+Millville	28	419	5	2
+Milton	250	934	7	2
+Milton Center	254	920	6	2
+Milton Upper Mills	261	905	6	2
+Milton Village	267	928	6	2
+Nahant	426	1081	5	2
+Natick	283	650	7	2
+Needham	283	767	7	2
+Newburyport	813	1123	6	2
+Newton	337	791	7	2
+Newton Center	331	800	5	2
+Newton Corner	361	805	6	2
+Newton Highlands	321	800	6	2
+Newton Lower Falls	329	746	5	2
+Newton Upper Falls	314	781	6	2
+Newtonville	350	796	6	2
+Nonantum	363	798	6	2
+Norfolk	120	675	6	2
+North Brighton	358	862	6	2
+North Pembroke	93	1207	5	2
+North Reading	575	921	6	2
+North Scituate	219	1214	6	2
+Northborough	320	359	6	2
+Northbridge	151	350	6	2
+Norwell	162	1206	6	2
+Norwood	195	800	7	2
+Oak Hill Park	295	814	6	2
+Orient Heights	388	996	6	2
+Oxford	117	135	6	2
+Paxton	311	72	6	2
+Peabody	528	1071	7	2
+Pepperell	666	412	5	2
+Pinehurst	529	772	6	2
+Plainville	4	667	6	2
+Princeton	449	123	5	2
+Provincetown	53	1814	5	2
+Quincy	253	998	7	2
+Randolph	163	959	7	2
+Reading	526	905	7	2
+Readville	240	863	6	2
+Reservoir	335	852	6	2
+Rockland	131	1084	6	2
+Rockport	656	1380	6	2
+Roslindale	291	876	7	2
+Rowley	717	1121	5	2
+Roxbury Crossing	331	909	6	2
+Rutland	370	52	5	2
+Salem	520	1104	7	2
+Salisbury	842	1139	6	2
+Saugus	465	990	7	2
+Savin Hill	313	942	6	2
+Scituate	196	1274	6	2
+Sharon	124	821	6	2
+Sherborn	239	630	6	2
+Shirley	544	350	5	2
+Shrewsbury	296	287	7	2
+Somerville	388	900	7	2
+South Ashburnham	610	61	5	2
+South Lancaster	445	313	5	2
+South Peabody	510	1051	7	2
+Southborough	306	475	6	2
+Spencer	244	8	6	2
+Sterling	438	239	6	2
+Stoneham	480	900	7	2
+Stoughton	125	898	7	2
+Stow	437	494	6	2
+Sudbury	383	584	6	2
+Suffolk Downs Station	390	1002	6	2
+Sunderland	245	228	6	2
+Sutton	150	237	6	2
+Swampscott	471	1082	6	2
+Ten Hills	397	913	6	2
+Tewksbury	611	766	7	2
+Thompsonville	315	816	5	2
+Topsfield	638	1050	5	2
+Townsend	667	295	5	2
+Tyngsboro	677	575	6	2
+Uphams Corner	317	939	6	2
+Upton	175	398	5	2
+Uxbridge	77	370	6	2
+Wakefield	506	927	7	2
+Walpole	142	751	6	2
+Waltham	376	764	7	2
+Watertown	371	817	7	2
+Wayland	363	639	6	2
+Webster	50	120	6	2
+Wellesley	296	707	7	2
+Wenham	604	1109	6	2
+West Boylston	367	214	6	2
+West Bridgewater	19	992	6	2
+West Concord	458	605	6	2
+West Newbury	801	1010	6	2
+West Newton	350	767	6	2
+West Somerville/Davis Square	396	877	6	2
+West Roxbury	279	850	7	2
+Westborough	270	384	6	2
+Westford	579	562	7	2
+Westminster	546	89	6	2
+Weston	367	697	6	2
+Westwood	214	775	6	2
+Weymouth	221	1060	7	2
+Whitinsville	111	334	6	2
+Whitman	81	1064	6	2
+Wilmington	546	826	7	2
+Winchester	452	863	7	2
+Winter Hill	396	901	6	2
+Winthrop	375	1017	6	2
+Woburn	479	848	7	2
+Worcester	263	198	8	2
+Wrentham	67	672	6	2
+Acton	1534	1090	5	1
+Albion	2532	2557	5	1
+Alna	2106	2396	4	1
+Andover	2636	1249	5	1
+Anson	2798	2111	5	1
+Appleton	2289	2749	5	1
+Arundel	1383	1522	5	1
+Athens	2923	2327	5	1
+Auburn	2098	1769	7	1
+Augusta	2311	2221	6	1
+Avon	2806	1729	4	1
+Bath	1911	2179	6	1
+Belfast	2426	2994	6	1
+Belgrade	2447	2167	5	1
+Benton	2586	2449	5	1
+Bethel	2404	1209	5	1
+Biddeford	1493	1547	7	1
+Boothbay	1876	2366	5	1
+Boothbay Harbor	1852	2372	5	1
+Bowdoinham	2010	2102	5	1
+Bremen	2001	2571	5	1
+Bridgton	2055	1287	5	1
+Bristol	1958	2491	5	1
+Brooks	2550	2879	5	1
+Brownfield	1938	1091	5	1
+Brunswick	1915	2035	6	1
+Buckfield	2290	1635	5	1
+Burnham	2693	2572	5	1
+Buxton	1638	1481	6	1
+Camden	2210	2935	5	1
+Canaan	2762	2439	5	1
+Canton	2441	1684	5	1
+Cape Neddick	1194	1379	5	1
+Carthage	2624	1527	4	1
+Casco	2007	1477	4	1
+Chelsea	2250	2283	5	1
+Chesterville	2551	1914	5	1
+China	2479	2483	6	1
+Chisholm	2481	1800	5	1
+Clinton	2638	2497	5	1
+Corinna	2921	2738	5	1
+Cornish	1805	1199	5	1
+Cornville	2837	2327	5	1
+Cumberland Center	1796	1741	5	1
+Cushing	2019	2760	5	1
+Damariscotta	2033	2481	5	1
+Denmark	1970	1197	5	1
+Detroit	2793	2703	5	1
+Dixfield	2534	1544	5	1
+Dixmont	2680	2837	5	1
+Edgecomb	1958	2369	5	1
+Eliot	1153	1200	6	1
+Embden	2918	2133	5	1
+Etna	2821	2889	5	1
+Fairfield	2588	2401	5	1
+Falmouth	1730	1758	5	1
+Falmouth Foreside	1735	1792	5	1
+Farmingdale	2245	2229	5	1
+Farmington	2671	1849	6	1
+Fayette	2409	1966	5	1
+Freedom	2530	2702	4	1
+Freeport	1857	1897	5	1
+Friendship	1984	2666	5	1
+Fryeburg	2016	1019	5	1
+Gardiner	2230	2225	6	1
+Gorham	1680	1556	6	1
+Gray	1886	1668	5	1
+Greene Village	2190	1860	6	1
+Greenwood	2318	1349	5	1
+Hallowell	2286	2209	5	1
+Harmony	2974	2454	5	1
+Harpswell Center	1802	2016	6	1
+Harrison	2110	1321	5	1
+Hartford	2373	1653	5	1
+Hartland	2883	2552	5	1
+Hebron	2198	1594	5	1
+Hiram	1879	1197	5	1
+Hollis Center	1605	1407	6	1
+Jackson	2615	2879	4	1
+Jay	2504	1784	6	1
+Jefferson	2207	2547	5	1
+Kennebunk	1384	1455	6	1
+Kennebunkport	1362	1523	5	1
+Kingfield	2959	1846	5	1
+Kittery Point	1083	1290	5	1
+Kittery	1088	1264	6	1
+Lake Arrowhead	1664	1265	5	1
+Lebanon	1395	1149	6	1
+Leeds	2303	1880	5	1
+Lewiston	2100	1785	7	1
+Liberty	2389	2697	5	1
+Limerick	1688	1206	5	1
+Limington	1732	1289	5	1
+Lincolnville	2281	2991	5	1
+Lisbon	2031	1895	6	1
+Lisbon Falls	1996	1939	6	1
+Little Falls	1731	1572	4	1
+Livermore	2384	1751	5	1
+Livermore Falls	2475	1812	5	1
+Lovell	2127	1108	5	1
+Madison	2798	2120	5	1
+Manchester	2325	2140	5	1
+Mechanic Falls	2112	1608	5	1
+Mercer	2678	2064	4	1
+Mexico	2561	1455	5	1
+Minot	2086	1680	5	1
+Monmouth	2239	1964	6	1
+Monroe	2615	2982	5	1
+Morrill	2443	2851	5	1
+Mount Vernon	2501	2012	5	1
+New Gloucester	1963	1717	6	1
+New Portland	2884	1903	5	1
+New Sharon	2639	1984	5	1
+New Vineyard	2804	1879	5	1
+Newcastle	2035	2463	4	1
+Newport	2835	2726	5	1
+Newfield	1648	1153	5	1
+Nobleboro	2080	2515	5	1
+Norridgewock	2713	2209	5	1
+North Bath	1935	2184	6	1
+North Berwick	1304	1267	5	1
+North Windham	1834	1562	6	1
+Norway	2214	1455	5	1
+Oakland	2540	2278	5	1
+Ogunquit	1249	1401	5	1
+Old Orchard Beach	1517	1622	6	1
+Owls Head	2082	2943	5	1
+Oxford	2132	1507	5	1
+Palermo	2408	2528	5	1
+Palmyra	2846	2641	5	1
+Paris	2260	1499	6	1
+Parsonsfield	1727	1071	5	1
+Peru	2507	1595	5	1
+Phippsburg	1821	2185	5	1
+Pittsfield	2783	2617	5	1
+Pittston	2222	2244	5	1
+Plymouth	2767	2790	5	1
+Poland	2061	1606	6	1
+Porter	1796	1067	5	1
+Portland	1657	1741	7	1
+Randolph	2230	2233	5	1
+Raymond	1901	1530	6	1
+Readfield	2388	2033	5	1
+Richmond	2087	2201	5	1
+Rockport	2185	2924	5	1
+Rome	2585	2131	5	1
+Rumford	2554	1449	6	1
+Sabattus	2120	1892	6	1
+Saco	1501	1557	6	1
+Saint Albans	2910	2590	5	1
+Saint George	2016	2801	5	1
+Sanford	1439	1226	7	1
+Scarborough	1578	1678	6	1
+Searsmont	2362	2805	5	1
+Shapleigh	1541	1152	5	1
+Sidney	2413	2271	5	1
+Skowhegan	2765	2281	6	1
+Smithfield	2630	2171	5	1
+Solon	2950	2142	5	1
+Somerville	2309	2511	4	1
+South Berwick	1235	1190	6	1
+South Bristol	1864	2439	5	1
+South Eliot	1108	1222	5	1
+South Paris	2224	1487	5	1
+South Portland	1641	1759	7	1
+South Portland Gardens	1639	1685	7	1
+South Sanford	1411	1257	6	1
+South Thomaston	2051	2872	5	1
+South Windham	1736	1576	5	1
+Southport	1841	2341	4	1
+Springvale	1467	1206	5	1
+Starks	2731	2034	4	1
+Steep Falls	1794	1347	5	1
+Stetson	2892	2857	5	1
+Strong	2808	1779	5	1
+Sumner	2392	1562	5	1
+Temple	2685	1774	4	1
+Thomaston	2079	2818	5	1
+Thorndike	2578	2724	5	1
+Topsham	1928	2024	6	1
+Troy	2665	2759	5	1
+Turner	2256	1744	6	1
+Vassalboro	2459	2322	6	1
+Vienna	2533	2015	4	1
+Waldo	2513	2924	5	1
+Waldoboro	2095	2624	5	1
+Warren	2120	2760	6	1
+Washington	2274	2633	5	1
+Waterboro	1536	1285	6	1
+Waterville	2552	2368	6	1
+Wayne	2349	1934	5	1
+Wells Beach Station	1324	1409	6	1
+West Paris	2324	1426	5	1
+West Scarborough	1570	1612	7	1
+Westbrook	1677	1629	6	1
+Westport	1899	2292	5	1
+Whitefield	2170	2375	5	1
+Wilton	2593	1772	5	1
+Windsor	2311	2419	5	1
+Winslow	2547	2379	6	1
+Winthrop	2305	2023	5	1
+Wiscasset	2003	2334	5	1
+Woolwich	1919	2199	5	1
+Yarmouth	1801	1813	6	1
+York Beach	1171	1391	6	1
+York Harbor	1137	1354	5	1
+Albany	1958	832	4	3
+Alexandria	1611	207	5	3
+Alton	1452	782	4	3
+Amherst	861	375	4	3
+Andover	1437	177	5	3
+Antrim	1031	61	5	3
+Ashland	1695	369	5	3
+Atkinson	838	853	6	3
+Auburn	1005	652	6	3
+Barnstead	1334	707	6	3
+Barrington	1223	953	6	3
+Bath	2167	34	5	3
+Bedford	946	484	7	3
+Belmont	1445	522	5	3
+Berlin	2469	815	6	3
+Bethlehem	2280	312	5	3
+Boscawen	1315	379	6	3
+Bow Bog	1121	489	6	3
+Brentwood	979	927	5	3
+Bridgewater	1638	264	5	3
+Bristol	1591	263	5	3
+Brookfield	1559	935	4	3
+Brookline	735	342	6	3
+Candia	1078	723	6	3
+Canterbury	1337	435	5	3
+Carroll	2298	459	4	3
+Center Harbor	1710	540	5	3
+Center Ossipee	1755	848	4	3
+Chester	957	743	6	3
+Chichester	1249	600	5	3
+Colebrook	2894	504	5	3
+Columbia	2852	448	5	3
+Concord	1208	462	7	3
+Contoocook	1222	286	5	3
+Conway	1979	880	5	3
+Danbury	1526	138	5	3
+Danville	913	876	6	3
+Deering	1073	155	5	3
+Deerfield	2231	383	6	3
+Derry	881	673	7	3
+Derry Village	892	688	7	3
+Dover	1198	1126	7	3
+Durham	1134	1074	6	3
+East Concord	1242	462	7	3
+East Kingston	926	983	5	3
+East Merrimack	868	517	6	3
+Effingham	1761	1004	5	3
+Epping	1033	926	5	3
+Epsom	1223	668	6	3
+Exeter	981	1052	6	3
+Farmington	1390	935	6	3
+Francestown	988	187	5	3
+Franconia	2227	252	5	3
+Franklin	1444	353	6	3
+Freedom	1812	964	5	3
+Fremont	991	857	6	3
+Gilford	1548	593	6	3
+Gilmanton	1424	585	5	3
+Goffstown	1020	400	5	3
+Gorham	2388	827	5	3
+Grafton	1559	56	5	3
+Greenfield	951	128	5	3
+Greenland	1036	1167	5	3
+Greenville	767	188	5	3
+Groveton	2599	489	5	3
+Hampstead	875	819	6	3
+Hampton	938	1161	6	3
+Hampton Beach	907	1188	5	3
+Hampton Falls	916	1136	5	3
+Henniker	1180	178	5	3
+Hill	1524	299	5	3
+Holderness	1732	412	5	3
+Hollis	743	408	6	3
+Hooksett	1097	535	6	3
+Hopkinton	1191	325	6	3
+Hudson	765	560	6	3
+Jackson	2144	819	5	3
+Jefferson	2419	525	5	3
+Kensington	927	1056	5	3
+Kingston	936	947	6	3
+Laconia	1528	530	6	3
+Lancaster	2489	431	5	3
+Lee	1123	989	6	3
+Lincoln	2046	330	5	3
+Lisbon	2213	89	5	3
+Litchfield	844	520	6	3
+Littleton	2306	230	6	3
+Londonderry	865	626	6	3
+Loudon	1286	533	4	3
+Lyndeborough	908	234	5	3
+Madbury	1169	1076	5	3
+Madison	1899	852	5	3
+Manchester	996	545	8	3
+Mason	744	231	5	3
+Meredith	1658	500	5	3
+Merrimack	865	507	7	3
+Milan	2573	815	5	3
+Milford	835	351	6	3
+Milton	1410	1012	4	3
+Mont Vernon	895	326	5	3
+Moultonborough	1755	603	6	3
+Nashua	765	532	7	3
+New Boston	976	306	6	3
+New Castle	1072	1283	5	3
+New Durham	1437	828	5	3
+New Ipswich	748	146	6	3
+New London	1414	15	5	3
+Newington	1100	1166	5	3
+Newmarket	1083	1065	6	3
+Newton	870	966	6	3
+North Conway	2054	872	5	3
+North Hampton	973	1170	6	3
+North Woodstock	2030	314	4	3
+Northfield	1433	408	6	3
+Northumberland	2563	441	5	3
+Northwood	1194	849	6	3
+Nottingham	1115	900	6	3
+Ossipee	1685	883	6	3
+Pelham	735	675	6	3
+Pembroke	1147	542	6	3
+Peterborough	871	48	5	3
+Pinardville	994	493	6	3
+Pittsfield	1306	676	5	3
+Plaistow	836	905	6	3
+Plymouth	1757	312	6	3
+Portsmouth	1077	1242	7	3
+Raymond	1036	817	5	3
+Rochester	1305	1024	7	3
+Rollinsford	1236	1180	5	3
+Rumney	1805	187	5	3
+Rye	1013	1229	6	3
+Salem	788	799	7	3
+Salisbury	1380	283	5	3
+Sanbornton	1489	418	5	3
+Sanbornville	1554	969	5	3
+Sandown	929	813	6	3
+Sandwich	1790	589	5	3
+Seabrook	895	1129	6	3
+Seabrook Beach	887	1184	5	3
+Somersworth	1262	1135	6	3
+South Hampton	881	1037	5	3
+South Hooksett	1026	565	6	3
+Strafford	1327	816	6	3
+Stratford	2655	444	5	3
+Stratham Station	1053	1105	6	3
+Sugar Hill	2215	200	4	3
+Suncook	1131	547	6	3
+Sutton	1334	49	5	3
+Tamworth	1860	737	5	3
+Temple	818	149	5	3
+Thornton	1893	324	5	3
+Tilton	1442	411	5	3
+Tuftonboro	1696	778	5	3
+Wakefield	1568	970	6	3
+Warren	1923	108	5	3
+Waterville Valley	1950	500	4	3
+Weare	1095	269	6	3
+Webster	1329	282	5	3
+Wentworth	1872	86	5	3
+Whitefield	2373	390	5	3
+Wilmot	1452	86	5	3
+Wilton	843	265	5	3
+Windham	801	696	6	3
+Wolfeboro	1584	793	5	3
+Woodstock	1978	315	5	3
+Woonsocket	3	485	7	4
+Guildhall	2565	440	4	5
+Island Pond	2815	120	5	5
+Lunenburg	2463	318	5	5
+South Duxbury	23	1317	5	2
+Groton	611	425	5	2
+Carmel	2798	2949	5	1
+Phillips	2823	1660	5	1
+West Kennebunk	1409	1419	5	1
+Dayton	1550	1424	5	1
+Brunswick Station	1887	2067	4	1
+Braintree	204	998	7	2
+Green Harbor-Cedar Crest	75	1342	5	2
+Hillsborough	1114	101	5	3
+Tilton-Northfield	1443	406	5	3
+Mansfield Center	23	782	6	2
+Millis-Clicquot	165	646	6	2
+Ocean Bluff-Brant Rock	102	1343	6	2
+Devens	545	387	5	2
+Allston/Brighton	356	858	6	2
+Mission Hill	334	892	6	2
+Woodstock	2375	1392	5	1
+VA Boston Healthcare System, Brockton Campus	366	941	6	2
+Allenstown	1157	595	0	3
+Kendall Square	365	914	6	2
+Back of the Hill	329	889	6	2
+Brook Farm	289	837	6	2
+Lower Allston	365	874	6	2
+West Cambridge/Harvard Square	372	881	6	2
+Tufts University	407	881	6	2
+Watertown Square	365	815	6	2
+West Fens	343	902	6	2

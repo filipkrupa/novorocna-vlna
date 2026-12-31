@@ -1,0 +1,4 @@
+Fakaofo	Nukunonu	Swains Island
+Taulaga	945	2912	3	2
+Fale old settlement	2615	2753	3	0
+Nukunonu	2800	2152	4	1

@@ -1,0 +1,7 @@
+Lakes	Northern Bahr al Ghazal	Warrap	Western Bahr al Ghazal
+Wau	1701	990	8	3
+Aweil	2762	392	7	1
+Tonj	1274	1677	6	2
+Rumbek	806	2677	7	0
+Kuacjok	2303	980	7	2
+Gogrial	2533	1100	7	2

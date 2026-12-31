@@ -1,0 +1,43 @@
+	Da Nang City	Quang Ngai	Thừa Thiên Huế Province
+Tư Nghĩa	85	826	0	2
+Trà My	340	221	6	1
+Trà Bồng	256	517	0	2
+Tiên Phước	488	307	0	1
+Đại Tân	833	50	6	1
+Tân Hiệp	950	500	5	0
+Tam Kỳ	574	474	8	1
+Sơn Tịnh	159	796	0	2
+Sơn Hà	42	470	0	2
+Đông Phú	674	220	7	1
+Quảng Ngãi	120	792	8	2
+Đại Đồng	874	21	6	1
+Đại Cường	850	83	6	1
+Đại Quang	867	50	6	1
+Nghĩa Hành	46	777	0	2
+Mỹ Lại	188	889	7	2
+Mỹ Khê	150	900	7	2
+Hoi An	879	335	7	1
+Hòa Vang	988	139	0	1
+Hiệp Đức	582	114	6	1
+Hà Lam	739	351	0	1
+Hải Châu	917	133	8	1
+Duy Xuyên	829	260	0	1
+Điện Bàn	889	254	8	1
+Da Nang	1068	221	9	1
+Đại Lộc	882	121	6	1
+Bình Sơn	298	761	0	2
+An Hải	1067	233	7	1
+An Hà	583	483	6	1
+Lăng Cô	1239	80	6	3
+Thanh Khê	1071	191	8	1
+Cẩm Lệ	1018	204	7	1
+Sơn Trà	1061	233	7	1
+Liên Chiểu	1073	158	0	1
+Ngũ Hành Sơn	1016	253	0	1
+Hòa Cường	1043	182	8	1
+Núi Thành	432	659	7	1
+Phú Ninh	555	411	0	1
+Tây Trà	169	360	0	2
+Lý Sơn	372	1119	7	2
+Tra Que Vegetable Village	902	339	6	1
+Đại Nghĩa	879	89	6	1

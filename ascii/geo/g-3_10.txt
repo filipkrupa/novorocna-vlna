@@ -1,0 +1,16 @@
+Katavi	Northern Province	Rukwa	Songwe	Tanganyika
+Kituku	1418	206	7	4
+Usevia	1900	1233	6	0
+Sumbawanga	1033	1617	8	2
+Nkove	1050	850	6	2
+Namanyere	1483	1050	7	2
+Mpanda	2656	1070	8	0
+Mlowo	0	2983	7	3
+Matai	700	1517	7	2
+Laela	433	2050	6	2
+Kirando	1583	600	7	2
+Karema	2179	439	6	0
+Inyonga	2283	2067	6	0
+Chala	1417	1267	7	2
+Mpulungu	238	1114	7	1
+Mbala	160	1366	7	1

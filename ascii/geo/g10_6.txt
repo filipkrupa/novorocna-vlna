@@ -1,0 +1,14 @@
+Al Marj	Al Wahat	Banghazi	Surt
+Qaryat Sulūq	1668	2252	7	2
+Sulţān	1094	2223	5	2
+Qamīnis	1658	2017	6	2
+Jardas al ‘Abīd	2303	2986	6	0
+Daryānah	2348	2309	6	2
+Benghazi	2115	2069	9	2
+Az Zuwaytīnah	952	2120	7	1
+Tūkrah	2534	2579	6	0
+Al Marj	2493	2829	7	0
+Al Abyār	2190	2597	7	0
+Ajdabiya	755	2226	8	1
+Al Burayqah	406	1574	7	1
+Bin Jawwād	804	77	6	3

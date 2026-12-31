@@ -1,0 +1,75 @@
+	Central Province	North Central Province	North Western Province	Northern Province	Sabaragamuwa Province	Southern Province	Tamil Nadu	Uva Province	Western Province
+Udangudi	2429	30	7	7
+Tiruchchendur	2497	119	7	7
+Sawyerpuram	2682	27	6	7
+Korampallam	2775	92	5	7
+Kayalpattinam	2571	120	7	7
+Eral	2626	23	6	7
+Arumuganeri	2569	91	7	7
+Thoothukudi	2767	134	8	7
+Kānam	2543	57	5	7
+Attimarappatti	2740	105	7	7
+Muttayyāpuram	2750	131	7	7
+Vīrapāndiyanpattanam	2519	118	6	7
+Kumaragiri	2745	52	6	7
+Sankaraperi	2839	105	7	7
+Mappilaiurani	2836	135	7	7
+Milavittan	2819	91	7	7
+Welisara	1028	1901	7	9
+Wattala	989	1892	7	9
+Vavuniya	2751	2497	7	4
+Unawatuna	21	2250	5	6
+Tangalle	23	2797	6	6
+Talawakele	937	2658	5	1
+Sigiriya	1949	2750	5	1
+Ratnapura	686	2404	7	5
+Puttalam	2036	1828	7	3
+Pita Kotte	891	1901	8	9
+Peliyagoda	968	1884	7	9
+Panadura	713	1903	7	9
+Nuwara Eliya	971	2783	7	1
+Negombo	1208	1836	8	9
+Mulleriyawa	933	1930	7	9
+Dehiwala-Mount Lavinia	840	1871	8	9
+Moratuwa	773	1882	8	9
+Minuwangoda	1166	1953	6	9
+Mihintale	2359	2510	6	2
+Mawalgama	915	2130	5	9
+Matale	1470	2622	7	1
+Mannar	2989	1878	7	4
+Maharagama	848	1927	8	9
+Kurunegala	1484	2368	7	3
+Kuliyapitiya	1469	2040	6	3
+Sri Jayewardenepura Kotte	883	1907	8	9
+Kotikawatta	927	1909	7	9
+Kolonnawa	933	1885	7	9
+Kelaniya	955	1922	7	9
+Kegalle	1252	2344	6	5
+Katunayaka	1170	1888	7	9
+Kandy	1291	2634	8	1
+Kandana	1048	1894	7	9
+Kalutara	583	1959	7	9
+Kadugannawa	1255	2524	5	1
+Ja Ela	1074	1892	7	9
+Horana South	716	2063	6	9
+Homagama	844	2002	7	9
+Hikkaduwa	141	2101	5	6
+Hendala	991	1883	7	9
+Hatton	892	2596	6	1
+Haputale	766	2951	6	8
+Hanwella Ihala	901	2085	7	9
+Gampola	1164	2570	7	1
+Gampaha	1090	1993	6	9
+Galle	46	2210	7	6
+Dambulla	1860	2652	7	1
+Colombo	935	1849	9	9
+Chilaw	1576	1795	7	3
+Beruwala	479	1983	7	9
+Bentota	426	1996	7	6
+Beliatta	50	2733	7	6
+Battaramulla South	896	1918	7	9
+Anuradhapura	2312	2413	7	2
+Ambalangoda	236	2054	7	6
+Horawala Junction	481	2127	6	9
+Urawatawangoda	53	2843	5	6
+Padaviya Divisional Secretariat	2845	2763	0	0

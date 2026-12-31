@@ -1,0 +1,3 @@
+Northwest Territories
+Fort McPherson	1439	115	4	0
+Inuvik	2362	1272	5	0

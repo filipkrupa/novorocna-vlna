@@ -1,0 +1,4 @@
+Zabaykalskiy (Transbaikal) Kray
+Tupik	428	2942	5	0
+Chara	2903	1259	5	0
+Novaya Chara	2797	1269	6	0

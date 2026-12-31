@@ -1,0 +1,24 @@
+Al-Hasakah	Anbar	Deir ez-Zor	Raqqa
+Rāwah	1482	2919	6	1
+Al Qā’im	1393	1989	7	1
+Ar Ruţbah	37	1286	7	1
+‘Anah	1369	2982	7	1
+Al Karāmah	2869	278	0	3
+Mūḩ Ḩasan	2233	1317	0	2
+Subaykhān	1853	1600	7	2
+Al Jalā’	1633	1841	0	2
+Markadah	2746	1753	0	0
+Ma‘dān	2755	598	0	3
+Khushām	2301	1289	0	2
+Dhībān	2015	1510	0	2
+Deir ez-Zor	2336	1141	8	2
+At Tibnī	2612	818	0	2
+As Sūsah	1534	1958	6	2
+As Sabkhah	2812	263	0	3
+Ar Raqqah	2953	8	9	3
+Al Mayādīn	2020	1452	7	2
+Al Buşayrah	2156	1427	0	2
+Al ‘Ashārah	1921	1560	0	2
+Ālbū Kamāl	1452	1919	7	2
+Hajīn	1695	1831	7	2
+Al Kasrah	2567	920	0	2

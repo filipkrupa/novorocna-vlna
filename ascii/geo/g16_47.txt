@@ -1,0 +1,17 @@
+Sakhalin Oblast
+Vostok	977	1916	5	0
+Vostochnyy	272	1625	5	0
+Vakhrushev	994	1859	5	0
+Uglegorsk	1080	1069	6	0
+Udarnyy	1115	1139	4	0
+Tymovskoye	2848	1663	6	0
+Tikhmenevo	1201	1893	5	0
+Smirnykh	1746	1834	6	0
+Shakhtërsk	1168	1116	6	0
+Poronaysk	1220	2091	6	0
+Makarov	626	1779	6	0
+Leonidovo	1287	1872	5	0
+Krasnogorsk	412	1093	5	0
+Gastello	1102	1944	5	0
+Boshnyakovo	1651	1176	5	0
+Aleksandrovsk-Sakhalinskiy	2896	1163	6	0

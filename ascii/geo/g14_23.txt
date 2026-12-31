@@ -1,0 +1,25 @@
+Shymkent	Talas Region	Turkistan	Zhambyl
+Pokrovka	736	2610	6	1
+Bakai-Ata	493	2924	0	1
+Kyzyl-Adyr	620	2589	6	1
+Zhangatas	1563	732	7	3
+Taraz	898	2373	8	3
+Turar Ryskulov	533	1350	6	2
+Tyul’kubas	486	1296	6	2
+Temirlanovka	600	258	6	2
+Shymkent	310	600	9	0
+Sayram	303	758	0	2
+Sastobe	553	998	6	2
+Karatau	1180	1459	7	3
+Zhabagly	438	1478	5	2
+Sarykemer	1009	2510	6	3
+Lenger	182	886	7	2
+Kokterek	494	1255	5	2
+Sholakkorgan	1765	179	6	2
+Shayan	1034	380	6	2
+Bauyrzhan Momyshuly	614	1770	0	3
+Aksu	422	827	7	2
+Bayzhansay	1167	915	5	2
+Asa	1037	2147	0	3
+Chiganak	2831	1002	5	3
+Shubarsu	486	409	7	2

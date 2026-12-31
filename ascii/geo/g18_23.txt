@@ -1,0 +1,20 @@
+North Kazakhstan	Omsk Oblast	Tyumen Oblast
+Vozvyshenka	435	1942	0	0
+Smirnovo	515	427	6	0
+Petropavl	873	151	8	0
+Bulayevo	906	1442	6	0
+Bishkul	778	100	6	0
+Vikulovo	2817	1606	6	2
+Uspenka	2802	227	5	2
+Sladkovo	1528	1339	5	2
+Novoseleznëvo	1682	206	5	2
+Rostovka	1384	2889	6	1
+Poltavka	363	2762	6	1
+Nazyvayevsk	1569	2357	6	1
+Moskalënki	938	2936	6	1
+Krutinka	2006	2508	6	1
+Kazanskoye	1646	227	6	2
+Isil’kul’	912	2272	7	1
+Ishim	2113	487	7	2
+Bol’shoye Sorokino	2636	818	0	2
+Abatskoye	2288	1454	6	2

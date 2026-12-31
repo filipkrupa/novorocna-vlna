@@ -1,0 +1,256 @@
+Bago Region	Chiang Mai	Kanchanaburi	Kayin State	Lamphun	Mae Hong Son	Mon	Tak	Yangon
+Zwe Bar Kone Tan	1532	358	5	8
+Za Yat Kwin	2152	313	6	8
+Ywar Thit Gyi	1622	421	5	8
+Ywar Tan Shey	1643	81	5	8
+Ye Mun	2143	283	6	8
+Yae Kyaw	1780	9	5	8
+Yae Kyaw	1701	342	5	8
+Ye Chaung Wa	1713	140	5	8
+Ye	246	1855	7	6
+Wet Kaik	1374	233	6	8
+Wea Gyi	1639	461	5	8
+Waw	2477	678	7	0
+War Net Kone	2130	269	6	8
+War Ba Lauk Thauk	1517	171	6	8
+U Yin	1614	415	5	8
+Htu Gyi	1697	101	5	8
+Thongwa	1760	525	7	8
+Thin Gan Kyun Gyi	1957	155	7	8
+Thea Kone Tan	1461	205	5	8
+Tha Yet Taw	1506	263	5	8
+Tha Yet Pin Chaung	1913	339	5	8
+Taung Kone	1457	315	5	8
+Thaton	1919	1370	8	6
+Thanhlyin	1782	247	7	8
+Thanbyuzayat	969	1727	7	6
+Thanatpin	2291	575	7	0
+Tha Min Chan	1488	238	5	8
+Tha Khut Pin	1606	229	5	8
+Tha Pyay Kone	1733	141	6	8
+Taw Pyar	1486	221	5	8
+Taw Lan	1453	239	5	8
+Taw Kha Lu	1486	278	5	8
+Taukkyan	2044	136	6	8
+Htan Ta Pin	1492	206	5	8
+Kone Ta La Paung	2008	150	7	8
+Thanlyin	1769	245	7	8
+Sitpin	1955	231	5	8
+Sinpon	1954	199	5	8
+Shwe Lin Ban	1897	68	7	8
+Shwegyin	2921	877	7	0
+Shan Te Gyi Upper	2037	303	5	8
+Seik Gyi	1404	22	5	8
+Seikgyi	1759	116	6	8
+San Kauk	1533	2	5	8
+Saing Di Kone	2123	350	5	8
+Sar Ta Lin	2062	308	6	8
+Sar Taing Hmut	1537	250	5	8
+Sar Bu Taung	2213	230	6	8
+Yangon	1805	156	9	8
+Pyawbwe Gyi	1677	144	6	8
+Byauk Yoe	1783	53	5	8
+Boe Yin Ka Lay	2036	259	5	8
+Pokthinnyo	2322	136	5	8
+Pi La Khat	1642	378	5	8
+Pi La Khat	1462	265	6	8
+Pein Hne Kone	1638	30	5	8
+Peik Swei	1726	69	5	8
+Bago	2335	481	8	0
+Hpa Yar Gyi Su	1740	59	6	8
+Hpa Yar Gyi	1656	19	6	8
+Paung	1618	1459	7	6
+Pauk Taw	1689	14	5	8
+Par Da Gyi	1657	324	5	8
+Hpa-An	1890	1635	7	3
+Ohn Hne Kone	2107	256	6	8
+Nyaung Ta Chan	2112	274	5	8
+Nyaunglebin	2954	722	7	0
+Nyaung Chaung	1633	222	5	8
+Nyaung Pin Thar	1487	124	5	8
+Nyaung Pin	1922	327	5	8
+Nwe Khway	2023	146	6	8
+Nat Sin Kone	1597	51	6	8
+Nan Ti	2235	194	6	8
+Myawaddy	1689	2509	7	3
+Mya Kaing	1586	528	5	8
+Mudon	1256	1725	7	6
+Mawlamyine	1491	1628	8	6
+Min Kone	2352	210	6	8
+Min Ga Lun	1578	462	6	8
+Mingaladon	1924	98	8	8
+Mikenaungea	958	2427	5	3
+Mee Pya	1545	321	6	8
+Ma Yan	1463	4	5	8
+Ma Au	1965	358	5	8
+Martaban	1528	1616	7	6
+Let Pan	2062	250	5	8
+Let Khoke Kone	1339	162	5	8
+Kyun Kone	2075	264	5	8
+Kyun Ka Lay	2085	198	6	8
+Kyon Kan	1667	446	5	8
+Kyi Tan	1757	19	5	8
+Kyauktan	1637	325	8	8
+Kyauktaga	2495	978	7	6
+Kyaikto	2309	1011	7	6
+Kyaikkami	1077	1564	7	6
+Kya Khat Kone Gyi	1390	177	5	8
+Kyar Kan	1677	353	5	8
+Kungyangon	1443	19	7	8
+Kwa Hnee	1551	382	5	8
+Koe Taung	1600	142	5	8
+Kayan	1908	560	7	8
+Kha Yaik Kha Ni	1537	201	5	8
+Kawkareik	1555	2237	7	3
+Kawt Dun	1437	166	5	8
+Kasin	1887	82	6	8
+Ka Nyin Kone	1337	125	6	8
+Kan Pyaung	1683	411	5	8
+Kanbe	1707	2	7	8
+Kant Ma Lar	1412	206	5	8
+Kanaungto	1764	97	6	8
+Kha Naung Ywar Ma	1703	183	5	8
+Ka Mar Ka Loke	1550	414	6	8
+Kha Lauk Chaik	1841	63	5	8
+Inn Taing	2115	323	6	8
+Insein	1889	103	8	8
+Hnget Gyi Daung	1399	192	5	8
+Hmawbi	2103	36	0	8
+Hmaw Bi	1636	1615	7	6
+Hlegu	2096	221	7	8
+Hlaw Kar	2000	70	6	8
+Kha Yan Gyi	1825	4	5	8
+Haing Ku	2277	190	6	8
+Don Wun	2142	1274	6	6
+Day Da Naw	1472	48	5	8
+Da Yei Lu	1438	194	5	8
+Daik-u	2795	670	7	0
+Chaung Wa	1586	284	5	8
+Botataung	1772	173	7	8
+Boet Din	1470	150	5	8
+Baw Ga Lut	1592	304	5	8
+Ah Twin Pa Dan	1872	29	6	8
+Ah Se	1597	463	5	8
+Ah Hpyauk	1616	47	5	8
+Kyaung Kone	2001	83	6	8
+Pyin Ma Pin	1996	132	6	8
+Da La Ban	1944	360	5	8
+Zee Kone	1950	102	7	8
+Ah Lel	1922	63	7	8
+Kalagyisu	1883	30	6	8
+Kha Yan Wa	1840	2	5	8
+Shan Chaung	1860	90	6	8
+Oke Kan	1853	66	7	8
+Nyaung	1835	88	7	8
+Ta Dar Chaung	1739	173	6	8
+Ta Man Gyi Ta Khun Taing	1805	24	5	8
+Let Pan Gwa	1762	67	5	8
+Gyaung Waing Gyi	1785	93	5	8
+Kan	1788	40	5	8
+San	1698	12	5	8
+Kyaik Tha Le	1673	13	6	8
+Za Yat Kone	1647	23	5	8
+Tha Yaw Tan	1652	93	5	8
+Shwe Pyauk	1660	313	6	8
+Nyaung Waing	1667	323	6	8
+Sit Ta Pin	1593	539	4	8
+Boe Ba	1576	516	5	8
+Kyan Pin	1624	393	5	8
+Ywar Thit Ka Lay	1597	409	5	8
+Kayin Chaung	1570	412	5	8
+Tha Nat Pin Chin	1604	298	5	8
+Kyon Da Yei	1571	214	5	8
+Kywe Lu Aing	1635	124	5	8
+Yae Hpyu Twin	1621	90	5	8
+Ma Gyi Kan	1565	59	5	8
+Taung Chaung	1553	36	5	8
+Sa Bagan	1489	63	5	8
+Let Khaik	1522	70	5	8
+Lar Wa Di	1513	70	5	8
+In Ga Lone	1484	60	5	8
+Ka Mar Ka Nee	1563	181	5	8
+Ma Wun	1542	144	5	8
+Pyar Hmut	1490	158	5	8
+Kyu Taw Chaung	1548	232	5	8
+Tar Taik	1503	245	5	8
+Pa Kauk	1457	252	5	8
+Yae Tein	1478	94	5	8
+Nyaung Ngu	1468	44	5	8
+Gway Tauk Aing	2294	191	6	8
+Ngazutaung	2211	209	6	8
+Sa Khan Gyi	2123	220	5	8
+Zee Pin Wea	2084	220	5	8
+Kyauk Ku Din	2171	218	5	8
+Kalein	2001	8	5	8
+Ye Su	2056	129	6	8
+San Chaung	2095	99	7	8
+Tha Nat Pyin	2080	316	5	8
+Thakutpin	2016	346	5	8
+Moke Soe Nyaung Pin	2058	250	5	8
+Okpo	1973	88	6	8
+Shwenatha	1988	162	7	8
+Pawgan	1908	98	7	8
+Kan Nar West	1881	93	6	8
+Peinnegon	1882	103	6	8
+Kyo Kone West	1873	113	6	8
+Sinngu	1913	97	7	8
+Ananbin	1913	133	6	8
+Ah Lat Chaung	1798	107	5	8
+Wazu	1788	191	5	8
+Setsan	1810	114	6	8
+Ah Pyin Pa Dan	1861	28	6	8
+Set Ka Lay	1814	114	8	8
+Myenigon	1806	135	6	8
+Pyawbwe Lay	1746	92	6	8
+Htaw Lower	1719	120	5	8
+Ye Chaung	1715	153	5	8
+Nyaung Ngoke To	1728	140	5	8
+Htan Pin Chaung	1517	27	4	8
+Kan Thone Kan	1580	138	5	8
+Nyaung Pin	1625	151	5	8
+Yae Kyaw Su	1676	44	5	8
+Tone Tin Gan South	1662	194	5	8
+Shwe Hlay Chaung Pa	1667	146	5	8
+Taungtalok	1968	262	5	8
+Pan Taw	1627	346	6	8
+Hlaingthaya	1850	67	9	8
+Tagondaing	1067	1907	6	3
+Tamoowoug	1034	1915	5	3
+Dellok	1041	1918	5	3
+Pulei	1062	1883	5	3
+Klonhtoug	954	2433	5	3
+Payathonzu	318	2388	7	3
+Kyain Seikgyi	823	2253	6	3
+Thaung Gyi	1636	367	5	8
+Na Ywe Chaung	1573	509	5	8
+Taw Ku Ah Shey	1439	116	5	8
+Mei Ya Kone	1434	210	5	8
+Min Ga Lun Kya Khat Kone Lay	1359	125	5	8
+Myauk Chaung	1547	39	5	8
+War Yon Sun	2085	340	5	8
+Ma Yan Chaung	2405	214	5	8
+Hpe Kha Me	2076	390	5	8
+Ah Lan Ga Po	2123	344	6	8
+Kha Naung	1707	189	4	8
+Yangon Pauk	1712	46	5	8
+Ta Mar Ta Kaw Ah Htet	1821	47	5	8
+Kyun Ka Lay	1781	82	5	8
+Mar La Kar Rubber Chan	1816	83	4	8
+Rakhine Chaung South	1657	179	5	8
+Boe Hpyu Chaung	1627	173	5	8
+Kha Naung Upper	1697	173	5	8
+Than Man Chaung	1669	135	5	8
+Shwe Kokko	1821	2531	6	3
+Sangyoung	1806	134	7	8
+Mingala Tangnyunt	1789	172	8	8
+Umphang	1016	2863	0	7
+Tha Song Yang	2227	2226	0	7
+Sangkhla Buri	156	2454	6	2
+Phop Phra	1385	2690	0	7
+Om Koi	2801	2359	5	1
+Mae Sot	1717	2567	7	7
+Mae Ramat	1984	2517	6	7
+Li	2803	2951	0	4
+Doi Tao	2953	2685	0	1
+Ban Huai Malai	153	2352	5	2
+Sop Moei	2962	1933	0	5

@@ -1,0 +1,4 @@
+Amazonas	Guainía Department
+San Felipe	1914	1930	5	1
+San Carlos de Río Negro	1920	1939	0	0
+Maroa	2719	1440	0	0

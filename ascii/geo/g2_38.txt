@@ -1,0 +1,4 @@
+Sabah
+Kudat	887	2824	7	0
+Bandau	521	2753	6	0
+Kota Belud	351	2430	6	0

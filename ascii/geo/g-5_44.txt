@@ -1,0 +1,11 @@
+Northern Territory
+Mataranka	79	1065	5	0
+Maningrida	2952	2229	5	0
+Katherine	535	263	6	0
+Jabiru	2330	836	5	0
+Milingimbi	2898	2919	5	0
+Ngukurr	269	2731	5	0
+Ramingining	2668	2932	5	0
+West Arnhem	2765	2060	5	0
+Katherine South	532	258	5	0
+Katherine East	534	286	5	0

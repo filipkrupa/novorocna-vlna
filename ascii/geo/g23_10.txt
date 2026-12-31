@@ -1,0 +1,8 @@
+Finnmark	Murmansk
+Vardø	1370	1111	5	0
+Kirkenes	727	46	5	0
+Zapolyarnyy	426	811	6	1
+Pechenga	526	1170	5	1
+Nikel	413	222	6	1
+Vidyayevo	319	2805	6	1
+Zaozërsk	401	2448	6	1

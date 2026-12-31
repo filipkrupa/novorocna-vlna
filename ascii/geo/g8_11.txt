@@ -1,0 +1,5 @@
+Red Sea
+Marsa Alam	1063	1890	6	0
+Safaga	2749	939	7	0
+Al Quşayr	2106	1277	7	0
+Makadi Bay	2991	900	6	0

@@ -1,0 +1,8 @@
+	Laayoune-Sakia El Hamra	Tiris Zemmour
+Tifariti	2158	1441	5	0
+Bir Lehlou	2350	2423	5	0
+Amgala	2287	865	6	0
+Meharrize	2148	931	6	0
+Smara	2738	328	7	1
+Bîr Mogreïn	1221	421	5	2
+Bir Mogran	1230	421	5	2

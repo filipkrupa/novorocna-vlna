@@ -1,0 +1,114 @@
+Aceh	North Sumatra
+Tualangcut	1402	2072	0	0
+Tanjungtiram	1061	2370	7	1
+Takengon	1621	847	0	0
+Susoh	724	822	0	0
+Sunggal	576	2615	8	1
+Stabat	733	2450	7	1
+Serawai	1354	2187	0	0
+Rikitgaib	1145	1057	0	0
+Reuleuet	2217	283	7	0
+Peureulak	1810	1890	0	0
+Percut	625	2864	8	1
+Perbaungan	568	2956	8	1
+Penaron	1641	1684	0	0
+Pangkalan Brandan	1024	2278	7	1
+Meureubo	1140	162	0	0
+Meulaboh	1144	127	7	0
+Medan	583	2667	9	1
+Lubuk Pakam	559	2873	0	1
+Lhokseumawe	2180	1151	8	0
+Langsa	1468	1968	8	0
+Labuhan Deli	879	2633	7	1
+Kuala Bhee	1386	47	0	0
+Kabanjahe	100	2491	7	1
+Isak	1460	882	0	0
+Deli Tua	508	2684	7	1
+Celala	1596	692	0	0
+Blangpidie	740	836	7	0
+Blangkejeren	997	1338	0	0
+Bireun	2203	701	7	0
+Binjai	600	2485	8	1
+Berastagi	195	2509	7	1
+Belawan	776	2683	8	1
+Bayeuen	1590	1909	0	0
+Asan Kumbang	2304	27	0	0
+Terangun	1077	1067	0	0
+Kenyaran	1154	1195	0	0
+Pining	1106	1589	0	0
+Lueng Putu	2257	56	0	0
+Kuala Tuha	1059	245	0	0
+Kebayakan	1641	854	0	0
+Simpang Tiga Redelong	1722	874	0	0
+Tangantangancut	688	890	0	0
+Angkup	1622	723	0	0
+Suak Bakung	6	1365	0	0
+Paya Dapur	210	1418	0	0
+Pulo Ie	282	1355	0	0
+Terbangan	215	1272	0	0
+Samadua	336	1131	0	0
+Sawang	403	1101	0	0
+Meukek	476	1062	0	0
+Peuleumat	527	1031	0	0
+Kota Trieng	598	962	0	0
+Mersak	514	1382	0	0
+Seupakat	643	1463	0	0
+Tanah Merah	632	1702	0	0
+Bambol	450	1880	0	0
+Lawesigalagala Timur	332	1942	0	0
+Ngkan	402	1669	0	0
+Idi Rayeuk	1950	1773	0	0
+Idi Cut	1978	1732	0	0
+Bagok	1947	1665	0	0
+Beusa Seberang	1874	1857	0	0
+Sungai Raya	1761	1912	0	0
+Rantau Panjang	1727	1757	0	0
+Buket Teukuh	1809	1659	0	0
+Seuneubok Bayu	1878	1575	0	0
+Simpang Ulim	2122	1562	0	0
+Kota Binjai	2047	1609	0	0
+Geuleumpangminyeuk	2250	29	0	0
+Rusip	1668	610	0	0
+Kute Panang	1651	734	0	0
+Kemil	1621	757	0	0
+Pegasing	1577	776	0	0
+Kuala Bintang	1575	963	0	0
+Jagongjeget	1387	793	0	0
+Banda Layung	1242	97	0	0
+Keudee Aron	1215	179	0	0
+Pantai Ceuremen	1369	196	0	0
+Uleeglee	2191	349	0	0
+Jumpangdua	2197	784	0	0
+Cot Baroh	2216	841	0	0
+Adil Makmur	2198	870	0	0
+Juli	2108	711	0	0
+Alue Glumpang	2079	765	0	0
+Blang Ara	1282	371	0	0
+Beutong Ateuh	1251	437	0	0
+Alue Bilie	1005	560	0	0
+Suka Makmue	1003	618	0	0
+Blang Mane	2017	772	0	0
+Kajeung	1514	132	0	0
+Geumpang	1829	161	0	0
+Mane	1938	6	0	0
+Matangkuli	2032	1284	0	0
+Matangpayang	2126	1249	0	0
+Seunudon	2209	1449	0	0
+Bulahblangaro	2086	853	0	0
+Blang Ara	2111	1030	0	0
+Babah Rot	929	689	0	0
+Suek	775	818	0	0
+Kutapanjang	1038	1237	0	0
+Sangir	886	1528	0	0
+Sungai Iyu	1405	2132	0	0
+Karangbaru	1306	2027	0	0
+Sungi Liput	1207	2013	0	0
+Tenggulun	991	2007	0	0
+Pulau Tiga	1127	1878	0	0
+Simpang Teritit	1697	857	0	0
+Ulee Gle	2203	327	0	0
+Trienggadeng	2240	202	0	0
+Pante Raja	2245	146	0	0
+Lawepakam	304	1968	0	0
+Kotabahagia	819	766	0	0
+Blangpulo	2207	1077	0	0

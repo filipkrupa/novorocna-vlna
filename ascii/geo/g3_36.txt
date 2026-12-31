@@ -1,0 +1,30 @@
+Khanh Hoa	Lam Dong
+Phan Thiết	1929	102	8	1
+Phan Rang-Tháp Chàm	2564	989	8	0
+Liên Hương	2228	724	0	1
+Kon Pang	2733	83	5	1
+Đưc Trọng	2736	373	8	1
+Di Linh	2582	76	0	1
+Ðà Lạt	2946	442	8	1
+Cam Ranh	2921	1159	8	0
+Ấp Hòa Thanh	2033	167	5	1
+Mui Ne	1933	283	7	1
+Đinh Văn	2786	243	6	1
+Thạnh Mỹ	2762	495	0	1
+Bác Ái	2841	903	0	0
+Tân Sơn	2775	785	0	0
+Phước Dân	2527	930	0	0
+Khánh Hải	2591	1041	6	0
+Chợ Lầu	2222	507	0	1
+Ma Lâm	2073	130	0	1
+Phú Quý	1517	933	7	1
+Huyện Lâm Hà	2816	214	8	1
+Xã Phúc Thọ	2807	129	0	1
+Thôn Phúc Hưng	2772	186	0	1
+Thôn Phúc Thanh	2787	173	0	1
+Thôn Phúc Tân	2792	156	0	1
+Xã Tân Hà	2735	202	0	1
+Xã Tân Văn	2775	225	0	1
+Xã Hoài Đức	2745	147	0	1
+Xã Tân Thanh	2752	70	0	1
+Xã Đạ K'Nàng	2894	135	0	1

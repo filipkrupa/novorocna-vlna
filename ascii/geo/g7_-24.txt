@@ -1,0 +1,7 @@
+
+Whitby	954	34	4	0
+Kew	913	7	5	0
+Cockburn Town	461	858	5	0
+Cockburn Harbour	493	467	5	0
+Bottle Creek Settlements	884	78	4	0
+Palm Grove	452	856	4	0

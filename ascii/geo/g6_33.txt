@@ -1,0 +1,101 @@
+Bokeo	Chiang Mai	Chiang Rai	Lampang	Lamphun	Loei	Loungnamtha	Luang Prabang Province	Nan	Oudômxai	Phayao	Phrae	Shan State	Uttaradit	Xiagnabouli
+Muang Xay	2692	2984	7	9
+Sainyabuli	1258	2710	6	14
+Ban Muang-Nan	1498	2880	6	7
+Muang Long	2965	1821	0	6
+Muang Hôngsa	1703	2340	6	14
+Luang Namtha	2949	2402	5	6
+Ban Vangthoum	248	2353	5	14
+Ban Houayxay	2270	1418	6	0
+Ban Simuangngam	2307	1170	5	0
+Ban Donsavan	2270	1095	5	0
+Ban Houakhoua	2247	1454	6	0
+Ban Siphôm	1563	1774	6	14
+Ban Vanghoua	1342	2612	5	14
+Ban Vanghin	1340	2765	5	14
+Ban Yangmôn	2817	2951	5	9
+Muang Nalè	2532	2447	0	6
+Ban Simuang	2362	1092	4	0
+Ban Khoan	2350	1090	7	0
+Donethat	2258	1163	5	0
+Homyen	2253	1138	5	0
+Tachilek	2448	881	7	12
+Phrao	1366	202	6	1
+Mae Ai	2029	298	0	1
+Mae Chai	1346	814	6	10
+Wiang Pa Pao	1348	507	0	2
+Wiang Chai	1884	933	0	2
+Wang Nuea	1147	619	0	3
+Soem Ngam	65	245	0	3
+Saraphi	714	35	0	1
+San Sai	848	45	0	1
+San Kamphaeng	745	120	7	1
+Phayao	1192	879	7	10
+Phan	1554	740	0	2
+Ngao	757	978	0	3
+Mueang Pan	768	502	0	3
+Mae Tha	465	140	6	4
+Mae Tha	134	514	0	3
+Mae Suai	1656	544	0	2
+Mae Sai	2434	876	7	2
+Mae Mo	276	650	0	3
+Mae Chan	2147	853	7	2
+Long	74	831	6	11
+Lamphun	581	7	7	4
+Lampang	292	493	8	3
+Ko Kha	192	394	0	3
+Hang Chat	329	346	0	3
+Fang	1917	215	6	1
+Dok Kham Tai	1162	993	7	10
+Chiang Rai	1909	832	7	2
+Chae Hom	713	558	0	3
+Thung Hua Chang	3	28	0	4
+Ban Pa Khaem	1105	58	4	1
+Ban Mae Waen	1314	188	6	1
+Ban Mae Thalop	1722	181	6	1
+Ban Ho Mae Salong	2167	633	4	2
+Wiang Sa	599	1741	0	8
+Thoeng	1685	1195	0	2
+Tha Wang Pha	1122	1811	0	8
+Sung Men	49	1115	0	11
+Song	472	1183	0	11
+Rong Kwang	339	1317	6	11
+Pua	1175	1916	0	8
+Pong	1149	1275	6	10
+Phrae	146	1141	7	11
+Phaya Mengrai	1849	1154	0	2
+Pa Daet	1505	992	6	2
+Na Noi	326	1714	0	8
+Nan	784	1779	7	8
+Na Muen	189	1660	0	8
+Mae Charim	706	2006	0	8
+Chiang Saen	2275	1087	6	2
+Chiang Klang	1294	1862	6	8
+Chiang Khong	2261	1405	6	2
+Chiang Kham	1523	1300	6	10
+Bo Kluea	1150	2156	0	8
+Ban Thung Klang	1020	1935	6	8
+Song Khwae	1360	1700	0	8
+Pak Chom	21	2898	0	5
+Nong Muang Khai	265	1190	0	11
+Chiang Muan	890	1306	0	10
+Ban Luang	850	1437	0	8
+Ban Khok	26	2068	0	13
+Ban Don Kaeo	1223	1322	6	10
+Chun	1337	1135	0	10
+Thung Chang	1388	1876	0	8
+Mae Fa Luang	2266	798	0	2
+Wiang Chiang Rung	2013	1056	0	2
+Wiang Kaen	2113	1513	0	2
+Khun Tan	1834	1259	0	2
+Chaloem Phra Kiat	1579	2080	0	8
+Mae Lao	1790	700	0	2
+Ban Thi	632	117	0	4
+Phu Kam Yao	1270	970	0	10
+Santi Suk	914	1942	0	8
+Phu Phiang	743	1800	0	8
+Ban Phrao	1074	1895	4	8
+Chai Prakan	1731	140	0	1
+Doi Luang	2118	1099	0	2
+Mae On	777	249	0	1
+Phu Sang	1599	1324	0	10

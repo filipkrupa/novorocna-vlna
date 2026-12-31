@@ -1,0 +1,5 @@
+Western Australia
+Dampier	337	2713	5	0
+Karratha	262	2846	6	0
+Nickol	254	2795	6	0
+Karratha Industrial Estate	228	2869	4	0

@@ -1,0 +1,142 @@
+Attica	Central Greece	North Aegean	South Aegean	İzmir Province
+Zárakes	2302	192	4	1
+Xirókampos	1111	2867	5	3
+Vrontádos	2409	2129	6	2
+Vívlos	1058	1408	4	3
+Vathý	1747	2983	5	2
+Vári	1399	949	5	3
+Trypití	737	428	5	3
+Triovasálos	745	433	5	3
+Tínos	1538	1163	6	3
+Tholopotámi	2295	2073	4	2
+Firá	421	1431	5	3
+Thymianá	2314	2133	5	2
+Skýros	2904	563	5	1
+Skála	1322	2543	5	3
+Síkinos	700	1117	0	3
+Sykiáda	2464	2124	4	2
+Sérifos	1154	506	4	3
+Samos	1754	2977	5	2
+Rafína	2018	6	6	0
+Plomári	2975	2371	6	2
+Plagiá	2982	2397	4	2
+Pláka	1763	24	4	0
+Pythagóreio	1691	2943	6	2
+Pyrgíon	2226	2000	5	2
+Péran Triovasálos	741	436	4	3
+Pátmos	1309	2547	4	3
+Páros	1083	1150	6	3
+Psará	2541	1563	4	2
+Pagóndas	1672	2831	4	2
+Oxílithos	2580	112	5	1
+Órmos Korthíou	1774	950	5	3
+Okhthonía	2525	163	4	1
+Oinoússes	2515	2222	5	2
+Oía	463	1376	5	3
+Néon Karlovásion	1792	2705	6	2
+Neochóri	2308	2113	4	2
+Nénita	2239	2093	5	2
+Néa Stíra	2179	208	5	1
+Náxos	1106	1376	6	3
+Náousa	1122	1240	5	3
+Mytilinioí	1727	2907	5	2
+Mílos	745	427	5	3
+Mykonos	1445	1329	6	3
+Mesariá	399	1448	5	3
+Mármaro	2543	2109	5	2
+Marmárion	2048	320	5	1
+Marathókampos	1727	2690	5	2
+Livádion	1146	515	4	3
+Leipsoí	1283	2767	0	3
+Limín Mesoyaías	1891	3	6	0
+Lávrio	1714	56	6	0
+Lagkáda	2478	2124	5	2
+Lakkí	1133	2852	5	3
+Kokkári	1779	2892	5	2
+Kýthnos	1412	431	0	3
+Kímolos	794	576	5	3
+Kými	2635	103	6	1
+Chóra	1704	2905	5	2
+Chios	2369	2137	7	2
+Chalkeió	2333	2098	5	2
+Kéfalos	745	2960	5	3
+Kéa	1633	350	0	3
+Káto Soúlion	2168	16	5	0
+Kárystos	2013	416	6	1
+Karyés	2391	2096	4	2
+Kardámyla	2529	2092	5	2
+Kámbos	1353	2558	4	3
+Kallimasiá	2294	2102	5	2
+Kálymnos	950	2984	6	3
+Kalamotí	2234	2045	4	2
+Íos	723	1282	5	3
+Glinádo	1071	1402	4	3
+Gávrio	1884	737	5	3
+Folégandros	628	920	4	3
+Filótion	1052	1498	5	3
+Ermoúpolis	1445	943	6	3
+Emporeiós	2188	2029	5	2
+Emporeío	358	1446	5	3
+Batsíon	1860	785	5	3
+Ágios Geórgios Sykoúsis	2319	2057	4	2
+Ágios Loukás	2441	24	5	1
+Ágios Konstantínos	1726	13	4	0
+Agios Kirykos	1615	2294	5	2
+Áyios Ioánnis	2448	5	5	1
+Agía Marína	1154	2852	5	3
+Avlonárion	2503	125	5	1
+Astypálaia	550	2350	5	3
+Artemón	982	724	5	3
+Apollonía	973	724	5	3
+Apérathos	1072	1520	5	3
+Áno Sýros	1450	936	5	3
+Áno Merá	1449	1391	5	3
+Andros	1837	937	6	3
+Antíparos	1039	1083	0	3
+Anáfi	350	1767	0	3
+Amorgós	832	1898	4	3
+Alivéri	2417	33	6	1
+Adámas	725	447	5	3
+Iraío	1665	2881	5	2
+Kontakaíika	1802	2745	4	2
+Platýs Gialós	1414	1342	5	3
+Ornós	1424	1322	5	3
+Pánormos	972	2937	5	3
+Megálo Chorió	1458	2973	4	3
+Toúrlos	1463	1330	4	3
+Foúrnoi	1578	2481	0	2
+Klouvás	1453	1349	5	3
+Pláka	744	423	5	3
+Ergatikés Katoikíes Attikís	1717	36	5	0
+Plintrí	1425	1362	4	3
+Ágios Arsénios	1061	1391	4	3
+Karavóstamo	1630	2221	4	2
+Kamara	1160	2825	4	3
+Yenifoça	2733	2833	6	4
+Yenibağarası	2662	2843	6	4
+Uzunkuyu	2279	2543	0	4
+Urla	2323	2764	7	4
+Tepecik	2133	2836	5	4
+Siğacık	2194	2786	6	4
+Seferihisar	2197	2839	7	4
+Özbek	2365	2705	5	4
+Ovacık	2287	2315	5	4
+Orhanlı	2168	2952	5	4
+Mordoğan	2516	2625	6	4
+Küçükbahçe	2557	2393	0	4
+Karaburun	2636	2511	5	4
+Ilıpınar	2690	2919	5	4
+Ildır	2383	2478	5	4
+Foça	2670	2757	7	4
+Düzce	2242	2816	5	4
+Çeşme	2326	2306	7	4
+Çandarlı	2935	2934	6	4
+Balıklıova	2421	2587	5	4
+Bademli	2387	2957	5	4
+Bademler	2274	2830	5	4
+Aliağa	2800	2972	7	4
+Alaçatı	2282	2375	5	4
+Deliktaş	2989	2927	5	4
+Payamlı	2101	2947	5	4
+Kuşçular	2299	2750	5	4
+Cumhuriyet	2072	2921	5	4

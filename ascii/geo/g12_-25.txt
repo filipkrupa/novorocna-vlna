@@ -1,0 +1,7 @@
+New Jersey
+Cape May	2935	94	5	0
+Erma	2988	98	5	0
+North Cape May	2982	42	5	0
+West Cape May	2939	58	5	0
+Wildwood	2992	185	6	0
+Wildwood Crest	2975	166	5	0

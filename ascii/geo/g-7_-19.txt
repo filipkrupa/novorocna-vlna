@@ -1,0 +1,21 @@
+Mato Grosso do Sul
+Terenos	558	2140	6	0
+Sidrolândia	68	2039	7	0
+Rochedo	1047	2108	6	0
+Rio Verde de Mato Grosso	2082	2156	7	0
+Rio Negro	1551	2013	6	0
+Pedro Gomes	2899	2448	6	0
+Miranda	759	622	7	0
+Jaraguari	858	2601	6	0
+Coxim	2493	2240	7	0
+Corguinho	1168	2171	6	0
+Campo Verde	583	2933	7	0
+Campo Grande	557	2354	9	0
+Camapuã	1469	2956	6	0
+Bandeirantes	1082	2636	6	0
+Aquidauana	529	1213	7	0
+Anastácio	516	1193	7	0
+Bodoquena	461	285	6	0
+Dois Irmãos do Buriti	320	1704	6	0
+São Gabriel do Oeste	1605	2434	7	0
+Bodoquena	449	324	0	0

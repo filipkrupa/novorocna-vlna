@@ -1,0 +1,6 @@
+New South Wales	Queensland
+Mungindi	1023	1988	4	0
+Moree	537	2842	6	0
+Lightning Ridge	573	979	5	0
+Dirranbandi	1415	1226	4	1
+Collarenebri	456	1576	4	0

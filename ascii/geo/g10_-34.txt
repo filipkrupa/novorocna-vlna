@@ -1,0 +1,60 @@
+Texas
+Abilene	2449	2267	8	0
+Albany	2723	2703	5	0
+Anson	2757	2104	5	0
+Baird	2394	2606	5	0
+Ballinger	1738	2053	6	0
+Bangs	1717	2867	5	0
+Brady	1135	2665	6	0
+Clyde	2406	2506	6	0
+Coleman	1827	2574	6	0
+Cross Plains	2126	2835	5	0
+Eden	1216	2154	5	0
+Harper	300	2756	5	0
+Hawley	2612	2186	4	0
+Ingram	77	2760	5	0
+Junction	489	2228	5	0
+Kerrville	47	2860	7	0
+Lake Brownwood	1824	2901	5	0
+Mason	749	2769	5	0
+Menard	918	2214	5	0
+Paint Rock	1508	2080	4	0
+Potosi	2329	2344	5	0
+Santa Anna	1742	2678	5	0
+Stamford	2945	2197	5	0
+Tuscola	2210	2203	5	0
+Tye	2458	2129	5	0
+Winters	1957	2038	5	0
+Big Lake	1192	540	5	0
+Big Spring	2250	521	7	0
+Bronte	1887	1708	5	0
+Carlsbad	1605	1357	5	0
+Christoval	1194	1501	4	0
+Coahoma	2297	694	5	0
+Colorado City	2388	1135	6	0
+Eldorado	860	1399	5	0
+Gail	2770	555	4	0
+Garden City	1864	519	4	0
+Grape Creek	1579	1452	5	0
+Hamlin	2885	1874	5	0
+Iraan	914	102	5	0
+Lamesa	2738	49	6	0
+Loraine	2411	1288	4	0
+Merkel	2471	1987	5	0
+Mertzon	1262	1183	5	0
+Miles	1597	1818	5	0
+O'Donnell	2964	167	5	0
+Ozona	710	799	5	0
+Rankin	1223	62	5	0
+Robert Lee	1892	1515	5	0
+Roby	2745	1622	4	0
+Rocksprings	16	1795	5	0
+Roscoe	2446	1461	5	0
+Rotan	2852	1534	5	0
+San Angelo	1464	1563	7	0
+Sand Springs	2283	649	5	0
+Snyder	2718	1082	6	0
+Sonora	567	1357	5	0
+Stanton	2129	212	5	0
+Sterling City	1836	1015	5	0
+Sweetwater	2471	1594	6	0

@@ -1,0 +1,12 @@
+	Balkan
+Gyzylsuw	798	2012	5	1
+Garagöl	380	2173	5	1
+Hazar	404	2126	6	1
+Belek	939	2847	5	1
+Ýaňyajy	1021	2327	5	0
+Guwlymaýak	1247	1741	5	1
+Türkmenbaşy	1022	1955	7	1
+Türkmenbaşy	1009	2112	6	1
+Garabogaz	2540	1573	6	1
+Hasan	1180	2534	4	1
+Akdaş	1042	2127	6	1

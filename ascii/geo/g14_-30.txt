@@ -1,0 +1,528 @@
+Illinois	Wisconsin
+Lena	379	178	5	0
+Brussels	2736	2379	5	1
+Sherry	2584	84	5	1
+Algonquin	166	1706	7	0
+Antioch	477	1904	6	0
+Arlington Heights	88	2019	7	0
+Bannockburn	193	2134	5	0
+Barrington	154	1864	6	0
+Barrington Hills	145	1844	6	0
+Beach Park	422	2143	6	0
+Belvidere	264	1156	7	0
+Buffalo Grove	151	2040	7	0
+Bull Valley	321	1645	5	0
+Burlington	53	1452	4	0
+Byron	127	744	5	0
+Capron	400	1260	5	0
+Carpentersville	121	1742	7	0
+Cary	212	1762	6	0
+Cedarville	376	367	4	0
+Chadwick	13	109	4	0
+Channel Lake	479	1862	5	0
+Cherry Valley	235	1051	5	0
+Crystal Lake	241	1684	7	0
+Cuba	184	1809	5	0
+Davis	423	586	4	0
+Davis Junction	102	907	5	0
+Deer Park	161	1919	6	0
+Deerfield	171	2155	6	0
+Des Plaines	33	2117	7	0
+Durand	436	668	5	0
+East Dundee	99	1729	5	0
+Edgewood	241	1079	4	0
+Elgin	37	1719	8	0
+Elk Grove Village	4	2030	7	0
+Evanston	41	2310	7	0
+Fairfield	219	1939	6	0
+Forest Lake	208	1944	5	0
+Forreston	126	421	5	0
+Fox Lake	397	1816	6	0
+Fox Lake Hills	408	1868	5	0
+Fox River Grove	201	1785	6	0
+Freeport	297	379	7	0
+Gages Lake	352	2017	6	0
+Genoa	97	1307	6	0
+Georgetown	140	171	5	0
+Gilberts	103	1627	6	0
+Glenview	70	2212	7	0
+Golf	59	2207	4	0
+Glencoe	135	2242	6	0
+Grandwood Park	393	2013	6	0
+Grayslake	344	1958	7	0
+Green Oaks	290	2097	6	0
+Gurnee	370	2098	7	0
+Hainesville	345	1932	5	0
+Hampshire	98	1470	6	0
+Harrison	427	808	4	0
+Harvard	422	1386	6	0
+Hawthorn Woods	217	1950	6	0
+Hebron	472	1568	5	0
+Highland Park	182	2200	7	0
+Highwood	200	2191	6	0
+Hoffman Estates	43	1920	7	0
+Holiday Hills	290	1775	4	0
+Huntley	168	1572	7	0
+Indian Creek	227	2020	4	0
+Inverness	118	1904	6	0
+Island Lake	276	1808	6	0
+Johnsburg	380	1758	6	0
+Kenilworth	86	2282	5	0
+Kildeer	171	1952	6	0
+Kingston	100	1241	5	0
+Kirkland	93	1149	5	0
+Knollwood	286	2114	5	0
+Lake Barrington	213	1847	6	0
+Lake Bluff	279	2166	6	0
+Lake Catherine	479	1867	5	0
+Lake Forest	259	2159	7	0
+Lake Summerset	454	610	5	0
+Lake Villa	417	1926	6	0
+Lake Zurich	197	1907	7	0
+Lake in the Hills	182	1670	7	0
+Lakemoor	329	1801	6	0
+Lakewood	229	1645	6	0
+Lanark	102	167	5	0
+Libertyville	283	2047	7	0
+Lincolnshire	190	2092	6	0
+Lincolnwood	4	2270	6	0
+Lindenhurst	411	1974	6	0
+Long Grove	178	2002	6	0
+Long Lake	371	1872	5	0
+Loves Park	320	942	7	0
+Machesney Park	347	961	7	0
+Marengo	249	1392	6	0
+McCullom Lake	368	1707	5	0
+McHenry	333	1733	7	0
+Mettawa	233	2074	4	0
+Morton Grove	41	2217	7	0
+Mount Carroll	95	22	5	0
+Mount Morris	50	569	5	0
+Mount Prospect	66	2063	7	0
+Mundelein	263	1996	7	0
+New Milford	187	932	4	0
+Niles	19	2197	7	0
+North Barrington	208	1859	5	0
+North Chicago	326	2159	7	0
+Northbrook	128	2171	7	0
+Northfield	100	2219	6	0
+Oakwood Hills	246	1757	5	0
+Orangeville	468	356	5	0
+Oregon	15	668	5	0
+Palatine	110	1966	7	0
+Park City	348	2116	6	0
+Park Ridge	11	2159	7	0
+Pearl City	265	174	5	0
+Pecatonica	314	641	5	0
+Pingree Grove	69	1587	6	0
+Pistakee Highlands	409	1794	5	0
+Poplar Grove	368	1178	6	0
+Port Barrington	243	1798	5	0
+Prairie Grove	279	1739	5	0
+Prospect Heights	95	2062	6	0
+Richmond	476	1694	5	0
+Ringwood	392	1703	5	0
+Riverwoods	168	2103	5	0
+Rockford	271	906	8	0
+Rockton	453	928	6	0
+Rolling Meadows	84	1987	7	0
+Roscoe	413	991	6	0
+Round Lake	353	1907	6	0
+Round Lake Beach	372	1910	7	0
+Round Lake Heights	380	1896	5	0
+Round Lake Park	357	1923	6	0
+Schaumburg	33	1917	7	0
+Shannon	155	260	4	0
+Shirland	444	802	5	0
+Skokie	33	2267	7	0
+Sleepy Hollow	94	1697	5	0
+South Barrington	91	1878	6	0
+South Beloit	493	963	6	0
+Spring Grove	444	1764	6	0
+Stillman Valley	107	821	5	0
+Streamwood	26	1822	7	0
+Third Lake	374	1989	5	0
+Timberlane	335	1139	5	0
+Tower Lake	232	1848	5	0
+Trout Valley	198	1747	4	0
+Union	233	1458	4	0
+Venetian Village	399	1947	5	0
+Vernon Hills	219	2020	7	0
+Volo	326	1832	6	0
+Wadsworth	429	2076	6	0
+Warren	496	10	5	0
+Wauconda	259	1861	6	0
+Waukegan	364	2155	7	0
+West Dundee	98	1717	6	0
+Wheeling	139	2071	7	0
+Wilmette	72	2277	7	0
+Winnebago	266	759	5	0
+Winnetka	108	2264	6	0
+Winthrop Harbor	479	2176	6	0
+Wonder Lake	385	1653	6	0
+Woodstock	315	1551	7	0
+Zion	446	2167	7	0
+Adams	1956	182	5	1
+Addison	1423	1625	5	1
+Adell	1619	2048	4	1
+Albany	708	563	5	1
+Algoma	2609	2567	5	1
+Allenton	1421	1659	5	1
+Allouez	2477	1984	6	1
+Alto	1677	1205	5	1
+Amherst	2451	715	5	1
+Appleton	2262	1585	7	1
+Arena	1166	87	5	1
+Arlington	1338	620	5	1
+Argyle	701	133	5	1
+Ashford	1587	1629	5	1
+Ashwaubenon	2482	1930	6	1
+Aztalan	1073	1138	5	1
+Bancroft	2310	486	4	1
+Baraboo	1471	256	6	1
+Barneveld	1016	105	5	1
+Barton	1444	1819	5	1
+Bayside	1181	2099	6	1
+Beaver Dam	1458	1163	6	1
+Belgium	1500	2150	5	1
+Belle Plaine	2715	1334	5	1
+Belleville	860	462	5	1
+Bellevue	2444	2080	6	1
+Beloit	508	968	7	1
+Berlin	1968	1057	6	1
+Bevent	2771	610	5	1
+Big Bend	881	1793	5	1
+Birnamwood	2933	790	5	1
+Biron	2424	220	5	1
+Black Creek	2477	1549	5	1
+Black Earth	1137	253	5	1
+Blanchardville	810	138	5	1
+Blue Mounds	1018	165	5	1
+Bluffview	1371	227	5	1
+Bohners Lake	623	1720	5	1
+Bonduel	2740	1555	5	1
+Brandon	1735	1219	5	1
+Brillion	2177	1936	5	1
+Bristol	559	1951	6	1
+Brodhead	618	624	5	1
+Brookfield	1061	1894	7	1
+Brooklyn	854	630	5	1
+Brothertown	1968	1691	5	1
+Brown Deer	1163	2035	6	1
+Browns Lake	693	1769	5	1
+Brownsville	1616	1509	4	1
+Burlington	678	1724	6	1
+Butler	1106	1930	5	1
+Butte des Morts	2099	1346	5	1
+Caledonia	808	2076	7	1
+Cambria	1542	893	5	1
+Cambridge	1004	984	5	1
+Camp Lake	535	1856	5	1
+Campbellsport	1598	1721	5	1
+Cascade	1658	1993	4	1
+Casco	2558	2382	4	1
+Cato	2143	2139	5	1
+Cecil	2810	1548	4	1
+Cedar Grove	1570	2177	5	1
+Cedarburg	1297	2012	6	1
+Chenequa	1112	1608	4	1
+Chilton	2029	1837	6	1
+Cleveland	1915	2253	5	1
+Clinton	558	1135	5	1
+Clintonville	2621	1238	6	1
+Columbus	1338	985	6	1
+Combined Locks	2266	1686	5	1
+Como	612	1518	5	1
+Concord	1069	1401	5	1
+Cooperstown	2313	2225	5	1
+Cottage Grove	1076	800	6	1
+Cross Plains	1114	344	6	1
+Cudahy	960	2139	6	1
+Dakota	1990	643	5	1
+Dale	2273	1322	4	1
+Dane	1251	498	5	1
+Darien	602	1292	5	1
+DeForest	1248	656	6	1
+De Pere	2449	1940	7	1
+Deerfield	1052	924	5	1
+Delafield	1061	1596	6	1
+Delavan	633	1356	6	1
+Delavan Lake	584	1367	5	1
+Dellwood	1984	61	4	1
+Denmark	2348	2173	5	1
+Dousman	1014	1527	5	1
+Dyckesville	2643	2239	4	1
+Eagle	879	1526	5	1
+Eagle Lake	707	1872	5	1
+East Troy	785	1595	6	1
+Easton	1838	193	5	1
+Eden	1694	1639	5	1
+Edgar	2927	37	5	1
+Edgerton	835	932	6	1
+Eldorado	1825	1378	5	1
+Elkhart Lake	1833	1982	5	1
+Elkhorn	673	1455	6	1
+Elm Grove	1043	1921	6	1
+Evansville	780	701	6	1
+Evergreen	2842	362	5	1
+Fall River	1384	955	5	1
+Fitchburg	961	530	7	1
+Fond du Lac	1775	1561	7	1
+Fontana	551	1425	5	1
+Footville	671	791	5	1
+Forest Junction	2212	1856	4	1
+Fort Atkinson	929	1163	6	1
+Fox Lake	1566	1094	5	1
+Fox Point	1158	2098	6	1
+Francis Creek	2199	2279	4	1
+Franklin	889	1962	7	1
+Franksville	760	2087	5	1
+Fredonia	1471	2049	5	1
+Fremont	2260	1135	4	1
+Friendship	1971	183	4	1
+Genoa City	498	1672	5	1
+Germantown	1229	1890	7	1
+Gibbsville	1652	2173	4	1
+Gillett	2890	1693	5	1
+Glendale	1135	2064	6	1
+Glenmore	2386	2073	5	1
+Grafton	1320	2047	6	1
+Green Bay	2519	1980	8	1
+Green Lake	1844	1040	5	1
+Greendale	941	2004	6	1
+Greenfield	961	1987	7	1
+Greenleaf	2313	1904	4	1
+Gresham	2853	1212	4	1
+Hales Corners	938	1951	6	1
+Hartford	1318	1621	6	1
+Hartland	1105	1658	6	1
+Hatley	2887	661	4	1
+Hilbert	2140	1836	5	1
+Hingham	1639	2086	5	1
+Horicon	1451	1369	5	1
+Hortonville	2335	1362	5	1
+Howard	2544	1912	6	1
+Howards Grove	1834	2180	5	1
+Hustisford	1346	1399	5	1
+Iola	2508	869	5	1
+Iron Ridge	1400	1467	5	1
+Ixonia	1144	1403	5	1
+Jackson	1324	1833	6	1
+Janesville	683	981	7	1
+Jefferson	1006	1193	6	1
+Johnson Creek	1076	1226	5	1
+Juneau	1406	1295	5	1
+Kaukauna	2278	1728	6	1
+Kenosha	585	2179	7	1
+Keshena	2884	1366	5	1
+Kewaskum	1521	1771	6	1
+Kewaunee	2458	2497	5	1
+Kiel	1912	1964	5	1
+Kimberly	2272	1661	6	1
+King	2337	858	5	1
+Kohler	1496	1977	5	1
+Kronenwetter	2822	410	6	1
+Lake Delton	1601	206	5	1
+Lake Geneva	592	1567	6	1
+Lake Koshkonong	910	1080	5	1
+Lake Lac La Belle	1131	1455	5	1
+Lake Mills	1081	1088	6	1
+Lake Ripley	1006	1014	5	1
+Lake Shangrila	505	1929	5	1
+Lake Wazeecha	2371	243	5	1
+Lake Wisconsin	1374	424	6	1
+Lamartine	1733	1431	5	1
+Lannon	1146	1834	5	1
+Lena	2951	1953	4	1
+Little Chute	2280	1682	6	1
+Lodi	1314	473	5	1
+Lomira	1591	1556	5	1
+Luxemburg	2539	2296	5	1
+Madison	1073	599	8	1
+Manawa	2464	1080	5	1
+Manchester	1691	952	5	1
+Manitowoc	2089	2342	7	1
+Maple Bluff	1118	620	5	1
+Maple Grove	2189	2076	5	1
+Marathon	2929	160	5	1
+Marion	2671	1111	5	1
+Markesan	1707	1010	5	1
+Marshall	1168	933	6	1
+Mayville	1494	1455	6	1
+Mazomanie	1177	205	5	1
+McFarland	1013	710	6	1
+Meeme	1921	2169	5	1
+Menasha	2202	1553	6	1
+Menomonee Falls	1179	1883	7	1
+Mequon	1216	1970	7	1
+Merton	1147	1693	5	1
+Middleton	1097	496	6	1
+Milford	1101	1153	5	1
+Milton	776	1056	6	1
+Milwaukee	1039	2094	9	1
+Mishicot	2239	2359	5	1
+Monona	1062	666	6	1
+Monroe	601	362	6	1
+Montello	1791	680	5	1
+Monticello	746	405	5	1
+Mosinee	2793	297	6	1
+Mount Calvary	1826	1754	5	1
+Mount Horeb	1009	262	6	1
+Mount Morris	2114	809	5	1
+Mukwonago	867	1667	6	1
+Muskego	906	1861	7	1
+Nashotah	1098	1598	5	1
+Neenah	2186	1537	7	1
+Nekoosa	2312	96	5	1
+Neopit	2981	1169	4	1
+Neosho	1310	1482	4	1
+New Berlin	976	1892	7	1
+New Glarus	814	365	5	1
+New Holstein	1950	1916	5	1
+New London	2393	1260	6	1
+Newburg	1432	1954	5	1
+North Fond du Lac	1811	1517	6	1
+North Freedom	1460	132	4	1
+North Prairie	934	1595	5	1
+Oak Creek	886	2137	7	1
+Oakfield	1686	1454	5	1
+Oconomowoc	1112	1501	6	1
+Oconomowoc Lake	1104	1541	4	1
+Oconto	2887	2135	6	1
+Oconto Falls	2874	1857	5	1
+Okauchee Lake	1123	1559	6	1
+Omro	2039	1256	5	1
+Oneida	2499	1817	5	1
+Oostburg	1623	2205	5	1
+Oregon	926	615	6	1
+Orfordville	628	747	5	1
+Oshkosh	2025	1457	7	1
+Oxford	1781	427	4	1
+Paddock Lake	578	1895	5	1
+Palmyra	878	1414	5	1
+Pardeeville	1538	700	5	1
+Park Ridge	2519	454	4	1
+Pell Lake	538	1649	5	1
+Pewaukee	1081	1739	6	1
+Pittsfield	2599	1755	5	1
+Plainfield	2214	508	5	1
+Pleasant Prairie	553	2067	7	1
+Plover	2456	456	6	1
+Plymouth	1749	2023	6	1
+Polonia	2570	587	4	1
+Port Edwards	2351	135	5	1
+Port Washington	1387	2124	6	1
+Portage	1539	537	6	1
+Potter Lake	822	1651	5	1
+Powers Lake	554	1705	5	1
+Poynette	1390	597	5	1
+Prairie du Sac	1287	276	6	1
+Princeton	1851	878	5	1
+Pulaski	2672	1757	5	1
+Racine	726	2217	7	1
+Randolph	1539	993	5	1
+Random Lake	1552	2038	5	1
+Redgranite	2042	902	5	1
+Reedsville	2154	2043	5	1
+Reeseville	1305	1155	4	1
+Rib Mountain	2913	325	6	1
+Richfield	1256	1806	6	1
+Richmond	715	1251	5	1
+Ridgeway	1002	10	4	1
+Ripon	1842	1164	6	1
+Rio	1448	760	5	1
+River Hills	1174	2076	5	1
+Rochester	741	1776	6	1
+Rome	980	1369	4	1
+Rosendale	1808	1325	5	1
+Rothschild	2887	380	6	1
+Roxbury	1249	325	5	1
+Rutland	879	650	5	1
+Saint Francis	968	2122	6	1
+Saint Nazianz	2008	2078	5	1
+Saint Peter	1836	1659	5	1
+Salem	555	1889	6	1
+Sauk City	1271	278	5	1
+Saukville	1382	2059	6	1
+Saxeville	2176	885	5	1
+Schofield	2910	395	5	1
+Seymour	2515	1670	5	1
+Sharon	503	1271	5	1
+Shawano	2782	1391	6	1
+Sheboygan	1751	2285	7	1
+Sheboygan Falls	1732	2178	6	1
+Sherwood	2174	1740	5	1
+Shiocton	2445	1421	5	1
+Shorewood	1089	2112	6	1
+Shorewood Hills	1078	554	5	1
+Silver Lake	546	1834	5	1
+Silver Lake	2055	774	5	1
+Slinger	1334	1714	6	1
+Somers	640	2090	6	1
+South Milwaukee	911	2139	7	1
+Stevens Point	2524	425	7	1
+Stockbridge	2072	1701	4	1
+Stoughton	917	782	6	1
+Sturgeon Bay	2834	2623	6	1
+Sturtevant	698	2105	6	1
+Suamico	2632	1961	6	1
+Sullivan	1013	1412	4	1
+Sun Prairie	1184	786	7	1
+Suring	2999	1628	4	1
+Sussex	1134	1778	6	1
+Taycheedah	1809	1605	4	1
+Theresa	1517	1549	5	1
+Thiensville	1238	2021	5	1
+Tichigan	829	1802	6	1
+Tigerton	2741	937	5	1
+Twin Lakes	531	1752	6	1
+Two Rivers	2154	2431	6	1
+Union Grove	688	1949	6	1
+Valders	2066	2116	5	1
+Vermont	1072	214	5	1
+Verona	991	467	6	1
+Vesper	2482	36	4	1
+Wales	1004	1623	5	1
+Walworth	531	1400	5	1
+Waterloo	1184	1012	5	1
+Waterford	763	1786	6	1
+Watertown	1195	1271	7	1
+Waubeka	1475	2010	4	1
+Waukesha	1012	1769	7	1
+Waunakee	1192	544	6	1
+Waupaca	2358	914	6	1
+Waupun	1633	1270	6	1
+Wausau	2959	370	7	1
+Wautoma	2075	712	5	1
+Wauwatosa	1049	1992	7	1
+West Baraboo	1474	230	5	1
+West Allis	1017	1993	7	1
+West Bend	1425	1817	7	1
+West Milwaukee	1013	2027	6	1
+Westfield	1884	507	5	1
+Weston	2891	452	6	1
+Weyauwega	2321	1066	5	1
+Whitefish Bay	1113	2100	6	1
+Whitelaw	2145	2179	5	1
+Whitewater	834	1268	6	1
+Whiting	2494	441	5	1
+Wild Rose	2179	751	4	1
+Williams Bay	578	1459	5	1
+Winchester	2199	1335	4	1
+Wind Lake	829	1841	6	1
+Wind Point	784	2234	5	1
+Windsor	1218	658	5	1
+Winneconne	2111	1287	5	1
+Wisconsin Dells	1627	229	5	1
+Wisconsin Rapids	2384	183	6	1
+Wittenberg	2827	830	5	1
+Wrightstown	2326	1837	5	1
+Wyocena	1496	692	5	1
+Kohler	1739	2218	5	1
+Legend Lake	2891	1456	5	1
+Hobart	2499	1850	6	1
+Mount Pleasant	697	2144	7	1
+Rome	2221	192	5	1
+Harrison	2228	1664	6	1
+Decatur	634	588	5	1
+Kenosha Streetcar	587	2190	6	1

@@ -1,0 +1,44 @@
+Otago	Southland
+Wyndham	1667	850	4	1
+Wingatui	2117	2383	5	0
+Weston	2917	2917	5	0
+Wallacetown	1667	283	4	1
+Waitati	2250	2567	4	0
+Waikiwi	1617	333	5	1
+Saint Clair	2083	2483	5	0
+Ranfurly	2867	2100	5	0
+Portobello	2150	2650	5	0
+Papatowai	1439	1471	6	0
+Outram	2133	2233	5	0
+Otautau	1850	0	4	1
+Otatara	1567	300	5	1
+North East Valley	2150	2533	6	0
+Mornington	2117	2467	5	0
+Macandrew Bay	2133	2600	5	0
+Invercargill	1600	350	7	1
+Frankton	2979	734	6	0
+Fairfield	2100	2400	5	0
+Edendale	1683	783	4	1
+East Taieri	2100	2333	5	0
+Dunedin	2126	2504	8	0
+Clyde	2813	1315	5	0
+Brighton	2050	2333	5	0
+Awarua Plains	1517	383	5	1
+Bluff	1400	333	5	1
+Riverton	1650	17	5	1
+Winton	1850	333	5	1
+Port Chalmers	2183	2620	5	0
+Mosgiel	2125	2347	6	0
+Milton	1879	1969	5	0
+Kaitangata	1725	1850	5	0
+Balclutha	1766	1750	6	0
+Gore	1897	944	6	1
+Queenstown	2970	663	6	0
+Mataura	1822	850	5	1
+Cromwell	2962	1200	6	0
+Alexandra	2752	1370	6	0
+Roxburgh	2459	1315	4	0
+Waikouaiti	2412	2650	5	0
+Oamaru	2902	2971	6	0
+Palmerston	2522	2720	5	0
+Jack's Point	2926	748	6	0

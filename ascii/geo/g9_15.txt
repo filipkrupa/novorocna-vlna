@@ -1,0 +1,10 @@
+Al Asimah	Al Aḩmadī	Al Farwaniyah	Al Jahra Governorate	Eastern Province
+Janūb as Surrah	2269	2978	6	2
+Al Wafrah	1639	2931	6	1
+Kuwait City	2367	2974	7	0
+Al Jahrā’	2337	2658	7	3
+Al Farwānīyah	2278	2959	7	2
+King Faisal Military City	1450	967	7	4
+Hafar Al-Batin	1433	971	8	4
+Qaisumah	1311	1127	7	4
+King Khalid Military City	905	553	7	4

@@ -1,0 +1,495 @@
+Delaware	District of Columbia	Maryland	North Carolina	Virginia
+Fort Hunt	2733	942	6	4
+Nelsonia	1820	2413	4	4
+Yorktown	1239	1491	4	4
+Ocean View	2545	2911	5	0
+Adams Morgan	2922	958	6	1
+Anacostia	2867	1016	6	1
+Barry Farms	2860	1001	6	1
+Bellevue	2826	990	6	1
+Benning	2892	1051	6	1
+Bloomingdale	2917	989	6	1
+Brentwood Village	2921	1016	6	1
+Brightwood	2961	973	6	1
+Brookland	2933	1016	6	1
+Chevy Chase	2981	917	6	1
+Cleveland Park	2936	934	6	1
+Columbia Heights	2926	971	7	1
+Congress Heights	2843	1000	6	1
+Deanwood	2898	1071	6	1
+Foggy Bottom	2899	947	7	1
+Fort Lincoln	2922	1044	6	1
+Glover Park	2921	923	6	1
+Hillcrest	2862	1042	6	1
+Ivy City	2911	1012	6	1
+Kenilworth	2910	1061	6	1
+Lincoln Heights	2895	1071	6	1
+Mount Pleasant	2931	959	7	1
+Park View	2932	976	6	1
+Pennsylvania Avenue SE	2868	1042	6	1
+Petworth	2946	975	6	1
+Pleasant Plains	2927	977	7	1
+Riggs Park	2954	1006	6	1
+Shaw	2912	979	6	1
+Tenleytown	2947	920	6	1
+Washington	2895	964	9	1
+Woodley Park	2929	944	6	1
+Woodridge	2931	1029	6	1
+Bethany Beach	2540	2945	5	0
+Blades	2636	2390	5	0
+Bridgeville	2743	2396	5	0
+Dagsboro	2549	2754	5	0
+Delmar	2457	2423	5	0
+Frankford	2517	2765	5	0
+Georgetown	2690	2615	6	0
+Greenwood	2807	2409	5	0
+Harrington	2924	2422	5	0
+Laurel	2556	2429	6	0
+Lewes	2775	2861	5	0
+Long Neck	2620	2849	5	0
+Milford	2913	2572	6	0
+Millsboro	2592	2709	6	0
+Millville	2550	2877	4	0
+Milton	2778	2690	5	0
+Nassau	2752	2812	5	0
+Rehoboth Beach	2721	2924	5	0
+Seaford	2641	2389	6	0
+Selbyville	2460	2779	5	0
+Accokeek	2668	972	6	2
+Algonquin	2583	1894	5	2
+Annapolis	2979	1508	7	2
+Aquasco	2585	1275	5	2
+Baden	2676	1279	5	2
+Bennsville	2609	988	6	2
+Berlin	2323	2782	6	2
+Berwyn Heights	2994	1089	5	2
+Bethesda	2981	900	7	2
+Bishopville	2443	2806	4	2
+Bladensburg	2939	1066	6	2
+Bowie	2943	1270	7	2
+Brandywine	2697	1152	6	2
+Brentwood	2943	1043	5	2
+Brock Hall	2850	1239	6	2
+Brookmont	2942	880	5	2
+Bryans Road	2627	927	6	2
+Bryantown	2555	1158	4	2
+Cabin John	2975	842	5	2
+California	2300	1493	6	2
+Calvert Beach	2466	1523	5	2
+Cambridge	2563	1921	6	2
+Camp Springs	2804	1093	6	2
+Capitol Heights	2885	1084	6	2
+Cedarville	2663	1198	4	2
+Charlotte Hall	2481	1222	5	2
+Chesapeake Beach	2686	1465	6	2
+Chesapeake Ranch Estates	2346	1582	6	2
+Chester	2975	1711	6	2
+Cheverly	2928	1084	6	2
+Chevy Chase	2995	923	6	2
+Chevy Chase Section Five	2984	926	4	2
+Chevy Chase Section Three	2979	926	5	2
+Chevy Chase Village	2969	921	5	2
+Chillum	2964	1009	7	2
+Clinton	2765	1102	7	2
+College Park	2981	1063	7	2
+Colmar Manor	2933	1054	5	2
+Coral Hills	2870	1079	6	2
+Cordova	2876	2004	4	2
+Cottage City	2938	1052	5	2
+Crisfield	1983	2146	5	2
+Croom	2753	1236	5	2
+Davidsonville	2923	1372	6	2
+Deale	2777	1445	6	2
+Denton	2885	2173	6	2
+District Heights	2858	1111	6	2
+Drum Point	2327	1574	5	2
+Dunkirk	2722	1339	5	2
+Dunkirk Town Center	2720	1341	5	2
+East Riverdale	2958	1089	6	2
+Easton	2774	1924	6	2
+Eden	2281	2349	5	2
+Edgewater	2938	1443	6	2
+Edmonston	2947	1069	5	2
+Fairmount Heights	2901	1084	5	2
+Federalsburg	2694	2228	5	2
+Forest Heights	2810	1002	5	2
+Forestville	2845	1125	6	2
+Fort Washington	2707	977	7	2
+Friendly	2752	1021	6	2
+Friendship Village	2963	911	6	2
+Fruitland	2322	2380	6	2
+Galesville	2843	1456	4	2
+Glassmanor	2819	1001	6	2
+Glenarden	2929	1138	6	2
+Glenn Dale	2993	1192	6	2
+Goddard	2990	1147	6	2
+Golden Beach	2490	1318	6	2
+Grasonville	2958	1790	5	2
+Greensboro	2974	2195	5	2
+Queen Anne	2899	1322	5	2
+Hebron	2420	2312	5	2
+Hillcrest Heights	2833	1041	6	2
+Hillsmere Shores	2940	1505	5	2
+Hughesville	2533	1216	5	2
+Huntingtown	2616	1387	5	2
+Huntingtown Town Center	2621	1384	5	2
+Hurlock	2624	2146	5	2
+Hyattsville	2956	1054	6	2
+Indian Head	2600	844	6	2
+Kent Narrows	2969	1761	4	2
+Kettering	2885	1185	6	2
+La Plata	2529	1025	6	2
+Lake Arbor	2908	1170	6	2
+Landover	2934	1103	7	2
+Landover Hills	2943	1108	5	2
+Langley Park	2989	1019	6	2
+Lanham	2969	1137	6	2
+Largo	2888	1164	6	2
+Leonardtown	2291	1364	5	2
+Lexington Park	2267	1546	6	2
+Londontowne	2933	1451	6	2
+Long Beach	2461	1531	5	2
+Lusby	2355	1563	5	2
+Marlboro Meadows	2836	1285	5	2
+Marlow Heights	2821	1046	6	2
+Marlton	2774	1210	6	2
+Martins Additions	2979	931	5	2
+Mayo	2888	1488	6	2
+Mechanicsville	2443	1256	5	2
+Mellwood	2810	1176	5	2
+Mitchellville	2920	1192	6	2
+Morningside	2830	1109	5	2
+Mount Rainier	2941	1035	6	2
+Mount Vernon	2245	2178	5	2
+New Carrollton	2970	1120	6	2
+North Beach	2707	1469	5	2
+North Brentwood	2945	1048	4	2
+Ocean City	2337	2915	6	2
+Ocean Pines	2395	2844	6	2
+Owings	2718	1399	5	2
+Oxford	2687	1828	4	2
+Oxon Hill	2803	1010	6	2
+Parole	2981	1455	6	2
+Piney Point	2142	1493	5	2
+Pittsville	2395	2587	5	2
+Pocomoke City	2076	2432	6	2
+Pomfret	2577	969	4	2
+Potomac Heights	2609	859	5	2
+Preston	2713	2090	4	2
+Prince Frederick	2540	1416	5	2
+Princess Anne	2203	2308	5	2
+Queenstown	2951	1035	4	2
+Queenstown	2991	1842	4	2
+Ridgely	2948	2116	5	2
+Riva	2952	1422	6	2
+Riverdale Park	2963	1068	6	2
+Robinwood	2954	1485	6	2
+Rosaryville	2758	1171	6	2
+Saint Charles	2603	1061	7	2
+Saint Leonard	2474	1494	5	2
+Saint Michaels	2785	1776	5	2
+Salisbury	2361	2401	7	2
+Seabrook	2974	1151	6	2
+Seat Pleasant	2896	1093	6	2
+Secretary	2609	2053	4	2
+Selby-on-the-Bay	2916	1478	6	2
+Shady Side	2842	1488	6	2
+Sharptown	2543	2281	4	2
+Silver Hill	2842	1054	6	2
+Silver Spring	2991	974	7	2
+Snow Hill	2177	2607	5	2
+Solomons	2318	1546	5	2
+Somerset	2966	904	5	2
+Springdale	2938	1161	5	2
+Stevensville	2981	1686	6	2
+Suitland	2849	1076	7	2
+Takoma Park	2978	993	6	2
+Temple Hills	2814	1054	6	2
+Tilghman Island	2704	1661	5	2
+Trappe	2658	1942	5	2
+University Park	2970	1058	5	2
+Upper Marlboro	2816	1250	4	2
+Waldorf	2625	1061	7	2
+Walker Mill	2875	1112	6	2
+West Ocean City	2331	2893	6	2
+Westphalia	2823	1167	6	2
+Willards	2391	2651	5	2
+Woodlawn	2950	1109	6	2
+Woodmore	2921	1197	6	2
+Ahoskie	287	1015	6	3
+Aulander	230	886	5	3
+Battleboro	49	251	4	3
+Camden	328	1828	4	3
+Conway	437	771	5	3
+Currituck	450	1985	0	3
+Dortches	11	143	5	3
+Edenton	58	1392	6	3
+Elizabeth City	295	1749	6	3
+Enfield	181	333	5	3
+Garysburg	451	441	5	3
+Gatesville	403	1247	4	3
+Gaston	500	355	5	3
+Halifax	328	411	4	3
+Hertford	190	1534	5	3
+Hollister	256	64	4	3
+Jackson	390	579	4	3
+Kill Devil Hills	31	2324	6	3
+Kitty Hawk	65	2294	5	3
+Lewiston Woodville	123	823	4	3
+Littleton	435	88	4	3
+Moyock	525	1822	6	3
+Murfreesboro	442	901	5	3
+Red Oak	38	94	5	3
+Rich Square	274	716	5	3
+Roanoke Rapids	462	346	6	3
+Scotland Neck	130	580	5	3
+Seaboard	490	559	4	3
+South Rosemary	452	303	5	3
+South Weldon	416	397	4	3
+Southern Shores	139	2268	5	3
+Weldon	427	404	5	3
+Whitakers	105	287	5	3
+Winfall	219	1536	4	3
+Winton	396	1068	5	3
+Woodland	332	787	5	3
+Accomac	1720	2335	4	4
+Alexandria	2805	953	8	4
+Amelia Court House	1343	19	5	4
+Annandale	2830	804	7	4
+Aquia Harbour	2463	611	6	4
+Arlington	2881	896	8	4
+Ashland	1759	520	6	4
+Atlantic	1901	2492	5	4
+Baileys Crossroads	2850	870	7	4
+Bealeton	2572	236	6	4
+Belle Haven	1554	2180	4	4
+Belle Haven	2785	937	6	4
+Bellwood	1422	563	6	4
+Benns Church	938	1414	5	4
+Bensley	1447	557	6	4
+Blackstone	1080	3	5	4
+Bon Air	1525	442	6	4
+Boston	1609	2157	4	4
+Bowling Green	2050	653	5	4
+Boykins	583	800	4	4
+Brambleton	2982	461	6	4
+Brandermill	1432	350	6	4
+Bristow	2723	464	6	4
+Buckhall	2732	569	6	4
+Bull Run	2784	479	6	4
+Bull Run Mountain Estates	2904	338	5	4
+Burke	2793	728	7	4
+Cape Charles	1270	1984	5	4
+Carrollton	947	1439	6	4
+Central Garage	1744	868	5	4
+Centreville	2840	571	7	4
+Chamberlayne	1627	571	6	4
+Chantilly	2894	569	7	4
+Charles City	1343	927	3	4
+Cherry Hill	2570	733	6	4
+Chesapeake	819	1725	8	4
+Chester	1357	558	7	4
+Chesterfield	1377	494	0	4
+Chesterfield Court House	1377	495	6	4
+Chincoteague	1933	2621	5	4
+Colonial Beach	2255	1036	5	4
+Colonial Heights	1268	593	6	4
+Courtland	716	932	5	4
+Culpeper	2473	3	6	4
+Dahlgren	2331	949	5	4
+Dale City	2637	689	7	4
+Deltaville	1555	1663	5	4
+Dinwiddie	1078	413	0	4
+Dumfries	2568	672	6	4
+Dumbarton	1604	509	6	4
+Dunn Loring	2893	778	6	4
+East Hampton	1037	1668	8	4
+East Highland Park	1581	593	6	4
+Eastville	1353	2054	4	4
+Emporia	686	458	6	4
+Enon	1331	677	5	4
+Ettrick	1240	570	6	4
+Exmore	1532	2177	5	4
+Fairfax	2846	694	7	4
+Fairfax Station	2801	674	6	4
+Falls Church	2882	829	6	4
+Falmouth	2324	532	6	4
+Floris	2937	587	6	4
+Fort Lee	1496	665	6	4
+Franconia	2782	854	6	4
+Franklin	678	1078	6	4
+Fredericksburg	2303	539	7	4
+Gainesville	2796	386	6	4
+Glen Allen	1666	494	6	4
+Gloucester Courthouse	1410	1473	5	4
+Gloucester Point	1254	1503	6	4
+Goochland	1684	115	5	4
+Great Falls	2998	712	6	4
+Greenbriar	2873	599	6	4
+Groveton	2767	915	6	4
+Gwynn	1504	1711	4	4
+Hampton	1030	1655	8	4
+Hanover	1767	630	4	4
+Hayfield	2752	864	6	4
+Haymarket	2812	364	5	4
+Heathsville	1918	1528	4	4
+Herndon	2970	614	7	4
+Highland Springs	1546	672	6	4
+Hopewell	1304	713	7	4
+Horntown	1970	2536	4	4
+Huntington	2792	929	6	4
+Hybla Valley	2748	917	6	4
+Idylwood	2895	788	6	4
+Independent Hill	2636	562	6	4
+Isle of Wight	908	1292	0	4
+Jarratt	814	532	4	4
+Kilmarnock	1710	1620	5	4
+King George	2268	816	6	4
+King William	1687	986	4	4
+King and Queen Court House	1670	1123	3	4
+Kings Park	2806	757	6	4
+Lake Barcroft	2848	844	6	4
+Lake Ridge	2688	702	7	4
+Lakeside	1608	523	6	4
+Lancaster	1770	1534	0	4
+Laurel	1643	491	6	4
+Laurel Park	1643	501	5	4
+Lawrenceville	758	153	5	4
+Lincolnia	2818	857	7	4
+Linton Hall	2760	425	7	4
+Loch Lomond	2786	522	5	4
+Lorton	2704	772	6	4
+Manassas	2751	525	7	4
+Manassas Park	2784	530	6	4
+Mantua	2854	741	6	4
+Marshall	2865	142	5	4
+Mathews	1437	1680	4	4
+Matoaca	1230	523	5	4
+McLean	2934	823	7	4
+Mechanicsville	1609	627	7	4
+Merrifield	2874	773	6	4
+Metompkin	1769	2397	4	4
+Middleburg	2969	264	5	4
+Midlothian	1506	351	6	4
+Montclair	2611	660	7	4
+Montrose	1521	622	6	4
+Montross	2095	1173	4	4
+New Baltimore	2767	272	6	4
+Newington	2738	815	6	4
+Newport News	980	1570	8	4
+Nokesville	2699	420	5	4
+Norfolk	847	1715	8	4
+North Springfield	2804	795	6	4
+Oak Grove	2984	582	5	4
+Oakton	2881	699	7	4
+Occoquan	2684	740	5	4
+Onancock	1712	2251	5	4
+Onley	1691	2284	4	4
+Opal	2621	200	4	4
+Parksley	1782	2346	5	4
+Passapatanzy	2297	686	5	4
+Petersburg	1228	598	7	4
+Pimmit Hills	2913	799	6	4
+Poquoson	1122	1654	6	4
+Portsmouth	835	1702	7	4
+Portsmouth Heights	821	1631	7	4
+Potomac Mills	2646	706	6	4
+Powhatan	1542	81	0	4
+Prince George	1220	712	5	4
+Ravensworth	2804	779	5	4
+Remington	2534	192	4	4
+Reston	2969	659	7	4
+Richmond	1554	540	8	4
+Rose Hill	2789	887	7	4
+Rosslyn	2897	928	6	4
+Rushmere	1067	1324	5	4
+Saluda	1606	1405	5	4
+Sandston	1523	684	6	4
+Seven Corners	2872	845	6	4
+Short Pump	1650	388	7	4
+Smithfield	982	1369	6	4
+South Riding	2921	496	7	4
+South Suffolk	717	1410	7	4
+Spotsylvania	2201	411	0	4
+Spotsylvania Courthouse	2198	412	6	4
+Springfield	2789	813	7	4
+Stafford	2422	592	6	4
+Sudley	2793	503	6	4
+Suffolk	728	1415	7	4
+Surry	1138	1165	4	4
+Sussex	915	721	4	4
+Tangier	1826	2008	5	4
+Tappahannock	1925	1141	5	4
+Triangle	2547	663	6	4
+Tuckahoe	1590	444	7	4
+Tysons	2919	769	7	4
+Vienna	2901	735	6	4
+Virginia Beach	853	2022	8	4
+Wakefield	968	1010	5	4
+Warrenton	2713	205	6	4
+Warsaw	1959	1242	5	4
+Wattsville	1934	2500	5	4
+Waverly	1036	905	5	4
+West Gate	2783	503	6	4
+West Point	1532	1204	5	4
+West Springfield	2773	779	7	4
+Williamsburg	1271	1293	6	4
+Windsor	808	1256	5	4
+Wolf Trap	2940	714	6	4
+Woodbridge	2658	750	6	4
+Woodlawn	2731	883	7	4
+Wyndham	1698	388	6	4
+Yorkshire	2793	552	6	4
+New Kent	1518	1021	4	4
+Pastoria	1750	2370	4	4
+Cobb Island	2258	1156	5	2
+Peppermill Village	2895	1113	6	2
+Captains Cove	1990	2577	5	4
+Fort Belvoir	2712	854	6	4
+Fort Lee	1247	666	6	4
+Andrews Air Force Base	2805	1125	5	2
+Chesapeake Ranch Estates-Drum Point	2350	1581	6	2
+Mount Vernon	2714	899	6	4
+Naval Academy	2986	1512	6	2
+Oxon Hill-Glassmanor	2796	1025	7	2
+Greater Upper Marlboro	2831	1252	6	2
+West Falls Church	2865	812	7	4
+Lanham-Seabrook	2968	1149	6	2
+St. Charles	2607	1075	7	2
+Suitland-Silver Hill	2847	1074	7	2
+National Harbor	2783	985	6	2
+Fairwood	2957	1222	6	2
+Marlboro Village	2831	1230	6	2
+Queenland	2805	1209	5	2
+Summerfield	2905	1132	6	2
+Boswell's Corner	2505	627	5	4
+Kings Park West	2814	704	6	4
+Loudoun Valley Estates	2981	492	5	4
+Southern Gateway	2345	496	5	4
+Woodlake	1421	321	6	4
+Oak Hill	2926	598	7	4
+Meadowbrook	1449	526	6	4
+Woodburn	2847	764	6	4
+Williamsburg	1273	1259	0	4
+Laurel Hill	2717	763	6	4
+Lake of the Woods	2334	240	6	4
+Barracks Row	2881	1005	6	1
+Benning Road	2890	1062	6	1
+Capitol Riverfront	2878	997	6	1
+Colorado Triangle	2956	967	6	1
+Central 14th Street / Spring Road	2937	967	7	1
+Central 14th Street / WMATA Northern Bus Barn	2945	967	6	1
+Downtown DC	2894	980	7	1
+Capitol Gateway	2891	1081	6	1
+Georgia Avenue / Walter Reed	2983	974	6	1
+Golden Triangle	2905	956	6	1
+H Street NE	2900	1004	7	1
+Kennedy Street	2956	982	6	1
+Mount Vernon Triangle	2902	983	7	1
+NoMa	2904	994	7	1
+Northwest One	2904	988	7	1
+The Parks At Walter Reed	2974	970	6	1
+Southwest Waterfront	2879	982	6	1
+Union Market	2909	1002	6	1
+Van Ness	2944	935	6	1
+The Wharf	2879	975	6	1

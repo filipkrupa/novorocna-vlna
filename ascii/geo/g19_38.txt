@@ -1,0 +1,5 @@
+Irkutsk Oblast
+Mamakan	816	3	5	0
+Kropotkin	1509	1322	5	0
+Bodaybo	853	204	6	0
+Balakhninskiy	1011	277	5	0

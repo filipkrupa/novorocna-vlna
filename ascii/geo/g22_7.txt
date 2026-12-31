@@ -1,0 +1,12 @@
+Lapland	Norrbotten
+Ylitornio	309	2677	5	0
+Pello	774	2963	5	0
+Muonio	1955	2683	5	0
+Kolari	1330	2778	6	0
+Enontekiö	2386	2632	5	0
+Vittangi	1676	642	5	1
+Pajala	1213	2366	5	1
+Övertorneå	388	2654	5	1
+Överkalix	328	1844	5	1
+Långvik	117	1233	4	1
+Korpilombolo	852	2055	4	1

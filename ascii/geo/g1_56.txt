@@ -1,0 +1,5 @@
+Ebon Atoll	Jaluit Atoll	Kili Island	Namdrik Atoll
+Jabor	2921	1643	5	1
+Ebon	1582	696	4	0
+Namdrik	2599	103	5	3
+Kili	2644	1121	4	2

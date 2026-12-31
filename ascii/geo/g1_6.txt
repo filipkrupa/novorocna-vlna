@@ -1,0 +1,19 @@
+Bangui	Kémo	Likouala	Lobaye	Nord-Ubangi	Ombella-M'Poko	Ouaka	Sud-Ubangi
+Businga	339	2886	7	4
+Zongo	1343	594	7	7
+Libenge	653	636	7	7
+Gemena	257	1772	8	7
+Bosobolo	1190	1883	6	4
+Grimari	2739	2056	6	6
+Bambari	2768	2676	7	6
+Sibut	2718	1074	7	1
+Mongoumba	642	594	6	3
+Kouango	1993	1962	7	6
+Damara	1961	703	6	5
+Bobangui	1050	117	6	3
+Boali	1800	127	6	5
+Bimbo	1257	416	8	5
+Bégoua	1454	535	8	5
+Bangui	1361	555	9	0
+Bétou	55	517	6	2
+Mindouli	103	511	7	2

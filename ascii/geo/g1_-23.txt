@@ -1,0 +1,6 @@
+Amazonas	Guainía Department
+Inírida	865	1076	6	1
+San Juan de Manapiare	2327	2946	0	0
+San Fernando de Atabapo	1046	1301	6	0
+Puerto Ayacucho	2660	1417	8	0
+Isla Ratón	2069	1187	0	0

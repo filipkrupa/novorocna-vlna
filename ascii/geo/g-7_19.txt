@@ -1,0 +1,113 @@
+	Black River	Flacq	Grand Port	Moka	Pamplemousses	Plaines Wilhems	Port Louis	Rivière du Rempart	Savanne
+Verdun	766	555	5	4
+Vacoas	702	478	8	6
+Trou aux Biches	967	550	6	5
+Triolet	942	550	7	5
+The Vale	970	602	5	8
+Terre Rouge	872	531	6	5
+Tamarin	674	371	6	1
+Surinam	490	505	6	9
+Souillac	483	517	6	9
+Sebastopol	709	688	6	2
+Saint Pierre	779	534	6	4
+Saint Julien	792	676	5	2
+Saint Hubert	636	638	6	3
+Saint Aubin	504	550	5	9
+Morcellement Saint André	928	568	6	5
+Rouge Terre	957	568	6	5
+Rose Belle	600	597	6	3
+Roche Terre	981	645	5	8
+Roches Noire	889	712	6	8
+Grande Rivière Noire	639	373	5	1
+Rivière du Rempart	897	685	6	8
+Rivière du Poste	576	567	5	9
+Rivière des Anguilles	507	563	6	9
+Queen Victoria	780	708	5	2
+Quatre Soeurs	701	771	5	2
+Quatre Bornes	736	479	7	6
+Quartier Militaire	752	597	6	4
+Providence	755	612	5	4
+Poudre d’Or	940	677	5	8
+Poste de Flacq	837	731	6	2
+Port Louis	838	499	8	7
+Plaine Magnien	570	670	6	3
+Plaine des Papayes	935	572	6	5
+Petit Raffray	980	623	6	8
+Petite Rivière	804	446	6	1
+Petite Case Noyale	596	371	5	1
+Pamplemousses	896	570	6	5
+Pailles	807	488	6	4
+Olivia	712	731	6	2
+Nouvelle France	629	561	6	3
+Notre Dame	857	560	6	5
+New Grove	591	614	6	3
+Piton	910	630	6	8
+Montagne Blanche	715	659	6	0
+Moka	781	511	6	4
+Midlands	662	567	6	6
+Melrose	730	632	5	4
+Mahébourg	592	700	6	3
+Long Mountain	849	573	6	5
+L’Escalier	530	612	6	3
+Lalmatie	810	661	6	2
+Dagotière	755	562	6	4
+Grand Sable	686	764	5	3
+Grande Rivière Sud Est	711	784	5	2
+Grand Gaube	994	661	6	8
+Grand Baie	982	580	6	8
+Grand Bois	581	544	6	9
+Goodlands	962	651	7	8
+Fond du Sac	953	584	6	5
+Flic en Flac	722	372	5	1
+Espérance Trébuchet	930	642	5	8
+Curepipe	684	526	7	6
+Crève Coeur	807	563	5	5
+Clémencia	736	706	5	2
+Chemin Grenier	507	469	6	9
+Chamouny	514	474	6	9
+Chamarel	575	391	5	1
+Centre de Flacq	810	714	6	2
+Cascavelle	713	407	5	1
+Cap Malheureux	1016	614	6	8
+Camp Thorel	785	616	5	4
+Camp Diable	537	579	6	9
+Camp de Masque	764	676	5	2
+Brisée Verdière	836	647	6	2
+Bon Accueil	825	672	6	2
+Bois des Amourettes	637	731	5	3
+Bel Ombre	498	406	5	9
+Belle Vue Pilot	945	584	6	5
+Belle Vue Harel	934	594	6	5
+Belle Vue Maurel	880	664	6	8
+Bel Air Rivière Sèche	742	750	6	2
+Beau Vallon	577	704	6	3
+Beau Bassin-Rose Hill	767	466	8	6
+Bambous	743	406	6	1
+Albion	792	408	5	1
+Laventure	854	677	6	2
+Cluny	633	604	5	3
+Cottage	937	636	5	8
+Péreybère	1001	589	6	8
+Pointe aux Piments	935	523	6	5
+Baie du Tombeau	881	491	6	5
+Congomah	851	591	5	5
+Amaury	866	666	5	8
+Plaines des Roches	882	696	6	8
+Mare La Chaux	802	749	5	2
+Quatre Cocos	798	774	6	2
+Camp Ithier	784	746	6	2
+Ecroignard	771	743	6	2
+Bambous Virieux	657	758	5	3
+Petit Bel Air	600	695	5	3
+Bananes	653	589	4	3
+Ebene	755	492	5	6
+Gros Cailloux	793	430	5	1
+Mapou	924	601	5	8
+Dubreuil	699	599	5	4
+Le Hochet	861	530	6	5
+Calebasses	888	554	6	5
+Arsenal	894	535	5	5
+Calodyne	998	642	6	8
+Anse La Raye	1009	632	6	0
+Lallmatie	982	580	6	0
+Richelieu	807	460	6	1

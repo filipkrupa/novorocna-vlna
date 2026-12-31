@@ -1,0 +1,26 @@
+Arizona	California	Nevada
+Meadview	2	2932	5	0
+Alamo	1365	1836	5	2
+Bunkerville	773	2872	5	2
+Caliente	1615	2488	5	2
+Enterprise	25	1758	8	2
+Henderson	40	2018	8	2
+Indian Springs	570	1329	5	2
+Las Vegas	175	1863	9	2
+Mesquite	806	2933	6	2
+Moapa Town	682	2406	5	2
+Moapa Valley	581	2530	6	2
+North Las Vegas	199	1882	8	2
+Pahrump	208	1016	7	2
+Panaca	1791	2611	5	2
+Paradise	97	1853	8	2
+Pioche	1930	2548	5	2
+Spring Valley	108	1755	8	2
+Sunrise Manor	211	1927	8	2
+Whitney	98	1964	7	2
+Winchester	130	1881	7	2
+Beatty	909	241	5	2
+Nellis Air Force Base	246	1943	5	2
+Summerlin South	117	1670	7	2
+Scenic	794	2987	5	0
+Death Valley	240	189	5	1

@@ -1,0 +1,54 @@
+Balochistan	Khyber Pakhtunkhwa	Paktika	Punjab
+Urgun	2952	183	0	2
+‘Alāqahdārī Saṟōbī	2793	87	0	2
+Stêr Giyān	2977	373	0	2
+Datta Khel	2908	745	5	1
+Zhob	1341	449	7	0
+Wana	2299	573	5	1
+Thamewali	2784	2781	6	3
+Taunsa	704	1651	8	3
+Tank	2217	1383	7	1
+Shorkot	1910	1878	7	1
+Sarai Sidhu	595	2970	6	3
+Sarai Naurang	2826	1781	7	1
+Qadirpur Ran	292	2672	8	3
+Paharpur	2105	1971	7	1
+Nurar	2904	1534	7	1
+Muzaffargarh	73	2194	8	3
+Musa Khel Bazar	859	822	0	0
+Multan	197	2478	9	3
+Mianwali	2578	2528	8	3
+Mankera	1388	2440	6	3
+Layyah	961	1939	8	3
+Lawa	2697	2933	7	3
+Lakki	2607	1912	7	1
+Kundian	2458	2479	7	3
+Kulachi	1931	1460	7	1
+Kot Sultan	774	1931	6	3
+Kot Addu	469	1967	8	3
+Khanewal	302	2932	0	3
+Karor	1225	1952	7	3
+Kamar Mushani	2843	2362	7	3
+Kalur Kot	2155	2266	7	3
+Kalabagh	2962	2546	6	3
+Kabirwala	405	2863	7	3
+Jahanian	39	2817	7	3
+Harnoli	2279	2554	6	3
+Garh Maharaja	834	2905	7	3
+Fatehpur	1178	2205	7	3
+Dullewala	1834	2436	7	3
+Dera Ismail Khan	1831	1902	9	1
+Dera Ghazi Khan	46	1640	8	3
+Daud Khel	2875	2571	7	3
+Darya Khan	1784	2102	7	3
+Daira Din Panah	571	1937	6	3
+Bhakkar	1627	2065	8	3
+Bannu	2985	1604	9	1
+Bakhri Ahmad Khan	736	1838	5	3
+Abdul Khel	2400	1913	6	1
+Basti Aukharvand	773	1858	5	3
+Ahmadpur Sial	678	2743	7	3
+Basti Imam Din Nagar	411	2995	5	3
+Basti Dosa	788	1869	5	3
+Moza Shahwala	806	1849	5	3
+Dajjal wala	779	1885	5	3

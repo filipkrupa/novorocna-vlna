@@ -1,0 +1,54 @@
+Bocas del Toro Province	Cartago Province	Limón Province	Ngöbe-Buglé Comarca	Puntarenas Province	Río San Juan Department	San José
+Uvita	170	260	5	4
+Turrialba	904	316	7	1
+Tucurrique	853	277	5	1
+Tres Ríos	907	12	6	1
+Tobosi	838	16	6	1
+Sixaola	504	1388	5	2
+Siquirres	1097	493	6	2
+San Isidro	367	303	7	6
+Roxana	1267	249	5	2
+Limón	991	964	7	2
+Pocora	1172	397	6	2
+Pejivalle	813	296	5	1
+Paraíso	838	133	7	1
+Pacuarito	1102	530	0	2
+Orosi	796	146	6	1
+Mercedes	274	420	6	6
+Matina	1084	716	5	2
+La Suiza	851	383	5	1
+Jiménez	1168	226	5	2
+Guápiles	1217	215	6	2
+Guácimo	1213	312	6	2
+Cot	895	126	6	1
+Cartago	864	81	7	1
+Capellades	922	215	5	1
+Cahuita	739	1159	4	2
+Buenos Aires	173	667	6	4
+Batán	1084	666	6	2
+Cariari	1357	264	0	2
+Dulce Nombre de Jesus	1151	23	0	6
+Grey Town	1947	265	4	5
+Tobobe	121	2172	4	3
+Valle de Riscó	231	1570	5	0
+Quebrada Pastor	208	1633	4	0
+Punta Róbalo	38	1752	4	0
+Punta Laurel	141	1873	3	0
+Guabito	494	1388	5	0
+El Silencio	386	1466	5	0
+El Empalme	415	1478	6	0
+Kusapín	182	2112	5	3
+Changuinola	430	1480	6	0
+Cauchero	152	1736	3	0
+Bocas del Toro	340	1758	6	0
+Isla Bastimentos	300	1867	5	0
+Bastimentos	349	1789	5	0
+Barranco	520	1296	5	0
+Bahía Azul	142	2106	4	3
+Almirante	301	1598	6	0
+Cayo de Agua	152	1942	4	0
+Isla Tigre	176	1918	4	0
+San Cristóbal	281	1732	4	0
+Norteño	3	1685	0	3
+Barranco Adentro	532	1271	5	0
+La Mesa	496	1325	5	0

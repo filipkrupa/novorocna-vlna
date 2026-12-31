@@ -1,0 +1,202 @@
+Alagoas	Bahia	Pernambuco	Sergipe
+Viçosa	2629	2759	7	0
+União dos Palmares	2837	2968	7	0
+Traipu	2029	1997	7	0
+Terezinha	2944	2377	6	2
+Taquarana	2355	2503	7	0
+Tanque d'Arca	2468	2567	6	0
+Tacaratu	2895	851	7	2
+São Sebastião	2066	2446	7	0
+São Miguel dos Campos	2219	2906	7	0
+São José da Tapera	2442	1619	7	0
+São José da Laje	2990	2942	7	0
+Santana do Mundaú	2832	2778	6	0
+Santana do Ipanema	2622	1755	7	0
+Santa Brígida	2264	872	6	1
+Senador Rui Palmeira	2533	1543	0	0
+Quebrangulo	2681	2529	6	0
+Porto da Folha	2083	1722	7	3
+Poço Redondo	2195	1316	7	3
+Poço das Trincheiras	2688	1714	6	0
+Piranhas	2376	1243	7	0
+Pindoba	2525	2710	5	0
+Jatobá	2817	731	6	2
+Paulo Jacinto	2634	2630	6	0
+Paulo Afonso	2594	785	8	1
+Pariconha	2747	995	6	0
+Pão de Açúcar	2252	1563	7	0
+Palmeirina	2996	2674	6	2
+Palestina	2328	1671	6	0
+Ouro Branco	2833	1643	6	0
+Olivença	2481	1809	6	0
+Olho d'Água do Casado	2498	1166	6	0
+Olho d'Água das Flores	2464	1706	7	0
+Monteirópolis	2397	1752	6	0
+Minador do Negrão	2695	2135	6	0
+Mata Grande	2883	1268	7	0
+Mar Vermelho	2552	2612	5	0
+Maribondo	2423	2695	6	0
+Maravilha	2764	1650	6	0
+Major Isidoro	2468	2015	6	0
+Limoeiro de Anadia	2259	2497	7	0
+Lagoa do Ouro	2873	2542	6	2
+Lagoa da Canoa	2170	2262	6	0
+Junqueiro	2075	2524	7	0
+Girau do Ponciano	2116	2171	7	0
+Jaramataia	2341	1998	6	0
+Jacaré dos Homens	2364	1795	6	0
+Inhapi	2779	1251	6	0
+Igaci	2463	2366	7	0
+Iati	2954	2154	6	2
+Glória	2662	745	6	1
+Gararu	2033	1917	6	3
+Feira Grande	2100	2322	7	0
+Dois Riachos	2608	1899	6	0
+Delmiro Gouveia	2611	1001	7	0
+Craíbas	2382	2232	7	0
+Correntes	2871	2670	6	2
+Coité do Nóia	2368	2421	6	0
+Chã Preta	2745	2704	6	0
+Carneiros	2518	1623	6	0
+Capela	2592	2926	6	0
+Canindé de São Francisco	2340	1211	7	3
+Canapi	2883	1398	6	0
+Campo Alegre	2218	2649	7	0
+Cajueiro	2291	2552	6	0
+Cajueiro	2603	2846	6	0
+Cacimbinhas	2600	2010	6	0
+Brejinho	2900	717	6	2
+Brejão	2970	2431	6	2
+Branquinha	2754	2985	6	0
+Bom Conselho	2830	2320	7	2
+Boca da Mata	2359	2780	7	0
+Belo Monte	2172	1720	6	0
+Belém	2429	2508	6	0
+Batalha	2322	1875	6	0
+Atalaia	2498	2977	7	0
+Arapiraca	2248	2339	8	0
+Anadia	2316	2696	6	0
+Águas Belas	2889	1877	7	2
+Água Branca	2739	1064	7	0
+Pedro Alexandre	1987	1105	6	1
+Umbaúba	617	1342	7	3
+Tucano	1042	209	7	1
+Novo Triunfo	1665	580	6	1
+Tomar do Geru	627	1159	6	3
+Tobias Barreto	816	1002	7	3
+Sítio do Quinto	1634	797	6	1
+Siriri	1396	1887	6	3
+Simão Dias	1262	1189	7	3
+Sátiro Dias	396	417	6	1
+São Francisco	1667	2112	5	3
+São Domingos	1209	1432	6	3
+São Cristóvão	985	1794	8	3
+São Brás	1872	2099	6	0
+Santo Amaro das Brotas	1211	1946	6	3
+Santa Rosa de Lima	1354	1806	6	3
+Santa Luzia do Itanhy	645	1551	6	3
+Salgado	968	1525	7	3
+Rosário do Catete	1304	1969	6	3
+Rio Real	515	1067	7	1
+Ribeirópolis	1461	1583	6	3
+Ribeira do Amparo	953	567	6	1
+Ribeira do Pombal	1166	464	7	1
+Riachuelo	1272	1813	6	3
+Riachão do Dantas	931	1275	6	3
+Propriá	1789	2160	7	3
+Porto Real do Colégio	1814	2160	7	0
+Poço Verde	1292	817	7	3
+Pirambu	1262	2144	6	3
+Pinhão	1433	1277	6	3
+Piaçabuçu	1594	2566	6	0
+Penedo	1710	2414	7	0
+Pedrinhas	808	1326	6	3
+Pedra Mole	1383	1313	5	3
+Paripiranga	1312	1138	7	1
+Pacatuba	1547	2349	6	3
+Santa Bárbara	42	25	7	1
+Olindina	633	667	7	1
+Olho d'Água Grande	1942	2183	6	0
+Nova Soure	767	517	7	1
+Nossa Senhora do Socorro	1145	1874	8	3
+Nossa Senhora de Lourdes	1921	1942	6	3
+Nossa Senhora das Dores	1508	1807	7	3
+Nossa Senhora da Glória	1782	1580	7	3
+Neópolis	1680	2421	6	3
+Muribeca	1573	2041	6	3
+Monte Alegre de Sergipe	1973	1438	6	3
+Moita Bonita	1422	1657	6	3
+Maruim	1262	1918	6	3
+Malhador	1342	1695	6	3
+Malhada dos Bois	1651	2076	5	3
+Macambira	1334	1459	6	3
+Laranjeiras	1194	1830	7	3
+Lamarão	207	116	6	1
+Lagarto	1083	1350	8	3
+Jeremoabo	1924	653	7	1
+Jequiá da Praia	1989	2975	6	0
+Japoatã	1653	2199	6	3
+Japaratuba	1407	2060	6	3
+Jandaíra	436	1216	6	1
+Itaporanga d'Ajuda	1002	1689	7	3
+Teofilândia	517	3	7	1
+Itapicuru	683	767	7	1
+Itabi	1874	1897	6	3
+Itabaianinha	726	1210	7	3
+Itabaiana	1315	1575	8	3
+Inhambupe	216	647	7	1
+Indiaroba	481	1488	6	3
+Ilha das Flores	1564	2460	6	3
+Iguaba	1715	1073	0	1
+Igreja Nova	1875	2338	7	0
+Heliópolis	1317	714	6	1
+Gracho Cardoso	1773	1802	6	3
+Frei Paulo	1451	1466	6	3
+Feliz Deserto	1708	2694	6	0
+Fátima	1400	783	6	1
+Estância	732	1562	7	3
+Esplanada	204	1055	7	1
+Entre Rios	58	916	7	1
+Divina Pastora	1311	1852	6	3
+Cumbe	1645	1817	6	3
+Cristinápolis	524	1245	6	3
+Crisópolis	489	850	7	1
+Coruripe	1874	2824	7	0
+Conde	186	1389	7	1
+Cipó	900	486	6	1
+Cícero Dantas	1400	617	7	1
+Cedro de São João	1748	2116	6	3
+Carmópolis	1352	2011	6	3
+Carira	1639	1299	7	3
+Cardeal da Silva	58	1051	6	1
+Capela	1497	1947	7	3
+Canhoba	1862	2015	6	3
+Campo Grande	1767	2500	6	0
+Campo do Brito	1267	1507	6	3
+Boquim	853	1379	7	3
+Brejo Grande	1571	2534	6	3
+Biritinga	383	200	6	1
+Barra dos Coqueiros	1091	1961	7	3
+Areia Branca	1242	1685	6	3
+Arauá	738	1380	6	3
+Araci	667	33	7	1
+Aracaju	1089	1928	9	3
+Aquidabã	1719	1981	7	3
+Aporá	340	919	6	1
+Antas	1588	669	6	1
+Amparo do São Francisco	1866	2070	5	3
+Água Fria	133	233	6	1
+Adustina	1467	900	6	1
+Acajutiba	338	983	6	1
+Banzaê	1423	385	6	1
+Coronel João Sá	1716	1074	6	1
+Estrela de Alagoas	2610	2240	6	0
+Feira Nova	1736	1687	6	3
+General Maynard	1311	2016	5	3
+Nossa Senhora Aparecida	1557	1511	6	3
+Santana do São Francisco	1709	2392	6	3
+São Miguel do Aleixo	1612	1619	5	3
+Telha	1792	2116	5	3
+Teotônio Vilela	2090	2644	7	0
+Flexeiras	1668	2686	6	0
+Nossa Senhora Aparecida	1602	1546	0	3

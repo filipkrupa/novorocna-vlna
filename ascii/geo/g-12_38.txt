@@ -1,0 +1,30 @@
+Western Australia
+Yallingup	2354	1035	5	0
+Williams	2972	2879	5	0
+Vasse	2307	1268	5	0
+Roelands	2717	1817	5	0
+Quindalup	2364	1149	5	0
+Pemberton	1557	2037	5	0
+Nannup	2021	1765	5	0
+Margaret River	2045	1076	6	0
+Manjimup	1759	2146	6	0
+Harvey	2921	1915	5	0
+Dunsborough	2385	1104	6	0
+Donnybrook	2429	1824	5	0
+Cowaramup	2150	1104	5	0
+Collie	2638	2156	6	0
+Capel	2442	1563	5	0
+Busselton	2348	1346	7	0
+Burekup	2693	1814	5	0
+Bunbury	2673	1641	7	0
+Bridgetown	2038	2136	5	0
+Boyup Brook	2166	2388	5	0
+Boyanup	2517	1728	5	0
+Balingup	2200	1967	4	0
+Augusta	1684	1159	5	0
+Allanson	2664	2099	4	0
+Binningup	2852	1695	5	0
+Gelorup	2576	1641	5	0
+Stratham	2537	1586	4	0
+West Busselton	2342	1323	6	0
+Marybrook	2347	1204	4	0

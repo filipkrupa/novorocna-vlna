@@ -1,0 +1,171 @@
+Utah	Wyoming
+Mona	816	2145	5	0
+Castle Dale	212	2980	5	0
+Delta	352	1423	5	0
+Ephraim	360	2414	6	0
+Eureka	954	1880	4	0
+Fairview	626	2560	5	0
+Ferron	94	2867	5	0
+Fountain Green	630	2365	5	0
+Genola	996	2157	5	0
+Goshen	953	2099	5	0
+Gunnison	155	2182	5	0
+Hinckley	325	1329	4	0
+Levan	559	2138	5	0
+Manti	268	2363	5	0
+Mayfield	114	2289	4	0
+Moroni	525	2410	5	0
+Mount Pleasant	547	2545	5	0
+Nephi	710	2164	6	0
+Oak City	375	1665	4	0
+Orangeville	227	2947	5	0
+Redmond	6	2138	5	0
+Rocky Ridge	925	2173	5	0
+Santaquin	976	2215	6	0
+Spring City	482	2504	5	0
+Centerfield	125	2181	5	0
+Little Cottonwood Creek Valley	1604	2171	6	0
+Salem	1053	2326	6	0
+Wellsville	2639	2066	5	0
+Amalga	2861	2104	4	0
+Alpine	1453	2222	6	0
+Bear River City	2615	1873	5	0
+Benjamin	1098	2269	5	0
+Benson	2787	2070	5	0
+Bluffdale	1490	2061	6	0
+Bountiful	1889	2119	7	0
+Brigham City	2510	1984	6	0
+Canyon Rim	1707	2178	6	0
+Cedar Hills	1414	2241	6	0
+Centerfield	1691	2102	5	0
+Centerville	1918	2128	6	0
+Clarkston	2920	1950	4	0
+Clearfield	2111	1974	7	0
+Clinton	2140	1950	7	0
+Coalville	1918	2601	5	0
+Copperton	1565	1903	5	0
+Corinne	2551	1890	4	0
+Cottonwood Heights	1620	2190	7	0
+Daniel	1471	2585	5	0
+Draper	1525	2136	7	0
+Dugway	1221	1256	5	0
+Eagle Mountain	1314	1993	7	0
+East Millcreek	1700	2190	7	0
+Eden	2300	2188	4	0
+Elk Ridge	1011	2323	5	0
+Elwood	2690	1859	5	0
+Enterprise	2100	2264	4	0
+Erda	1613	1696	6	0
+Farmington	1980	2113	7	0
+Farr West	2297	1972	6	0
+Francis	1611	2719	5	0
+Fruit Heights	2032	2098	6	0
+Garden City	2947	2606	4	0
+Garland	2741	1838	5	0
+Granite	1577	2193	5	0
+Grantsville	1600	1536	6	0
+Harrisville	2281	2012	6	0
+Heber City	1507	2587	6	0
+Henefer	2017	2502	5	0
+Herriman	1514	1967	7	0
+Highland	1425	2206	6	0
+Holladay	1669	2175	7	0
+Honeyville	2639	1921	5	0
+Hooper	2164	1878	6	0
+Hoytsville	1874	2620	4	0
+Huntsville	2261	2230	4	0
+Hyde Park	2799	2181	6	0
+Hyrum	2634	2148	6	0
+Kamas	1643	2719	5	0
+Kaysville	2035	2061	7	0
+Kearns	1660	2004	7	0
+Lake Shore	1122	2270	5	0
+Layton	2060	2029	7	0
+Lehi	1392	2149	7	0
+Lewiston	2976	2144	5	0
+Liberty	2334	2136	5	0
+Lindon	1343	2279	6	0
+Logan	2735	2166	7	0
+Magna	1709	1898	7	0
+Mantua	2496	2056	5	0
+Mapleton	1130	2421	6	0
+Marion	1677	2719	4	0
+Marriott-Slaterville	2252	1975	5	0
+Mendon	2710	2022	5	0
+Midvale	1611	2100	7	0
+Midway	1512	2526	6	0
+Millcreek	1687	2125	7	0
+Millville	2682	2177	5	0
+Morgan	2036	2323	6	0
+Mount Olympus	1685	2211	6	0
+Mountain Green	2143	2208	5	0
+Murray	1667	2112	7	0
+Newton	2863	2009	5	0
+Nibley	2674	2167	6	0
+North Logan	2769	2195	6	0
+North Ogden	2307	2040	6	0
+North Salt Lake	1849	2093	7	0
+Oakley	1715	2699	5	0
+Ogden	2223	2026	7	0
+Oquirrh	1630	1966	6	0
+Orem	1297	2305	7	0
+Paradise	2569	2162	5	0
+Park City	1646	2502	6	0
+Payson	1044	2268	7	0
+Perry	2465	1968	6	0
+Plain City	2298	1914	6	0
+Pleasant Grove	1364	2261	7	0
+Pleasant View	2318	2008	6	0
+Providence	2706	2183	6	0
+Provo	1234	2341	8	0
+Randolph	2666	2818	4	0
+Richmond	2923	2186	5	0
+River Heights	2722	2179	5	0
+Riverdale	2177	1996	6	0
+Riverside	2789	1851	5	0
+Riverton	1522	2061	7	0
+Roy	2162	1974	7	0
+Salt Lake City	1761	2109	8	0
+Sandy	1592	2116	7	0
+Saratoga Springs	1349	2095	7	0
+Smithfield	2838	2167	6	0
+Snyderville	1694	2456	6	0
+South Jordan	1562	2070	7	0
+South Ogden	2192	2029	6	0
+South Salt Lake	1719	2112	7	0
+South Weber	2132	2070	6	0
+South Willard	2363	1964	5	0
+Spanish Fork	1115	2345	7	0
+Springville	1165	2389	7	0
+Stansbury park	1638	1704	6	0
+Stockton	1453	1639	4	0
+Summit Park	1746	2388	6	0
+Sunset	2136	1969	6	0
+Syracuse	2089	1935	7	0
+Taylorsville	1668	2061	7	0
+Thatcher	2694	1706	5	0
+Timber Lakes	1473	2752	4	0
+Tooele	1531	1702	7	0
+Tremonton	2712	1834	6	0
+Trenton	2918	2058	4	0
+Uintah	2144	2077	5	0
+Washington Terrace	2173	2023	6	0
+West Bountiful	1894	2098	6	0
+West Haven	2203	1949	6	0
+West Jordan	1610	2061	8	0
+West Mountain	1061	2212	5	0
+West Point	2118	1916	6	0
+West Valley City	1692	1999	8	0
+White City	1566	2136	6	0
+Willard	2409	1964	5	0
+Wolf Creek	2333	2173	5	0
+Woodland Hills	1015	2351	5	0
+Woods Cross	1872	2108	6	0
+Bear River	2384	2974	4	1
+Vineyard	1297	2253	5	0
+American Fork	1377	2204	7	0
+Hideout	1638	2589	4	0
+Silver Summit	1741	2512	5	0
+Bingham Canyon	1558	1869	5	0
+Cedar Valley	1333	1919	5	0
+Hill Air Force Base	2111	2023	5	0

@@ -1,0 +1,26 @@
+	Îles du Vent
+Vairao	217	717	5	1
+Tohautu	239	683	5	1
+Tiarei	467	667	5	0
+Teavaro	500	233	5	1
+Teahupoo	154	733	5	1
+Tautira	253	839	5	1
+Taunoa	249	644	6	1
+Punaauia	367	400	7	1
+Pueu	262	776	5	1
+Pirae	470	449	6	1
+Papetoai	505	126	5	1
+Papeete	465	432	7	1
+Papao	250	450	6	1
+Paopao	481	178	6	1
+Paea	317	417	6	1
+Otutara	228	587	6	1
+Mahina	494	511	6	1
+Mahaena	433	683	5	0
+Hitiaa	400	700	5	0
+Haapiti	436	131	6	1
+Faone	331	691	5	1
+Faaa	441	396	7	1
+Arue	472	466	6	1
+Afareaitu	450	217	5	1
+Afaahiti	256	676	6	1

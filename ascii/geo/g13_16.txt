@@ -1,0 +1,109 @@
+Abşeron	Agsu District	Ardabil Province	Baki	Bilasuvar District	Dagestan	Hacıqabul	Ismayilli District	Jalilabad	Kurdamir District	Masally	Neftçala	Qobustan	Quba	Qusar District	Saatlı	Sabirabad District	Salyan District	Shabran	Shirvan	Siyǝzǝn	Sumqayit	Xaçmaz	Xızı	İmişli	Şamaxı
+Geytepe	120	594	6	8
+Əhmədbəyli	881	392	6	15
+Salyan	596	985	7	17
+Saatlı	932	369	7	15
+Qaraçala	816	938	6	17
+Neftçala	377	1247	6	11
+Masally	35	665	6	10
+Xıllı	430	1102	6	11
+Qalaqayın	984	484	6	16
+Imishli	871	60	7	24
+Jalilabad	210	492	7	8
+Pushkino	458	545	6	4
+Severo-Vostotchnyi Bank	411	1248	6	11
+Şirvan	938	929	7	19
+Sovetabad	337	1214	6	11
+Zyrya	1366	2292	6	3
+Zabrat	1477	1942	7	3
+Xudat	2631	682	6	22
+Xaçmaz	2464	806	7	22
+Türkan	1365	2221	6	3
+Sumgayit	1590	1669	8	21
+Siyazan	2078	1116	7	20
+Shorabad	1820	1468	5	23
+Shongar	1322	1599	5	3
+Qaraçuxur	1397	1974	7	3
+Saray	1533	1717	7	0
+Sanqaçal	1170	1464	6	3
+Samur	2637	430	5	14
+Shamakhi	1631	641	7	25
+Sabunçu	1443	1948	7	3
+Sabirabad	1009	477	7	16
+Sabir	1586	707	6	25
+Qusar	2428	430	6	14
+Quba	2361	513	7	13
+Qobustan	1082	1412	6	3
+Hacıqabul	1039	943	7	6
+Puta	1297	1660	5	3
+Novxanı	1529	1782	6	0
+Neft Daşları	1252	2840	5	3
+Haji Zeynalabdin	1623	1559	7	21
+Nardaran	1556	2006	6	3
+Madrasa	1613	562	5	1
+Maştağa	1530	2006	7	3
+Mardakan	1492	2143	6	3
+Gobustan	1534	928	6	12
+Lokbatan	1326	1734	7	3
+Lahij	1846	382	5	7
+Kyurdakhany	1548	1922	6	3
+Kyurdarmir	1343	156	6	9
+Gobu	1405	1713	6	0
+Gilazi	1874	1344	5	23
+Khizi	1908	1075	5	23
+Khirdalan	1448	1755	8	0
+Khojasan	1413	1769	6	3
+Korgöz	1304	1624	5	3
+Qaraçı	2444	836	5	22
+Qala	1443	2168	5	3
+Ismayilli	1785	151	7	7
+Yeni Suraxanı	1430	2036	6	3
+Guzdak	1374	1682	5	0
+Gyurgyan	1397	2337	4	3
+Hövsan	1374	2085	7	3
+Goradil	1549	1830	5	0
+Gilgilçay	2139	1090	5	20
+Hokmali	1431	1737	6	0
+Fatmayı	1530	1845	5	0
+Jorat	1572	1705	6	21
+Jeyranbatan	1542	1661	6	0
+Digah	1493	1875	6	0
+Divichibazar	2201	987	7	18
+Buzovna	1519	2114	7	3
+Binagadi	1466	1828	6	3
+Biny Selo	1451	2087	7	3
+Bilajer	1564	2040	6	3
+Basgal	1755	391	5	7
+Balakhani	1463	1919	6	3
+Bilajari	1444	1806	7	3
+Baku	1378	1892	9	3
+Pirallahı	1470	2325	6	3
+Amirdzhan	1426	1984	7	3
+Altiaghaj	1858	935	5	23
+Chaikenary	2494	667	5	22
+Aghsu	1570	401	7	1
+Mughan	1099	819	6	6
+Ashaghi Guzdak	1481	1666	6	0
+Bakıxanov	1419	1967	7	3
+Hacıhüseynli	2456	649	5	13
+Badamdar	1340	1804	6	3
+Shahriyar	1612	644	5	25
+Mehdiabad	1497	1852	7	0
+28 May	1458	1644	6	0
+Ja‘farābād	435	94	6	2
+Morādlū	282	139	4	2
+Gūk Tappeh	335	229	5	2
+Germī	22	80	7	2
+Bīleh Savār	380	355	6	2
+Novaya Maka	2772	361	6	5
+Tagirkent-Kazmalyar	2815	508	5	5
+Syrtych	2834	229	6	5
+Sovetskoye	2730	327	6	5
+Samur	2825	486	6	5
+Magaramkent	2615	346	6	5
+Kurkent	2712	115	5	5
+Kasumkent	2677	152	6	5
+Kabir	2560	47	5	5
+Gereykhanovskoye	2701	281	5	5
+Belidzhi	2892	412	6	5
+Khazar	2997	333	6	5

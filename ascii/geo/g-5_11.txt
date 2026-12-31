@@ -1,0 +1,23 @@
+Central Region	Eastern Province	Niassa Province	Northern Region	Southern Region	Tete
+Salima	1220	1459	7	0
+Ntchisi	1472	915	6	0
+Ntcheu	180	1636	7	0
+Nkhotakota	2073	1296	7	0
+Likoma	2933	1733	6	3
+Mponela	1469	739	7	0
+Monkey Bay	918	1917	6	4
+Mangochi	522	2264	7	4
+Lilongwe	1033	787	9	0
+Kasungu	1967	483	7	0
+Dowa	1346	938	6	0
+Dedza	622	1333	7	0
+Chisumulu	2971	1624	6	3
+Chipoka	1007	1516	6	0
+Balaka	21	1956	7	4
+Chipeni	1598	909	6	0
+Ulongué	277	1361	6	5
+Mandimba	648	2651	8	2
+Lichinga	1687	2241	8	2
+Metangula	2305	1816	6	2
+Sanga	2094	2050	6	2
+Lundazi	2707	178	7	1

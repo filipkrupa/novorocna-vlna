@@ -1,0 +1,33 @@
+Eastern Cape
+Kariega	2244	1401	8	0
+Steytlerville	2667	345	6	0
+Gqeberha	2039	1615	9	0
+Port Alfred	2414	2883	7	0
+Paterson	2559	1974	6	0
+Patensie	2240	814	6	0
+Kruisfontein	1997	731	6	0
+Klipplaat	2981	341	5	0
+Kirkwood	2602	1443	6	0
+Kareedouw	2047	291	6	0
+Jeffreys Bay	1955	921	7	0
+Humansdorp	1971	769	7	0
+Hankey	2167	884	6	0
+Grahamstown	2696	2533	7	0
+Enon	2604	1547	5	0
+Despatch	2198	1463	7	0
+Clarkson	1985	343	5	0
+Bontrug	2602	1483	6	0
+Bathurst	2500	2829	6	0
+Alicedale	2681	2091	6	0
+Alexandria	2347	2413	6	0
+Addo	2452	1690	6	0
+Colchester	2309	1822	5	0
+Motherwell	2206	1586	8	0
+Thornhill	2105	1139	6	0
+Khaya Mnandi	2174	1454	6	0
+Glenmore	2868	2875	5	0
+Woodlands	1998	171	5	0
+Clarendon Marine	1988	1366	5	0
+Loerieheuwel	2124	1021	5	0
+Nomathamasanqa	2477	1710	6	0
+Westville	2171	1486	0	0

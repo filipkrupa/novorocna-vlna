@@ -1,0 +1,130 @@
+Arunachal Pradesh	Assam	Manipur	Nagaland	Sagaing Region
+Zunheboto	1967	1517	7	3
+Yairipok	678	1048	6	2
+Wokha	2097	1258	7	3
+Wāngjing	589	1064	6	2
+Ukhrul	1120	1364	7	2
+Tuensang	2267	1824	7	3
+Tseminyu	1925	1216	6	3
+Titābar	2601	1204	6	1
+Thoubāl	639	996	7	2
+Teok	2832	1417	6	1
+Tamenglong	1016	485	7	2
+Simaluguri	2919	1757	6	1
+Sibsāgar	2984	1638	7	1
+Shuganu	295	874	6	2
+Rangapahār	1856	705	6	1
+Phek	1667	1500	6	2
+Numāligarh	2622	722	6	1
+Nāzirā	2916	1736	6	1
+Naginimora	2815	1811	6	3
+Mon	2736	2058	7	3
+Mokokchūng	2325	1518	7	3
+Moirāng	497	778	7	2
+Mayāng Imphāl	610	889	7	2
+Mariāni	2657	1315	7	1
+Maibong	1301	138	6	1
+Mahur	1183	113	6	1
+Lakhipur	793	9	6	1
+Lakema	1567	761	6	3
+Kohima	1675	1111	7	3
+Kāngpokpi	1153	972	6	2
+Kakching	498	981	7	2
+Jorhat	2758	1203	8	1
+Imphal	808	944	8	2
+Hāflong	1165	17	7	1
+Golāghāt	2512	960	7	1
+Gohpur	2882	616	6	1
+Diphu	1843	431	7	1
+Dimāpur	1912	722	8	3
+Dergaon	2700	967	7	1
+Churāchāndpur	334	670	7	2
+Chantongia	2546	1686	6	3
+Bokākhāt	2640	601	6	1
+Bokajān	2021	779	7	1
+Barpathār	2287	888	6	1
+Amguri	2815	1526	6	1
+Lumding Railway Colony	1749	170	7	1
+Sengmai	946	881	6	2
+Oinām	689	813	6	2
+Kumbi	433	813	6	2
+Kakching Khunou	405	900	6	2
+Biswanath Chariali	2726	147	6	1
+Bishnupur	628	762	6	2
+Nambol	696	820	7	2
+Moreh	251	1301	6	2
+Longleng	2490	1818	6	3
+Tuli	2664	1642	6	3
+Jiribam	804	121	6	2
+Kamjong	858	1515	0	2
+Pherzawl	262	189	0	2
+Chandel	330	1004	0	2
+Tengnoupal	386	1147	0	2
+Garamur	2949	1172	0	1
+Patsoi	786	880	6	2
+Keirao Bitra	711	975	7	2
+Sawombung	874	1014	6	2
+Wangoi	675	900	6	2
+Lamshang	816	874	6	2
+Jalukie	1647	661	6	3
+Chumukedima	1825	776	7	3
+Medziphema	1758	865	6	3
+Sarupathar	2193	864	6	1
+Kiphire	1868	1786	6	3
+Pfutsero	1570	1298	6	3
+Satakha	1925	1436	6	3
+Longding	2884	2319	6	0
+Naryanpur	2950	858	6	1
+Numaligarh Refinery Township	2589	744	5	1
+Laharijan Natun Bosti	1912	691	5	1
+Nowsolia Gaon	2731	1186	6	1
+Dhekorgorha	2788	1166	6	1
+Naubaisa Goan	2796	1216	6	1
+Charingia Gaon	2733	1146	6	1
+Howraghat	2109	33	6	1
+Dokmoka	2210	52	6	1
+Mohmaiki	2636	629	6	1
+Kumar Kaibarta Gaon	2751	1236	6	1
+Chekonidhara	2735	1211	6	1
+Kamalabaria N.C.	2768	1193	6	1
+Titabor Town	2592	1194	6	1
+Luwangsangbam	870	922	5	2
+Hill Town	340	691	5	2
+Heirok	586	1067	5	2
+Kiyamgei	745	938	6	2
+Torban	768	947	6	2
+Heingang	857	947	6	2
+Sikhong Sekmai	638	1093	6	2
+Kwakta	448	730	6	2
+Andro	749	1043	6	2
+Thongju	758	937	6	2
+Ningthoukhong	572	764	6	2
+Samurou	701	903	6	2
+Tsudikong	2680	1644	6	3
+Diphupar 'A'	1858	769	6	3
+Kuda	1891	739	6	3
+Yana	1615	2445	5	4
+Tatkon	679	2074	7	4
+Tamu	217	1312	7	4
+Seinnan	1937	2606	5	4
+Payo	1999	2400	5	4
+Pāchaung	2044	2560	4	4
+Minsin	1530	2379	5	4
+Linhpa	1809	2533	5	4
+Kyauktan	278	2895	7	4
+Kaunghein	1677	2422	5	4
+Kauktaung-ashe	1726	2453	5	4
+Kauktaung-anauk	1715	2442	4	4
+Homalin	867	1909	5	4
+Aung Myay	1964	2723	5	4
+Sin Thay	2023	2663	5	4
+Zee Hpyu Kone	1990	2697	6	4
+Saung Lin	1922	2455	5	4
+Kha Maung	1991	2508	4	4
+Kin Taw	2031	2823	5	4
+Hman Pin	2022	2756	5	4
+Nant Hpar	2068	2804	5	4
+Pa Du Mone	2007	2865	6	4
+Hpaung Saing	2052	2787	5	4
+Paw Maing	1997	2651	5	4
+Longwa	2662	2220	6	4

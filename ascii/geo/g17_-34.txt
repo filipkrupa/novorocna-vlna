@@ -1,0 +1,8 @@
+Manitoba	Saskatchewan
+Camperville	988	1856	5	0
+Dauphin	149	1950	6	0
+Kamsack	567	99	5	1
+Roblin	230	644	5	0
+Swan River	1106	732	6	0
+The Pas	2822	755	6	0
+Winnipegosis	649	2073	5	0

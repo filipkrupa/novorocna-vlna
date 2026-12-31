@@ -1,0 +1,11 @@
+Louisiana
+Belle Chasse	2855	9	6	0
+Boothville	2344	580	5	0
+Buras	2352	476	5	0
+Chalmette	2943	35	6	0
+Empire	2388	403	5	0
+Grand Isle	2237	13	5	0
+Meraux	2930	84	6	0
+Port Sulphur	2480	306	5	0
+Poydras	2869	111	5	0
+Violet	2896	102	6	0

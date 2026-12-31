@@ -1,0 +1,10 @@
+East Gobi Aymag	Inner Mongolia
+Xin Bulag	237	2836	0	1
+Saihan Tal	736	1651	0	1
+Qagan Obo	2248	739	0	1
+Mandalt	1840	2716	0	1
+Honggor	2692	1206	0	1
+Erenhot	1648	977	6	1
+Dalai	2626	1989	0	1
+Ulaan-Uul	2333	233	0	0
+Zamiin Uud	1719	908	6	0

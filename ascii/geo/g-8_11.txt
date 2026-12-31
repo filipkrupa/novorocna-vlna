@@ -1,0 +1,8 @@
+Inhambane Province
+Vilankulo	2000	2317	7	0
+Morrumbene	342	2345	6	0
+Maxixe	140	2347	8	0
+Massinga	671	2381	7	0
+Inhassoro	2465	2202	6	0
+Inhambane	135	2383	7	0
+Homoíne	116	2151	6	0

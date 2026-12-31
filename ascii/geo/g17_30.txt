@@ -1,0 +1,30 @@
+Khakasiya Republic	Krasnoyarsk Krai	Republic of Tyva
+Zelënyy Bor	2622	1615	5	1
+Yermakovskoye	2275	2400	6	1
+Ust’-Abakan	2836	1390	6	0
+Teeli	14	201	6	2
+Sug-Aksy	404	1279	5	2
+Shushenskoye	2324	1936	6	1
+Shagonar	534	2932	6	2
+Sayanogorsk	2100	1407	7	0
+Podsineye	2666	1536	5	0
+Podgornyy	2848	2850	6	1
+Minusinsk	2701	1708	7	1
+Mayna	2006	1484	6	0
+Kyzyl-Mazhalyk	147	583	6	2
+Kuragino	2888	2682	6	1
+Karatuzskoye	2604	2871	6	1
+Gorodok	2926	1794	5	1
+Chernogorsk	2829	1310	7	0
+Cherëmushki	1856	1417	6	0
+Chadan	289	1573	6	2
+Chaa-Khol’	514	2336	0	2
+Beya	2050	922	6	0
+Belyy Yar	2594	1382	6	0
+Askiz	2137	428	6	0
+Askiz	2131	528	6	0
+Ak-Dovurak	175	598	6	2
+Abaza	1653	95	6	0
+Abakan	2715	1426	8	0
+Il’ichevo	2279	1840	5	1
+Tanzybey	2133	2943	5	1

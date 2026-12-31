@@ -1,0 +1,8 @@
+Haut-Katanga	Haut-Lomami	Lualaba	North-Western
+Bukama	2796	1855	8	1
+Malemba	1622	545	7	2
+Likasi	1017	2738	9	0
+Kolwezi	1285	1467	9	2
+Kambove	1126	2597	7	0
+Fungurume	1382	2321	7	2
+Mwinilunga	264	429	7	3

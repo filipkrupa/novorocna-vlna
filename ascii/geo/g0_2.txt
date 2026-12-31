@@ -1,0 +1,50 @@
+Príncipe	São Tomé Island
+Trindade	297	681	0	1
+São Tomé	338	730	7	1
+São João dos Angolares	134	649	0	1
+Santo António	1639	1420	5	0
+Santo Amaro	366	689	5	1
+Rosema	351	569	5	1
+Agostinho Neto	368	644	5	1
+Ribeira Afonso	196	701	5	1
+Porto Alegre	34	534	5	1
+Ponta Figo	346	544	4	1
+Neves	357	549	6	1
+Monte Café	300	640	4	1
+Lemos	299	698	5	1
+Guadalupe	379	638	0	1
+Dona Eugénia	140	611	5	1
+Diogo Vaz	317	498	4	1
+Bombom	311	728	5	0
+Boa Entrada	352	663	5	1
+Bela Vista	359	689	4	1
+Água Izé	220	728	6	1
+Água-Côco	47	519	5	1
+Folha Fede	284	684	6	1
+Almeirim	317	717	5	1
+Riboque	335	723	6	1
+Micolo	403	689	5	1
+Riboque Santana	247	737	5	1
+Almas	299	745	6	1
+Batepá	301	660	5	1
+Belém	302	674	5	1
+Capela	307	680	5	1
+Changra	350	687	5	1
+Cova Barro	315	738	5	1
+Desejada	356	671	4	1
+Diogo Simão	315	694	4	1
+Maianço	349	674	5	1
+Malanza	49	538	4	1
+Margarida Manuel	303	717	5	1
+Micondo	171	677	5	1
+Monta Alegre	303	723	5	1
+Obo Izaquente	320	689	5	1
+Obolongo	290	693	5	1
+Ototó	318	663	4	1
+Pantufo	315	743	6	1
+Pété-Pété	301	740	4	1
+Praia Morro Peixe	406	638	4	1
+Ribeira Peixe	90	616	4	1
+Torres Dias	307	696	4	1
+Melhorada	306	712	4	1
+Piedade	296	664	5	1

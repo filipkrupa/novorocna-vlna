@@ -1,0 +1,32 @@
+Cuzco Department	Huánuco Department	Junin	Ucayali
+Puerto Inca	2623	34	0	1
+Iparia	2695	559	0	3
+Breu	2517	2283	0	3
+Sepahua	854	1957	0	3
+Satipo	748	361	6	2
+Puerto Ocopa	855	692	5	2
+Mazamari	674	469	6	2
+Mariposa	594	248	4	2
+Bolognesi	1936	995	0	3
+Atalaya	1269	1241	6	3
+Andamarca	272	198	4	2
+Bajo Pichanaqui	1072	126	0	2
+Oventeni	1249	780	5	3
+Maldonadillo	1260	1275	5	3
+Laylla	619	410	0	2
+Coviriali	709	373	4	2
+Paratushiali	710	301	4	2
+Bellavista	726	342	4	2
+Huantashiri	793	477	4	2
+Río Negro	791	341	0	2
+Villa Capiri	871	327	5	2
+Río Chari Alto	911	348	5	2
+Unión Capiri	908	298	5	2
+Yavirironi	923	283	4	2
+Nueva Luz	532	1968	4	0
+Betania	949	1249	4	2
+San Antonio de Cheni	729	1305	4	2
+San Martín de Pangoa	571	512	6	2
+Yuyapichis	2372	25	5	1
+Camisea	281	2054	0	0
+Santa Rosa	1081	115	6	2

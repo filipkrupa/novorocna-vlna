@@ -1,0 +1,6 @@
+Pará
+Altamira	2797	1794	8	0
+Anapu	2528	2802	7	0
+Medicilândia	2554	1111	7	0
+Uruará	2282	263	7	0
+Brasil Novo	2693	1461	7	0

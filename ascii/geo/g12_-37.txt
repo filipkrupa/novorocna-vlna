@@ -1,0 +1,42 @@
+Arizona	Colorado	New Mexico	Utah
+Chilchinbito	527	918	4	0
+Chinle	154	1447	6	0
+Dennehotso	846	1153	5	0
+Kayenta	728	745	6	0
+Lukachukai	417	1771	5	0
+Many Farms	353	1382	5	0
+Pinon	101	774	5	0
+Rock Point	718	1374	4	0
+Round Rock	513	1527	5	0
+Shonto	591	339	4	0
+Teec Nos Pos	921	1914	5	0
+Tonalea	322	37	4	0
+Cortez	1349	2414	6	1
+Delta	2742	2931	6	1
+Dolores	1474	2495	5	1
+Dove Creek	1766	2094	4	1
+Mancos	1345	2711	5	1
+Naturita	2218	2431	4	1
+Norwood	2131	2708	4	1
+Nucla	2269	2452	4	1
+Towaoc	1204	2270	5	1
+Farmington	728	2781	7	2
+Flora Vista	794	2920	5	2
+Kirtland	734	2640	6	2
+La Plata	929	2810	4	2
+Lee Acres	699	2963	6	2
+Nenahnezad	736	2582	4	2
+Ojo Amarillo	693	2631	4	2
+Shiprock	786	2313	6	2
+Spencerville	820	2942	5	2
+Upper Fruitland	716	2686	5	2
+Waterflow	760	2518	5	2
+Aneth	1216	1813	4	3
+Blanding	1624	1520	6	3
+Green River	2995	838	5	3
+Moab	2573	1450	6	3
+Monticello	1871	1657	5	3
+Napi Headquarters	652	2782	5	2
+Oljato-Monument Valley	1031	749	4	3
+Tsaile	303	1784	5	0
+West Hammond	681	2951	5	2

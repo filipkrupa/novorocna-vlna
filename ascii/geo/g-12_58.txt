@@ -1,0 +1,17 @@
+Northland
+Whangarei Heads	183	500	5	0
+Waitangi	730	81	5	0
+Waipu	17	450	5	0
+Tangiteroria	183	50	5	0
+Russell	738	123	5	0
+Paihia	719	91	5	0
+Opua	683	117	5	0
+Onerahi	233	367	6	0
+Ngunguru	383	500	5	0
+Moerewa	617	33	5	0
+Maungatapere	250	200	5	0
+Kawakawa	617	67	5	0
+Hikurangi	400	300	5	0
+Haruru	719	54	5	0
+Whangarei	268	324	7	0
+Ruakaka	92	450	5	0

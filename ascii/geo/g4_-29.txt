@@ -1,0 +1,169 @@
+Boaco Department	Chinandega Department	Choluteca Department	Chontales Department	El Paraíso Department	Estelí Department	Francisco Morazán Department	Jinotega Department	León Department	Madriz Department	Managua Department	Masaya Department	Matagalpa Department	North Caribbean Coast	Nueva Segovia Department	Olancho Department	South Caribbean Coast
+Zopilotepe	2600	733	5	15
+Yuscarán	1944	148	5	4
+Villa de San Francisco	2167	33	6	6
+Teupasenti	2217	300	7	4
+Silca	2833	467	5	15
+Santa María del Real	2767	1050	6	15
+Santa Cruz	1867	367	5	4
+San Nicolás	2550	750	5	15
+San Matías	1983	367	5	4
+San Marcos de Colón	1433	200	6	2
+San Lucas	1733	50	5	4
+San José de Río Tinto	2933	1300	5	15
+San Francisco de la Paz	2900	800	6	15
+San Francisco de Becerra	2633	900	5	15
+San Francisco	1367	100	5	2
+San Diego	2050	533	5	4
+Salamá	2833	417	5	15
+Sabana Abajo	2600	417	5	15
+Quebrada Larga	2100	633	5	4
+Punuare	2733	1033	5	15
+Oropolí	1817	183	6	4
+Orica	2700	50	5	6
+Ojo de Agua	2017	650	5	4
+Morolica	1567	100	6	2
+Morocelí	2117	133	6	4
+Manto	2917	617	6	15
+Mandasta	1733	83	5	4
+Las Trojes	2067	1017	6	4
+Las Ánimas	2250	433	5	4
+Laguna Seca	2700	900	5	15
+La Empalizada	2650	867	5	15
+La Concepción	2700	767	5	15
+Jutiquile	2717	917	5	15
+Juticalpa	2664	778	7	15
+Jutiapa	1983	600	5	4
+Jacaleapa	2017	333	5	4
+Güinope	1883	67	6	4
+Guayape	2717	167	6	15
+Guarizama	2917	667	5	15
+Guaimaca	2533	183	6	6
+El Triunfo	1117	0	6	2
+El Rusio	2467	633	5	15
+El Rosario	2900	317	5	15
+El Rodeo	2283	400	5	4
+El Pescadero	1933	450	5	4
+El Paraíso	1867	450	6	4
+El Obraje	2000	567	5	4
+El Guayabito	2833	967	5	15
+El Chichicaste	2067	700	5	4
+El Benque	2033	533	5	4
+Duyure	1633	183	5	2
+Danlí	2033	417	8	4
+Cuyalí	1883	450	5	4
+Concordia	2617	350	5	15
+Concepción de María	1217	0	5	2
+Catacamas	2851	1106	8	15
+Campamento	2550	350	6	15
+Arimís	2783	1000	5	15
+Araulí	1973	455	5	4
+Alauca	1850	317	6	4
+Yalagüina	1484	507	5	9
+Wiwilí	1627	1175	6	14
+Waslala	1335	1630	6	13
+Villa Sandino	48	2006	6	3
+Villanueva	964	185	0	1
+Valle San Francisco	525	711	5	10
+LLano de La Cruz	1125	991	5	7
+Totogalpa	1563	507	5	9
+Tisma	82	983	6	11
+Tipitapa	197	903	7	10
+Ticuantepe	23	795	6	10
+Teustepe	420	1202	6	0
+Terrabona	730	1035	5	12
+Telpaneca	1532	713	5	9
+Telica	522	141	6	8
+Somoto	1484	418	7	9
+Somotillo	1044	95	6	1
+Siuna	1733	2223	6	13
+Sébaco	853	904	0	12
+Santo Tomás del Norte	1186	77	4	1
+Santo Tomás	69	1909	6	3
+Santo Domingo	264	1918	6	3
+Santa Rosa del Peñón	801	630	5	8
+Santa María	1747	291	5	14
+Santa Lucía	533	1289	5	0
+San Sebastián de Yalí	1305	814	6	7
+San Ramón	923	1161	5	12
+San Rafael del Norte	1212	889	6	7
+San Pedro de Lóvago	129	1885	0	3
+San Pedro del Norte	1276	122	0	1
+San Nicolás	932	652	0	5
+San Lucas	1414	389	5	9
+San Lorenzo	378	1334	6	0
+San Juan de Río Coco	1545	835	6	9
+San Juan de Limay	1176	388	6	5
+San José de los Remates	598	1238	5	0
+San José de Cusmapa	1288	345	5	9
+San José de Bocay	1542	1461	5	7
+San Isidro	930	805	0	12
+San Francisco Libre	505	701	0	10
+San Francisco del Norte	1199	229	0	1
+San Fernando	1678	685	6	14
+San Dionisio	760	1150	6	12
+Río Blanco	934	1776	6	12
+Rama	160	2780	7	16
+Quilalí	1567	974	6	14
+Quezalguaque	507	97	5	8
+Puerto Sandino	196	240	6	8
+Momotombo	405	385	5	8
+Pueblo Nuevo	1380	519	6	5
+Posoltega	544	20	6	1
+El Cuá	1368	1327	0	7
+Palacagüina	1456	594	5	9
+Ocotal	1632	526	7	14
+El Tortuguero	822	2804	5	16
+Nindirí	3	879	6	11
+Nagarote	266	435	7	8
+Muy Muy	762	1371	6	12
+Murra	1758	982	5	14
+Mulukukú	1176	2045	0	13
+Muelle de los Bueyes	70	2465	5	16
+Mozonte	1660	562	5	14
+Matiguás	837	1538	6	12
+Mateare	235	572	7	10
+Matagalpa	928	1081	8	12
+Managua	133	750	9	10
+Malpaisillo	594	320	0	8
+Macuelizo	1653	387	4	14
+Nuevo Renacer	482	522	5	8
+León	435	121	8	8
+La Trinidad	969	765	0	5
+Las Sabanas	1343	378	5	9
+Larreynaga	676	429	6	8
+La Paz Centro	340	325	7	8
+La Libertad	216	1834	5	3
+La Cruz de Río Grande	1113	2814	5	16
+La Concordia	1195	833	5	7
+Juigalpa	106	1635	7	3
+Jinotega	1091	998	7	7
+Jalapa	1922	877	7	14
+Estelí	1093	644	7	5
+Esquipulas	664	1213	0	12
+El Sauce	887	461	6	8
+El Jicaral	727	619	5	8
+El Corozo	785	1119	5	12
+Los Copeles	209	1688	6	3
+Dipilto	1721	494	4	14
+San Francisco de Cuapa	269	1618	5	3
+Condega	1365	602	6	5
+Comalapa	283	1489	5	3
+El Jícaro	1723	861	0	14
+Ciudad Darío	731	876	6	12
+Ciudad Antigua	1641	692	5	14
+Cinco Pinos	1230	132	5	1
+Camoapa	384	1487	6	0
+Bonanza	2030	2403	6	13
+Bocana de Paiwas	786	1877	6	16
+Boaco	473	1340	7	0
+Alamikambang	1500	2776	0	13
+Achuapa	1054	410	5	8
+Ciudad Sandino	159	656	7	10
+Las Praderas	1348	1056	6	7
+Santa Maía de Pantasma	1348	1055	0	7
+Wiwilí de Jinotega	1615	1183	0	7
+El Ayote	500	2185	0	16
+La Dalia	1137	1263	0	12
+Rancho Grande	1237	1442	0	12
+Pantasma	1357	1058	0	7

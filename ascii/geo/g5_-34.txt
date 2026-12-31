@@ -1,0 +1,446 @@
+Guerrero
+Zumpango del Río	2654	2473	7	0
+Zitlala	2690	2815	6	0
+Yextla	2605	2066	5	0
+Xolapa	2161	2386	5	0
+Xochipala	2812	2361	5	0
+Xaltianguis	2099	2287	6	0
+Xalitla	2999	2458	5	0
+Tlamixtlahuacan	2503	2774	5	0
+Tlalcozotitlán	2883	2870	5	0
+Tlahuizapa	2303	2398	4	0
+Tlacotepec	2789	2022	6	0
+Tixtla de Guerrero	2567	2602	7	0
+Tierra Colorada	2165	2474	6	0
+Texca	2012	2175	5	0
+Teozintla	2271	2854	4	0
+Zelocotitlán	2448	2892	5	0
+San Vicente	2513	2316	5	0
+Santa Rosa de Lima	2236	2135	4	0
+Santa Cruz	2311	2735	4	0
+San Miguel Tecuiciapan	2962	2586	5	0
+San Marcos	1796	2611	6	0
+San Francisco Ozomatlán	2925	2661	5	0
+San Cristóbal	2276	2060	5	0
+San Agustín Oapan	2953	2562	5	0
+Sabanillas	2000	2297	5	0
+Rancho Viejo	2095	2600	4	0
+Quechultenango	2415	2758	6	0
+Pueblo Viejo	2227	2727	4	0
+Platanillo	2065	2089	5	0
+Petaquillas	2486	2544	6	0
+Palo Gordo	2155	2452	5	0
+Palo Blanco	2404	2534	5	0
+Omitlán	2117	2493	4	0
+Nanzintla	2335	2902	4	0
+Nacaxtlán	2200	2701	4	0
+Monte Alto	1717	2537	5	0
+Mohoneras	2235	2484	5	0
+Mochitlán	2472	2630	6	0
+Mezcala	2932	2397	6	0
+Mazatlán	2436	2536	6	0
+Los Órganos de San Agustín	1935	2176	5	0
+Las Vinatas	2860	2149	4	0
+Las Mesas	2008	2543	5	0
+La Esperanza	2760	2752	5	0
+La Concepción	1878	2348	5	0
+Jocutla	2343	2862	5	0
+Jaleaca de Catalán	2446	2140	5	0
+Iyotla	2622	2253	5	0
+Inscuinatoyac (El Pueblito)	2368	2270	4	0
+Huitziltepec	2756	2521	6	0
+Hueycantenango	2449	2976	5	0
+Huerta Vieja	2680	2056	5	0
+El Tamarindo	1849	2485	5	0
+Ocotito	2247	2486	6	0
+Ejido Viejo	1948	2053	5	0
+Ejido Nuevo	1974	2263	5	0
+Dos Arroyos	2022	2350	5	0
+Coaxtlahuacán	2392	2653	4	0
+Cuautepec	1749	2997	5	0
+Cruz Grande	1723	2876	6	0
+Corral de Piedra	2662	2055	5	0
+Colotlipa	2412	2833	5	0
+Colotepec	2041	2788	5	0
+Chilpancingo	2552	2499	8	0
+Chilapa de Álvarez	2594	2823	7	0
+Chichihualco	2660	2323	6	0
+Chacalapa de Bravos	2030	2525	5	0
+Cacahuatepec	1886	2390	4	0
+Bajos del Ejido	1961	2029	6	0
+Ayutla de los Libres	1965	2902	6	0
+Ayahualulco	2502	2817	6	0
+Atzacoaloya	2546	2863	5	0
+Atliaca	2652	2625	6	0
+Aztatepec	2375	2719	5	0
+Apango	2741	2672	6	0
+Amojileca	2569	2431	5	0
+Alto del Camarón	2051	2418	5	0
+Almolonga	2639	2705	5	0
+Acatlán del Río	2930	2099	4	0
+Acatlán	2657	2831	5	0
+Acapulco de Juárez	1849	2091	9	0
+Acahuizotla	2361	2532	5	0
+Zoyatepec	2330	2444	4	0
+Atzcala	2977	2337	4	0
+Ameyaltepec	2966	2492	5	0
+Carrizalillo	2850	2287	5	0
+Tlacotenco	2780	2070	4	0
+La Ciénega	2813	2128	4	0
+El Naranjo	2702	2254	5	0
+Axaxacualco	2804	2539	5	0
+Campo de Aviación	2656	2180	4	0
+Carrizal de Bravo	2620	2162	5	0
+Tierra Colorada	2479	2172	5	0
+Atlixtac	2644	2369	5	0
+El Fresno	2432	2414	5	0
+Zacatzonapa	2502	2657	5	0
+La Esperanza	2388	2392	4	0
+Coacoyulillo	2335	2352	5	0
+Las Compuertas	2196	1992	5	0
+Pablo Galeana	2143	2304	4	0
+Julián Blanco (Dos Caminos)	2219	2475	5	0
+Buena Vista de la Salud	2260	2498	5	0
+El Puente	2155	2596	5	0
+Pueblo Viejo	2097	2012	5	0
+Yetla	1993	1997	5	0
+El Conchero	1943	2037	5	0
+Valle del Río	1977	2064	5	0
+San Juan del Río	2030	2050	4	0
+Agua Zarca	2050	2057	4	0
+Ocotillo	2036	2122	5	0
+Piedra Imán	2077	2217	5	0
+Tres Palos	1830	2222	6	0
+San Pedro las Playas	1823	2269	6	0
+El Bejuco	1825	2294	5	0
+El Arenal	1788	2287	5	0
+La Estación	1767	2334	5	0
+Lomas de Chapultepec	1715	2390	5	0
+Cerro de Piedra	1775	2371	5	0
+Tasajeras	1810	2383	4	0
+Llano de la Puerta	1743	2473	5	0
+Campanario	1833	2433	5	0
+Las Minas	1804	2460	5	0
+El Salto	1864	2234	5	0
+Lomas de San Juan	1985	2196	5	0
+El Cortés	1778	2499	5	0
+Colonia Guerrero (Los Guajes)	2040	2387	5	0
+La Palma	2082	2490	5	0
+Pochotillo	2021	2573	5	0
+Amatepec	1980	2493	4	0
+Rancho Nuevo	1944	2529	5	0
+Piedra Blanca	1908	2499	4	0
+Llano Grande	1939	2567	5	0
+Las Cruces	1972	2554	5	0
+Ocotitlán	1939	2631	5	0
+Tecomate Nanchal	1814	2493	4	0
+El Cocoyult (Coacoyul)	1761	2510	4	0
+Zicapa	2923	2961	4	0
+San Juan (Las Joyas)	2821	2933	5	0
+Tepetlatipa	2806	2974	4	0
+Santa Catarina (Santa Catarina las Joyas)	2750	2909	4	0
+Zotoltitlán	2715	2708	5	0
+Las Trancas	2706	2775	4	0
+Yetlancingo	2720	2884	5	0
+Topiltepec	2652	2773	5	0
+Oxtotitlán	2673	2973	5	0
+Tepehuixco	2607	2748	4	0
+Santa Cruz	2648	2882	4	0
+Trigomila	2584	2874	4	0
+El Durazno	2528	2709	5	0
+Cuauhtenango	2547	2794	5	0
+Santa Catarina	2549	2826	5	0
+Ahuixtla	2531	2965	4	0
+Acalco	2505	2834	5	0
+San Ángel	2482	2835	5	0
+Achigca	2474	2766	5	0
+San Martín	2463	2706	5	0
+Coatomatitlán	2472	2676	4	0
+Juxtlahuaca	2429	2854	5	0
+El Epazote	2367	2945	5	0
+El Terrero	2122	2652	5	0
+Tierra Blanca	2153	2935	5	0
+Acalmani	2088	2884	5	0
+Los Tepetates	2060	2753	5	0
+Xalpatláhuac	2021	2670	5	0
+San Francisco	2006	2717	5	0
+Lagunillas	2015	2805	5	0
+Tecruz	2061	2959	4	0
+Cruz Quemada	1997	2821	5	0
+Buenavista de Allende	2001	2787	5	0
+Las Ánimas	1971	2681	5	0
+Los Saucitos	1986	2701	5	0
+El Pericón	1980	2676	5	0
+Huamuchapa	1945	2683	5	0
+Parota Seca	1940	2741	5	0
+El Carrizo	1924	2779	4	0
+Santa Elena Guerrero	1867	2665	5	0
+Santa Elena de la Villa	1873	2678	4	0
+El Mesón	1846	2941	5	0
+Arroyo de Limón	1802	2744	4	0
+La Unión	1821	2875	5	0
+La Dicha	1768	2990	5	0
+El Porvenir	1776	2805	4	0
+Las Vigas	1761	2772	6	0
+Jalapa	1712	2944	5	0
+El Pabellón	1676	2983	5	0
+Cuatro Bancos	1676	2823	5	0
+Estero Verde	1675	2777	5	0
+Pico del Monte	1610	2879	4	0
+Las Ánimas	1658	2799	4	0
+Chautengo	1642	2909	4	0
+Las Peñas	1633	2941	5	0
+Ixtapa-Zihuatanejo	2643	448	7	0
+Zacualpan	2089	1674	5	0
+Tixtlancingo	2057	2039	5	0
+Tepetixtla	2215	1883	5	0
+Tenexpa	2184	1329	5	0
+Técpan de Galeana	2223	1370	6	0
+San Vicente de Jesús	2278	1730	4	0
+Santiago de la Unión	2248	1660	4	0
+San Jerónimo de Juárez	2137	1531	6	0
+San Jeronimito	2567	655	6	0
+San Andrés de la Cruz	2256	1641	5	0
+Petatlán	2538	731	7	0
+Papanoa	2324	959	5	0
+Palos Blancos	2557	669	5	0
+Nuxco	2209	1244	5	0
+La Unión	2983	194	5	0
+Lagunillas	2825	290	5	0
+Joluta	2983	75	5	0
+Ixtapa	2668	358	6	0
+Huautla	2853	1897	4	0
+El Zapote	2007	1806	5	0
+El Papayo	2037	1750	5	0
+El Coacoyul	2640	522	6	0
+El Cayaco	2047	1733	5	0
+Coyuquilla Sur (Coyuquilla Viejo)	2359	931	4	0
+Coyuca de Benítez	2008	1912	6	0
+Campo Morado	2582	1818	4	0
+Cacalutla	2123	1650	5	0
+Barrio Nuevo	2720	364	5	0
+Atoyac de Álvarez	2207	1567	7	0
+Alcholoa	2151	1592	5	0
+Los Llanos de Temalhuacán (Los Llanos)	2866	264	5	0
+Pantla	2739	364	6	0
+La Salitrera	2719	396	5	0
+San José Ixtapa (Barrio Viejo)	2702	381	6	0
+El Posquelite	2675	434	4	0
+Los Almendros	2612	561	5	0
+El Zarco	2617	592	5	0
+El Mameyal	2589	1004	4	0
+Coyuquilla Norte	2380	944	5	0
+San Luis de la Loma	2271	1108	6	0
+San Luis San Pedro	2266	1120	6	0
+Rodecia	2207	1300	4	0
+Tetitlán	2159	1360	5	0
+Pie de la Cuesta	2474	1630	5	0
+Santo Domingo	2452	1647	4	0
+San Juan de las Flores	2316	1603	4	0
+Santa María	2230	1429	4	0
+El Ticui	2216	1555	5	0
+Río Santiago	2254	1683	5	0
+Colonia Cuauhtémoc	2103	1664	4	0
+Hacienda de Cabañas	2097	1528	5	0
+Arenal de Álvarez (Arenal de Paco)	2126	1545	5	0
+Las Tunas	2119	1518	5	0
+Corral Falso	2173	1540	5	0
+La Y Griega	2165	1566	5	0
+Pericotepec	2956	1783	4	0
+Durazno del Rosario	2756	1876	4	0
+Los Hoyos	2684	1865	5	0
+Pueblo Viejo	2539	1882	5	0
+El Edén	2378	1861	5	0
+La Pintada	2347	1833	4	0
+El Paraíso	2344	1772	5	0
+Barrio Nuevo del Progreso	2225	1929	4	0
+El Quemado	2193	1711	5	0
+Carrera Larga	2043	1901	4	0
+Aguas Blancas	2036	1938	5	0
+El Carrizal	1962	1861	4	0
+Pénjamo	2015	1885	4	0
+Colonia Lázaro Cárdenas	1996	1910	5	0
+El Bejuco	1974	1897	5	0
+La Barra	1948	1892	5	0
+Los Mogotes	1942	1923	5	0
+Colonia Luces en el Mar	1922	1983	5	0
+El Bordonal	1973	1982	4	0
+Troncones	2779	280	4	0
+El Súchil	2227	1361	6	0
+Kilómetro 30	1998	2220	6	0
+Nejapa	2614	2855	6	0
+Amatillo	1820	2334	5	0
+Pochahuizco	2665	2777	5	0
+Tuncingo	1851	2211	5	0
+Pantitlán	2640	2890	5	0
+San Isidro Gallinero (El Gallinero)	1881	2286	5	0
+Tonalá	1862	2946	5	0
+Acatempa	2643	2634	5	0
+Vallecitos de Zaragoza	2920	676	5	0
+El Cortijo	1990	2851	5	0
+La Azozuca	1821	2958	5	0
+Tlaxinga (Clatzinga)	2521	2807	5	0
+La Mohonera	2638	2798	5	0
+Atenxoxola	2488	2857	5	0
+El Limón	1996	2623	5	0
+San José la Hacienda	1979	2933	5	0
+Aguas Calientes	1843	2359	5	0
+Cuonetzingo	2527	2734	5	0
+Hueyitlalpan	2675	2704	5	0
+Colonia Aeropuerto	2620	541	5	0
+Villa Hermosa (Las Pozas)	2634	534	5	0
+Tlaltempanapa	2736	2823	5	0
+Tepechicotlán	2483	2585	5	0
+Villa Rotaria	2194	1331	5	0
+Zoquiapa	2545	2723	5	0
+Cajelitos	2268	2507	5	0
+Apalani	1854	2411	5	0
+El Embarcadero	1964	1998	5	0
+Tlacoaxtla	2555	2799	5	0
+Villa Hermosa	1939	2670	5	0
+Xochitepec	2183	2774	5	0
+San Pedro Cacahuatepec	1815	2332	5	0
+San Andrés Playa Encantada (El Podrido)	1692	2366	5	0
+Ahuihuiyuco	2630	2773	5	0
+Las Lomas	1982	1905	5	0
+Alcozacán	2504	2905	5	0
+Tlanipatla	2808	2549	5	0
+Tepozcuautla	2622	2772	5	0
+Zizicazapa	2516	2847	5	0
+Izotepec	2585	2046	5	0
+Rancho de las Lomas	2740	2754	5	0
+El Refugio	2038	2799	5	0
+Barrio Nuevo de los Muertos	1893	2456	5	0
+Los Achotes	2601	582	5	0
+Ahuexotitlán	2528	2756	5	0
+Rancho Viejo	1865	2711	5	0
+Kilómetro 40	2049	2229	5	0
+El Metlapil	1842	2251	5	0
+San Marcos	2347	2996	5	0
+Nueva Frontera	1888	2184	5	0
+Tutepec	1922	2844	5	0
+San Miguelito	2636	562	5	0
+10 de Abril	1829	2259	5	0
+El Espinalillo	1985	1873	5	0
+Lodo Grande	2610	2788	5	0
+Pueblo Madero (El Playón)	2126	2328	5	0
+Apantla	2040	2831	5	0
+Tonalapa	2491	2758	5	0
+Colonia Nueva Revolución	1898	2194	5	0
+Colonia Alborada	1882	2182	5	0
+Las Plazuelas	1874	2214	5	0
+Rancho Alegre del Llano (El Llano)	2271	1046	5	0
+Zoquitipa	2538	2817	5	0
+Tula del Río	2925	2639	5	0
+Santa Fe	2413	2803	5	0
+Los Reyes (Las Chiveras)	2640	509	5	0
+Mecatepec	1984	2763	5	0
+Macuixcatlán	2561	2841	5	0
+Arenal de Gómez (Primer Arenal)	2139	1542	5	0
+La Providencia	2097	2183	5	0
+Oaxaquillas	1824	2343	5	0
+Plan de Gatica	2130	2879	5	0
+Tlanicuilulco	2390	2895	5	0
+Pozolapa	1878	2896	5	0
+San Antonio	1801	2343	5	0
+San Juan Tetelcingo	2922	2482	5	0
+Amate Amarillo	2587	2796	5	0
+Puerto General Nicolás Bravo (Filo de Caballos)	2648	2156	5	0
+Barra Vieja	1691	2373	5	0
+La Angostura	1877	2970	5	0
+Xochitempa	2528	2830	5	0
+Kilómetro 42 (Juan N. Álvarez)	2055	2240	5	0
+Colonia la Frontera Aguacatillo	1957	2198	5	0
+Zinzintitlán	2538	2847	5	0
+Tlayolapa	2136	2626	5	0
+Ayahualtempa	2458	2963	5	0
+Chichiltepec	2808	1935	5	0
+Tepozonalco	2603	2259	5	0
+Chautipa	2092	2609	5	0
+El Jagüey	2490	2854	5	0
+El Balzamar	2574	2191	5	0
+Cerrito de Oro	1933	2041	5	0
+Los Magueyitos	2068	2735	5	0
+Cuadrilla Nueva	2577	2785	5	0
+Los Magueyes	2628	2828	5	0
+El Palmar	2650	2397	5	0
+Garrapatas (Garrapata)	2189	2481	5	0
+Zompantle	2761	1986	5	0
+Tecoanapa	2675	2957	5	0
+El Zapote	1836	2907	5	0
+Colonia Loma Larga (El Basurero)	1898	2137	5	0
+Santa Ana	2574	2778	5	0
+Ocuituco (Acuituco)	2563	2813	5	0
+El Veladero (Veladero Morelos)	1931	2114	5	0
+Mazatepec	2664	2783	5	0
+Las Cruces de Cacahuatepec	1847	2384	5	0
+Tepango	1898	2915	5	0
+Xiloxuchicán	2473	2842	5	0
+Cotzalzin	1923	2900	4	0
+San Nicolás	1977	1873	4	0
+El Ciruelar	2168	1571	4	0
+Colonia Veinte de Noviembre (El Veinte)	2216	1211	4	0
+Apanhuac (Apanguaque)	1913	2411	4	0
+Axopilco	2527	2798	4	0
+Llano Grande	2394	2900	4	0
+El Guayabo	1939	2793	4	0
+Ostocapa	2447	2776	4	0
+San Antonio Abad	1891	2920	4	0
+Llano Grande	1737	2826	4	0
+Los Amates	2546	2807	4	0
+Coaquimixco	2579	2764	4	0
+Ayotzinapa	2716	2761	4	0
+Nicolás Bravo (Zanja del Teniente)	1832	2252	4	0
+Alto de Ventura	1714	2744	4	0
+Tlanipatla	2534	2854	4	0
+El Tecorral	1903	2730	4	0
+Tlalcomulco	2709	2959	4	0
+Barbulillas	2685	390	4	0
+Coscamila	2418	2780	4	0
+Colonia Mangos (El Quemado)	1928	2179	4	0
+Tepetlacingo	2563	2854	4	0
+Las Mesas	2514	944	4	0
+El Potrero Oriental	2162	2503	4	0
+Tlamamacan	2923	2474	4	0
+El Tejoruco	2240	2877	4	0
+Tlachimaltepec	2485	2987	4	0
+Colonia Vista Mar	2604	576	4	0
+Monte Alegre	2497	2704	4	0
+San Marcos Oacatzingo	2934	2518	4	0
+Colonia Buenos Aires	2156	1586	4	0
+Colonia San Isidro	1974	2059	4	0
+Colonia General Heliodoro Castillo (Chicahuales)	2512	2082	4	0
+Zompeltepec	2560	2937	4	0
+El Tabacal	2114	2657	4	0
+Tepozonalco	2573	2969	4	0
+Popoyatlajco	2501	2731	4	0
+San Agustín Ostotipan	2921	2651	4	0
+San José	2276	2886	4	0
+Tlalixtlahuacán	2486	2881	4	0
+Tecomate Pesquería	1696	2636	4	0
+Acuentla	2519	2751	4	0
+Zopilostoc	2740	2008	4	0
+Bella Vista Papagayo	1774	2399	4	0
+El Amatal	1878	2688	4	0
+Zinantla	2531	2812	4	0
+San Jerónimo Palantla	2528	2912	4	0
+Colonia Miguel Terrazas Rivera	1887	2188	4	0
+Ajuatetla	2782	2926	4	0
+El Paraíso	1932	2999	4	0
+Agua Zarca	2595	2855	4	0
+El Salto	2037	2950	4	0
+Ayahualco	2624	2814	4	0
+El Charco	2061	2723	4	0
+Chilacachapa	2556	2722	4	0
+Puerto del Varal	2708	2052	4	0
+Colonia 2 de Diciembre de 1974	2173	1574	4	0
+Nuevo Poblado el Caracol	2959	1978	4	0
+El Carrizo	1638	2972	4	0
+Popocatzin	2377	2979	4	0
+La Venta	2810	2094	4	0
+El Cantón	1894	2403	4	0
+Arenal del Centro (La Máquina)	2134	1541	4	0
+San Juan Totolcintla	2907	2673	5	0
+Tecoanapa	1988	2740	6	0
+Tecuantepec	2001	2752	5	0
+San Miguel	2464	2698	5	0

@@ -1,0 +1,35 @@
+Mato Grosso	Rondônia
+Vale do Anari	2143	824	6	1
+Cujubim	2637	415	6	1
+Rio Crespo	2295	100	5	1
+Presidente Médici	825	1099	7	1
+Pimenta Bueno	328	1806	7	1
+Ouro Preto do Oeste	1252	784	7	1
+Ji Paraná	1115	1048	8	1
+Jaru	1561	534	7	1
+Espigão dOeste	475	1987	7	1
+Cacoal	561	1553	7	1
+Cacaulândia	1661	105	6	1
+Theobroma	1761	642	6	1
+Vale do Paraíso	1552	866	6	1
+Teixeirópolis	1082	751	6	1
+Alta Floresta d'Oeste	32	1046	7	1
+Alvorada d'Oeste	659	714	6	1
+Castanheiras	582	1061	5	1
+Governador Jorge Teixeira	1475	356	6	1
+Machadinho d'Oeste	2556	1019	7	1
+Ministro Andreazza	926	1483	6	1
+Mirante da Serra	970	325	6	1
+Nova União	1096	439	6	1
+Primavera de Rondônia	183	1677	5	1
+Rolim de Moura	196	1197	7	1
+Santa Luzia d'Oeste	92	1221	6	1
+São Felipe d'Oeste	98	1498	6	1
+São Miguel do Guaporé	306	289	7	1
+Urupá	874	628	6	1
+Novo Horizonte do Oeste	290	1000	6	1
+Alta Floresta d'Oeste	71	1006	0	1
+Rolim de Moura	274	1222	0	1
+Rondolândia	1158	1539	5	0
+Governador Jorge Teixeira	1387	265	0	1
+Machadinho d’Oeste	2575	1002	0	1

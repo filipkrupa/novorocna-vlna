@@ -1,0 +1,9 @@
+New South Wales
+Tuross Head	2947	133	5	0
+Narooma	2782	132	5	0
+Kianga	2805	127	5	0
+Bodalla	2909	51	5	0
+Bermagui	2581	64	5	0
+Dalmeny	2834	129	5	0
+North Narooma	2796	115	4	0
+Wallaga Lake	2614	67	4	0

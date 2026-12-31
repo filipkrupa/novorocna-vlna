@@ -1,0 +1,9 @@
+Amur Oblast	Sakha
+Zolotinka	2182	1864	4	1
+Tynda	1149	1737	7	0
+Takhtamygda	110	610	5	0
+Solovjevsk	233	1433	5	0
+Serebryanyy Bor	2671	1838	6	1
+Neryungri	2658	1725	7	1
+Chul’man	2847	1908	6	1
+Berkakit	2575	1770	6	1

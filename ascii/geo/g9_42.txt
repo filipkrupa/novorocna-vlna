@@ -1,0 +1,7 @@
+Kagoshima	Okinawa
+Wadomari	383	2650	6	0
+China	333	2567	6	0
+Chabana	49	2418	6	0
+Amagi	817	2900	6	0
+Iheya	19	1974	5	1
+Isen	676	2937	6	0

@@ -1,0 +1,68 @@
+Canterbury	West Coast
+Arthur’s Pass	2050	567	5	0
+Yaldhurst	1483	1517	5	0
+Woodend	1683	1667	6	0
+Wigram	1450	1550	6	0
+West Melton	1483	1367	5	0
+West Eyreton	1650	1383	5	0
+Washdyke	650	233	5	0
+Waikuku Beach	1717	1717	5	0
+Tuahiwi	1667	1650	5	0
+Tinwald	1083	717	6	0
+Timaru	603	254	7	0
+Templeton	1450	1467	5	0
+Swannanoa	1617	1467	5	0
+Springston	1350	1417	4	0
+Spreydon	1443	1617	6	0
+Southbrook	1667	1600	5	0
+Southbridge	1183	1250	5	0
+Sefton	1750	1667	4	0
+Rolleston	1417	1383	7	0
+Reefton	2883	867	5	1
+Redcliffs	1438	1737	5	0
+Rakaia	1250	1017	5	0
+Prebbleton	1417	1517	6	0
+Pleasant Point	733	133	5	0
+Oxford	1700	1183	5	0
+New Brighton	1483	1733	6	0
+Methven	1367	650	5	0
+Loburn	1750	1533	5	0
+Lincoln	1350	1483	6	0
+Leithfield	1800	1733	5	0
+Leeston	1233	1300	5	0
+Ladbrooks	1383	1533	5	0
+Kirwee	1500	1217	5	0
+Kaikoura	2583	2683	4	0
+Hornby	1450	1533	6	0
+Heathcote Valley	1422	1712	5	0
+Harewood	1517	1583	5	0
+Hanmer Springs	2483	1817	5	0
+Halswell	1417	1567	6	0
+Fendalton	1483	1600	6	0
+Ealing	950	417	5	0
+Dobson	2550	350	5	1
+Darfield	1517	1117	5	0
+Clarkville	1583	1617	5	0
+Christchurch	1467	1633	8	0
+Burnham	1383	1317	5	0
+Belfast	1550	1633	6	0
+Amberley	1844	1730	5	0
+Ahaura	2651	539	4	1
+Greymouth	2533	200	6	1
+Clifton	1436	1749	5	0
+Runanga	2602	250	5	1
+Geraldine	909	245	5	0
+Waimate	272	50	5	0
+Ashburton	1102	730	7	0
+Temuka	772	280	6	0
+Rangiora	1696	1584	6	0
+Kaiapoi	1622	1640	6	0
+Mount Pleasant	1437	1715	6	0
+Diamond Harbour	1371	1725	5	0
+Lyttelton	1397	1718	5	0
+Sumner	1432	1760	5	0
+Akaroa	1196	1968	4	0
+Pegasus	1692	1690	6	0
+Governors Bay	1377	1647	5	0
+Gloriavale Christian Church	2394	703	4	1
+Kennedys Bush	1397	1582	5	0

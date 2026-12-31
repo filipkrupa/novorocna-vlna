@@ -1,0 +1,29 @@
+Brokopondo District	Commewijne District	Coronie District	Guyane	Marowijne District	Nickerie District	Para District	Paramaribo District	Saramacca District	Sipaliwini District	Wanica District
+Saint-Laurent-du-Maroni	2502	2971	7	3
+Maripasoula	642	2968	6	3
+Grand-Santi	1273	2619	6	3
+Apatou	2155	2657	6	3
+Wageningen	2760	335	5	5
+Totness	2876	674	5	2
+Tamanredjo	2786	1975	6	1
+Powakka	2445	1920	5	6
+Paramaribo	2866	1833	8	7
+Paradijs	2898	96	5	5
+Onverwacht	2590	1805	5	6
+Nieuw Nickerie	2926	27	6	5
+Nieuw Amsterdam	2886	1911	6	1
+Moengo	2614	2599	6	4
+Meerzorg	2808	1859	6	1
+Mariënburg	2877	1957	6	1
+Lelydorp	2700	1767	6	10
+Kampong Baroe	2750	1600	5	8
+Groningen	2800	1533	5	8
+Glasgow	2917	83	5	5
+Calcutta	2839	1326	5	8
+Brownsweg	2004	1847	6	0
+Brokopondo	2056	2020	6	0
+Alkmaar	2849	1982	6	1
+Albina	2498	2945	6	4
+Benzdorp (Monte Hermon)	672	2896	4	9
+Van Pettenpolder	2928	7	5	5
+Jarikaba	2808	1673	6	8

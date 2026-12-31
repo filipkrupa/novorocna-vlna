@@ -1,0 +1,20 @@
+Farah	Helmand	Kandahar	Oruzgan
+Zīārat-e Shāh Maqşūd	1985	2474	0	2
+Wāshēr	2251	856	0	1
+Tarinkot	2630	2878	6	3
+Sangīn	2073	1836	6	1
+Qal‘ah-ye Kuhnah	2616	667	0	0
+Pāshmūl	1557	2434	0	2
+Now Zād	2403	1470	0	1
+Ḩukūmat-e Nād ‘Alī	1643	1240	0	1
+Mūsá Qal‘ah	2446	1745	0	1
+Lashkar Gāh	1594	1372	7	1
+Khān Neshīn	549	789	7	1
+Kishk-e Nakhūd	1625	2055	0	2
+Kandahār	1613	2710	9	2
+Gereshk	1821	1570	7	1
+Dê Nārkhēl Kêlay	2432	2635	0	2
+Markaz-e Ḩukūmat-e Darwēshān	1132	1193	6	1
+Chinār	2016	2107	0	2
+‘Alāqahdārī Dīshū	432	298	6	1
+Bābā Şāḩib	1661	2661	0	2

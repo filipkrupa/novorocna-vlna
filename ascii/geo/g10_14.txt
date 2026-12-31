@@ -1,0 +1,23 @@
+Al-Qadisiyah	Babil	Karbala	Muthanna	Najaf	Wasit
+‘Ayn Tamr	2567	1488	0	2
+Saddat al Hindīyah	2716	2279	7	1
+Karbala	2616	2025	9	2
+Aş Şuwayrah	2926	2776	7	5
+As Salmān	505	2539	5	3
+Nāḩiyat ash Shināfīyah	1584	2647	7	0
+Ash Shāmīyah	1963	2601	7	0
+Najaf	2026	2346	8	4
+Al-Qāsim	2298	2683	7	1
+Al-Musayab	2779	2290	8	1
+Al Mishkhāb	1804	2489	7	4
+Al Maḩāwīl	2661	2409	7	1
+Kufa	2051	2440	8	4
+Nāḩiyat al Iskandarīyah	2887	2346	8	1
+Al Hindīyah	2542	2225	8	2
+Al Hillah	2464	2420	8	1
+Al Hāshimīyah	2364	2660	0	1
+Al Ḩamzah	1724	2977	0	0
+Nahiyat Ghammas	1743	2620	7	0
+Al Diwaniyah	1993	2926	8	0
+Al Manādhirah	1907	2486	0	4
+Abu Gharaq	2527	2344	8	1

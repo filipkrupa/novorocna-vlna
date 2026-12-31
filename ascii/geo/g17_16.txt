@@ -1,0 +1,70 @@
+Samara Oblast	Saratov Oblast	Ulyanovsk	West Kazakhstan
+Peremetnoe	198	2853	6	3
+Tasqala	111	2295	6	3
+Zol’noye	2442	1798	5	0
+Zhiguli	2358	1301	5	0
+Zhigulëvsk	2403	1511	7	0
+Yershov	356	273	7	1
+Yelkhovka	2867	2284	5	0
+Volzhskiy	2431	2119	6	0
+Varlamovo	2190	423	5	0
+Valy	2325	1405	5	0
+Utevka	1904	2950	6	0
+Tolyatti	2530	1346	9	0
+Teren’ga	2716	369	6	2
+Syzran	2158	468	8	0
+Spiridonovka	2092	2646	6	0
+Smyshlyayevka	2239	2391	6	0
+Silikatnyy	2990	327	5	2
+Shigony	2386	674	6	0
+Sengiley	2958	795	6	2
+Samara	2208	2136	9	0
+Rozhdestveno	2237	2060	6	0
+Pugachëv	1017	799	7	1
+Privolzh’ye	1859	598	0	0
+Podstepki	2515	1136	5	0
+Petrova Dubrava	2300	2367	6	0
+Pestravka	1403	1958	6	0
+Perevoloki	2246	1179	5	0
+Perelyub	863	2354	6	1
+Ozinki	199	1726	0	1
+Staryye Ozinki	179	1677	6	1
+Osinki	1843	1513	5	0
+Oktyabr’sk	2167	697	7	0
+Obsharovka	2125	853	6	0
+Novyy Buyan	2686	2047	5	0
+Novosemeykino	2371	2354	6	0
+Novokuybyshevsk	2097	1940	8	0
+Mirnyy	2506	2277	6	0
+Mikhaylovskiy	767	590	0	1
+Mezhdurechensk	2267	1112	5	0
+Mayskoye	1272	2034	5	0
+Kurumoch	2490	2037	6	0
+Krasnyy Yar	2498	2392	6	0
+Krasnoarmeyskoye	1720	2031	6	0
+Kormëzhka	901	16	5	1
+Kinel’	2227	2626	7	0
+Khvorostyanka	1611	960	6	0
+Khvalynsk	1491	106	6	1
+Khryashchevka	2812	1092	5	0
+Ivanteyevka	1268	1105	6	1
+Gornyy	757	537	6	1
+Georgiyevka	2274	2998	5	0
+Dukhovnitskoye	1479	209	6	1
+Dubovyy Umyot	1976	2286	5	0
+Dergachi	235	766	6	1
+Chapayevsk	1977	1709	7	0
+Bol’shaya Ryazan’	2258	1303	5	0
+Bol’shaya Glushitsa	1393	2471	0	0
+Bol’shaya Chernigovka	1093	2868	0	0
+Bogatyr’	2429	1960	5	0
+Bezenchuk	1981	1432	7	0
+Balasheyka	2284	85	5	0
+Bakhilovo	2401	1636	5	0
+Alekseyevka	2248	2491	6	0
+Alekseyevka	1306	26	5	1
+Petra-Dubrava	2296	2366	6	0
+Povolzhskiy	2585	1763	6	0
+Ust’-Kinel’skiy	2268	2578	6	0
+Pribrezhnyy	2487	1858	6	0
+Roschinskiy	2051	2497	6	0

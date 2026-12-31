@@ -1,0 +1,22 @@
+Fukushima	Iwate	Miyagi
+Yamoto	2427	215	7	2
+Wakuya	2545	135	6	2
+Tomioka	1333	17	5	0
+Tateishi	2983	117	6	1
+Tagajō-shi	2300	0	7	2
+Shōbudahama	2284	62	6	2
+Minamisanriku	2678	443	6	2
+Shiogama	2317	33	7	2
+Onagawa Chō	2447	448	6	2
+Namie	1483	0	7	0
+Matsushima	2374	61	6	2
+Kumamachi	1385	11	5	0
+Kogota-ekimae	2533	67	7	2
+Kogota	2550	50	7	2
+Kesennuma	2901	577	7	2
+Ishinomaki	2417	300	8	2
+Ichinoseki	2917	133	8	1
+Higashimatsushima	2409	179	7	2
+Kurihara	2750	0	7	2
+Satohata	2432	22	6	2
+Tome	2709	156	7	2

@@ -1,0 +1,56 @@
+Amur Oblast	Heilongjiang
+Zhangdiyingzi	2547	1329	0	1
+Yaotun	1435	1496	0	1
+Yanjiang	1573	1783	0	1
+Xunhe	1344	2072	0	1
+Xinsheng Elunchunzu	2510	791	0	1
+Xin’e	1149	1975	0	1
+Xigangzi	1897	1339	0	1
+Wudalianchi	514	199	0	1
+Woniuhe	1547	1132	0	1
+Sunwu	1423	1329	0	1
+Songshugou	1341	2630	0	1
+Qingxi	1325	1140	0	1
+Xunke	1563	2471	0	1
+Heihe	2244	1490	8	1
+Handaqi	2135	193	0	1
+Ganchazi	1472	2267	0	1
+Fendou	1112	1508	0	1
+Erzhan	1673	954	0	1
+Dongsheng	233	660	0	1
+Chelu	1442	2786	0	1
+Bei’an	267	600	8	1
+Aihui	1979	1481	8	1
+Sijiazi	2178	1512	0	1
+Xifengshan	2565	965	0	1
+Mingshan	97	236	0	1
+Baoquan	159	208	0	1
+Chengjiao	223	507	0	1
+Erjing	331	414	0	1
+Baiyun	1158	234	0	1
+Baoshan	1090	2931	0	1
+Kelin	716	2942	0	1
+Bianjiang	1558	2473	0	1
+Qunshan	1217	1575	0	1
+Zhengyangshan	1242	988	0	1
+Hongqi	1066	1158	0	1
+Chenqing	1141	1236	0	1
+Xixing	1410	1271	0	1
+Xinfu	2238	1490	0	1
+Kunheda Woerzu Manzu	1885	1503	0	1
+Shangmachang	2372	1327	0	1
+Bei’an	237	485	0	1
+Volkovo	2250	1778	5	0
+Vladimirovka	2300	1633	5	0
+Verkhneblagoveshchenskoye	2288	1397	5	0
+Tambovka	2099	2058	6	0
+Srednebelaya	2659	2011	6	0
+Poyarkovo	1625	2650	6	0
+Konstantinovka	1620	1990	6	0
+Ivanovka	2361	1997	0	0
+Ignat’yevo	2445	1396	5	0
+Chigiri	2336	1512	6	0
+Blagoveshchensk	2276	1526	8	0
+Belogor’ye	2485	1660	5	0
+Belogorsk	2912	2512	7	0
+Niznyaya Poltavka	1713	2244	5	0

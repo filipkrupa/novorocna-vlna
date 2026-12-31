@@ -1,0 +1,59 @@
+Jizzakh Region	Navoiy Region	Qashqadaryo	Samarqand Region	Sirdaryo Region	Sughd	Tashkent Region	Turkistan
+Myrzakent	1663	2545	6	7
+Asyqata	1895	2364	6	7
+Atakent	1848	2506	6	7
+Zhetysay	1776	2328	7	7
+Shardara	2258	1970	7	7
+Abay	2347	2950	7	7
+Shahriston	774	2809	7	5
+Panjakent	495	1609	7	5
+Nijoní	959	2924	6	5
+Dalyoni Bolo	749	2996	7	5
+Chorbogh	426	1760	6	5
+Ayní	394	2538	5	5
+Amondara	514	1811	6	5
+Zafarobod	1176	2847	0	5
+Pakhtakoron	1157	2747	6	5
+Zomin Shaharchasi	961	2396	7	0
+Usmat Shaharchasi	740	1648	0	0
+Urgut Shahri	419	1261	7	3
+Toyloq Qishlog’i	601	1091	0	3
+Nurobod Shahri	609	287	0	3
+Shahrisabz	58	834	8	2
+Samarkand	655	964	9	3
+Payariq Shahri	992	850	6	3
+Loyish Shaharchasi	879	751	0	3
+Kitob	122	886	7	2
+Kattaqo’rg’on Shahri	905	266	7	3
+Ishtixon Shahri	966	486	6	3
+Juma Shahri	716	664	7	3
+Jomboy Shahri	699	1093	6	3
+Dahbed	764	916	6	3
+Chiroqchi	34	572	7	2
+Chelak	920	862	6	3
+Charxin	694	827	6	3
+Bulung’ur Shahri	760	1274	7	3
+Shahrisabz Shahri	52	821	0	2
+Kitob Shahri	123	876	0	2
+Chiroqchi Shahri	27	581	0	2
+Zarbdor Shaharchasi	1081	2165	0	0
+Zafarobod Shaharchasi	1389	1822	0	0
+Zafar	1983	2900	7	6
+G’oliblar Qishlog’i	1495	1876	6	0
+Yangiyer	1275	2823	7	4
+Bog'don	1415	1179	0	0
+Dashtobod	1127	2494	7	0
+Uchtepa Qishlog’i	1204	1904	0	0
+Sirdaryo	1844	2662	7	4
+Payshamba Shahri	1011	231	7	3
+Paxtakor Shahri	1312	1957	7	0
+Jizzax	1134	1830	8	0
+Guliston	1495	2775	7	4
+G’allaorol Shahri	1027	1588	7	0
+Gagarin Shahri	1665	2168	7	0
+Eski Forish	1554	901	5	0
+Amir Timur	2019	2941	0	6
+Do’stlik Shahri	1529	2032	6	0
+Chinoz	1936	2761	7	6
+Qizilcha	1711	137	5	1
+Qo’shrabod	1254	688	0	3

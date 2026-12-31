@@ -1,0 +1,53 @@
+Cerro Largo	Rio Grande do Sul	Treinta y Tres Department
+Viamão	2919	2977	8	1
+Sentinela do Sul	2388	2419	6	1
+Tavares	1713	2906	6	1
+Tapes	2327	2604	6	1
+Sertão Santana	2540	2397	6	1
+São Sepé	2839	435	6	1
+São Lourenço do Sul	1635	2022	7	1
+São José do Norte	985	1958	7	1
+Santana da Boa Vista	2128	885	6	1
+Rio Grande	965	1901	8	1
+Porto Alegre	2967	2770	9	1
+Piratini	1552	896	6	1
+Pinheiro Machado	1422	619	6	1
+Pelotas	1230	1659	8	1
+Pedras Altas	1283	412	5	1
+Alvorada	3000	2924	8	1
+Pantano Grande	2809	1626	6	1
+Pedro Osório	1134	1173	6	1
+Mariana Pimentel	2648	2417	6	1
+Minas do Leão	2860	1955	6	1
+Lavras do Sul	2187	105	6	1
+Jaguarão	434	624	7	1
+Hulha Negra	1596	131	6	1
+Herval	976	604	6	1
+Formigueiro	3000	501	6	1
+Encruzilhada do Sul	2456	1478	7	1
+Dom Feliciano	2296	1892	6	1
+Cerro Grande do Sul	2403	2249	6	1
+Cerrito	1144	1187	6	1
+Capão do Leão	1237	1516	7	1
+Canguçu	1605	1324	7	1
+Candiota	1442	328	6	1
+Camaquã	2149	2188	7	1
+Cachoeira do Sul	2961	1106	7	1
+Caçapava do Sul	2486	515	7	1
+Butiá	2880	2038	7	1
+Barra do Ribeiro	2709	2699	6	1
+Barão do Triunfo	2612	2266	6	1
+Arroio Grande	763	913	6	1
+Arroio dos Ratos	2923	2271	6	1
+Arambaré	2085	2502	6	1
+Amaral Ferrador	2122	1742	6	1
+Guaíba	2886	2675	7	1
+Arroio do Padre	1559	1576	5	1
+Chuvisca	2242	2022	6	1
+Cristal	2000	1952	6	1
+Eldorado do Sul	2916	2384	7	1
+Morro Redondo	1412	1368	6	1
+Turuçu	1578	1822	5	1
+Vila Nova do Sul	2656	117	6	1
+Vergara	56	62	6	2
+Río Branco	402	614	6	0

@@ -1,0 +1,11 @@
+Anseba	Debub	Gash-Barka	Kassala	Maekel
+Keren	778	2451	7	0
+Dbarwa	97	2833	6	1
+Barentu	106	1591	6	2
+Asmara	338	2932	9	4
+Ak’ordat	548	1883	6	2
+Af’abet	1188	2687	7	1
+Quandeba	509	2878	5	4
+Wagar	1152	203	6	3
+Kassala	451	400	8	3
+Aroma	817	133	6	3

@@ -1,0 +1,483 @@
+Calabria	Sicily
+Zambrone	2699	990	4	0
+Zagarise	3000	1664	5	0
+Zafferana Etnea	1679	104	6	1
+Zaccanopoli	2665	929	5	0
+Villasmundo	1251	91	5	1
+Villa San Giovanni	2220	637	6	0
+Villafranca Tirrena	2240	439	6	1
+Vibo Valentia	2676	1101	6	0
+Viagrande	1610	98	6	1
+Venetico Superiore	2193	381	4	1
+Vena di Maida	2887	1409	5	0
+Vazzano	2633	1248	5	0
+Varapodio	2316	983	5	0
+Vallelonga	2647	1297	4	0
+Vallefiorita	2776	1461	5	0
+Valdina	2194	370	4	1
+Uria	2913	1727	4	0
+Trunca	2046	751	4	0
+Tropea	2674	895	6	0
+Tritanti	2449	1101	4	0
+Tripi	2047	97	4	1
+Trecastagni	1615	78	6	1
+Torregrotta	2203	350	6	1
+Torre di Ruggiero	2653	1372	4	0
+Tiriolo	2941	1510	5	0
+Terreti	2121	711	5	0
+Terranova Sappo Minulio	2322	1007	4	0
+Taurianova	2355	1013	6	0
+Taormina	1854	289	6	1
+Stilo	2476	1467	5	0
+Stignano	2417	1470	4	0
+Staletti	2764	1539	5	0
+Staiti	2000	1033	4	0
+Squillace	2781	1512	5	0
+Spilinga	2628	906	5	0
+Sparta'	2294	535	5	1
+Spadafora	2223	382	6	1
+Soveria Simeri	2950	1679	5	0
+Soverato Superiore	2690	1534	5	0
+Soverato Marina	2685	1550	6	0
+Sortino	1159	30	6	1
+Soriano Calabro	2600	1222	5	0
+Sorianello	2594	1232	4	0
+Solarino	1101	120	6	1
+Solano Superiore	2252	799	4	0
+Solano Inferiore	2257	800	4	0
+Siracusa	1075	287	8	1
+Sinopoli	2263	877	5	0
+Simbario	2612	1336	5	0
+Siderno	2270	1296	6	0
+Siano	2915	1602	5	0
+Serrata	2513	1101	5	0
+Serra San Bruno	2575	1326	6	0
+Seminara	2336	870	5	0
+Sellia	2982	1631	4	0
+Scilla	2252	718	5	0
+Scido	2244	933	5	0
+Scaletta Zanclea	2048	468	5	1
+Satriano	2666	1480	5	0
+Saponara	2192	434	5	1
+San Vito Sullo Ionio	2707	1409	5	0
+Santo Stefano in Aspromonte	2169	790	5	0
+Sant'Onofrio	2698	1148	5	0
+Sant'Ilario dello Ionio	2219	1195	4	0
+Santa Eufemia Lamezia	2920	1252	5	0
+Sant'Eufemia d'Aspromonte	2263	857	5	0
+Sant'Elia	2958	1585	5	0
+Santa Venerina	1691	139	6	1
+Santa Teresa di Riva	1946	367	6	1
+Gerocarne	2588	1218	5	0
+Sant'Andrea Apostolo dello Ionio	2622	1530	5	0
+Santa Lucia del Mela	2144	281	6	1
+Sant'Alfio	1744	140	5	1
+Sant'Alessio Siculo	1925	350	5	1
+Sant'Alessio in Aspromonte	2172	757	4	0
+Santa Domenica	2662	863	5	0
+Santa Cristina d'Aspromonte	2255	970	5	0
+Santa Caterina dello Ionio	2533	1522	5	0
+San Sostene	2637	1488	4	0
+San Roberto	2211	736	4	0
+San Procopio	2282	891	4	0
+San Pietro a Maida	2847	1341	6	0
+San Pier Niceto	2160	350	5	1
+San Paolo-Cannistrà	2133	233	5	1
+San Pantaleone	1989	842	4	0
+San Nicolò	2634	851	5	0
+San Nicola da Crissa	2664	1286	5	0
+San Martino	2362	976	5	0
+San Luca	2147	1066	5	0
+San Lorenzo	2011	834	4	0
+San Gregorio d'Ippona	2645	1104	5	0
+San Gregorio di Catania	1568	111	6	1
+Samo	2074	1059	5	0
+San Giovanni la Punta	1577	94	7	1
+San Giovanni di Gerace	2365	1278	4	0
+San Giorgio Morgeto	2392	1088	5	0
+San Floro	2838	1519	4	0
+San Filippo Superiore	2165	501	5	1
+San Filippo del Mela	2170	273	5	1
+San Ferdinando	2484	919	6	0
+San Costantino Calabro	2633	1076	5	0
+San Costantino	2705	1003	4	0
+San Carlo-Condofuri Marina	1933	872	6	0
+San Calogero	2574	1019	5	0
+Sambiase	2967	1283	7	0
+Saline Ioniche	1940	719	5	0
+Salice	2250	496	5	1
+Rosarno	2487	980	6	0
+Rombiolo	2595	1002	5	0
+Rodì	2108	169	5	1
+Roccella Valdemone	1933	10	4	1
+Roccella Ionica	2321	1397	6	0
+Roccavaldina	2183	374	4	1
+Roccalumera	1976	394	5	1
+Roccaforte del Greco	2048	892	4	0
+Rizziconi	2410	960	6	0
+Riposto	1732	206	6	1
+Ricadi	2625	867	4	0
+Riace Marina	2392	1530	5	0
+Reggio Calabria	2110	661	8	0
+Prunella	1941	795	4	0
+Priolo Gargallo	1155	182	6	1
+Portopalo di Capo Passero	682	134	5	1
+Portigliola	2227	1203	4	0
+Polistena	2405	1073	6	0
+Polia	2751	1312	4	0
+Platì	2221	1045	5	0
+Placanica	2411	1453	4	0
+Pizzoni	2623	1249	5	0
+Pizzo	2753	1187	6	0
+Piscopio	2664	1111	5	0
+Piedimonte Etneo	1807	175	5	1
+Pianopoli	2952	1389	5	0
+Petrizzi	2702	1472	5	0
+Pernocari-Presinaci	2612	1005	5	0
+Pentone	2986	1582	5	0
+Pellaro	2017	650	6	0
+Pedara	1624	57	6	1
+Pazzano	2476	1451	4	0
+Pavigliana	2107	721	5	0
+Parghelia	2682	921	5	0
+Paravati	2590	1058	5	0
+Pannaconi	2693	1044	5	0
+Palmi	2359	852	6	0
+Palizzi Marina	1920	979	5	0
+Palizzi	1967	987	4	0
+Palermiti	2749	1452	5	0
+Pagliara	1985	360	4	1
+Pachino	715	90	7	1
+Oliveri	2125	61	5	1
+Olivadi	2726	1424	4	0
+Nunziata	1759	171	5	1
+Novara di Sicilia	2015	131	5	1
+Lido di Noto	859	114	5	1
+Noto	892	70	6	1
+Nizza di Sicilia	1991	410	5	1
+Nicotera	2549	936	6	0
+Nicolosi	1621	28	6	1
+Nardodipace	2474	1343	4	0
+Motta San Giovanni	2010	713	5	0
+Mosorrofa	2095	713	5	0
+Monterosso Calabro	2717	1291	5	0
+Montepaone	2722	1498	5	0
+Montebello Jonico	1983	758	4	0
+Montauro	2749	1512	5	0
+Montalbano Elicona	2024	14	5	1
+Monsoreto	2515	1167	5	0
+Mongiuffi Melia	1903	275	5	1
+Mongiove	2148	14	4	1
+Mongiana	2515	1319	4	0
+Monforte Marina	2206	337	5	1
+Monforte San Giorgio	2157	381	5	1
+Monasterace	2453	1552	4	0
+Molochio	2308	1031	5	0
+Moio Alcantara	1901	51	5	1
+Misterbianco	1518	9	7	1
+Milo	1724	116	4	1
+Mili San Pietro	2126	489	4	1
+Mileto	2608	1068	5	0
+Milazzo	2220	240	7	1
+Miglierina	2951	1472	5	0
+Messina	2194	553	8	1
+Messignadi	2300	996	5	0
+Merì	2166	250	5	1
+Melito di Porto Salvo	1926	750	6	0
+Melilli	1178	130	6	1
+Melicucco	2433	1057	6	0
+Melicuccà	2537	1157	4	0
+Melicuccà	2303	882	5	0
+Mazzarrà Sant'Andrea	2090	135	5	1
+Mascalucia	1575	50	7	1
+Mascali	1758	197	6	1
+Martone	2354	1288	4	0
+Marina di San Lorenzo	1921	832	4	0
+Monasterace Marina	2435	1570	5	0
+Marina di Gioiosa Ionica	2302	1331	6	0
+Marcellinara	2926	1488	5	0
+Mandanici	2004	317	4	1
+Mammola	2363	1239	5	0
+Malvagna	1918	55	5	1
+Maierato	2711	1175	5	0
+Maida	2859	1363	5	0
+Longobardi	2704	1121	5	0
+Locri	2239	1260	6	0
+Linguaglossa	1842	138	6	1
+Linera	1664	137	5	1
+Limbadi-Caroni	2559	964	5	0
+Letojanni	1880	307	5	1
+Le Castella	2910	2022	5	0
+Lazzaro	1973	665	5	0
+Laureana di Borrello	2492	1084	6	0
+Larderia	2141	503	5	1
+Laganadi	2174	741	4	0
+La Gala	2118	231	5	1
+Itala	2051	437	4	1
+Isola di Capo Rizzuto	2958	2092	6	0
+Isca sullo Ionio	2601	1520	4	0
+Guardavalle	2505	1507	5	0
+Grotteria	2365	1265	4	0
+Gizzeria	2980	1207	5	0
+Girifalco	2826	1427	6	0
+Gioiosa Ionica	2327	1304	6	0
+Gioia Tauro	2425	898	6	0
+Gimigliano	2973	1532	5	0
+Giffone	2440	1149	5	0
+Giarre	1724	182	7	1
+Giardini-Naxos	1828	267	6	1
+Gesso	2235	469	4	1
+Gerace	2271	1221	5	0
+Gasperina	2740	1507	5	0
+Gallodoro	1902	294	4	1
+Galatro	2461	1108	5	0
+Gaggi	1860	221	5	1
+Furci Siculo	1962	378	5	1
+Francica	2617	1100	5	0
+Francavilla di Sicilia	1902	138	6	1
+Francavilla Angitola	2780	1272	4	0
+Fossato Serralta	2996	1580	4	0
+Fossato Ionico-Fossatello-San Luca Marcelluzzo	2011	763	5	0
+Forza d'Agrò	1915	334	4	1
+Fondachello	2216	356	5	1
+Floridia	1083	153	7	1
+Fiumefreddo Sicilia	1791	209	6	1
+Fiumedinisi	2026	381	5	1
+Filogaso	2683	1226	5	0
+Filadelfia	2785	1292	5	0
+Ferruzzano	2037	1089	4	0
+Feroleto della Chiesa	2466	1070	5	0
+Faro Superiore	2268	583	5	1
+Falcone	2117	80	5	1
+Fabrizia	2490	1298	5	0
+Drosi	2426	957	5	0
+Drapia	2666	911	4	0
+Dinami	2531	1145	5	0
+Delianuova	2236	917	5	0
+Davoli	2649	1488	5	0
+Dasà	2565	1195	5	0
+Curinga	2828	1313	5	0
+Cropani	2967	1780	5	0
+Crichi	2953	1642	5	0
+Cosoleto	2275	928	4	0
+Cortale	2840	1410	5	0
+Condrò	2174	327	4	1
+Condofuri	2004	858	4	0
+Cittanova	2354	1079	6	0
+Cinquefrondi	2416	1084	6	0
+Ciminà	2246	1140	4	0
+Chorio	1986	812	4	0
+Chiaravalle Centrale	2679	1409	6	0
+Cessaniti	2664	1030	4	0
+Ceramida-Pellegrina	2297	826	5	0
+Centrache	2729	1431	4	0
+Cenadi	2719	1416	4	0
+Caulonia	2382	1410	5	0
+Catanzaro	2882	1601	7	0
+Catania	1492	70	8	1
+Castroreale	2099	210	4	1
+Castiglione di Sicilia	1882	122	5	1
+Castelmola	1858	277	4	1
+Castellace	2317	940	4	0
+Castanea delle Furie	2262	522	5	1
+Cassibile	979	201	6	1
+Casignana	2102	1090	4	0
+Casalvecchio Siculo	1959	324	4	1
+Carlentini	1281	10	6	1
+Caria	2647	903	4	0
+Careri	2177	1116	4	0
+Cardinale	2654	1387	5	0
+Cardeto	2084	766	4	0
+Caraffa di Catanzaro	2882	1487	5	0
+Caraffa del Bianco	2093	1088	4	0
+Capo Rizzuto	2904	2099	5	0
+Capistrano	2691	1289	5	0
+Canolo	2315	1200	4	0
+Canicattini Bagni	1032	64	6	1
+Candidoni	2505	1086	4	0
+Camini	2432	1483	4	0
+Calimera	2555	1015	4	0
+Calatabiano	1820	231	6	1
+Calanna	2185	723	4	0
+Bruzzano Zeffirio	2013	1083	5	0
+Brucoli	1282	188	5	1
+Briatico	2723	1027	5	0
+Brancaleone	1966	1103	6	0
+Brancaleone-Marina	1967	1100	5	0
+Bova Marina	1935	917	6	0
+Bovalino Superiore	2169	1158	6	0
+Bovalino	2154	1172	6	0
+Botricello	2930	1858	6	0
+Borgia	2826	1508	6	0
+Bivongi	2483	1453	5	0
+Bianco	2092	1152	5	0
+Benestare	2185	1139	5	0
+Belvedere	1088	213	6	1
+Basicò	2061	63	4	1
+Barritteri	2330	849	5	0
+Barcellona Pozzo di Gotto	2148	215	7	1
+Bagnara Calabra	2288	806	6	0
+Bagaladi	2026	822	5	0
+Bafia	2074	205	4	1
+Badolato Marina	2576	1565	5	0
+Badolato	2569	1525	4	0
+Avola	908	139	7	1
+Augusta	1241	221	7	1
+Arzona-Pizzinni	2625	1047	4	0
+Argusto	2681	1436	4	0
+Arena	2562	1211	5	0
+Ardore Marina	2167	1200	5	0
+Ardore	2192	1167	4	0
+Antonimina	2273	1148	4	0
+Antillo	1979	240	5	1
+Anoia Superiore	2431	1097	5	0
+Anoia Inferiore	2436	1079	5	0
+Amaroni	2794	1448	5	0
+Alì	2027	419	5	1
+Agnana Calabra	2302	1227	4	0
+Acquaro	2557	1188	5	0
+Aci Sant'Antonio	1605	123	6	1
+Acireale	1609	166	7	1
+Aci Catena	1606	142	7	1
+Aci Castello	1556	145	6	1
+Aci Bonaccorsi	1596	107	5	1
+Motta Camastra	1894	170	4	1
+Lamezia Terme	2963	1309	7	0
+Tremestieri Etneo	1565	79	6	1
+Gravina di Catania	1561	63	7	1
+Sant'Agata Li Battiati	1557	80	6	1
+Africo Nuovo	2051	1133	5	0
+Fiumara	2213	694	5	0
+Roghudi	1925	765	5	0
+Fondachelli-Fantina	1985	175	5	1
+Terme	2136	157	6	1
+Jonadi	2630	1061	5	0
+Amato	2942	1462	5	0
+Feroleto Antico	2962	1388	4	0
+Jacurso	2846	1380	4	0
+Sellia Marina	2886	1749	6	0
+Bova	1995	932	4	0
+Furnari	2104	124	5	1
+Gualtieri Sicaminò	2163	317	5	1
+Roccafiorita	1931	267	4	1
+Savoca	1953	340	4	1
+Camporotondo Etneo	1566	3	5	1
+San Pietro Clarenza	1569	23	6	1
+Valverde	1577	124	6	1
+Filandari	2615	1031	4	0
+Stefanaconi	2678	1124	5	0
+Gagliato	2676	1461	4	0
+Settingiano	2911	1514	5	0
+Campo Calabro	2216	659	6	0
+Maropati	2442	1098	5	0
+Oppido Mamertina	2293	984	5	0
+Riace	2418	1481	4	0
+San Pietro di Caridà	2524	1135	4	0
+Sant'Agata del Bianco	2092	1083	4	0
+Alì Terme	2005	423	5	1
+Graniti	1890	225	5	1
+Limina	1941	271	5	1
+Pace del Mela	2180	306	5	1
+Rometta	2170	414	5	1
+Brognaturo	2601	1341	4	0
+Joppolo	2583	897	5	0
+Zungri	2657	984	5	0
+Spadola	2604	1337	5	0
+Aci Trezza	1564	161	6	1
+Fontane Bianche	966	209	5	1
+Tonnarella	2125	113	5	1
+Stromboli	2803	238	4	1
+Acitrezza	1560	160	6	1
+Carruba	1691	188	5	1
+San Sostene Marina	2650	1553	4	0
+Caulonia Marina	2347	1464	5	0
+Montepaone Lido	2730	1542	5	0
+Sant'Anna	1745	204	4	1
+Sant'Andrea Ionio Marina	2620	1549	5	0
+Protonotaro	2121	192	4	1
+Cropani Marina	2924	1811	5	0
+Roccelletta	2811	1598	5	0
+Canalicchio	1541	96	6	1
+Rometta Marea	2233	410	6	1
+Chianchitta-Trappitello	1830	251	6	1
+Marina di Davoli	2664	1548	5	0
+Cava-Cuculera Nobile	2894	1622	5	0
+Carrubazza-Motta	1553	108	5	1
+Cerza	1543	105	5	1
+Giammoro	2204	307	5	1
+Guardavalle Marina	2480	1577	5	0
+Maugeri	1586	118	5	1
+Città Giardino	1104	212	5	1
+Villaggio del Pino-Le Ginestre	1583	4	5	1
+Acconia	2836	1265	5	0
+San Giovanni	1735	159	5	1
+Guidomandri Marina	2045	463	5	1
+Lavinaio-Monterosso	1641	105	5	1
+Carrozziere	1038	272	5	1
+Squillace Lido	2778	1570	5	0
+Martelli-Laganosa	2679	1535	5	0
+Isca Marina	2603	1557	5	0
+Pennisi	1649	124	5	1
+Vigliatore 2	2122	131	5	1
+Amato	2374	961	5	0
+Pasteria-Lapide	1810	228	5	1
+Barone	2852	1639	5	0
+Bosco-Belloro	2142	1126	5	0
+Bosco Sant'Ippolito	2135	1141	5	0
+Archi	2195	274	5	1
+Mortilla	2942	1211	5	0
+Bosco-Strisce	2463	939	5	0
+Giampilieri	2068	470	5	1
+Martelletto	2892	1535	5	0
+Curcuraci	2260	569	5	1
+Vaccarizzo-Delfino	1373	81	5	1
+Scarcelli	2205	432	5	1
+Rodia-S.saba	2273	486	5	1
+Fronti	2981	1348	5	0
+Brattirò	2646	887	5	0
+Piano D'Agazio	2915	1755	5	0
+Simeri Mare	2865	1698	5	0
+San Leonardo di Cutro	2952	1981	5	0
+San Nicola	2212	694	5	0
+Monterosso	1643	91	5	1
+Spina	2418	988	5	0
+Contrada Difesa II	2797	1218	4	0
+Sambatello	2179	693	4	0
+Rocchenere	1974	376	4	1
+Gallina	935	174	4	1
+Cavora-Lenticchia	2952	1557	4	0
+Caredia-Lacco	1956	797	4	0
+Arenella	1003	262	4	1
+Pratora	2912	1535	4	0
+Marinella	2926	1224	4	0
+Canalello	2018	1134	4	0
+Rina	1943	334	4	1
+Magolà	2977	1330	4	0
+Colelli	2212	722	4	0
+Germaneto	2885	1577	4	0
+Solicchiata	1864	65	4	1
+Acquaficara	2129	207	4	1
+Cancello	2941	1430	4	0
+Masella	1966	754	4	0
+Vasì	2337	1448	4	0
+Evangelisti-Rubino	1984	173	4	1
+Santa Venera-Portosalvo	1779	172	4	1
+Favaco	2361	1485	4	0
+Fanusa	1023	280	4	1
+Calalunga-Pietragrande	2739	1549	4	0
+Mandorleto	2214	1244	4	0
+Melia	1904	275	4	1
+Santa Caterina dello Ionio Marina	2527	1571	5	0
+Natile Nuovo	2186	1085	5	0
+Carlentini Nord	1293	9	5	1
+Itala Marina	2037	453	5	1
+San Pier Marina	2200	326	4	1
+Mazzeo	1872	301	4	1
+Marina di Sant'Ilario dello Ionio	2198	1226	4	0
+Chianchitta-Pallio	1821	253	5	1
+Falerna Scalo	2973	1153	5	0
+Saponara Marittima	2231	426	5	1
+Santa Maria la Stella	1623	121	6	1
+Venetico Marina	2219	366	5	1
+Vampolieri l	1569	152	5	1
+Paradiso degli Aranci	1430	86	5	1

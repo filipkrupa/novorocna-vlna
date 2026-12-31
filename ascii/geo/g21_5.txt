@@ -1,0 +1,24 @@
+Jämtland	Västerbotten	Västernorrland
+Vilhelmina	1624	1656	5	1
+Torsåker	67	2750	5	2
+Stugun	167	600	4	0
+Strömsund	852	556	5	0
+Storuman	2096	2117	5	1
+Sörvik	1133	717	4	0
+Sorsele	2535	2537	5	1
+Sollefteå	167	2267	6	2
+Ramsele	539	1468	5	2
+Nyland	6	2759	5	2
+Näsåker	444	1902	4	2
+Långsele	183	2067	5	2
+Kungsgården	0	2833	5	2
+Junsele	696	1883	5	2
+Insjön	1400	2483	5	1
+Hoting	1114	1206	4	0
+Hammerdal	576	365	5	0
+Hammarstrand	110	1354	5	0
+Dorotea	1262	1413	5	1
+Björkvik	2500	567	4	1
+Backe	817	1400	4	0
+Åsele	1160	2348	5	1
+Ås	367	1583	5	2

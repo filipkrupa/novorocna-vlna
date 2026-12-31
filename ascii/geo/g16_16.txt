@@ -1,0 +1,7 @@
+	Atyrau Oblisi	Saratov Oblast	West Kazakhstan
+Zhumysker	1333	1400	6	0
+Shalkar	33	900	7	1
+Kaztalovka	1767	689	6	3
+Zhangaqala	1215	2290	6	3
+Novouzensk	2463	142	6	2
+Aleksandrov Gay	2142	569	6	2

@@ -1,0 +1,57 @@
+Kansas	Nebraska
+Stockton	438	2735	5	0
+Hill City	365	2158	5	0
+Logan	662	2430	4	0
+Norton	834	2108	5	0
+Phillipsburg	756	2676	5	0
+Plainville	235	2702	5	0
+WaKeeney	25	2120	5	0
+Alma	1098	2638	5	1
+Arapahoe	1304	2100	5	1
+Axtell	1478	2873	5	1
+Beaver City	1138	2170	4	1
+Bertrand	1527	2366	5	1
+Brewster	2939	2135	2	1
+Broken Bow	2402	2361	5	1
+Burwell	2782	2867	5	1
+Callaway	2292	2077	4	1
+Cozad	1860	2013	6	1
+Elm Creek	1719	2628	5	1
+Elwood	1590	2139	4	1
+Holdrege	1440	2630	6	1
+Kearney	1699	2919	7	1
+Lexington	1781	2258	6	1
+Overton	1739	2462	4	1
+Oxford	1248	2367	5	1
+Sargent	2641	2629	4	1
+Taylor	2770	2621	4	1
+Atwood	807	958	5	0
+Colby	396	948	6	0
+Goodland	351	290	6	0
+Hoxie	358	1558	5	0
+Oakley	133	1136	5	0
+Oberlin	818	1472	5	0
+Quinter	69	1768	5	0
+Saint Francis	772	200	5	0
+Arnold	2422	1807	4	1
+Arthur	2572	308	3	1
+Benkelman	1049	467	5	1
+Cambridge	1282	1834	5	1
+Culbertson	1230	1162	4	1
+Curtis	1630	1484	5	1
+Gothenburg	1929	1839	5	1
+Grant	1842	275	5	1
+Hayes Center	1511	980	4	1
+Hershey	2159	997	4	1
+Imperial	1517	357	5	1
+Indianola	1234	1583	4	1
+McCook	1202	1374	6	1
+North Platte	2124	1235	7	1
+Ogallala	2128	280	6	1
+Stapleton	2480	1487	4	1
+Stockville	1533	1617	2	1
+Sutherland	2157	874	5	1
+Thedford	2978	1424	4	1
+Trenton	1176	987	4	1
+Tryon	2553	1042	4	1
+Wauneta	1418	629	4	1

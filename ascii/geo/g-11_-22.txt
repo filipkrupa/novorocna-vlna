@@ -1,0 +1,105 @@
+Cordoba	La Rioja	San Luis
+Villa Tulumba	2605	1878	5	0
+Villa Rumipal	811	1521	5	0
+Villa Nueva	567	2752	7	0
+Villa María	592	2760	7	0
+Villa de las Rosas	1053	948	5	0
+Villa Giardino	1950	1503	6	0
+Villa General Belgrano	1022	1444	6	0
+Villa Dolores	1055	810	7	0
+Villa de Soto	2145	1015	6	0
+Villa del Totoral	2183	2283	6	0
+Villa del Rosario	1446	2464	6	0
+Villa del Dique	824	1543	5	0
+Villa Cura Brochero	1294	981	6	0
+Villa Carlos Paz	1582	1510	7	0
+Villa Ascasubi	837	2108	5	0
+Valle Hermoso	1888	1519	6	0
+Unquillo	1763	1688	6	0
+Toledo	1446	1993	5	0
+Tío Pujio	712	2645	5	0
+Tilisarao	269	709	6	2
+Ticino	307	2564	5	0
+Tancacha	762	2020	6	0
+Serrezuela	2360	613	5	0
+Sebastián Elcano	2840	2408	5	0
+Santiago Temple	1614	2580	5	0
+Santa Rosa de Río Primero	1846	2601	6	0
+Santa Rosa del Conlara	657	795	6	2
+Santa Rosa de Calamuchita	936	1460	6	0
+San Marcos Sierra	2217	1359	5	0
+San José de la Dormida	2644	2050	6	0
+San Carlos Minas	1824	898	5	0
+San Agustín	1023	1626	5	0
+Salsipuedes	1862	1707	6	0
+Salsacate	1682	910	5	0
+Sacanta	1337	2952	5	0
+Río Tercero	823	1887	7	0
+Río Segundo	1350	2088	7	0
+Río Primero	1666	2381	6	0
+Quilino	2786	1501	6	0
+Piquillín	1699	2242	5	0
+Pilar	1319	2118	6	0
+Pasco	253	2658	5	0
+Oncativo	1087	2318	6	0
+Oliva	962	2429	6	0
+Obispo Trejo	2219	2590	5	0
+Nono	1203	997	5	0
+Naschel	83	625	5	2
+Montecristo	1659	2055	6	0
+Mina Clavero	1271	995	6	0
+Milagro	1992	9	0	1
+Merlo	657	986	6	2
+Malvinas Argentinas	1618	1945	6	0
+Malagueño	1533	1641	6	0
+Luque	1352	2655	6	0
+Luján	633	64	5	2
+Los Cóndores	680	1721	5	0
+Los Cocos	2075	1497	5	0
+San Martín	589	324	0	2
+Las Perdices	301	2295	6	0
+Las Junturas	1168	2549	5	0
+La Puerta	2107	2745	5	0
+La Playosa	901	2968	5	0
+Laguna Larga	1224	2200	6	0
+La Granja	1991	1732	5	0
+La Falda	1907	1516	6	0
+La Cumbre	2018	1509	6	0
+La Calera	1654	1662	7	0
+Jesús María	2018	1906	7	0
+James Craik	839	2532	6	0
+Idiazabal	187	2968	5	0
+Huerta Grande	1925	1509	6	0
+Hernando	572	2267	6	0
+General Cabrera	190	2128	6	0
+Etruria	61	2753	6	0
+Embalse	793	1599	6	0
+Elena	428	1605	5	0
+Despeñaderos	1186	1705	6	0
+Deán Funes	2575	1647	7	0
+Dalmacio Vélez	391	2417	5	0
+Cruz del Eje	2274	1196	7	0
+Costasacate	1352	2240	5	0
+Cosquín	1755	1534	6	0
+Corralito	976	1808	5	0
+Coronel Baigorria	151	1640	5	0
+Córdoba	1594	1811	9	0
+Concarán	439	755	6	2
+La Tordilla	1763	2939	5	0
+Colonia Caroya	1978	1938	7	0
+Castro Barros	2420	274	6	1
+Carrilobo	1126	2883	5	0
+Carnerillo	85	1976	5	0
+Capilla del Monte	2139	1475	6	0
+Candelaria	939	175	5	2
+Cañada de Luque	2265	2276	5	0
+Berrotarán	550	1612	6	0
+Arroyo Cabral	509	2600	5	0
+Arroyito	1581	2949	7	0
+Alta Gracia	1350	1570	7	0
+Almafuerte	808	1744	6	0
+Agua de Oro	1938	1699	5	0
+La Cumbrecita	1101	1227	5	0
+Villa Berna	1086	1268	6	0
+Cuesta Blanca	1513	1428	5	0
+Arroyo de Los Patos	1244	996	5	0

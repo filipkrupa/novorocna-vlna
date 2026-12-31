@@ -1,0 +1,55 @@
+Altai Krai	Novosibirsk Oblast
+Zudilovo	2493	2894	5	0
+Zmeinogorsk	158	1194	6	0
+Zaton	2294	2807	5	0
+Yuzhnyy	2254	2694	7	0
+Vlasikha	2297	2574	6	0
+Veseloyarsk	287	107	6	0
+Ust’-Kalmanka	1123	2308	6	0
+Ust’-Charyshskaya Pristan’	1395	2663	6	0
+Tyumentsevo	2324	502	6	0
+Topchikha	1822	2121	6	0
+Tal’menka	2821	2571	6	0
+Suzun	2785	1316	6	1
+Stukovo	2213	2338	5	0
+Staroaleyskoye	8	995	6	0
+Shipunovo	1217	1267	6	0
+Shelabolikha	2415	1613	6	0
+Shakhi	2336	2362	5	0
+Sentelek	202	2752	5	0
+Sannikovo	2345	2975	5	0
+Rubtsovsk	515	206	8	0
+Romanovo	1618	228	6	0
+Rebrikha	2079	1339	6	0
+Pospelikha	950	767	6	0
+Pervomayskiy	1917	662	6	0
+Pavlovsk	2320	1990	6	0
+Novosilikatnyy	2310	2624	6	0
+Novomikhaylovka	2350	2477	4	0
+Novoaltaysk	2414	2941	7	0
+Novichikha	1207	393	6	0
+Nauchnyy Gorodok	2420	2521	5	0
+Nagornyy	1796	2550	6	0
+Mokhnatushka	2229	2579	4	0
+Mamontovo	1709	624	6	0
+Lebyazh’ye	2244	2653	6	0
+Kur’ya	601	1289	0	0
+Krutikha	2960	210	6	0
+Krasnoshchekovo	671	1729	6	0
+Kamen’-na-Obi	2789	332	7	0
+Kalmanka	1900	2543	5	0
+Inya	2504	1671	5	0
+Gon’ba	2417	2575	5	0
+Firsovo	2318	2954	4	0
+Chernitsk	2209	2553	5	0
+Cheremnoye	2170	2213	6	0
+Charyshskoye	398	2562	5	0
+Borovikha	2507	2838	6	0
+Bobrovka	2184	2876	5	0
+Beloyarsk	2446	2905	6	0
+Barnaul	2362	2728	9	0
+Anton’yevka	996	2974	5	0
+Aleysk	1496	1775	7	0
+Sibirskiy	2580	2767	6	0
+Novyye Zori	2248	2425	5	0
+Lesnoy	2242	2971	5	0

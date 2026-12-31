@@ -1,0 +1,25 @@
+Khakasiya Republic	Krasnoyarsk Krai
+Zhemchuzhnyy	498	155	5	0
+Yemel’yanovo	2170	2672	6	1
+Taskino	2319	2952	5	1
+Sorsk	1	252	6	0
+Sayansk	150	1885	6	1
+Rassvet	2999	1472	5	1
+Ovsyanka	1958	2572	5	1
+Novosëlovo	1000	973	0	1
+Novochernorechenskiy	2267	1092	5	1
+Nazarovo	2011	417	7	1
+Krasnoyarsk	2037	2931	9	1
+Krasnoturansk	316	1568	6	1
+Kozul’ka	2165	1391	6	1
+Idrinskoye	370	2136	6	1
+Divnogorsk	1957	2378	7	1
+Novobirilyussy	2951	688	6	1
+Bol’shoy Uluy	2659	584	0	1
+Bograd	225	849	6	0
+Balakhta	1384	1619	6	1
+Achinsk	2268	501	8	1
+Primorsk	1206	1883	5	1
+Kedrovyy	2282	1538	6	1
+Bor	2053	326	5	1
+Kedrovyy	2236	2330	0	1

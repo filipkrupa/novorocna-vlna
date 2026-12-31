@@ -1,0 +1,58 @@
+Epirus	Ionian Islands	West Greece
+Zakynthos	1780	2896	6	1
+Vónitsa	2916	2886	6	2
+Vlacháta	2123	2626	4	1
+Vanáton	1794	2852	5	1
+Valsamáta	2176	2584	4	1
+Tsoukaládhes	2822	2655	4	1
+Tragákion	1813	2832	4	1
+Thýrio	2856	2982	5	2
+Svoronáta	2115	2522	4	1
+Skoulikádo	1801	2785	4	1
+Sarakinádhon	1790	2848	4	1
+Sámi	2251	2647	5	1
+Romírion	1749	2818	4	1
+Préveza	2956	2750	6	0
+Póros	2154	2771	5	1
+Plagiá	2799	2741	5	2
+Plános	1816	2864	5	1
+Peratáta	2136	2564	5	1
+Pantokrátor	1732	2828	5	1
+Paliámpela	2911	2952	5	2
+Pálairos	2783	2882	6	2
+Nikiána	2760	2719	5	1
+Nidhríon	2710	2714	5	1
+Mouzaki	1736	2823	5	1
+Monastiráki	2851	2945	5	2
+Mýtikas	2997	2706	5	0
+Mýtikas	2669	2945	5	2
+Makhairádhon	1758	2810	5	1
+Lixoúri	2201	2437	6	1
+Lithakiá	1719	2830	5	1
+Lefkáda	2830	2704	6	1
+Lazaráta	2778	2668	4	1
+Kipséli	1819	2823	4	1
+Katastárion	1830	2758	5	1
+Kariótai	2798	2715	4	1
+Karyá	2759	2649	4	1
+Kandíla	2706	2947	5	2
+Kalipádhon	1801	2838	4	1
+Kalamákion	1742	2903	5	1
+Itháki	2364	2718	5	1
+Gaïtánion	1791	2874	5	1
+Farakláta	2202	2520	5	1
+Dilináta	2224	2516	5	1
+Bókhali	1792	2892	5	1
+Ágios Nikólaos	2869	2804	5	2
+Áyios Kírikos	1788	2831	5	1
+Áyios Dhimítrios	1800	2798	4	1
+Agía Effimía	2303	2596	4	1
+Argostólion	2181	2489	6	1
+Argási	1763	2924	5	1
+Apólpaina	2815	2687	5	1
+Áno Yerakaríon	1821	2802	4	1
+Ambelókipoi	1758	2872	5	1
+Laganás	1728	2868	5	1
+Ligia	2787	2719	5	1
+Alónia	1827	2799	4	1
+Kallitéros	1758	2901	4	1

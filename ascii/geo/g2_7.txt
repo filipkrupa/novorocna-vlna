@@ -1,0 +1,5 @@
+Haute-Kotto	Ouaka	Vakaga
+Ouanda Djallé	2900	1803	5	2
+Ouadda	2078	1401	6	0
+Ippy	268	225	7	1
+Bria	542	986	7	0

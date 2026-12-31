@@ -1,0 +1,52 @@
+Xinjiang
+Zepu	2189	2271	7	0
+Yengisar	2926	1171	7	0
+Qaghiliq	1883	2413	0	0
+Yantak	2994	2661	0	0
+Tashqorghan	1778	225	6	0
+Shache	2417	2241	8	0
+Qarek	2372	1990	7	0
+A’yi Take	2953	428	0	0
+Mekit	2897	2639	0	0
+Kezilei	2651	1468	0	0
+Kaqun	1978	1867	6	0
+Elixku	2709	2371	7	0
+Yilkiqi	1961	2249	0	0
+Qia’erlong	2046	957	0	0
+Ha’erlong	2556	1075	0	0
+Yigezi Ye’er	2643	1195	0	0
+Tuopu Luke	2768	1310	0	0
+Sugaiti	2784	1200	0	0
+Maqia	2842	1080	0	0
+Longfu	2943	1056	0	0
+Mangxing	2926	1200	0	0
+Yingye’er	2973	1291	0	0
+Saxin	2938	1315	0	0
+Qiaoleipan	2936	1116	0	0
+Chengguan	2914	1164	0	0
+Kekeya’er Ke’erkezizu	2035	73	0	0
+Huoshilafu	1866	1696	6	0
+Yak'airike	2196	1965	6	0
+Gulebage	2413	2230	7	0
+Alamaiti	2582	2476	7	0
+Arele	2380	2313	6	0
+Awati	2608	2396	7	0
+Azhatebage	2659	2466	6	0
+Bage'awati	2489	2540	6	0
+Baishikante	2460	2479	7	0
+Damusi	1756	1612	6	0
+Dunbage	2857	2505	6	0
+Huangdi	2809	2449	7	0
+Kalasu	2306	2505	6	0
+Kuoshi'airike	2623	2279	6	0
+Mixia	2454	2249	7	0
+Paikeqi	2550	2208	7	0
+Qia'erbage	2342	2305	6	0
+Tage'erqi	2545	2257	7	0
+Tuomuwusitang	2363	2232	7	0
+Wudalike	2362	2130	7	0
+Yigai'erqi	2341	2469	7	0
+Yingwusitang	2314	2228	6	0
+Yishikuli	2489	2201	7	0
+Zirefuxiati	2216	2034	6	0
+Yeken	2388	2229	0	0

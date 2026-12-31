@@ -1,0 +1,18 @@
+Sakha
+Zhatay	2163	834	6	0
+Yakutsk	2031	723	8	0
+Tyungyulyu	2191	1713	5	0
+Tabaga	1855	600	5	0
+Pokrovsk	1479	139	6	0
+Oy	1541	175	5	0
+Nizhniy Bestyakh	1966	922	5	0
+Namtsy	2724	666	6	0
+Mayya	1738	1282	6	0
+Markha	2115	744	6	0
+Magan	2107	532	5	0
+Kyuerdem	1430	198	5	0
+Khatassy	1906	633	5	0
+Kangalassy	2348	965	5	0
+Borogontsy	2670	2173	6	0
+Amga	899	2982	6	0
+Staraya Tabaga	1821	634	4	0

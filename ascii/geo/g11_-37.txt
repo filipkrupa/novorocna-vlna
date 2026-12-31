@@ -1,0 +1,68 @@
+Arizona	New Mexico
+Holbrook	1902	842	6	0
+Burnside	2751	1375	4	0
+Bylas	134	880	5	0
+Canyon Day	785	974	5	0
+Cibecue	1045	515	5	0
+Claypool	411	157	5	0
+Clifton	51	1704	5	0
+Dilkon	2385	679	5	0
+Eagar	1111	1708	6	0
+East Fork	798	1070	4	0
+First Mesa	2837	618	5	0
+Fort Defiance	2744	1924	5	0
+Ganado	2711	1458	5	0
+Globe	394	213	6	0
+Greasewood	2523	1143	4	0
+Hayden	5	215	4	0
+Hotevilla-Bacavi	2928	327	5	0
+Houck	2283	1793	5	0
+Joseph City	1956	666	5	0
+Kearny	57	89	5	0
+Kykotsmovi Village	2874	377	5	0
+Lake of the Woods	1164	1010	6	0
+LeChee	2032	247	5	0
+Linden	1285	843	5	0
+Low Mountain	2940	887	5	0
+McNary	1074	1143	4	0
+Miami	399	131	5	0
+Morenci	52	1672	5	0
+Peridot	310	545	5	0
+Pinetop-Lakeside	1143	1040	6	0
+Saint Johns	1506	1639	5	0
+Saint Michaels	2645	1904	5	0
+San Carlos	346	545	6	0
+Sanders	2216	1666	4	0
+Sawmill	2903	1834	5	0
+Second Mesa	2793	495	5	0
+Sevenmile	785	1043	4	0
+Shongopovi	2818	465	5	0
+Show Low	1254	970	6	0
+Shungopavi	2806	472	5	0
+Snowflake	1513	922	6	0
+Springerville	1134	1712	5	0
+Taylor	1465	909	6	0
+White Cone	2605	932	5	0
+White Mountain Lake	1349	1002	5	0
+Whiteriver	837	1036	6	0
+Window Rock	2681	1947	5	0
+Winslow	2024	303	6	0
+Young	1101	36	4	0
+Black Rock	2088	2209	5	1
+Church Rock	2534	2400	5	1
+Crownpoint	2678	2849	5	1
+Gallup	2528	2257	7	1
+Navajo	2900	1966	5	1
+Reserve	713	2242	4	1
+Rock Springs	2609	2171	4	1
+Thoreau	2403	2777	5	1
+Tohatchi	2859	2239	5	1
+Twin Lakes	2709	2225	5	1
+Yah-ta-hey	2628	2220	4	1
+Zuni Pueblo	2073	2149	6	1
+Central Heights-Midland City	404	185	5	0
+Heber-Overgaard	1414	430	5	0
+Hondah	1094	1066	5	0
+North Fork	1002	1036	5	0
+Rainbow City	873	1024	5	0
+Six Shooter Canyon	367	225	5	0

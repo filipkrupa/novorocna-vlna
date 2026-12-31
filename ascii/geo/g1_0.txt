@@ -1,0 +1,4 @@
+Greater Accra	Volta
+Keta	2918	988	6	1
+Anloga	2795	897	7	1
+Tema New Town	2654	26	7	0

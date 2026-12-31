@@ -1,0 +1,18 @@
+South Australia
+Robe	1836	1760	5	0
+Kingston South East	2169	1852	5	0
+Worrolong	1194	2848	5	0
+Sutton Town	1200	2783	4	0
+Port MacDonnell	947	2700	5	0
+Penola	1625	2837	5	0
+Naracoorte	2042	2738	6	0
+Mount Gambier	1168	2779	7	0
+Millicent	1406	2349	6	0
+Lucindale	2027	2370	4	0
+Keith	2901	2353	5	0
+Glencoe	1300	2617	4	0
+Compton	1185	2676	4	0
+Bordertown	2692	2772	5	0
+Beachport	1519	2013	4	0
+Nangwarry	1454	2815	4	0
+Moorak	1136	2743	5	0

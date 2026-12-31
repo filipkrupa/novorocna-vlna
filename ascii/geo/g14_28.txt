@@ -1,0 +1,51 @@
+Heilongjiang	Xinjiang
+Yanqi	63	2572	7	1
+Wusu	2431	676	7	1
+Sikeshu	2373	226	0	1
+Shihezi	2302	2037	9	1
+Sandaohezi	2326	1620	7	1
+Manasi	2306	2214	0	1
+Laoshawan	2639	1781	0	1
+Ittipaq	2424	901	0	1
+Hutubi	2190	2900	0	1
+Tewulike	259	2857	7	1
+Hejing	311	2391	7	1
+Xininglu	2340	904	7	1
+Bor Tungge	2053	1377	0	1
+Beiwucha	2531	2320	0	1
+Anjihai	2358	1352	0	1
+Sidaohezi	2689	1705	0	1
+Huanggong	2583	770	0	1
+Ganhezi	2461	528	0	1
+Xihu	2534	627	0	1
+Jiujianlou	2541	833	0	1
+Hatu Buh	2411	307	0	1
+Xidagou	2335	579	0	1
+Liumaowan	2602	1911	0	1
+Daquan	2363	1581	0	1
+Jingouhe	2314	1685	0	1
+Ulan Us	2288	1857	0	1
+Dongwan	2064	1803	0	1
+Xigebi	2055	1517	0	1
+Ershilidian	2158	2966	0	1
+Wugongtai	2192	2796	0	1
+Dafeng	2179	2591	0	1
+Letuyi	2199	2458	0	1
+Baojiadian	2249	2307	0	1
+Hankazi	2104	2124	0	0
+Guangdongdi	2350	2243	0	0
+Beiquan	2337	2012	0	0
+Kaiganqi	2422	1194	0	0
+Huochezhan	2404	896	0	0
+Bashisihu	2445	713	0	0
+Baiquan	2417	345	0	0
+Baiyanggou	2138	294	0	0
+Toutai	2726	634	0	0
+Dongpaizi	2912	474	0	0
+Shanghudi	2532	1873	0	0
+Jiahezi	2484	788	0	0
+Ji’ergele Teguoleng	2355	179	0	0
+Tabulehete	2219	267	0	0
+Baluntaicun	668	2324	6	1
+Hongqiao	2432	672	0	1
+Huyanghe	2698	834	7	1

@@ -1,0 +1,9 @@
+Alberta
+Anzac	2450	2965	4	0
+Athabasca	717	715	5	0
+Fort McMurray	2727	2619	7	0
+Lac La Biche	767	2031	5	0
+Smoky Lake	117	1531	5	0
+Wabasca-Desmarais	1967	150	5	0
+Westlock	150	131	6	0
+Saprae Creek	2651	2857	4	0

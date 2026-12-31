@@ -1,0 +1,52 @@
+Arizona	Sonora
+Álvaro Obregón	793	1006	4	1
+Último Esfuerzo	789	1155	4	1
+El Diamante (La Retranca)	846	1360	5	1
+Desemboque	568	991	5	1
+Tubutama	885	2536	4	1
+Sonoyta	1863	1150	6	1
+Sáric	1103	2621	5	1
+Santa Ana Viejo	547	2862	5	1
+Santa Ana	541	2881	6	1
+El Coyote	829	1385	5	1
+Querobabi	51	2972	5	1
+Puerto Peñasco	1317	462	7	1
+Pitiquito	677	1945	6	1
+Oquitoa	742	2266	4	1
+Trincheras	398	2469	5	1
+Heroica Caborca	718	1842	7	1
+Estación Llano	362	2897	5	1
+El Claro	453	2798	5	1
+Benjamín Hill	169	2886	6	1
+Átil	844	2416	4	1
+Altar	716	2162	6	1
+Sásabe	1475	2455	5	1
+Plutarco Elías Calles (La Y Griega)	802	1282	5	1
+Siempre Viva	746	1546	5	1
+Poblado San Felipe	837	1180	5	1
+Adolfo Oribe de Alva	936	993	4	1
+La Almita	707	1567	4	1
+La Alameda (Cortázar)	728	1212	4	1
+Cactus Forest	2960	2680	4	0
+Casa Grande	2880	2243	7	0
+Coolidge	2978	2482	6	0
+Drexel Heights	2141	2972	7	0
+Eloy	2756	2445	6	0
+Flowing Wells	2294	2990	6	0
+Gila Bend	2948	1283	5	0
+Marana	2437	2775	7	0
+Picture Rocks	2346	2754	6	0
+Santa Rosa	2324	1959	4	0
+Sells	1912	2119	5	0
+Stanfield	2883	2038	5	0
+Tacna	2698	46	4	0
+Three Points	2077	2686	6	0
+Tortolita	2410	2983	6	0
+Tubac	1613	2954	5	0
+Tucson Estates	2188	2909	6	0
+Ajo	2372	1139	5	0
+Arivaca	1575	2668	4	0
+Arivaca Junction	1727	2939	5	0
+Arizona City	2756	2329	6	0
+Avra Valley	2438	2685	6	0
+Valencia West	2132	2886	6	0

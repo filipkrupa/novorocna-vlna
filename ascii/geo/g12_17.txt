@@ -1,0 +1,240 @@
+Alborz Province	Balkan	Golestan	Māzandarān
+Nafar Kheyl	467	1450	4	3
+‘Abdollāhābād	502	1127	5	3
+Tāshkūh-e Soflá	556	957	5	3
+Latīngān	630	545	5	3
+Qoroq	591	2055	6	3
+Bālā Zarrīn Kolā	710	1971	4	3
+Tork Kolā	429	1356	5	3
+Tāzehābād	711	172	5	3
+Tarsīāb	594	1281	5	3
+Ţūleh Kolā	489	1402	5	3
+Shamjārān	633	537	4	3
+Ţalājū	622	383	4	3
+Sīāhrūd Sar	641	1321	5	3
+Nūrsar	687	325	5	3
+Neyrang	622	477	5	3
+Molkār	587	706	5	3
+Khoshk-e Sarā	632	457	6	3
+Kolāksar	496	1344	6	3
+Kūk Deh	491	1253	5	3
+Kohneh Dūn	525	1413	4	3
+Kelīkān	517	1367	4	3
+Karātkatī	493	1148	4	3
+Kāz̧em Kolā	694	102	4	3
+Kīā Kolā	686	314	6	3
+Hendū Kolā	467	1434	5	3
+Geleyerd	536	1287	5	3
+Gālesh Pol	583	1286	5	3
+Farāmdeh	576	1379	4	3
+Faqīhābād	722	31	5	3
+Ejbār Kolā	456	1454	6	3
+Dānyāl Peyghambar	680	186	5	3
+Bandpey	609	585	5	3
+Bālā Hashtal	487	1429	4	3
+Ābāndānak	619	525	5	3
+Ḩasanakdar	68	308	4	0
+Ḩarabdeh	624	1296	4	3
+Shūfaskāj	624	549	4	3
+Polak-e Soflá	448	1378	4	3
+Zarrīn Kolā-ye Pā’īn	550	927	4	3
+Zangī Kolā	574	1341	4	3
+Vāzeyak	585	1366	4	3
+Vāskas	589	1471	5	3
+Varkā Deh	528	1245	5	3
+Vāḩed	539	177	5	3
+Tāzehābād	632	485	6	3
+Tāshkūh-e Vosţá	550	955	4	3
+Tajnīk	513	1294	4	3
+Shahr Kolā	548	998	5	3
+Shīr Maḩalleh	630	1499	5	3
+Shīr Kolā	517	1218	5	3
+Sang-e Tajan	625	494	5	3
+Sīār Kolā	593	1274	5	3
+Rūdbār Dasht	420	1361	4	3
+Rūdbār	564	1365	5	3
+Rafī‘ābād	547	1391	4	3
+Qaşşāb Kotī	549	1301	4	3
+Najjār Deh	611	571	4	3
+Mateverīj	633	1317	4	3
+Latīngān	632	562	5	3
+Kordī Kolā	638	480	5	3
+Konesī	438	1368	5	3
+Kamāngar Kolā	498	1382	5	3
+Kalārdasht	511	173	6	3
+Hashtal	497	1425	5	3
+Gorjī Sarā	700	185	4	3
+Gīlāpey	565	1284	4	3
+Ezbārān	650	1489	5	3
+Derāzān	430	1339	5	3
+Darzī Kolā	628	536	5	3
+Darzī Kolā	502	1411	5	3
+Chamestān	478	1118	6	3
+Chāksar	671	1430	4	3
+Bāzīār Kolā	546	919	4	3
+Bārī Kolā	454	1202	4	3
+Ḩowẕ Kotī	589	687	5	3
+Ḩamzeh Deh-e Soflá	577	704	4	3
+Yekeh Tūt	826	2302	5	3
+Sārū Kolā	457	1894	5	3
+Owsa	544	2257	4	3
+Namak Chal	833	2367	4	3
+Karfūn	722	1811	4	3
+Edmolā	311	1594	5	3
+Ābelū	642	2319	5	3
+Varmatān	495	1565	4	3
+Serāj Kolā	483	1813	5	3
+Pol-e Gardan	544	2080	5	3
+Marzbāl-e Pā’īn	550	1584	4	3
+Marmat	512	2120	5	3
+Mīān Dasteh	534	1555	4	3
+Khūsh Rūdpey	370	1565	6	3
+Gorjīābād	522	1723	5	3
+Gol Chīnī	540	2058	5	3
+Esterdīkolā	524	1741	4	3
+Chamāz Tappeh	755	2204	4	3
+Boneh Kenār	653	1505	5	3
+Bezmīlābād	684	2248	5	3
+Berījān	612	2281	4	3
+Bāqer Tangeh	704	1703	6	3
+Zīr Āb	180	1973	6	3
+Bālā Marznāk	377	1683	5	3
+Bālā Aḩmad Kolā	649	1668	5	3
+Āhī Dasht	524	2069	6	3
+Tang-e Lateh	501	2096	5	3
+Z̄avāt-e Sharq	627	381	5	3
+Vanūsh	560	861	5	3
+Valīsdeh	461	1272	4	3
+Velāyat Rūd	80	381	5	0
+Valūjā	783	2180	5	3
+Tīr Tāsh	711	2741	5	3
+Ţovīr	392	263	4	3
+Sūrak	595	2208	6	3
+Nūr	572	1015	7	3
+Sorkhrūd-e Gharbī	679	1452	6	3
+Shūmīā	559	1256	5	3
+Shīt	478	2558	5	3
+Shīr Gāh	299	1890	0	3
+Sari	563	2060	8	3
+Sang Tarāshān	487	2075	5	3
+Şāḩebī	679	2142	5	3
+Rostam Kolā	678	2429	6	3
+Rasht Kolā	477	1409	5	3
+Qā’em Shahr	467	1868	8	3
+Pūl	395	594	5	3
+Pol-e Sefīd	118	2055	6	3
+Panbeh Chūleh-ye Bālā	718	2123	5	3
+Gatāb	433	1659	6	3
+Emāmzādeh ‘Abdollāh	406	1309	6	3
+Nowz̄arābād	809	2248	5	3
+Nowshahr	649	496	7	3
+Now Kandeh	737	2909	6	2
+Nesā	76	323	5	0
+Nekā	651	2299	7	3
+Nashtārūd	751	24	6	3
+Mūsáābād	635	517	5	3
+Salmānshahr	703	196	6	3
+Mehdī Rajeh	696	2661	5	3
+Marzī Kolā	365	1734	5	3
+Marzanābād	452	300	6	3
+Mākrān	705	2228	5	3
+Makārūd	549	166	5	3
+Maḩmūdābād	632	1263	7	3
+Lārīm	719	1938	6	3
+Lājīm	258	2107	4	3
+Kūhsār Kandeh	559	2336	4	3
+Kordīchāl	530	229	5	3
+Kolū Deh	554	1305	5	3
+Kīā Kolā	580	1813	6	3
+Kheyr Rūd Kenār	613	560	5	3
+Khesht Sar	613	1198	5	3
+Kandolūs	324	568	5	3
+Kelārābād	700	256	6	3
+Jūybār	641	1912	7	3
+Jām Khāneh	589	2256	6	3
+Hachīrūd	685	344	6	3
+Gorjī Maḩalleh	678	2445	6	3
+Gaz-e Gharbī	741	2959	5	2
+Galūgāh	727	2809	7	3
+Galūgāh	310	1626	6	3
+Fereydūn Kenār	685	1519	7	3
+Faraḩābād	791	2111	5	3
+Dalīr	326	93	4	3
+Dārāb Kolā	561	2252	6	3
+Chamāz Kotī	488	1871	6	3
+Chālūs	655	420	8	3
+Chalandar	574	688	5	3
+Bīzakī	619	1857	5	3
+Behshahr	692	2553	7	3
+Bahnemīr	668	1762	6	3
+Bargeh	800	2213	5	3
+Bandar-e Gaz	774	2948	7	2
+Baladeh	201	808	5	3
+Bābolsar	699	1650	7	3
+Bābol	551	1679	8	3
+Āsārā	37	195	5	0
+Andarvar	582	735	5	3
+Āmol	470	1351	8	3
+Amīr Rūd	634	567	5	3
+Amīr Kolā	597	1666	7	3
+Amīrābād	793	2349	5	3
+Ālāsht	67	1837	5	3
+Rūyān	569	963	6	3
+Ākand	695	2080	5	3
+Āhū Dasht	501	1151	5	3
+Āhī Maḩalleh	611	1328	5	3
+'Abās Ābād	728	106	6	3
+‘Abbāsā	546	992	5	3
+Ojāksar	688	1611	5	3
+Pā’īn Maḩalleh-ye ‘Alīābād	678	1644	5	3
+Kalleh Bast	641	1629	6	3
+‘Azīnābād	700	1808	4	3
+Rowshandān	672	1786	5	3
+Dūnchāl	684	1862	5	3
+Peţrūd	708	1869	5	3
+Kūhī Kheyl	689	1913	5	3
+Anār Marz	706	1852	5	3
+Ramnet	568	1735	5	3
+Zavār Deh	358	1652	4	3
+Kāshī Kolā	358	1629	5	3
+Araţeh	491	1951	6	3
+Dīv Kotī	600	2054	4	3
+Tāzehābād Kolā	773	2272	5	3
+Ţabaqdeh	761	2204	5	3
+Dūlmarz	746	2191	5	3
+Reyḩānābād	719	2700	5	3
+Āb Bandān Sar	553	2110	5	3
+Bādeleh	574	2188	5	3
+Kīā Pey	559	2204	5	3
+Aţrab	714	2323	5	3
+Kolet	675	2383	5	3
+Zenīvand	795	2321	5	3
+Talūr	731	2889	5	2
+Māhforūjak	504	1969	5	3
+Bālā Dezā	511	2074	5	3
+Pā’īn Dezā	530	2080	5	3
+Ledār	334	1664	4	3
+Chehreh	348	1729	5	3
+Behzād Kolā	712	2313	5	3
+Ţūs Kolā	693	2284	5	3
+Dang Sarak	793	2247	5	3
+Kīāsar	238	2541	5	3
+Mehlebān	643	1523	5	3
+Ţowqdār	781	2031	4	3
+Kūb Sarā	308	1629	5	3
+Lahrom-e Talūk	465	1920	4	3
+Pā’īn Kūlā	490	2127	4	3
+Asram	606	2239	6	3
+Owmāl	619	2281	5	3
+Esbūzar	533	2138	4	3
+Zāgh Marz	805	2303	6	3
+Ya‘qūb Lengeh	842	2349	5	3
+Polak-e ‘Olyā	450	1370	4	3
+Īzad Shahr	599	1127	6	3
+Qā’em Shahr	482	1887	0	3
+Mazgā	612	605	5	3
+Dabudasht	480	1451	5	3
+Khalīl Shahr	702	2642	6	3
+Mahdasht	518	2070	6	3
+Esenguly	1468	2980	6	1
+Ekerem	2066	2841	6	1

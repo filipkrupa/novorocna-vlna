@@ -1,0 +1,28 @@
+North West	Northern Province	Southern Province	Western Area
+Yonibana	2443	2761	5	1
+Waterloo	2339	1929	7	3
+Tintafor	2627	1785	6	1
+Serabu	1793	2947	6	2
+Sawkta	2632	1797	5	1
+Rotifunk	2226	2322	6	2
+Rokupr	2671	2615	6	1
+Port Loko	2766	2213	7	0
+Pepel	2586	1946	6	1
+Njala	2232	2984	7	2
+Moyamba	2159	2568	6	2
+Mogbwemo	1762	2691	5	2
+Masoyila	2611	1809	5	1
+Mange	2923	2143	5	1
+Mambolo	2919	1963	6	1
+Makeni	2886	2956	7	1
+Lunsar	2684	2465	7	1
+Largo	2279	2842	5	2
+Kassiri	2938	1885	6	1
+Hastings	2380	1863	6	3
+Freetown	2487	1764	9	3
+Dublin	2137	1807	5	3
+Bonthe	1526	2495	6	2
+Konakridee	2698	1761	5	1
+Mattru Jong	1600	2833	6	2
+Kent	2333	1933	5	3
+Mile 91	2466	2785	6	1

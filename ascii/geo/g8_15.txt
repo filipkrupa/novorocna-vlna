@@ -1,0 +1,14 @@
+Riyadh Region
+Shaqra	1240	251	7	0
+Rumāḩ	1564	2164	7	0
+Marāt	1071	458	6	0
+Riyadh	688	1722	9	0
+Al ‘Uyaynah	907	1385	6	0
+Al Majma‘ah	1911	357	0	0
+Al Kharj	155	2335	8	0
+Al Jubaylah	911	1447	6	0
+Al Hayāthim	166	2238	6	0
+Al Arţāwīyah	2504	348	6	0
+Ad Dir‘īyah	752	1539	7	0
+Tumayr	1703	868	6	0
+shokhaibٍ	490	1269	5	0

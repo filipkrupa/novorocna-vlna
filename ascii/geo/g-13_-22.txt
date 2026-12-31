@@ -1,0 +1,31 @@
+Buenos Aires	La Pampa	Rio Negro
+Winifreda	2774	1766	5	1
+Villa Iris	828	2764	5	0
+Victorica	2783	563	6	1
+Uriburu	2493	2138	5	1
+Toay	2326	1620	6	1
+Telén	2736	490	5	1
+Santa Rosa	2384	1710	8	1
+Río Colorado	9	1904	6	2
+Quemú Quemú	2945	2434	6	1
+Puelches	854	86	0	1
+Pellegrini	2733	2835	6	0
+Miguel Riglos	2146	2311	5	1
+Macachín	1863	2333	6	1
+Lonquimay	2534	2376	5	1
+Jacinto Aráuz	915	2570	5	1
+Guatraché	1329	2464	6	1
+General San Martín	1021	2397	5	1
+General Manuel J. Campos	1539	2414	5	1
+General Acha	1622	1396	6	1
+Doblas	1850	1988	5	1
+Darregueira	1311	2839	6	0
+Cuchillo Có	666	1358	0	1
+Colonia Barón	2846	2145	5	1
+Catriló	2593	2577	6	1
+Bernasconi	1098	2257	5	1
+Ataliva Roca	1969	1716	5	1
+Anguil	2474	1990	5	1
+Alpachiri	1623	2227	5	1
+Juan Cousté	106	2859	5	0
+La Adela	17	1917	5	1

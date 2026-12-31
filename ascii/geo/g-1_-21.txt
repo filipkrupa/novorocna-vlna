@@ -1,0 +1,4 @@
+Amazonas
+Novo Airão	379	2056	7	0
+Barcelos	2026	73	7	0
+Presidente Figueiredo	966	2975	7	0

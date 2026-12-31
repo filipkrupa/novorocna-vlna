@@ -1,0 +1,11 @@
+Lavalleja	Rio Grande do Sul	Rocha Department
+Santa Vitória do Palmar	2481	632	7	1
+Chuí	2309	543	6	1
+La Coronilla	2442	142	4	2
+General Enrique Martínez	2796	195	5	2
+Dieciocho de Julio	2318	447	5	2
+Chui	2302	541	6	2
+Cebollatí	2733	206	5	2
+Castillos	1801	141	6	2
+Barra del Chuy	2251	621	5	2
+Puimayen	2226	591	5	0

@@ -1,0 +1,5 @@
+Ulytau Region
+Zhezqazghan	2794	1706	8	0
+Qarsaqbay	2837	726	5	0
+Satpayev	2904	1541	7	0
+Kengir	2840	1615	5	0

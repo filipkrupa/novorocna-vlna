@@ -1,0 +1,1367 @@
+Abruzzo	Acquaviva	Borgo Maggiore	Chiesanuova	Domagnano	Emilia-Romagna	Faetano	Fiorentino	Istria	Lazio	Lika-Senj	Molise	Montegiardino	Primorje-Gorski Kotar	San Marino	Serravalle	The Marches	Tuscany	Umbria	Veneto	Zadar
+Vodnjan	2959	1852	5	8
+Vinkuran	2836	1862	4	8
+Veli Lošinj	2517	2505	5	13
+Valtura	2905	1958	5	8
+Supetarska Draga	2797	2725	5	13
+Šišan	2852	1943	5	8
+Senj	2989	2906	6	10
+Rab	2757	2761	4	13
+Pula	2868	1848	7	8
+Premantura	2801	1909	5	8
+Peroj	2952	1797	5	8
+Novalja	2558	2887	5	10
+Medulin	2822	1935	5	8
+Marčana	2955	1954	5	8
+Mali Lošinj	2531	2469	6	13
+Lopar	2833	2730	5	13
+Loborika	2915	1906	5	8
+Ližnjan	2828	1957	5	8
+Kolan	2494	2961	4	20
+Sveti Juraj	2928	2922	4	10
+Jadreški	2869	1916	4	8
+Galižana	2932	1869	5	8
+Fažana	2927	1803	5	8
+Cres	2961	2412	5	13
+Baška	2970	2753	5	13
+Barbat	2737	2801	5	13
+Banjole	2825	1866	5	8
+Banjol	2754	2774	5	13
+Kampor	2775	2719	5	13
+Pjescana uvala	2837	1848	4	8
+Valbandon	2919	1813	5	8
+Palit	2765	2756	5	13
+Dubac-Varsan	2615	2816	2	10
+Zepponami	525	54	5	9
+Vivaro Romano	101	1006	4	9
+Vittorito	127	1817	5	0
+Vitorchiano	466	172	5	9
+Viterbo	419	106	7	9
+Visso	934	1081	5	16
+Villa Vomano	613	1764	4	0
+Villa Verucchio	2005	436	6	5
+Villa Santa Lucia degli Abruzzi	333	1778	4	0
+Villa San Leonardo	311	2400	4	0
+Villa Potenza	1321	1426	5	16
+Villanova	2448	50	5	5
+Villamagna	330	2237	5	0
+Villalfonsina	160	2569	4	0
+Villa Inferno	2231	318	5	5
+Villa Celiera	382	1859	4	0
+Villa Caldari	296	2362	5	0
+Vignanello	379	278	6	9
+Vicovaro	19	900	5	9
+Vicoli	341	1897	4	0
+Vetralla	318	73	6	9
+Verucchio	1982	423	5	5
+Verghereto	1794	5	4	5
+Venarotta	883	1492	5	16
+Vejano	219	94	5	9
+Vasto	111	2706	7	0
+Vasanello	415	348	6	9
+Varco Sabino	240	1021	3	9
+Vallone	1680	1188	4	16
+Vallinfreda	85	996	4	9
+Valle San Giovanni	621	1618	5	0
+Vallerano	383	261	5	9
+Vallecupa	254	1575	3	0
+Valle Castellana	736	1497	4	0
+Valfabbrica	1158	602	5	18
+Vacri	298	2229	4	0
+Vacone	381	645	3	9
+Urbisaglia	1193	1375	5	16
+Urbino	1726	636	6	16
+Urbania	1668	521	6	16
+Umbertide	1303	337	6	18
+Turrivalignani	263	2029	4	0
+Turania	135	1010	4	9
+Tuoro sul Trasimeno	1207	75	5	18
+Troviggiano	1379	1250	5	16
+Trevignano Romano	160	238	5	9
+Trevi	878	749	6	18
+Treia	1309	1310	5	16
+Treglio	262	2423	4	0
+Trarivi	1937	544	5	5
+Tragliatella Campitello	13	252	5	9
+Tossicia	545	1646	4	0
+Tortoreto	804	1913	5	0
+Torrita Tiberina	238	616	4	9
+Torri in Sabina	351	642	4	9
+Torricella	659	1657	5	0
+Torricella Peligna	24	2259	5	0
+Torricella in Sabina	263	872	4	9
+Torriana	1985	385	4	5
+Torrevecchia	383	2213	5	0
+Torre San Patrizio	1183	1611	5	16
+Torre de' Passeri	243	1933	5	0
+Tornareccio	38	2415	5	0
+Torino di Sangro	191	2543	5	0
+Torgiano	1028	440	5	18
+Tordandrea	1036	556	5	18
+Torchiagina	1120	535	4	18
+Torano Nuovo	823	1777	5	0
+Torano	153	1260	5	9
+Tollo	345	2324	5	0
+Tolentino	1209	1285	6	16
+Toffia	213	755	5	9
+Todi	779	412	6	18
+Tocco da Casauria	212	1915	5	0
+Tione degli Abruzzi	204	1636	4	0
+Terontola	1210	11	5	17
+Terni	563	643	8	18
+Teramo	661	1699	7	0
+Tavullia	1898	751	5	16
+Tavoleto	1844	594	4	16
+Tavernelle	1732	883	5	16
+Tavernelle	1003	145	5	18
+Taverna	1912	558	4	5
+Taranta Peligna	21	2171	4	0
+Tarano	356	595	4	9
+Talamello	1906	285	5	5
+Tagliacozzo	69	1255	6	0
+Sutri	246	217	6	9
+Sulmona	49	1926	7	0
+Stroncone	512	648	5	18
+Stimigliano	301	563	5	9
+Staffolo	1433	1185	5	16
+Spoltore	455	2140	5	0
+Spoleto	741	739	6	18
+Spinetoli	890	1765	5	16
+Spina	985	281	4	18
+Spello	992	666	6	18
+Soriano nel Cimino	418	234	6	9
+Sogliano al Rubicone	2005	301	4	5
+Sirolo	1522	1615	5	16
+Sipicciano	544	228	4	9
+Silvi Paese	563	2088	5	0
+Silvi	550	2118	6	0
+Sigillo	1331	741	5	18
+Sforzacosta	1257	1423	5	16
+Sestino	1710	298	4	17
+Servigliano	1080	1493	5	16
+Serravalle di Chienti	1072	952	4	16
+Serra Sant'Abbondio	1492	774	4	16
+Serra San Quirico	1446	1023	5	16
+Serrapetrona	1177	1190	4	16
+Serramonacesca	248	2093	4	0
+Serra de' Conti	1542	1036	5	16
+Senigallia	1716	1209	7	16
+Sellano	887	923	4	18
+Selci	303	621	4	9
+Selbagnone	2174	109	4	5
+Sefro	1147	949	4	16
+Secinaro	151	1681	4	0
+Secchiano	1924	316	5	5
+Scurcola Marsicana	63	1339	5	0
+Scoppito	369	1259	4	0
+Scheggino	713	830	4	18
+Scheggia	1404	666	5	18
+Scerni	104	2574	5	0
+Scerne	648	2038	5	0
+Scandriglia	161	841	5	9
+Scafa	266	1997	5	0
+Savio	2311	295	5	5
+Savignano sul Rubicone	2090	399	6	5
+Sassoferrato	1431	857	6	16
+Sassofeltrio	1892	510	3	5
+Sassocorvaro	1783	499	5	16
+Sassa	352	1299	5	0
+Sarsina	1920	143	5	5
+Sarnano	1035	1298	5	16
+Saracinesco	3	953	3	9
+San Vito Chietino	290	2443	5	0
+San Vitale	1046	638	4	18
+San Venanzo	869	269	5	18
+San Valentino in Abruzzo Citeriore	233	1986	5	0
+Santo Stefano di Sessanio	343	1645	3	0
+Sant'Oreste	233	515	5	9
+Sant'Omero	790	1789	5	0
+Sant'Ippolito	1680	876	4	16
+Sant'Eusanio Forconese	290	1524	4	0
+Sant'Eusanio del Sangro	169	2328	5	0
+Sant'Eufemia a Maiella	126	2027	4	0
+Santerno	2437	55	5	5
+San Terenziano	867	473	5	18
+Sante Marie	104	1202	4	0
+Sant'Elpidio a Mare	1230	1688	6	16
+Sant'Egidio alla Vibrata	817	1722	6	0
+Sant'Egidio	1102	491	5	18
+Santa Vittoria in Matenano	1020	1496	4	16
+Santa Rufina	409	918	5	9
+Santarcangelo	2063	447	6	5
+Sant'Apollinare	297	2410	5	0
+Roncofreddo-Santa Paola	2043	315	5	5
+Sant'Angelo Romano	36	713	5	9
+Sant'Angelo in Vado	1665	418	5	16
+Sant'Angelo in Pontano	1098	1397	4	16
+Sant'Angelo in Lizzola	1827	801	4	16
+Sant'Angelo	1676	1216	5	16
+Sant'Andrea in Casale	1933	650	5	5
+Sant'Anatolia di Narco	733	836	4	18
+Santa Maria in Pietrafitta	1928	721	4	5
+Santa Maria Nuova	1492	1324	5	16
+Santa Maria Nuova	2200	194	5	5
+Santa Maria in Valle	893	750	4	18
+Santa Maria Imbaro	220	2450	5	0
+Santa Maria degli Angeli	1057	575	6	18
+Paggese-Santa Maria	778	1418	5	16
+Sant'Alberto	2538	162	5	5
+Santa Giustina	2068	485	5	5
+Sant'Agata Feltria	1863	207	5	5
+San Severino Marche	1230	1180	6	16
+Sansepolcro	1573	139	6	17
+San Secondo	1405	234	5	18
+San Savino	1939	596	5	5
+San Savino	1108	193	4	18
+San Salvo	44	2733	6	0
+San Polo dei Cavalieri	10	840	5	9
+San Pio delle Camere	284	1656	4	0
+San Pietro In Vincoli	2301	146	5	5
+San Pietro in Trento	2317	82	4	5
+San Paolo di Jesi	1455	1173	4	16
+San Panfilo d'Ocre	286	1475	4	0
+San Pancrazio	2358	79	5	5
+San Niccolò di Celle	1017	383	5	18
+San Nicola	302	1274	4	0
+San Michele	2405	111	4	5
+San Mauro Pascoli	2109	420	6	5
+San Martino sulla Marrucina	224	2216	4	0
+San Martino in Campo	1036	403	5	18
+San Martino al Cimino	370	125	5	9
+San Marcello	1575	1208	5	16
+San Lorenzo in Campo	1601	944	5	16
+San Liberato	481	441	4	18
+San Leo	1896	345	4	5
+San Giustino	1547	175	6	18
+San Giuseppe	2722	217	5	5
+San Giovanni in Marignano	1940	712	6	5
+San Giovanni	2727	49	5	5
+San Giorgio di Pesaro	1722	980	5	16
+San Ginesio	1108	1321	5	16
+San Giacomo	794	752	5	18
+San Gemini	614	545	5	18
+San Fatucchio	1077	52	5	18
+San Demetrio Ne' Vestini	290	1555	5	0
+San Costanzo	1767	1073	5	16
+San Clemente	1933	627	4	5
+San Benedetto in Perillis	184	1770	4	0
+San Benedetto dei Marsi	8	1624	6	0
+San Benedetto del Tronto	957	1877	7	16
+Saludecio	1875	661	4	5
+Saltara	1753	899	5	16
+Salle	178	1961	4	0
+Salisano	259	748	4	9
+Sacrofano	105	448	5	9
+Russi	2376	33	6	5
+Roviano	26	994	5	9
+Rotella	954	1558	4	16
+Rosora	1483	1068	4	16
+Roseto degli Abruzzi	672	2015	6	0
+Rosciano	1816	1000	5	16
+Rosciano	322	2046	4	0
+Roncofreddo	2042	301	5	5
+Ronciglione	289	215	6	9
+Roio Piano	328	1357	4	0
+Rocca Sinibalda	272	925	3	9
+Roccascalegna	62	2308	4	0
+Roccantica	321	694	4	9
+San Rocco	243	2129	4	0
+Roccagiovine	51	899	4	9
+Rocca di Mezzo	204	1518	5	0
+Rocca di Cambio	238	1489	4	0
+Rocca di Botte	31	1072	4	0
+Roccacasale	122	1888	4	0
+Rivodutri	517	856	4	9
+Ripe San Ginesio	1142	1367	4	16
+Ripe	1669	1106	5	16
+Ripatransone	1000	1762	5	16
+Ripa Teatina	366	2244	5	0
+Ripabianca	940	403	4	18
+Ripaberarda	920	1605	4	16
+Riofreddo	59	997	5	9
+Rimini	2058	565	8	5
+Rignano Flaminio	206	481	6	9
+Rieti	405	857	7	9
+Riccione	1999	657	7	5
+Riano	93	515	6	9
+Recanati	1404	1554	6	16
+Ravenna	2413	201	7	5
+Rapino	209	2185	5	0
+Rapagnano	1160	1589	5	16
+Raiano	102	1814	5	0
+Punta Marina	2443	291	5	5
+Pucciarelli	1091	54	4	18
+Prezza	58	1836	4	0
+Preturo	378	1296	5	0
+Pretoro	219	2142	4	0
+Preci	881	1037	4	18
+Pratola Peligna	97	1875	6	0
+Prata d'Ansidonia	278	1608	4	0
+Pozzaglia Sabina	159	964	4	9
+Potenza Picena	1366	1622	6	16
+Posta	526	1097	4	9
+Porto Tolle	2950	325	6	19
+Porto Sant'Elpidio	1253	1760	7	16
+Porto San Giorgio	1178	1794	6	16
+Porto Recanati	1433	1662	6	16
+Porto Potenza Picena	1358	1697	6	16
+Porto Garibaldi	2681	237	6	5
+Porto Fuori	2406	252	5	5
+Porto Corsini	2494	279	5	5
+Civitanova Marche	1305	1721	7	16
+Purello	1317	757	4	18
+Porano	681	103	5	18
+Popoli	169	1830	6	0
+Ponzano di Fermo	1104	1660	4	16
+Pontemaodino	2833	150	4	5
+Polverigi	1529	1383	5	16
+Pollutri	138	2592	5	0
+Pollenza	1266	1348	5	16
+Polino	584	844	4	18
+Poggio San Vicino	1375	1080	3	16
+Poggio San Lorenzo	252	843	4	9
+Poggio Picenze	321	1540	5	0
+Poggio Nativo	218	797	5	9
+Poggio Moiano	204	881	5	9
+Poggio Mirteto	268	688	5	9
+Poggiofiorito	254	2321	4	0
+Poggiodomo	712	933	3	18
+Poggio Catino	294	698	4	9
+Poggio Bustone	503	885	5	9
+Poggio Berni	2026	409	4	5
+Poggio di Roio	332	1377	5	0
+Pizzoli	436	1299	5	0
+Pistrino	1510	152	5	18
+Pioraco	1181	977	5	16
+Piobbico	1588	510	5	16
+Pineto	609	2066	6	0
+Pinarella	2242	371	6	5
+Pila	1053	329	5	18
+Corciano-Pigge	850	750	4	18
+Pieve Torina	1043	1048	5	16
+Pieve Santo Stefano	1671	41	5	17
+Pievebovigliana	1063	1084	4	16
+Pietranico	276	1911	4	0
+Pietralunga	1436	429	5	18
+Pietrafitta	991	213	5	18
+Pietracuta	1954	371	5	5
+Pietracamela	523	1554	4	0
+Pierantonio	1264	389	5	18
+Piegaro	966	84	5	18
+Pie' del Sasso	994	999	3	16
+Pie' del Colle	1030	1175	3	16
+Piccione	1181	510	5	18
+Picciano	475	1990	4	0
+Pianola	323	1404	5	0
+Piangipane	2422	91	5	5
+Pianello	1142	539	5	18
+Pianella	399	2048	5	0
+Piandimeleto	1723	409	5	16
+Piagge	1734	969	4	16
+Piagge	838	1576	4	16
+Petritoli	1068	1664	5	16
+Petriolo	1221	1462	5	16
+Petrignano	1103	532	5	18
+Petriano	1779	732	4	16
+Petrella Salto	294	1068	4	9
+Petacciato	8	2860	5	11
+Pescosansonesco Nuovo	255	1885	4	0
+Pescorocchiano	206	1147	4	9
+Pescina	24	1651	5	0
+Pescara	458	2203	8	0
+Pesaro	1909	916	7	16
+Perugia	1112	389	8	18
+Perticara	1906	242	4	5
+Pergola	1555	836	6	16
+Pereto	58	1102	4	0
+Percile	95	910	4	9
+Perano	105	2396	4	0
+Penne	455	1928	6	0
+Penna Sant'Andrea	594	1772	4	0
+Penna San Giovanni	1056	1425	4	16
+Pennapiedimonte	156	2194	4	0
+Penna in Teverina	493	358	5	18
+Pennadomo	4	2323	4	0
+Pennabilli	1817	267	5	5
+Peglio	1696	498	4	16
+Pedaso	1098	1841	5	16
+Passo di Treia	1286	1332	5	16
+Passignano sul Trasimeno	1190	135	6	18
+Parrano	866	110	4	18
+Papozze	2983	167	5	19
+Pantalla	873	399	5	18
+Panicarola	1069	86	5	18
+Panicale	1028	100	4	18
+Palombaro	123	2230	4	0
+Palombara Sabina	69	767	6	9
+Palmiano	899	1459	3	16
+Palazzo Mancinelli-Vaccara	1259	763	4	18
+Palazzo	1097	564	5	18
+Paglieta	161	2503	5	0
+Paganico Sabino	190	997	4	9
+Paganica-Tempera	357	1471	6	0
+Stazione di Padule	1308	616	5	18
+Paciano	1023	68	4	18
+Pacentro	50	1992	5	0
+Ovindoli	138	1516	5	0
+Otricoli	421	477	5	18
+Ostra Vetere	1603	1062	5	16
+Ostra	1616	1158	5	16
+Ospedalicchio	1078	501	5	18
+Ospedaletto	1984	571	5	5
+Osimo	1485	1482	6	16
+Orvinio	130	938	4	9
+Orvieto	719	112	6	18
+Ortona	351	2403	6	0
+Ortezzano	1030	1605	4	16
+Orte	461	386	6	9
+Orsogna	223	2281	5	0
+Oriolo Romano	163	139	5	9
+Oricola	49	1039	4	0
+Orciano di Pesaro	1689	972	5	16
+Offida	935	1698	5	16
+Offagna	1526	1441	5	16
+Ofena	325	1759	4	0
+Numana	1511	1621	5	16
+Novafeltria	1895	289	6	5
+Notaresco	657	1895	5	0
+Norcia	791	1096	5	18
+Nocera Umbra	1114	789	5	18
+Nocciano	334	1986	4	0
+Nespolo	157	1069	4	9
+Nerola	160	785	5	9
+Nerito	548	1478	4	0
+Nereto	815	1820	6	0
+Nepi	242	344	6	9
+Nepezzano	690	1757	5	0
+Nazzano	230	594	5	9
+Navelli	237	1730	4	0
+Narni Scalo	536	517	6	18
+Narni	520	528	6	18
+Mutignano	588	2035	4	0
+Mugnano	1055	220	5	18
+Muccia	1082	1043	4	16
+Mozzagrogna	213	2443	5	0
+Moscufo	427	2054	5	0
+Mosciano Sant'Angelo	747	1889	6	0
+Morrovalle	1318	1595	5	16
+Morro Reatino	522	834	3	9
+Morro d'Oro	663	1921	4	0
+Morro d'Alba	1600	1213	5	16
+Morlupo	150	503	6	9
+Moricone	117	772	5	9
+Moresco	1087	1730	4	16
+Morciano di Romagna	1914	651	6	5
+Montottone	1062	1590	4	16
+Montoro	1455	1414	4	16
+Montorio Romano	137	804	5	9
+Montorio al Vomano	581	1637	6	0
+Montopoli in Sabina	246	692	5	9
+Montone	1361	323	4	18
+Monticchio	320	1464	5	0
+Montiano	2082	305	4	5
+Montevirginio	148	126	5	9
+Monte Vidon Corrado	1121	1489	4	16
+Monte Vidon Combatte	1033	1450	4	16
+Monte Urano	1190	1662	6	16
+Montesilvano	511	2145	7	0
+Montescudo	1918	541	5	5
+Monte San Vito	1601	1268	5	16
+Monte Santa Maria Tiberina	1437	162	3	18
+Monte San Pietrangeli	1190	1577	5	16
+Monte San Martino	1032	1440	4	16
+Monte San Giusto	1236	1593	6	16
+Monte San Giovanni in Sabina	327	779	3	9
+Monterubiaglio	767	17	4	18
+Monterubbiano	1086	1719	4	16
+Monterotondo	52	620	7	9
+Monterosi	197	308	5	9
+Monte Roberto	1481	1138	4	16
+Monte Rinaldo	1028	1582	4	16
+Montereale	523	1246	4	0
+Monterchi	1487	111	4	17
+Monterado	1697	1091	4	16
+Monteprandone	920	1839	5	16
+Montepagano	677	1990	5	0
+Monteodorisio	85	2654	5	0
+Montemonaco	899	1330	4	16
+Montemarciano	1638	1308	5	16
+Montemaggiore al Metauro	1737	945	4	16
+Montelupone	1343	1571	5	16
+Montelparo	1018	1537	4	16
+Monteleone Sabino	233	858	5	9
+Monteleone d'Orvieto	922	53	4	18
+Monteleone di Spoleto	650	952	4	18
+Montelabbate	1847	788	5	16
+Monte Grimano	1467	467	5	18
+Montegranaro	1231	1630	6	16
+Montegiorgio	1130	1539	5	16
+Monte Giberto	1091	1631	4	16
+Montegabbione	920	92	4	18
+Montefranco	598	764	4	18
+Montefortino	944	1344	4	16
+Monteflavio	109	831	5	9
+Montefiore dell'Aso	1053	1755	5	16
+Montefiore Conca	1889	611	4	5
+Montefino	546	1885	4	0
+Montefiascone	543	32	6	9
+Montefano	1410	1437	5	16
+Montefalcone Appennino	990	1457	4	16
+Montefalco	891	648	5	18
+Montedinove	973	1590	4	16
+Montecosaro	1316	1638	5	16
+Monteciccardo	1824	803	4	16
+Monte Cerignone	1840	414	4	16
+Montecelio	21	744	5	9
+Montecchio	662	288	5	18
+Montecastrilli	651	488	5	18
+Monte Castello di Vibio	840	352	4	18
+Monte Castello	1949	185	5	5
+Montecassiano	1365	1440	5	16
+Montecarotto	1528	1067	5	16
+Montecalvo in Foglia	1811	632	4	16
+Montebuono	368	597	4	9
+Montebello di Bertona	417	1871	4	0
+Montasola	385	681	3	9
+Montappone	1136	1469	5	16
+Montalto delle Marche	990	1608	4	16
+Monsano	1562	1252	5	16
+Monsampolo del Tronto	897	1793	4	16
+Monsampietro Morico	1068	1556	5	16
+Mondolfo	1745	1102	5	16
+Mondavio	1675	966	5	16
+Mompeo	248	751	4	9
+Mombaroccio	1795	855	4	16
+Molina Aterno	149	1735	4	0
+Moie	1504	1133	6	16
+Mogliano	1188	1491	5	16
+Misano Adriatico	1977	698	6	5
+Milano Marittima	2274	352	5	5
+Miglianico	358	2292	5	0
+Micigliano	452	1053	3	9
+Mezzogoro	2903	99	5	5
+Mezzano	2466	86	5	5
+Mesola	2918	231	5	5
+Mergo	1474	1035	4	16
+Mercato Vecchio	1804	377	4	16
+Mercato Saraceno	1963	196	5	5
+Mercatello sul Metauro	1647	336	5	16
+Mercatale	1783	485	5	16
+Mentana	35	644	6	9
+Meldola	2128	63	6	5
+Meggiano	755	864	3	18
+Mazzano Romano	206	396	5	9
+Matelica	1258	1008	6	16
+Massignano	1051	1798	4	16
+Massa Martana	773	526	5	18
+Massa Fiscaglia	2810	7	6	5
+Massa Fermana	1147	1476	4	16
+Massa d'Albe-Corona	107	1394	4	0
+Massa	1188	931	4	16
+Martinsicuro	880	1913	6	0
+Marsia	860	1476	5	16
+Marsciano	921	351	6	18
+Marotta	1764	1148	6	16
+Marischio	1339	869	4	16
+Marina Palmense	1147	1812	5	16
+Marina di San Vito	305	2448	5	0
+Marina di Ravenna	2486	281	5	5
+Marina di Montemarciano	1651	1336	6	16
+Marcetelli	227	1046	3	9
+Marcellina	24	804	6	9
+Marcellano	874	516	4	18
+Marana	497	1224	4	0
+Manziana	130	125	6	9
+Mantignana	1160	289	5	18
+Manoppello	259	2060	5	0
+Mandela	28	921	4	9
+Serra di Maiolo	1873	311	4	5
+Maiolati Spontini	1476	1120	4	16
+Magliano Sabina	366	485	5	9
+Magliano Romano	157	437	5	9
+Magliano di Tenna	1138	1587	4	16
+Magliano De'Marsi	92	1364	5	0
+Magione	1142	212	6	18
+Macerata Feltria	1803	442	5	16
+Macerata	1298	1453	7	16
+Macchie	1060	72	5	18
+Lunano	1732	443	5	16
+Lugnano in Teverina	576	333	5	18
+Lucrezia	1773	940	6	16
+Lubriano	636	109	4	9
+Loro Piceno	1164	1412	5	16
+Loreto Aprutino	431	1981	6	0
+Loreto	1436	1612	6	16
+Longone Sabino	273	967	3	9
+Longiano	2074	330	5	5
+Longastrino	2588	10	5	5
+Limiti di Greccio	453	770	5	9
+Lido di Savio	2315	342	4	5
+Licenza	74	900	5	9
+Lettopalena	3	2157	4	0
+Lettomanoppello	243	2038	5	0
+Leonessa	569	960	5	9
+Villa Lempa	793	1644	5	0
+Marmore	548	715	5	18
+Alfonsine	2456	80	4	5
+L'Aquila	351	1400	7	0
+Lapedona	1109	1771	4	16
+Panighina	2172	163	5	5
+Lanciano	227	2390	7	0
+Lama dei Peligni	42	2187	5	0
+Selci-Lama	1517	213	6	18
+Lagosanto	2763	140	6	5
+Casinina	1817	583	5	16
+Labro	526	801	4	9
+Isola del Piano	1738	784	4	16
+Isola del Gran Sasso d'Italia	503	1657	5	0
+Introdacqua	10	1898	5	0
+Jesi	1521	1244	7	16
+Gubbio	1350	573	6	18
+Guardiagrele	194	2219	6	0
+Guardea	624	299	5	18
+Gualdo Tadino	1229	779	6	18
+Gualdo Cattaneo	912	557	4	18
+Gualdo	2023	205	4	5
+Grutti	849	477	4	18
+Grotte Santo Stefano	517	172	5	9
+Grottazzolina	1119	1607	5	16
+Grottammare	982	1868	6	16
+Graffignano	575	201	5	9
+Gradara	1939	770	5	16
+Goro	2852	297	5	5
+Gorino	2823	348	4	5
+Goriano Sicoli	80	1775	4	0
+Godo	2392	75	5	5
+Angeli	1472	1068	5	16
+Giulianova	754	1966	7	0
+Giuliano Teatino	312	2281	5	0
+Gissi	18	2545	5	0
+Giove	510	330	5	18
+Giano dell'Umbria	834	578	5	18
+Gessopalena	55	2274	5	0
+Genga	1430	935	3	16
+Gemmano	1904	581	4	5
+Gavignano Sabino	273	617	5	9
+Gambettola	2117	337	6	5
+Gallese	374	396	5	9
+Gagliole	1238	1068	3	16
+Gagliano Aterno	126	1700	4	0
+Gabicce Mare	1965	756	6	16
+Furci	7	2588	5	0
+Frontone	1515	738	4	16
+Frontino	1765	377	3	16
+Frisa	266	2376	5	0
+Fratticiola Selvatica	1190	551	4	18
+Fratta Todina	857	364	4	18
+Frasso Sabino	229	807	4	9
+Francavilla d'Ete	1188	1540	4	16
+Francavilla al Mare	422	2282	7	0
+Fossombrone	1690	812	6	16
+Fossato di Vico	1296	761	4	18
+Fossacesia	242	2483	5	0
+Fossa	293	1488	4	0
+Formello	62	394	6	9
+Forlimpopoli	2191	129	6	5
+Forlì	2222	41	8	5
+Forano	298	595	5	9
+Fontignano	1024	192	5	18
+Fontecchio	230	1606	4	0
+Fontanelle	618	1926	5	0
+Foligno	955	703	7	18
+Folignano	821	1633	5	16
+Sant'Onofrio-Floriano	762	1737	5	0
+Filottrano	1436	1351	6	16
+Filetto	229	2245	4	0
+Filacciano	254	599	4	9
+Fighille	1519	108	4	18
+Ficulle	832	68	5	18
+Trebbio	1037	1154	4	16
+Fiano Romano	155	595	6	9
+Fiamignano	265	1124	4	9
+Fiamenga	954	661	4	18
+Fermo	1163	1723	6	16
+Fermignano	1693	654	6	16
+Ferentillo	620	787	5	18
+Farindola	443	1821	4	0
+Fara San Martino	92	2209	5	0
+Fara in Sabina	208	730	4	9
+Fara Filiorum Petri	242	2180	5	0
+Fano Adriano	552	1538	4	0
+Fano	1841	1017	7	16
+Falerone	1104	1472	4	16
+Faleria	226	445	5	9
+Falconara Marittima	1626	1400	7	16
+Fabro	873	15	5	18
+Fabrica di Roma	334	299	6	9
+Fabriano	1339	903	7	16
+Esanatoglia	1252	949	5	16
+Elice	523	1971	4	0
+Donzella	2930	331	5	19
+Deruta	985	418	6	18
+Cusercoli	2045	7	5	5
+Cupramontana	1450	1113	5	16
+Cupra Marittima	1019	1862	6	16
+Cupello	69	2671	5	0
+Cugnoli	307	1935	4	0
+Cuccurano	1793	959	5	16
+Crognaleto	588	1489	3	0
+Cretone	71	704	5	9
+Crecchio	298	2327	4	0
+Cottanello	408	686	4	9
+Costano	1044	534	5	18
+Costacciaro	1359	713	4	18
+Cossignano	984	1690	4	16
+Corvaro	205	1265	5	9
+Corvara	275	1874	2	0
+Corropoli	827	1835	5	0
+Corridonia	1247	1507	6	16
+Corpolò	2019	453	5	5
+Corinaldo	1641	1060	5	16
+Coriano	1969	601	5	5
+Corfinio	121	1839	5	0
+Corese Terra	170	711	4	9
+Corciano	1128	287	5	18
+Corchiano	345	357	5	9
+Coppito	367	1344	5	0
+Controguerra	854	1818	5	0
+Contigliano	411	772	5	9
+Configni	425	644	4	9
+Concerviano	322	985	4	9
+Comunanza	957	1413	5	16
+Comacchio	2695	182	6	5
+Colonnella	872	1870	5	0
+Cologna Paese	694	1949	4	0
+Colmurano	1165	1359	4	16
+Colli sul Velino	498	782	4	9
+Colli del Tronto	877	1747	5	16
+Collevecchio	334	553	4	9
+Collepietro	221	1781	4	0
+Collepepe	915	395	5	18
+Collegiove	175	1038	4	9
+Colle di Tora	208	947	4	9
+Colledimacine	4	2201	4	0
+Colledara	539	1676	4	0
+Collecorvino	460	2016	5	0
+Collebrincioni	398	1415	4	0
+Colleatterrato Alto	680	1730	5	0
+Colle Santa Maria-Varano	705	1721	4	0
+Collazzone	901	436	4	18
+Collarmele	60	1627	5	0
+Collalto Sabino	135	1048	4	9
+Colbordolo	1820	721	4	16
+Codigoro	2831	111	6	5
+Cocullo	33	1775	4	0
+Classe	2380	237	5	5
+Civitella San Paolo	199	575	5	9
+Civitella Messer Raimondo	89	2217	4	0
+Civitella del Tronto	773	1676	4	0
+Civitella d'Agliano	603	186	4	9
+Civitella Casanova	364	1885	4	0
+Civitaquana	326	1900	4	0
+Civitanova Alta	1316	1680	5	16
+Civita Castellana	293	409	6	9
+Città Sant'Angelo	513	2062	5	0
+Cittareale	616	1158	4	9
+Cittaducale	387	955	5	9
+Città di Castello	1466	238	7	18
+Città della Pieve	959	7	5	18
+Citerna	1499	114	4	18
+Cingoli	1376	1208	5	16
+Cineto Romano	50	961	4	9
+Chieti	348	2165	7	0
+Chiaravalle	1601	1325	6	16
+Cessapalombo	1108	1258	3	16
+Cesolo	1261	1193	4	16
+Cesenatico	2200	399	6	5
+Cesena	2139	243	7	5
+Cese	25	1389	4	0
+Cesano	74	337	6	9
+Cervia	2262	348	7	5
+Cerreto di Spoleto	822	920	4	18
+Cerreto d'Esi	1317	988	5	16
+Cerratina	390	2103	5	0
+Cerqueto	952	319	4	18
+Cermignano	591	1795	4	0
+Cerchio	64	1600	5	0
+Cerchiara	504	1627	5	0
+Cerasolo	1988	530	5	5
+Cepagatti	365	2074	5	0
+Cellino Attanasio	586	1860	4	0
+Celleno	560	124	5	9
+Celano	81	1517	6	0
+Cattolica	1962	736	6	5
+Catignano	347	1952	5	0
+Ca' Tiepolo	2949	339	5	19
+Castorano	898	1730	5	16
+Castilenti	533	1917	4	0
+Castignano	939	1625	5	16
+Castiglione Messer Raimondo	532	1880	4	0
+Castiglione in Teverina	651	203	5	9
+Castiglione della Valle	1020	251	4	18
+Castiglione del Lago	1125	40	6	18
+Castiglione a Casauria	236	1898	4	0
+Castel Viscardo	754	1	5	18
+Castelvecchio Subequo	129	1729	5	0
+Castelvecchio Calvisio	311	1687	4	0
+Castelvecchio	1699	1059	5	16
+Casteltodino	667	500	5	18
+Castel Sant'Elia	251	370	5	9
+Castelsantangelo sul Nera	894	1155	4	16
+Castel Sant'Angelo	394	1027	4	9
+Castel Ritaldi	822	674	4	18
+Castelraimondo	1209	1055	6	16
+Castelplanio	1494	1082	4	16
+Castelnuovo di Porto	123	510	6	9
+Castelnuovo di Farfa	232	743	4	9
+Castelnuovo	1029	584	5	18
+Castelli	485	1712	4	0
+Castellalto	677	1821	4	0
+Castel Frentano	199	2356	5	0
+Castelfidardo	1459	1550	6	16
+Castelferrato	377	2221	4	0
+Castel di Tora	214	971	4	9
+Castel di Ieri	114	1742	4	0
+Castel del Monte	365	1726	4	0
+Castel Chiodato	56	698	5	9
+Castelbellino	1487	1145	4	16
+Casperia	339	670	4	9
+Casoli	617	1979	5	0
+Casoli	114	2290	5	0
+Casine	1632	1144	5	16
+Casette	383	907	4	9
+Cascia	718	1017	5	18
+Casaprota	252	804	4	9
+Semonte-Casamorcia	1368	531	5	18
+Casalincontrada	297	2135	5	0
+Casalborsetti	2552	280	5	5
+Casalbordino-Miracoli	154	2599	6	0
+Casalanguida	38	2496	4	0
+Casacastalda	1197	647	4	18
+Casacanditella	246	2200	5	0
+Carsoli	99	1089	5	0
+Carpineto Sinello	10	2504	4	0
+Carpineto della Nora	334	1861	4	0
+Carpinello	2239	119	4	5
+Carpegna	1781	335	5	16
+Carbognano	330	265	5	9
+Carassai	1033	1688	4	16
+Carapelle Calvisio	299	1686	3	0
+Caramanico Terme	156	2005	5	0
+Caprarola	323	238	6	9
+Caprara d'Abruzzo	432	2110	5	0
+Capranica	258	173	6	9
+Cappelle sul Tavo	477	2107	5	0
+Cappelle	67	1380	5	0
+Cappadocia	8	1278	4	0
+Caporciano	250	1675	4	0
+Capodarco	1190	1759	5	16
+Capitignano	520	1301	4	0
+Capestrano	268	1768	4	0
+Capena	142	545	6	9
+Canzano	646	1804	4	0
+Cantiano	1471	629	5	16
+Cantalupo in Sabina	307	645	5	9
+Cantalice	465	905	4	9
+Cansano	4	2013	4	0
+Canosa Sannita	296	2305	5	0
+Cannuzzo	2235	241	4	5
+Canneto	186	737	4	9
+Cannelli	686	1704	5	0
+Cannara	995	582	5	18
+Cannaiola	865	714	5	18
+Canepina	383	232	5	9
+Candelara	1857	888	4	16
+Canale Monterano	136	103	5	9
+Campotosto	559	1368	4	0
+Camporotondo di Fiastrone	1132	1266	4	16
+Campolungo-Villa Sant'Antonio	850	1683	4	16
+Campofilone	1081	1822	5	16
+Campo di Giove	10	2039	5	0
+Campli	727	1687	4	0
+Campiano	2299	198	5	5
+Campello sul Clitunno	827	769	5	18
+Campagnano di Roma	136	374	6	9
+Camerlona	2447	124	4	5
+Camerino	1139	1068	6	16
+Camerata Picena	1578	1352	5	16
+Camerata Nuova	18	1110	4	9
+Camerano	1528	1553	6	16
+Camarda	395	1499	4	0
+Calvi dell'Umbria	404	568	4	18
+Caldarola	1143	1224	5	16
+Calcinelli	1754	920	6	16
+Calcata Nuova	220	426	4	9
+Calascio	326	1697	3	0
+Cagli	1548	652	6	16
+Bussi sul Tirino	213	1825	5	0
+Bucchianico	304	2184	5	0
+Bruna	821	689	5	18
+Brufa	1057	471	5	18
+Brittoli	315	1860	3	0
+Branca	1273	681	5	18
+Bracciano	103	166	6	9
+Bosco Mesola	2876	231	5	5
+Borgo Velino	405	1056	5	9
+Borgo Santa Maria	1876	802	5	16
+Borgorose	191	1233	5	9
+Borgo Quinzio	163	713	5	9
+Borgo Pace	1658	293	4	16
+Fosso Ghiaia	2355	254	5	5
+Borghi	2032	356	4	5
+Borghetto	1598	1292	5	16
+Fornace Zarattini	2417	133	5	5
+Borello	2058	180	5	5
+Borbona	509	1132	4	9
+Bomba	33	2367	4	0
+Bomarzo	483	250	5	9
+Bolognola	993	1227	4	16
+Bolognano	218	1960	4	0
+Blera	273	30	5	9
+Bisenti	529	1800	4	0
+Bevagna	937	615	5	18
+Bettona	1011	487	4	18
+Sant'Andrea in Besanigo	1983	620	5	5
+Bertinoro	2149	136	5	5
+Belvedere Ostrense	1579	1167	5	16
+Belmonte Piceno	1092	1539	4	16
+Belmonte in Sabina	315	892	4	9
+Bellocchi	1796	1006	5	16
+Bellante	744	1802	5	0
+Belforte del Chienti	1164	1243	5	16
+Belforte	1717	376	4	16
+Progetto Case Bazzano	336	1444	5	0
+Bastia umbra	1064	546	6	18
+Bassano Romano	222	188	6	9
+Bassano in Teverina	464	308	5	9
+Basciano	596	1736	4	0
+Baschi	673	218	5	18
+Barisciano	325	1590	5	0
+Barete	450	1281	4	0
+Barbarano Romano	249	68	4	9
+Balzo	842	1332	3	16
+Bagnoregio	628	90	5	9
+Badia Tedalda	1709	184	4	17
+Avigliano Umbro	653	426	5	18
+Avezzano	29	1426	7	0
+Auditore	1821	572	4	16
+Attigliano	515	295	5	18
+Atri	576	1989	6	0
+Atessa	70	2450	6	0
+Assisi	1067	621	6	18
+Ascrea	198	995	4	9
+Ascoli Piceno	854	1574	7	16
+Arsoli	42	1016	5	9
+Arsita	503	1785	4	0
+Arrone	583	767	5	18
+Arquata del Tronto	772	1294	3	16
+Arischia	418	1341	5	0
+Arielli	260	2310	4	0
+Ariano	2946	124	5	19
+Ari	290	2259	4	0
+Archi	91	2383	4	0
+Arcevia	1502	945	5	16
+Appignano del Tronto	898	1662	5	16
+Appignano	1363	1348	5	16
+Apiro	1393	1130	5	16
+Apecchio	1559	422	5	16
+Antrosano	64	1410	5	0
+Antrodoco	415	1077	5	9
+Anticoli Corrado	8	990	5	9
+Anguillara Sabazia	79	284	6	9
+Anghiari	1541	58	5	17
+Ancona	1607	1510	7	16
+Ancarano	838	1747	5	0
+Amelia	552	421	6	18
+Amatrice	627	1295	5	9
+Amandola	978	1355	5	16
+Alviano	591	298	4	18
+Altino	100	2333	4	0
+Altidona	1108	1796	4	16
+Alfonsine	2508	37	6	5
+Alfero	1847	55	4	5
+Alanno	296	1971	5	0
+Aielli	81	1591	4	0
+Agugliano	1544	1386	5	16
+Agello	1071	239	5	18
+Acquaviva Picena	940	1822	5	16
+Acquasparta	689	543	5	18
+Acquasanta Terme	771	1414	4	16
+Acqualagna	1626	676	5	16
+Accumoli	695	1248	4	9
+Acciano	177	1718	4	0
+Abbateggio	224	2010	4	0
+San Colombano	2098	49	4	5
+San Lorenzo in Noceto	2161	6	5	5
+Carpena	2185	64	5	5
+San Martino dei Mulini	2032	464	5	5
+Gatteo-Sant'Angelo	2112	391	6	5
+San Mauro a Mare	2164	446	5	5
+Gatteo a Mare	2171	435	5	5
+Sala	2156	383	5	5
+Bagnarola	2162	343	5	5
+Pisignano	2238	268	5	5
+Rivazzurra	2042	609	4	5
+San Zaccaria	2271	214	5	5
+Lido di Classe	2329	335	4	5
+Lido Adriano	2417	306	6	5
+Marina Romea	2515	271	5	5
+Santo Stefano-Carraie	2315	186	5	5
+Roncalceci	2348	118	4	5
+San Bartolo	2361	180	4	5
+Villanova	2381	116	4	5
+Glorie	2470	77	5	5
+Lido di Spina	2649	249	4	5
+Lido degli Estensi	2666	250	5	5
+Lido di Pomposa-Lido degli Scacchi	2707	236	5	5
+Lido delle Nazioni	2741	238	5	5
+Serravalle	2965	47	5	5
+Ariano Ferrarese	2942	115	5	5
+Monticelli	2915	186	5	5
+Scardovari	2898	455	5	19
+Rivà	2931	228	5	19
+Fratte Rosa	1633	902	4	16
+Alba Adriatica	832	1926	6	0
+Papozze	2986	31	5	19
+Villagrande	1841	360	4	5
+Monte Grimano Terme	1868	471	4	16
+Valle e Castello	1037	1087	3	16
+Fluminata	944	1135	0	16
+Castel di Lama	864	1719	6	16
+Cortino	622	1508	3	0
+Lucoli	291	1338	5	0
+Villagrande	295	1300	5	0
+Imposte	686	1528	3	0
+Barchi	1673	928	4	16
+Casteldelci	1791	155	4	5
+Montefelcino	1735	834	4	16
+Gualdo	1066	1343	4	16
+Maltignano	832	1688	5	16
+Monte Vidon Combatte	1049	1631	4	16
+Smerillo	1005	1445	4	16
+Valtopina	1057	753	4	18
+Montelibretti	136	739	6	9
+Ponzano Romano	257	570	5	9
+Cagnano Amiterno	457	1228	4	0
+Villa Sant'Angelo	270	1537	4	0
+Montegridolfo	1858	690	4	5
+Cartoceto	1766	883	4	16
+Mercatino Conca	1870	491	5	16
+Monte Porzio	1691	1047	5	16
+Serrungarina	1747	875	4	16
+Barbara	1580	1027	5	16
+Castelleone di Suasa	1608	978	5	16
+Poggio San Marcello	1511	1074	4	16
+Force	961	1488	5	16
+Monteleone di Fermo	1048	1529	4	16
+Lisciano Niccone	1247	143	4	18
+Villa San Giovanni in Tuscia	279	53	5	9
+Montenero Sabino	281	814	3	9
+Bugnara	24	1861	5	0
+Castel Castagna	543	1716	3	0
+Roccamorice	213	2025	4	0
+Rocca San Giovanni	246	2462	4	0
+Mondaino	1858	668	5	5
+Monte Colombo	1920	552	3	5
+Cesi	611	585	4	18
+Sant'Arcangelo	1085	159	5	18
+Tortoreto Lido	800	1942	6	0
+San Feliciano	1118	167	5	18
+Oscano	1159	338	5	18
+Trasanni	1754	663	5	16
+Castel dell'Aquila	636	405	4	18
+Colle Farnese	224	312	4	9
+Pianello Vallesina	1488	1162	5	16
+Marcelli	1492	1625	5	16
+Fratta Terme	2142	102	5	5
+Marina di Vasto	94	2727	5	0
+Trodica	1275	1594	6	16
+San Biagio della Valle	1021	288	4	18
+Lerchi	1476	199	4	18
+Bastardo	871	559	5	18
+Faleri	306	354	4	9
+Bellaria-Igea Marina	2143	472	6	5
+Sant'Enea	1010	358	5	18
+Oliveto	1124	369	5	18
+Sambuceto	422	2187	6	0
+Ponte Felcino	1130	449	6	18
+Trestina	1366	237	5	18
+Tornimparte	290	1301	5	0
+Promano	1368	268	4	18
+Villa Pigna	833	1634	6	16
+Piane di Morro	823	1653	5	16
+Osteria Nuova	37	309	5	9
+Case Badioli	1954	772	5	16
+Centobuchi	895	1848	6	16
+Cerbara	1499	211	5	18
+Osteria di Ramazzano	1171	462	5	18
+Ponte Pattoli	1178	428	5	18
+Cologna Spiaggia	722	1983	5	0
+San Giovanni	654	1986	5	0
+Santa Maria Apparente	1297	1692	5	16
+Montignano	1667	1287	6	16
+Centinarola	1831	990	5	16
+Fenile	1841	967	5	16
+Ghetto di Trebbiantico	1876	949	4	16
+Case Bruciate	1896	830	5	16
+Pianacce	556	2088	5	0
+Chiugiana-La Commenda	1098	308	6	18
+Piattoni-Villa Sant'Antonio	866	1711	6	16
+San Nicolò a Tordino	696	1797	6	0
+Villa Raspa	455	2185	6	0
+Pagliare	869	1769	6	16
+San Martino Bassa	518	2130	6	0
+Ciconia	734	134	6	18
+Villa Rosa	851	1920	6	0
+Borgo Stazione	1285	1644	6	16
+Santa Teresa	428	2158	6	0
+Castelnuovo Vomano	629	1850	6	0
+Budrio	2099	340	5	5
+Manoppello Scalo	308	2054	5	0
+Bellante Stazione	706	1840	5	0
+Lido di Fermo	1206	1785	5	16
+Casette d'Ete	1254	1683	5	16
+Colombella	1153	482	5	18
+Stella	887	1809	5	16
+Le Rughe	69	376	5	9
+Borgo Santa Maria Immacolata	612	2046	5	0
+Cappone	1831	745	5	16
+Stazione	1500	1151	5	16
+Piediripa	1278	1487	5	16
+Villa Musone	1446	1603	5	16
+Santa Monica-Cella	1958	688	5	5
+Gallo	1786	713	5	16
+Villa San Giuseppe	869	1745	5	16
+San Tommaso Tre Archi	1228	1775	5	16
+Sferracavallo	726	96	5	18
+Villa Ceccolini	1865	836	5	16
+Macine-Borgo Loreto	1486	1087	5	16
+Bottega	1845	750	5	16
+Savarna-Conventello	2507	106	5	5
+Padiglione	1852	721	5	16
+Bivio di Capanelle	120	594	5	9
+Fonte Umano-San Martino Alta	521	2108	5	0
+Ponton dell'Elce	23	235	5	9
+San Salvo Marina	70	2766	5	0
+Casette Verdini	1251	1402	5	16
+San Biagio	1516	1496	5	16
+Pagliare	644	1952	5	0
+Girardi-Bellavista-Terrazze	103	580	5	9
+Selva	114	2344	5	0
+San Martino in Trignano	741	668	5	18
+Strada	1403	1221	5	16
+Villanova	1739	935	5	16
+Via Lippia	1086	481	5	18
+Campocavallo	1461	1497	5	16
+Piane	1097	1495	5	16
+Villanova	383	2123	5	0
+Zona Industriale	1262	1488	5	16
+Madonna Dell'Albero	2381	200	5	5
+Pianura Vomano	630	1915	5	0
+Ponterio-Pian di Porto	808	410	5	18
+Monte Caminetto	66	474	5	9
+Costaroni	78	537	5	9
+Colleranesco	721	1937	5	0
+Rio Salso-Case Bernardi	1834	690	5	16
+Rivotorto	1044	621	5	18
+Osteria del Gatto	1285	745	5	18
+Campiglione	1176	1670	5	16
+San Michele	1662	998	5	16
+Casa del Diavolo	1188	449	5	18
+Fanano	1943	748	5	16
+Fornole	542	456	5	18
+Montelarco	163	484	5	9
+Borgo Massano	1825	680	5	16
+Regolelli	293	351	5	9
+Sant'Andrea	2033	419	5	5
+Barberi	441	2043	5	0
+Lacugnano	1095	332	5	18
+Montalbano	1959	716	5	5
+Osteria	1550	1022	5	16
+Bora Bassa	2046	181	5	5
+Capitan Loreto	1017	648	5	18
+Stazione di Allerona	785	37	5	18
+Padiglione	1469	1463	5	16
+Passaggio	1022	508	5	18
+Salino	786	1914	5	0
+Cascinare	1264	1712	5	16
+Sassacci	323	441	5	9
+Canavaccio	1694	699	5	16
+Poggio Ellera	114	372	5	9
+Villa San Filippo	1260	1593	5	16
+Cipolleto	1324	577	5	18
+Pontelangorino	2861	149	5	5
+Pianello	1626	1131	5	16
+Santa Fiora	1560	113	5	17
+Cominio	312	1432	5	0
+Tordinia-Villa Ripa	633	1657	5	0
+Pallone	445	174	5	9
+Roncadello	2267	46	5	5
+San Claudio	1275	1502	5	16
+Villaggio Argentina	1973	675	5	5
+Caselle	842	1671	5	16
+Petriccione	698	1839	5	0
+Belvedere	1967	703	5	5
+Bivio Strada Vecchia	1250	1743	5	16
+Ca' Gallo	1800	621	5	16
+Fratte	1892	530	5	5
+San Martino-Sant'Anzino	80	612	5	9
+Paparano	455	159	5	9
+Andreuzza	11	684	5	9
+Mozzano	830	1512	5	16
+Soccorso	1139	238	5	18
+Le Cozze	1596	1314	5	16
+Braglia	2984	34	5	19
+Molini di Tenna	1167	1671	5	16
+Passo del Bidollo	1249	1423	5	16
+Salvano	1160	1792	5	16
+Romea Vecchia	2389	233	5	5
+Castellano	1263	1720	5	16
+Tombaccia	1822	1053	5	16
+Stazione di Parlesca e Solfagnano	1219	413	5	18
+Badia	90	1917	5	0
+Capparuccia	1130	1626	5	16
+Cerqueto	1232	749	5	18
+Talocci	190	696	5	9
+Sant'Amato-Nasuti	239	2356	5	0
+Pianlungo	782	36	5	18
+Chiesanuova	1338	1327	5	16
+Casanova di Torre	1293	660	5	18
+Misano Monte	1962	653	5	5
+Casali	206	796	5	9
+Valdaso	1096	1832	5	16
+San Sabino	1474	1512	5	16
+Pichini	2	683	5	9
+Zona P.E.E.P.	607	2058	5	0
+Piano di Frassineta	1451	847	5	16
+Tre Pontoni	104	565	5	9
+Bellaria-Pole-Petriccio	1614	631	5	16
+San Pietro	1119	279	5	18
+Santo Marino	2014	407	5	5
+Monte Marcone	123	2432	5	0
+Maceratola	950	671	5	18
+Fornaci	1018	419	5	18
+Castellana	399	2108	5	0
+Santa Maria del Monte	1892	679	5	5
+Moiano	1015	18	5	18
+Acquaviva	164	743	5	9
+Ticchione	292	2011	5	0
+Santa Croce	798	1730	5	0
+Congiunti	472	2085	5	0
+Cortaccione	764	759	5	18
+Case del Molino	1992	607	5	5
+Gaiofana	2005	569	5	5
+Piazzano-Piana la Fara	128	2411	5	0
+San Silvestro	867	1729	5	16
+Castelnuovo	730	1696	5	0
+Gadana	1749	622	5	16
+Piane	1581	1341	5	16
+Parco	413	2187	5	0
+Villaggio Taunus	1501	1611	5	16
+Sant'Egidio	1347	1457	4	16
+Falda	1903	645	4	5
+Putignano	683	1664	4	0
+San Michele	2040	428	4	5
+Cretarola	1232	1737	4	16
+San Rocchetto	1485	1569	4	16
+Colle del Fagiano	109	551	4	9
+Ponte San Lorenzo	536	580	4	18
+Sant'Egidio	176	2487	4	0
+La Luce	1210	1719	4	16
+Colle della Torre	6	2950	4	11
+Piane d'Archi-Quadroni	103	2370	4	0
+Verna	1354	238	4	18
+Sant'Atto	707	1807	4	0
+Quadroni-Fontolfi-Impicciaturo-Maligni	109	2376	4	0
+Pintura	1305	1581	4	16
+Colombarone	1948	795	4	16
+Santa Maria a Valle	593	2079	4	0
+Santa Lucia	647	1964	4	0
+Borgo San Pietro	495	882	4	9
+Case Nuove	1026	641	4	18
+Croce	1924	590	4	5
+Belvedere Lidia	217	310	4	9
+San Giovanni	887	1874	4	0
+Santa Lucia	332	2404	4	0
+Grottaccia	1346	1273	4	16
+Colle Diana	260	214	4	9
+Piosina	1489	200	4	18
+Scorcelletti	1505	1169	4	16
+Venagrande	891	1543	4	16
+Ponte Nuovo	1004	428	4	18
+Rubbianello	1060	1714	4	16
+Abbadia	1488	1536	4	16
+Borgo Santa Maria	154	680	4	9
+Ponte d'Assi	1310	576	4	18
+Piano d'Accio	684	1758	4	0
+Varano	1570	1546	4	16
+Villa Oliveti	338	2067	4	0
+Comparati	1160	325	4	18
+Vagli	1260	1635	4	16
+Santa Maria	893	38	4	18
+Ferruti	259	688	4	9
+Tre Croci	358	2087	4	0
+Capanni	2157	430	4	5
+Villagrande	1806	861	4	16
+Canale Nuovo	687	132	4	18
+Testaccio	497	522	4	18
+Santa Croce	467	915	4	9
+Ponte Ete-Caldarette	1139	1717	4	16
+San Marco	1211	1750	4	16
+Scalo Teverina	375	443	4	9
+Il Rigo	1104	300	4	18
+Ca' Fusino	1903	290	4	5
+Resina I	1203	426	4	18
+Villa Grande	329	2364	4	0
+Marane	64	1948	4	0
+Sant'Ansovino	1883	653	4	5
+Angeli Stazione	1481	1080	4	16
+Villa Zaccheo	697	1848	4	0
+San Cipriano	334	1411	4	0
+Aspio	1534	1500	4	16
+Borgaccio	1743	908	4	16
+Vallemare	352	2104	4	0
+Ponte Armellina Zona Residenziale	1781	712	4	16
+Solfanuccio	1755	1059	4	16
+Musone	1444	1592	4	16
+Ca' Acquabuona	2025	585	4	5
+Ponte dell'Aspio	1529	1499	4	16
+La Cinella	1258	397	4	18
+Passo Ripe	1656	1122	5	16
+Loreto Stazione	1448	1620	5	16
+Progetto Case Coppito 3	370	1320	5	0
+Progetto Case Sassa Nsi	366	1315	5	0
+Piani Poggio Fidoni	393	795	5	9
+Val Vomano	608	1757	5	0
+Sant'Angelo di Celle	998	385	5	18
+Bivio Cascinare	1278	1724	5	16
+Colvalenza	747	477	5	18
+Pianello	1490	1157	4	16
+Aielli Stazione	64	1585	4	0
+Montesilvano Colle	491	2145	4	0
+Stazione Morrovalle	1281	1587	4	16
+Grotti	356	949	4	9
+Angeli di Mergo	1465	1055	4	16
+Padule-San Marco	1329	609	5	18
+Orvieto Scalo	721	134	5	18
+Marina di Altidona	1106	1835	5	16
+Fabro Scalo	876	46	5	18
+Piane di Montegiorgio	1116	1567	5	16
+Ponte Sasso	1799	1095	6	16
+Orte Scalo	435	408	5	9
+Nucleo Industriale di Bazzano	336	1468	5	0
+Serravalle	1969	482	6	15
+San Marino	1937	446	6	14
+Poggio di Chiesanuova	1905	421	5	3
+Monte Giardino	1909	482	5	12
+Fiorentino	1910	457	5	7
+Falciano	1983	500	5	15
+Faetano	1928	498	5	6
+Domagnano	1950	468	5	4
+Dogana	1980	491	6	15
+Borgo Maggiore	1942	447	6	2
+Acquaviva	1946	418	5	1
+Fiorina	1958	477	5	15
+Murata	1920	451	5	14
+Cailungo	1952	454	5	2
+Valdragone	1940	456	6	2

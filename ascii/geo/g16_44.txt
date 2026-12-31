@@ -1,0 +1,10 @@
+Heilongjiang	Jewish Autonomous Oblast	Khabarovsk
+Fuyuan	363	2298	7	0
+Volochayevka Vtoraya	569	2580	5	1
+Tyrma	2046	171	5	2
+Smidovich	594	1810	6	1
+Priamurskiy	527	2907	5	1
+Nikolayevka	557	2784	6	1
+Birobidzhan	793	920	7	1
+Bira	1002	464	6	1
+Babstovo	121	477	5	1

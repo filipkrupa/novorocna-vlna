@@ -1,0 +1,8 @@
+Beni Department	Rondônia
+Trinidad	168	1097	7	0
+Santa Ana de Yacuma	1256	573	6	0
+San Ramón	1734	1385	6	0
+San Ignacio de Moxo	5	359	6	0
+Costa Marques	2555	1773	6	1
+São Francisco do Guaporé	2948	2432	6	1
+São Domingos do Guaporé	2925	1973	0	1

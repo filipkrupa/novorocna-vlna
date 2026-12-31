@@ -1,0 +1,40 @@
+Alberta
+Alix	1400	815	5	0
+Ardrossan	2550	865	5	0
+Beaumont	2350	581	6	0
+Blackfalds	1383	215	6	0
+Bon Accord	2833	581	5	0
+Calmar	2267	181	5	0
+Camrose	2017	1165	7	0
+Chestermere	33	181	7	0
+Devon	2367	265	6	0
+Drumheller	462	1290	6	0
+Edmonton	2550	531	9	0
+Fort Saskatchewan	2698	786	6	0
+Gibbons	2833	665	5	0
+Hanna	633	2098	5	0
+Innisfail	1027	49	6	0
+Irricana	324	395	5	0
+Killam	1783	2148	5	0
+Lacombe	1467	265	6	0
+Lamont	2767	1198	5	0
+Leduc	2267	448	6	0
+Mannville	2333	2832	5	0
+Millet	2094	529	5	0
+Morinville	2800	348	6	0
+Penhold	1133	131	5	0
+Ponoka	1677	419	6	0
+Red Deer	1267	198	8	0
+Sherwood Park	2517	681	7	0
+Spruce Grove	2533	81	7	0
+St. Albert	2633	365	7	0
+Stettler	1317	1281	6	0
+St. Paul	2983	2715	6	0
+Strathmore	50	615	6	0
+Three Hills	700	731	5	0
+Tofield	2367	1331	5	0
+Two Hills	2710	2254	5	0
+Vegreville	2500	1948	6	0
+Viking	2096	2225	5	0
+Wetaskiwin	1967	631	6	0
+Springbrook	1179	120	5	0

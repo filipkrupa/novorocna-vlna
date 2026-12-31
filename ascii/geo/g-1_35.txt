@@ -1,0 +1,11 @@
+Bangka–Belitung Islands
+Tanjung Pandan	266	2635	8	0
+Sungailiat	1146	1122	8	0
+Pangkalpinang	871	1114	8	0
+Muntok	933	162	7	0
+Koba	507	1408	0	0
+Kepoh	55	1557	0	0
+Kelapa	1122	677	0	0
+Jebus	1257	455	0	0
+Teritip	1167	370	0	0
+Mislak	1272	453	0	0

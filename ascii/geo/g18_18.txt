@@ -1,0 +1,62 @@
+Bashkortostan Republic	Perm Krai	Tatarstan Republic	Udmurtiya Republic
+Yazykovo	1220	2135	6	0
+Yazykovo	692	1010	0	0
+Yanaul	2272	930	7	0
+Verkhniye Tatyshly	2289	1860	6	0
+Verkhneyarkeyevo	1451	306	6	0
+Urman	883	2874	5	0
+Ulu-Telyak	916	2983	5	0
+Ulukulevo	435	2322	6	0
+Uinskoye	2881	2581	6	1
+Ufa	743	1968	9	0
+Tolbazy	11	1887	6	0
+Starobaltachevo	2001	1916	6	0
+Semiletka	1360	615	6	0
+Rayevskiy	64	934	7	0
+Pavlovka	1421	2554	6	0
+Nikolo-Berëzovka	2124	156	6	0
+Neftekamsk	2089	264	8	0
+Mishkino	1533	1963	0	0
+Mikhaylovka	805	1892	6	0
+Maginsk	1763	2966	5	0
+Kuyeda	2431	1591	6	1
+Kushnarënkovo	1105	1351	6	0
+Kudeyevskiy	876	2757	5	0
+Krasnyy Klyuch	1386	2653	5	0
+Krasnaya Gorka	1193	2674	6	0
+Krasnokholmskiy	1987	1047	6	0
+Karmaskaly	366	2171	6	0
+Karaidel’	1842	2898	6	0
+Kandry	567	117	6	0
+Kambarka	2267	206	6	3
+Kama	2305	94	5	3
+Kaltasy	1969	800	6	0
+Kabakovo	537	2152	5	0
+Iglino	827	2412	6	0
+Foki	2693	350	6	1
+Dyurtyuli	1487	862	7	0
+Dmitriyevka	750	1333	6	0
+Davlekanovo	218	1031	7	0
+Chishmy	590	1382	7	0
+Chesnokovka	612	1946	5	0
+Chernushka	2507	2077	7	1
+Chekmagush	1142	643	6	0
+Chaykovskiy	2763	113	7	1
+Buzdyak	569	531	6	0
+Burayevo	1841	1408	6	0
+Bulgakovo	497	1884	5	0
+Blagoveshchensk	1035	1977	7	0
+Birsk	1420	1542	7	0
+Belebey	108	117	7	0
+Bedeyeva Polyana	1323	2389	5	0
+Barda	2927	1592	6	1
+Avdon	667	1717	6	0
+Askino	2088	2578	6	0
+Asanovo	894	1491	5	0
+Arkhangel’skoye	406	2781	0	0
+Amzya	2235	385	6	0
+Alekseyevka	850	1233	6	0
+Aktanysh	1717	71	6	2
+Aksakovo	33	150	5	0
+Chad	2218	2319	6	0
+Iskino	519	1911	4	0

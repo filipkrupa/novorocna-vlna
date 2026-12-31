@@ -1,0 +1,29 @@
+Bíe	Luanda Norte	Lunda Sul	Malanje	Moxico
+Saurimo	2339	2392	8	2
+Mona Quimbundo	2084	2011	0	2
+Cameia	442	2781	6	4
+Léua	342	2448	6	4
+Cameia	309	2839	6	4
+Dala	967	2200	6	2
+Cazage	933	2701	6	2
+Camanongue	564	2165	6	4
+Xinge	2224	1136	0	1
+Lubalo	2846	1281	7	1
+Luangue	2460	1610	0	1
+Cuango-Luzamba	2854	45	7	1
+Capenda Camulemba	2582	435	0	1
+Xassengue	1541	533	0	2
+Sautar	814	441	0	3
+Quitapa	1699	199	0	1
+Quirima	1105	84	0	3
+Luma Cassai	768	1781	0	2
+Luena	217	1917	8	4
+Luando	385	467	0	0
+Cucumbi	1720	1050	0	2
+Chiuca	503	550	0	0
+Cangumbe	43	1203	0	4
+Cacolo	1855	1266	6	2
+Alto Chicapa	1068	1151	0	2
+Muangueji	2394	2416	0	2
+Liangongo	341	2693	0	4
+Cassengo	2318	2404	0	2

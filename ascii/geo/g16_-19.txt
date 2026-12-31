@@ -1,0 +1,33 @@
+Newfoundland and Labrador
+Appleton	983	2135	4	0
+Badger	983	968	4	0
+Baie Verte	1933	818	5	0
+Birchy Bay	1350	2269	4	0
+Bishop's Falls	1017	1519	5	0
+Botwood	1150	1652	5	0
+Buchans	825	143	4	0
+Carmanville	1400	2702	5	0
+Embree	1303	1957	4	0
+Gambo	783	2785	5	0
+Gander	956	2384	6	0
+Gander Bay North	1350	2519	5	0
+Glenwood	983	2119	5	0
+Glovertown	683	2969	5	0
+Grand Falls-Windsor	933	1335	6	0
+Hare Bay	850	2985	5	0
+Joe Batt's Arm-Barr'd Islands-Shoal Bay	1717	2819	5	0
+King's Point	1583	819	4	0
+LaScie	1950	1402	5	0
+Lewisporte	1243	1938	5	0
+Norris Arm	1083	1752	4	0
+Peterview	1117	1652	5	0
+Point Leamington	1334	1600	4	0
+Port Blandford	350	2835	4	0
+Robert's Arm	1483	1185	5	0
+Roddickton	2867	869	5	0
+Springdale	1500	935	5	0
+Summerford	1483	2219	5	0
+Triton	1517	1385	5	0
+Twillingate	1650	2235	5	0
+Virgin Arm-Carter's Cove	1533	2219	4	0
+Fogo Island	1716	2830	5	0

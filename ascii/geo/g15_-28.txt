@@ -1,0 +1,17 @@
+Michigan	Ontario
+Azilda	1550	2900	6	1
+Blind River	1183	1042	5	1
+Chapleau	2841	597	5	1
+Dowling	1591	2661	5	1
+Elliot Lake	1383	1367	6	1
+Espanola	1258	2234	6	1
+Gore Bay	913	1538	5	1
+Little Current	979	2075	5	1
+Lively	1433	2850	6	1
+Rayside-Balfour	1609	2792	6	1
+Spanish	1200	1650	4	1
+Thessalon	1250	433	5	1
+Tobermory	250	2334	5	1
+Alpena	62	567	6	0
+Hillman	59	99	4	0
+Rogers City	421	182	5	0

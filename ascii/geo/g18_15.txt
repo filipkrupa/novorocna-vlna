@@ -1,0 +1,78 @@
+Chuvash Republic	Kirov Oblast	Mariy-El Republic	Mordoviya Republic	Nizhny Novgorod Oblast	Tatarstan Republic	Ulyanovsk
+Zykovo	69	86	5	3
+Yurino	2294	1302	6	2
+Yoshkar-Ola	2639	2891	8	2
+Yazykovo	292	2389	6	6
+Yantikovo	1822	2910	5	0
+Yadrin	1941	1206	6	0
+Vurnary	1490	1965	6	0
+Voskresenskoye	2838	432	6	4
+Vorotynets	2061	865	6	4
+Vladimirskoye	2820	118	5	4
+Vilovatovo	2172	1601	5	2
+Veshkayma	50	2122	6	6
+Vasil’sursk	2131	1016	5	4
+Urmary	1679	2944	6	0
+Urazovka	1401	616	5	4
+Turgenevo	846	1330	6	3
+Tsivil’sk	1870	2479	6	0
+Surskoye	480	1721	6	6
+Staroye Drozhzhanoye	724	2557	5	5
+Spasskoye	1858	696	6	4
+Shumerlya	1501	1413	7	0
+Shikhazany	1560	2393	5	0
+Shemursha	887	2519	5	0
+Sergach	1528	457	7	4
+Semenovka	2647	2980	6	2
+Sechenovo	1224	889	6	4
+Saransk	185	172	8	3
+Sanchursk	2941	2250	6	1
+Romodanovo	420	340	6	3
+Poretskoye	1197	1329	6	0
+Pil’na	1554	918	6	4
+Orshanka	2917	2896	6	2
+Novocheboksarsk	2111	2478	8	0
+Nikolayevka	145	144	6	3
+Morgaushi	1964	1774	5	0
+Medvedevo	2634	2803	7	2
+Mayna	116	2621	6	6
+Mariinskiy Posad	2115	2718	6	0
+Lyskovo	2029	42	7	4
+Lyambir’	280	122	6	3
+Lukhovka	148	257	6	3
+Kugesi	2029	2293	6	0
+Krasnyye Chetai	1689	1139	5	0
+Krasnoarmeyskoye	1768	2172	6	0
+Krasnaya Gorka	1387	1109	5	4
+Koz’modem’yansk	2332	1561	7	2
+Komsomol'skoye	1257	2546	6	0
+Komsomol’skiy	445	831	6	3
+Kochkurovo	38	435	5	3
+Knyaginino	1822	35	6	4
+Kirya	1081	1861	5	0
+Kilemary	2778	1865	6	2
+Kemlya	693	259	6	3
+Karsun	198	1977	6	6
+Kanash	1510	2491	7	0
+Ishley	2023	2051	5	0
+Ibresi	1301	2038	6	0
+Gagino	1231	24	6	4
+Dubënki	447	1306	0	3
+Chufarovo	96	2337	5	6
+Cheboksary	2132	2246	8	0
+Chamzinka	405	788	6	3
+Buinsk	1195	2061	5	0
+Bol’shoye Nagatkino	519	2971	0	6
+Bol’shoye Ignatovo	1017	575	0	3
+Bol’shoye Boldino	1006	313	6	4
+Bol’shiye Berezniki	175	967	0	3
+Batyrevo	1068	2611	6	0
+Atyashevo	590	1125	0	3
+Atyashevo	564	1069	6	3
+Atemar	181	409	6	3
+Ardatov	845	1244	6	3
+Alikovo	1738	1755	5	0
+Alatyr’	842	1581	7	0
+Atlashevo	2012	2556	5	0
+Yalga	126	130	6	3
+Novyye Lapsary	2068	2214	6	0

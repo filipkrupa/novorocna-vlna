@@ -1,0 +1,26 @@
+Espírito Santo	Rio de Janeiro
+São José do Calçado	2975	346	6	0
+São José de Ubá	2642	57	6	1
+São João da Barra	2360	949	7	1
+São Fidélis	2354	253	7	1
+Rio das Ostras	1473	55	8	1
+Quissamã	1893	528	7	1
+Natividade	2958	27	6	1
+Mimoso do Sul	2936	634	7	0
+Marataizes	2957	1176	7	0
+Macaé	1615	217	8	1
+Itaperuna	2795	112	8	1
+Itapemirim	2989	1166	7	0
+Italva	2579	309	6	1
+Conceição de Macabu	1915	132	7	1
+Cardoso Moreira	2512	384	6	1
+Carapebus	1813	339	6	1
+Campos dos Goytacazes	2248	670	8	1
+Cambuci	2425	89	6	1
+Bom Jesus do Norte	2868	323	6	0
+Bom Jesus do Itabapoana	2866	320	7	1
+Armação dos Búzios	1253	118	7	1
+Apiacá	2846	432	6	0
+Presidente Kennedy	2901	953	6	0
+São Francisco de Itabapoana	2698	1039	7	1
+São Francisco de Itabapoana	2523	892	0	1

@@ -1,0 +1,6 @@
+Northern Territory
+Yirrkala	2745	1890	5	0
+Nhulunbuy	2818	1778	5	0
+Alyangula	1146	1421	5	0
+Galiwinku	2972	565	5	0
+Gapuwiyak	2497	811	5	0

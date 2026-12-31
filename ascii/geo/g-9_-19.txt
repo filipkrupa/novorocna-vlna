@@ -1,0 +1,128 @@
+Alto Paraná Department	Caaguazú Department	Caazapá	Canindeyú	Cordillera Department	Guairá	Itapúa	Misiones	Misiones Department	Paraguarí	Paraná	San Pedro Department
+Colonia Wanda	1027	2437	6	7
+San Vicente	383	2867	7	7
+San Pedro	378	2891	7	7
+Ruiz de Montoya	29	1949	5	7
+Puerto Rico	191	1979	6	7
+Puerto Piray	531	2293	6	7
+Puerto Pinares	573	2317	5	7
+Puerto Libertad	1080	2418	6	7
+Puerto Leoni	12	1834	5	7
+Puerto Iguazú	1401	2426	7	7
+Puerto Esperanza	977	2386	6	7
+Puerto Delicia	813	2408	5	7
+Montecarlo	432	2242	7	7
+Piray Kilómetro 18	481	2405	4	7
+Garuhapé	179	2042	6	7
+Eldorado	595	2382	7	7
+El Alcázar	286	2185	5	7
+María Magdalena	763	2397	5	7
+Caraguatay	394	2219	5	7
+Capioví	71	1942	6	7
+Andresito	1330	2954	6	7
+San Vicente	4	2523	7	7
+Nueve de Julio Kilómetro 20	585	2504	5	7
+Pozo Azul	654	2848	5	7
+Villa Roulet	557	2361	5	7
+Colonia Victoria	669	2379	5	7
+São Miguel do Iguaçu	1652	2762	7	10
+Santa Helena	2140	2667	7	10
+Pato Bragado	2374	2775	6	10
+Mercedes	2546	2838	6	10
+Medianeira	1705	2906	7	10
+Marechal Cândido Rondon	2444	2943	7	10
+Guaíra	2918	2754	7	10
+Foz do Iguaçu	1452	2412	8	10
+Diamante d’Oeste	2055	2896	6	10
+Entre Rios do Oeste	2294	2755	6	10
+Itaipulândia	1863	2698	6	10
+Missal	1908	2752	6	10
+Ramilândia	1880	2975	6	10
+Santa Terezinha de Itaipu	1560	2598	7	10
+São José das Palmeiras	2163	2936	6	10
+Serranópolis do Iguaçu	1620	2948	6	10
+Terra Roxa	2843	2903	6	10
+Yuty	386	753	6	2
+Yhú	1942	1077	5	1
+Villa Ygatimí	2876	1356	5	3
+Fulgencio Yegros	544	596	5	2
+Ybytymí	1241	197	4	9
+Yataity del Norte	2152	645	5	11
+Villarrica	1251	565	7	5
+Veinticinco de Diciembre	2300	450	5	11
+Valenzuela	1406	129	4	4
+Unión	2192	479	5	11
+Sapucaí	1333	48	5	9
+Santa Rosa	113	151	6	8
+Santa Rita	1204	1912	6	0
+Santa María	216	57	5	8
+Santa Elena	1586	202	5	4
+San Pedro del Paraná	166	793	6	6
+San Patricio	24	173	5	8
+San Juan Nepomuceno	888	1061	6	2
+San José de los Arroyos	1467	268	6	1
+San Joaquín	1971	957	5	1
+San Isidro de Curuguaty	2528	1308	6	3
+San Alberto	2033	2100	6	0
+Salto del Guairá	2937	2692	6	3
+Repatriación	1465	1008	6	1
+Quyquyhó	769	13	5	9
+Puerto Mayor Otaño	600	2300	6	6
+Primero de Marzo	1847	72	5	4
+Presidente Franco	1436	2389	7	0
+Pirapó	142	1456	5	6
+Ñumi	1049	670	5	5
+Nueva Londres	1596	451	5	1
+Natalio	243	1862	5	6
+Natalicio Talavera	1346	691	5	5
+Naranjal	1026	1813	5	0
+Ñacunday	983	2233	5	0
+Mbuyapey	781	242	5	9
+Mbutuý	2025	691	5	1
+Mbocayaty	1281	578	5	5
+Maciel	817	527	4	2
+Los Cedrales	1343	2277	5	0
+La Paloma del Espíritu Santo	2870	2386	6	3
+La Colmena	1114	159	5	9
+Doctor Juan Eulogio Estigarribia	1628	1295	7	1
+Iturbe	945	515	6	5
+Itakyry	2016	1851	5	0
+Itapúa Poty	370	1480	4	6
+Itapé	1148	386	5	5
+Itacurubí del Rosario	2465	176	6	11
+Itacurubí de la Cordillera	1538	147	5	4
+Isla Pucú	1691	101	5	4
+Independencia	1309	732	5	5
+Guajayvi	2467	596	5	11
+General Higinio Morínigo	1050	1083	5	2
+General Elizardo Aquino	2555	101	5	11
+General Artigas	65	778	6	6
+Fram	17	1117	6	6
+Félix Pérez Cardozo	1258	477	4	5
+Eusebio Ayala	1617	39	6	4
+Edelira	233	1721	5	6
+Doctor Juan Manuel Frutos	1616	1168	6	1
+Doctor Juan León Mallorquín	1569	1746	6	0
+Doctor Cecilio Báez	1931	757	5	1
+Corpus Christi	2920	2061	5	3
+Coronel Oviedo	1554	561	7	1
+Coronel Martínez	1241	384	5	5
+Yguazú	1539	1995	5	0
+Minga Porá	2125	2066	5	0
+Colonia Mauricio José Troche	1433	717	5	5
+Colonia General Alfredo Stroessner	1636	1293	6	1
+Katueté	2752	2240	6	3
+Ciudad del Este	1496	2349	8	0
+Chore	2814	417	0	11
+Carlos Antonio López	601	2243	5	6
+Carayaó	1802	601	5	1
+Caraguatay	1762	173	5	4
+Capiibary	2268	979	5	11
+Caazapá	803	632	7	2
+Caaguazú	1529	984	7	1
+Buena Vista	813	917	5	2
+Tomás Romero Pereira	469	1740	6	6
+Alto Verá	247	1232	4	6
+Abaí	962	1053	5	2
+Nueva Esperanza	2492	2145	6	3
+Colonia San Lorenzo	507	2200	5	6

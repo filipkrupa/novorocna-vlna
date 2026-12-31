@@ -1,0 +1,24 @@
+Galguduud	Mudug	Somali	Sool	Togdheer
+Waal	887	1215	7	2
+Fadhigaradle	176	299	7	2
+Warder	974	341	8	2
+Gashamo Hawd Somali Ethiopia	2120	346	5	2
+El Bahay	347	478	7	2
+Raqo	419	853	7	2
+Golwayn	507	835	7	2
+Qorof	582	1433	7	2
+Lasoano	255	385	7	2
+Neefkuceliye	555	390	7	2
+Yamarugley	808	1085	7	2
+Duuban	680	1066	6	2
+Digih Habar Es	443	983	7	2
+Yagoori	2752	1964	6	3
+Gaalkacyo	770	2431	7	1
+Dhummay	2331	2064	5	3
+Ceek	2999	358	6	4
+Adado	136	1628	0	0
+Cabudwaaq	246	1225	8	0
+Buhodle	2231	1327	6	4
+Laascaanood	2477	2360	7	3
+Saaxo	773	1797	7	1
+Dhabad	432	1462	7	0

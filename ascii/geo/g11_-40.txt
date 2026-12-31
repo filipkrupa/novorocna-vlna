@@ -1,0 +1,338 @@
+California
+Fillmore	1399	1082	6	0
+South Taft	2135	544	5	0
+Acton	1470	1803	6	0
+Adelanto	1583	2591	7	0
+Agoura	1143	1262	7	0
+Agoura Hills	1136	1225	7	0
+Agua Dulce	1496	1674	5	0
+Alhambra	1095	1873	7	0
+Aliso Viejo	565	2273	7	0
+Alondra Park	889	1669	6	0
+Alpaugh	2888	513	5	0
+Alta Sierra	2731	1446	6	0
+Altadena	1190	1869	7	0
+Anaheim	835	2085	8	0
+Apple Valley	1501	2814	7	0
+Arcadia	1140	1965	7	0
+Artesia	866	1917	6	0
+Arvin	2209	1172	7	0
+Avalon	343	1672	6	0
+Avocado Heights	1036	2009	6	0
+Azusa	1134	2092	7	0
+Bakersfield	2373	981	8	0
+Baldwin Park	1085	2039	7	0
+Barstow	1899	2977	7	0
+Barstow Heights	1870	2944	7	0
+Bear Valley Springs	2159	1372	6	0
+Bell	978	1813	7	0
+Bell Gardens	965	1849	7	0
+Bellflower	882	1883	7	0
+Bloomington	1070	2604	7	0
+Bodfish	2588	1508	5	0
+Bonsall	289	2774	6	0
+Boron	1999	2350	5	0
+Bradbury	1147	2029	5	0
+Brea	917	2100	7	0
+Buena Park	868	2002	7	0
+Burbank	1181	1691	8	0
+Buttonwillow	2401	530	5	0
+California City	2126	2014	6	0
+Calimesa	1004	2938	6	0
+Camarillo	1216	962	7	0
+Canyon Lake	685	2727	6	0
+Carlsbad	158	2649	8	0
+Carpinteria	1399	482	6	0
+Carson	831	1718	7	0
+Castaic	1489	1377	6	0
+Cerritos	858	1935	7	0
+Channel Islands Beach	1158	777	5	0
+Charter Oak	1103	2154	6	0
+China Lake Acres	2641	2236	5	0
+Chino	1012	2311	7	0
+Chino Hills	994	2241	7	0
+Citrus	1115	2108	6	0
+Claremont	1097	2280	7	0
+Colton	1074	2686	7	0
+Commerce	1001	1840	6	0
+Compton	896	1780	7	0
+Corona	875	2434	8	0
+Costa Mesa	641	2081	8	0
+Coto De Caza	604	2413	6	0
+Covina	1090	2110	7	0
+Crestline	1242	2714	6	0
+Cudahy	961	1815	7	0
+Cypress	817	1963	7	0
+Dana Point	467	2302	7	0
+Del Aire	916	1630	6	0
+Delano	2769	753	7	0
+Desert View Highlands	1591	1847	5	0
+Diamond Bar	1029	2190	7	0
+Downey	940	1867	8	0
+Duarte	1139	2023	7	0
+Ducor	2892	953	4	0
+Dustin Acres	2219	609	4	0
+Earlimart	2884	728	6	0
+East Rancho Dominguez	898	1805	6	0
+East La Mirada	924	2011	6	0
+East Los Angeles	1024	1828	8	0
+East Pasadena	1138	1926	6	0
+El Cerrito Corona	841	2477	6	0
+El Monte	1069	1972	8	0
+El Rio	1236	836	6	0
+El Segundo	919	1584	6	0
+Encinitas	37	2708	7	0
+Escondido	119	2914	8	0
+Fallbrook	376	2749	7	0
+Fontana	1092	2565	8	0
+Ford City	2154	544	6	0
+Fountain Valley	709	2046	7	0
+Frazier Park	1823	1055	5	0
+Fuller Acres	2300	1088	5	0
+Fullerton	870	2075	8	0
+Garden Grove	774	2059	8	0
+Gardena	888	1691	7	0
+Glen Avon	1012	2515	7	0
+Glendale	1143	1745	8	0
+Glendora	1136	2135	7	0
+Golden Hills	2142	1510	6	0
+Goleta	1436	172	7	0
+Good Hope	765	2733	6	0
+Grand Terrace	1034	2686	6	0
+Green Acres	738	2924	5	0
+Green Valley	1622	1586	5	0
+Greenacres	2383	890	6	0
+Greenfield	2269	997	6	0
+Hacienda Heights	993	2031	7	0
+Hawaiian Gardens	831	1927	6	0
+Hawthorne	916	1647	7	0
+Hermosa Beach	862	1600	7	0
+Hesperia	1426	2699	7	0
+Hidden Hills	1160	1348	5	0
+Hidden Meadows	225	2887	5	0
+Highgrove	1016	2667	6	0
+Highland	1128	2791	7	0
+Home Gardens	878	2479	6	0
+Homeland	743	2891	6	0
+Huntington Beach	660	2001	8	0
+Huntington Park	982	1775	7	0
+Inglewood	962	1647	8	0
+Inyokern	2647	2187	5	0
+Irvine	669	2177	8	0
+Irwindale	1107	2065	5	0
+Isla Vista	1413	139	7	0
+Kernville	2755	1575	5	0
+La Cañada Flintridge	1199	1812	7	0
+La Habra	932	2054	7	0
+La Habra Heights	961	2049	6	0
+La Mirada	917	1988	7	0
+La Palma	846	1953	6	0
+La Puente	1020	2050	7	0
+La Verne	1101	2232	7	0
+Ladera Ranch	571	2364	7	0
+Laguna Beach	542	2217	7	0
+Laguna Hills	613	2287	7	0
+Laguna Niguel	523	2292	7	0
+Laguna Woods	610	2275	6	0
+Lake Arrowhead	1248	2811	6	0
+Lake Elsinore	668	2673	7	0
+Lake Forest	647	2311	7	0
+Lake Hughes	1677	1555	4	0
+Lake Isabella	2618	1527	5	0
+Lake Los Angeles	1612	2172	6	0
+Lake of the Woods	1817	1004	5	0
+Lakeland Village	639	2656	6	0
+Lakeview	839	2882	5	0
+Lakewood	854	1866	7	0
+Lamont	2260	1086	6	0
+Lancaster	1698	1863	8	0
+Las Flores	588	2373	6	0
+Lawndale	887	1647	7	0
+Lebec	1842	1135	5	0
+Lennox	938	1647	7	0
+Lenwood	1877	2896	5	0
+Leona Valley	1618	1712	5	0
+Littlerock	1521	2016	5	0
+Loma Linda	1048	2739	7	0
+Lomita	792	1685	7	0
+Long Beach	767	1811	8	0
+Los Alamitos	803	1927	6	0
+Los Angeles	1052	1756	9	0
+Los Serranos	973	2292	6	0
+Lost Hills	2616	306	5	0
+Lynwood	930	1789	7	0
+Lytle Creek	1259	2500	4	0
+Malibu	1026	1220	6	0
+Manhattan Beach	885	1589	7	0
+Maricopa	2059	599	5	0
+Mayflower Village	1115	1990	6	0
+Maywood	987	1815	7	0
+McFarland	2678	771	6	0
+Mead Valley	833	2704	6	0
+Meiners Oaks	1447	721	5	0
+Menifee	728	2854	7	0
+Mentone	1070	2866	6	0
+Jurupa Valley	993	2484	7	0
+Mira Monte	1434	715	6	0
+Mission Canyon	1451	287	5	0
+Mission Viejo	600	2328	7	0
+Mojave	2052	1826	6	0
+Monrovia	1148	2001	7	0
+Montclair	1078	2310	7	0
+Montebello	1009	1895	7	0
+Montecito	1437	368	6	0
+Monterey Park	1063	1877	7	0
+Moorpark	1286	1118	7	0
+Moreno Valley	938	2769	8	0
+Mountain Mesa	2639	1594	5	0
+Murrieta	554	2786	8	0
+Muscoy	1154	2656	6	0
+New Cuyama	1947	315	4	0
+Newport Beach	619	2071	7	0
+Norco	931	2451	7	0
+North Edwards	2017	2167	5	0
+North El Monte	1103	1976	5	0
+Norwalk	902	1918	8	0
+Nuevo	801	2854	6	0
+Oak Hills	1383	2619	6	0
+Oak Park	1179	1237	6	0
+Oak View	1400	700	6	0
+Oceanside	196	2621	8	0
+Oildale	2420	980	7	0
+Ojai	1448	757	6	0
+Ontario	1063	2349	8	0
+Orange	788	2147	8	0
+Oxnard	1197	823	8	0
+Palmdale	1579	1884	8	0
+Palos Verdes Estates	801	1608	6	0
+Paramount	889	1840	7	0
+Pasadena	1148	1855	8	0
+Pedley	975	2524	6	0
+Perris	783	2771	7	0
+Phelan	1426	2428	6	0
+Pico Rivera	983	1903	7	0
+Pine Mountain Club	1846	850	5	0
+Piru	1415	1206	5	0
+Pixley	2969	708	5	0
+Piñon Hills	1433	2353	6	0
+Placentia	872	2130	7	0
+Pomona	1055	2248	8	0
+Port Hueneme	1148	805	7	0
+Quartz Hill	1645	1782	6	0
+Rainbow	410	2852	5	0
+Rancho Cucamonga	1106	2407	8	0
+Rancho Palos Verdes	744	1613	7	0
+Rancho Santa Fe	20	2797	5	0
+Rancho Santa Margarita	641	2397	7	0
+Redlands	1056	2817	7	0
+Redondo Beach	849	1612	7	0
+Rialto	1106	2630	8	0
+Richgrove	2797	892	5	0
+Ridgecrest	2622	2329	7	0
+Riverside	953	2604	8	0
+Rolling Hills	757	1642	5	0
+Rolling Hills Estates	788	1642	6	0
+Rosamond	1864	1837	6	0
+Rosedale	2384	855	6	0
+Rosemead	1081	1927	7	0
+Rossmoor	786	1915	6	0
+Rowland Heights	976	2095	7	0
+Rubidoux	996	2594	7	0
+Running Springs	1208	2891	6	0
+San Antonio Heights	1156	2344	5	0
+San Bernardino	1108	2710	8	0
+San Clemente	427	2388	7	0
+San Dimas	1107	2193	7	0
+San Gabriel	1096	1894	7	0
+San Juan Capistrano	502	2337	7	0
+San Marcos	143	2834	7	0
+San Marino	1121	1894	6	0
+Santa Ana	746	2132	8	0
+Santa Barbara	1421	302	7	0
+Santa Clarita	1392	1457	8	0
+Santa Fe Springs	947	1915	6	0
+Santa Monica	1019	1509	7	0
+Santa Paula	1354	941	7	0
+Saticoy	1283	850	5	0
+Seal Beach	741	1895	7	0
+Searles Valley	2767	2596	5	0
+Sedco Hills	642	2709	5	0
+Shafter	2501	728	6	0
+Sierra Madre	1162	1947	6	0
+Signal Hill	804	1832	6	0
+Simi Valley	1269	1219	8	0
+Smith Corner	2478	721	4	0
+South El Monte	1052	1953	7	0
+South Gate	955	1788	7	0
+South Pasadena	1116	1850	7	0
+South San Gabriel	1049	1905	6	0
+South San Jose Hills	1013	2095	7	0
+South Whittier	950	1961	7	0
+Squirrel Mountain Valley	2623	1590	4	0
+Stallion Springs	2089	1357	5	0
+Stanton	803	2007	7	0
+Summerland	1421	403	5	0
+Sunnyslope	1012	2567	6	0
+Taft	2142	543	6	0
+Taft Heights	2135	527	5	0
+Tehachapi	2132	1551	6	0
+Temecula	494	2852	8	0
+Temple City	1107	1942	7	0
+Terra Bella	2962	956	5	0
+Thousand Oaks	1171	1162	8	0
+Topanga	1094	1399	6	0
+Toro Canyon	1420	433	5	0
+Torrance	836	1659	8	0
+Trabuco Canyon	663	2410	5	0
+Tustin	746	2174	7	0
+North Tustin	764	2206	7	0
+Upland	1098	2352	7	0
+Val Verde	1445	1342	5	0
+Valencia	1444	1390	8	0
+Valinda	1045	2056	7	0
+Valley Acres	2206	593	4	0
+Valley Center	218	2966	6	0
+Ventura	1278	707	7	0
+Victorville	1536	2709	8	0
+Villa Park	814	2187	6	0
+Vincent	1501	1884	6	0
+Vista	200	2757	8	0
+Walnut	1020	2135	7	0
+Walnut Park	968	1775	6	0
+Weedpatch	2238	1085	5	0
+Weldon	2666	1710	5	0
+West Athens	923	1697	6	0
+West Carson	822	1707	7	0
+West Rancho Dominguez	894	1729	6	0
+West Covina	1069	2061	8	0
+West Puente Valley	1052	2032	7	0
+Westlake Village	1146	1194	6	0
+Westminster	759	1993	7	0
+Westmont	941	1698	7	0
+Whittier	979	1967	7	0
+Wildomar	599	2720	7	0
+Willowbrook	917	1745	7	0
+Winchester	707	2916	5	0
+Wofford Heights	2707	1544	5	0
+Woodcrest	882	2643	6	0
+Wrightwood	1361	2367	6	0
+Yorba Linda	889	2187	7	0
+Yucaipa	1034	2957	7	0
+Wasco	2594	659	7	0
+Stevenson Ranch	1390	1426	6	0
+Hidden Trails	139	2977	5	0
+Camp Pendleton North	315	2684	6	0
+Camp Pendleton South	228	2621	6	0
+Edwards Air Force Base	1916	2065	5	0
+March Air Force Base	892	2737	5	0
+Florence-Graham	968	1756	7	0
+La Crescenta-Montrose	1232	1765	7	0
+Vincent	1098	2076	6	0
+West Whittier-Los Nietos	976	1931	7	0
+Meadowbrook	726	2715	5	0
+Sun Village	1560	2043	6	0
+Teviston	2929	722	5	0
+Eastvale	964	2436	7	0
+Silver Lakes	1746	2659	6	0
+Spring Valley Lake	1494	2732	6	0
+Turtle Rock	643	2190	6	0

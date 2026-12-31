@@ -1,0 +1,89 @@
+Anse-la-Raye	Carriacou and Petite Martinique	Castries	Charlotte Parish	Choiseul	Dennery	Grenadines Parish	Gros-Islet	Laborie	Martinique	Micoud	Saint Andrew Parish	Saint David Parish	Saint George Parish	Saint John Parish	Saint Mark Parish	Saint Patrick Parish	Soufrière	Vieux-Fort
+Victoria	190	1293	5	15
+Upper La Taste	193	1382	5	16
+Tivoli	173	1384	4	11
+Sauteurs	218	1361	5	16
+Saint George's	53	1248	6	13
+Saint David’s	49	1331	5	12
+Hillsborough	483	1544	5	1
+Grenville	123	1375	5	11
+Grand Roy	132	1255	5	14
+Gouyave	165	1270	5	14
+Vieux Fort	1717	2050	6	18
+Soufrière	1856	1943	5	17
+Praslin	1875	2103	5	10
+Morne Doudon	2010	2028	5	2
+Mon Repos	1860	2098	5	10
+Monchy	2053	2070	5	7
+Micoud	1817	2100	5	10
+La Resource	1745	2042	5	18
+La Pointe	1846	2098	5	10
+Laborie	1750	2017	6	8
+L’Abbayée	1927	2028	5	2
+Gros Islet	2067	2050	7	7
+Forestière	1959	2037	5	2
+Dennery	1914	2109	6	5
+Corinthe	2045	2039	5	7
+Ciceron	1990	1992	5	2
+Choiseul	1773	1951	6	4
+Castries	1996	1994	7	2
+Cap Estate	2100	2057	4	7
+Cantonement	1753	2025	5	18
+Canaries	1902	1935	5	0
+Cabiche	2004	2052	5	2
+Bisee	2024	2026	6	2
+Bexon	1953	2022	5	2
+Balata	2014	2044	5	2
+Augier	1763	2021	5	18
+Anse La Raye	1946	1961	5	0
+Anse Ger	1798	2084	5	10
+Bocage	1989	2028	5	2
+Beauséjour	2075	2056	5	7
+Grande Rivière	2033	2047	5	7
+Pierrot	1771	2056	5	18
+Ti Rocher	1817	2070	5	10
+Au Leon	1946	2092	5	5
+Schoelcher	2618	1901	0	9
+Saint-Pierre	2743	1825	6	9
+Saint-Joseph	2671	1961	6	9
+Sainte-Marie	2784	2008	7	9
+Sainte-Luce	2468	2079	6	9
+Sainte-Anne	2435	2119	6	9
+Rivière-Pilote	2487	2097	6	9
+Le Vauclin	2545	2162	6	9
+Les Trois-Îlets	2539	1966	6	9
+Saint-Esprit	2550	2067	6	9
+Le Robert	2678	2058	7	9
+Le Morne-Rouge	2776	1864	6	9
+Le Marin	2472	2130	6	9
+Le Lorrain	2833	1944	6	9
+Le Lamentin	2613	2000	7	9
+Le François	2615	2097	7	9
+La Trinité	2738	2037	6	9
+L'Ajoupa-Bouillon	2821	1883	5	9
+Le Gros-Morne	2700	2000	6	9
+Grand'Rivière	2874	1820	4	9
+Fort-de-France	2604	1926	7	9
+Ducos	2575	2025	6	9
+Basse-Pointe	2869	1885	6	9
+Vermont	1204	1775	4	11
+Rosehall	1273	1758	5	12
+Questelles	1176	1751	5	11
+Port Elizabeth	1011	1765	5	6
+Peruvian Vale	1177	1856	5	3
+New Montrose	1163	1769	5	11
+Layou	1202	1730	4	11
+Kingstown	1155	1773	7	13
+Greiggs	1211	1837	5	3
+Georgetown	1281	1882	5	3
+Dovers	892	1815	4	6
+Chateaubelair	1291	1760	5	12
+Byera Village	1256	1880	5	3
+Biabou	1194	1861	5	3
+Barrouallie	1237	1727	5	16
+Edinboro	1160	1764	4	11
+Redemption	1164	1771	5	11
+Calliaqua	1129	1808	7	13
+Petit Bordel	1287	1755	5	12
+Diamond	1141	1832	5	13
+Friendly Village	1228	1872	5	3

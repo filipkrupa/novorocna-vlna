@@ -1,0 +1,31 @@
+Incheon	Nampo	North Hwanghae	Pyongyang	South Hwanghae	South Pyongan
+Ryonggang-ŭp	2856	2424	6	1
+Ŭnch’ŏn-ŭp	2566	2427	7	4
+Ŭllyul	2514	2190	8	4
+T’aet’an-ŭp	2088	2298	7	4
+Sŭngho 1-tong	2991	2978	7	3
+Songnim-ni	2763	2641	8	2
+Songhwa	2360	2137	7	4
+Sinwŏn-ŭp	2235	2762	7	4
+Sinch’ŏn-ŭp	2353	2484	8	4
+Sariwŏn-si	2507	2756	8	2
+Samch’ŏn	2359	2326	7	4
+Pyŏksŏng-ŭp	2047	2557	6	4
+Ongjin	1935	2362	7	4
+Namp’o	2737	2408	8	1
+Man’gyŏngdae-ri	2992	2659	8	3
+Kwail-ŭp	2446	2019	7	4
+Kangsŏn	2936	2581	8	5
+Kangnyŏng	1907	2510	8	4
+Hwangju-ŭp	2670	2776	7	2
+Twimoraet’ŏ	2996	2690	6	3
+Hŭkkyo-ri	2799	2792	7	2
+Haeju	2041	2715	8	4
+Chunghwa	2864	2800	7	3
+Ch’ŏngdan-ŭp	1970	2938	8	4
+Changyŏn	2251	2096	7	4
+Chaeryŏng-ŭp	2399	2616	7	4
+Chaeryŏng-ni	2736	2231	8	5
+Ayang-ni	2247	2795	6	4
+Anak	2511	2494	7	2
+Baengnyeongdo	1951	1673	6	0

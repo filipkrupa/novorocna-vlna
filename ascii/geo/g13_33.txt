@@ -1,0 +1,28 @@
+Gansu	Inner Mongolia
+Xinba	158	407	0	0
+Qingshui	383	133	0	0
+Nanhua	317	783	0	0
+Minghai	500	417	0	0
+Luocheng	683	554	0	0
+Lianhua	633	100	0	0
+Hongyazi	154	302	0	0
+Heiquan	517	617	0	0
+Gaotai Chengguanzhen	345	800	0	0
+Dongba	1173	3	0	0
+Xinhua	200	1000	0	0
+Wujiang	17	1467	0	0
+Shajing	100	1267	0	0
+Shahe	142	1178	0	0
+Nurigai	494	2080	0	1
+Liaoquan	350	1033	0	0
+Jing’an	104	1411	0	0
+Ehen Hudag	211	2669	6	1
+Banqiao	295	1315	0	0
+Dalain Hob	2965	2064	6	1
+Jiji	1146	398	0	0
+Bayanbaogede	2232	1478	0	1
+Jirigalangtu	2944	2129	0	1
+Gurinai	1654	2400	0	1
+Saihantaolai	2880	1613	0	1
+Pingshanhu	164	1829	0	0
+Sanzha	3	1493	0	0

@@ -1,0 +1,5 @@
+Tomsk Oblast
+Pervomayskoye	75	2241	6	0
+Krasnyy Yar	127	530	5	0
+Belyy Yar	1443	1045	6	0
+Orekhovo	222	2686	4	0

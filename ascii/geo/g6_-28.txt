@@ -1,0 +1,59 @@
+	Bodden Town	East End	George Town	North Side	West Bay
+Whitehall Estates	1313	2618	6	0
+West Bay	1382	2607	6	5
+Water Ground	1376	2600	6	0
+Vicksville	1378	2584	6	0
+Upper Land	1363	2613	6	0
+Tropical Gardens	1291	2651	6	0
+Town Hall Crescent	1375	2593	5	0
+The Mountain	1331	2801	6	0
+The Common	1379	2599	6	0
+Spotts	1274	2687	6	0
+Savannah Acres	1280	2700	6	0
+Savannah	1281	2701	6	0
+Sand Bluff	1318	2912	6	0
+Saint James	1267	2711	6	0
+Red Bay Estate	1287	2659	6	0
+Prospect Park	1281	2670	6	0
+Prospect	1280	2667	6	0
+Pedro	1276	2725	6	0
+Pease Bay	1288	2758	6	0
+Omega Gardens	1292	2673	6	0
+Old Stores	1393	2606	5	0
+Old Man Bay	1344	2823	6	0
+North Ward	1284	2729	6	0
+North Sound Estates	1293	2698	6	0
+North Side	1351	2791	5	4
+Newlands	1285	2698	6	0
+Mount Pleasant	1383	2609	6	0
+Midland Acres	1299	2779	6	0
+Lower Valley	1280	2716	6	0
+Hutland	1349	2787	6	0
+High Rock Estates	1299	2853	6	0
+High Rock	1295	2868	6	0
+Hell	1380	2593	5	0
+Half Way Pond	1287	2628	6	0
+Half Moon Bay	1297	2849	6	0
+Gun Bay	1311	2908	6	0
+George Town	1287	2626	7	3
+Further Ground	1341	2801	6	0
+Frank Sound	1302	2818	6	0
+East End	1300	2883	5	2
+Dusty Place	1379	2605	6	0
+Driftwood Village	1353	2754	6	0
+Coral Gables	1373	2586	6	0
+Colliers	1341	2908	6	0
+Channel Land	1344	2782	6	0
+Cayman Palms	1278	2730	6	0
+Brinkleys	1349	2759	6	0
+Breezy Castle	1296	2639	6	0
+Breakers	1296	2802	6	0
+Botabano	1377	2615	6	0
+Bodden Town	1276	2746	6	1
+Blakes	1303	2902	6	0
+Birch Tree Hill	1385	2600	6	0
+Belford Estates	1285	2754	6	0
+Battle Ground	1377	2605	6	0
+Ally Land	1341	2881	6	0
+Rum Point	1364	2739	5	0
+Seven Miles	1334	2619	5	0

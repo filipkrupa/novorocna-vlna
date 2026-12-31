@@ -1,0 +1,4 @@
+Alaska
+Dillingham	2040	542	5	0
+Naknek	1728	1986	4	0
+New Stuyahok	2453	1688	4	0

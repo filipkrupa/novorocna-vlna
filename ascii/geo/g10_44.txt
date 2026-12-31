@@ -1,0 +1,8 @@
+Ehime	Kochi
+Sukumo	2933	733	6	1
+Shimoda	2946	986	7	1
+Nakamura	2983	933	7	1
+Hiromi	2833	717	6	1
+Funagatōge	2917	833	5	1
+Mishōhirajō	2964	566	7	0
+Tosashimizu	2784	963	6	1

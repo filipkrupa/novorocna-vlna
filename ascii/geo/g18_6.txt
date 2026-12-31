@@ -1,0 +1,158 @@
+Kaliningrad Oblast	Klaipėda County	Pomerania	Warmia-Masuria
+Nida	1309	2997	5	1
+Pieniężno	236	2128	5	3
+Orneta	115	2133	6	3
+Miłakowo	9	2071	5	3
+Lubomino	67	2240	5	3
+Lidzbark Warmiński	126	2580	6	3
+Lelkowo	325	2225	5	3
+Janikowo	222	2461	4	3
+Górowo Iławeckie	286	2489	6	3
+Bisztynek	86	2902	5	3
+Bartoszyce	254	2808	7	3
+Żukowo	342	365	6	2
+Żelistrzewo	678	417	5	2
+Zduny	12	626	4	2
+Władysławowo	791	401	6	2
+Wiślinka	336	796	5	2
+Wierzchucino	788	3	5	2
+Wejherowo	606	236	7	2
+Trąbki Wielkie	171	540	5	2
+Tolkmicko	320	1527	5	3
+Tczew	92	778	7	2
+Szemud	487	223	5	2
+Swarzewo	762	398	5	2
+Suchy Dąb	208	767	5	2
+Suchacz	286	1445	5	3
+Subkowy	2	769	5	2
+Strzelno	786	325	5	2
+Straszyn	272	581	5	2
+Stegna	327	1113	5	2
+Stare Pole	57	1209	5	2
+Sopot	442	560	7	2
+Somonino	276	199	5	2
+Skarszewy	69	444	6	2
+Rybno	684	86	4	2
+Rusocin	229	627	5	2
+Rumia	571	388	7	2
+Rokitnica	274	685	5	2
+Rewa	633	509	5	2
+Reda	605	347	6	2
+Puck	718	408	6	2
+Pszczółki	173	698	6	2
+Przywidz	195	321	5	2
+Przodkowo	380	288	5	2
+Przejazdowo	327	744	4	2
+Pruszcz Gdański	262	636	7	2
+Pręgowo	254	480	5	2
+Pogórze	564	482	5	2
+Pierwoszyno	597	500	4	2
+Pępowo	372	387	5	2
+Pasłęk	62	1659	6	3
+Ostrowo	825	244	4	2
+Ostaszewo	213	951	5	2
+Osowa	431	467	6	2
+Orle	640	171	5	2
+Oliwa	407	554	6	2
+Nowy Staw	136	1009	6	2
+Nowy Dwór Gdański	213	1118	6	2
+Nowa Karczma	133	202	5	2
+Mrzezino	654	430	5	2
+Mosty	612	496	5	2
+Młynary	187	1721	5	3
+Miłoradz	14	918	5	2
+Mikoszewo	333	967	4	2
+Matarnia	386	473	6	2
+Marzęcino	235	1235	4	2
+Markusy	50	1400	4	3
+Malbork	36	1027	7	2
+Luzino	566	109	6	2
+Lublewo Gdańskie	285	504	5	2
+Lubieszewo	190	1037	5	2
+Lisewo Malborskie	97	829	5	2
+Liniewo	77	227	5	2
+Lichnowy	115	914	5	2
+Łęgowo	226	643	5	2
+Łapalice	346	129	5	2
+Krynica Morska	381	1444	5	2
+Krokowa	779	162	5	2
+Kowale	310	561	5	2
+Kosakowo	589	485	5	2
+Koleczkowo	486	344	5	2
+Kolbudy	270	466	5	2
+Kokoszki	356	491	6	2
+Kmiecin	189	1148	5	2
+Kąty Rybackie	340	1230	4	2
+Karwia	829	210	5	2
+Kartuzy	334	197	6	2
+Kamiennik Wielki	185	1545	4	3
+Wielki Kack	468	488	6	2
+Juszkowo	257	602	5	2
+Jastrzębia Góra	831	313	5	2
+Jastarnia	698	677	6	2
+Jantar	336	1033	5	2
+Hel	604	804	6	2
+Gronowo Górne	139	1460	5	3
+Gronowo Elbląskie	86	1306	5	3
+Grabowo Kościerskie	168	147	5	2
+Gościcino	605	155	6	2
+Góra	632	116	4	2
+Gnieżdżewo	747	379	5	2
+Gniewino	717	17	5	2
+Gdynia	519	532	8	2
+Gdańsk	352	649	8	2
+Garcz	348	102	5	2
+Frombork	358	1680	5	3
+Elbląg	152	1409	8	3
+Drewnica	288	957	5	2
+Dębogórze	591	459	5	2
+Czarlin	52	762	5	2
+Cieplewo	234	652	4	2
+Chwaszczyno	444	419	5	2
+Chmielno	325	99	5	2
+Chłapowo	804	374	5	2
+Cedry Wielkie	247	846	5	2
+Braniewo	380	1820	6	3
+Borkowo Łostowickie	299	595	4	2
+Bolszewo	618	176	6	2
+Bojano	471	384	5	2
+Banino	392	406	5	2
+Sztutowo	327	1179	5	2
+Rotmanka	274	604	5	2
+Aniołki	359	633	6	2
+Krakowiec-Górki Zachodnie	361	751	5	2
+Nowy Port	402	668	6	2
+Orunia-Św. Wojciech-Lipce	315	637	6	2
+Przymorze Małe	410	578	6	2
+Przymorze Wielkie	412	598	7	2
+Strzyża	386	586	6	2
+Ujeścisko-Łostowice	324	603	7	2
+VII Dwór	393	574	6	2
+Wyspa Sobieszewska	333	891	5	2
+Zaspa-Młyniec	391	598	6	2
+Zaspa-Rozstaje	397	613	6	2
+Żabianka-Wejhera-Jelitkowo-Tysiąclecia	423	574	6	2
+Neuhof	116	2544	0	3
+Zelenogradsk	959	2477	6	0
+Volochayevskoye	700	2220	5	0
+Svetlyy	675	2135	7	0
+Svetlogorsk	940	2155	6	0
+Rybachiy	1155	2852	5	0
+Primorsk	739	2006	5	0
+Pionerskiy	951	2227	6	0
+Nizov’ye	702	2738	4	0
+Lesnoy	1013	2617	4	0
+Ladushkin	570	2171	6	0
+Khrabrovo	897	2580	5	0
+Kaliningrad	706	2511	8	0
+Gvardeyskoye	486	2636	4	0
+Gur’yevsk	773	2605	6	0
+Bagrationovsk	387	2644	6	0
+Bol'shoe Isakovo	718	2603	5	0
+Maloye Isakovo	733	2584	5	0
+Yuzhnyy	548	2598	5	0
+Yantarnyy	871	1940	6	0
+Mamonovo	464	1938	6	0
+Donskoye	938	1968	5	0
+Baltiysk	655	1909	7	0
+Vzmorye	696	2236	5	0

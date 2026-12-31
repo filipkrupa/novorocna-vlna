@@ -1,0 +1,5 @@
+Ontario	Quebec
+Chisasibi	2783	2100	6	1
+Moose Factory	267	384	5	0
+Moosonee	279	365	5	0
+Waskaganish	483	2250	5	1

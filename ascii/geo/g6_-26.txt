@@ -1,0 +1,102 @@
+Camagüey	Clarendon	Granma Province	Guantánamo Province	Holguín Province	Las Tunas Province	Manchester	Portland Parish	Saint Andrew Parish	Saint Ann Parish	Saint Catherine Parish	Saint James Parish	Saint Mary Parish	Santiago de Cuba Province	St. Elizabeth	Trelawny Parish	Westmoreland
+Yara	2274	1048	7	2
+San Germán	2600	1865	7	4
+Santiago de Cuba	2023	2178	9	13
+Santa Cruz del Sur	2715	4	7	0
+San Luis	2188	2150	7	13
+Sagua de Tánamo	2583	2759	6	4
+Río Guayabal de Yateras	2367	2983	7	3
+Río Cauto	2560	1083	7	2
+Pilón	1906	678	7	2
+Palma Soriano	2211	2006	8	13
+Niquero	2046	420	6	2
+Media Luna	2142	564	6	2
+Mayarí	2655	2321	0	4
+Manzanillo	2342	881	8	2
+Las Tunas	2961	1048	8	5
+Jobabo	2969	1701	6	4
+Jobabo	2910	715	7	5
+Jiguaní	2368	1571	7	2
+Holguín	2887	1737	8	4
+Guisa	2256	1461	6	2
+Guantánamo	2144	2791	8	3
+El Cobre	2050	2053	6	13
+Cueto	2649	2070	7	4
+Contramaestre	2299	1755	7	13
+Colombia	2986	574	7	5
+Cayo Mambí	2664	2731	0	4
+Cauto Cristo	2557	1527	7	2
+Campechuela	2233	721	7	2
+Calixto	2920	1130	0	5
+Cacocum	2737	1674	7	4
+Buey Arriba	2172	1244	0	2
+Bayamo	2374	1357	8	2
+Bartolomé Masó	2167	1056	7	2
+Banes	2961	2277	7	4
+Báguano	2752	1974	0	4
+Antilla	2832	2264	0	4
+Amancio	2829	421	7	5
+Segundo Frente	2414	2504	0	13
+Naval Station Guantanamo Bay	1916	2856	6	3
+Sherwood Content	391	372	5	15
+Williamsfield	67	533	5	6
+Whitehouse	93	33	5	16
+Wakefield	412	278	5	15
+Ulster Spring	315	479	5	15
+Tower Hill	13	1349	6	8
+Stony Hill	77	1210	6	8
+Siloah	167	297	5	14
+Santa Cruz	53	302	6	14
+Saint Ann’s Bay	436	799	6	9
+Runaway Bay	460	664	6	9
+Riversdale	166	1036	6	10
+Richmond	255	1112	5	12
+Porus	35	588	6	6
+Port Maria	368	1111	6	12
+Port Antonio	179	1548	6	7
+Point Hill	90	892	6	10
+Oracabessa	403	1054	6	12
+Ocho Rios	408	897	7	9
+Moore Town	78	1574	5	7
+Montego Bay	471	81	7	11
+Moneague	276	888	5	9
+Mavis Bank	31	1342	5	8
+Maroon Town	345	205	5	11
+Mandeville	42	493	7	6
+Manchioneal	44	1723	5	7
+Maggotty	161	235	5	14
+Lucky Hill	310	985	5	12
+Lluidas Vale	128	851	5	10
+Linstead	137	968	7	10
+Lacovia	94	231	5	14
+Kellits	173	769	5	1
+Islington	309	1145	5	12
+Hope Bay	199	1435	5	7
+Half Way Tree	12	1201	6	8
+Gordon Town	36	1282	5	8
+Gayle	326	990	5	12
+Falmouth	494	344	6	15
+Ewarton	183	915	6	10
+Duncans	468	464	6	15
+Discovery Bay	459	600	6	9
+Darliston	237	24	5	16
+Constant Spring	51	1206	6	8
+Coleyville	208	492	6	6
+Clarks Town	418	454	5	15
+Chapelton	83	733	6	1
+Cambridge	313	97	5	11
+Buff Bay	233	1339	5	7
+Bog Walk	102	995	6	10
+Black River	26	151	6	14
+Bethel Town	295	49	5	16
+Bamboo	392	736	6	9
+Balaclava	172	356	5	14
+Annotto Bay	272	1235	6	12
+Anchovy	410	68	6	11
+Alexandria	308	647	5	9
+Albert Town	294	458	5	15
+Accompong	226	246	5	14
+Above Rocks	107	1124	6	10
+Limit	153	529	5	1
+Quickstep	253	296	0	15
+Barrett Town	515	198	6	11

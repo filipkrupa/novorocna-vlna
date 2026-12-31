@@ -1,0 +1,102 @@
+	Belait	Brunei-Muara District	Labuan	North Kalimantan	Sabah	Sarawak	Temburong	Tutong
+Tutong	1803	649	6	8
+Seria	1606	325	5	1
+Kampung Panaga	1608	296	6	1
+Muara	2027	1069	5	2
+Kampung Labi	1389	460	5	1
+Kuala Belait	1584	231	7	1
+Kampung Tanah Jambu	1992	998	6	2
+Telisai	1736	563	6	8
+Telamba	1730	567	6	8
+Kampung Tanjong Nangka	1876	828	6	2
+Liang	1677	496	6	1
+Sungai Hanching	1968	978	6	2
+Subok	1893	966	5	2
+Kampong Sinaut	1815	748	5	0
+Sinarubai	1838	875	5	2
+Serasa	2018	1058	6	2
+Sengkurong	1883	833	7	2
+Kampung Selayun	1902	850	5	2
+Sengkarai	1805	646	5	8
+Salambigar	1979	988	5	2
+Kampung Rimba	1941	906	6	2
+Rambai	1639	651	5	8
+Kampong Meragang	1933	917	6	0
+Kampung Peninjau	1937	842	6	2
+Penanjong	1838	680	5	8
+Pengkalan Batu	1783	833	6	0
+Kampong Pangkalan Mau	1758	740	4	8
+Perumahan Negara Panchor	1967	1017	6	0
+Pad Nunok	1717	728	5	8
+Kampong Mulaut	1867	833	6	0
+Mentiri	1971	1021	7	2
+Kampung Mata-Mata	1903	896	6	2
+Madewa	1856	895	5	0
+Lumapas	1850	917	6	0
+Kampung Lugu	1875	805	6	2
+Kampong Luagan Dudok	1817	730	5	8
+Lamunin	1682	715	5	8
+Kampong Lambak A	1966	943	6	2
+Kupang	1843	794	5	8
+Kota Batu	1883	950	6	0
+Kiudang	1750	733	6	8
+Kampong Kiajong	1889	919	6	2
+Keriam	1816	694	6	8
+Kampong Kebia	1771	745	5	8
+Katok	1916	894	5	2
+Kapok	2024	1047	5	2
+Junjongan	1810	853	5	2
+Kampung Jerudong	1929	835	5	2
+Kampung Pangkalan Gadong	1912	913	5	2
+Kampong Burong Pingai Berakas	1929	929	4	2
+Bukit Panggal	1828	726	5	8
+Kampong Birau	1782	755	5	8
+Kampong Bintauran	1881	737	5	0
+Kampung Beribi	1883	895	6	2
+Batu Marang	1982	1035	5	0
+Bangar	1709	1072	6	7
+Bandar Seri Begawan	1890	940	7	2
+Kulapis	1850	823	5	2
+Kampung Sungai Teraban	1584	181	5	1
+Kampong Ayer	1883	945	6	2
+Kampung Sungai Kelugos	1808	764	5	2
+Bukit Bendera	1814	663	5	8
+Kampung Batang Mitus	1754	760	4	2
+Tideng Pale	608	2907	0	4
+Mensalong	759	2745	0	4
+Malinau	589	2624	7	4
+Mentarang	606	2168	0	4
+Long Layu	610	1700	0	4
+Long Loreh	168	2470	0	4
+Kayan Hulu	826	1867	0	4
+Papar	2733	1933	6	5
+Bongawan	2533	1850	6	5
+Kuala Penyu	2571	1598	7	5
+Kota Kinabalu	2975	2072	8	5
+Donggongon	2907	2101	7	5
+Putatan	2926	2061	7	5
+Kinarut	2823	2047	6	5
+Tambunan	2717	2400	7	5
+Ranau	2954	2664	6	5
+Labuan	2280	1248	7	3
+Sipitang	2079	1550	7	5
+Beaufort	2347	1746	6	5
+Tenom	2119	1937	6	5
+Keningau	2338	2160	7	5
+Bandar Nabawan	2039	2427	7	5
+Eburu	1600	1717	5	5
+Kampung Kundassang	2982	2571	6	5
+Trusan	1785	1275	6	6
+Lawas	1860	1409	7	6
+Sundar	1890	1208	6	6
+Nanga Medamit	1467	917	6	6
+Limbang	1755	1010	7	6
+Long Bedian	800	733	6	6
+Marudi	1183	317	7	6
+Beluru	983	100	7	6
+Long Lama	767	400	6	6
+Kampong Menumbok	2303	1370	6	5
+Inanam	2992	2132	5	5
+Kg Ramayah	2884	2093	4	5
+Bandar Labuan	2283	1254	7	5
+Petagas	2912	2050	7	5

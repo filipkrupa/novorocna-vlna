@@ -1,0 +1,77 @@
+Penza Oblast	Saratov Oblast	Ulyanovsk
+Zhadovka	2575	1950	5	2
+Zasechnoye	2109	79	6	0
+Zarechnyy	2204	192	7	0
+Yelshanka	814	1400	5	1
+Voskresenskoye	822	1936	5	1
+Vol’sk	1042	2383	7	1
+Verkhozim	1712	418	5	0
+Tersa	1087	2539	5	1
+Tatishchevo	673	592	6	1
+Svobodnyy	1330	1371	5	1
+Sursk	2075	685	6	0
+Sura	2888	742	5	0
+Stepnoye	380	1849	6	1
+Starotimoshkino	2719	2531	6	2
+Staraya Kulatka	1729	2621	6	2
+Srednyaya Yelyuzan’	2024	953	6	0
+Sovetskoye	443	1743	5	1
+Sosnovoborsk	2291	1248	6	0
+Sokolovyy	569	833	6	1
+Sinodskoye	992	1670	5	1
+Shumeyka	564	1248	5	1
+Shikhany	1116	2199	6	1
+Shemysheyka	1892	393	6	0
+Sennoy	1151	1963	6	1
+Saratov	540	990	9	1
+Russkiy Kameshkir	1860	1089	6	0
+Radishchevo	1852	2864	6	2
+Pushkino	235	1974	5	1
+Privolzhskoye	692	1724	5	1
+Privolzhskiy	409	1048	7	1
+Poselki	2132	1503	5	0
+Podlesnoye	816	2009	6	1
+Petrovsk	1309	390	7	1
+Penza	2196	11	9	0
+Pavlovka	2596	1766	6	2
+Pavlovka	1690	2141	6	2
+Novyye Burasy	1130	1076	6	1
+Novospasskoye	2151	2748	6	2
+Nikol’sk	2719	1071	7	0
+Nikolayevka	2131	2212	6	2
+Neverkino	1785	1742	6	0
+Mokrous	238	2514	6	1
+Marks	710	1746	7	1
+Makhalino	2085	1221	6	0
+Lunino	2592	227	6	0
+Lopatino	1619	812	6	0
+Kuzovatovo	2547	2686	6	2
+Kuznetsk	2117	1600	7	0
+Krasnyy Yar	629	1422	5	1
+Krasnyy Oktyabr’	540	704	5	1
+Krasnoarmeysk	23	697	7	1
+Kondol’	1819	58	5	0
+Khvatovka	1352	1563	5	1
+Kanayevka	2108	561	5	0
+Kanadey	2168	2526	5	2
+Izmaylovo	2721	2246	5	2
+Inza	2853	1351	7	2
+Inderka	2248	1258	6	0
+Imeni Vladimira Il’icha Lenina	2564	1980	5	2
+Ignatovka	2948	2654	5	2
+Grabovo	2388	64	6	0
+Gorodishche	2278	702	6	0
+Glotovka	2949	1704	5	2
+Engels	484	1105	8	1
+Cherkasskoye	1429	2210	5	1
+Chemodanovka	2232	247	6	0
+Chaadayevka	2143	912	6	0
+Bessonovka	2310	41	6	0
+Bazarnyy Syzgan	2750	1759	6	2
+Bazarnyy Karabulak	1272	1417	6	1
+Barysh	2650	2127	6	2
+Baltay	1466	1630	6	1
+Balakovo	1026	2797	8	1
+Atkarsk	881	6	7	1
+Svetlyy	674	631	6	1
+Zarechnyy	2133	1583	7	0

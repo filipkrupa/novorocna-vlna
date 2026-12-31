@@ -1,0 +1,206 @@
+Arkansas	Louisiana	Mississippi	Tennessee
+East Camden	608	260	5	0
+Guy	2325	666	4	0
+Alexander	1630	559	5	0
+Altheimer	1319	1153	5	0
+Arkansas City	609	1793	4	0
+Atkins	2246	63	5	0
+Augusta	2282	1635	5	0
+Austin	1998	1016	5	0
+Avilla	1688	415	5	0
+Bald Knob	2310	1432	5	0
+Batesville	2770	1359	6	0
+Bay	2742	2438	5	0
+Bearden	725	384	5	0
+Beebe	2071	1120	6	0
+Benton	1565	413	7	0
+Bono	2909	2197	5	0
+Bradford	2423	1544	5	0
+Brinkley	1888	1805	5	0
+Brookland	2900	2418	5	0
+Bryant	1596	511	7	0
+Cabot	1975	983	7	0
+Camden	585	166	6	0
+Cammack Village	1778	651	5	0
+Caraway	2758	2678	5	0
+Carlisle	1783	1253	5	0
+Cave City	2942	1452	5	0
+Cherry Valley	2402	2247	4	0
+Clarendon	1693	1686	5	0
+Clinton	2591	540	5	0
+College Station	1706	773	4	0
+Conway	2089	558	7	0
+Cotton Plant	2008	1749	4	0
+Crossett	128	1039	6	0
+De Valls Bluff	1785	1542	4	0
+De Witt	1293	1662	5	0
+Dennard	2757	475	4	0
+Dermott	525	1564	5	0
+Des Arc	1977	1505	5	0
+Diaz	2638	1735	5	0
+Dumas	887	1508	6	0
+Earle	2275	2533	5	0
+East End	1551	659	6	0
+El Dorado	208	334	6	0
+Elaine	1308	2148	4	0
+England	1544	1031	5	0
+Eudora	110	1738	5	0
+Fairfield Bay	2594	722	5	0
+Fordyce	814	587	6	0
+Forrest City	2008	2210	6	0
+Fountain Lake	1573	12	4	0
+Gibson	1884	764	5	0
+Gillett	1117	1623	4	0
+Gould	985	1439	5	0
+Gravel Ridge	1868	809	5	0
+Greenbrier	2234	612	6	0
+Greers Ferry	2577	823	5	0
+Hamburg	228	1202	5	0
+Hampton	538	530	5	0
+Harrisburg	2564	2283	5	0
+Haskell	1501	363	6	0
+Hazen	1781	1419	5	0
+Heber Springs	2491	969	6	0
+Helena	1530	2408	6	0
+Hermitage	447	826	5	0
+Higginson	2195	1287	4	0
+Holland	2171	726	4	0
+Holly Grove	1596	1800	4	0
+Hot Springs Village	1672	1	6	0
+Hughes	1949	2529	5	0
+Humphrey	1422	1294	4	0
+Huttig	40	817	4	0
+Jacksonville	1866	890	7	0
+Joiner	2508	2853	4	0
+Jonesboro	2842	2296	7	0
+Judsonia	2270	1360	5	0
+Junction City	16	276	4	0
+Keiser	2675	2900	4	0
+Kensett	2232	1332	5	0
+Lake City	2816	2566	5	0
+Lake Village	329	1718	5	0
+Landmark	1611	680	5	0
+Leachville	2936	2742	5	0
+Leola	1170	409	4	0
+Lepanto	2611	2670	5	0
+Little Rock	1746	710	8	0
+Lonoke	1784	1100	6	0
+Madison	2013	2277	4	0
+Malvern	1362	187	6	0
+Manila	2880	2833	6	0
+Marianna	1774	2242	6	0
+Marion	2215	2804	6	0
+Marked Tree	2533	2579	5	0
+Marshall	2909	369	5	0
+Marvell	1556	2087	5	0
+Maumelle	1867	596	6	0
+Mayflower	1957	573	5	0
+McAlmont	1808	818	5	0
+McCrory	2256	1800	5	0
+McGehee	629	1600	6	0
+McRae	2113	1178	4	0
+Monette	2891	2656	5	0
+Monticello	629	1209	6	0
+Morrilton	2151	256	6	0
+Mountain View	2868	882	5	0
+Newark	2702	1558	5	0
+Newport	2605	1718	6	0
+Norphlet	316	337	5	0
+North Crossett	166	1058	5	0
+North Little Rock	1770	733	7	0
+Oppelo	2101	232	5	0
+Palestine	1972	2097	4	0
+Pangburn	2427	1163	4	0
+Parkin	2263	2429	5	0
+Pea Ridge	921	1663	5	0
+Perryville	2005	197	5	0
+Pine Bluff	1228	997	7	0
+Plumerville	2160	359	5	0
+Quitman	2384	784	5	0
+Redfield	1445	817	5	0
+Rison	958	810	5	0
+Rockport	1388	175	5	0
+Roland	1901	502	5	0
+Salem	1629	442	5	0
+Searcy	2251	1264	7	0
+Shannon Hills	1620	605	6	0
+Sheridan	1307	599	6	0
+Smackover	365	275	5	0
+Southside	2698	1377	5	0
+Star City	943	1157	5	0
+Strong	108	665	4	0
+Stuttgart	1500	1447	6	0
+Sulphur Springs	1181	877	5	0
+Sweet Home	1686	758	5	0
+Swifton	2822	1872	5	0
+Traskwood	1449	346	4	0
+Trumann	2674	2493	6	0
+Tuckerman	2731	1802	5	0
+Tumbling Shoals	2542	1033	5	0
+Turrell	2380	2742	4	0
+Tyronza	2490	2641	5	0
+Vilonia	2084	792	6	0
+Ward	2030	1050	6	0
+Warren	613	935	6	0
+Weiner	2620	2102	4	0
+West Crossett	141	1006	5	0
+West Helena	1551	2358	6	0
+West Memphis	2146	2815	7	0
+White Hall	1274	909	6	0
+Wilmar	629	1068	4	0
+Wilmot	57	1427	4	0
+Wilson	2568	2958	5	0
+Wilson	2210	70	5	0
+Wooster	2202	544	5	0
+Wrightsville	1602	783	5	0
+Wynne	2225	2213	6	0
+Junction City	14	275	4	1
+Belzoni	184	2511	5	2
+Boyle	704	2274	4	2
+Charleston	1007	2943	5	2
+Clarksdale	1200	2429	6	2
+Cleveland	744	2275	6	2
+Crenshaw	1503	2801	5	2
+Crowder	1173	2862	4	2
+Drew	810	2474	5	2
+Friars Point	1371	2362	5	2
+Greenville	409	1940	7	2
+Greenwood	516	2820	6	2
+Hollandale	169	2146	5	2
+Horn Lake	1955	2965	7	2
+Indianola	451	2345	6	2
+Inverness	354	2407	5	2
+Isola	262	2408	4	2
+Itta Bena	495	2680	5	2
+Jonestown	1320	2544	5	2
+Lambert	1202	2717	5	2
+Leland	405	2102	6	2
+Lexington	113	2947	5	2
+Lynchburg	1962	2897	5	2
+Marks	1257	2727	5	2
+Metcalfe	454	1993	5	2
+Mikoma	950	2716	5	2
+Moorhead	450	2494	5	2
+Mound Bayou	878	2273	5	2
+North Tunica	1701	2622	5	2
+Renova	779	2279	5	2
+Ruleville	726	2449	5	2
+Shelby	951	2232	5	2
+Sidon	408	2796	4	2
+Sledge	1432	2779	4	2
+Southaven	1989	2987	7	2
+Sunflower	543	2463	5	2
+Tchula	183	2777	5	2
+Tunica	1685	2617	5	2
+Tutwiler	1015	2568	5	2
+Walls	1958	2847	5	2
+Walnut	1149	2601	5	2
+Webb	947	2656	4	2
+White Oak	1646	2646	4	2
+Memphis	2150	2951	9	3
+Sherwood	1815	776	7	0
+Rosedale	853	1972	5	2
+Shaw	602	2225	5	2
+Helena-West Helena	1529	2410	6	0
+Tunica Resorts	1836	2653	5	2
+Little Rock Air Force Base	1891	840	5	0

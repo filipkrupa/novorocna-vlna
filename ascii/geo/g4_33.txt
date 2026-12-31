@@ -1,0 +1,272 @@
+Ang Thong	Bangkok	Chachoengsao	Chai Nat	Chanthaburi	Chon Buri	Kanchanaburi	Lopburi	Nakhon Nayok	Nakhon Pathom	Nakhon Ratchasima	Nonthaburi	Pathum Thani	Phetchaburi	Phra Nakhon Si Ayutthaya	Prachin Buri	Prachuap Khiri Khan	Ratchaburi	Rayong	Samut Prakan	Samut Sakhon	Samut Songkhram	Saraburi	Sing Buri	Suphan Buri	Tanintharyi Region
+Tanintharyi	90	12	6	25
+Sam Roi Yot	271	872	7	16
+Ban Nong Pradu	2491	707	6	6
+Phetchaburi	1112	945	7	13
+Wat Phleng	1454	886	0	17
+U Thong	2375	892	0	24
+Tha Muang	1961	641	7	6
+Tha Maka	1900	767	7	6
+Suan Phueng	1543	340	0	17
+Si Sawat	2599	114	0	6
+Sai Yok	2119	142	0	6
+Ratchaburi	1537	817	7	17
+Pran Buri	385	902	7	16
+Photharam	1692	850	7	17
+Phanom Thuan	2130	699	6	6
+Pak Tho	1373	839	0	17
+Nong Ya Plong	1163	697	0	13
+Lao Khwan	2595	774	0	6
+Kui Buri	83	854	6	16
+Khao Yoi	1240	824	6	13
+Kanchanaburi	2004	548	7	6
+Hua Hin	571	959	8	16
+Dan Chang	2842	698	0	24
+Damnoen Saduak	1518	955	7	17
+Chom Bueng	1620	592	6	17
+Cha-am	800	967	7	13
+Bo Phloi	2325	515	6	6
+Ban Wang Khun Knachen	2467	83	5	6
+Tha Maka	1921	766	0	6
+Ban Pong	1816	877	7	17
+Nong Prue	2608	458	7	6
+Noen Kham	2950	939	0	3
+Ban Lat	1052	917	0	13
+Ban Laem	1205	980	0	13
+Ban Kha	1430	410	0	17
+Kaeng Krachan	907	648	0	13
+Ban I Chang	1711	896	8	17
+Huai Krachao	2328	668	0	6
+Bang Phae	1692	930	7	17
+Bang Khon Thi	1469	940	0	21
+Don Tum	1961	1079	0	9
+Dan Makham Tia	1853	410	0	6
+Amphawa	1424	957	0	21
+Phatthana Nikhom	2856	1989	0	7
+Ban Khlong Bang Bon	1636	1377	7	1
+Ban Khlong Bang Sao Thong	1642	1833	7	19
+Yan Nawa	1696	1542	7	1
+Wiset Chaichan	2595	1338	6	0
+Wihan Daeng	2342	1994	0	22
+Wang Noi	2227	1716	6	14
+Wang Chan	936	2523	0	18
+Uthai	2363	1672	0	14
+Thon Buri	1725	1485	8	1
+Tha Yang	958	906	7	13
+Tha Wung	2812	1503	0	7
+Tha Ruea	2567	1726	6	14
+Thanyaburi	2021	1734	0	12
+Tha Chang	2761	1390	0	23
+Taling Chan	1777	1457	8	1
+Suphan Buri	2474	1122	7	24
+Sung Noen	2899	2821	6	10
+Song Phi Nong	2224	1021	0	24
+Si Racha	1173	1932	8	5
+Si Prachan	2620	1145	0	24
+Sing Buri	2888	1405	7	23
+Si Maha Phot	1966	2514	8	15
+Sikhio	2892	2723	0	10
+Sena	2327	1405	0	14
+Sawaengha	2746	1327	0	0
+Sattahip	666	1902	7	5
+Saraburi	2533	1917	7	22
+Sao Hai	2550	1844	0	22
+Sanam Chai Khet	1659	2439	0	2
+Samut Songkhram	1415	1003	7	21
+Samut Sakhon	1548	1274	7	20
+Samut Prakan	1598	1597	8	19
+Sam Phran	1727	1215	7	9
+Samphanthawong	1737	1512	7	1
+Samko	2609	1220	0	0
+Sam Khok	2066	1523	0	12
+Sam Chuk	2758	1090	0	24
+Sai Noi	1979	1312	0	11
+Rayong	681	2258	8	18
+Rat Burana	1682	1506	7	1
+Prachin Buri	2050	2369	7	15
+Prachantakham	2064	2516	7	15
+Pom Prap Sattru Phai	1758	1513	7	1
+Pluak Daeng	972	2215	0	18
+Plaeng Yao	1585	2286	0	2
+Phrom Buri	2791	1453	0	23
+Phra Pradaeng	1659	1534	8	19
+Phra Phutthabat	2726	1796	7	22
+Phra Nakhon Si Ayutthaya	2352	1577	7	14
+Phra Khanong	1702	1602	7	1
+Pho Thong	2666	1409	6	0
+Phasi Charoen	1715	1437	8	1
+Phan Thong	1470	2093	6	5
+Phanom Sarakham	1749	2349	6	2
+Phanat Nikhom	1447	2185	7	5
+Phak Hai	2457	1370	7	14
+Phachi	2450	1729	0	14
+Pathum Thani	2013	1530	7	12
+Pa Mok	2490	1448	0	0
+Pak Phli	2163	2269	0	8
+Pak Kret	1912	1498	8	11
+Pak Chong	2708	2416	7	10
+Ongkharak	2120	2001	6	8
+Mueang Nonthaburi	1861	1515	8	11
+Nong Yai	1154	2372	0	5
+Nong Suea	2135	1825	0	12
+Nong Saeng	2491	1785	0	22
+Nong Khaem	1706	1349	8	1
+Nong Khae	2340	1867	7	22
+Nong Chok	1856	1862	8	1
+Nakhon Pathom	1820	1044	8	9
+Nakhon Nayok	2205	2213	7	8
+Nakhon Luang	2463	1609	6	14
+Nakhon Chai Si	1801	1185	0	9
+Min Buri	1813	1732	0	1
+Maha Rat	2534	1527	0	14
+Lop Buri	2798	1654	7	7
+Lat Lum Kaeo	2037	1405	0	12
+Lat Bua Luang	2165	1308	0	14
+Lam Luk Ka	1931	1749	0	12
+Bangkok	1754	1501	9	1
+Krathum Baen	1653	1260	7	20
+Ko Si Chang	1164	1805	6	5
+Klaeng	780	2649	7	18
+Khlong San	1730	1509	7	1
+Khlong Luang	2065	1646	8	12
+Kham Thale So	2961	2948	0	10
+Kamphaeng Saen	2000	990	0	9
+Kaeng Khoi	2586	1998	7	22
+Kabin Buri	1951	2717	8	15
+Hankha	2981	1015	0	3
+Godown	1717	1500	6	1
+Dusit	1777	1520	8	1
+Don Chedi	2635	1021	0	24
+Doembang Nangbuat	2833	1100	6	24
+Chon Buri	1362	1983	8	5
+Chaiyo	2649	1478	0	0
+Chachoengsao	1688	2072	7	2
+Bo Thong	1279	2442	0	5
+Ban Wat Bot	2036	2335	5	15
+Wang Muang	2842	2125	0	22
+Ban Tha Ngam	2034	2414	6	15
+Ban Tha Kham	1637	1441	7	1
+Ban Thai Tan	2622	1487	6	0
+Ban Sang	1996	2221	7	15
+Ban Sam Chuk	2742	1095	6	24
+Ban Samae Dam	1590	1387	8	1
+Ratchasan	1783	2282	0	2
+Ban Phraek	2646	1578	0	14
+Ban Phra	2095	2389	6	15
+Ban Pho	1598	2081	0	2
+Ban Phe	628	2438	6	18
+Pattaya	933	1883	8	5
+Ban Phaeo	1591	1107	7	20
+Ban Non Hom	2085	2441	6	15
+Nong Don	2684	1709	0	22
+Ban Noen Hom	2182	2349	6	15
+Na Yai Am	782	2822	0	4
+Thambon Na Mueang	2056	2372	7	15
+Na Di	2116	2782	7	15
+Ban Na	2261	2070	0	8
+Muak Lek	2653	2200	0	22
+Ban Mo	2616	1726	6	22
+Ban Lam Luk Ka	1977	1778	7	12
+Ban Ko Lan	924	1788	5	5
+Bang Rachan	2797	1306	0	23
+Ban Khok Mai Lai	2144	2308	6	15
+Ban Khlong Yai Tho	2050	2383	5	15
+Ban Khlong Prawet	1719	1681	8	1
+Khlong Khuean	1790	2164	5	2
+Ban Khlong Bang Ramat	1767	1433	7	1
+Ban Khlong Bang Phrom	1758	1411	6	1
+Ban Khai	783	2296	0	18
+Kaeng Hang Maeo	1007	2904	0	4
+Bang Yai	1843	1363	6	11
+Bang Sai	2334	1303	0	14
+Bang Rak	1731	1524	7	1
+Bang Racham	2892	1317	6	23
+Bang Pla Ma	2396	1159	0	24
+Bang Phli	1607	1712	0	19
+Bang Pakong	1543	1993	7	2
+Bang Pa-in	2228	1576	7	14
+Bang Pahan	2463	1545	0	14
+Bang Nam Priao	1848	2054	6	2
+Bang Len	2022	1172	6	9
+Bang Lamung	1047	1929	7	5
+Bang Kruai	1805	1473	7	11
+Bangkok Yai	1723	1476	7	1
+Bangkok Noi	1763	1478	8	1
+Bang Khun Thian	1663	1434	8	1
+Bang Khlo	1699	1512	7	1
+Bang Khla	1721	2207	6	2
+Bang Khen	1877	1626	0	1
+Bang Kapi	1765	1647	8	1
+Bang Bua Thong	1918	1424	7	11
+Bang Bo	1574	1836	0	19
+Bang Ban	2374	1485	6	14
+Don Phut	2591	1628	0	22
+Ban Dong Phra Ram	2067	2400	6	15
+Dong Khilek	2084	2427	6	15
+Ban Chang	725	2055	7	18
+Ban Bueng	1312	2113	7	5
+Ban Talat Bueng	1071	2003	7	5
+Bang Phlat	1794	1504	7	1
+Bang Na	1667	1642	7	1
+Ban Bang Kadi	1999	1550	7	12
+Ban Bang Decha	2006	2334	5	15
+Bang Bo District	1583	1817	7	19
+Ban Bang Boribun	2031	2428	5	15
+Ban Bang Bamru	1783	1483	6	1
+Ban Ang Sila	1340	1930	7	5
+Ang Thong	2588	1453	6	0
+Chaiyo	2676	1469	6	0
+Laem Chabang	1088	1884	7	5
+Amphoe Sikhiu	2899	2708	7	10
+Din Daeng	1790	1570	8	1
+Bang Sue	1811	1531	8	1
+Don Mueang	1913	1590	0	1
+Ban Khlong Chak Phra	1771	1447	6	1
+Salaya	1802	1321	0	9
+Muban Thep Thani	1699	1694	6	1
+Khlong Toei	1710	1582	8	1
+Ban Khlong Sakae	1731	1622	5	1
+Lat Krabang	1722	1785	8	1
+Bang Khae	1693	1408	8	1
+Bang Kho Laem	1693	1501	7	1
+Bueng Kum	1785	1670	8	1
+Chatuchak	1829	1559	8	1
+Chom Thong	1677	1484	8	1
+Huai Khwang	1777	1579	7	1
+Khan Na Yao	1826	1677	7	1
+Lak Si	1887	1579	8	1
+Lat Phrao	1803	1607	8	1
+Pathum Wan	1737	1523	7	1
+Phaya Thai	1780	1543	7	1
+Ratchathewi	1759	1534	7	1
+Sai Mai	1921	1646	8	1
+Saphan Sung	1770	1685	7	1
+Sathon	1709	1526	7	1
+Suan Luang	1730	1651	8	1
+Thawi Watthana	1783	1378	7	1
+Thung Khru	1628	1510	8	1
+Wang Thonglang	1785	1612	8	1
+Watthana	1730	1585	8	1
+Bang Sao Thong	1595	1831	0	19
+Ban Lak Song	1689	1398	7	1
+Khwaeng Bang Khae	1692	1404	7	1
+Nong Yasai	2780	911	0	24
+Doem Bang Nang Buat	2854	1098	0	24
+Chaloem Phra Kiat	2611	1908	0	22
+Nikhom Phattana	827	2203	0	18
+Ko Chan	1416	2335	0	5
+Si Mahosot	1888	2405	6	15
+Khao Chamao	976	2685	0	18
+Tha Takiap	1445	2610	0	2
+Wang Nam Khiao	2418	2861	0	10
+Prachamtakham	2064	2515	0	15
+Phra Samut Chedi	1602	1572	0	19
+Bang Bon	1662	1396	8	1
+Ban Khao Nang Sang Hua	2543	768	6	6
+Phra Nakhon	1765	1499	7	1
+Na Kluea	962	1897	0	5
+Khet Rop Mueang	2062	2361	6	15
+Mai Khet	2109	2327	6	15
+Sam Sen Nai	1777	1551	7	1
+Khlong Sam Wa	1871	1737	8	1
+Chatuchak subdistrict	1827	1555	7	1

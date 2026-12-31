@@ -1,0 +1,25 @@
+Mato Grosso
+Rosário Oeste	164	572	6	0
+Nortelândia	545	197	6	0
+Nobres	280	672	6	0
+Nova Marilândia	634	26	5	0
+Lucas do Rio Verde	1929	1085	7	0
+Diamantino	591	554	7	0
+Arenápolis	550	154	6	0
+Alto Paraguai	486	517	6	0
+Feliz Natal	2614	2080	6	0
+Nova Brasilândia	43	2034	6	0
+Nova Mutum	1171	918	7	0
+Paranatinga	568	2949	7	0
+São José do Rio Claro	1553	279	6	0
+Sorriso	2455	1289	8	0
+Vera	2694	1683	6	0
+Nova Ubiratã	1967	1745	6	0
+Planalto da Serra	337	2224	5	0
+Boa Esperança do Norte	1492	1848	6	0
+Ipiranga do Norte	2759	847	6	0
+Tapurah	2263	486	6	0
+Santa Rita do Trivelato	1185	1724	5	0
+Itanhangá	2765	354	0	0
+Nova Brasilândia	70	2026	0	0
+Vera	2714	1703	0	0

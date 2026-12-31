@@ -1,0 +1,8 @@
+Møre og Romsdal	Trøndelag
+Sistranda	725	2833	4	1
+Rensvik	98	1820	5	0
+Kristiansund	110	1728	7	0
+Hopen	465	2014	0	0
+Fillan	606	2970	4	1
+Aure	268	2529	5	0
+Bruhagen	53	1634	0	0

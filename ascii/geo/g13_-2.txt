@@ -1,0 +1,2798 @@
+Castilla y León	Castilla-La Mancha	Extremadura	Madrid
+Zorita	285	300	5	2
+Yepes	902	2375	6	1
+Villatobas	902	2676	5	1
+Villasequilla de Yepes	876	2269	5	1
+Villaseca de la Sagra	962	2117	5	1
+Villarta de San Juan	238	2577	5	1
+Villarta de los Montes	214	1208	0	2
+Villarrubia de Santiago	986	2631	5	1
+Villarrubia de los Ojos	221	2392	6	1
+Villarejo de Montalbán	769	1427	3	1
+Villar de Rena	77	189	5	2
+Villar del Pedroso	706	804	5	2
+Villanueva de Bogas	723	2343	5	1
+Villanueva de Alcardete	673	2986	5	1
+Villamuelas	818	2265	5	1
+Villaminaya	712	2129	4	1
+Villamiel de Toledo	965	1874	5	1
+Villamesías	246	127	4	2
+Villafranca de los Caballeros	428	2639	6	1
+Villa de Don Fadrique	615	2781	6	1
+Villacañas	624	2662	6	1
+Ventavieja	605	2292	0	1
+Ventas con Peña Aguilera	610	1769	5	1
+Velada	977	1024	5	1
+Vega Vieja	972	2244	0	1
+Valdeverdeja	796	755	5	1
+Valdelacasa de Tajo	726	717	4	2
+Valdehúncar	837	477	4	2
+Valdehierro	258	1988	0	1
+Valdecañas de Tajo	759	380	4	2
+Valdecaballeros	243	810	5	2
+Valdeazores	432	1275	0	1
+Urda	412	2285	5	1
+Turleque	601	2386	5	1
+Trujillo	458	118	6	2
+Totanés	711	1773	4	1
+Torrijos	982	1717	6	1
+Torrico	829	774	5	1
+Torre de Paniagua	1001	56	0	2
+Torrecillas de la Tiesa	568	258	5	2
+Torrecilla de la Jara	704	1228	4	1
+Torralba de Oropesa	934	846	4	1
+Torralba de Calatrava	18	2249	5	1
+Toril	897	221	4	2
+Tomelloso	158	2978	7	1
+Toledo	858	1977	7	1
+Tembleque	695	2496	5	1
+Talayuela	987	390	6	2
+Talavera la Vieja	800	600	0	2
+Talavera de la Reina	963	1169	7	1
+Talarrubias	37	766	5	2
+Sonseca	677	2026	6	1
+Solana	480	522	0	2
+Sevilleja de la Jara	575	1036	5	1
+Serrejón	817	197	4	2
+Saucedilla	853	322	5	2
+Santa Quiteria	258	1633	0	1
+Santa Cruz de la Zarza	981	2812	6	1
+Santa Cruz de la Sierra	336	154	4	2
+Santa Ana de Pusa	762	1291	4	1
+Santa Ana	308	10	4	2
+San Pedro de la Mata	939	1567	0	1
+San Pablo	540	1668	0	1
+San Martín de Pusa	784	1367	5	1
+San Martín de Montalbán	702	1612	5	1
+Sangrera	917	1300	0	1
+San Bernardo	867	1950	0	1
+San Bartolomé de las Abiertas	830	1281	4	1
+Roturas	556	523	0	2
+Rosalejo	437	1092	5	2
+Romeral	707	2566	5	1
+Romangordo	742	299	4	2
+Robledollano	610	491	4	2
+Robledo del Mazo	610	1095	4	1
+Robledo del Buey	572	1293	0	1
+Robledillo de Trujillo	270	20	4	2
+Robledillo	601	1173	0	1
+Rielves	962	1807	4	1
+Retuerta de Bullaque	464	1586	5	1
+Retamoso	744	1245	3	1
+Retamosa	570	459	0	2
+Rena	53	191	4	2
+Quintanar de la Orden	594	2958	6	1
+Quero	511	2753	5	1
+Pulgar	694	1848	5	1
+Puerto Rey	447	978	0	2
+Puerto Lápice	324	2519	5	1
+Puerto de San Vicente	523	886	4	1
+Puerto de Santa Cruz	316	141	4	2
+Puebla de Don Rodrigo	86	1380	5	1
+Porzuna	146	1846	6	1
+Polán	788	1832	5	1
+Piedraescrita	543	1221	0	1
+Piedrabuena	35	1825	6	1
+Picón	51	1939	4	1
+Peraleda de San Román	741	613	4	2
+Peraleda de la Mata	853	539	5	2
+Peloche	189	864	0	2
+Pantano de Cijara	390	996	0	2
+Otero	1001	1485	4	1
+Oropesa	917	826	5	1
+Orgaz	648	2124	5	1
+Orellana la Vieja	6	466	5	2
+Orellana la Sierra	31	501	0	2
+Ontígola	1004	2428	5	1
+Olías del Rey	944	2013	6	1
+Ocaña	958	2502	6	1
+Noez	741	1816	5	1
+Noblejas	981	2560	5	1
+Navezuelas	509	562	5	2
+Navatrasierra	606	758	0	2
+Navas de Estena	495	1478	4	1
+Navalvillar de Pela	94	532	6	2
+Navalvillar de Ibor	584	587	4	2
+Navaltoril	572	1195	0	1
+Navalrincón	225	1647	0	1
+Navalpino	226	1409	4	1
+Navalmoralejo	739	856	3	1
+Navalmoral de la Mata	892	459	6	2
+Navahermosa	635	1530	6	1
+Nambroca	798	2056	5	1
+Mora	685	2226	6	1
+Montearagón	964	1368	4	1
+Mohedas de la Jara	604	858	4	1
+Mocejón	939	2083	6	1
+Mironcillo	1005	30	0	2
+Minas de Santa Quiteria	460	1021	0	1
+Millanes	849	419	4	2
+Miguel Esteban	524	2924	6	1
+Miajadas	151	92	6	2
+Mesegar	926	1498	4	1
+Mesas de Ibor	756	454	4	2
+Menasalbas	640	1716	5	1
+Mazarambroz	694	1980	5	1
+Mascaraque	716	2187	4	1
+Marjaliza	563	2065	4	1
+Manzaneque	635	2208	4	1
+Malpica	897	1450	5	1
+Malagón	167	2146	6	1
+Majadas	943	254	5	2
+Magán	961	2068	5	1
+Madroñera	425	244	5	2
+Madrigalejo	139	373	5	2
+Madridejos	468	2468	6	1
+Lucillos	985	1387	4	1
+Los Yébenes	582	2129	6	1
+Los Quiles	248	2050	0	1
+Los Navalucillos	667	1358	5	1
+Los Navalmorales	725	1358	5	1
+Los Molinos	923	1430	0	1
+Los Cerralbos	985	1432	4	1
+Los Arenales de la Moscarda	300	2967	0	1
+Los Alares	485	1274	0	1
+Logrosán	336	507	5	2
+Lillo	723	2694	5	1
+Layos	777	1936	4	1
+Las Ventas de San Julián	1009	705	4	1
+Las Tiñosillas	166	1728	0	1
+Las Rabinadillas	237	1836	0	1
+Las Rabinadas	189	1847	0	1
+Las Navillas	559	1643	0	1
+Las Labores	275	2481	4	1
+Las Islas	201	1713	0	1
+Las Infantas	1001	2318	0	3
+Las Herencias	869	1078	5	1
+Las Habillas	34	186	0	2
+Las Casas	32	2014	0	1
+Las Betetas	205	1830	0	1
+La Pueblanueva	912	1321	5	1
+La Puebla de Montalbán	863	1641	6	1
+La Puebla de Almoradiel	599	2882	6	1
+La Nava de Ricomalillo	650	1009	4	1
+La Mata	941	1562	5	1
+La Guardia	788	2524	5	1
+Lagartera	906	799	5	1
+La Fresneda	714	1165	0	1
+La Estrella	689	905	4	1
+La Estación	950	1350	0	1
+La Enjambre	535	1149	0	1
+La Cumbre	405	24	5	2
+La Cañada	234	2148	0	1
+La Calzada de Oropesa	898	722	4	1
+La Calera	513	746	0	2
+Jaraicejo	666	187	4	2
+Illán de Vacas	971	1443	2	1
+Ibahernando	325	82	4	2
+Hunfria	592	1123	0	1
+Huertas de Sauceral	441	1197	0	1
+Huertas de Magdalena	469	102	0	2
+Huertas de Ánimas	480	124	0	2
+Huerta de Valdecarábanos	863	2387	5	1
+Horcajo de los Montes	327	1348	5	1
+Hontanar	613	1503	4	1
+Higuera	726	333	3	2
+Higares	913	2070	0	1
+Herreruela de Oropesa	889	757	4	1
+Herrera del Duque	168	950	5	2
+Herguijuela	375	240	4	2
+Herencia	366	2643	6	1
+Helechosa	312	1092	5	2
+Guadamur	812	1851	5	1
+Guadalupe	451	674	5	2
+Gerindote	966	1697	5	1
+Garvín	720	653	3	2
+Gargantilla	587	1023	0	1
+Garcíaz	413	372	5	2
+Garbayuela	50	1001	4	2
+Gamonoso	399	1120	0	1
+Gamonal	961	1038	5	1
+Gálvez	702	1728	5	1
+Fuentes	671	938	0	1
+Fuente el Fresno	228	2225	5	1
+Fuente de Pedro Naharro	924	2991	5	1
+Fuenlabrada de los Montes	133	1065	5	2
+Fuencaliente	186	1974	5	1
+Fresnedoso de Ibor	684	491	4	2
+Fontanarejo	220	1482	4	1
+Fernancaballero	124	2099	0	1
+Espinoso del Rey	653	1216	4	1
+Escurial	169	115	5	2
+Escalonilla	926	1649	5	1
+Erustes	957	1503	4	1
+Encinacaída	497	1180	0	1
+El Trincheto	215	1828	0	1
+El Torno	255	1743	0	1
+El Rostro	304	1584	0	1
+El Robledo	219	1719	5	1
+El Puente del Arzobispo	802	828	5	1
+El Molinillo	466	1786	4	1
+El Membrillo	840	1174	0	1
+El Gordo	866	657	4	2
+El Citolero	178	1880	0	1
+El Cepero	281	1810	0	1
+El Castañar	583	1867	0	1
+El Carpio de Tajo	888	1546	5	1
+El Campo	200	233	0	2
+El Campillo de la Jara	589	945	4	1
+El Bonal	258	1809	0	1
+Dosbarrios	882	2516	5	1
+Domingo Pérez	977	1494	4	1
+Deleitosa	644	354	5	2
+Daimiel	70	2385	6	1
+Cuerva	664	1789	5	1
+Cristo del Espíritu Santo	195	1967	0	1
+Cortijo de Arriba	317	1933	0	1
+Cortijo de Abajo	314	1959	0	1
+Corral de Almaguer	760	2835	6	1
+Corchuela	988	818	0	1
+Consuegra	462	2392	6	1
+Conquista de la Sierra	351	265	4	2
+Cobisa	804	1975	5	1
+Ciruelos	939	2386	4	1
+Cinco Casas	174	2764	0	1
+Chueca	732	2056	4	1
+Cebolla	949	1428	5	1
+Castilblanco	285	909	5	2
+Castañar de Ibor	628	583	5	2
+Casatejada	886	318	5	2
+Casas de Miravete	727	256	4	2
+Casas de Don Pedro	108	669	5	2
+Casasbuenas	761	1874	4	1
+Casar de Talavera	963	1082	0	1
+Casalgordo	642	2033	0	1
+Carrión de Calatrava	19	2183	5	1
+Carriches	964	1541	4	1
+Carrascalejo	633	783	0	2
+Carmena	956	1599	5	1
+Cañamero	380	611	5	2
+Camuñas	427	2545	5	1
+Campo de Criptana	405	2875	6	1
+Campillo de Deleitosa	703	426	3	2
+Caleruela	875	743	4	1
+Calera y Chozas	883	1018	6	1
+Cabezamesada	816	2898	4	1
+Cabañas de Yepes	891	2465	4	1
+Cabañas del Castillo	548	488	4	2
+Burujón	901	1703	5	1
+Burguillos de Toledo	796	2007	5	1
+Buenavista	877	1962	0	1
+Buenasbodas	643	1051	0	1
+Bohonal de Ibor	785	515	4	2
+Bohonal	325	1223	0	2
+Berzocana	437	539	4	2
+Berrocalejo	819	650	3	2
+Bernúy	922	1402	0	1
+Belvis de Monroy	819	391	4	2
+Belvis de la Jara	758	1051	5	1
+Belén	481	156	0	2
+Bargas	941	1980	6	1
+Barcience	984	1766	3	1
+Ballesteros	275	2035	4	1
+Azután	786	873	4	1
+Azuer	33	2500	0	1
+Azucaica	882	2028	0	1
+Arroba	154	1456	4	1
+Arisgotas	626	2059	0	1
+Argés	806	1943	6	1
+Argamasilla de Alba	129	2908	6	1
+Arenas de San Juan	219	2498	5	1
+Añover de Tajo	989	2234	6	1
+Anchuras	481	1166	0	1
+Almonacid de Toledo	754	2148	5	1
+Almoguera	254	2162	0	1
+Almaraz	814	323	5	2
+Almansa	337	825	0	2
+Alía	448	782	5	2
+Aldeanueva de San Bartolomé	636	887	4	1
+Aldeanueva de Barbarroya	759	977	5	1
+La Aldea del Obispo	564	89	4	2
+Aldeacentenera	527	371	5	2
+Alcollarín	245	261	4	2
+Alcolea de Tajo	810	853	5	1
+Alcoba	260	1523	5	1
+Alcázar de San Juan	390	2792	7	1
+Alcaudete de la Jaya	788	1130	0	1
+Alcañizo	903	894	4	1
+Alcabón	1002	1631	4	1
+Albarreal de Tajo	897	1771	4	1
+Ajofrín	711	2018	5	1
+Acedera	77	426	5	2
+Aceca	950	2150	0	1
+Abertura	244	186	4	2
+Zuzones	2622	2541	0	0
+Zorita de los Molinos	1769	1301	0	0
+Zorita de la Frontera	2015	803	4	0
+Zorita	2042	244	0	0
+Zazuar	2695	2445	4	0
+Zayuelas	2695	2774	0	0
+Zayas de Torre	2668	2681	0	0
+Zayas de Báscones	2685	2730	0	0
+Zarzuela del Pinar	2260	1815	4	0
+Zarzuela del Monte	1809	1664	4	0
+Zarzuela de Jadraque	2068	2956	3	1
+Zarzuela de Galve	2135	2778	0	1
+Zarzalejo	1548	1818	5	3
+Zarza de Tajo	1016	2871	4	1
+Zaratán	2660	1216	5	0
+Zaratán	2024	185	0	0
+Zarapicos	2038	155	3	0
+Zapardiel de la Ribera	1356	672	3	0
+Zapardiel de la Cañada	1606	662	4	0
+Zamora	2506	255	7	0
+Zamayón	2149	169	4	0
+Zamarramala	1966	1866	0	0
+Yunquera de Henares	1751	2837	5	1
+Yuncos	1086	2129	6	1
+Yunclillos	1020	2013	0	1
+Yuncler	1041	2100	5	1
+Yeles	1120	2195	5	1
+Yebes	1532	2892	4	1
+Yanguas de Eresma	2072	1761	4	0
+Wamba	2675	1083	4	0
+Vita	1812	994	3	0
+Vistahermosa	1939	300	0	0
+Viñuelas	1792	2660	3	1
+Viñuela de Sayago	2247	42	0	0
+Viñegra de Moraña	1851	1079	3	0
+Viñegra	1700	900	0	0
+Vinaderos	2011	1256	0	0
+Vilviestre del Pinar	2950	2922	5	0
+Viloria	2446	1616	4	0
+Villoviado	2980	2297	0	0
+Villovela de Pirón	2115	1880	0	0
+Villovela de Esgueva	2814	2028	0	0
+Villoslada	1991	1581	0	0
+Villoruela	2009	606	5	0
+Villoría	1994	626	5	0
+Villerías	2944	1144	3	0
+Villeguillo	2253	1420	3	0
+Villaviudas	2962	1658	4	0
+Villavieja del Lozoya	2004	2331	4	3
+Villavieja del Cerro	2533	963	0	0
+Villaviciosa de Odón	1358	2096	7	3
+Villaviciosa	1537	1102	0	0
+Villaveza de Valverde	2945	152	3	0
+Villaveza del Agua	2919	321	4	0
+Villaverde de Montejo	2522	2345	3	0
+Villaverde de Medina	2307	974	4	0
+Villaverde de Iscar	2307	1472	4	0
+Villaverde de Guareña	2064	475	4	0
+Villavendimio	2578	657	4	0
+Villavellid	2692	724	3	0
+Villavaquerín	2664	1537	4	0
+Villatuelda	2815	2119	3	0
+Villatoro	1556	887	4	0
+Villasexmir	2639	935	3	0
+Villaseco	2469	35	0	0
+Villaseca de Uceda	1818	2651	3	1
+Villaseca	2316	2174	0	0
+Villarrín de Campos	2795	361	4	0
+Villarmentero de Esgueva	2685	1454	3	0
+Villarmayor	2015	28	4	0
+Villares de la Reina	2008	351	6	0
+Villares de Jadraque	2102	2974	3	1
+Villarejo de Salvanés	1167	2727	6	3
+Villarejo del Valle	1286	1003	4	0
+Villarejo	2194	2423	0	0
+Villarejo	1466	1178	0	0
+Villardondiego	2585	623	3	0
+Villárdiga	2819	536	3	0
+Villardiegua del Sierro	2293	179	0	0
+Villar de Sobrepeña	2282	2192	0	0
+Villar de Matacabras	2061	981	0	0
+Villar de los Álamos	1880	4	0	0
+Villar del Olmo	1335	2766	5	3
+Villar de Gallimazo	1954	712	4	0
+Villardefrades	2724	745	4	0
+Villar de Fallaves	2925	660	3	0
+Villar de Corneja	1475	567	3	0
+Villaralbo	2492	316	5	0
+Villar	2583	1287	0	0
+Villar	2161	2297	0	0
+Villanueva de San Mancio	2928	988	3	0
+Villanueva de Perales	1345	1901	5	3
+Villanueva del Pardillo	1490	2036	6	3
+Villanueva de los Pavones	2092	549	0	0
+Villanueva de los Infantes	2703	1517	4	0
+Villanueva de los Corchos	2593	0	0	0
+Villanueva de los Caballeros	2759	752	4	0
+Villanueva del Campo	2985	593	5	0
+Villanueva del Campillo	1576	820	4	0
+Villanueva de la Vera	1130	537	5	2
+Villanueva de la Torre	1582	2702	6	1
+Villanueva de las Peras	2935	21	4	0
+Villanueva del Aceral	2041	1146	4	0
+Villanueva de la Cañada	1447	1996	6	3
+Villanueva de Gumiel	2738	2373	4	0
+Villanueva de Gormaz	2467	2938	2	0
+Villanueva de Gómez	1883	1284	4	0
+Villanueva de Duero	2519	1133	5	0
+Villanueva de Carazo	2983	2676	2	0
+Villanueva de Cañedo	2157	330	0	0
+Villanueva de Campeán	2354	230	4	0
+Villanueva de Azoague	2976	336	4	0
+Villanubla	2699	1158	5	0
+Villán de Tordesillas	2593	1078	4	0
+Villanázar	2974	220	4	0
+Villamuriel de Cerrato	2949	1484	6	0
+Villamuriel de Campos	2947	793	3	0
+Villamor de los Escuderos	2252	425	4	0
+Villamayor de Campos	2899	640	4	0
+Villamayor	1999	304	6	0
+Villamayor	1936	973	0	0
+Villamarciel	2531	1116	0	0
+Villamantilla	1338	1870	4	3
+Villamanta	1299	1891	5	3
+Villamanrique de Tajo	1066	2763	4	3
+Villálvaro	2661	2784	0	0
+Villaluenga	1025	2090	0	1
+Villalube	2610	455	4	0
+Villalpando	2865	588	5	0
+Villalonso	2598	702	3	0
+Villalobos	2946	525	4	0
+Villalbilla de Gumiel	2806	2374	3	0
+Villalbilla	1430	2701	6	3
+Villalbarba	2604	787	4	0
+Villalba de los Llanos	1800	24	4	0
+Villalba de los Alcores	2864	1139	4	0
+Villalba de la Lampreana	2743	359	4	0
+Villalba de Duero	2682	2256	4	0
+Villalba de Adaja	2387	1224	0	0
+Villalazán	2494	411	4	0
+Villalar de los Comuneros	2550	862	4	0
+Villagonzalo de Tormes	1892	503	4	0
+Villagonzalo de Coca	2200	1422	0	0
+Villagarcía de Campos	2780	808	4	0
+Villafuerte	2734	1676	4	0
+Villafruela	2916	2086	4	0
+Villafrechós	2893	781	4	0
+Villafranca de la Sierra	1498	770	4	0
+Villafranca de Duero	2433	698	4	0
+Villafranca	2241	2256	0	0
+Villaflores	2084	766	4	0
+Villaflores	1604	2892	0	1
+Villaflor	2580	9	0	0
+Villaflor	1759	1126	4	0
+Villafáfila	2847	385	4	0
+Villaesper	2875	851	0	0
+Villaescusa de Roa	2727	1983	3	0
+Villaescusa	2206	536	4	0
+Villa del Prado	1279	1695	6	3
+Villacorta	2326	2637	0	0
+Villaconejos	1101	2517	5	3
+Villaconancio	2872	1776	3	0
+Villaco	2740	1732	3	0
+Villacastín	1780	1586	5	0
+Villacadima	2281	2784	0	1
+Villabuena del Puente	2381	592	5	0
+Villabrágima	2822	885	5	0
+Villabáñez	2631	1478	4	0
+Vildé	2495	2947	0	0
+Vidayanes	2910	426	3	0
+Vicolozano	1682	1367	0	0
+Viandar de la Vera	1122	464	4	2
+Viana de Cega	2529	1248	5	0
+Vezdemarbán	2655	634	4	0
+Vertavillo	2833	1673	4	0
+Venturada	1797	2380	5	3
+Ventosilla	2717	2178	0	0
+Ventosilla	2182	2305	0	0
+Ventosa del Río Almar	1927	652	3	0
+Ventosa de la Cuesta	2411	1171	3	0
+Venta Vieja de San Antón	1473	2058	0	3
+Ventas de Tierra	1583	2783	0	1
+Venta de Pollos	2421	874	0	0
+Venta de las Veguillas	1319	419	0	0
+Ventas de Geria	2559	1128	0	0
+Venta de Baños	2921	1509	6	0
+Venialbo	2390	464	4	0
+Vellosillo	2267	2294	0	0
+Velliza	2579	1053	4	0
+Velilla de San Esteban	2591	2696	0	0
+Velilla de San Antonio	1365	2515	6	3
+Velilla	2559	995	3	0
+Velayos	1842	1377	4	0
+Velascálvaro	2230	1028	4	0
+Velagómez	1961	1594	0	0
+Veguillas	1994	2932	0	1
+Vegas de Matute	1795	1722	4	0
+Veganzones	2193	2007	4	0
+Vegafría	2419	1876	0	0
+Vega de Villalobos	2971	537	4	0
+Vega de Valdetronco	2594	887	4	0
+Vega de Tirados	2025	113	4	0
+Vega de Santa María	1836	1357	3	0
+Vecinos	1779	122	4	0
+Vecilla de Trasmonte	2995	206	0	0
+Valvieja	2372	2614	0	0
+Valviadero	2337	1352	0	0
+Valverdón	2047	230	4	0
+Valverde de Valdelacasa	1482	219	3	0
+Valverde de los Arroyos	2129	2767	3	1
+Valverde del Majano	1957	1765	4	0
+Valverde de la Vera	1123	505	4	2
+Valverde de la Valmuza	1889	217	0	0
+Valverde de Gonzaliáñez	1665	535	0	0
+Valverde de Campos	2835	963	3	0
+Valverde de Alcalá	1417	2704	4	3
+Valverde	2721	2583	0	0
+Valvenedizo	2304	2940	0	0
+Valtiendas	2479	2082	4	0
+Valseca	1999	1825	4	0
+Valoria la Buena	2800	1469	4	0
+Valoria del Alcor	2899	1196	0	0
+Valmojado	1204	1909	5	1
+Vallesa de la Guareña	2135	674	4	0
+Valleruela de Sepúlveda	2188	2227	3	0
+Valleruela de Pedraza	2179	2193	3	0
+Vallelado	2404	1573	5	0
+Vallejera de Riofrío	1409	281	3	0
+Vallehondo	1385	487	0	0
+Valle de Tabladillo	2363	2160	4	0
+Valle de San Pedro	2085	2140	0	0
+Valle de Cerrato	2880	1638	3	0
+Valladolid	2655	1276	8	0
+Valero	1535	57	4	0
+Valencia de la Encomienda	2158	261	0	0
+Valdunciel	2085	328	3	0
+Valdilecha	1295	2698	5	3
+Valdezate	2602	2070	4	0
+Valdevarnés	2469	2444	0	0
+Valdevacas de Montejo	2521	2364	3	0
+Valdevacas	2136	2089	3	0
+Valdetorres de Jarama	1694	2488	6	3
+Valdetablas	1364	1912	0	3
+Valdestillas	2477	1229	5	0
+Valdesotos	1955	2675	2	1
+Valdesimonte	2237	2151	0	0
+Valdesaz	2231	2229	0	0
+Val de Santo Domingo	1012	1673	0	1
+Valdesangil	1405	251	0	0
+Valderromán	2356	2874	0	0
+Valdeprados	1818	1743	3	0
+Valdepinillos	2167	2817	0	1
+Valdepiélagos	1758	2538	4	3
+Valdeperdices	2582	99	0	0
+Valdepeñas de la Sierra	1906	2616	4	1
+Valdeolmos	1637	2549	5	3
+Valdenuño-Fernández	1760	2623	4	1
+Valdenoches	1682	2914	0	1
+Valdenebro de los Valles	2857	1030	4	0
+Valdemoro	1191	2321	7	3
+Valdemorillo	1501	1933	6	3
+Valdemolinos	1515	583	0	0
+Valdemierque	1822	418	3	0
+Valdemaqueda	1512	1703	5	3
+Valdemanco	1870	2341	5	3
+Valdemaluque	2674	2954	4	0
+Valdelubiel	2640	2950	0	0
+Valdelosa	2172	216	4	0
+Valdelinares	2693	2943	0	0
+Valdelamatanza	1290	76	0	0
+Valdelamasa	1585	2332	0	3
+Valdelaguna	1439	631	0	0
+Valdelageve	1369	9	3	0
+Valdelacasa	1506	236	4	0
+Valdehijaderos	1419	152	3	0
+Valdegrulla	2652	2871	0	0
+Valdegrudas	1711	2988	3	1
+Valdefuentes de Sangusín	1466	167	4	0
+Valdefinjas	2452	548	3	0
+Valdecasa	1659	988	3	0
+Valdecarros	1770	578	4	0
+Valdecañas de Cerrato	2993	1813	0	0
+Valdeaveruelo	1635	2686	4	1
+Valdeavero	1630	2670	5	3
+Valdeavellano de Ucero	2707	2974	0	0
+Valdearcos de la Vega	2643	1952	3	0
+Valdeande	2833	2472	3	0
+Valdealbín	2683	2874	0	0
+Valdastillas	1133	121	4	2
+Valdarachas	1517	2873	3	1
+Valdaracete	1208	2809	4	3
+Valdanzuelo	2516	2602	0	0
+Valdanzo	2554	2598	0	0
+Valcavado de Roa	2687	2007	0	0
+Valcabado	2549	251	4	0
+Valbueno	1635	2740	0	1
+Valbuena de Duero	2643	1707	4	0
+Valbuena	1380	138	0	0
+Vadocondes	2639	2426	4	0
+Vadillo de la Sierra	1606	875	3	0
+Vadillo de la Guareña	2282	647	4	0
+Vadillo	2791	2992	3	0
+Rivas-Vaciamadrid	1326	2489	7	3
+Usanos	1712	2732	0	1
+Urueñas	2356	2226	3	0
+Urueña	2727	797	4	0
+Urraca-Miguel	1673	1477	0	0
+Umbrías	1315	420	4	0
+Umbralejo	2133	2833	0	1
+Ujados	2235	2995	3	1
+Ugena	1156	2124	5	1
+Ucero	2717	2948	3	0
+Uceda	1839	2540	5	1
+Turrubuelo	2325	2408	0	0
+Turra de Alba	1802	594	0	0
+Turégano	2156	1993	5	0
+Tudela de Duero	2584	1419	6	0
+Tubilla del Lago	2802	2414	4	0
+Trigueros del Valle	2830	1348	4	0
+Trescasas	1964	1964	4	0
+Tremedal	1352	380	0	0
+Traspinedo	2575	1524	5	0
+Tortuero	1934	2650	3	1
+Tórtoles del Esgueva	2816	1976	4	0
+Tórtoles	1561	739	3	0
+Tórtola de Henares	1704	2877	4	1
+Torre Val de San Pedro	2075	2129	4	0
+Torresuso	2362	2817	0	0
+Torresmenudas	2102	215	4	0
+Torres del Carrizal	2617	328	4	0
+Torres de la Alameda	1403	2642	6	3
+Torrescárcela	2485	1681	4	0
+Torresandino	2829	2090	5	0
+Torremormojón	2960	1222	3	0
+Torremocha de Jarama	1841	2503	4	3
+Torremocha de Ayllón	2446	2749	0	0
+Torremenga	1047	225	4	2
+Torrelodones	1577	2073	7	3
+Torrelobatón	2649	975	4	0
+Torrelaguna	1828	2463	6	3
+Torrejón de Velasco	1187	2223	5	3
+Torrejón del Rey	1643	2666	5	1
+Torrejón de la Calzada	1199	2203	6	3
+Torrejón de Ardoz	1455	2530	8	3
+Torreiglesias	2102	1967	4	0
+Torregutiérrez	2407	1639	0	0
+Torregalindo	2583	2248	3	0
+Torre Duero	2457	838	0	0
+Torre de Peñafiel	2536	1912	3	0
+Torre de Moncantar	2113	633	0	0
+Torre de Martín Pascual	1951	209	0	0
+Torre del Burgo	1792	2923	3	1
+Torre de Esgueva	2768	1800	3	0
+Torrecitores	2984	2145	0	0
+Torrecilla del Valle	2372	988	0	0
+Torrecilla del Río	2063	125	0	0
+Torrecilla del Pinar	2374	1962	4	0
+Torrecilla de la Torre	2667	950	3	0
+Torrecilla de la Orden	2219	776	4	0
+Torrecilla de la Abadesa	2485	912	4	0
+Torrecilla	2259	2263	0	0
+Torrecaballeros	1992	1975	5	0
+Torrebeleña	1898	2847	0	1
+Torreadrada	2445	2160	3	0
+Torraño	2432	2674	0	0
+Toro	2524	605	6	0
+Tornavacas	1255	311	5	2
+Tornadizos de Ávila	1628	1386	4	0
+Tornadizos de Arévalo	2079	1239	0	0
+Tornadizos	1823	183	0	0
+Tormellas	1304	488	3	0
+Torija	1743	2972	4	1
+Tordillos	1853	647	4	0
+Tordesillas	2502	999	6	0
+Tordehumos	2815	842	4	0
+Topas	2158	366	4	0
+Tolocirio	2134	1349	3	0
+Tolbaños	1752	1418	3	0
+Tizneros	1991	1944	0	0
+Titulcia	1135	2432	5	3
+Tirados de la Vega	2041	101	0	0
+Tiñosillos	1934	1272	5	0
+Tielmes	1247	2685	5	3
+Tiedra	2652	733	4	0
+Terrones	1682	126	0	0
+Terradillos de Esgueva	2819	2157	3	0
+Terradillos	1838	458	5	0
+Tenzuela	2060	2015	0	0
+Tejeda de Tiétar	1018	130	5	2
+Tejares	2428	2092	0	0
+Tejares	1955	302	0	0
+Tejadilla	2183	2311	0	0
+Tejadilla	2170	2179	0	0
+Tejada	2952	2465	3	0
+Tariego	2905	1519	4	0
+Tardobispo	2436	203	0	0
+Tardáguila	2115	426	4	0
+Tarazona de Guareña	2172	750	4	0
+Tarancueña	2338	2941	0	0
+Tarancón	1009	2993	6	1
+Taragudo	2191	415	0	0
+Taragudo	1821	2923	3	1
+Taracena	1654	2873	0	1
+Tapioles	2857	504	4	0
+Tanarro	2237	2300	0	0
+Tamariz de Campos	2977	977	3	0
+Tamame	2323	115	0	0
+Tamajón	1999	2753	4	1
+Talaveruela	1122	482	0	2
+Talamanca de Jarama	1743	2491	5	3
+Tagarabuena	2541	612	0	0
+Tabladillo	2039	1634	0	0
+Tábara	2825	36	5	0
+Tabanera la Luenga	2096	1761	3	0
+Tabanera del Monte	1938	1934	0	0
+Sotrobal	1878	743	0	0
+Sotos de Sepulveda	2267	2433	0	0
+Sotos del Burgo	2657	2939	0	0
+Sotosalbos	2035	2059	3	0
+Soto de San Esteban	2582	2719	0	0
+Soto de Pajares	1283	2470	0	3
+Soto de Cerrato	2953	1570	4	0
+Sotillo de las Palomas	1104	1173	4	1
+Sotillo de la Ribera	2777	2175	4	0
+Sotillo de la Adrada	1291	1416	6	0
+Sotillo	2258	2363	3	0
+Sotalbo	1542	1155	4	0
+Sorihuela	1444	322	4	0
+Sonsoto	1955	1960	0	0
+Somosierra	2133	2418	0	3
+Somosaguas	1424	2205	0	3
+Somolinos	2246	2940	3	1
+Solosancho	1553	1095	5	0
+Solarana	2972	2341	3	0
+Solana de Ríoalmar	1739	988	4	0
+Solana de Béjar	1317	383	0	0
+Soguino	2250	83	0	0
+Sogos	1944	35	0	0
+Sogo	2388	29	0	0
+Sobradillo de Palomares	2374	102	0	0
+Sinovas	2701	2335	0	0
+Sinlabajos	2077	1168	4	0
+Simancas	2591	1172	6	0
+Sigueruelo	2174	2364	0	0
+Siguero	2182	2384	0	0
+Sigeres	1799	1066	3	0
+Siete Iglesias de Trabancos	2352	815	4	0
+Siete Iglesias de Tormes	1742	422	0	0
+Sieteiglesias	1913	2414	0	3
+Sevilla La Nueva	1348	1973	6	3
+Seseña Nuevo	1106	2351	0	1
+Seseña	1105	2302	6	1
+Serranillos del Valle	1202	2118	5	3
+Serranillos	1336	1088	4	0
+Serranía	1349	410	0	0
+Serrada de la Fuente	1987	2466	0	3
+Serrada	2457	1137	5	0
+Serracines	1622	2601	0	3
+Serracín	2299	2659	0	0
+Sequera de Fresno	2366	2454	3	0
+Sepúlveda	2297	2258	5	0
+Semillas	2059	2881	3	1
+Segurilla	1024	1136	5	1
+Segura de Toro	1224	52	4	2
+Segovia	1948	1882	7	0
+Sebúlcor	2271	2116	4	0
+Sauquillo de Cabezas	2194	1931	4	0
+Sartajada	1213	1206	3	1
+Sardón de Duero	2608	1566	4	0
+Sardoncillo	2617	1583	0	0
+Saornil de Voltoya	1767	1412	0	0
+Sanzoles	2432	433	4	0
+San Vicente del Palacio	2219	1148	4	0
+San Vicente de Arévalo	1968	1198	4	0
+San Vicente	1906	611	0	0
+Santovenia de Pisuerga	2695	1310	5	0
+Santovenia	2879	290	4	0
+Santovenia	1967	1525	0	0
+Santo Tomé de Zabarcos	1787	1090	3	0
+Santo Tomé de Rozados	1847	272	0	0
+Santotís	2026	2863	0	1
+Santorcaz	1472	2765	5	3
+Santo Domingo de Silos	2964	2583	4	0
+Santo Domingo de Pirón	2041	2011	3	0
+Santo Domingo de las Posadas	1812	1366	3	0
+Santo Domingo de Herguijuela	1598	103	0	0
+Santiz	2206	103	4	0
+Santiuste de San Juan Bautista	2156	1428	5	0
+Santiuste	1436	648	0	0
+Santibáñez de Valcorba	2570	1551	4	0
+Santibáñez de Tera	2986	77	4	0
+Santibáñez del Val	2974	2519	3	0
+Santibáñez del Río	1977	278	0	0
+Santibáñez de la Sierra	1495	84	4	0
+Santibáñez de Béjar	1488	389	4	0
+Santibáñez de Ayllón	2335	2718	0	0
+Santibáñes de Esgueva	2834	2240	0	0
+Santiago del Collado	1433	644	4	0
+Santiago del Arroyo	2451	1481	0	0
+Santiago de la Puebla	1801	719	4	0
+Santervás del Burgo	2716	2849	0	0
+Santarén de los Peces	2160	44	0	0
+Santa Olalla	1023	1570	5	1
+Santa Marta de Tormes	1951	373	6	0
+Santa Marta de Tera	2995	26	0	0
+Santa Marta del Cerro	2218	2314	3	0
+Santa María la Real de Nieva	2070	1593	5	0
+Santa María de Valverde	2935	64	3	0
+Santa María de Riaza	2414	2595	0	0
+Santa María de Mercadillo	2860	2441	4	0
+Santa María de los Llanos	1476	80	0	0
+Santa María de los Caballeros	1389	549	3	0
+Santa María del Berrocal	1508	595	4	0
+Santa María de las Hoyas	2771	2858	4	0
+Santa María de la Alameda	1595	1742	5	3
+Santa Lucía de la Sierra	1352	415	0	0
+Santa Eulalia de Tábara	2807	154	0	0
+Santa Eufemia del Barco	2678	102	4	0
+Santa Eufemia del Arroyo	2895	734	4	0
+Santa Cruz de Pinares	1543	1420	4	0
+Santa Cruz del Valle	1252	999	4	0
+Santa Cruz del Retamar	1119	1758	5	1
+Santa Cruz de la Salceda	2596	2407	4	0
+Santa Cruz	2301	2266	0	0
+Santa Croya de Tera	2983	23	4	0
+Santa Cristina de la Polvorosa	3000	286	5	0
+Santa Colomba de las Monjas	2958	316	4	0
+Santa Clara de Avedillo	2339	323	4	0
+Santa Cecilia del Alcor	2932	1345	4	0
+San Simones	1639	637	0	0
+San Sebastián de los Reyes	1556	2373	7	3
+San Salvador	2621	913	0	0
+San Roque	2300	1091	0	0
+San Román de los Infantes	2453	133	0	0
+San Román de Hornija	2481	715	4	0
+San Román	1069	1268	0	1
+San Rafael	1713	1809	0	0
+San Pelayo de Guareña	2116	143	4	0
+San Pelayo	2680	966	3	0
+San Pelayo	2504	392	0	0
+San Pedro de Zamudia	2951	120	0	0
+San Pedro de Rozados	1790	263	4	0
+San Pedro del Valle	2033	140	3	0
+San Pedro de Latarce	2736	674	4	0
+San Pedro de las Dueñas	1857	1684	0	0
+San Pedro de las Cuevas	2709	140	0	0
+San Pedro del Arroyo	1802	1129	4	0
+San Pedro de Gaíllos	2227	2191	4	0
+San Pedro	2078	1732	0	0
+San Pascual	1881	1244	3	0
+San Pablo de la Moraleja	2161	1222	4	0
+San Morales	1994	498	4	0
+San Miguel de Valero	1544	77	4	0
+San Miguel de Serrezuela	1671	711	4	0
+San Miguel de Párraces	1970	1599	0	0
+San Miguel de Neguera	2281	2156	0	0
+San Miguel del Pino	2509	1089	4	0
+San Miguel del Arroyo	2443	1540	5	0
+San Miguel de la Ribera	2333	423	4	0
+San Miguel de Corneja	1487	713	3	0
+San Miguel de Bernúy	2399	2048	4	0
+San Miguel	2867	1467	0	0
+San Medel	1490	241	0	0
+San Martín de Valvení	2753	1433	3	0
+San Martín de Valderaduey	2814	528	0	0
+San Martín de Valdeiglesias	1362	1602	6	3
+San Martín de Tábara	2755	7	0	0
+San Martín de Rubiales	2642	2009	4	0
+San Martín del Pimpollar	1368	946	4	0
+San Martín de la Vega del Alberche	1431	845	4	0
+San Martín de la Vega	1207	2429	6	3
+San Martín de las Cabezas	1768	1027	0	0
+San Martín	2226	1691	0	0
+San Marcial	2398	217	0	0
+San Mamés	1991	2294	0	3
+San Lorenzo de Tormes	1370	512	3	0
+San Lorenzo de El Escorial	1591	1853	6	3
+San Lorenzo	2830	31	0	0
+San Llorente	2686	1934	4	0
+San Leonardo de Yagüe	2830	2931	5	0
+San Juan del Monte	2683	2477	4	0
+San Juan del Molinillo	1459	1183	4	0
+San Juan de la Nava	1479	1318	4	0
+San Juan de la Guarda	2466	854	0	0
+San Juan de la Encinilla	1830	1160	3	0
+San Juan Bautista	1833	1155	0	0
+San Ildefonso	1902	1993	6	0
+San García de Ingelmos	1769	885	3	0
+Sangarcía	1950	1589	4	0
+San Fernando de Henares	1424	2467	7	3
+San Esteban de Zapardiel	2093	1100	3	0
+San Esteban del Valle	1275	1018	5	0
+San Esteban de los Patos	1747	1376	3	0
+San Esteban del Molar	2937	448	4	0
+San Esteban de la Sierra	1507	94	4	0
+San Esteban de Gormaz	2574	2796	5	0
+San Critóbal del Monte	2207	336	0	0
+San Cristóbal de Segovia	1952	1923	5	0
+San Cristóbal de la Vega	2112	1356	4	0
+San Cristóbal de la Cuesta	2029	382	4	0
+San Cristóbal de Cuéllar	2406	1596	4	0
+San Cristóbal	2616	1291	0	0
+Sanchoviejo	1914	300	0	0
+Sanchotello	1438	246	4	0
+Sanchorreja	1665	1085	4	0
+Sanchopedro	2157	2258	0	0
+Sanchonuño	2323	1695	5	0
+Sanchogómez	1685	95	0	0
+Sanchofruela	2224	2359	0	0
+Sanchidrián	1893	1419	5	0
+Sanchicorto	1628	1047	0	0
+San Cebrián de Mazote	2680	852	4	0
+San Cebrián de Castro	2706	244	4	0
+San Bernardo	2631	1736	0	0
+San Bartolomé de Tormes	1371	724	0	0
+San Bartolomé de Pinares	1543	1460	4	0
+San Bartolomé de Corneja	1493	615	3	0
+San Bartolomé de Béjar	1408	337	3	0
+San Asenjo	2824	2769	0	0
+San Andrés del Congosto	1998	2976	3	1
+San Andrés	2751	1478	0	0
+San Andrés	1267	133	0	2
+San Agustín del Pozo	2886	406	4	0
+San Agustín del Guadalix	1679	2384	6	3
+Samboal	2258	1583	4	0
+Salvatierra de Tormes	1590	402	3	0
+Salvador de Zapardiel	2117	1125	4	0
+Salvador de Voltoya	1950	1483	0	0
+Salvadiós	1878	904	3	0
+Salobralejo	1586	1095	0	0
+Salobral	1612	1190	3	0
+Salmoral	1801	781	4	0
+Saldaña de Ayllón	2385	2577	0	0
+Salamanca	1969	336	8	0
+Sacramenia	2494	2038	4	0
+Rueda	2412	1041	5	0
+Rubí de Bracamonte	2214	1075	4	0
+Rozas de Puerto Real	1317	1517	0	3
+Roturas	2668	1881	3	0
+Rosuero	2199	2430	0	0
+Romanillos	1444	2072	0	3
+Rollán	1962	82	4	0
+Rodillo	1906	181	0	0
+Rodilana	2371	1122	0	0
+Roda de Eresma	2029	1819	3	0
+Robregordo	2107	2406	0	3
+Robredarcas	2035	2907	0	1
+Robliza de Cojos	1868	22	4	0
+Robleluengo	2105	2680	0	1
+Roblelacasa	2074	2674	0	1
+Robledondo	1577	1793	0	3
+Robledo de Chavela	1501	1764	5	3
+Robledillo de Mohernando	1851	2768	3	1
+Robledillo de la Vera	1101	411	4	2
+Robledillo de la Jara	1951	2478	3	3
+Robledillo	1543	1072	0	0
+Robladillo	2608	1090	3	0
+Roales	2552	228	0	0
+Roa	2697	2072	5	0
+Rivilla de Barajas	1902	1012	0	0
+Rivilla de Barajas	1800	1237	0	0
+Ríofrío de Riaza	2247	2550	3	0
+Ríofrío	1549	1222	4	0
+Ríofraguas	1438	576	0	0
+Riocabado	1831	1196	4	0
+Rinconada	1722	969	0	0
+Riego del Camino	2761	235	0	0
+Ricobayo	2535	13	0	0
+Ribota	2365	2570	3	0
+Ribatejada	1664	2610	4	3
+Rivas de Jarama	1379	2481	0	3
+Riaza	2278	2522	5	0
+Riatas	1551	1140	0	0
+Riahuelas	2402	2482	0	0
+Riaguas de San Bartolomé	2426	2511	3	0
+Revilla	2159	2235	0	0
+Revilla	2079	709	0	0
+Revenga	1873	1897	0	0
+Revellinos	2890	431	4	0
+Revallos	1608	567	0	0
+Retuerta	2616	1591	0	0
+Retuerta	1325	418	0	0
+Retiendas	1968	2728	3	1
+Requijada	2117	2133	0	0
+Renera	1490	2986	3	1
+Renedo	2654	1372	0	0
+Remondo	2341	1516	4	0
+Rejas de Ucero	2707	2894	0	0
+Rejas de San Esteban	2622	2737	0	0
+Reinoso de Cerrato	2976	1617	3	0
+Redueña	1817	2402	4	3
+Recas	1053	2009	5	1
+Rebollosa de Pedro	2330	2786	0	0
+Rebollosa de los Escuderos	2320	2902	0	0
+Rebollosa de Hita	1767	2967	0	1
+Rebollo	2193	2142	3	0
+Rebollar	2229	2167	0	0
+Rebollar	1154	100	4	2
+Razbona	1854	2824	0	1
+Rasueros	2023	926	4	0
+Rascafría	1904	2121	5	3
+Rapariegos	2095	1347	4	0
+Ramiro	2228	1214	3	0
+Ramacastañas	1186	953	0	0
+Rágama	1998	873	4	0
+Rades de Abajo	2133	2224	0	0
+Rad	1928	183	0	0
+Rabé de los Escuderos	2978	2261	0	0
+Rábano	2533	1938	4	0
+Rabanera del Pinar	2894	2803	4	0
+Quismondo	1105	1676	5	1
+Quintanilla de Trigueros	2854	1341	3	0
+Quintanilla de Tres Barrios	2595	2833	0	0
+Quintanilla de Onésimo	2625	1637	5	0
+Quintanilla de Nuño Pedro	2754	2735	0	0
+Quintanilla del Olmo	2906	593	3	0
+Quintanilla del Monte	2868	651	3	0
+Quintanilla del Molar	2989	551	3	0
+Quintanilla del Coco	2983	2483	3	0
+Quintanilla de la Mata	2989	2232	4	0
+Quintanilla de Arriba	2620	1782	4	0
+Quintanas Rubias de Arriba	2436	2847	0	0
+Quintanas Rubias de Abajo	2449	2838	0	0
+Quintanarraya	2787	2661	0	0
+Quintanar de la Sierra	2983	2962	5	0
+Quintanamanvirgo	2747	2042	0	0
+Quintana del Pidio	2759	2249	4	0
+Quintana	1472	2490	0	3
+Quijorna	1428	1943	5	3
+Quer	1605	2725	5	1
+Quemada	2701	2425	4	0
+Quejigal	1883	31	0	0
+Puras	2183	1350	3	0
+Puerto de Béjar	1351	162	4	0
+Puerto Castilla	1288	376	4	0
+Puente-Viveros	1450	2467	0	3
+Puente Duero	2554	1208	0	0
+Puente del Congosto	1490	474	4	0
+Pueblica de Valverde	2918	100	4	0
+Pueblica de Campeán	2418	175	0	0
+Puebla de Vallés	1925	2700	3	1
+Puebla de San Medel	1511	263	3	0
+Puebla de Pedraza	2206	2086	3	0
+Puebla de Beleña	1888	2784	3	1
+Prados Merinos	1426	192	0	0
+Pradosegar	1550	930	4	0
+Prados	1755	1801	0	0
+Prado	2921	580	0	0
+Pradenilla	2162	2317	0	0
+Prádena del Rincón	2044	2459	3	3
+Prádena de Atienza	2172	2993	3	1
+Prádena	2139	2312	4	0
+Pradales	2456	2292	3	0
+Pozuelo de Tábara	2785	105	4	0
+Pozuelo del Rey	1365	2683	4	3
+Pozuelo de la Orden	2821	741	3	0
+Pozuelo de Alarcón	1433	2187	7	3
+Pozuelo	2408	2941	0	0
+Pozos de Móndar	1990	56	0	0
+Pozo de Guadalajara	1495	2819	5	1
+Pozo de Almoguera	1340	2974	4	1
+Pozoantiguo	2597	563	4	0
+Pozanco	1801	1332	3	0
+Pozáldez	2372	1156	4	0
+Pozal de Gallinas	2318	1161	4	0
+Poyales del Hoyo	1173	834	4	0
+Poveda de las Cintas	2046	740	4	0
+Poveda	1568	921	3	0
+Portillo de Toledo	1064	1772	5	1
+Portillo	2479	1410	5	0
+Portillo	1780	474	0	0
+Porteros	1993	159	0	0
+Porqueriza	1973	33	0	0
+Pontejos	2435	296	0	0
+Pollos	2444	875	5	0
+Pobladura de Valderaduey	2700	458	3	0
+Pobladura de Sotiedra	2653	716	0	0
+Población de Cerrato	2793	1571	4	0
+Pizarral	1614	348	3	0
+Pitiegua	2062	534	4	0
+Piquera de San Esteban	2508	2742	0	0
+Pioz	1462	2828	5	1
+Piornal	1117	152	5	2
+Piñuécar	2033	2400	4	3
+Pinto	1241	2300	7	3
+Pinillos de Polendos	2079	1875	0	0
+Pinillos de Esgueva	2822	2164	0	0
+Pinilla-Trasmonte	2873	2380	4	0
+Pinilla de Toro	2628	636	4	0
+Pinilla del Valle	1924	2183	4	3
+Pinilla de los Barruecos	2918	2696	3	0
+Pinilla de Buitrago	1979	2311	0	3
+Pinilla Ambroz	2052	1646	0	0
+Piñel de Arriba	2699	1872	3	0
+Piñel de Abajo	2675	1853	4	0
+Pineda-Trasmonte	2909	2304	4	0
+Pinedas	1445	40	4	0
+Pinarnegrillo	2191	1790	4	0
+Pinarejos	2260	1706	4	0
+Pinar de Simancas	2568	1185	0	0
+Piña de Esgueva	2728	1572	4	0
+Piedralaves	1317	1300	5	0
+Piedrahita de Castro	2681	271	3	0
+Piedrahita	1465	672	0	0
+Pezuela de las Torres	1416	2826	4	3
+Pesqueruela	2561	1149	0	0
+Pesquería	1452	682	0	0
+Pesquera de Duero	2642	1844	4	0
+Perosillo	2393	1859	2	0
+Perorrubio	2246	2291	0	0
+Peromingo	1891	1454	0	0
+Peromingo	1464	228	4	0
+Perogordo	1929	1851	0	0
+Perilla de Castro	2725	124	4	0
+Pericalvo	1959	167	0	0
+Pereruela	2416	122	4	0
+Perales de Tajuña	1231	2650	5	3
+Perales de Milla	1405	1901	0	3
+Peralejos de Solís	1714	52	0	0
+Peralejo de los Escuderos	2299	2897	0	0
+Peralejo	1540	1874	0	3
+Peñausende	2287	132	4	0
+Peñasrubias de Pirón	2098	1913	0	0
+Peñarandilla	1883	606	4	0
+Peñaranda de Duero	2688	2521	4	0
+Peñaranda de Bracamonte	1901	800	6	0
+Peñalba de San Esteban	2537	2739	0	0
+Peñalba de la Sierra	2143	2609	0	1
+Peñalba de Duero	2614	1512	0	0
+Peñalba de Castro	2788	2634	0	0
+Peñalba de Ávila	1773	1254	3	0
+Peñaflor de Hornija	2712	1017	4	0
+Peñafiel	2602	1886	6	0
+Peña de Cabra	1733	67	0	0
+Peñacoba	2939	2596	0	0
+Peñacaballera	1344	139	4	0
+Peleas de Arriba	2322	263	0	0
+Peleas de Abajo	2393	310	4	0
+Peleagonzalo	2482	517	4	0
+Pelayos del Arroyo	2051	2059	3	0
+Pelayos de la Presa	1361	1665	5	3
+Pelayos	1650	424	3	0
+Pelahustán	1176	1402	4	1
+Pelabravo	1937	421	5	0
+Peguerinos	1626	1768	4	0
+Pedroso de la Abadesa	2553	1063	0	0
+Pedrosillo el Ralo	2063	452	3	0
+Pedrosillo de los Aires	1715	295	4	0
+Pedrosillo de Alba	1823	605	4	0
+Pedrosa del Rey	2556	795	4	0
+Pedrosa de Duero	2713	2012	4	0
+Pedro Rodríguez	1937	1214	4	0
+Pedro Martín	1742	23	0	0
+Pedrollén	1759	198	0	0
+Pedro Bernardo	1242	1090	5	0
+Pedro	2317	2807	0	0
+Pedrezuela	1743	2400	6	3
+Pedraza de Campos	2984	1265	3	0
+Pedraza de Alba	1755	625	4	0
+Pedraza	2131	2189	4	0
+Pedrajas de San Esteban	2341	1418	5	0
+Pedraja de San Esteban	2550	2853	0	0
+Pecharromán	2479	2047	0	0
+Patones	1856	2515	4	3
+Pascual Muñoz	1576	946	0	0
+Pascualgrande	1889	1036	0	0
+Pascuales	2054	1619	0	0
+Pascualcobo	1836	1192	0	0
+Pascualcobo	1656	723	0	0
+Pasarón	1052	179	0	2
+Pasarilla del Rebollar	1679	994	0	0
+Parrillas	1062	936	4	1
+Parral de Villovela	2106	1900	0	0
+Parla	1236	2232	8	3
+Paredes de Monte	2950	1361	0	0
+Paredes de Escalona	1205	1569	3	1
+Paredes de Buitrago	2006	2438	0	3
+Pardilla	2552	2289	3	0
+Paradinas de San Juan	1983	846	4	0
+Paradinas	2013	1610	0	0
+Parada de Rubiales	2148	564	4	0
+Parada de Arriba	1987	207	4	0
+Paracuellos de Jarama	1504	2472	6	3
+Papatrigo	1868	1166	4	0
+Pantoja	1043	2167	5	1
+Palomeque	1120	2036	5	1
+Palomares Alto	1390	274	0	0
+Palomares	1852	472	0	0
+Palomares	1390	259	0	0
+Palencia de Negrilla	2094	398	0	0
+Palazuelos de Eresma	1931	1939	5	0
+Palazuelo de Vedija	2930	855	4	0
+Palancares	2079	2796	0	1
+Palancar de Abajo	1379	1244	0	0
+Palacio Villalones	1911	224	0	0
+Palaciosrubios	2052	805	4	0
+Palacios Rubios	2023	1235	0	0
+Palacios de Salvatierra	1598	291	0	0
+Palacios del Pan	2602	122	4	0
+Palacios de la Sierra	2964	2872	5	0
+Palacios del Arzobispo	2167	111	4	0
+Palacios de Goda	2118	1215	4	0
+Palacios de Corneja	1486	618	0	0
+Palacios de Campos	2907	1054	0	0
+Palacios de Becedas	1399	395	0	0
+Palacio de Heras	1800	2883	0	1
+Palacio de Castronuevo	1885	986	0	0
+Palacio	1539	1143	0	0
+Palacinos	2154	101	0	0
+Pajares de la Lampreana	2716	306	4	0
+Pajares de la Laguna	2088	491	4	0
+Pajares de Fresno	2363	2522	0	0
+Pajares de Adaja	1924	1360	4	0
+Pajares	1541	1835	0	3
+Pajarejos	2390	2410	3	0
+Pajarejos	1543	786	0	0
+Padilla de Duero	2612	1837	0	0
+Padiernos	1622	1155	4	0
+Otones de Benjumea	2136	1944	0	0
+Oteruelo del Valle	1913	2148	4	3
+Otero Vaciadores	1881	235	0	0
+Otero de Sariegos	2822	394	0	0
+Otero de María Asensio	1883	450	0	0
+Otero de Herreros	1820	1790	5	0
+Osma	2584	2918	0	0
+Orusco	1283	2795	5	3
+Ortigosa de Tormes	1366	696	0	0
+Ortigosa de Pestaño	2087	1605	3	0
+Ortigosa del Ríoalmar	1675	949	0	0
+Ortigosa del Monte	1842	1823	4	0
+Orillares	2791	2789	0	0
+Oreja	1039	2505	0	1
+Orbita	1998	1352	3	0
+Oquillas	2831	2294	3	0
+Ontalba	1082	2190	0	1
+Olombrada	2415	1839	5	0
+Olmos de Peñafiel	2571	1957	3	0
+Olmos de Esgueva	2688	1477	4	0
+Olmo de la Guareña	2162	693	0	0
+Olmillos de Valverde	2907	244	0	0
+Olmillos de Castro	2732	32	4	0
+Olmillos	2532	2843	0	0
+Olmillo	2324	2311	0	0
+Olmedo	2287	1311	5	0
+Olmedillo de Roa	2784	2066	4	0
+Olmedilla	1768	140	0	0
+Olivares de Duero	2638	1635	4	0
+Ojos-Albos	1706	1484	3	0
+Oco	1625	1030	0	0
+Ochando	2051	1564	0	0
+Nuño Gómez	1114	1380	4	1
+Numancia de la Sagra	1074	2149	5	1
+Nuevo Baztán	1367	2759	6	3
+Nueva Villa de las Torres	2268	943	4	0
+Noviales	2354	2752	0	0
+Nombela	1155	1498	5	1
+Noharre	2002	1211	0	0
+Nograles	2400	2999	0	0
+Nogal	1430	621	0	0
+Niharra	1589	1161	4	0
+Nieva	2082	1575	4	0
+Neila de San Miguel	1424	349	3	0
+Negrilla de Palencia	2092	408	3	0
+Nebreda	2969	2366	3	0
+Navianos de Valverde	2953	182	4	0
+Navianos de Alba	2743	80	0	0
+Navatejares	1336	468	3	0
+Navatalgordo	1415	1128	4	0
+Navas de San Antonio	1760	1669	4	0
+Navas de Ríofrío	1867	1865	4	0
+Navas de Quejigal	1904	40	0	0
+Navas de Oro	2196	1562	5	0
+Navas del Rey	1386	1749	5	3
+Navas del Pinar	2854	2773	0	0
+Navas de Jadraque	2105	2912	3	1
+Navarrevisca	1364	1106	4	0
+Navarregadilla	1387	562	0	0
+Navarredondilla	1454	1178	0	0
+Navarredonda de Salvatierra	1654	252	0	0
+Navarredonda de la Sierra	1367	867	0	0
+Navarredonda	1988	2277	4	3
+Navares de las Cuevas	2414	2249	3	0
+Navares de Enmedio	2381	2277	3	0
+Navares de Ayuso	2374	2293	3	0
+Navaquesera	1426	1089	3	0
+Navapalos	2503	2901	0	0
+Navandrinal	1468	1150	0	0
+Navamures	1312	497	0	0
+Navamuñana	1408	626	0	0
+Navamorisca	1380	475	0	0
+Navamorcuende	1157	1214	4	1
+Navamorales	1476	521	3	0
+Navamojada	1321	539	0	0
+Navamediana	1317	586	0	0
+Navaluenga	1411	1291	5	0
+Navalquejigo	1607	1950	5	3
+Navalperal de Tormes	1353	699	3	0
+Navalperal de Pinares	1594	1589	5	0
+Navalosa	1402	1070	4	0
+Navalonguilla	1278	500	4	0
+Navalmoro	1333	483	0	0
+Navalmoral de Béjar	1423	217	3	0
+Navalmoral	1460	1231	4	0
+Navalmanzano	2216	1744	5	0
+Navalmahillo	1434	660	0	0
+Navallar	1650	2200	0	3
+Navalilla	2341	2068	3	0
+Navalguijo	1258	478	0	0
+Navalgrande	1617	1467	0	0
+Navalespino	1588	1734	0	3
+Navales	1789	521	4	0
+Navaleno	2838	2996	5	0
+Navalcarnero	1289	1988	7	3
+Navalcán	1067	917	5	1
+Navalagamella	1469	1877	5	3
+Navalafuente	1821	2327	5	3
+Navalacruz	1440	1069	4	0
+Navahondilla	1325	1503	4	0
+Navahombela	1597	508	0	0
+Navahermosa de Corneja	1515	612	0	0
+Navagallega	1698	210	0	0
+Navafría	2055	2175	4	0
+Navaescurial	1472	722	3	0
+Navadijos	1425	917	3	0
+Nava de Sotrobal	1890	714	4	0
+Nava de Roa	2613	2036	4	0
+Nava del Rey	2330	919	5	0
+Nava del Barco	1293	460	3	0
+Nava de la Asunción	2156	1512	5	0
+Nava de Béjar	1475	321	3	0
+Nava de Arévalo	1978	1224	5	0
+Navaconcejo	1177	169	5	2
+Navacerrada	1729	1983	5	3
+Navacepedilla de Corneja	1486	816	4	0
+Navacepeda de Tormes	1360	751	0	0
+Navacarros	1398	286	4	0
+Narros de Saldueña	1873	1131	4	0
+Narros de Matalayegua	1699	73	4	0
+Narros del Puerto	1541	1007	3	0
+Narros del Castillo	1859	940	4	0
+Narros de Cuéllar	2300	1592	0	0
+Narrillos de San Leonardo	1695	1277	0	0
+Narrillos del Rebollar	1665	1034	3	0
+Narrillos del Álamo	1567	534	3	0
+Naharros de Valdunciel	2084	356	0	0
+Naharros del Rio	1967	398	0	0
+Nafría de Ucero	2723	2905	3	0
+Muriel de Zapardiel	2123	1157	0	0
+Muriel	1982	2808	0	1
+Muñoyerro	1755	1163	0	0
+Muñoveros	2172	2048	4	0
+Muñotello	1542	958	3	0
+Muñosancho	1921	964	4	0
+Muñopepe	1634	1181	3	0
+Muñopedro	1888	1528	4	0
+Muñomer del Peco	1859	1120	3	0
+Muñogrande	1822	1078	3	0
+Muñogalindo	1603	1101	4	0
+Muñochas	1617	1129	0	0
+Muñico	1707	973	3	0
+Múnez	1610	1002	0	0
+Muñecas	2771	2830	0	0
+Muñana	1590	986	4	0
+Muelas del Pan	2521	30	5	0
+Mudrián	2224	1668	0	0
+Mucientes	2743	1238	4	0
+Mozoncillo	2145	1812	5	0
+Mozárbez	1857	349	4	0
+Mózar	2953	224	0	0
+Mota del Marqués	2632	823	4	0
+Móstoles	1322	2135	8	3
+Mosarejos	2432	2978	0	0
+Moriscos	2008	418	3	0
+Moriñigo	1970	585	3	0
+Morille	1807	302	4	0
+Moreruela de Tábara	2796	132	4	0
+Moreruela de los Infanzones	2631	294	4	0
+Morcuera	2465	2783	0	0
+Morata de Tajuña	1227	2567	6	3
+Morañuela	1777	1122	0	0
+Moralzarzal	1678	2029	6	3
+Morales de Valverde	2936	107	4	0
+Morales de Toro	2537	694	5	0
+Morales del Vino	2447	269	5	0
+Morales de Campos	2861	827	4	0
+Moraleja de Matacabras	2107	1043	3	0
+Moraleja del Vino	2464	344	5	0
+Moraleja de las Panaderas	2276	1175	3	0
+Moraleja de Enmedio	1261	2140	6	3
+Moraleja de Cuéllar	2412	1804	0	0
+Moraleja de Coca	2114	1449	0	0
+Moral de la Reina	2986	928	4	0
+Moral	2465	2383	0	0
+Moradillo de Roa	2552	2209	4	0
+Montuenga	2047	1372	0	0
+Montesclaros	1106	1062	4	1
+Monterrubio de la Sierra	1756	307	4	0
+Monterrubio de Armuña	2027	356	4	0
+Monterrubio	1849	1650	3	0
+Monte Robledal	1247	2861	0	3
+Montemayor de Pililla	2509	1543	5	0
+Montemayor del Río	1348	106	4	0
+Monte la Reina	2507	490	0	0
+Montejo de Tiermes	2368	2800	4	0
+Montejo de la Vega de la Serrezuela	2550	2346	4	0
+Montejo de la Sierra	2060	2470	0	3
+Montejo de Arévalo	2140	1336	4	0
+Montejo	1632	377	4	0
+Monte Fresno	1750	2750	0	1
+Monte Alto	2117	883	0	0
+Montealegre	2902	1101	3	0
+Montarrón	1907	2885	3	1
+Montamarta	2647	196	4	0
+Monsalupe	1770	1219	3	0
+Monleón	1582	157	3	0
+Moñibas	1926	1463	0	0
+Monfarracinos	2555	292	5	0
+Mondéjar	1321	2893	5	1
+Moncalvillo	2954	2801	3	0
+Monasterio	1985	2903	3	1
+Mombeltrán	1260	983	5	0
+Molpeceres	2553	1853	0	0
+Molinillo	1469	55	3	0
+Molacillos	2583	340	4	0
+Mojados	2432	1335	5	0
+Mohernando	1801	2828	4	1
+Mogátar	2353	78	0	0
+Mirueña	1737	909	0	0
+Mironcillo	1554	1176	3	0
+Miranda del Castañar	1484	4	4	0
+Miranda de Azán	1888	318	4	0
+Miralcampo	1557	2719	0	1
+Miraflores de la Sierra	1816	2238	6	3
+Miño de San Esteban	2536	2654	3	0
+Mingorría	1752	1334	4	0
+Milles de la Polvorosa	2923	267	4	0
+Milagros	2575	2301	4	0
+Mijares	1297	1163	5	0
+Miguel Muñoz	1747	288	0	0
+Miguel-Ibáñez	2088	1649	0	0
+Migueláñez	2122	1636	4	0
+Micereces de Tera	2989	129	4	0
+Mesones	1763	2587	0	1
+Mesegar de Corneja	1502	699	3	0
+Mercadillo	1580	568	0	0
+Méntrida	1239	1807	5	1
+Mengamuñoz	1500	1000	3	0
+Meneses de Campos	2941	1081	4	0
+Membribe de la Sierra	1691	194	3	0
+Membibre de la Hoz	2450	1904	3	0
+Melque de Cercos	2052	1531	0	0
+Mélida	2580	1922	0	0
+Mejorada del Campo	1393	2518	7	3
+Mejorada	1010	1115	5	1
+Megeces	2408	1438	4	0
+Medinilla	1440	382	4	0
+Medina de Ríoseco	2883	956	6	0
+Medina del Campo	2312	1086	7	0
+Mediana de Voltoya	1701	1437	3	0
+Meco	1553	2671	6	3
+Mazuecos	1260	2992	4	1
+Mázares	2617	117	0	0
+Mazalinos	1337	395	0	0
+Mazagatos	2440	2598	0	0
+Mayalde	2251	202	4	0
+Matilla la Seca	2579	500	3	0
+Matilla de los Caños del Río	1825	57	4	0
+Matilla de los Caños	2548	1032	3	0
+Matas Altas	1808	68	0	0
+Matarrubia	1865	2711	3	1
+Matapozuelos	2414	1209	5	0
+Matanza de Soria	2635	2788	0	0
+Matandrino	2149	2299	0	0
+Matamala	2099	2251	0	0
+Matallana	2056	2664	0	1
+Mataelpino	1736	2054	0	3
+Mata de Quintanar	2027	1889	0	0
+Mata de Cuéllar	2397	1528	4	0
+Matabuena	2096	2242	4	0
+Marzales	2586	865	3	0
+Marugán	1899	1616	4	0
+Martín Muñoz de las Posadas	1995	1403	4	0
+Martín Muñoz de la Dehesa	2067	1313	4	0
+Martín Muñoz de Ayllón	2296	2599	0	0
+Martín Miguel	1952	1728	4	0
+Martínez	1630	652	4	0
+Martincano	2069	2210	0	0
+Martinamor	1807	401	3	0
+Martiherrero	1674	1218	4	0
+Márquiz de Alba	2708	26	0	0
+Marchamalo	1667	2801	6	1
+Marazuela	1979	1635	3	0
+Marazoleja	1961	1661	3	0
+Maquilón	1184	2963	0	1
+Maqueda	1066	1629	4	1
+Manzanillo	2586	1812	3	0
+Manzanares el Real	1726	2137	6	3
+Manzanares	2311	2865	0	0
+Manzanal del Barco	2635	53	4	0
+Mansilla	2222	2383	0	0
+Manjirón	1963	2420	0	3
+Manjabálago	1664	923	3	0
+Manganeses de la Lampreana	2751	290	4	0
+Mancera de Arriba	1791	852	3	0
+Mancera de Abajo	1840	801	4	0
+Mamolar	2928	2638	3	0
+Mambrilla de Castrejón	2666	2016	3	0
+Mamblas	2019	991	4	0
+Malva	2655	513	4	0
+Malpartida de Corneja	1522	650	4	0
+Malpartida	1763	769	4	0
+Malillos	2386	49	0	0
+Malaguilla	1820	2746	3	1
+Málaga del Fresno	1787	2755	4	1
+Majaelrayo	2113	2697	3	1
+Majadahonda	1474	2128	7	3
+Magazos	2004	1193	0	0
+Magaz	2981	1572	5	0
+Maello	1809	1488	4	0
+Madruédano	2373	2969	0	0
+Madrona	1901	1825	0	0
+Madriguera	2315	2669	0	0
+Madrigal de la Vera	1148	632	5	2
+Madrigal de las Altas Torres	2090	1001	5	0
+Madridanos	2480	395	4	0
+Madrid	1416	2297	9	3
+Maderuelo	2486	2478	4	0
+Macotera	1831	715	5	0
+Machacón	1926	476	4	0
+Lupiana	1608	2949	4	1
+Lozoyuela	1926	2383	0	3
+Lozoya	1949	2209	4	3
+Lovingos	2407	1777	0	0
+Los Villaesteres	2512	794	0	0
+Los Valles de Fuentidueña	2421	2002	0	0
+Los Sauces	1407	499	0	0
+Los Santos de la Humosa	1500	2747	5	3
+Los Santos	1544	202	5	0
+Los Narros	1327	402	0	0
+Los Molinos	1716	1926	6	3
+Los Mesones	2083	17	0	0
+Los Maniles	2355	67	0	0
+Los Loros	1348	402	0	0
+Los Llanos de Tormes	1328	500	3	0
+Losilla	2686	48	0	0
+Los Huertos	2010	1781	4	0
+Los Hueros	1444	2650	5	3
+Los Guijuelos	1316	518	0	0
+Los Evanes	2383	833	0	0
+Los Cuartos	1371	549	0	0
+Los Cortos	2222	2347	0	0
+Los Arévalos	1647	24	0	0
+Losar de la Vera	1122	395	5	2
+Losana de Pirón	2068	1977	0	0
+Losana	2306	2913	0	0
+Loranca de Tajuña	1444	2889	4	1
+Lomo viejo	2150	1083	0	0
+Lominchar	1091	2033	5	1
+Loeches	1383	2585	6	3
+Lodares de Osma	2570	2989	0	0
+Llano de Olmedo	2267	1386	3	0
+Linares de Riofrío	1583	79	5	0
+Linares del Arroyo	2533	2450	0	0
+Ligos	2408	2683	0	0
+Liceras	2379	2756	3	0
+Leganés	1327	2236	8	3
+Ledrada	1469	280	4	0
+La Zarza	2262	1229	4	0
+La Zarza	1321	366	0	0
+La Vihuela	2036	2601	0	1
+La Vid	2632	2508	4	0
+La Ventosilla	2231	2207	0	0
+La Vellés	2074	432	4	0
+La Velilla	2143	2174	0	0
+La Vega de Porras	2547	1237	0	0
+La Tuda	2382	142	0	0
+La Torre de Esteban Hambrán	1169	1785	5	1
+La Torre	1592	1035	0	0
+La Tala	1589	463	3	0
+Las Ventas de Retamosa	1155	1885	5	1
+Las Veguillas	1716	167	4	0
+Las Umbrías	1417	1132	0	0
+Lastrilla	1359	599	0	0
+Lastras del Pozo	1879	1653	3	0
+Lastras de Cuéllar	2298	1893	4	0
+Las Torres	1907	347	0	0
+Las Salinas	2269	1068	0	0
+Las Rozas de Madrid	1493	2126	7	3
+Las Navas del Marqués	1602	1666	6	0
+Las Navas de Buitrago	1934	2405	0	3
+Las Navas	1404	598	0	0
+Las Matas	1558	2108	6	3
+Las Marías	1466	720	0	0
+La Sinova	2681	1576	0	0
+La Sierpe	1646	143	3	0
+La Serrada	1632	1207	3	0
+La Serna del Monte	2031	2375	3	3
+La Sequera de Haza	2564	2183	3	0
+Las Enillas	2404	164	0	0
+La Seca	2414	1094	5	0
+Las Casillas	1453	470	0	0
+Las Casas del Camino	1455	582	0	0
+Las Casas Altas	2186	2317	0	0
+Las Cañadas	1286	120	0	2
+Las Cabezadas	2074	2892	0	1
+La Salceda	2057	2105	0	0
+Larrodrigo	1737	551	4	0
+La Rasa	2538	2895	0	0
+La Rades	2181	2404	0	0
+La Puebla de la Sierra	2012	2555	0	3
+La Poveda	1300	2533	6	3
+La Perera	2408	2968	0	0
+La Pedraja de Portillo	2471	1354	5	0
+La Parrilla	2536	1466	4	0
+La Parra	1224	943	0	0
+La Paradilla	1560	1757	0	3
+La Overuela	2691	1290	0	0
+La Orbada	2103	517	4	0
+La Olmeda de la Cebolla	1367	2783	0	3
+La Olmeda	2547	2926	0	0
+Lanzahita	1205	1065	5	0
+Languilla	2449	2576	3	0
+Langayo	2570	1801	4	0
+Langa de Duero	2610	2599	5	0
+Langa	2005	1141	4	0
+Lancharejo	1348	436	0	0
+La Nava de Jadraque	2087	2863	0	1
+La Nava	2260	2251	0	0
+La Mudarra	2780	1055	4	0
+La Mierla	1935	2767	3	1
+La Maya	1687	387	4	0
+La Matilla	2191	2206	3	0
+La Mata de Ledesma	2001	29	3	0
+La Mata de Armuña	2067	356	0	0
+La Mata	2111	2278	0	0
+La Mata	2091	2114	0	0
+La Marañosa	1274	2411	0	3
+La Majadilla	1377	1239	0	0
+La Magdalena	1447	461	0	0
+La Lurda	1849	580	0	0
+La Losa	1854	1836	4	0
+La Lobera	1389	1333	0	0
+La Lastrilla	1968	1895	5	0
+La Lastra del Cano	1354	593	0	0
+La Lastra	1417	641	0	0
+La Iglesuela del Tiétar	1233	1248	4	1
+La Huerce	2150	2833	3	1
+La Hoya	1570	1766	0	3
+La Hoya	1407	301	3	0
+La Horra	2741	2124	4	0
+La Horcajada	1437	534	4	0
+La Hiruela	2078	2545	3	3
+La Hinojosa	2801	2736	0	0
+La Hiniesta	2552	201	4	0
+La Hija de Dios	1530	1033	3	0
+La Higuera	2016	1919	0	0
+La Higuera	1188	1005	0	0
+La Herguijuela	1395	745	0	0
+Lagunilla	1325	29	4	0
+Laguna-Rodrigo	1980	1542	0	0
+Laguna de Duero	2582	1277	7	0
+Laguna de Contreras	2495	1971	4	0
+La Granja	1977	381	0	0
+La Granja	1887	562	0	0
+La Granja	1239	5	0	2
+La Gloria	1384	190	0	0
+La Garganta	1329	177	4	2
+La Gallega	2899	2736	3	0
+La Flecha	2625	1224	0	0
+La Flecha	1980	426	0	0
+La Flamenca	1014	2343	0	3
+La Estación	2513	614	0	0
+La Estación	1629	1993	0	3
+La Estación	1643	2825	0	1
+La Estación	1589	1638	0	0
+La Estación	1500	317	0	0
+La Estación	1468	285	0	0
+La Estación	1383	217	0	0
+La Estación	1267	150	0	2
+La Estación	1217	33	0	2
+La Dueña de Arriba	1674	262	0	0
+La Dueña de Abajo	1676	270	0	0
+La Cueva de Roa	2667	2059	3	0
+La Cuesta	2083	2040	6	0
+La Colilla	1648	1234	4	0
+La Cendra	1365	1204	0	0
+La Cebollona	1265	22	0	2
+La Casa Blanca	2319	1062	0	0
+La Carrera	1456	573	0	0
+La Carrera	1348	445	0	0
+La Cañada	1600	1504	0	0
+La Cañada	1457	677	0	0
+La Calzada de Béjar	1412	182	3	0
+La Cabrera	1864	2387	5	3
+La Cabeza de Béjar	1496	337	3	0
+La Bóveda de Toro	2344	590	5	0
+Labajos	1843	1480	4	0
+La Auditoría	1267	50	0	2
+La Angostura	1337	651	0	0
+La Almohalla	1460	628	0	0
+La Aliseda de Tormes	1330	602	0	0
+La Aldehuela	1411	590	0	0
+La Aldehuela	1299	2406	0	3
+La Alamedilla del Berrocal	1708	1234	0	0
+La Alameda de la Sagra	1012	2207	5	1
+La Alameda	2160	2198	0	0
+La Alameda	1467	591	0	0
+La Aguilera	2732	2231	0	0
+La Adrada	1300	1364	5	0
+La Acequilla	1553	2749	0	1
+La Aceña	1613	2800	0	1
+La Acebeda	2087	2375	3	3
+Juzbado	2078	139	4	0
+Junciana	1411	443	3	0
+Juarros de Voltoya	2031	1481	4	0
+Juarros de Ríomoros	1946	1692	3	0
+Jócar	1981	2840	0	1
+Jerte	1223	250	5	2
+Jemingómez	1883	581	0	0
+Jemenuño	1948	1506	0	0
+Jarandilla de la Vera	1129	339	5	2
+Jaraíz de la Vera	1060	246	6	2
+Jaraices	1941	1095	0	0
+Jambrina	2392	336	4	0
+Izcala	2216	294	0	0
+Ituero y Lama	1801	1621	3	0
+Iscar	2361	1467	6	0
+Iriépal	1639	2879	0	1
+Iñigo-Blasco	1588	532	0	0
+Íñigo	1667	100	0	0
+Inés	2504	2853	0	0
+Illescas	1122	2153	7	1
+Iglesiarrubia	2974	2153	3	0
+Hustias	1309	418	0	0
+Hurtumpascual	1692	886	3	0
+Humanes de Madrid	1250	2169	6	3
+Humanes	1826	2847	5	1
+Huerta del Rey	2839	2652	5	0
+Huerta	2135	2271	0	0
+Huerta	1968	532	0	0
+Huecas	1012	1805	4	1
+Hoz de Arriba	2388	2862	0	0
+Hoz de Abajo	2398	2872	0	0
+Hoyuelos	2005	1532	0	0
+Hoyos de Miguel Muñoz	1392	933	3	0
+Hoyos del Espino	1356	825	4	0
+Hoyos del Collado	1359	800	3	0
+Hoyorredondo	1463	589	3	0
+Hoyo de Manzanares	1623	2093	6	3
+Hoyo de la Guija	1614	1743	0	0
+Hoyocasero	1399	1025	4	0
+Hoyales de Roa	2659	2138	4	0
+Hortezuelos	2933	2548	0	0
+Horno Robledo	1384	1229	0	0
+Hornillos de Cerrato	2988	1728	3	0
+Hornillos	2366	1281	4	0
+Hormigos	1098	1555	4	1
+Horche	1564	2939	5	1
+Horcajuelo de la Sierra	2060	2454	0	3
+Horcajuelo	1768	1084	0	0
+Horcajo-Medianero	1640	594	4	0
+Horcajo de Montemayor	1423	106	4	0
+Horcajo de las Torres	2065	909	4	0
+Horcajo de la Sierra	2067	2415	0	3
+Horcajo de la Ribera	1359	634	0	0
+Hontoria de Valdearados	2745	2480	4	0
+Hontoria del Pinar	2848	2838	5	0
+Hontoria de Cerrato	2911	1558	3	0
+Hontoria	1908	1876	0	0
+Hontoba	1454	2961	4	1
+Hontangas	2582	2204	3	0
+Hontanares de Eresma	1983	1796	4	0
+Hontanares	1142	1018	0	0
+Hontalbilla	2346	1879	4	0
+Honrubia de la Cuesta	2510	2295	3	0
+Hondura	1642	85	0	0
+Honcalada	2153	1148	0	0
+Hita	1821	2955	4	1
+Hinojosas del Cerro	2352	2155	0	0
+Hinojosa de San Vicente	1105	1277	4	1
+Hinojar del Rey	2768	2670	0	0
+Hinojar de Cervera	2947	2547	0	0
+Higuera de las Dueñas	1239	1396	4	0
+Hiendelaencina	2084	2997	4	1
+Hervás	1271	133	6	2
+Herrezuelo	1753	518	0	0
+Herreros de Suso	1804	961	4	0
+Herreros de Salvatierra	1702	250	0	0
+Herreros	2476	927	0	0
+Herreros	1726	81	0	0
+Herrera de Soria	2763	2988	2	0
+Herrera de Duero	2564	1346	0	0
+Hernansancho	1858	1270	4	0
+Hermosillo	1335	526	0	0
+Hérmedes de Cerrato	2820	1826	3	0
+Herguijuela del Campo	1631	136	3	0
+Heras	1788	2903	0	1
+Haza	2617	2183	3	0
+Haedo	2998	2648	0	0
+Hacinas	2985	2713	4	0
+Guzmán	2756	2004	0	0
+Gutierre-Muñoz	1983	1362	3	0
+Gumiel del Mercado	2756	2197	4	0
+Gumiel de Izán	2773	2312	4	0
+Guma	2643	2484	0	0
+Guisando	1222	860	4	0
+Guimara	2900	2250	0	0
+Guijuelo	1558	329	6	0
+Guijosa	2758	2766	0	0
+Guijo de Santa Bárbara	1154	346	4	2
+Guijo de Ávila	1531	360	3	0
+Guijasalbas	1819	1719	0	0
+Gudillos	1714	1837	0	0
+Guarrate	2290	558	4	0
+Guareña	1609	1024	0	0
+Guadarrama	1673	1911	6	3
+Guadalix de la Sierra	1785	2307	6	3
+Guadalajara	1629	2838	7	1
+Griñón	1212	2145	6	3
+Granja de Moreruela	2810	261	4	0
+Granja Arenales	1117	2900	0	3
+Granja Agrícola	2617	1250	0	0
+Grandes	1755	1043	0	0
+Grajos	1657	954	0	0
+Grajera	2373	2387	3	0
+Grado del Pico	2304	2752	0	0
+Gózquez de Arriba	1236	2400	0	3
+Gózquez de Abajo	1233	2442	0	3
+Gotarrendura	1827	1259	4	0
+Gormaz	2492	2995	2	0
+Gómezserracín	2290	1674	5	0
+Gómez-Román	2050	1283	0	0
+Gomeznarro	2250	1157	0	0
+Gomecello	2043	464	4	0
+Golpejas	2000	93	4	0
+Gimialcón	1877	877	3	0
+Gilgarcía	1298	406	0	0
+Gete	2948	2689	0	0
+Getafe	1306	2267	8	3
+Geria	2579	1123	4	0
+Gemuño	1592	1218	4	0
+Gema	2419	351	4	0
+Gavilanes	1278	1147	4	0
+Gascueña de Bornova	2142	2981	3	1
+Gascones	2018	2358	4	3
+Gargüera	1061	72	4	2
+Gargantilla del Lozoya	1962	2285	4	3
+Gargantilla	1248	79	4	2
+Garganta la Olla	1110	223	5	2
+Garganta del Villar	1450	896	3	0
+Garganta de los Montes	1920	2316	4	3
+Garganta de los Hornos	1494	830	0	0
+Garciotún	1099	1354	4	1
+Garcillán	1978	1734	4	0
+Garcihernández	1861	564	4	0
+Garcibuey	1516	6	4	0
+Gandullas	2013	2397	0	3
+Gamonal	1683	917	0	0
+Galve de Sorbe	2217	2817	3	1
+Gallegos de Solmirón	1536	553	4	0
+Gallegos de Sobrinos	1717	888	3	0
+Gallegos de San Vicente	1724	1391	0	0
+Gallegos del Pan	2600	419	4	0
+Gallegos de Hornija	2610	902	4	0
+Gallegos de Altamiros	1706	1094	3	0
+Gallegos	2075	2214	3	0
+Galisancho	1744	445	4	0
+Galinduste	1663	460	4	0
+Galindo y Perahuy	1944	126	4	0
+Galíndez	2081	2185	0	0
+Galápagos	1693	2665	5	1
+Galapagar	1578	1996	7	3
+Gajates	1783	635	4	0
+Fuentidueña de Tajo	1116	2843	5	3
+Fuentidueña	2442	2021	4	0
+Fuentespreadas	2326	372	4	0
+Fuentespina	2631	2315	4	0
+Fuentesoto	2457	2082	4	0
+Fuentesecas	2631	527	3	0
+Fuentes de Duero	2577	1369	0	0
+Fuentes de Cuéllar	2415	1785	0	0
+Fuentes de Béjar	1508	307	4	0
+Fuentes de Año	2018	1101	4	0
+Fuentesaúco de Fuentidueña	2424	1938	4	0
+Fuentesaúco	2230	503	5	0
+Fuentesaúco	1183	2817	0	3
+Fuenterroble de Salvatierra	1565	266	4	0
+Fuenterrebollo	2300	2067	4	0
+Fuentepiñel	2399	1957	4	0
+Fuentepelayo	2222	1824	5	0
+Fuente Olmedo	2244	1353	3	0
+Fuentenovilla	1362	2909	4	1
+Fuentenebro	2529	2246	4	0
+Fuentemolinos	2605	2150	3	0
+Fuentemizarra	2458	2438	0	0
+Fuentemilanos	1875	1772	0	0
+Fuentelisendo	2623	2099	3	0
+Fuentelcésped	2592	2359	4	0
+Fuentelapeña	2251	617	5	0
+Fuentelahiguera de Albatages	1783	2695	4	1
+Fuente el Sol	2176	1066	4	0
+Fuente el Saz	1632	2489	6	3
+Fuente el Sauz	1978	1092	4	0
+Fuente el Olmo de Iscar	2281	1507	3	0
+Fuente el Olmo de Fuentidueña	2379	1999	3	0
+Fuente el Carnero	2325	293	0	0
+Fuente de Santa Cruz	2210	1365	4	0
+Fuentecén	2629	2131	4	0
+Fuentecambrón	2506	2671	3	0
+Fuentebuena	1419	223	0	0
+Fuentearmegil	2715	2816	4	0
+Fuensalida	1053	1793	6	1
+Fuensaldaña	2706	1235	5	0
+Fuenlabrada	1284	2206	8	3
+Fuencemillán	1921	2902	3	1
+Fuencaliente del Burgo	2737	2812	0	0
+Frumales	2383	1814	4	0
+Friera de Valverde	2912	158	4	0
+Fresno El Viejo	2198	856	5	0
+Fresno de Torote	1590	2590	5	3
+Fresno de Sayago	2318	29	4	0
+Fresno de la Ribera	2529	433	4	0
+Fresno de la Fuente	2392	2355	3	0
+Fresno de Caracena	2452	2909	3	0
+Fresno de Cantespino	2368	2500	4	0
+Fresno-Alhándiga	1713	384	4	0
+Fresnillo de las Dueñas	2647	2354	4	0
+Fresnedoso	1436	290	3	0
+Fresnedillas	1487	1829	5	3
+Fresnedilla	1232	1378	3	0
+Fresneda de Sepúlveda	2257	2331	0	0
+Fresneda de Cuéllar	2319	1551	4	0
+Francos	2383	2650	0	0
+Francos	1917	517	0	0
+Fraguas	1916	211	0	0
+Frades de la Sierra	1657	218	4	0
+Forfoleda	2098	250	4	0
+Fontiveros	1930	1036	5	0
+Fontioso	2943	2261	3	0
+Fontanillas de Castro	2734	219	0	0
+Fontanar	1725	2827	5	1
+Foncastín	2436	982	0	0
+Fompedraza	2535	1855	4	0
+Fombellida	2767	1816	4	0
+Florida de Liébana	2024	237	4	0
+Flores de Ávila	1934	921	4	0
+Figueruela de Sayago	2289	61	0	0
+Fernando Díaz	1067	17	0	2
+Faramontanos de Tábara	2835	111	4	0
+Etreros	1946	1567	0	0
+Estremera	1183	2900	5	3
+Estebanvela	2362	2668	0	0
+Estación de El Espinar	1740	1817	0	0
+Esquivias	1104	2233	6	1
+Espirdo	1998	1927	4	0
+Espinosa de los Caballeros	2009	1346	0	0
+Espinosa de Henares	1901	2930	4	1
+Espinosa de Cervera	2897	2531	3	0
+Espinosa de Cerrato	2967	2047	4	0
+Espino de la Orbada	2107	575	4	0
+Espejón	2830	2741	4	0
+Espeja de San Marcelino	2802	2778	4	0
+Esguevillas de Esgueva	2750	1619	4	0
+Escurial de la Sierra	1617	45	4	0
+Escopete	1413	2995	3	1
+Escober	2783	14	0	0
+Escobar de Polendos	2091	1869	4	0
+Escariche	1406	2947	4	1
+Escargamaría	2153	897	0	0
+Escarabajosa de Cuéllar	2403	1721	0	0
+Escarabajosa de Cabezas	2105	1806	4	0
+Santa María del Tiétar	1303	1446	0	0
+Escalonilla	1762	1386	0	0
+Escalonilla	1547	1214	0	0
+Escalona del Prado	2167	1877	4	0
+Escalona	1167	1595	5	1
+Entrala	2430	244	4	0
+Endrinal	1591	196	4	0
+Encinillas	2018	1842	3	0
+Encinas de Esgueva	2757	1896	4	0
+Encinas de Arriba	1771	443	4	0
+Encinas de Abajo	1935	530	4	0
+Encinas	2375	2332	3	0
+Encinares	1418	510	0	0
+El Vivar de Fuentidueña	2480	1992	0	0
+El Viso de San Juan	1142	2082	5	1
+El Vellón	1765	2420	5	3
+El Torno	1136	56	5	2
+El Tornadizo	1543	109	3	0
+El Tiemblo	1415	1498	6	0
+El Tejado	1874	109	0	0
+El Tejado	1442	461	0	0
+El Soto	1479	700	0	0
+El Sotillo	1617	2883	0	1
+El Reoyo	1412	615	0	0
+El Real de San Vicente	1136	1309	5	1
+El Raso	1171	661	0	0
+El Quejigal	1457	1648	0	0
+El Porcal	1300	2473	0	3
+El Piul	1345	2515	0	3
+El Pino de Tormes	2039	207	4	0
+El Piñero	2353	412	4	0
+Pinar de Antequera	2585	1245	0	0
+El Perdigón	2413	247	5	0
+El Pego	2334	533	4	0
+El Pedroso de la Armuña	2081	601	4	0
+El Parral	1799	1010	3	0
+El Pardo	1515	2227	5	3
+El Palacio	1250	33	0	2
+El Oso	1840	1230	4	0
+El Ordial	2133	2883	3	1
+El Olmo	2302	2338	0	0
+El Negredo	2327	2686	0	0
+El Negralejo	1405	2486	0	3
+El Muyo	2283	2683	0	0
+El Molar	1732	2420	6	3
+El Mirón	1533	594	4	0
+El Merino	1613	1225	0	0
+El Marín	1963	295	0	0
+El Maderal	2282	377	4	0
+El Losar	1393	460	3	0
+El Hoyo de Pinares	1501	1576	5	0
+El Hoyo	1409	508	0	0
+El Hornillo	1250	896	4	0
+El Herradón	1565	1441	4	0
+El Guijar	2145	2089	0	0
+El Goloso	1553	2300	6	3
+El Fresno	1616	1243	4	0
+El Espinar	2072	2693	0	1
+El Espinar	1719	1753	0	0
+El Espartal	1767	2467	0	3
+El Escorial	1583	1872	6	3
+El Encín	1530	2704	0	3
+El Cubo de Tierra del Vino	2256	289	4	0
+El Cubillo de Uceda	1822	2596	3	1
+El Cuadrón	1941	2343	0	3
+El Convento de Duruelo	1833	873	0	0
+El Collado	1431	641	0	0
+El Cerro	1317	83	4	0
+El Castillo	1471	598	0	0
+El Castañar	1379	245	0	0
+El Casar de Talamanca	1700	2575	0	1
+El Casar de Escalona	1046	1475	5	1
+El Cardoso de la Sierra	2097	2535	3	1
+El Cardiel	2472	1304	0	0
+El Cañal	1697	2836	0	1
+El Campo de Peñaranda	1985	742	4	0
+El Campillo	2258	985	0	0
+El Burgo de Osma	2586	2935	6	0
+El Burgo	1805	1237	0	0
+El Bohodón	1916	1270	4	0
+El Berrueco	1886	2442	5	3
+El Barruelo	2245	2177	0	0
+El Barrio	1478	731	0	0
+El Barquillo	1419	493	0	0
+El Bardal	1366	558	0	0
+El Barco de Ávila	1357	476	5	0
+El Atazar	1932	2532	3	3
+El Arenal	2164	2220	0	0
+El Arenal	1266	914	0	0
+El Arco	2111	175	4	0
+El Álamo	1231	2006	6	3
+El Ajo	1966	919	0	0
+Ejeme	1767	462	4	0
+Duruelo	2236	2351	4	0
+Duruelo	1651	1197	0	0
+Duratón	2284	2320	0	0
+Dueñas	2877	1453	5	0
+Driebes	1245	2958	4	1
+Donvidas	2090	1194	3	0
+Donjimeno	1960	1154	3	0
+Doñinos de Salamanca	1960	257	5	0
+Donhierro	2116	1303	3	0
+Doña Santos	2891	2602	0	0
+Domingo Señor	1731	17	0	0
+Domingo García	2115	1621	3	0
+Diego Álvaro	1664	675	0	0
+Dehesa Mayor	2384	1760	0	0
+Dehesa de Cantarranas y Tovilla	2600	1450	0	0
+Dehesa	2396	1764	0	0
+Daganzo de Arriba	1543	2545	6	3
+Cuzcurrita de Aranda	2683	2584	0	0
+Curiel de Duero	2643	1899	3	0
+Cuevas de Provanco	2542	2038	4	0
+Cuevas del Valle	1294	991	4	0
+Cuevas de Ayllón	2390	2690	0	0
+Cuéllar	2402	1685	6	0
+Cuelgamures	2307	342	3	0
+Cubillos	2574	261	4	0
+Cubillo	2121	2091	3	0
+Cubillas de Santa Marta	2834	1385	4	0
+Cubillas de Cerrato	2798	1533	3	0
+Cubas	1189	2165	6	3
+Cuadrillero de los Dieces	2105	41	0	0
+Cuacos	1105	276	5	2
+Cristóbal	1469	110	4	0
+Crespos	1871	1029	4	0
+Cozuelos de Fuentidueña	2391	1904	4	0
+Covachuelas	2317	2279	0	0
+Coto de San Miguel	1350	167	0	0
+Cotanillo	2067	2200	0	0
+Cotanes	2817	710	4	0
+Coslada	1424	2439	7	3
+Coruña del Conde	2766	2609	4	0
+Cortos de la Sierra	1733	118	0	0
+Cortos	1719	1411	0	0
+Cortijo de San Isidro	1052	2438	0	3
+Corrales de Duero	2672	1952	3	0
+Corrales	2358	275	5	0
+Corralejo	2295	2357	0	0
+Corralejo	2089	2633	0	1
+Corral de Garcíñigo	1652	65	0	0
+Corral de Duratón	2288	2303	0	0
+Corral de Ayllón	2391	2541	3	0
+Corpa	1423	2740	4	3
+Coreses	2548	377	5	0
+Cordovilla	1951	593	3	0
+Corcos	2809	1307	4	0
+Corbacera	1796	82	0	0
+Copernal	1865	2946	2	1
+Consuegra de Murera	2259	2219	0	0
+Constanzana	1938	1125	4	0
+Condemios de Arriba	2216	2875	4	1
+Condemios de Abajo	2217	2900	3	1
+Colonia de Valverde	1400	2700	0	3
+Colmenar Viejo	1659	2232	7	3
+Colmenarejo	1561	1983	6	3
+Colmenar de Oreja	1107	2615	6	3
+Colmenar de Montemayor	1400	44	4	0
+Colmenar de la Sierra	2080	2611	0	1
+Colmenar del Arroyo	1419	1802	5	3
+Collado-Villalba	1635	1995	7	3
+Collado Mediano	1693	1977	6	3
+Collado Hermoso	2039	2081	4	0
+Collado del Mirón	1553	646	3	0
+Collado de Contreras	1887	1069	4	0
+Collado	1398	532	0	0
+Collado	1057	279	0	2
+Colladillo	2119	2250	0	0
+Cojos de Robliza	1846	14	0	0
+Cogolludo	1947	2911	4	1
+Cogeces del Monte	2510	1683	5	0
+Cogeces de Iscar	2406	1455	4	0
+Codorniz	2067	1400	4	0
+Coca de Huebra	1699	26	0	0
+Coca de Alba	1878	635	3	0
+Coca	2218	1479	5	0
+Cobos de Segovia	1923	1560	0	0
+Cobos de Fuentidueña	2383	2073	3	0
+Cobeña	1567	2500	6	3
+Cobeja	1021	2144	5	1
+Ciudad Lineal	1445	2349	8	3
+Cistérniga	2613	1313	6	0
+Cisla	1967	986	4	0
+Ciruelos de Coca	2224	1419	0	0
+Ciruelos de Cervera	2906	2470	4	0
+Ciruelos	2442	2297	0	0
+Ciruelas	1750	2914	3	1
+Cincovillas	2332	2545	0	0
+Cinco Villas	1956	2391	0	3
+Cilloruelo	1911	527	0	0
+Cilleruelo de San Mamés	2432	2434	3	0
+Cilleruelo de Arriba	2905	2339	3	0
+Cilleruelo de Abajo	2884	2203	4	0
+Cilleros el Hondo	1849	292	0	0
+Cillán	1707	1019	3	0
+Ciguñuela	2641	1143	4	0
+Cigales	2758	1302	5	0
+Ciempozuelos	1159	2379	7	3
+Soto del Real	1753	2220	6	3
+Chozas de Canales	1100	1957	5	1
+Chinchón	1140	2577	6	3
+Chiloeches	1570	2840	5	1
+Chavida	2079	2117	0	0
+Chatún	2290	1653	0	0
+Chapinería	1379	1790	5	3
+Chañe	2338	1572	4	0
+Chamartín	1462	2323	8	3
+Chamartín	1703	1042	3	0
+Chaherrero	1850	1038	0	0
+Chagarcia Medianero	1650	618	3	0
+Cevico Navero	2861	1815	4	0
+Cevico de la Torre	2851	1590	4	0
+Cespedosa	1544	420	4	0
+Cervillego de la Cruz	2188	1050	3	0
+Cervera de los Montes	1052	1189	4	1
+Cervera de Buitrago	1920	2473	3	3
+Cernecina	2370	57	0	0
+Cerezo de Mohernando	1872	2878	0	1
+Cerezo de Arriba	2239	2442	4	0
+Cerezo de Abajo	2218	2409	4	0
+Cerecinos del Carrizal	2684	347	4	0
+Cerecinos de Campos	2900	514	4	0
+Cereceda	1353	439	0	0
+Cercedilla	1741	1944	6	3
+Cerceda	1699	2066	6	3
+Cepeda la Mora	1458	952	3	0
+Centenera	1651	2949	3	1
+Cenicientos	1265	1533	0	3
+Cenegro	2500	2643	0	0
+Ceguilla	2064	2193	0	0
+Cedillo del Condado	1113	2079	5	1
+Cedillo de la Torre	2425	2394	3	0
+Cebreros	1458	1536	5	0
+Cebrecos	2984	2403	3	0
+Cebolla del Trabancos	1983	917	0	0
+Cazurra	2416	295	3	0
+Cazalegas	1010	1324	5	1
+Caudilla	1019	1697	0	1
+Castroverde de Cerrato	2756	1778	4	0
+Castroverde de Campos	2970	686	4	0
+Castroverde	1710	128	0	0
+Castroserracín	2393	2198	3	0
+Castroserna de Arriba	2190	2284	0	0
+Castroserna de Abajo	2208	2266	3	0
+Castropepe	2972	365	0	0
+Castronuño	2389	736	5	0
+Castronuevo de Esgueva	2682	1411	4	0
+Castronuevo	2720	457	4	0
+Castromonte	2774	961	4	0
+Castromembibre	2672	695	3	0
+Castrojimeno	2397	2153	3	0
+Castrogonzalo	2991	397	4	0
+Castrodeza	2649	1041	4	0
+Castro de Fuentidueña	2420	2145	3	0
+Castroceniza	2999	2466	0	0
+Castro	2300	2966	0	0
+Castrillo-Tejeriego	2703	1629	4	0
+Castrillo de Solarana	2979	2332	0	0
+Castrillo de Sepúlveda	2338	2211	0	0
+Castrillo de Onielo	2858	1699	4	0
+Castrillo de la Vega	2652	2219	4	0
+Castrillo de la Reina	2987	2764	4	0
+Castrillo de la Guareña	2230	675	4	0
+Castrillo de Duero	2575	1985	4	0
+Castrillo de Don Juan	2791	1930	4	0
+Castrejón	2253	830	4	0
+Castrejón	1913	122	0	0
+Castiltierra	2385	2467	0	0
+Castillo de Bayuela	1100	1314	5	1
+Castillo de Aldovea	1433	2526	0	3
+Castillejo de Robledo	2559	2503	4	0
+Castillejo de Mesleón	2281	2399	4	0
+Castillejo	2113	2274	0	0
+Castil de Vela	2985	1041	3	0
+Castilblanco	1804	1044	0	0
+Castellanos de Zapardiel	2084	1090	4	0
+Castellanos de Villiquera	2051	305	4	0
+Castellanos de Moriscos	2019	409	4	0
+Casla	2166	2344	4	0
+Casillas de las Erías	1488	83	0	0
+Casillas de Chicapierna	1549	665	0	0
+Casillas	1326	1428	5	0
+Cascajares	2390	2502	0	0
+Casavieja	1283	1233	5	0
+Casasola del Campo	1752	97	0	0
+Casasola de Arión	2578	759	4	0
+Casaseca de las Chanas	2439	325	4	0
+Casaseca de Campeán	2374	254	3	0
+Casas de Sebastián Pérez	1471	644	0	0
+Casas de Navancuerda	1440	668	0	0
+Casas de Monleón	1568	164	0	0
+Casas de Maripedro	1311	423	0	0
+Casas del Puerto de Villatoro	1529	803	3	0
+Casas del Monte	1203	38	5	2
+Casas del Castañar	1108	95	4	2
+Casas de la Vega	1390	450	0	0
+Casas de la Sierra	1357	409	0	0
+Casas del Abad	1308	411	0	0
+Casarrubuelos	1171	2169	5	3
+Casarrubios del Monte	1187	1964	6	1
+Casarejos	2797	2967	4	0
+Casanova	2685	2551	0	0
+Casafranca	1593	240	3	0
+Casa de Uceda	1841	2632	3	1
+Casa de Eulogio	1319	2454	0	3
+Casa Blanca	1476	2564	0	3
+Cartuja Baja	2624	2309	0	0
+Carrión y Dueñas de Medina	2325	1008	0	0
+Carreros	1901	23	0	0
+Carrascosa de Henares	1906	2992	0	1
+Carrascosa de Arriba	2359	2860	0	0
+Carrascosa de Abajo	2423	2910	3	0
+Carrascalino	1872	211	0	0
+Carrascalejo	1402	565	0	0
+Carrascal de Velambélez	2055	142	0	0
+Carrascal de Sanchiricones	1814	126	0	0
+Carrascal de Pericalvo	1965	172	0	0
+Carrascal del Río	2368	2102	0	0
+Carrascal de la Cuesta	2095	2013	0	0
+Carrascal del Obispo	1764	1	4	0
+Carrascal de Barregas	1979	238	4	0
+Carrascal	2485	188	0	0
+Carranque	1170	2099	5	1
+Carpio-Medianero	1662	643	0	0
+Carpio-Bernardo	1872	482	0	0
+Carpio	2213	891	4	0
+Carnero	1889	134	0	0
+Cardiel de los Montes	1063	1345	4	1
+Cardeñosa	1742	1254	4	0
+Cardenal	1353	573	0	0
+Carbonero el Mayor	2123	1735	5	0
+Carbonero de Ahusín	2039	1763	0	0
+Carbajosa de la Sagrada	1933	350	5	0
+Carbajosa de Armuña	2074	384	0	0
+Carbajales de Alba	2653	3	4	0
+Carazo	2968	2647	3	0
+Caracena	2383	2909	2	0
+Carabias	2443	2326	0	0
+Carabaña	1254	2764	5	3
+Cantiveros	1952	1045	4	0
+Cantimpalos	2074	1840	5	0
+Canteras del Morro	1300	2567	0	3
+Cantaracillo	1904	837	4	0
+Cantalpino	2053	670	5	0
+Cantalojas	2235	2754	4	1
+Cantalejo	2258	2072	5	0
+Cantalapiedra	2126	816	5	0
+Cantagallo	1372	181	4	0
+Cañizo	2770	498	4	0
+Cañizar	1768	2936	3	1
+Cañizal	2167	632	4	0
+Canillas de Torneros	1842	118	0	0
+Canillas de Esgueva	2755	1875	3	0
+Canillas de Abajo	1923	71	3	0
+Canicosa de la Sierra	2937	2959	4	0
+Cañícosa	2105	2232	0	0
+Cañicera	2341	2893	0	0
+Canencia	1907	2265	4	3
+Cañedino	2140	315	0	0
+Candeleda	1155	760	6	0
+Candelario	1368	255	5	0
+Canales	2003	1098	3	0
+Canalejas de Peñafiel	2525	1885	4	0
+Canaleja	1333	431	0	0
+Cañadilla	2068	509	0	0
+Campurbín	1356	630	0	0
+Camporredondo	2473	1495	4	0
+Campo Real	1333	2617	6	3
+Campo de San Pedro	2430	2454	4	0
+Campo de Cuéllar	2315	1635	0	0
+Campisábalos	2267	2867	3	1
+Campillo de Salvatierra	1571	323	0	0
+Campillo de Ranas	2086	2686	4	1
+Campillo de Aranda	2610	2270	4	0
+Campillo	2583	37	0	0
+Campillo	1862	1751	0	0
+Campillejo	2064	2710	0	1
+Campaspero	2492	1804	5	0
+Camarma de Esteruelas	1550	2627	6	3
+Camarenilla	1017	1924	4	1
+Camarena	1093	1881	5	1
+Calzadilla de la Valmuza	1935	218	0	0
+Calzada de Valdunciel	2087	298	4	0
+Calzada de Don Diego	1905	97	4	0
+Calvarrasa de Arriba	1907	408	4	0
+Calvarrasa de Abajo	1946	447	5	0
+Caleruega	2825	2514	4	0
+Calabazas	2445	1990	3	0
+Calabazas	2337	1233	0	0
+Calabazanos	2943	1495	0	0
+Cadalso de los Vidrios	1301	1567	0	3
+Cabreros del Monte	2849	730	3	0
+Cabrero	1113	107	4	2
+Cabrerizos	1978	391	5	0
+Cabizuela	1901	1198	3	0
+Cabida	2122	2610	0	1
+Cabezuelo	1361	439	0	0
+Cabezuela de Salvatierra	1592	330	0	0
+Cabezuela del Valle	1194	194	5	2
+Cabezuela	2236	2068	5	0
+Cabezón de la Sierra	2934	2758	3	0
+Cabezón	2734	1355	5	0
+Cabezas del Villar	1716	790	4	0
+Cabezas del Pozo	2001	1045	3	0
+Cabezas de Bonilla	1562	754	0	0
+Cabezas de Alambre	1942	1158	4	0
+Cabezas Bajas	1326	465	0	0
+Cabezas Altas	1315	456	0	0
+Cabezabellosa de la Calzada	2044	511	3	0
+Cabanillas del Monte	1977	1968	0	0
+Cabanillas del Campo	1634	2771	6	1
+Cabanillas de la Sierra	1820	2376	4	3
+Cabañes de Esgueva	2830	2212	4	0
+Cabañas de Sayago	2333	217	4	0
+Cabañas de Polendos	2067	1890	3	0
+Cabañas de la Sagra	1006	2054	5	1
+Cabañas	1562	1236	0	0
+Caballar	2122	2036	3	0
+Bustillo del Oro	2675	538	3	0
+Bustarviejo	1857	2292	5	3
+Bustares	2133	2933	3	1
+Burgomillodo	2339	2113	0	0
+Burgohondo	1414	1215	5	0
+Burganes de Valverde	2921	218	5	0
+Buitrago del Lozoya	1991	2366	5	3
+Buenavista	1768	389	4	0
+Buenaventura	1177	1150	4	1
+Brunete	1405	2002	6	3
+Briongos	2916	2497	0	0
+Brieva	2035	1946	3	0
+Brieva	1694	1372	0	0
+Bretocino	2884	245	4	0
+Bretó	2879	261	4	0
+Brea de Tajo	1233	2900	4	3
+Brazacorta	2717	2633	3	0
+Braojos	2040	2357	4	3
+Brahojos	2233	967	4	0
+Brabos	1778	1061	3	0
+Bóveda del Río Almar	1857	790	4	0
+Borox	1068	2262	5	1
+Bonilla de la Sierra	1531	735	4	0
+Bohoyo	1316	557	4	0
+Boecillo	2541	1301	5	0
+Bocos de Duero	2623	1930	3	0
+Bocigas de Perales	2664	2638	0	0
+Bocigas	2231	1319	3	0
+Bocígano	2114	2590	0	1
+Boceguillas	2336	2362	4	0
+Bobadilla del Campo	2204	977	4	0
+Boalo	1716	2083	6	3
+Boadilla del Monte	1405	2122	7	3
+Boada de Roa	2731	2026	0	0
+Boada de Campos	2990	1123	2	0
+Blascosancho	1877	1363	3	0
+Blasconuño de Matacabras	2124	1010	2	0
+Blascomillán	1801	913	4	0
+Blascojimeno	1705	892	0	0
+Blascoeles	1754	1503	0	0
+Blacha	1563	1017	0	0
+Berzosa del Lozoya	1973	2480	4	3
+Berzosa	2660	2839	0	0
+Berrueces	2946	903	3	0
+Berrocalejo de Aragona	1694	1405	3	0
+Berrocal de Salvatierra	1633	310	3	0
+Berrocal	2073	2031	0	0
+Bernúy-Zapardiel	1976	1055	4	0
+Bernúy-Salinero	1668	1403	0	0
+Bernuy de Porreros	1998	1882	4	0
+Bernúy de Coca	2178	1394	0	0
+Bernoy-Cemprón	1770	244	0	0
+Bernardos	2128	1649	4	0
+Berlangas de Roa	2689	2127	4	0
+Berjafel	1733	2783	0	1
+Bercimuelle	1846	847	0	0
+Bercimuelle	1522	501	0	0
+Bercimuel	2399	2429	3	0
+Bercianos de Valverde	2932	49	0	0
+Bercial de Zapardiel	2047	1031	4	0
+Bercial	1907	1564	3	0
+Berceruelo	2580	967	3	0
+Bercero	2564	944	4	0
+Benitos	1677	1056	0	0
+Benegiles	2627	365	4	0
+Benafarces	2621	707	3	0
+Belvis de Jarama	1561	2452	4	3
+Belver de los Montes	2723	548	4	0
+Belmonte de Tajo	1132	2664	5	3
+Belmonte de Campos	2943	1013	3	0
+Belinchón	1046	2945	4	1
+Beleña de Sorbe	1923	2814	0	1
+Beleña	1751	373	4	0
+Béjar	1386	237	6	0
+Becerril de la Sierra	1717	2011	6	3
+Becerril	2290	2635	0	0
+Becedillas	1538	674	4	0
+Becedas	1404	364	4	0
+Batres	1210	2077	5	3
+Baterna	1554	1066	0	0
+Basardilla	2027	1974	4	0
+Barruelo	2675	930	3	0
+Barromán	2065	1069	4	0
+Barriosuso	2958	2515	0	0
+Barrionuevo	1467	667	0	0
+Barrio del Medio	1545	923	0	0
+Barrio de la Estación	1581	2044	0	3
+Barrio de Arriba	2366	2176	0	0
+Barrio de Arriba	1540	916	0	0
+Barrio Chico	1411	438	0	0
+Barrado	1085	119	4	2
+Barraco	1476	1357	5	0
+Barcial del Barco	2934	337	4	0
+Barcial de la Loma	2951	716	4	0
+Barcebalejo	2627	2948	0	0
+Barcebal	2643	2993	0	0
+Barbolla	2326	2326	4	0
+Barbalos	1677	57	3	0
+Barbadillo	1930	120	4	0
+Barajas	1364	855	0	0
+Barahona de Fresno	2354	2430	0	0
+Baños de Valdearados	2770	2444	4	0
+Baños de Montemayor	1317	140	4	2
+Baños de Cerrato	2921	1524	0	0
+Baños	1319	142	0	2
+Bandadas	1546	1153	0	0
+Bamba	2460	379	0	0
+Baltanás	2938	1753	5	0
+Balisa	2022	1581	0	0
+Balbarda	1635	1026	0	0
+Bajondillo	1385	1205	0	0
+Bahabón de Esgueva	2862	2270	3	0
+Bahabón	2481	1721	4	0
+Baezuela	1450	2567	0	3
+Babilafuente	1977	574	5	0
+Azuqueca de Henares	1566	2732	7	1
+Ayllón	2419	2625	5	0
+Aylagas	2723	2989	0	0
+Ávila	1657	1300	7	0
+Avellanosa de Muñó	2983	2174	4	0
+Avellaneda	1389	612	3	0
+Aveinte	1782	1164	3	0
+Autilla del Pino	2992	1366	4	0
+Atauta	2531	2788	0	0
+Ataquines	2182	1197	5	0
+Aspariegos	2675	400	4	0
+Arroyomolinos de la Vera	1053	149	4	2
+Arroyomolinos	1270	2081	7	3
+Arroyo de las Fraguas	2102	2870	3	1
+Arroyo de Cuéllar	2334	1630	0	0
+Arroyo de la Encomienda	2610	1203	6	0
+Arrabal de Portillo	2475	1405	0	0
+Arquillinos	2710	343	4	0
+Armuña de Tajuña	1529	2972	3	1
+Armuña	2077	1681	4	0
+Armesnal	2200	71	0	0
+Armenteros	1593	552	4	0
+Ariscos	1841	323	0	0
+Argujillo	2312	412	4	0
+Arganza	2817	2913	0	0
+Arganda	1301	2563	7	3
+Arévalo	2063	1280	6	0
+Arevalillo de Cega	2162	2111	3	0
+Arenas de San Pedro	1210	913	6	0
+Arcos de la Polvorosa	2944	303	4	0
+Arcones	2118	2276	4	0
+Arconcillos	2121	2269	0	0
+Arcillo	2419	55	0	0
+Arcicóllar	1055	1884	4	1
+Arcenillas	2456	315	4	0
+Arcediano	2094	439	3	0
+Arbancón	1964	2885	4	1
+Arauzo de Torre	2798	2577	3	0
+Arauzo de Salce	2819	2588	3	0
+Arauzo de Miel	2859	2612	4	0
+Arauzo	1910	699	0	0
+Arapiles	1894	355	4	0
+Aranzueque	1491	2926	4	1
+Aranjuez	1031	2398	7	3
+Arandilla	2738	2571	4	0
+Aranda de Duero	2670	2311	7	0
+Arahuetes	2138	2143	3	0
+Aragoneses	2028	1615	0	0
+Arabayona	2047	614	4	0
+Apeadero de Los Molinos-Guadarrama	1715	1927	0	3
+Aoslos	2055	2403	0	3
+Antigüedad	2947	1879	4	0
+Añover de Tormes	2137	84	3	0
+Anguix	2753	2069	4	0
+Añe	2037	1705	3	0
+Andrés Bueno	1966	487	0	0
+Andavias	2597	144	4	0
+Anchuelo	1465	2732	4	3
+Anaya de Alba	1728	507	4	0
+Anaya	1992	1690	3	0
+Amusquillo	2749	1699	4	0
+Ampudia	2916	1220	4	0
+Amor	2379	172	0	0
+Ambite	1332	2820	4	3
+Amavida	1574	935	4	0
+Amatos de Alba	1849	514	0	0
+Altamiros	1712	1089	0	0
+Alquité	2309	2596	0	0
+Alpedrete de la Sierra	1908	2595	0	1
+Alpedrete	1659	1975	6	3
+Alovera	1594	2755	6	1
+Almorox	1234	1610	5	1
+Almiruete	2047	2773	0	1
+Almendral de la Cañada	1185	1258	4	1
+Almendra	2592	79	0	0
+Almenara de Tormes	2064	176	4	0
+Almenara de Adaja	2214	1322	3	0
+Almaraz de la Mota	2718	755	0	0
+Almaraz de Duero	2475	83	4	0
+Alisadilla	1267	133	0	2
+Algodre	2566	396	4	0
+Algete	1597	2503	7	3
+Algarga	1164	2964	0	1
+Alfaraz	2227	16	4	0
+Aleas	1923	2856	0	1
+Aldeyuso	2561	1865	0	0
+Aldeonte	2351	2322	3	0
+Aldeonsancho	2252	2129	0	0
+Aldehuela del Codonal	2055	1461	0	0
+Aldehuela del Codonal	2001	1980	0	0
+Aldehuela	2333	2183	0	0
+Aldehuela	2250	2354	0	0
+Aldehuela	1794	1236	0	0
+Aldehuela	1043	2576	0	3
+Aldehorno	2513	2222	3	0
+Aldeavieja de Tormes	1583	383	3	0
+Aldeavieja	1743	1529	0	0
+Aldeatejada	1922	307	5	0
+Aldeasoña	2473	1943	3	0
+Aldeaseca de la Frontera	1942	793	4	0
+Aldeaseca de Armuña	2019	329	0	0
+Aldeaseca de Alba	1819	553	3	0
+Aldeaseca	2049	1183	4	0
+Aldeasaz	2075	2043	0	0
+Aldearrubia	2008	502	4	0
+Aldearrodrigo	2110	193	4	0
+Aldearraso	2236	2196	0	0
+Aldea Real	2186	1834	4	0
+Aldeanueva de Santa Cruz	1382	579	4	0
+Aldeanueva del Monte	2335	2455	0	0
+Aldeanueva del Codonal	2082	1456	4	0
+Aldeanueva del Campanario	2356	2386	0	0
+Aldeanueva del Camino	1260	71	5	2
+Aldeanueva de la Vera	1127	298	5	2
+Aldeanueva de Guadalajara	1680	2956	3	1
+Aldeanueva de Figueroa	2148	476	4	0
+Aldeanueva de Atienza	2167	2900	0	1
+Aldeamayor de San Martín	2513	1360	5	0
+Aldealengua de Santa María	2462	2533	3	0
+Aldealengua	1981	451	4	0
+Aldealcorvo	2244	2209	2	0
+Aldealbar	2495	1645	0	0
+Aldealázaro	2347	2590	0	0
+Aldealafuente	2239	2187	0	0
+Aldealabad del Mirón	1575	606	0	0
+Aldealabad	1612	1161	0	0
+Aldeagallega	1878	279	0	0
+Aldeaencabo de Escalona	1183	1550	0	1
+Aldea de San Miguel	2461	1384	4	0
+Aldea de San Esteban	2560	2736	0	0
+Aldea del Rey Niño	1586	1255	0	0
+Aldea del Pinar	2869	2831	0	0
+Aldea del Fresno	1324	1797	5	3
+Aldea de Arango	1096	1007	0	1
+Aldeacipreste	1381	102	4	0
+Alcubilla del Marqués	2568	2865	0	0
+Alcubilla de Avellaneda	2726	2695	4	0
+Alcozar	2618	2674	0	0
+Alcorlo	2021	2976	0	1
+Alcorcón	1346	2175	8	3
+Alconadilla	2464	2501	0	0
+Alconada de Maderuelo	2450	2514	3	0
+Alconada	1911	637	4	0
+Alcobendas	1547	2358	8	3
+Alcoba de la Torre	2719	2656	0	0
+Alcazarén	2371	1327	4	0
+Alcalá de Henares	1482	2640	8	3
+Albornos	1838	1119	4	0
+Albolleque	1567	2794	0	1
+Alberguería de Herguijuela	1602	129	0	0
+Albendiego	2227	2948	3	1
+Albares	1307	2991	4	1
+Alba de Tormes	1827	488	6	0
+Alba de Cerrato	2813	1635	3	0
+Alarilla	1847	2897	3	1
+Alaraz	1749	712	4	0
+Alameda del Valle	1919	2158	4	3
+Alameda	2273	2350	0	0
+Alalpardo	1627	2527	0	3
+Alaejos	2307	784	5	0
+Ajalvir	1532	2522	5	3
+Aguilarejo	2762	1376	0	0
+Aguilar de Tera	2985	156	0	0
+Aguilar de Campos	2984	819	4	0
+Aguilafuente	2227	1888	5	0
+Aguasal	2275	1347	2	0
+Adrados	2368	1888	4	0
+Adrada de Pirón	2053	1949	3	0
+Adrada de Haza	2595	2177	4	0
+Adanero	1945	1394	4	0
+Adalia	2649	879	3	0
+Abraveses de Tera	2993	105	0	0
+Abezames	2626	574	3	0
+Abadía	1259	22	4	2
+Abades	1916	1731	5	0
+La Berzosa	1610	2060	0	3
+Los Ángeles de San Rafael	1777	1785	5	0
+Patones de Arriba	1866	2507	0	3
+Ciudad de la Imagen	1398	2208	0	3
+Urbanización Ciudad Jardín	1057	2395	0	3
+Baños de Ledesma	2070	100	0	0
+Parque Empresarial El Carralero	1459	2127	0	3
+El Montico	2516	1058	0	0
+Santa María de El Paular	1889	2112	0	3
+Butarque	1339	2232	0	3
+El Bercial	1324	2264	0	3
+Arroyo Meaques	1396	2221	0	3
+Colonia Los Angeles	1406	2222	0	3
+La Nava	1631	2121	0	3
+La Berzosilla	1588	2053	0	3
+Parquelagos	1596	2034	0	3
+La Navata	1599	2016	0	3
+El Berzalejo	1601	2090	0	3
+Nuevo Amatos	1965	493	0	0
+Las Dehesas	1757	1929	0	3
+El Alcor II	1545	1890	0	3
+Parque de las Infantas	1535	1909	0	3
+Las Damas	1644	1773	0	0
+Novés	1047	1725	0	1
+La Atalaya	1382	1542	0	0
+Obando	116	504	0	2
+Hernán Cortés	27	68	0	2
+La Bazagona	931	93	0	2
+La Herguijuela	880	92	0	2
+Navarredonda de Gredos	1361	867	0	0
+Tres Cantos	1601	2292	7	3
+Balcon del Tajo	1070	2507	0	3
+La Santa Espina	2734	901	0	0
+San Clemente	395	218	0	2
+Caraquiz	1795	2504	4	1
+Pueblonuevo de Miramontes	1061	622	0	2
+La Rinconada	839	1587	0	1
+La Rinconada de Tajo	840	1586	0	1
+Talavera la Nueva	937	1107	0	1
+Soto de Viñuelas	1610	2311	5	3
+Casas de Belvis	825	410	0	2
+Navalsauz	1415	952	0	0
+Pueblonuevo del Bellaque	304	1743	0	1
+Las Mercedes	1446	2419	0	3
+Colonia Fin de Semana	1445	2432	0	3
+La Pradera de Navalhorno	1878	1982	0	0
+Llanos del Caudillo	118	2648	4	1
+Las Herreras	1619	1722	0	3
+Mora de la Sierra	1723	146	0	0
+Arguijo	1774	198	0	0
+Llen	1753	162	0	0
+Cabrera	1735	154	0	0
+Carrascal	2086	97	0	0
+Olmillos	2088	83	0	0
+La Narra	2071	136	0	0
+Carrascalino	2014	96	0	0
+Contiensa	2077	71	0	0
+Zafroncino	2063	3	0	0
+Espino de los Doctores	2037	59	0	0
+Muchachos	2053	27	0	0
+Tiétar	1029	518	0	2
+Puerto de Cotos	1823	2036	2	0
+San Frontis	2492	246	0	0
+Villaveza	2504	643	0	0
+Rayaces	2921	1286	0	0
+Villaselva	2007	225	0	0
+Navabuena	2778	1122	0	0
+Puerto de Canencia	1870	2230	0	3
+El Paraíso	1523	1941	0	3
+Pino Alto	1512	1953	0	3
+Cerro Alarcón	1467	1918	0	3
+Puentelasierra	1492	1957	0	3
+Los Barrancos	1496	1904	0	3
+La Pizarrera	1546	1924	0	3
+Montemorillo	1550	1900	0	3
+Mojadillas	1535	1895	0	3
+La Esperanza	1531	1906	0	3
+Mirador del Romero	1484	1963	0	3
+Isla Blanca	1488	1968	0	3
+Ampliación de Cerro Alarcón	1467	1928	0	3
+Zarzuela del Monte	1658	2566	0	3
+Mingo-Peláez	1791	1386	0	0
+Zapata	1470	703	0	0
+Santa Maria del Arroyo	1601	1077	0	0
+Granja Muedra	2781	1416	0	0
+Paradilla del Alcor	2965	1349	0	0
+Valdebustos	2904	1170	0	0
+Valdemimbre	2409	414	0	0
+Carabias	1728	583	0	0
+Alameda de Cervera	265	2873	4	1
+Villaguer	2482	661	0	0
+Villagodio	2524	296	0	0
+Villaester de Abajo	2501	762	0	0
+Cuaternos	1033	400	0	2
+Cantarranas	2592	1450	0	0
+Alberche del Caudillo	911	1070	5	1

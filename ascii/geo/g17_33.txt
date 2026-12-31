@@ -1,0 +1,5 @@
+Buryatiya Republic	Khövsgöl Province
+Dzöölön	107	672	0	1
+Tsagaannuur	356	344	0	1
+Turt	507	1663	5	1
+Orlik	1515	826	5	0

@@ -1,0 +1,57 @@
+Manitoba	Minnesota	North Dakota
+Altona	1105	1440	6	0
+Arborg	2907	1782	5	0
+Beausejour	2062	2483	5	0
+Carman	1499	998	5	0
+Dugald	1886	2161	4	0
+Garson	2078	2293	4	0
+Gimli	2634	2009	5	0
+Grunthal	1407	2141	5	0
+Headingley	1875	1591	5	0
+Ile des Chênes	1711	2011	5	0
+La Broquerie	1517	2500	5	0
+Lac du Bonnet	2254	2939	5	0
+Landmark	1672	2178	5	0
+Lorette	1739	2128	5	0
+Manitou	1241	463	5	0
+Morden	1192	899	6	0
+Morris	1355	1634	5	0
+Niverville	1606	1958	6	0
+Oakbank	1944	2157	6	0
+Pilot Mound	1201	105	4	0
+Pine Falls	2566	2782	4	0
+Portage la Prairie	1973	707	6	0
+Powerview	2566	2801	4	0
+Selkirk	2144	2115	6	0
+St. Adolphe	1674	1889	5	0
+St. Claude	1659	658	4	0
+Ste. Anne	1670	2350	5	0
+Steinbach	1526	2315	6	0
+St. François Xavier	1913	1458	4	0
+St. Jean Baptiste	1266	1660	4	0
+St. Malo	1317	2050	5	0
+Stonewall	2134	1673	6	0
+St-Pierre-Jolys	1440	2015	5	0
+Tyndall	2083	2341	5	0
+Warren	2132	1453	5	0
+Winkler	1182	1059	6	0
+Winnipeg	1884	1853	9	0
+Elie	1905	1239	4	0
+West St. Paul	2010	1858	6	0
+Argyle	333	2179	4	1
+Greenbush	701	2818	5	1
+Hallock	774	2054	5	1
+Karlstad	577	2479	5	1
+Stephen	450	2127	4	1
+Thief River Falls	119	2819	6	1
+Warren	197	2227	5	1
+Cavalier	794	1378	5	2
+Devils Lake	113	135	6	2
+Drayton	571	1822	5	2
+Grafton	412	1589	6	2
+Lakota	43	664	4	2
+Langdon	760	632	5	2
+Minto	292	1629	4	2
+Park River	399	1259	5	2
+Pembina	966	1756	4	2
+Walhalla	923	1082	5	2

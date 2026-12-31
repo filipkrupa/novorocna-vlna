@@ -1,0 +1,44 @@
+Alberta	British Columbia	Idaho	Montana
+Black Diamond	2688	2768	5	0
+Blairmore	1600	2565	5	0
+Canal Flats	2150	1181	5	1
+Coleman	1633	2498	5	0
+Cranbrook	1500	1231	7	1
+Creston	1100	498	6	1
+Elkford	2015	2077	5	1
+Fernie	1500	1931	6	1
+Invermere	2517	965	5	1
+Jaffray	1383	1698	4	1
+Kaslo	1917	81	5	1
+Kimberley	1671	1022	6	1
+Radium Hot Springs	2617	931	5	1
+Sparwood	1733	2115	6	1
+Turner Valley	2667	2715	5	0
+Wynndel	1180	448	5	1
+Bragg Creek	2951	2440	4	0
+Heritage Pointe	2842	2995	5	0
+Bonners Ferry	691	684	5	2
+Clark Fork	145	824	4	2
+Dover	252	389	4	2
+Kootenai	310	486	5	2
+Moyie Springs	726	811	4	2
+Ponderay	305	466	5	2
+Priest River	181	88	5	2
+Sandpoint	277	447	6	2
+Bigfork	63	2927	6	3
+Columbia Falls	372	2818	6	3
+Coram	418	2954	4	3
+Eureka	880	1947	5	3
+Evergreen	226	2724	6	3
+Hungry Horse	386	2939	5	3
+Kalispell	196	2687	7	3
+Lakeside	19	2775	5	3
+Libby	388	1444	5	3
+Marion	106	2337	5	3
+Pioneer Junction	336	1481	5	3
+Somers	80	2778	5	3
+Trego	705	2131	4	3
+Troy	463	1110	5	3
+White Haven	345	1483	4	3
+Whitefish	411	2662	6	3
+Woods Bay	2	2950	4	3

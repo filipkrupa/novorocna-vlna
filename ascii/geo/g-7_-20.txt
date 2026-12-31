@@ -1,0 +1,7 @@
+Boquerón Department	Mato Grosso do Sul	Santa Cruz Department
+San Pedro	2713	183	5	2
+Roboré	2665	239	6	2
+Puerto Suárez	2033	2199	6	2
+Ladário	1995	2398	7	1
+Corumbá	1991	2347	7	1
+Puerto Bahía Negra	770	1831	5	0

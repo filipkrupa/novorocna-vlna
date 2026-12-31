@@ -1,0 +1,34 @@
+Nordland
+Svolvær	2234	2568	6	0
+Straume	2689	2472	4	0
+Storforshei	405	2529	4	0
+Stokmarknes	2565	2911	5	0
+Stamsund	2130	1849	5	0
+Sørland	1666	698	4	0
+Solfjellsjøen	117	483	4	0
+Sandnessjøen	22	632	6	0
+Røst	1518	118	0	0
+Reine	1932	1090	4	0
+Ramberg	2090	1230	0	0
+Ørnes	869	1706	5	0
+Nesna	198	1018	5	0
+Moldjord	1006	2574	0	0
+Mo i Rana	313	2143	6	0
+Melbu	2502	2800	5	0
+Løpsmarka	1313	2449	5	0
+Løding	1301	2739	5	0
+Leland	64	943	4	0
+Korgen	77	1822	5	0
+Kabelvåg	2211	2476	5	0
+Inndyr	1034	2027	4	0
+Hemnesberget	225	1616	5	0
+Hauknes	283	2067	5	0
+Gravdal	2118	1553	5	0
+Glomfjord	817	1944	5	0
+Evjen	2267	1733	5	0
+Bodø	1283	2375	7	0
+Ballstad	2074	1545	5	0
+Lurøy	419	842	0	0
+Husøya	502	96	0	0
+Vågaholmen	714	1287	0	0
+Leknes	2147	1612	5	0

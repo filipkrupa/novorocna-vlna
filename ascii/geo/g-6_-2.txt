@@ -1,0 +1,5 @@
+Saint Helena
+Longwood	2051	314	5	0
+Jamestown	2075	282	4	0
+Half Tree Hollow	2063	280	5	0
+St. Paul's	2055	275	5	0

@@ -1,0 +1,5 @@
+Kunene Region
+Sesfontein	1877	1620	5	0
+Opuwo	2939	1840	6	0
+Khorixas	623	2962	6	0
+Kamanjab	1371	2845	5	0

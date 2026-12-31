@@ -1,0 +1,5 @@
+Sakha
+Nizhniy Kuranakh	1824	2523	6	0
+Leninskiy	1571	2439	5	0
+Lebedinyy	1488	2494	5	0
+Aldan	1612	2400	7	0

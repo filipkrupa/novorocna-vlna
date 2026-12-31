@@ -1,0 +1,8 @@
+Aysén	Chubut	Santa Cruz
+Sarmiento	2413	2931	6	1
+Río Mayo	2314	1743	5	1
+Perito Moreno	1410	1074	6	2
+Los Antiguos	1451	369	6	2
+Lago Posadas	489	228	4	2
+Alto Río Senguer	2958	1177	5	1
+Chile Chico	1459	276	5	0

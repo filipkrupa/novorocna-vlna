@@ -1,0 +1,35 @@
+California
+Arroyo Grande	2119	2409	6	0
+Atascadero	2489	2329	7	0
+Avila Beach	2180	2268	5	0
+Buellton	1614	2807	6	0
+Callender	2053	2404	5	0
+Cambria	2564	1919	6	0
+Cayucos	2443	2108	5	0
+Grover Beach	2122	2379	6	0
+Guadalupe	1972	2428	6	0
+Lake Nacimiento	2728	2120	5	0
+Lompoc	1639	2542	7	0
+Los Alamos	1744	2722	5	0
+Los Berros	2079	2457	4	0
+Los Olivos	1668	2885	5	0
+Los Osos	2311	2168	6	0
+Mission Hills	1686	2563	5	0
+Morro Bay	2366	2150	6	0
+Nipomo	2043	2524	6	0
+Oceano	2099	2388	6	0
+Orcutt	1865	2564	7	0
+Paso Robles	2627	2309	7	0
+Pismo Beach	2143	2359	6	0
+San Luis Obispo	2283	2340	7	0
+San Miguel	2752	2304	5	0
+Santa Margarita	2390	2391	5	0
+Santa Maria	1953	2564	8	0
+Santa Ynez	1614	2920	6	0
+Shandon	2655	2625	5	0
+Solvang	1596	2862	6	0
+Templeton	2550	2294	6	0
+Vandenberg Village	1708	2532	6	0
+Vandenberg Space Force Base	1748	2482	5	0
+Blacklake	2050	2461	5	0
+Woodlands	2029	2448	4	0

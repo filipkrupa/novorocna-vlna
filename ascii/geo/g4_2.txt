@@ -1,0 +1,80 @@
+Jigawa State	Kano State	Katsina State	Maradi Region	Sokoto	Tahoua Region	Zamfara State	Zinder Region
+Zinder	1807	2988	8	7
+Tibiri	1563	1048	7	3
+Tessaoua	1757	1987	7	3
+Tanout	2971	2888	7	7
+Takiéta	1681	2529	6	7
+Mayahi	1955	1671	7	3
+Matamey	1423	2475	7	7
+Maradi	1500	1102	8	3
+Magaria	998	2910	7	7
+Madarounfa	1309	1156	6	3
+Kantché	1539	2463	0	7
+Guidan Roumdji	1658	696	7	3
+Gazaoua	1526	1914	7	3
+Dakoro	2511	765	7	3
+Bouza	2423	43	6	5
+Bélbéji	2677	1983	6	7
+Aguié	1506	1779	7	3
+Bermo	2708	619	5	3
+Zurmi	777	784	0	6
+Zango	1053	2486	6	2
+Zakirai	100	2885	0	1
+Wagini	688	1196	6	2
+Ungogo	92	2495	0	1
+Tsanyawa	296	1987	0	1
+Tofa	58	2273	0	1
+Talata Mafara	568	62	7	6
+Shinkafi	1073	506	6	6
+Shanono	52	1992	0	1
+Sandamu	962	2360	0	2
+Safana	411	1415	0	2
+Sabon Birni	1564	324	0	4
+Runka	448	1309	6	2
+Ruma	863	1235	6	2
+Roni	659	2265	0	0
+Rimi	850	1710	0	2
+Musawa	129	1670	6	2
+Moriki	874	488	7	6
+Minjibir	178	2658	0	1
+Matazu	235	1674	0	2
+Mashi	980	1947	6	2
+Maru	334	404	6	6
+Maradun	567	244	0	6
+Mani	854	1875	0	2
+Mai’Adua	1180	2230	0	2
+Kwatarkwashi	141	822	6	6
+Kusada	466	1978	0	2
+Kurfi	666	1485	0	2
+Kunchi	503	2271	0	1
+Karkarna	767	2510	0	0
+Kazaure	648	2412	6	0
+Kaura Namoda	594	586	7	6
+Katsina	991	1602	9	2
+Kano	0	2517	9	1
+Kankia	546	1823	0	2
+Kaita	1083	1741	0	2
+Jikamshi	173	1774	6	2
+Jibia	1094	1226	6	2
+Isa	1201	405	0	4
+Ingawa	641	2052	0	2
+Gwiwa	782	2337	0	0
+Gusau	170	664	8	6
+Gezawa	102	2750	0	1
+Dutsin-Ma	454	1497	6	2
+Dutsi	829	2140	0	2
+Dawakin Tofa	105	2330	0	1
+Daura	1033	2324	7	2
+Dan Musa	262	1334	0	2
+Dankama	1298	1795	6	2
+Dambatta	435	2515	6	1
+Charanchi	672	1729	0	2
+Bungudu	268	553	0	6
+Bindawa	670	1809	0	2
+Bichi	234	2241	0	1
+Baure	838	2745	0	2
+Batsari	756	1248	6	2
+Batagarawa	906	1606	0	2
+Bagwai	158	2136	0	1
+Koguna	381	2457	0	1
+Birnin Magaji	559	895	0	6

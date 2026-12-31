@@ -1,0 +1,60 @@
+Western Australia
+York	1112	2768	5	0
+Wundowie	1238	2380	5	0
+Wongan Hills	2107	2719	5	0
+West Toodyay	1467	2417	4	0
+Waroona	157	1922	5	0
+Trigg	1131	1757	5	0
+Toodyay	1450	2467	5	0
+Rockingham	723	1730	6	0
+Pinjarra	370	1874	6	0
+Perth	1048	1861	9	0
+Pearce	1333	2017	5	0
+North Dandalup	483	1972	4	0
+Northam	1351	2674	6	0
+Muchea	1418	1972	5	0
+Mosman Park	995	1764	6	0
+Moora	2360	2004	5	0
+Millendon	1192	2037	4	0
+Maylands	1069	1895	6	0
+Mandurah	473	1722	8	0
+Lower Chittering	1417	2117	5	0
+Kwinana	770	1781	7	0
+Greenmount	1099	2049	5	0
+Goomalling	1698	2825	4	0
+Gingin	1653	1904	5	0
+Dwellingup	286	2062	4	0
+Darlington	1081	2081	5	0
+Dalwallinu	2720	2660	5	0
+Cottesloe	1006	1758	6	0
+Coondle	1518	2428	4	0
+Cookernup	10	1880	4	0
+Chittering	1532	2080	5	0
+Boddington	199	2475	5	0
+Beverley	892	2927	5	0
+Bentley	998	1925	6	0
+Bedfordale	826	2050	5	0
+Bakers Hill	1253	2459	5	0
+Lancelin	1977	1337	4	0
+Quinns Rocks	1326	1704	6	0
+East Fremantle	962	1768	6	0
+Claremont	1020	1782	6	0
+Cervantes	2504	1067	4	0
+Jurien Bay	2694	1038	5	0
+Mullaloo	1221	1737	6	0
+Burswood	1038	1896	5	0
+Joondalup	1256	1768	6	0
+Mindarie	1311	1707	6	0
+Clarkson	1317	1725	6	0
+Iluka	1264	1731	6	0
+Heathridge	1238	1759	6	0
+Ascot	1062	1923	5	0
+Belmont	1056	1925	6	0
+Rottnest Island	1005	1540	4	0
+City of Cockburn	897	1844	0	0
+Bindoon	1613	2097	5	0
+Garden Island	757	1695	5	0
+Kalamunda	1026	2058	6	0
+North Coogee	905	1760	5	0
+Bennett Springs	1141	1945	6	0
+Morangup	1331	2291	5	0

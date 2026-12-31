@@ -1,0 +1,18 @@
+Centre	East	Nana-Mambéré
+Baboua	2796	2828	7	2
+Yoko	2533	317	6	0
+Nkoteng	1517	33	7	0
+Ndelele	1041	2925	6	1
+Nanga Eboko	1683	367	7	0
+Minta	1583	800	6	0
+Mbang	1583	1333	5	1
+Garoua Boulaï	2883	2550	7	1
+Doumé	1233	1450	6	1
+Dimako	1383	1567	6	1
+Bétaré Oya	2600	2083	6	1
+Bertoua	1577	1685	8	1
+Bélabo	1933	1300	7	1
+Batouri	1433	2367	7	1
+Akonolinga	767	250	7	0
+Abong Mbang	983	1183	7	1
+Abong Doum	983	1150	4	1

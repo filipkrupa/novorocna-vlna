@@ -1,0 +1,823 @@
+Aguascalientes	Guanajuato	Hidalgo	Jalisco	Nuevo León	Querétaro	San Luis Potosí	Tamaulipas	Zacatecas
+El Abra	1620	2980	5	7
+Praxedis Guerrero	1608	2945	4	7
+México Libre	1641	2840	4	7
+Adolfo López Mateos	1844	2807	5	7
+Loma Alta	1884	2974	0	7
+El Pensil	1705	2599	5	7
+Ricardo Flores Magón	1725	2587	5	7
+Tanque Blanco	1954	2232	4	7
+Magdaleno Cedillo	1789	2064	5	7
+Emiliano Zapata	1761	2020	4	7
+Apetzco	394	2989	4	6
+Santa María Acapulco	472	2558	4	6
+La Pimienta	528	2993	4	6
+Agua Amarga	545	2901	4	6
+Tamcuime	601	2989	5	6
+Tampate	636	2974	5	6
+Puhuitzé	676	2933	5	6
+Rancho Nuevo	698	2963	5	6
+Cuesta Blanca	821	2560	4	6
+El Naranjito	850	2823	4	6
+La Pila	869	2918	4	6
+La Subida	905	2901	5	6
+El Jabalí	892	2764	4	6
+Tierras Coloradas	897	2497	4	6
+Abras del Corozo	927	2726	4	6
+Ojo de Agua	961	2886	5	6
+Rascón	971	2743	5	6
+Pinihuan	712	2431	4	6
+Puerto de Martínez	712	2119	4	6
+El Pajarito	727	2324	4	6
+Miguel Hidalgo	890	2097	5	6
+Higinio Olivo	980	2421	5	6
+Ciudad Valles	996	2989	8	6
+Zocohuite	1013	2864	5	6
+Chino	1026	2734	5	6
+Coyoles	1043	2884	4	6
+Damian Carmona	1097	2708	5	6
+El Sabino	1027	2448	4	6
+Cañada	1056	2449	5	6
+Colonia la Libertad	1414	2152	4	6
+El Naranjo	1526	2670	6	6
+Zamachihue	1510	2344	5	6
+El Limonal	1592	2545	4	6
+General Zaragoza	2973	2227	5	4
+San Vicente	967	2236	4	6
+Ciudad Tula	1997	2288	6	7
+Tres Lagunas	330	2795	4	5
+Tilaco	164	2807	4	5
+San José del Tapanco	771	2092	5	6
+Tanute	652	2962	5	6
+Tanque de los Ángeles	1394	2077	5	6
+Tanchanaco	667	2954	5	6
+Tanchachín	830	2852	5	6
+Tampemoche	689	2918	5	6
+Tampajal	521	2947	5	6
+Tambaca	961	2699	5	6
+Tamasopo	924	2606	6	6
+Tamápatz	567	2922	5	6
+Santa Rita	982	2156	5	6
+Santa Catarina	656	2505	4	6
+Santa Bárbara	569	2991	4	6
+San Rafael	2125	2206	4	7
+San Rafael Matriz	1620	2111	4	6
+San Rafael	589	2292	5	6
+San Miguel Palmas	99	2035	4	5
+San Juanito	2455	2585	4	7
+San José de las Flores	2903	2883	4	7
+San Francisco	1075	2140	5	6
+Estacion San Dieguito	1009	2777	4	6
+San Ciro de Acosta	651	2181	6	6
+San Cayetano	2907	2903	5	7
+Rioverde	931	2005	7	6
+Rayón	843	2357	6	6
+Quintero	1663	2964	5	7
+Purísima de Arista	312	2488	5	5
+Plazuela	799	2069	4	6
+Pisaflores	195	2994	5	2
+Pinal de Amoles	135	2373	5	5
+Francisco Medrano	2579	2636	4	7
+La Peña	2558	2312	4	7
+Peñamiller	54	2185	5	5
+Palomas	1481	2151	5	6
+Palmillas	2302	2450	5	7
+Pacula	51	2704	4	2
+Otates	143	2787	4	5
+Ocampo	1846	2664	6	7
+Nuevo Morelos	1536	2782	5	7
+Neblinas	270	2944	5	5
+Miquihuana	2576	2247	5	7
+Minas Viejas	1404	2664	5	6
+Maitinez	1372	2707	5	6
+Martinez	1068	2375	5	6
+Los Duraznos	72	2865	4	2
+Llera de Canales	2318	2975	6	7
+La Presa	2797	2832	5	7
+Landa de Matamoros	184	2679	5	5
+La Misión	2803	2829	5	7
+La Misión	99	2877	4	2
+La Libertad	2791	2809	5	7
+Lagunillas	1330	2434	4	6
+Lagunillas	590	2434	4	6
+La Cardona	2402	2019	4	4
+Juan Rincón	2929	2801	4	7
+Jaumave	2406	2624	6	7
+Jalpan de Serra	217	2528	6	5
+Jacala	8	2808	6	2
+San Antonio Huichimal	939	2894	5	6
+Güémez	2919	2994	5	7
+Gómez Farías	2047	2845	5	7
+Felipe Ángeles	2391	2245	5	7
+El Nuevo Encino (El Encino)	2139	2886	5	7
+Salitrillo	2164	2172	4	7
+El Pinalito	23	2836	4	2
+Los Otates	991	2837	4	6
+El Lobo	292	2882	4	5
+San José del Llano	2535	2065	4	7
+El Limón	1825	2995	5	7
+El Aguacate	2331	2235	4	7
+El Custodio	1652	2030	4	6
+Cuesta Colorada	26	2883	4	2
+Nuevo Crucitas	1108	2796	5	6
+Concá	444	2364	5	5
+Ciudad Victoria	2741	2856	8	7
+Ciudad Fernández	940	1988	7	6
+Ciudad del Maíz	1402	2395	6	6
+Cerrito de la Cruz	890	2288	4	6
+Cárdenas	1001	2358	6	6
+Camargo	105	2266	5	5
+Calabacillas	2219	2265	5	7
+Congregación Caballeros	2862	2829	5	7
+Bustamante	2436	2242	5	7
+Benito Juárez	2781	2865	5	7
+Arroyo Seco	548	2311	5	5
+Aquismón	622	2980	5	6
+Aquiles Serdán	2820	2868	4	7
+Antiguo Morelos	1549	2919	5	7
+Álvaro Obregón	2173	2307	4	7
+Colonia Álvaro Obregón	1252	2326	5	6
+Alaquines	1130	2399	5	6
+Agua Zarca	218	2903	5	5
+Agua Buena	958	2606	6	6
+Atarjea	267	2280	4	1
+El Carricillo	316	2166	4	1
+El Guamúchil	325	2053	4	1
+Vicente Guerrero	52	2688	4	2
+Coñecito	46	2875	4	2
+Palo Semita	105	2999	4	2
+Zacate Grande	116	2996	4	2
+El Rayo	234	2980	5	2
+El Coyol	62	2999	5	2
+Valle de Guadalupe	373	2800	5	5
+Pinalito de la Cruz	320	2826	4	5
+La Vuelta	285	2759	4	5
+Encino Solo	254	2734	4	5
+El Lindero	281	2499	4	5
+Villa Emiliano Zapata (Extoraz)	34	2223	5	5
+Agua Fría	156	2202	5	5
+Peña Blanca	40	2269	4	5
+Lázaro Cárdenas	1971	1947	5	7
+Jaula de Arriba	1036	442	4	8
+San José de Castellanos	1110	447	5	8
+José María Morelos	1138	474	5	8
+El Sitio	963	412	5	8
+La Presita	959	372	4	8
+Jaula de Abajo	1029	411	5	8
+La Laborcilla	1108	274	5	8
+La Montesa	1064	169	4	8
+El Obraje	1179	410	5	8
+El Nigromante	1154	289	5	8
+Guadalupe de los Sauces	1359	555	4	8
+Saldaña	1398	599	5	8
+Cieneguilla	1203	570	4	8
+Ahijaderos	1370	528	4	8
+La Pendencia	1438	424	5	8
+El Tepetate	1393	297	4	8
+El Chino	1322	341	4	8
+Estancia de Guadalupe	1282	342	5	8
+La Victoria	1259	371	5	8
+Pedregoso	1253	241	5	8
+La Arquería	1274	177	5	8
+Ignacio Zaragoza	1339	175	5	8
+Colonia José María Morelos	1368	206	5	8
+Canoas	1384	241	4	8
+La Ballena	1454	294	5	8
+La Lagunita	1457	213	4	8
+Granadas	1102	136	5	8
+Agua Gordita	1134	30	5	8
+Emilio Carranza	1182	165	4	8
+Crisóstomos	1230	4	5	8
+Santa María de los Ángeles	1284	135	5	8
+San Blas	1298	45	5	8
+El Tepozán	1334	132	5	8
+Providencia	1357	169	5	8
+Santa Gertrudis	1600	683	4	8
+Nueva Pastoría	2587	88	4	8
+Efigenia	2745	126	4	8
+Cañada de Yáñez	812	1345	5	6
+El Zapote	716	1984	4	6
+El Capulín	828	1963	5	6
+San Diego	917	1899	5	6
+San Martín	923	1899	5	6
+Colonia Veinte de Noviembre	979	1950	5	6
+La Tapona	995	1822	4	6
+Estancia de Atotonilco	626	1226	5	6
+El Rosario	734	1074	5	6
+San Miguel	758	1052	5	6
+Sánchez	787	1304	5	6
+La Barranca	791	1241	4	6
+El Centenario	774	1054	4	6
+Machado	874	1064	4	6
+Enramadas	883	1218	5	6
+Pardo	884	1144	5	6
+Rodrigo	892	1046	5	6
+Emiliano Zapata	921	1086	5	6
+Cerro Gordo	974	1193	5	6
+Alberto Carrera Torres	772	988	5	6
+Guadiana	786	998	5	6
+Colonia Emiliano Zapata	939	736	4	6
+La Reforma	999	1905	5	6
+La Noria	1015	1882	4	6
+Puerta del Río	1239	1739	4	6
+Villa Juárez	1326	1733	5	6
+Ojo de Agua	1444	1907	5	6
+La Esperanza	1008	1235	5	6
+El Jaralito	1039	1179	5	6
+El Terrero Sur	1040	1091	5	6
+Noria San José	1060	1130	4	6
+Xoconoxtle	1098	1290	5	6
+San José de Gómez	1123	1291	5	6
+Rancho Nuevo	1222	1077	5	6
+Enrique Estrada	1240	1111	5	6
+Estación Ventura	1387	1227	4	6
+Veinte de Noviembre	1415	1365	5	6
+La Redonda	1442	1350	4	6
+San Antonio	1056	823	5	6
+San Luis Gonzaga	1069	707	5	6
+La Mesa de los Conejos	1103	947	5	6
+Pozuelos	1089	885	5	6
+Suspiro Picacho	1211	914	5	6
+Monte Obscuro	1220	971	5	6
+Colorada	1243	979	5	6
+Rincón de San José	1283	837	4	6
+Palmar Primero	1371	902	5	6
+Encarnación	1395	686	4	6
+Cerrito de Rojas	1443	810	5	6
+Pozas de Santa Ana	1809	1545	5	6
+El Huisache	1916	1603	4	6
+El Charquito	1628	1307	4	6
+Núñez	1689	1494	5	6
+Morados	1718	883	5	6
+Santa Rita	1945	967	4	6
+Palma Pegada	1710	208	5	6
+Reforma	1756	354	5	6
+Santa Rosa La Masita	2157	1392	4	6
+Santa Matilde	2330	165	4	6
+El Saucillo de Primavera	201	206	4	3
+Las Cruces	228	142	5	3
+Dieciocho de Marzo	482	201	5	3
+San Antonio de Buenavista	496	124	4	3
+Paso de Cuarenta	504	248	6	3
+Guadalupe Victoria	701	382	5	3
+Vaquerías	768	346	5	3
+Tacubaya	778	39	5	3
+La Paz	816	232	5	3
+Los Azulitos	846	35	5	3
+Ojo de Agua de la Palma	1004	273	5	8
+Los Campos	1027	156	5	3
+Villa Zaragoza	1037	1269	6	6
+Yerbabuena	686	1233	5	6
+Villela	678	1276	5	6
+Villa Hidalgo	1354	287	6	8
+Villa González Ortega	1513	86	6	8
+Villa García	1162	45	6	8
+Villa de Reyes	803	1066	6	6
+Villa Hidalgo	1450	1322	5	6
+Villa de Guadalupe	2374	1243	5	6
+Venado	1930	905	6	6
+Vanegas	2885	1049	5	6
+San Cayetano de Vacas	2946	1567	4	4
+Tolosa	1521	643	4	8
+Tierra Nueva	669	1427	6	6
+Tierra Blanca	100	1840	5	1
+Texas	944	1255	4	6
+Tequisquiapan	81	1177	5	1
+El Tepetate	1013	758	5	6
+Tanque Colorado	2535	1269	5	6
+Zaragoza de Solís	2249	1171	4	6
+Soledad Nueva	280	1078	5	1
+Soledad de Graciano Sánchez	1189	1062	8	6
+Socavón (El Carmen)	851	1128	5	6
+Ejido el Saucillo	837	1005	5	6
+Sarteneja	2681	290	4	8
+Santo Domingo	2327	264	5	6
+Santo Domingo	1865	1717	5	6
+Santo Domingo	1283	1830	5	6
+Ejido la Pitahaya (Santo Domingo)	606	1239	5	6
+Santiago	1454	541	5	8
+Santa Teresa	2014	1456	4	6
+Santa Teresa	1386	697	4	6
+Santa Rosa de Gallinas	946	602	5	6
+Laguna de Santa Rita	1114	1153	5	6
+Santa María del Río	796	1262	6	6
+Santa Lucía	1785	81	5	6
+Santa Elena	975	492	5	8
+Santa Cruz	2270	1382	4	6
+Santa Catarina	1048	1540	5	6
+Xichú	299	1942	5	1
+Santa Bárbara	537	622	5	1
+Santa Ana	1392	525	5	8
+San Pedro Ojo Zarco	1328	977	4	6
+San Nicolás Tolentino	1249	1448	4	6
+San Nicolás del Cármen	274	1450	5	1
+San Miguelito	60	1414	4	1
+San Martín	1224	624	5	8
+San Marcos de Abajo	22	983	4	1
+San Marcos	1278	49	5	8
+San Luis Potosí	1152	1029	9	6
+San Luis de la Paz	298	1485	7	1
+San Lorenzo	1559	1352	4	6
+San Juan sin Agua	1937	1512	4	6
+San Juan Pan de Arriba	472	1081	5	1
+San Juan de Llanos	278	685	4	1
+San José Iturbide	0	1614	7	1
+San José de la Palma	94	1052	4	1
+San Isidro	2866	1225	5	6
+San Isidro	373	1452	5	1
+San Ignacio	2191	1822	5	6
+San Gabriel	132	1166	5	1
+San Francisco del Rincón	19	142	7	1
+San Francisco	2001	69	4	6
+San Francisco	999	841	5	6
+San Felipe	479	784	7	1
+San Diego de la Unión	468	1127	6	1
+San Cristóbal	680	60	5	3
+San Bartolo de Berrios	612	932	6	1
+San Bartolo	1304	1956	5	6
+San Antonio	412	1101	4	1
+Salitrillo	1674	227	5	6
+Salitrillo	1649	1273	5	6
+Salinas de Hidalgo	1628	286	6	6
+Sacramento	2614	1325	4	6
+Rinconada	1253	1050	5	6
+Rancho Viejo	21	1229	5	1
+Villa de Ramos	1830	89	5	6
+El Quelital	1549	1806	5	6
+Purísima de Bustos	30	122	7	1
+Punteros	1748	219	4	6
+Presa de Valenzuela	1348	327	5	8
+Pozo Hondo	406	1392	5	1
+Portezuelo	1170	1174	5	6
+Pinos	1299	425	6	8
+Peyote	1655	1395	4	6
+Peotillos	1494	1389	5	6
+Peñuelas	386	1210	5	1
+Agua Gorda de los Patos	880	531	5	8
+Pastora	1136	1943	5	6
+La Parada del Zarcido	1080	1300	4	6
+Palo Alto	917	37	6	0
+Palma Prieta	258	1292	5	1
+La Pachona	1227	261	4	8
+San Juan de Otates	112	440	5	1
+Ex-Hacienda de Ortega (Ejido Ortega)	275	1596	5	1
+Ojuelos de Jalisco	864	407	6	3
+Ojo de Agua de Solano	985	1921	5	6
+Ojo Caliente	847	1246	5	6
+Ocampo	648	521	6	1
+Nuevo Valle de Moreno	212	575	5	1
+Norias del Refugio	2013	1528	5	6
+Noria de Ángeles	1443	91	5	8
+Negritas	1794	1840	5	6
+Moctezuma	1748	918	6	6
+Misión de Chichimecas	290	1508	6	1
+Misión de Arnedo	231	1748	5	1
+Milpillas de Santiago	201	1822	5	1
+Mier y Noriega	2423	1881	5	4
+Mexquitic de Carmona	1266	887	5	6
+Medina	150	377	6	1
+Matehuala	2648	1357	7	6
+Matanzas	633	345	5	3
+Matancillas (San Isidro Matancillas)	890	349	6	3
+Maravillas	1239	989	5	6
+Malagana (San Antonio del Monte)	47	246	5	1
+Los Rodríguez	41	1357	5	1
+Los Linderos	223	1766	4	1
+Los Galvanes	68	1197	5	1
+Los Conos	897	4	5	0
+Loreto	1272	14	7	8
+León de los Aldama	122	317	9	1
+La Ventilla	774	970	5	6
+La Ventana	2010	1736	5	6
+La Venta	119	1212	5	1
+La Troje	731	96	5	3
+La Tapona	1788	1356	4	6
+La Tapona	1226	775	5	6
+Las Cañas	56	1273	5	1
+La Sauceda	489	1280	5	1
+Las Adjuntas	61	1586	5	1
+La Reserva	79	254	5	1
+La Quemada	320	893	4	1
+La Punta	812	58	5	3
+Providencia	429	1235	4	1
+La Presa	776	185	5	3
+La Pólvora	1930	1662	4	6
+La Pila	1034	1132	6	6
+Villa de la Paz	2676	1288	6	6
+Tapona Moreña	2366	1680	4	4
+La Melada	1475	1031	5	6
+Mantequilla	1429	1120	4	6
+La Loma	896	1900	5	6
+La Lobeña	1297	300	5	8
+La Laborcita	107	448	5	1
+Ejido la Joya	143	261	5	1
+La Huerta	424	808	5	1
+La Hincada	1659	1893	5	6
+Lagunillas	202	235	4	1
+Laguna de San Vicente	946	1141	5	6
+Laguna de Guadalupe	799	643	5	1
+La Granja	441	1288	4	1
+Lagos de Moreno	359	67	7	3
+La Estrella	1087	518	5	8
+Estancia de San Francisco	666	936	4	1
+La Esperanza del Refugio	12	479	4	1
+La Erre	100	1085	4	1
+La Dulcita	1877	25	5	6
+La Concordia	1356	1415	5	6
+La Concepción	1236	146	5	8
+La Cardona	764	1260	5	6
+Labor Vieja	1013	1857	5	6
+Joya de Luna	1435	1578	4	6
+Jamaica	143	1265	5	1
+El Jabalí	884	1947	5	6
+San Pedro de Ibarra	484	458	5	1
+La Herradura	2028	255	5	6
+Guanajuato	19	741	7	1
+Guadalcázar	1618	1601	5	6
+Granjenal	1393	1931	5	6
+González	1630	1068	4	6
+Los Gómez	1154	1118	5	6
+Ejido Gogorrón (Ex-Hacienda de Gogorrón)	840	1089	5	6
+El Galomo	60	1566	5	1
+Gachupines	763	439	5	1
+Estancia de Ánimas	1491	7	5	8
+Espíritu Santo	1603	561	5	8
+Escalerillas	1112	927	6	6
+Vergel de Guadalupe	451	1332	4	1
+El Salitre	1403	219	5	8
+El Resplandor	2	395	5	1
+El Puesto	624	35	5	3
+El Pescadito	875	1906	4	6
+El Peñasco	1325	1050	5	6
+Paxtle	59	596	5	1
+El Llanito	123	1049	5	1
+El Jaralito	1200	951	5	6
+El Fuerte	713	1336	5	6
+Estribo	2097	440	4	6
+San Andrés del Cubo	448	875	4	1
+La Colorada	296	1144	4	1
+Cinco de Mayo	17	1583	5	1
+El Carrizal	1341	832	5	6
+El Capulín	41	1680	5	1
+El Aposento	403	827	4	1
+Duarte	87	476	6	1
+Doctor Arroyo	2672	1818	6	4
+Derramaderos	1570	1068	5	6
+Derramaderos	1515	1726	4	6
+Coyote	1896	1427	4	6
+Corcovado	1395	1307	5	6
+Comanjilla	66	527	5	1
+Comanja de Corona	326	287	4	3
+Cieneguilla	955	1872	5	6
+Cieneguilla	248	1726	5	1
+Chinampas	839	183	5	3
+Chichimequillas	37	556	5	1
+Charco Blanco	1633	1480	4	6
+Charcas	2129	887	6	6
+Cerros Blancos	2339	1811	4	4
+Cerro de San Pedro	1218	1200	3	6
+Cerritos	1428	1715	6	6
+Cerrito de Zavala	1537	1023	5	6
+El Cerrito	760	1311	4	6
+Cedral	2821	1275	6	6
+Carranco	820	903	5	6
+Capulines	1177	949	5	6
+Cañada Verde	2076	896	4	6
+Cañada Grande	973	1629	4	6
+Buenavista	1598	1857	5	6
+Bocas	1518	978	5	6
+Bledos	841	883	5	6
+Barranca de Venaderos	115	259	4	1
+Azogueros	1598	228	4	6
+Atotonilco	993	1558	4	6
+Arroyos	1055	1095	5	6
+Villa de Arriaga	909	618	6	6
+Armadillo de los Infante	1245	1344	4	6
+Villa de Arista	1643	1152	6	6
+Ahualulco del Sonido Trece	1400	834	6	6
+Agua Gorda	1107	78	5	8
+Las Adjuntas	960	1944	4	6
+Abrego	1639	1625	4	6
+La Luz	999	4	5	0
+Francisco Villa	1085	31	5	0
+Las Negritas	988	121	4	0
+Ojo de Agua de Crucitas	964	48	5	0
+San Ramón de los Martínez	2883	1680	4	4
+La Yerba	2927	1517	5	4
+Fracción de Guadalupe	130	1848	5	1
+Rincón del Cano	59	1759	5	1
+Cieneguilla	82	1819	4	1
+Cerro Colorado	102	1769	5	1
+Los Remedios	185	1801	5	1
+Victoria	212	1783	5	1
+Palmillas	237	1771	4	1
+La Cuesta de Peñones	83	1765	5	1
+Carbajal	54	1727	4	1
+Ojo de Agua del Refugio	14	1683	5	1
+Santa Anita	18	1666	5	1
+La Yerbabuena	33	1647	4	1
+Derramadero de Charcas	108	1692	4	1
+Doctor Mora	142	1679	6	1
+El Carmen	241	1679	4	1
+Loma de Buenavista	176	1656	5	1
+San Rafael	130	1645	4	1
+Morisquillas	92	1653	4	1
+Miranda	79	1668	4	1
+Pueblo Nuevo	99	1593	4	1
+La Laguna	117	1540	4	1
+San Sebastián del Salitre	100	1519	5	1
+Tulillo de Arriba	68	1528	5	1
+San Ernesto	141	1455	4	1
+Palo Colorado	8	1270	5	1
+La Grulla de Abajo	104	1275	4	1
+San Isidro de la Estacada	147	1315	5	1
+San Pablo	176	1306	4	1
+La Sabana	199	1308	5	1
+El Álamo	227	1280	4	1
+Don Sebastián	165	1110	5	1
+Río Laja	203	1077	5	1
+El Gallinero	181	1040	5	1
+Dolores Hidalgo	156	1067	7	1
+Xoconoxtlito del Llanito	133	1040	4	1
+Santa Bárbara	49	991	4	1
+Santa Rosa de Lima	72	803	5	1
+La Concepción	93	749	4	1
+Los Lorenzos	72	624	5	1
+Mineral de la Luz	64	662	5	1
+El Paraíso	27	610	5	1
+San Agustín de las Flores	7	563	5	1
+Providencia de Nápoles	23	542	5	1
+Tuna Mansa	28	594	5	1
+El Salitrillo	36	543	5	1
+Arperos	104	602	5	1
+Vaquerías	156	605	5	1
+Ojo de Agua de los Reyes	189	378	4	1
+Loza de los Padres	71	454	5	1
+Mezquite de Sotelo	8	497	5	1
+El Refugio de los Sauces	15	470	5	1
+San Francisco de Durán	4	379	5	1
+Guadalupe Victoria	19	421	4	1
+San Juan de Abajo	56	366	6	1
+San José del Potrero	128	402	5	1
+Alfaro	147	393	5	1
+Los Naranjos	169	374	5	1
+Ibarrilla	187	354	5	1
+La Patiña	196	295	5	1
+Plan de Ayala	71	277	6	1
+Los Arcos	49	313	5	1
+El Puente	34	289	4	1
+Los Ramírez	19	355	5	1
+San Pedro del Monte (La Huizachera)	31	285	5	1
+Hacienda Arriba	231	295	5	1
+San José del Torreón	474	529	5	1
+Los Martínez	266	600	4	1
+Cantera Sur	288	724	5	1
+Los Díaz	478	816	4	1
+San José de los Barcos	309	751	4	1
+La Labor	309	929	4	1
+La Estancia del Cubo	389	890	5	1
+Las Yerbas	330	1081	5	1
+Adjuntas del Monte	307	1204	5	1
+La California	293	1177	5	1
+Garabatillo	315	1251	4	1
+Covadonga	265	1308	4	1
+La Laguna Seca	255	1353	5	1
+El Rosalito	376	1360	5	1
+El Toreador de Abajo	324	1451	5	1
+La Ciénega	301	1520	5	1
+Parritas	516	1220	5	1
+El Colorado	498	1193	4	1
+Fábrica de Melchor	672	1099	5	1
+El Tejocote (El Domingo)	676	1085	5	1
+Emiliano Zapata	632	1038	4	1
+El Carretón	630	1019	5	1
+Santa Catarina	543	933	5	1
+Puerto de Sandoval	523	887	4	1
+Santa Rosa	552	908	5	1
+Chirimoya (Estación Chirimoya)	593	909	5	1
+San Francisco	634	940	5	1
+Guadalupe	717	1023	5	1
+El Zapote	735	951	5	1
+El Huizache	586	846	4	1
+La Sauceda de la Luz	613	810	4	1
+Las Trojes	555	593	5	1
+La Tinaja	609	531	5	1
+La Haciendita	619	571	4	1
+El Potrero	631	591	4	1
+La Escondida	689	465	5	1
+Providencia de Guadalupe (Estancia)	814	591	5	1
+Santa Catarina	142	1928	5	1
+Potrerillos (Guanajal)	82	130	5	1
+Real de Catorce	2690	1113	5	6
+Mártires de Río Blanco	1831	2994	5	7
+El Sabinito	1517	2627	4	6
+Centro Familiar la Soledad	135	250	7	1
+La Ermita	152	267	7	1
+Cristeros [Fraccionamiento]	321	27	5	3
+Rizos de la Joya (Rizos del Saucillo)	149	238	5	1
+Progreso	1228	1872	5	6
+San Francisco (Baños de Agua Caliente)	74	527	5	1
+Santa Ana	59	324	5	1
+Colonia Latinoamericana	30	294	5	1
+Fraccionamiento Paseo de las Torres	168	242	5	1
+Ampliación la Hincada	1215	2764	5	6
+San Roque de Montes	10	189	5	1
+Ahuacatlán de Guadalupe	215	2459	5	5
+Los Dolores (Las Quince Letras)	318	1434	5	1
+Geovillas Laureles del Campanario	331	76	5	3
+El Refugio	1370	239	5	8
+Ladrilleras del Refugio	85	446	5	1
+El CERESO	22	311	5	1
+La Lima	927	2897	5	6
+Fracción Milpillas	1228	1036	5	6
+Entronque de Matehuala (El Huizache)	1925	1541	5	6
+Ciudad Satélite	1111	1204	5	6
+Paisanos	1204	964	5	6
+Rancho Nuevo de Morelos (De Guadalupe)	1341	215	5	8
+Estanzuela	1269	992	5	6
+Pilotos	1037	41	5	0
+Ejido Jesús María	142	1088	5	1
+Colonia San Francisco (San Francisco)	1304	179	5	8
+Granadillas (La Colonia)	380	99	5	3
+Palo Seco (El Gato)	1354	1808	5	6
+Paso Bonito	1325	738	5	6
+Puerto de Providencia	1365	934	5	6
+Francisco Primo de Verdad (Ciénega de Mata)	745	174	5	3
+Lucio Blanco (Los Gavilanes)	115	449	5	1
+Primero de Mayo (Chupaderos)	466	173	5	3
+Prados del Rosario	22	1608	5	1
+San Ignacio	282	1463	5	1
+San José de Durán (Los Troncoso)	63	326	5	1
+San José de Rancho Nuevo (Los Arrieros)	596	996	5	1
+Rincón del Porvenir	1323	824	5	6
+Fraccionamiento Paraíso Real	113	419	5	1
+Guadalupe Victoria	1163	930	5	6
+El Ojuelo	402	162	5	3
+Estación de San Francisco	37	175	5	1
+San José del Caliche (El Caliche)	125	70	5	3
+Cerrito de Jaral	1224	938	5	6
+Agua Señora	1238	958	5	6
+Colonia Padre Hidalgo	171	1064	5	1
+San Antonio de los Tepetates	45	324	5	1
+Loma de Yerbabuena	61	551	5	1
+Adjuntas del Río	117	1132	5	1
+Molino de San José	571	736	5	1
+Fraccionamiento la Mezquitera	10	165	5	1
+Derramadero Segundo (Infiernillo)	98	1486	5	1
+Paso Blanco	1206	929	5	6
+Rancho de Guadalupe	216	990	5	1
+El Bajío (La Laguna)	379	50	5	3
+Lourdes (Estación de Lourdes)	289	1295	5	1
+Maguey Blanco	316	1447	5	1
+Cano de San Isidro	73	1778	5	1
+Chirimoya Vieja	556	903	5	1
+Catalán del Refugio (Catalanes)	324	1263	5	1
+Ranchería de Guadalupe	1319	799	5	6
+La Cruz del Padre Razo (Las Crucitas)	185	1076	5	1
+El Zapote	1210	1077	5	6
+Tasajillo	214	1795	5	1
+Plan de los Rodríguez	322	62	5	3
+Santa Ana de Nahola	1992	2129	5	7
+Las Colonias (Colonia Juárez)	1557	208	5	6
+Rincones de la Pradera	52	188	5	1
+Los Moreno	1254	994	5	6
+El Ramillete	40	233	5	1
+Torrecillas (El Lindero)	379	35	5	3
+La Orilla del Agua	384	47	5	3
+La Noria	119	1616	5	1
+Santa Clara	133	1136	5	1
+Buenavista (San Miguel)	391	36	5	3
+El Ojite	970	2884	5	6
+Albarradones	40	496	5	1
+Colonia Diez de Noviembre (El Campamento)	1615	67	5	8
+Chipinque de Arriba	432	93	5	3
+San Isidro de las Colonias	36	278	5	1
+Hierba de Matancillas	865	327	5	3
+La Loma (El Bajío)	1251	14	5	8
+Ejido Dolores	166	1061	5	1
+La Palma	24	1220	5	1
+Nuevo Miramar	381	2967	5	6
+San Diego (Pueblo Viejo)	497	2513	5	6
+La Presa (La Presita)	927	1076	5	6
+Barrio la Cruz	520	2944	5	6
+Alitzé	559	2927	5	6
+San Diego del Llanito	142	1056	5	1
+Rancho de Pro	1096	2422	5	6
+Cañada de Soto	61	184	5	1
+Rivera del Carmen (Divina Infantita)	183	361	5	1
+El Picacho	73	1811	5	1
+La Lagunita	247	2741	5	5
+Las Moras	1266	920	5	6
+Purísima de Cerro Grande	266	1467	5	1
+Jol Mom	542	2949	5	6
+Múhuatl	552	2924	5	6
+Colonia la Laborcilla	884	673	5	6
+Barrio de Guadalupe	977	1954	4	6
+Caballerías (Caballería Villa Hidalgo)	1386	347	4	8
+Colonia Insurgentes	1119	950	4	6
+El Refugio (El Maguey)	428	205	4	3
+Palma de la Cruz	1228	1129	4	6
+La Ciénega	41	1672	4	1
+Ejido la Hincada	1106	2792	4	6
+La Campana	1239	909	4	6
+La Cantera	146	998	4	1
+Bosques la Florida	1149	1144	4	6
+Miguel Hidalgo (Cueritos)	700	720	4	1
+Las Moras	74	1837	4	1
+El Zapote	5	1699	4	1
+La Santa Cruz	171	371	4	1
+San Juan (San Juan de Coyotillos)	1381	829	4	6
+La Loma	1214	949	4	6
+Las Guapas	927	2540	4	6
+Colonia Francisco I. Madero	157	1032	4	1
+La Luz de la Esquina	142	1504	4	1
+Lomas de la Loza	63	446	4	1
+Arboledas de los López Primera Sección	46	416	4	1
+Buenavista	47	207	4	1
+Lanim	610	2995	4	6
+Rancho el Calvarito	210	1082	4	1
+Las Coloradas	98	498	4	1
+Tanque el Jagüey	1115	1144	4	6
+La Ventilla	115	1066	4	1
+Fuerte Viejo	572	659	4	1
+Santa Ana (Santana)	48	728	4	1
+El Zapote (Cerrito Blanco)	1460	886	4	6
+Fraccionamiento San Antonio	656	534	4	1
+Polocote de Arriba	1959	869	4	6
+La Puerta de Jalisco	1164	213	4	8
+El Puente (Ejido Guayabos)	700	2525	4	6
+Las Palomas (Lajillas)	2546	1819	4	4
+Octujub o Campeche	559	2903	4	6
+Guanajuatito (Cerrito de la Cruz)	810	1240	4	6
+La Esmeralda	31	297	4	1
+Real de la Joya	152	241	4	1
+La Blanca (Chihuahua)	1081	436	4	8
+El Mirador	895	1146	4	6
+Montoya	879	19	4	0
+La Escondidita	301	1375	4	1
+Toreador de en Medio	326	1464	4	1
+Panalillo	1148	1185	4	6
+Rústico San Pedro	33	294	4	1
+Potrerillos	310	2926	4	6
+Rancho Nuevo	876	2911	4	6
+La Escalera	513	2995	4	6
+Matancillas	1268	945	4	6
+Torrecitas	85	1801	4	1
+Valle Verde	514	2828	4	5
+Tierritas Blancas	1120	82	4	8
+El Cañón	437	2996	4	6
+San Andrés	1411	406	4	8
+Milpillas	1252	870	4	6
+San José del Arbolito	1679	1156	4	6
+Colonia Emiliano Zapata (El Chamizal)	1402	893	4	6
+La Parada	517	2536	4	6
+Álvaro Obregón (Estación los Charcos)	2098	966	4	6
+Estación Wadley	2612	1011	4	6
+San Rafael Tamápatz	614	2883	4	6
+Sauz de Guadalupe	237	2391	4	5
+Estancia de San Antonio	31	1398	4	1
+Fracción la Angostura Norte	1210	996	4	6
+Lomas de Comanjilla	33	471	4	1
+Los Retes	1250	936	4	6
+Rancho del Puente (Puente Prieto)	977	1628	4	6
+Cristo Rey	109	421	4	1
+Ninguno [Granja]	891	253	4	3
+Vagui	162	1659	4	1
+Ojo de Agua Seco	851	1930	4	6
+El Fraile	1296	262	4	8
+La Redonda	82	1683	4	1
+Pozo Blanco	282	1351	4	1
+San Isidro	524	2961	4	6
+Las Magdalenas	843	2043	4	6
+Cuautitlán	736	31	4	3
+Barrancas	1328	761	4	6
+La Manta	1625	989	4	6
+Derramaderos	1293	863	4	6
+El Olmo (Rancho Nuevo del Castillo)	2699	2914	4	7
+Ildefonso Turrubiartes (La Boquilla)	926	2131	4	6
+Tanlacut (Labor Zapata)	673	2672	4	6
+El Varal (La Merced)	194	1557	4	1
+Noria de Septién (San José de San Juan)	62	358	4	1
+El Penitente	181	363	4	1
+San Lorenzo	906	1132	4	6
+Mantezulel	628	2944	4	6
+Pedrera del Tanquito	1391	1243	4	6
+Ejido Hernández Álvarez	502	782	4	1
+La Reforma	53	1609	4	1
+La Estación	29	2257	4	5
+Tamcuem	538	2922	4	6
+Trinidad Norte	1457	483	4	8
+El Fraile	92	1408	4	1
+El Humo	232	2896	4	5
+Pedrito [Estación]	134	86	4	3
+Ejido de Moras	1300	1003	4	6
+Cruz Blanca	541	2997	4	6
+Presa Nueva	1132	324	4	8
+San Pedro Huitzquilico	457	2988	5	6
+Juamave	2406	2620	0	7
+Cerrito de Maravillas	1249	976	4	6
+San Antonio Primero	94	1472	5	1
+Tulillo de Abajo	86	1516	5	1
+Capellanía de Loera	38	404	5	1
+Nueva Colonia San Carlos	49	407	4	1
+San Isidro de los Sauces	21	463	5	1

@@ -1,0 +1,51 @@
+Idaho	Oregon
+Bellevue	1464	2739	5	0
+Boise	1614	797	8	0
+Buhl	599	2241	6	0
+Caldwell	1663	313	7	0
+Cascade	2516	958	5	0
+Challis	2505	2768	5	0
+Council	2730	562	5	0
+Eagle	1695	646	7	0
+Emmett	1874	501	6	0
+Fairfield	1347	2208	4	0
+Filer	570	2392	5	0
+Fruitland	2008	83	6	0
+Garden City	1622	762	6	0
+Glenns Ferry	955	1699	5	0
+Gooding	939	2287	5	0
+Greenleaf	1671	184	5	0
+Hagerman	812	2101	5	0
+Hailey	1520	2685	6	0
+Hansen	531	2699	5	0
+Hazelton	596	2864	5	0
+Homedale	1618	66	5	0
+Horseshoe Bend	1915	802	4	0
+Idaho City	1828	1165	4	0
+Jerome	724	2481	6	0
+Ketchum	1681	2636	5	0
+Kimberly	534	2635	5	0
+Kuna	1492	580	6	0
+Marsing	1545	187	5	0
+McCall	2911	901	5	0
+Melba	1375	471	4	0
+Meridian	1612	608	7	0
+Middleton	1707	380	6	0
+Mountain Home	1133	1309	6	0
+Murphy	1218	448	3	0
+Nampa	1541	437	7	0
+New Plymouth	1970	181	5	0
+Notus	1725	199	4	0
+Parma	1785	57	5	0
+Payette	2078	66	6	0
+Shoshone	936	2594	5	0
+Star	1692	507	6	0
+Sun Valley	1697	2648	5	0
+Twin Falls	563	2539	7	0
+Weiser	2251	31	6	0
+Wendell	776	2296	5	0
+Wilder	1677	88	5	0
+Nyssa	1877	5	5	1
+Ontario	2027	37	6	1
+Hidden Spring	1722	749	5	0
+Eagle Foothills	1740	612	7	0

@@ -1,0 +1,60 @@
+Oregon	Washington
+Amity	116	2793	5	0
+Astoria	1188	2169	6	0
+Banks	619	2886	5	0
+Bay City	523	2111	5	0
+Bayside Gardens	714	2085	5	0
+Cannon Beach	892	2038	5	0
+Carlton	294	2824	5	0
+Clatskanie	1101	2793	5	0
+Cornelius	520	2940	6	0
+Dayton	221	2924	5	0
+Dundee	278	2989	5	0
+Forest Grove	520	2889	7	0
+Garibaldi	560	2089	5	0
+Gaston	436	2860	4	0
+Gearhart	1024	2089	5	0
+Grand Ronde	60	2391	5	0
+Hammond	1200	2048	4	0
+Lafayette	244	2885	6	0
+Manzanita	718	2065	4	0
+McMinnville	210	2801	7	0
+Netarts	435	2054	5	0
+Pacific City	202	2037	5	0
+Rockaway Beach	613	2057	5	0
+Rose Lodge	10	2120	5	0
+Seaside	993	2077	6	0
+Sheridan	99	2605	6	0
+Tillamook	456	2154	6	0
+Vernonia	859	2807	5	0
+Warrenton	1165	2076	6	0
+Willamina	79	2514	5	0
+Yamhill	342	2813	5	0
+Aberdeen	1975	2184	6	1
+Brady	1996	2488	4	1
+Cathlamet	1203	2617	4	1
+Central Park	1973	2308	5	1
+Cohassett Beach	1868	1888	5	1
+Cosmopolis	1955	2226	5	1
+Elma	2003	2591	5	1
+Forks	2950	1615	6	1
+Grand Mound	1788	2989	5	1
+Grayland	1810	1907	5	1
+Hoquiam	1981	2111	6	1
+Ilwaco	1309	1957	5	1
+Long Beach	1352	1946	5	1
+McCleary	2053	2735	5	1
+Montesano	1981	2397	6	1
+Oakville	1840	2768	4	1
+Ocean Park	1492	1948	5	1
+Ocean Shores	1974	1844	6	1
+Pe Ell	1570	2703	4	1
+Raymond	1686	2267	5	1
+Rochester	1822	2904	5	1
+Satsop	2003	2517	4	1
+Shelton	2215	2899	6	1
+Skokomish	2333	2843	4	1
+South Bend	1663	2195	5	1
+Taholah	2347	1707	5	1
+Union	2355	2899	4	1
+Westport	1890	1896	5	1

@@ -1,0 +1,16 @@
+Ancash
+Samanco	2738	2504	0	0
+Quillo	2671	2958	4	0
+Puerto Casma	2539	2617	4	0
+Nepeña	2828	2641	0	0
+Moro	2861	2818	0	0
+Jimbe	2987	2862	0	0
+Huanchuy	2639	2846	4	0
+La Caleta Culebras	2051	2775	0	0
+Coishco	2977	2384	6	0
+Chimbote	2925	2406	8	0
+Casma	2525	2698	0	0
+Buena Vista Alta	2568	2793	0	0
+Puerto Huarmey	1900	2830	5	0
+Huarmey	1932	2848	6	0
+Buenos Aires	2876	2502	0	0

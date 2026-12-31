@@ -1,0 +1,696 @@
+	Central and Western	Eastern District	Guangdong	Islands	Kowloon City	Kwai Tsing District	Kwun Tong District	North District	Sai Kung District	Sha Tin	Sham Shui Po District	Southern District	Tai Po	Tsuen Wan	Tuen Mun	Wan Chai	Wong Tai Sin District	Yau Tsim Mong District	Yuen Long
+Longtan	2713	106	0	3
+Zicheng	2647	1177	0	3
+Zhuanshui	2999	1697	0	3
+Zhoujiang	2759	1573	0	3
+Zhongba	2709	1346	0	3
+Zhenlong	1940	308	0	3
+Zhelang	1673	1567	0	3
+Zhangmutou	1891	72	0	3
+Yunluo	2244	2075	0	3
+Yuhu	2682	2234	0	3
+Heyuan	2733	683	8	3
+Yixi	2699	2641	0	3
+Yirong	2523	831	0	3
+Yetan	2908	1179	0	3
+Yantian	1560	235	0	3
+Yangcun	2435	476	0	3
+Xinxu	1855	323	0	3
+Xinheng	2640	2287	0	3
+Xin’an	2121	1191	0	3
+Xiayong	1788	648	0	3
+Xiashan	2250	2427	0	3
+Xiantang	2825	768	0	3
+Xiangshui	2269	219	0	3
+Wujingfu	2567	2070	0	3
+Waxi	2537	1110	0	3
+Tonghu	2084	183	0	3
+Tianqian	1728	1503	0	3
+Tanxi	1936	1562	0	3
+Tangxia	1808	96	0	3
+Tangkeng	2759	2171	0	3
+Taimei	2323	470	0	3
+Simapu	2262	2362	0	3
+Shuizhai	2930	1765	8	3
+Shuikou	2984	1896	7	3
+Shuichun	2315	1738	0	3
+Shiba	2536	572	0	3
+Shenzhen	1546	68	9	3
+Shenquan	1971	2316	0	3
+Shatoujiao	1555	226	0	3
+Shanwei	1782	1347	8	3
+Shantou	2355	2679	9	3
+Shangyi	2279	825	0	3
+Shangsha	2476	1693	0	3
+Shajing	2590	95	0	3
+Sanrao	2985	2822	0	3
+Ruhu	2183	450	0	3
+Jieyang	2542	2366	9	3
+Renshan	1836	805	0	3
+Quxi	2571	2432	0	3
+Qishi	2072	22	0	3
+Qingxi	1837	165	0	3
+Qiandong	2678	2906	0	3
+Pingtan	2050	583	0	3
+Pingshan	1994	713	8	3
+Pingshan	1694	335	0	3
+Pingling	2651	343	0	3
+Pinghu	1691	117	0	3
+Pinghai	1618	872	0	3
+Paotai	2522	2496	0	3
+Nantang	1911	1914	0	3
+Nanling	2322	1406	0	3
+Mianhu	2441	2139	0	3
+Meilong	1891	1211	0	3
+Meilin	2639	1613	0	3
+Mazha	2451	10	0	3
+Magong	1790	1239	0	3
+Luoyang	2162	273	8	3
+Longxi	2142	122	0	3
+Longwo	2476	1302	0	3
+Longcheng	2733	250	0	3
+Longjiang	1989	2192	0	3
+Longhua	2612	195	0	3
+Longhua	2192	102	0	3
+Longhua	1658	9	0	3
+Longhu	2557	2646	0	3
+Longgang	1723	263	8	3
+Longcun	2552	1533	0	3
+Puning	2311	2169	9	3
+Liuhuang	2911	2454	0	3
+Lihu	2360	2041	0	3
+Lantian	2863	227	0	3
+Lantang	2414	933	0	3
+Lankou	2950	1085	0	3
+Kuiyong	1638	416	0	3
+Kuitan	2063	1992	0	3
+Jiuhe	2496	1061	0	3
+Jingzhou	2633	2932	0	3
+Jinghai	2011	2528	0	3
+Jilong	1800	917	0	3
+Jieshi	1810	1831	8	3
+Jiesheng	1718	1448	0	3
+Jiazi	1879	2073	8	3
+Huzhen	2247	150	0	3
+Huizhou	2111	415	9	3
+Huicheng	2038	2290	8	3
+Hudong	1818	1951	0	3
+Huangtian	2876	987	0	3
+Huangtang	2692	991	0	3
+Huangqiang	2151	1419	0	3
+Huangjin	2994	2374	0	3
+Huanggang	2677	3000	8	3
+Huangcun	2835	1226	0	3
+Houmen	1814	1154	0	3
+Hetian	2301	1657	0	3
+Hepo	2431	1830	8	3
+Heping	2254	2477	0	3
+Hengli	2171	620	0	3
+Henghe	2344	117	0	3
+Henggang	1649	196	0	3
+Hengbei	2880	1725	7	3
+Hekou	2180	1607	0	3
+Haoyi	2370	755	0	3
+Haimen	2193	2612	8	3
+Haicheng	1971	1335	0	3
+Guzhu	2516	706	0	3
+Guxiang	2654	2572	0	3
+Guiyu	2322	2343	0	3
+Guanyinge	2398	578	0	3
+Guanlan	1721	52	0	3
+Guang’ao	2231	2776	0	3
+Guanbu	2434	2464	0	3
+Gongping	2061	1394	0	3
+Gaotan	2184	1304	0	3
+Fuyang	2575	2585	0	3
+Fushan	2854	2885	0	3
+Fengxi	2664	2603	0	3
+Fengliang	2952	2202	0	3
+Fenghuang	2908	2700	0	3
+Duozhu	2030	947	0	3
+Dongyuan	2512	2130	0	3
+Lianhua	2576	2801	0	3
+Dongli	2561	2812	0	3
+Xian’an	2075	2517	0	3
+Donghai	1946	1642	8	3
+Daping	2179	1848	0	3
+Dapeng	1601	473	0	3
+Danshui	1798	467	8	3
+Dahao	2289	2718	0	3
+Da’an	2068	1638	0	3
+Chiwei	2299	2137	0	3
+Chishi	1872	1077	0	3
+Chikeng	1853	1459	0	3
+Chenjiang	2029	305	0	3
+Chenghua	2461	2770	8	3
+Chaozhou	2654	2623	9	3
+Changning	2224	38	0	3
+Changbu	2793	1437	0	3
+Buji	1603	101	0	3
+Bomei	1949	1787	0	3
+Beidou	2822	2132	0	3
+Baitang	2395	360	0	3
+Baita	2561	2203	0	3
+Baipu	2710	852	0	3
+Baihua	1955	649	0	3
+Aotou	1726	536	0	3
+Anliu	2698	1680	8	3
+Andun	2183	1005	0	3
+Anbu	2449	2681	8	3
+Huangjiang	1916	4	0	3
+Nan’ao	1541	490	0	3
+Liantang	1567	169	0	3
+Tieyong	1729	842	0	3
+Kengzi	1752	370	0	3
+Huangbu	1754	957	0	3
+Pingdi	1771	302	0	3
+Fenggang	1757	149	0	3
+Dongyong	1796	1426	0	3
+Qiuchang	1821	423	0	3
+Ebu	1832	994	0	3
+Dahu	1838	1568	0	3
+Hongcao	1827	1379	0	3
+Shatian	1877	552	0	3
+Jinxiang	1862	1728	0	3
+Jiadong	1875	2117	0	3
+Shangying	1884	1564	0	3
+Taohe	1895	1411	0	3
+Lian’an	1913	1295	0	3
+Qishi	1916	2136	0	3
+Qiaochong	1921	1798	0	3
+Yonghu	1950	488	0	3
+Ketang	1937	1462	0	3
+Aojiang	1938	2048	0	3
+Chengdong	1952	1667	0	3
+Qianzhan	1945	2434	0	3
+Hexi	1972	1591	0	3
+Donggang	1987	1934	0	3
+Lilin	1994	215	0	3
+Sandong	1996	448	0	3
+Liangjing	2003	567	0	3
+Xixi	1977	2175	0	3
+Daling	2016	696	0	3
+Ma’an	2046	503	0	3
+Lianghua	2117	678	0	3
+Xiaojinkou	2202	392	0	3
+Aipi	2228	638	0	3
+Feng’an	2411	846	0	3
+Qingxi	2538	954	0	3
+Gongzhuang	2532	380	0	3
+Luxi	2563	274	0	3
+Longjiang	2603	298	0	3
+Wangping	2735	248	0	3
+Xinhuilong	2757	383	0	3
+Jiushe	2779	959	0	3
+Xingang	2782	638	0	3
+Yihe	2840	874	0	3
+Xichang	2927	453	0	3
+Shuangjiang	2951	713	0	3
+Xiaozhen	2985	26	0	3
+Longgang	2999	2228	0	3
+Huangbu	2980	1300	0	3
+Xintang	2944	2777	0	3
+Zishi	2932	1351	0	3
+Pantian	2919	2323	0	3
+Dongshan	2909	2929	0	3
+Tangxi	2901	2863	0	3
+Datian	2858	1446	0	3
+Fubin	2845	2857	0	3
+Guotian	2833	1929	0	3
+Chifeng	2818	2541	0	3
+Xinxu	2816	2940	0	3
+Kanghe	2779	1085	0	3
+Guihu	2768	2584	0	3
+Wenci	2770	2672	0	3
+Zhangxi	2744	2886	0	3
+Gaotang	2725	2946	0	3
+Shuanghua	2728	1815	0	3
+Lianrao	2735	2981	0	3
+Tangnan	2724	2201	0	3
+Dengtang	2682	2526	0	3
+Linxi	2655	2711	0	3
+Jingzi	2631	1411	0	3
+Mianyang	2633	1716	0	3
+Fengtang	2628	2572	0	3
+Putian	2616	2389	0	3
+Guantang	2622	2727	0	3
+Tiepu	2615	2754	0	3
+Yanhong	2596	2857	0	3
+Guiling	2588	2237	0	3
+Yunlu	2597	2476	0	3
+Longdu	2573	2724	0	3
+Longwei	2576	2147	0	3
+Liangtian	2553	1850	0	3
+Yuecheng	2563	2269	0	3
+Linpan	2555	2237	0	3
+Dongfeng	2541	2682	0	3
+Haishan	2529	2953	0	3
+Shuidun	2533	1417	0	3
+Jinshi	2533	2616	0	3
+Shaxi	2526	2587	0	3
+Lianshang	2521	2793	0	3
+Jingxiyuan	2528	2056	0	3
+Meiyun	2521	2312	0	3
+Caitang	2488	2664	0	3
+Nanshan	2490	1967	0	3
+Lianxia	2500	2772	0	3
+Nanxi	2506	2240	0	3
+Tatou	2498	2062	0	3
+Xianqiao	2497	2348	0	3
+Huizhai	2487	2003	0	3
+Longtan	2451	1874	0	3
+Jiushu	2456	1182	0	3
+Jinzao	2454	2390	0	3
+Waisha	2435	2750	0	3
+Jinhe	2431	2052	0	3
+Tuotang	2419	2587	0	3
+Daxi	2423	1959	0	3
+Tuopu	2413	2646	0	3
+Xinxi	2402	2769	0	3
+Wuyun	2396	1780	0	3
+Pingshang	2402	1890	0	3
+Qiankeng	2389	1993	0	3
+Xilu	2385	2505	0	3
+Luoxi	2376	1618	0	3
+Qilin	2423	2285	0	3
+Gurao	2347	2411	0	3
+Suqu	2354	1350	0	3
+Nanwan	2350	1510	0	3
+Meitang	2347	2083	0	3
+Liaoyuan	2333	2158	0	3
+Nanjing	2340	2297	0	3
+Hexi	2325	2547	0	3
+Zhanlong	2289	2267	0	3
+Tongyu	2287	2422	0	3
+Dongkeng	2276	1712	0	3
+Chendian	2275	2317	0	3
+Majiao	2270	2708	0	3
+Mashan	2268	1238	0	3
+Dananshan	2258	2175	0	3
+Junbu	2257	2257	0	3
+Shanghu	2255	1590	0	3
+Jinpu	2250	2548	0	3
+Xiajiashan	2246	2250	0	3
+Xiancheng	2237	2317	0	3
+Chuanpu	2225	1890	0	3
+Lugang	2225	2460	0	3
+Baokou	2212	1206	0	3
+Liangying	2219	2356	0	3
+Jingdu	2191	2551	0	3
+Xintian	2184	1550	0	3
+Hongchang	2119	2311	0	3
+Pingdong	2099	1488	0	3
+Leiling	2085	2367	0	3
+Xinan	2062	1551	0	3
+Baipenzhu	2074	1025	0	3
+Bawan	2034	1752	0	3
+Beiyang	2030	1847	0	3
+Huahu	2032	2352	0	3
+Zhoutian	2010	2457	0	3
+Donglong	2009	2283	0	3
+Denggang	2545	2516	0	3
+Xichang	2613	2326	0	3
+Wushi	2626	1194	0	3
+Linjiang	2651	694	0	3
+Songkeng	2183	914	0	3
+Mabei	2493	523	0	3
+Zengguang	2018	872	0	3
+Meilin	2240	1996	0	3
+Chengtian	2186	2473	0	3
+Daba	2364	2187	0	3
+Jiangdong	2590	2662	0	3
+Fengjiang	2447	2123	0	3
+Tanxia	2945	1535	0	3
+Hedong	2920	1780	8	3
+Xinan	2547	2808	0	3
+Sanhe	2287	2656	0	3
+Banghai	2251	2684	0	3
+Yuxin	2286	2659	0	3
+Outing	2416	2713	0	3
+Shanghua	2524	2709	0	3
+Guangyi	2474	2767	0	3
+Buzhai	2650	2152	0	3
+Tangxi	2758	2153	0	3
+Guangtai	2473	2281	0	3
+Gangxia	1540	61	7	3
+Xiasha	1529	21	5	3
+Shazui	1519	33	6	3
+Bantian	1636	50	0	3
+Meisha	1598	301	0	3
+Xiegang	1961	141	0	3
+Qiaotou	2025	92	0	3
+Luzhou	2366	524	0	3
+Tongqiao	2019	338	0	3
+Henan’an	2073	419	0	3
+Huihuan	2033	367	0	3
+Dipa	2847	80	0	3
+Wangyao	1906	1699	6	3
+Hedong	1980	1649	0	3
+Neihu	1979	1824	0	3
+Chengnan	2272	2605	0	3
+Longxiang	2411	2721	0	3
+Dongzhou	1713	1527	0	3
+Qiaodong	2664	2656	0	3
+Yujiao	2614	2516	0	3
+Yanzhou	1726	939	0	3
+Changlingpi	1601	7	6	3
+Xiaomo	1777	1034	0	3
+Chigang	2436	2169	0	3
+Hongyang	2431	2214	0	3
+Dongpu	2752	693	0	3
+Lakou	2950	1080	0	3
+Yuannan	2746	687	0	3
+Fucheng	2644	1162	0	3
+Shangcheng	2740	698	0	3
+Yangqiao	2444	480	0	3
+Longfeng	2073	382	0	3
+Dalang	1678	9	0	3
+Minzhi	1624	38	0	3
+Longcheng	1702	215	0	3
+Nanwan	1599	130	0	3
+Haishan	1557	212	0	3
+Longtian	2751	250	0	3
+Fengshan	1754	1351	0	3
+Longtian	2170	2501	0	3
+Gaopu	2157	1966	0	3
+Tiangan	1726	1508	0	3
+Hepu	2292	2654	0	3
+Didou	2461	2566	0	3
+Hengpi	2889	1722	0	3
+Baxiangshan	2769	1972	0	3
+Shenzhen City Centre	1536	77	7	3
+Gangsha	1536	66	6	3
+Huanggang	1518	58	6	3
+Nanyuan Residential	1541	95	6	3
+Huaqingbei	1547	87	5	3
+Huafu	1555	65	5	3
+Shawei	1520	34	7	3
+Cunzai	1526	25	5	3
+Shatou Residential	1528	43	6	3
+Zhuyuan	1538	15	6	3
+Zhuzilin	1538	15	6	3
+Dalingxia	1543	4	6	3
+Hailianting	1534	1	6	3
+Tsuen Wan	1371	113	8	14
+Yung Shue Wan	1226	112	6	4
+Yuen Long San Hui	1433	33	8	19
+Yuen Long Kau Hui	1448	32	8	19
+Yuen Long	1445	26	8	19
+Yue Kwong Chuen	1252	158	5	12
+Yeung Uk Tsuen	1450	17	6	14
+Yau Yat Chuen	1331	174	6	11
+Yau Tong	1296	236	7	7
+Yau Ma Tei	1314	169	7	18
+Wong Tai Sin	1350	183	8	17
+Wo Che	1390	192	6	10
+Wang Tau Hom	1340	187	6	5
+Wan Chai	1281	173	8	16
+Wah Fu	1255	136	7	12
+Tung Tau Tsuen	1453	29	6	19
+Causeway Bay	1282	185	6	2
+Tsz Wan Shan	1352	200	7	17
+Tsing Yi Town	1350	100	8	6
+Tsim Sha Tsui	1300	167	7	5
+Tseung Kwan O	1328	250	8	9
+To Kwa Wan	1317	191	6	5
+Tiu Keng Leng	1299	251	7	7
+Tin Wan	1251	147	6	12
+Tin Shui Wai	1457	2	8	19
+Ting Kok	1473	220	5	13
+Ting Kau	1370	79	6	14
+Tai Wo Hau	1367	123	7	6
+Tai Wo	1452	161	6	13
+Tai Wai	1373	179	7	10
+Tai Shui Hang	1406	224	6	10
+Tai Po	1450	169	8	13
+Tai Mong Tsai	1400	302	6	9
+Tai Mei Tuk	1474	235	6	13
+Tai Kok Tsui	1321	163	7	18
+Tai Hang	1279	192	6	2
+So Kwun Wat Tsuen	1385	4	6	15
+So Kwun Wat	1376	7	6	15
+Sok Kwu Wan	1205	132	6	4
+Siu Lek Yuen	1382	213	7	10
+Siu Chik Sha	1301	275	6	9
+Shuen Wan	1468	208	7	13
+Shouson Hill	1248	180	5	12
+Sheung Shui	1517	117	7	8
+Shek Wai Kok	1375	124	6	14
+Shek Pai Wan Estate	1249	158	6	12
+Shek O	1233	251	7	12
+Shek Lei	1366	140	7	6
+Shek Kip Mei	1331	168	6	11
+Shau Kei Wan	1278	229	6	2
+Sha Tin Wai	1378	198	7	10
+Sha Tin	1383	183	8	10
+Sha Tau Kok	1546	224	6	8
+Sham Tseng	1367	50	7	14
+Sham Shui Po	1330	159	8	11
+Sau Mau Ping	1320	235	7	7
+San Tin	1372	184	6	10
+San Tin	1502	69	7	19
+San Po Kong	1335	197	6	17
+Sai Ying Pun	1290	142	6	1
+Sai Wan Ho	1284	223	6	2
+Sai Wan	1281	126	6	1
+Sai Kung	1383	267	7	9
+Quarry Bay	1288	213	6	2
+Pok Fu Lam	1269	129	7	12
+Ping Shan	1441	6	7	19
+Peng Chau	1283	33	6	4
+Pak Shek Kok	1427	204	6	10
+Nai Chung	1431	258	6	10
+Mount Davis	1279	118	6	1
+Mong Kok	1319	171	7	18
+Mid Levels	1284	150	6	1
+Ma Wan	1352	60	6	4
+Ma Tau Wai	1321	187	7	5
+Ma Tau Kok	1322	191	6	5
+Ma On Shan	1406	241	8	10
+Leighton Hill	1276	184	7	16
+Lam Tin	1309	236	6	7
+Kwun Tong	1312	222	6	7
+Kwai Chung	1368	139	8	6
+Kowloon Tong	1333	180	6	5
+Kowloon City	1330	192	8	5
+Kennedy Town	1283	130	7	1
+Kau Wa Keng	1346	137	6	6
+Kam Tin	1441	60	7	19
+Jardine's Lookout	1269	193	6	16
+Hung Hom	1307	185	6	5
+Hong Lok Yuen	1463	155	7	13
+Hong Kong	1278	175	9	0
+Ho Man Tin	1316	182	7	5
+Aberdeen	1248	153	8	12
+Happy Valley	1269	186	6	16
+Hang Hau	1318	270	7	9
+Fo Tan	1398	193	7	10
+Fanling	1495	139	8	8
+Discovery Bay	1300	17	7	4
+Chuk Yuen	1345	193	7	17
+Choi Hung	1335	206	6	17
+Cheung Sha Wan	1334	156	6	11
+Cheung Chau	1211	28	7	4
+Chek Chue	1218	212	7	12
+Che Ha	1430	263	6	13
+Victoria	1288	144	9	1
+Tai Yuen Estate	1456	170	6	13
+Fortress Hill	1289	194	6	2
+Central	1283	158	6	1
+Jordan	1305	170	7	18
+Kowloon Bay	1327	208	6	7
+Wong Chuk Hang	1240	170	6	12
+Tai Koo	1284	216	7	2
+Sung Wong Toi	1325	191	6	5
+So Uk	1341	157	6	11
+City One	1387	203	6	10
+Mei Foo	1337	139	7	11
+Kadoorie	1322	176	6	5
+Kai Tak	1324	197	7	5
+The Peak	1262	156	6	1
+Lei Tung	1241	158	7	12
+Pok Hong	1376	196	6	10
+Shui Chuen O	1372	198	7	10
+Prince Edward	1324	179	6	5
+Luk Yeung	1374	119	6	14
+Fuk Loi	1374	114	6	14
+Discovery Park	1376	111	6	14
+Nam Cheong	1328	154	7	11
+Olympic	1319	157	7	18
+Whampoa	1305	190	7	5
+Laguna City	1306	229	7	7
+Choi Wan	1334	214	7	17
+Sun Tin Wai	1371	187	6	10
+Pat Heung	1446	92	7	19
+Fairview Park	1467	48	7	19
+Lok Fu	1337	187	6	17
+Shap Pat Heung	1425	36	7	19
+Ap Lei Chau Estate	1245	151	6	12
+South Horizons	1244	148	7	12
+LOHAS Park	1293	272	7	9
+Mount Parker	1266	218	6	2
+Braemar Hill	1283	200	6	2
+Hok Yuen	1310	188	6	5
+Laguna Verde	1307	191	6	5
+Kwong Yuen	1380	214	6	10
+Yu Chui	1381	205	6	10
+Wu Kai Sha	1430	242	7	10
+Lee On	1426	241	6	10
+Kam Ying	1423	237	6	10
+Wah Kwai	1251	140	6	12
+Aldrich Bay	1282	225	6	2
+Kornhill	1282	216	6	2
+City Garden	1290	193	6	2
+Victoria Park	1285	191	6	2
+Tin Hau	1281	192	6	2
+Keng Hau	1365	175	6	10
+Jat Min Chuen	1376	191	6	10
+Parc Oasis	1333	175	6	11
+Cosmopolitan Estate	1322	162	6	18
+Tai Hang Estate (East & West)	1332	171	6	11
+Un Chau Estate	1336	156	6	11
+Pak Tin Estate	1337	167	6	11
+Shek Kip Mei Estate	1334	165	7	11
+The Pacifica	1334	150	6	11
+Lei Cheng Uk Estate	1339	159	6	11
+Fortune Estate	1336	154	6	11
+Liberte	1335	149	6	11
+Banyan Garden	1335	148	6	11
+Cheung Sha Wan Estate	1335	156	5	11
+Nam Shan Estate	1335	172	6	11
+Nam Cheong Estate	1326	157	6	11
+Mei Foo Sun Chuen	1336	140	7	11
+Hoi Ying Estate	1329	148	5	11
+Hoi Tat Estate	1330	149	5	11
+Hoi Lai Estate	1332	147	6	11
+Manhattan Hill	1335	142	5	11
+Hoi Lok Court	1328	149	6	11
+Fu Cheong Estate	1329	154	6	11
+Cullinan West	1327	154	6	11
+Wing Cheong Estate	1329	155	5	11
+Aqua Marine	1333	149	6	11
+Chak On Estate	1340	165	6	11
+Lai On Estate	1331	159	5	11
+Lai Tsui Court	1334	155	6	11
+Lai Kok Estate	1332	157	6	11
+So Uk Estate	1342	157	6	11
+The Merton	1283	126	5	1
+Queen's Terrace	1287	147	5	1
+The Belcher's	1285	133	6	1
+Kwun Lung Lau	1280	128	6	1
+Lai Tak Tsuen	1278	195	6	2
+Siu Sai Wan Estate	1262	249	6	2
+Taikoo Shing	1286	219	7	2
+Tai On Lau	1283	222	6	2
+Bedford Garden	1290	205	6	2
+Heng Fa Chuen	1277	241	6	2
+Kai Tsui Court	1262	251	5	2
+Provident Centre	1292	196	6	2
+Ming Wah Dai Ha	1278	231	6	2
+Tung Yuk Court	1282	227	6	2
+Tung Hei Court	1280	219	6	2
+Tung Tao Court	1282	225	5	2
+Tung Chun Court	1278	222	5	2
+Nam Fung Sun Chuen	1282	215	6	2
+Fung Wah Estate	1261	231	5	2
+Chai Wan Estate	1264	242	5	2
+Healthy Gardens	1292	204	5	2
+Healthy Village	1291	206	6	2
+Kornhill Garden	1285	216	6	2
+Greenwood Terrace	1267	235	6	2
+Cheerful Garden	1263	251	6	2
+Harmony Garden	1266	249	6	2
+Fullview Garden	1263	252	6	2
+Fortress Garden	1287	194	6	2
+Oi Tung Estate	1282	228	6	2
+Aldrich Garden	1281	229	6	2
+Metropole Building	1291	199	5	2
+New Jade Garden	1264	237	6	2
+Grand Promenade	1285	225	6	2
+Yue Wan Estate	1266	241	6	2
+Tsui Wan Estate	1268	240	6	2
+Lok Hin Terrace	1264	241	6	2
+Hing Man Estate	1267	233	6	2
+Hing Tung Estate	1282	219	6	2
+Hing Wah Estate (I & II)	1263	235	6	2
+Wan Tsui Estate	1261	237	6	2
+Braemar Hill Mansions	1285	201	5	2
+Island Resort	1267	251	6	2
+Lei King Wan	1284	223	6	2
+Yiu Tung Estate	1278	223	6	2
+Tin Wan Estate	1251	149	6	12
+Lei Tung Estate	1241	155	6	12
+Residence Bel-air	1255	133	6	12
+South Wave Court	1245	166	5	12
+Aberdeen Centre	1248	154	6	12
+South Horizons (Estate)	1244	146	7	12
+Wah Kwai Estate	1250	140	6	12
+Broadview Court	1243	166	6	12
+Chi Fu Fa Yuen	1256	139	6	12
+Ka Lung Court	1249	139	6	12
+Yue On Court	1243	157	6	12
+Yue Fai Court	1250	157	5	12
+Baguio Villa	1262	134	6	12
+Pokfulam Gardens	1258	138	5	12
+Harbour Green	1321	159	5	18
+The Central Park	1317	162	6	18
+Park Avenue	1316	163	6	18
+The Long Beach	1319	156	6	18
+Hoi Fu Court	1316	165	6	18
+Charming Garden	1314	165	6	18
+Metro Harbour	1324	160	6	18
+The Waterfront	1305	163	6	18
+Island Harbourview	1318	157	6	18
+Sorrento	1306	162	6	18
+Prosperous Garden	1310	168	6	18
+Celestial Heights	1319	186	5	5
+Royal Peninsula	1305	185	6	5
+On Wo Yuen	1317	191	5	5
+Ho Man Tin Estate	1315	183	6	5
+Chun Man Court	1315	179	6	5
+Hung Hom Estate	1308	189	6	5
+Mei King Mansion	1316	190	5	5
+Ka Wai Chuen	1308	186	6	5
+Laguna Verde (Estate)	1308	193	6	5
+Harbour Place	1303	186	6	5
+Ma Tau Wai Estate	1324	187	6	5
+Chong Chien Court - Wyler Gardens	1318	192	6	5
+Kai Ching Estate	1333	203	6	5
+One Kai Tak	1330	200	5	5
+Mantin Heights	1319	182	5	5
+Grand Waterfront	1319	194	6	5
+Whampoa Garden	1305	189	7	5
+Whampoa Estate	1306	188	6	5
+Sky Tower	1323	190	6	5
+Oi Man Estate	1312	179	6	5
+Tak Long Estate	1330	203	6	5
+Lok Man Sun Chuen	1316	186	6	5
+Tin Ma Court	1343	187	6	17
+Chuk Yuen North Estate	1346	192	6	17
+Chuk Yuen South Estate	1345	193	6	17
+Grand View Garden	1341	208	6	17
+Sha Tin Pass Estate	1350	195	5	17
+Tung Wui Estate	1332	194	6	17
+Tung Tau Estate	1332	193	6	17
+Rhythm Garden	1336	203	6	17
+Galaxia	1341	202	6	17
+Mei Tung Estate	1333	190	6	17
+Choi Hung Estate	1336	206	6	17
+Choi Wan Estate (I & II)	1333	213	7	17
+Choi Fai Estate	1335	218	6	17
+Kai Tak Garden	1338	195	6	17
+Fu Shan Estate	1343	209	6	17
+Fu Keung Court	1340	185	5	17
+Upper Wong Tai Sin Estate	1343	192	6	17
+Lower Wong Tai Sin Estate (I & II)	1339	194	7	17
+Kingsford Terrace	1340	211	6	17
+Tsz Ching Estate	1351	201	7	17
+Tsz Man Estate	1348	203	6	17
+Tsz Hong Estate	1347	203	6	17
+Tsui Chuk Garden	1346	188	6	17
+Fung Tak Estate	1344	201	6	17
+Lok Fu Estate	1337	187	6	17
+Wang Tau Hom Estate	1340	187	6	17
+Lung Poon Court	1342	200	6	17
+King Shan Court	1342	210	6	17
+The Latitude	1333	197	5	17

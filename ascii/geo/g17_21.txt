@@ -1,0 +1,14 @@
+Kostanay
+Tobyl	2207	700	0	0
+Yul’yevka	1118	1275	0	0
+Saryköl	2319	2539	0	0
+Sevastopol’	2134	2791	5	0
+Äūlīeköl	1358	1134	0	0
+Rudnyy	1972	111	8	0
+Qusmuryn	1451	1617	6	0
+Kostanay	2214	625	8	0
+Oktyabr’skoye	1111	2676	0	0
+Karasu	1660	2484	5	0
+Qaramengdi	657	1225	0	0
+Borovskoy	2793	1183	6	0
+Obaghan	2080	1295	0	0

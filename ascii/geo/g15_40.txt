@@ -1,0 +1,49 @@
+Heilongjiang	Inner Mongolia	Jilin
+Yong’an	813	1641	0	1
+Xuetian	667	1267	0	1
+Xianghai	33	2350	0	2
+Wuchagou	1741	308	0	1
+Wafang	683	2350	0	2
+Ulanhot	1083	2083	8	1
+Tuquan	403	1605	0	1
+Tule Mod	550	867	0	1
+Taonan	333	2785	8	2
+Taodong	567	2550	0	2
+Shumugou	1167	800	0	1
+Shuiquan	495	1814	0	1
+Shuanggang	106	2924	0	2
+Qinggis Han	2750	2833	0	1
+Pingtai	717	2650	0	2
+Ping’an	750	2533	0	2
+Nianzishan	2513	2888	7	0
+Moguqi	2495	2372	0	1
+Mingshuihe	1658	709	0	1
+Meiyao	783	1833	0	2
+Inder	1700	2933	0	1
+Hulitu	950	1867	0	2
+Heishui	200	2817	0	2
+Har Nur	637	83	0	1
+Guji	1067	1483	0	1
+Linhai	520	2754	0	2
+Chaihe	2555	1306	0	1
+Bayart Huxu	100	350	0	1
+Bayan Huxu	150	1400	0	1
+Bayan Gol	1567	2483	0	1
+Baoshi	817	1167	0	1
+Baicheng	618	2833	8	2
+Anding	167	2600	0	2
+Dabagou	1069	1916	0	1
+Heping	1086	2077	0	1
+Ta’erqi	2978	1198	0	1
+Haoraoshan	2210	1635	0	1
+Samajie Ewenkeminzu	2530	2226	0	1
+Zhonghe	2667	2608	0	1
+Haduohe	2229	2005	0	1
+Ya’ergenchu	2746	2608	0	1
+Guanmenshan	2390	2331	0	1
+Wadi	2273	2188	0	1
+Xinlin	2255	2441	0	1
+Tumuji	1272	2976	0	1
+Taobei	619	2829	0	2
+Qingshan	737	2862	0	2
+Deshun	413	2874	0	2

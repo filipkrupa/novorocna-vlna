@@ -1,0 +1,31 @@
+Artigas	Cerro Largo	Durazno Department	Paysandú Department	Rio Grande do Sul	Rivera Department	Tacuarembó Department	Treinta y Tres Department
+São Gabriel	2664	2680	7	4
+Sant'Ana do Livramento	2109	1467	7	4
+Rosário do Sul	2742	2086	7	4
+Quaraí	2613	549	7	4
+Dom Pedrito	2017	2327	7	4
+Bagé	1669	2893	8	4
+Aceguá	1135	2833	6	4
+Santa Margarida do Sul	2660	2918	5	4
+Vichadero	1222	2308	5	5
+Tupambaé	167	2233	5	1
+Tranqueras	1800	1250	6	5
+Tambores	1123	756	5	6
+Tacuarembó	1281	1021	7	6
+Pueblo Sequeira	2011	130	5	0
+Santa Clara de Olimar	77	2056	5	7
+San Gregorio de Polanco	383	1167	5	6
+Rivera	2095	1449	7	5
+Pueblo Centenario	133	533	5	2
+Paso de los Toros	183	483	6	6
+Minas de Corrales	1426	1529	6	5
+Merinos	615	96	4	3
+Melo	632	2836	7	1
+La Paloma	273	1417	5	2
+Isidoro Noblía	1038	2877	5	1
+Fraile Muerto	483	2467	5	1
+Curtina	850	883	5	6
+Blanquillo	233	1367	5	2
+Artigas	2596	531	7	0
+Aceguá	1128	2836	5	1
+Paso Bonilla	1192	1021	4	6

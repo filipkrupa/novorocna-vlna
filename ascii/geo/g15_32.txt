@@ -1,0 +1,19 @@
+Bayankhongor	Dzabkhan	Govi-Altai Province
+Uliastay	2742	844	6	1
+Tsagaan-Olom	1713	526	0	2
+Tsagaanchuluut	2112	671	0	1
+Taygan	1354	1366	0	2
+Talshand	333	1983	0	2
+Tahilt	347	646	0	2
+Shiree	2497	803	0	1
+Sangiyn Dalay	133	1750	0	2
+Jargalant	710	1176	0	2
+Höviyn Am	2231	2571	0	0
+Haliun	930	162	0	2
+Delgermörön	1409	2287	0	0
+Buyant	2212	1607	0	1
+Buyant	1166	2692	0	0
+Bayanbulag	1810	2090	0	0
+Balgatay	1900	1150	0	1
+Altai	1372	258	6	2
+Aldar	2642	537	0	1

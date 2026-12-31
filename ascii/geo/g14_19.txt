@@ -1,0 +1,22 @@
+Dasoguz	Karakalpakstan
+Gubadag	79	2950	6	0
+Saparmyrat Türkmenbaşy	380	1814	7	0
+Akdepe	55	2379	6	0
+Köneürgenç	326	2153	7	0
+Boldumsaz	128	2672	7	0
+Aşyr Kakabaýew	282	1719	6	0
+Gökçäge	17	2855	6	0
+Shumanay	643	1913	6	1
+Nukus	459	2606	8	1
+Mŭynoq	1768	2021	6	1
+Qanliko‘l	840	2001	0	1
+Qŭnghirot	1043	1839	7	1
+Xo‘jayli Shahri	409	2445	7	1
+Kegeyli Shahar	777	2608	6	1
+Qozonketkan	1019	2364	0	1
+Oltinko‘l	1069	1904	7	1
+Oqmang‘it	599	2534	0	1
+Qo‘ng‘irot Shahri	1052	1846	0	1
+Chimboy Shahri	930	2782	0	1
+Mo‘ynoq Shahri	1779	2030	0	1
+Shumanay Shahri	634	1931	0	1

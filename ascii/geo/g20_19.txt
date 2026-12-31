@@ -1,0 +1,5 @@
+Perm Krai	Sverdlovsk Oblast
+Severoural’sk	153	2952	7	1
+Tretiy Severnyy	209	2961	5	1
+Krasnovishersk	407	83	6	0
+Cherëmukhovo	348	2985	6	1

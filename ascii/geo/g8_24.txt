@@ -1,0 +1,124 @@
+Gujarat	Madhya Pradesh	Rajasthan
+Udaipur	586	1713	8	2
+Takhatgarh	1322	1005	6	2
+Sojat	1925	1666	7	2
+Siwāna	1652	422	7	2
+Sirohi	888	848	7	2
+Sheoganj	1139	1068	7	2
+Shāhpura	1621	2925	7	2
+Semāri	55	1857	6	2
+Sāwa	759	2580	6	2
+Lāwa Sardārgarh	1239	1989	6	2
+Sankhwāli	1466	882	5	2
+Samdari	1813	579	6	2
+Sālūmbar	135	2044	6	2
+Sādri	1186	1453	7	2
+Rūn	2843	1793	6	2
+Rid	2701	2539	5	2
+Reodhar	620	526	6	2
+Rās	2306	2195	6	2
+Rāniwāra	749	205	5	2
+Rāni	1350	1309	6	2
+Rāmsīn	1005	547	6	2
+Rakhabh Dev	76	1693	6	2
+Rājsamand	1071	1880	7	2
+Raipur	2043	2024	6	2
+Pushkar	2490	2552	7	2
+Pratāpgarh	32	2782	7	2
+Pīpār	2384	1544	7	2
+Pindwāra	797	1055	7	2
+Parvatsar	2886	2766	6	2
+Pāli	1773	1323	8	2
+Pālanpur	171	438	8	0
+Nīmbāhera	622	2680	7	2
+Nīmāj	2150	2001	7	2
+Nāthdwāra	938	1824	7	2
+Nasīrābād	2305	2734	7	2
+Merta	2649	2034	7	2
+Maoli	783	1984	6	2
+Māndavla	1426	519	6	2
+Māndal	1441	2570	7	2
+Malhārgarh	283	2990	6	1
+Kuchera	2987	1971	7	2
+Kishangarh	2590	2854	8	2
+Khedbrahma	30	1046	7	0
+Kelwa	1152	1843	6	2
+Kapasan	889	2317	7	2
+Kānor	434	2265	6	2
+Kānodar	89	394	6	0
+Kakosi	4	303	6	0
+Jodhpur	2268	1006	9	2
+Jīran	309	2891	6	1
+Jāwad	599	2863	6	1
+Jaswantpura	804	460	6	2
+Jalor	1346	616	7	2
+Jaitāran	2204	1937	7	2
+Harji	1292	860	6	2
+Hamīrgarh	1188	2631	6	2
+Gulābpura	1904	2660	7	2
+Gotan	2656	1737	6	2
+Gogūnda	758	1530	6	2
+Goyali	899	830	6	2
+Gangāpur	1220	2260	6	2
+Deesa	256	179	8	0
+Dhanera	510	23	7	0
+Devgarh	1525	1908	6	2
+Delwāra	776	1746	6	2
+Dariba	949	2134	5	2
+Dariāwad	101	2443	6	2
+Chittorgarh	890	2624	8	2
+Chhoti Sādri	381	2701	6	2
+Chawand	188	1811	6	2
+Chandrai	1428	940	5	2
+Chāndarun	2927	2336	6	2
+Bilāra	2181	1706	7	2
+Bijaynagar	1930	2649	7	2
+Bhīnmāl	999	271	7	2
+Bhindār	502	2186	6	2
+Bhim	1738	2080	6	2
+Bhilwara	1347	2641	8	2
+Bedla	634	1695	6	2
+Beāwar	2101	2320	8	2
+Bari Sādri	413	2473	6	2
+Balotra	1832	240	7	2
+Bāli	1197	1291	7	2
+Āsind	1734	2333	6	2
+Amet	1306	1926	6	2
+Ajmer	2452	2639	9	2
+Ahor	1369	780	6	2
+Ābu Road	480	782	7	2
+Ābu	594	718	7	2
+Sumerpur	1154	1082	7	2
+Mandoli	1044	573	5	2
+Nimach	459	2866	8	2
+Neemuch	476	2862	0	2
+Bhauri	661	914	6	2
+Bargaon	632	1683	6	2
+Bhuwāna	621	1708	6	2
+Balria	354	1735	6	2
+Era	1023	2582	5	2
+Hoda	135	331	5	0
+Bhāgal Jagāna	126	386	6	0
+Chhāpi	32	401	6	0
+Siāt	1888	1738	6	2
+Evri	1032	1918	6	2
+Sāntpur	471	770	6	2
+Keru	2192	1044	7	2
+Sāngaria	2189	1026	7	2
+Fālna	1267	1239	7	2
+Mād	1343	1973	5	2
+Bichri	588	1834	6	2
+Borāj	2454	2610	6	2
+Barla	2430	2727	6	2
+Todi	1112	2261	6	2
+Marwar Junction	1725	1603	6	2
+Nava Bhildi	191	6	6	0
+Ambaji	332	846	6	0
+Khor	592	2815	6	1
+Newa Talai	352	1748	5	2
+Jhagarwas	2915	2314	6	2
+Baral	1918	2629	6	2
+Merta Road	2723	1918	6	2
+Nandri	2312	1101	7	2
+Fatehnagar	815	2095	7	2
+Aar	508	1577	5	2

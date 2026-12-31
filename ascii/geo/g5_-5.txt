@@ -1,0 +1,65 @@
+Assaba	Brakna	Gorgol	Guidimaka	Matam	Saint-Louis	Tagant	Trarza
+Woumpou	131	2275	6	3
+Tachott Brana	433	2732	6	3
+Sélibaby	158	2816	7	3
+Sagné	205	2210	6	2
+Elghabra	1647	2329	6	0
+Moudjeria	2877	2667	5	6
+Mônguel	1424	1859	5	2
+Mboutt	1023	2421	6	2
+Mbagne	1145	1207	6	1
+Magṭa‘ Laḥjar	2506	1907	6	1
+Maghama	510	2149	6	2
+Kaédi	1151	1494	7	2
+’Elb el Jmel	2011	1029	5	1
+Hassi Chegar	366	2913	6	3
+Ganki Un	1214	1760	6	2
+Lexeiba Un	1225	1859	6	2
+Djowol	1064	1627	6	2
+Dar el Barka	1683	300	6	1
+Boutilimitt	2546	302	7	7
+Bouanzé	819	2768	6	3
+Bogué	1592	737	7	1
+Barkéwol	1640	2502	5	0
+Bagodine	1240	1278	6	1
+Bababé	1337	1047	6	1
+Aleg	2053	1087	6	1
+Nbeika	2981	2747	6	6
+Çangarâfa	2592	2164	6	1
+El Ghayra	2198	2760	6	6
+Bouhdida	1928	1001	6	1
+Guerou	2078	2961	7	0
+Wali Djantang	333	2125	6	2
+Fondé Elimane	1317	1081	6	1
+Tilogne Tokossel	967	1400	6	4
+Thilogne	924	1342	6	4
+Soubalo Mbouba	1201	989	6	5
+Sintiou Bamambé	367	1865	6	4
+Sémé	194	2055	6	4
+Ranérou	300	1033	5	4
+Polel Diaoubé	267	2000	5	5
+Pété	1108	1050	6	5
+Ouro Sogui	606	1678	7	4
+Waoundé	264	2132	6	4
+Oualaldé	1506	796	5	5
+Odobéré	561	1901	6	4
+Nguidjlone	941	1649	6	4
+Ndioum	1513	353	7	5
+Mboyo	1636	197	5	5
+Mbouba	1190	984	6	5
+Matam	656	1745	7	4
+Kanel	492	1824	6	4
+Haïré Lao	1397	678	6	5
+Guédé	1538	196	6	5
+Goléré	1256	898	6	5
+Galoya Toucouleur	1074	1141	6	5
+Démèt	1564	719	5	5
+Diawara	22	2456	6	4
+Diambo	1570	154	4	5
+Dembankané	89	2300	6	4
+Bodé	1444	648	5	5
+Amady Ounaré	347	1984	6	4
+Podor	1649	39	6	5
+Ndiandane	1592	8	6	5
+Diatar	1634	83	5	5
+Demette	1568	720	5	5

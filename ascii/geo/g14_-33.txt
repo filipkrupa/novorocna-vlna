@@ -1,0 +1,136 @@
+Iowa	Minnesota	Nebraska	South Dakota
+Hayti	2657	1795	4	3
+Akron	829	2441	5	0
+Alton	987	2989	5	0
+Boyden	1191	2994	4	0
+Doon	1279	2767	4	0
+George	1344	2998	5	0
+Hawarden	996	2515	5	0
+Hinton	628	2708	5	0
+Hull	1189	2866	5	0
+Inwood	1307	2568	5	0
+Ireton	975	2682	4	0
+Larchwood	1454	2566	5	0
+Lawton	479	2816	5	0
+Le Mars	794	2834	6	0
+Merrill	720	2751	5	0
+Moville	489	2927	5	0
+Onawa	27	2903	5	0
+Orange City	1007	2942	6	0
+Rock Rapids	1427	2824	5	0
+Rock Valley	1205	2705	5	0
+Sergeant Bluff	404	2641	6	0
+Sioux Center	1080	2824	6	0
+Sioux City	500	2600	7	0
+Sloan	233	2772	5	0
+Whiting	127	2851	5	0
+Canby	2709	2724	5	1
+Dawson	2933	2946	5	1
+Edgerton	1872	2871	5	1
+Hendricks	2507	2576	4	1
+Hills	1528	2641	4	1
+Ivanhoe	2463	2753	4	1
+Jasper	1850	2601	4	1
+Lake Benton	2261	2712	4	1
+Luverne	1654	2787	6	1
+Pipestone	2001	2682	6	1
+Tyler	2278	2865	5	1
+Atkinson	531	22	5	2
+Bloomfield	599	1354	5	2
+Butte	911	151	4	2
+Center	609	1123	3	2
+Creighton	467	1094	5	2
+Crofton	729	1504	4	2
+Dakota City	416	2582	5	2
+Emerson	279	2273	5	2
+Hartington	623	1736	5	2
+Homer	322	2511	4	2
+Laurel	429	1910	5	2
+Macy	113	2644	5	2
+Neligh	129	970	5	2
+Norfolk	28	1583	7	2
+O'Neill	458	352	5	2
+Osmond	360	1403	5	2
+Pender	114	2293	5	2
+Pierce	199	1473	5	2
+Plainview	350	1208	5	2
+Ponca	562	2294	5	2
+Randolph	379	1643	5	2
+South Sioux City	474	2586	6	2
+Tilden	47	1166	5	2
+Verdigre	597	966	4	2
+Wakefield	269	2135	5	2
+Walthill	148	2512	5	2
+Wausa	499	1458	4	2
+Wayne	231	1982	6	2
+Winnebago	236	2527	5	2
+Alcester	1021	2369	5	3
+Alexandria	1654	1217	4	3
+Arlington	2364	1867	5	3
+Armour	1319	653	4	3
+Aurora	2284	2314	4	3
+Avon	1005	940	4	3
+Baltic	1761	2260	5	3
+Beresford	1081	2226	5	3
+Brandon	1595	2428	6	3
+Brookings	2311	2202	7	3
+Canistota	1598	1709	4	3
+Canton	1301	2407	5	3
+Castlewood	2723	1970	4	3
+Centerville	1119	2039	5	3
+Clark	2878	1267	5	3
+Clear Lake	2746	2317	5	3
+Colman	1982	2186	4	3
+Colton	1786	2072	4	3
+Corsica	1425	593	4	3
+Crooks	1665	2189	5	3
+Dakota Dunes	487	2514	5	3
+De Smet	2387	1450	5	3
+Dell Rapids	1826	2294	5	3
+Elk Point	683	2316	5	3
+Elkton	2236	2519	5	3
+Estelline	2575	2098	5	3
+Flandreau	2049	2405	5	3
+Freeman	1352	1563	5	3
+Garretson	1717	2497	5	3
+Harrisburg	1431	2303	6	3
+Hartford	1623	2057	5	3
+Howard	2011	1473	5	3
+Humboldt	1645	1926	4	3
+Huron	2363	786	6	3
+Jefferson	602	2441	4	3
+Kimball	1747	42	4	3
+Lake Andes	1156	459	5	3
+Lake Preston	2364	1623	4	3
+Lennox	1354	2108	5	3
+Madison	2006	1886	6	3
+Marion	1423	1739	5	3
+Meadow View Addition	1620	2289	4	3
+Menno	1240	1422	4	3
+Miller	2518	12	5	3
+Mitchell	1709	970	6	3
+North Sioux City	527	2517	5	3
+Olivet	1241	1325	3	3
+Parker	1397	1864	5	3
+Parkston	1399	1016	5	3
+Plankinton	1716	515	4	3
+Platte	1387	155	5	3
+Redfield	2876	481	5	3
+Salem	1724	1611	5	3
+Scotland	1150	1282	5	3
+Shindler	1475	2351	4	3
+Sioux Falls	1544	2272	8	3
+Springfield	854	1103	5	3
+Tea	1446	2164	6	3
+Tripp	1226	1034	4	3
+Tyndall	993	1137	5	3
+Valley Springs	1582	2532	5	3
+Vermillion	779	2071	6	3
+Viborg	1170	1919	5	3
+Volga	2324	2074	5	3
+Wagner	1080	707	5	3
+Watertown	2899	1885	7	3
+Wessington Springs	2079	430	5	3
+Woonsocket	2054	724	4	3
+Worthing	1329	2237	5	3
+Yankton	871	1603	6	3

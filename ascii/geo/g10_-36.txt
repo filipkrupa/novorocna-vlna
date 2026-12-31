@@ -1,0 +1,83 @@
+Chihuahua	New Mexico	Texas
+Praxédis Guerrero	1367	1983	6	0
+Jesús Carranza (La Colorada)	1492	1764	4	0
+Hermenegildo Galeana	113	384	0	0
+Ejido Benito Juárez	149	1116	6	0
+Barreales	1398	1861	4	0
+Miguel Ahumada	619	1488	6	0
+San Isidro	1547	1720	5	0
+San Agustín	1517	1745	5	0
+Samalayuca	1344	1523	5	0
+Puerto Palomas de Villa	1778	365	6	0
+Praxedis G. Guerrero	1370	1994	5	0
+Nuevo Casas Grandes	416	88	7	0
+Loma Blanca	1579	1702	5	0
+Rinconada del Mimbre	1347	1949	4	0
+Ascensión	1092	4	6	0
+Guadalupe Victoria	1534	262	5	0
+Guadalupe	1389	1895	5	0
+Colonia Esperanza	1329	2038	4	0
+El Porvenir	1239	2121	5	0
+El Millón	1456	1799	5	0
+Ojo Caliente	492	1451	4	0
+Ciudad Juárez	1720	1539	9	0
+Casas Grandes	378	48	6	0
+Buena Fe	364	76	4	0
+Ascención	1100	17	6	0
+El Bismarck	1229	421	5	0
+Entronque (Ley Seis de Enero)	1468	391	5	0
+Colonia el Valle	99	665	4	0
+Alamogordo	2900	2040	7	1
+Anthony	2004	1394	6	1
+Berino	2071	1379	5	1
+Boles Acres	2807	2014	5	1
+Chamberino	2040	1314	5	1
+Chaparral	2024	1614	6	1
+Cloudcroft	2957	2258	4	1
+Columbus	1828	360	5	1
+Deming	2269	241	6	1
+Doña Ana	2390	1186	5	1
+Fairacres	2304	1153	5	1
+Hatch	2665	847	5	1
+High Rolls	2951	2164	5	1
+La Luz	2978	2058	5	1
+La Mesa	2122	1292	5	1
+La Union	1951	1338	5	1
+Las Cruces	2312	1222	8	1
+Mesilla	2270	1199	5	1
+Mesquite	2165	1303	5	1
+Mimbres	2856	20	4	1
+Radium Springs	2490	1089	5	1
+Salem	2708	787	5	1
+San Miguel	2155	1265	5	1
+San Pablo	2250	1227	5	1
+San Ysidro	2351	1189	5	1
+Santa Teresa	1856	1361	6	1
+Sunland Park	1797	1420	6	1
+University Park	2283	1247	6	1
+Vado	2112	1338	5	1
+White Sands	2381	1521	5	1
+Agua Dulce	1655	1861	5	2
+Anthony	1999	1394	6	2
+Canutillo	1911	1400	6	2
+Clint	1592	1776	5	2
+El Paso	1759	1513	9	2
+Fabens	1502	1841	6	2
+Fort Hancock	1298	2155	5	2
+Homestead Meadows North	1850	1827	6	2
+Homestead Meadows South	1811	1836	6	2
+Horizon City	1693	1793	6	2
+Morning Glory	1570	1784	4	2
+San Elizario	1585	1727	6	2
+Sierra Blanca	1175	2643	4	2
+Socorro	1655	1697	7	2
+Socorro Mission Number 1 Colonia	1636	1709	7	2
+Sparks	1673	1760	6	2
+Tornillo	1445	1912	5	2
+Vinton	1951	1398	5	2
+Westway	1959	1422	6	2
+Placitas	2665	831	4	1
+Fort Bliss	1814	1588	6	2
+Holloman Air Force Base	2848	1900	5	1
+Keeler Farm	2316	240	5	1
+La Hacienda	2206	275	5	1

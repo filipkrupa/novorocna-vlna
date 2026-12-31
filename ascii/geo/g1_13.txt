@@ -1,0 +1,12 @@
+Gedo	Mandera County	Marsabit County	Oromiya	Wajir County
+Negēlē	2317	583	7	3
+Ara Ali	2967	2033	7	3
+Ramu	931	2223	7	1
+Moyale	527	56	7	2
+Mandera	937	2857	8	1
+Takaba	355	1223	7	1
+Lafey	151	2186	7	1
+Banissa	941	1342	6	1
+Bute	359	420	6	4
+Dhamas	153	2336	7	0
+Beled Hawo	928	2880	7	0

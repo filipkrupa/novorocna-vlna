@@ -1,0 +1,13 @@
+Baucau	Lautém	Maluku	Manatuto	Viqueque
+Tiakur	850	1795	6	2
+Viqueque	143	365	6	4
+Manatutu	489	13	5	3
+Lautem	636	904	5	1
+Baukau	524	456	6	0
+Barique	167	67	6	3
+Lospalos	478	998	6	1
+Tutuala	606	1255	5	1
+Venilale	357	378	6	0
+Luro	457	833	5	1
+Abo	367	567	5	0
+Irabin de Baixo	251	697	5	4

@@ -1,0 +1,28 @@
+Mendoza	San Luis
+Villa Atuel	1170	1077	5	0
+Veinticinco de Mayo	1416	455	5	0
+Santa Rosa	2746	849	0	0
+San Roque	2971	403	6	0
+San Rafael	1385	668	8	0
+San Martín	2917	527	7	0
+San Luis	2709	2675	8	1
+Salto de las Rosas	1276	772	6	0
+Rodríguez Peña	2880	405	5	0
+Rivadavia	2809	538	7	0
+Real del Padre	1160	1237	6	0
+Perdriel	2925	112	7	0
+Monte Comán	1407	1124	5	0
+Luján de Cuyo	2961	120	7	0
+La Paz	2538	1448	6	0
+La Dormida	2653	1083	5	0
+Junín	2853	513	6	0
+Ingeniero Giagnoni	2876	588	5	0
+General Alvear	1023	1304	7	0
+Fray Luis Beltrán	2993	343	6	0
+El Nihuil	970	326	5	0
+Carmensa	850	1346	5	0
+Bowen	1000	1490	6	0
+La Punta	2816	2687	6	1
+Los Barriales	2900	431	6	0
+La Colonia	2901	519	6	0
+Capitán Montoya	1418	542	5	0

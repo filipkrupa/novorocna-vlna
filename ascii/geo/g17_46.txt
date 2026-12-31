@@ -1,0 +1,7 @@
+Khabarovsk
+Tsimmermanovka	341	1250	5	0
+Mnogovershinnyy	2934	1930	5	0
+Nikolayevsk-on-Amure	2147	2723	7	0
+Mago	2259	2181	5	0
+De-Kastri	475	2770	5	0
+Bogorodskoye	1374	2436	6	0

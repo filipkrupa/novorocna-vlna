@@ -1,0 +1,5 @@
+Bougainville
+Panguna	2684	2485	5	0
+Kieta	2785	2633	5	0
+Buin	2251	2691	5	0
+Arawa	2770	2566	7	0

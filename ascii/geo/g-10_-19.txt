@@ -1,0 +1,144 @@
+Corrientes	Itapúa	Misiones	Misiones Department	Rio Grande do Sul
+Yapeyú	531	182	5	0
+Veinticinco de Mayo	2622	2255	6	2
+Tres Capones	1996	1391	5	2
+Tapebicuá	494	25	4	0
+Santo Tomé	1449	959	7	0
+Santo Pipó	2859	1591	6	2
+Santa Rita	2481	2271	5	2
+Santa María	2065	1593	5	2
+Santa Ana	2631	1418	6	2
+San José	2231	1220	6	2
+San Javier	2126	1865	6	2
+San Ignacio	2741	1461	6	2
+San Carlos	2253	1104	5	0
+Posadas	2608	1076	8	2
+Gobernador López	2334	1786	5	2
+Panambí	2278	2085	6	2
+Oberá	2513	1880	7	2
+Mojón Grande	2288	1843	5	2
+Mártires	2577	1623	5	2
+Los Helechos	2443	1924	5	2
+Loreto	2668	1475	5	2
+Leandro N. Alem	2396	1676	7	2
+La Cruz	824	357	6	0
+Jardín América	2957	1773	7	2
+Ituzaingó	2415	313	8	0
+Hipólito Yrigoyen	2908	1714	5	2
+Guaviraví	632	171	4	0
+Guaraní	2477	1839	6	2
+Gobernador Roca	2809	1531	6	2
+Gobernador Virasora	1950	967	7	0
+General Alvear	2574	1831	5	2
+Colonia Alberdi	2640	1769	5	2
+Garupá	2517	1171	7	2
+Garruchos	1828	1346	5	0
+Florentino Ameghino	2367	1916	5	2
+Estación Apóstoles	2088	1191	5	2
+El Soberbio	2703	2802	7	2
+Dos de Mayo	2980	2315	6	2
+Dos Arroyos	2301	1748	5	2
+Concepción de la Sierra	2018	1479	6	2
+Colonia Aurora	2526	2476	6	2
+Cerro Corá	2486	1391	5	2
+Cerro Azul	2366	1503	6	2
+Candelaria	2538	1255	6	2
+Campo Viera	2667	1943	6	2
+Campo Ramón	2545	1979	6	2
+Campo Grande	2792	2020	6	2
+Bonpland	2517	1522	5	2
+Azara	1939	1323	6	2
+Arroyo del Medio	2303	1596	5	2
+Aristóbulo del Valle	2904	2107	6	2
+Apóstoles	2086	1246	7	2
+Alvear	903	450	6	0
+Almafuerte	2492	1597	5	2
+Alba Posse	2431	2316	6	2
+Salto Encantado	2913	2167	6	2
+Unistalda	953	1850	5	4
+Ubiretama	1954	2319	5	4
+Tuparendi	2244	2518	6	4
+Tucunduva	2343	2560	6	4
+Santo Antônio das Missões	1489	1773	6	4
+Três de Maio	2227	2760	7	4
+Toropi	522	2772	5	4
+Tiradentes do Sul	2606	2913	6	4
+Sete de Setembro	1869	2537	5	4
+São Pedro do Sul	379	2821	6	4
+São Nicolau	1817	1733	6	4
+São Miguel das Missões	1437	2446	6	4
+São Luiz Gonzaga	1592	2039	7	4
+São José do Inhacorá	2275	2871	5	4
+São Francisco de Assis	450	1869	6	4
+São Borja	1339	996	7	4
+Santo Cristo	2176	2337	6	4
+Santo Ângelo	1701	2737	7	4
+Santiago	808	2133	7	4
+Santa Rosa	2129	2519	7	4
+Senador Salgado Filho	1973	2456	5	4
+Roque Gonzales	1869	1974	6	4
+Rolador	1743	2184	5	4
+Quevedos	648	2928	5	4
+Porto Xavier	2094	1862	6	4
+Porto Mauá	2425	2332	5	4
+Porto Lucena	2144	1984	6	4
+Pirapó	1955	1801	5	4
+Nova Esperança do Sul	590	2172	6	4
+Mata	434	2540	6	4
+Maçambara	857	935	6	4
+Manoel Viana	411	1517	6	4
+Jóia	1353	2878	6	4
+Jari	709	2776	5	4
+Jaguari	503	2310	6	4
+Itaqui	875	447	7	4
+Inhacorá	2117	2983	5	4
+Independência	2167	2812	6	4
+Horizontina	2374	2692	7	4
+Guarani das Missões	1859	2442	6	4
+Giruá	1972	2650	6	4
+São Vicente do Sul	308	2321	6	4
+Garruchos	1816	1361	5	4
+Eugênio de Castro	1474	2851	5	4
+Entre-Ijuís	1641	2732	6	4
+Doutor Maurício Cardoso	2494	2639	6	4
+Crissiumal	2500	2899	6	4
+Coronel Barros	1617	2934	5	4
+Cerro Largo	1851	2262	6	4
+Catuípe	1750	2988	6	4
+Cândido Godói	2048	2248	6	4
+Nova Candelária	2389	2894	5	4
+Campina das Missões	2009	2159	6	4
+Caibaté	1712	2362	6	4
+Cacequi	116	2175	6	4
+Bossoroca	1270	2100	6	4
+Boa Vista do Buricá	2331	2890	6	4
+Alegria	2167	2939	5	4
+Alegrete	217	1208	7	4
+Alecrim	2345	2236	6	4
+Dezesseis de Novembro	1775	1954	5	4
+Dilermano de Aguiar	294	2792	5	4
+Itacurubi	1205	1765	5	4
+Mato Queimado	1742	2385	5	4
+Novo Machado	2426	2495	5	4
+Porto Vera Cruz	2264	2099	5	4
+Salvador das Missões	1874	2165	5	4
+São Paulo das Missões	1979	2064	6	4
+São Pedro do Butiá	1876	2113	5	4
+Vitória das Missões	1649	2504	5	4
+Butia Inferior	1929	2115	0	4
+Capão do Cipó	1066	2444	5	4
+Trinidad	2869	1294	5	1
+Santiago	2857	232	5	3
+San Juan del Paraná	2697	1036	5	1
+San Cosme y Damián	2681	668	5	1
+Obligado	2945	1373	6	1
+Jesús	2944	1259	5	1
+Hohenau	2927	1358	6	1
+General José María Delgado	2910	475	5	1
+Encarnación	2668	1133	7	1
+Carmen del Paraná	2778	848	6	1
+Capitán Miranda	2781	1202	5	1
+Capitán Meza	2983	1433	5	1
+Cambyretá	2641	1238	5	1
+Bella Vista	2951	1428	5	1
+Ayolas	2616	160	6	3

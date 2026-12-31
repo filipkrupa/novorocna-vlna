@@ -1,0 +1,31 @@
+Omsk Oblast
+Vkhodnoy	952	1171	6	0
+Tyukalinsk	1872	198	6	0
+Troitsk	1701	234	6	0
+Tavricheskoye	587	1637	6	0
+Tara	2896	2369	7	0
+Sherbakul’	631	397	6	0
+Sargatskoye	1610	1499	6	0
+Rostovka	1017	1581	0	0
+Pavlogradka	201	1564	6	0
+Omsk	992	1369	9	0
+Odesskoye	215	965	6	0
+Novovarshavka	169	2698	6	0
+Novoomskiy	842	1302	6	0
+Nizhnyaya Omka	1434	2940	6	0
+Mar’yanovka	962	645	6	0
+Lyubinskiy	1158	693	6	0
+Luzino	948	1035	6	0
+Krutaya Gorka	1365	1223	6	0
+Krasnyy Yar	1242	926	6	0
+Krasnoyarka	1333	1117	6	0
+Kormilovka	1003	2103	6	0
+Kolosovka	2469	1617	6	0
+Kalachinsk	1052	2579	7	0
+Irtyshskiy	814	1587	5	0
+Gor’kovskoye	1369	2367	0	0
+Cherlak	154	2809	6	0
+Bol’shiye Uki	2947	629	0	0
+Bol’sherech’ye	2097	2631	6	0
+Beregovoy	1173	1220	6	0
+Azovo	705	1024	6	0

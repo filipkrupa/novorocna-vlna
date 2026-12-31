@@ -1,0 +1,14 @@
+Queensland
+Townsville	1734	2806	8	0
+Lucinda	2472	2331	4	0
+Ingham	2354	2162	6	0
+Hughenden	156	200	5	0
+Charters Towers	923	2264	6	0
+Cardwell	2733	2028	5	0
+Broughton	883	2433	4	0
+Hyde Park	1723	2797	5	0
+Hermit Park	1713	2800	5	0
+Bluewater	1818	2558	5	0
+Castle Hill	1742	2801	5	0
+Toll	950	2252	5	0
+Millchester	908	2279	4	0

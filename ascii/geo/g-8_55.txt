@@ -1,0 +1,19 @@
+Loyalty Islands	North Province	South Province
+Yaté-Barrage	1850	1883	5	2
+Vao	1334	2496	5	2
+Thio	2383	1217	5	2
+Tadine	2452	2880	6	0
+Sarraméa	2350	850	4	2
+Poya	2650	150	5	1
+Ponérihouen	2917	400	5	1
+Païta	1869	1357	6	2
+Nouméa	1726	1449	7	2
+Mont-Dore	1737	1566	7	2
+Moindou	2300	683	4	2
+La Foa	2289	828	5	2
+Houaïlou	2717	617	6	1
+Dumbéa	1842	1457	7	2
+Canala	2476	971	5	1
+Bourail	2433	497	6	2
+Bouloupari	2138	1051	5	2
+Anse-Vata	1700	1443	6	2

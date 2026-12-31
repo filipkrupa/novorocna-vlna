@@ -1,0 +1,32 @@
+Georgia	South Carolina
+Tybee Island	2000	154	5	0
+Wilmington Island	2004	26	6	0
+Beaufort	2432	330	6	1
+Bluffton	2237	140	6	1
+Burton	2436	276	6	1
+Centerville	2996	830	6	1
+Charleston	2776	1067	8	1
+Cottageville	2937	519	5	1
+Folly Beach	2655	1060	5	1
+Goose Creek	2981	967	7	1
+Hanahan	2919	978	6	1
+Hilton Head Island	2194	262	7	1
+Hilton Head	2216	247	7	1
+Hollywood	2734	758	6	1
+Isle of Palms	2787	1205	6	1
+Kiawah Island	2608	915	5	1
+Ladson	2986	890	6	1
+Laurel Bay	2450	215	6	1
+Meggett	2718	761	5	1
+Mount Pleasant	2794	1137	7	1
+North Charleston	2855	1025	8	1
+Port Royal	2379	307	6	1
+Ravenel	2763	750	5	1
+Ridgeland	2481	20	6	1
+Seabrook Island	2577	829	5	1
+Shell Point	2373	250	5	1
+Shell Point	2789	893	5	1
+Sullivans Island	2763	1163	5	1
+Walterboro	2905	333	6	1
+Yemassee	2690	149	5	1
+James Island	2724	1037	6	1

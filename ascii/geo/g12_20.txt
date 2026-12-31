@@ -1,0 +1,35 @@
+	Ahal	Mary	Razavi Khorasan
+Shūrak-e Malekī	70	224	5	3
+Sarakhs	545	1158	7	3
+Kandaklī	574	1056	5	3
+Gonbadlī	385	860	5	3
+Yolöten	1299	2360	7	2
+Ýagtyýol	1803	2023	6	0
+Bagtyýarlyk	2089	2796	5	2
+Türkmengala	1425	2338	6	2
+Tejen	1383	505	7	1
+Gaňňaly	1034	797	5	1
+Şatlyk	1607	1594	6	2
+Sarahs	524	1215	7	1
+Sakarçäge	1664	1660	6	2
+Berkarar	1953	2666	5	2
+Murgap	1497	1971	6	2
+Mary	1594	1830	8	2
+Garaşsyzlyk	1392	435	6	0
+Kommunizm	1612	1925	5	2
+Deňizhan	1236	1245	6	2
+Duşak	1195	25	6	1
+Çaşgyn	1797	1549	6	2
+Bayramaly	1619	2167	7	2
+Babadaykhan	1683	433	6	0
+Babadaýhan	1690	394	6	1
+Alnyş	1261	2385	5	0
+Akgüzer	1296	2266	5	0
+Çaçe	756	472	6	1
+Oguzhan	1318	1086	6	2
+Garaköl	848	2477	5	2
+Altyn asyr	1282	704	6	1
+Bagtyýarlyk	1412	435	6	1
+Parahat	1512	1038	5	2
+Lälezar	1311	2255	5	2
+Gökdepe	1515	2023	6	2

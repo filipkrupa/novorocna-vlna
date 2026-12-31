@@ -1,0 +1,62 @@
+New South Wales	Queensland
+Yamba	562	359	6	0
+Woombah	638	282	5	0
+Woodridge	2367	100	6	1
+Woodburn	928	346	4	0
+Wollongbar	1182	397	5	0
+Wardell	1049	462	5	0
+Ulmarra	367	31	5	0
+Tweed Heads	1823	545	6	0
+Tintenbar	1201	522	5	0
+Red Rock	15	226	4	0
+Palmers Island	580	288	4	0
+North Lismore	1211	280	5	0
+Nimbin	1405	223	5	0
+Mullumbimby	1448	500	5	0
+McLeans Ridges	1200	383	4	0
+Maclean	542	198	5	0
+Lismore	1186	277	6	0
+Lawrence	508	97	5	0
+Iluka	599	351	5	0
+Goonellabah	1183	317	6	0
+Gold Coast	2000	431	9	1
+Federal	1352	451	4	0
+Ewingsdale	1363	553	5	0
+Evans Head	882	431	5	0
+East Ballina	1143	587	6	0
+Dunoon	1315	318	4	0
+Cumbalum	1177	528	5	0
+Coraki	1007	284	5	0
+Clunes	1269	407	5	0
+Casino	1142	47	6	0
+Capalaba	2457	203	6	1
+Canungra	1983	165	5	1
+Byron Bay	1350	612	6	0
+Brunswick Heads	1460	546	5	0
+Broadwater	989	436	4	0
+Brisbane	2532	28	9	1
+Boyland	2050	133	5	1
+Beechmont	1879	192	5	1
+Bangalow	1314	522	5	0
+Ballina	1136	565	6	0
+Alstonville	1158	440	6	0
+East Lismore	1174	289	6	0
+Kelvin Grove	2552	13	6	1
+Mango Hill	2757	24	6	1
+Tamborine Mountain	2030	199	6	1
+Logan City	2361	109	8	1
+Suffolk Park	1312	610	6	0
+South Golden Beach	1502	547	5	0
+Gulmarrad	513	233	5	0
+Lennox Head	1209	592	6	0
+Modanville	1285	301	4	0
+Ocean Shores	1491	538	6	0
+Broadwater	1741	503	4	0
+Lismore Heights	1199	300	5	0
+South Lismore	1184	256	5	0
+Coomera	2157	339	6	1
+Currumbin	1864	482	5	1
+Pottsville	1613	559	6	0
+Skennars Head	1171	602	5	0
+North Casino	1198	66	5	0
+Mullumbimby Creek	1453	436	4	0

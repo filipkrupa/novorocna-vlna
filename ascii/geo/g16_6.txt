@@ -1,0 +1,4569 @@
+	Banskobystrický kraj	Borsod-Abaúj-Zemplén	Heves County	Košický kraj	Lesser Poland	Moravskoslezský kraj	Nitriansky kraj	Nógrád	Opole Voivodeship	Pest County	Prešovský kraj	Silesia	Trenčiansky kraj	Zlínský kraj	Łódź Voivodeship	Świętokrzyskie	Žilinský kraj
+Zlatno	828	2082	0	1
+Žíp	364	2203	0	1
+Žiar	439	2273	0	1
+Žehra	980	2792	5	4
+Ždiar	1271	2262	5	11
+Závodie	1384	2760	0	11
+Závadka	866	2618	0	4
+Závada	1068	2653	0	11
+Žarnov	583	2924	0	4
+Zálesie	1326	2387	5	11
+Žakovce	1083	2398	0	11
+Žakarovce	879	2924	0	4
+Zádor	321	2242	0	1
+Zádiel	612	2833	0	4
+Zacharovce	405	2054	0	1
+Vysoké Tatry	1136	2244	6	11
+Vysoká	1125	2882	0	11
+Vyšný Slavkov	1072	2854	0	11
+Vyšný Medzev	714	2903	4	4
+Vyšný Hámor	603	2480	0	4
+Vyšný Blh	450	2117	0	1
+Vyšné Valice	458	2188	0	1
+Vyšné Ružbachy	1304	2566	5	11
+Vyšné Repaše	1068	2687	0	11
+Vyšné Hrable	813	2687	0	4
+Vyšné Hágy	1119	2125	0	11
+Vyšná Šuňava	1031	2084	0	11
+Vyšná Slaná	786	2318	0	4
+Vyšná Pokoradz	419	2019	0	1
+Vyšná Kaloša	433	2225	0	1
+Vyšná Bakta	400	2100	0	1
+Vygoda	1267	2433	0	11
+Vydrník	1001	2407	0	11
+Výborná	1234	2398	5	11
+Vrbov	1088	2425	5	11
+Vojňany	1249	2442	0	11
+Vojkovce	953	2863	0	4
+Vlkyňa	282	2301	0	1
+Vlkovce	1050	2501	0	11
+Vlková	1059	2431	0	11
+Vlachovo	773	2416	0	4
+Vkotline	1233	2333	0	11
+Vítkovce	927	2723	0	4
+Víťaz	971	2957	0	11
+Višňové	516	2188	0	1
+Vislanka	1235	2861	0	11
+Vikartovce	993	2151	0	11
+Vieska nad Blhom	351	2199	0	1
+Vidová	563	2441	0	4
+Vernár	918	2271	0	11
+Veľký Sulín	1370	2763	0	11
+Veľký Slavkov	1093	2283	0	11
+Veľký Lipník	1374	2503	0	11
+Veľký Blh	445	2116	0	1
+Gemerská Poloma	717	2483	5	4
+Veľká Lomnica	1113	2360	6	11
+Veľká Lesná	1331	2437	0	11
+Veľká Franková	1338	2294	4	11
+Včelínce	386	2306	0	1
+Včeláre	589	2808	0	4
+Vaľkovňa	835	2068	0	1
+Uzovská Panica	417	2144	0	1
+Uloža	1044	2646	0	11
+Úhorná	706	2675	0	4
+Údol	1292	2808	4	11
+Tvarožná	1086	2478	0	11
+Turnianska Nová Ves	578	2890	0	4
+Turňa nad Bodvou	600	2881	5	4
+Turčok	640	2148	0	1
+Torysky	1097	2676	0	11
+Torysa	1161	2885	0	11
+Tornaľa	419	2326	6	1
+Toporec	1264	2493	0	11
+Tomášovce	393	2153	0	1
+Tomášová	379	2010	0	1
+Tichý Potok	1147	2789	0	11
+Tichá Voda	784	2598	0	4
+Tiba	510	2375	0	4
+Téske	394	2210	0	1
+Teplý Vrch	470	2100	0	1
+Teplička	909	2590	5	4
+Telgárt	852	2188	5	1
+Tatranská Polianka	1124	2186	0	11
+Tatranská Lomnica	1166	2281	5	11
+Tatranská Kotlina	1228	2321	0	11
+Sziget Pusta	267	2000	0	1
+Svit	1060	2207	6	11
+Švedlar	813	2714	0	4
+Kráľ	328	2343	5	1
+Svätý Dimitrij	417	2400	0	1
+Švábovce	1028	2358	0	11
+Sútor	353	2122	0	1
+Šumiac	840	2130	5	1
+Súľova	812	2479	0	4
+Studenec	1012	2769	0	11
+Štrkovec	358	2325	0	1
+Striežovce	528	2030	0	1
+Leváre	513	2255	3	1
+Štrbské Pleso	1119	2063	3	11
+Štrba	1059	2080	5	11
+Strážky	1174	2456	0	11
+Stráže pod Tatrami	1058	2325	0	11
+Stratená	871	2338	0	4
+Stránska	403	2280	0	1
+Stráne pod Tatrami	1159	2367	0	11
+Stráňany	1367	2543	0	11
+Stotince	1190	2536	0	11
+Štos	708	2791	0	4
+Štôla	1092	2141	0	11
+Štítnik	659	2364	0	4
+Štefanovce	1042	2973	0	11
+Štefanovce	867	2383	0	4
+Starý Smokovec	1139	2220	5	11
+Starňa	439	2332	0	1
+Starina	1325	2828	0	11
+Stará Voda	799	2676	0	4
+Stará Ľubovňa	1299	2686	6	11
+Stará Lesná	1137	2305	0	11
+Spišský Štvrtok	1001	2467	0	11
+Spišský Štiavnik	994	2359	5	11
+Spišský Hrušov	947	2706	0	4
+Spišský Hrhov	1000	2641	0	11
+Spišské Vlachy	947	2796	5	4
+Spišské Tomášovce	962	2472	0	4
+Spišské Podhradie	1001	2753	6	11
+Spišské Hanušovce	1331	2345	5	11
+Spišské Bystré	991	2244	0	11
+Spišská Teplica	1046	2249	0	11
+Spišská Stará Ves	1383	2360	5	11
+Spišská Nová Ves	945	2562	7	4
+Spišská Belá	1187	2459	6	11
+Španie Pole	520	2127	0	1
+Sobôtka	388	1992	0	1
+Smolník	729	2738	0	4
+Smolnícka Huta	745	2774	0	4
+Smižany	954	2523	6	4
+Slovenská Ves	1225	2425	5	11
+Slizké	517	2088	0	1
+Slavošovce	713	2282	0	4
+Slavoška	728	2337	0	4
+Slávikovo	300	2200	0	1
+Slavec	586	2467	0	4
+Slatvina	962	2842	0	4
+Skerešovo	504	2202	0	1
+Šivetice	580	2276	0	1
+Široké	998	2941	0	11
+Širkovce	290	2086	0	1
+Sirk	619	2099	0	1
+Sircký Železník	633	2133	0	1
+Šindliar	1040	2944	0	11
+Šimonovce	274	2113	0	1
+Silická Jablonica	558	2609	0	4
+Silická Brezová	532	2486	0	4
+Silica	556	2522	0	4
+Schwarzenberg	850	2600	0	4
+Sása	564	2109	0	1
+Sárközytanya	333	2050	0	1
+Šarišské Jastrabie	1243	2909	0	11
+Šarišské Dravce	1175	2865	0	11
+Šankovce	485	2278	0	1
+Šambron	1224	2750	0	11
+Rybník	549	2124	0	1
+Ruskinovce	1087	2526	0	11
+Ruská Voľa nad Popradom	1296	2939	3	11
+Rumince	368	2287	0	1
+Rudňany	882	2680	6	4
+Rudná	658	2489	0	4
+Rožňavské Bystré	665	2442	0	4
+Rožňava	660	2538	6	4
+Rozložná	617	2351	0	4
+Rožkovany	1138	2990	0	11
+Rovné	581	2052	0	1
+Roštár	692	2351	0	4
+Roškovce	1019	2646	0	11
+Rokytník	392	2175	0	1
+Rochovce	702	2301	0	4
+Rimavské Janovce	342	2063	0	1
+Rimavská Sobota	383	2022	7	1
+Rimavská Seč	305	2235	0	1
+Riečka	340	2331	0	1
+Richnava	927	2921	5	4
+Revúcka Lehota	671	2181	0	1
+Revúčka	707	2132	0	1
+Revúca	683	2117	6	1
+Repištia	591	2105	0	1
+Renčišov	1094	2964	0	11
+Reľov	1298	2381	0	11
+Rejdová	790	2286	0	4
+Ráztoky	860	2553	0	4
+Ratkovské Bystré	646	2058	0	1
+Ratkovská Zdychava	604	2022	0	1
+Ratkovská Suchá	580	2069	0	1
+Ratkovská Lehota	562	2100	0	1
+Ratková	591	2096	0	1
+Rašice	471	2239	3	1
+Rakúsy	1188	2382	5	11
+Rakovnica	656	2461	0	4
+Rakovec	853	2430	0	4
+Rákošská Baňa	604	2129	0	1
+Rákoš	600	2148	0	1
+Radnovce	342	2206	0	1
+Putnov	1199	2914	0	11
+Pusté Pole	1217	2901	0	11
+Pusté Pole	1050	2383	0	11
+Pusté Pole	884	2235	0	1
+Pusta Vereš	283	2050	0	1
+Pusta Dapša	417	2250	0	1
+Prameň Salvator	1048	2945	0	11
+Prakovce	816	2896	5	4
+Potok	1341	2349	0	11
+Potok	561	2050	2	1
+Poráč	884	2724	5	4
+Poproč	712	2975	5	4
+Poproč	583	2034	0	1
+Poprad	1061	2298	7	11
+Pongrácovce	1020	2824	0	11
+Poloma	1168	2829	0	11
+Polom	605	1991	0	1
+Polina	494	2213	0	1
+Poľanovce	1025	2842	0	11
+Pohorelská Maša	846	2034	0	1
+Pohorelá	862	2016	0	1
+Podspady	1282	2175	0	11
+Podsadek	1300	2717	0	11
+Podproč	1064	2773	0	11
+Podpíla	1267	2867	0	11
+Podolínec	1259	2536	5	11
+Podhrádok	1189	2925	0	11
+Podhorany	1240	2480	5	11
+Ploské	604	2086	0	1
+Plešivec	546	2402	5	4
+Plavnica	1273	2780	0	11
+Plaveč	1263	2842	0	11
+Pilhov	1411	2710	0	11
+Píla	945	2347	0	4
+Pikovce	1039	2461	0	11
+Petrovo	714	2364	0	4
+Petrovenec	1150	2983	0	11
+Petrovce	185	2020	0	1
+Petrespusta	267	2100	0	1
+Peklo	1097	2589	0	11
+Peder	578	2951	0	4
+Pavlovce	326	2082	0	1
+Pavľany	1057	2713	0	11
+Pašková	591	2384	0	4
+Papča	468	2065	0	1
+Panská Pusta	432	2402	0	1
+Pálenčiareň	935	2752	0	4
+Palcmanská Maša	854	2388	0	4
+Padarovce	457	2070	0	1
+Pača	682	2612	0	4
+Ovčie	964	2977	0	11
+Otročok	450	2277	0	1
+Osturňa	1330	2227	0	11
+Ostrany	495	2048	0	1
+Orlov	1285	2870	0	11
+Ordzoviany	1035	2786	0	11
+Oľšov	1180	2880	0	11
+Oľšavka	965	2824	4	4
+Oľšavica	1083	2755	0	11
+Olš	909	2655	0	4
+Olcnava	928	2756	5	4
+Odorín	934	2635	5	4
+Ochtiná	684	2327	0	4
+Obručné	1303	2982	0	11
+Nový Smokovec	1134	2209	0	11
+Novoveské Kúpele	900	2517	0	4
+Nová Maša	835	2051	0	1
+Nová ľubovňa	1270	2684	5	11
+Nová Lesná	1123	2267	5	11
+Nováčany	580	2325	0	1
+Nižný Slavkov	1102	2851	0	11
+Nižný Blh	450	2133	0	1
+Nižné Valice	450	2200	0	1
+Slovinky	881	2837	0	4
+Nižné Ružbachy	1281	2577	0	11
+Nižné Repaše	1089	2704	0	11
+Nižné Hágy	1102	2141	0	11
+Nižná Šuňava	1033	2100	0	11
+Nižná Slaná	725	2409	0	4
+Nižná Pokoradz	408	2027	0	1
+Nižná Kaloša	423	2225	0	1
+Neporadza	362	2391	0	1
+Nemešany	1003	2685	0	11
+Nandraž	608	2187	0	1
+Nálepkovo	842	2620	5	4
+Nadabula	678	2519	0	4
+Muránska Zdychava	738	2143	0	1
+Muránska Lehota	728	2048	0	1
+Muránska Huta	778	2113	0	1
+Muránska Dlhá Lúka	716	2080	0	1
+Muráň	741	2050	0	1
+Moldava nad Bodvou	614	3000	6	4
+Mokrá Lúka	673	2149	0	1
+Mníšek nad Popradom	1414	2716	0	11
+Mníšek nad Hnilcom	804	2805	5	4
+Mníšany	668	2226	0	1
+Mlynica	1101	2314	0	11
+Mlynčeky	1167	2384	0	11
+Mikov Dvorec	417	2133	0	1
+Gemerský Sad	586	2313	4	1
+Mengusovce	1074	2140	0	11
+Meliata	516	2332	0	4
+Medzibrodie	1400	2755	0	11
+Medzev	700	2894	6	4
+Mečedelovce	993	2493	0	11
+Matysová	1318	2756	0	11
+Matliary	1177	2293	0	11
+Matiašovce	1354	2363	0	11
+Matejovce	1080	2328	0	11
+Matejovce	918	2672	4	4
+Martinová	298	2173	0	1
+Markušovce	912	2631	6	4
+Markuška	728	2326	0	4
+Malý Sulín	1367	2783	0	11
+Malý Slavkov	1137	2389	0	11
+Malý Lipník	1339	2802	0	11
+Malá Poloma	717	2500	0	4
+Malá Franková	1314	2303	0	11
+Majerka	1181	2547	0	11
+Majere	1397	2377	4	11
+Machalovce	1017	2450	0	11
+Lysá nad Dunajcom	1400	2339	0	11
+Lukovištia	492	2026	0	1
+Lúčka	1183	2982	0	11
+Lúčka	1027	2729	0	11
+Lúčka	635	2721	0	4
+Lučivná	1052	2142	0	11
+ľubovnianske Kúpele	1261	2729	0	11
+ľubotín	1263	2877	0	11
+ľubické Kúpele	1139	2528	0	11
+Ľubica	1117	2450	6	11
+Lubeník	655	2196	0	1
+Lomnička	1250	2570	6	11
+Litmanová	1370	2623	0	11
+Liptovská Teplička	966	2089	0	11
+Lipovník	629	2622	0	4
+Lipovec	549	2066	3	1
+Lipovce	1056	2953	0	11
+Lipany	1154	2964	6	11
+Lieskovany	928	2605	4	4
+Licince	539	2298	0	1
+Levoča	1022	2592	6	11
+Levkuška	458	2265	0	1
+Letanovce	976	2465	5	4
+Lesnica	1402	2470	0	11
+Lenka	387	2348	0	1
+Lendak	1234	2356	6	11
+Lenartovce	298	2310	4	1
+Legnava	1339	2851	0	11
+Lechnica	1382	2408	0	11
+Lapša	452	2367	0	1
+Lányiho Huta	836	2338	0	4
+Lačnov	1070	2924	0	11
+Kyjov	1219	2942	0	11
+Kyjatice	530	2013	0	1
+Kvetnica	1017	2284	0	11
+Kurinc	348	2025	0	1
+Kurimany	999	2543	0	11
+Kúpele Štos	721	2791	0	4
+Kúpele Spišská Belá	1183	2467	0	11
+Kúpele Lučivná	1064	2134	0	11
+Kúpele Červený Kláštor	1385	2423	0	11
+Kúpeľ	683	2100	0	1
+Kunova Teplica	612	2381	0	4
+Kružná	638	2471	0	4
+Krompachy	914	2875	6	4
+Krokava	630	2026	2	1
+Krížová Ves	1190	2486	5	11
+Krivany	1169	2912	0	11
+Krendželovka	1383	2717	0	11
+Kremná	1358	2700	0	11
+Kravany	997	2202	0	11
+Krásnohorské Podhradie	653	2599	5	4
+Krásnohorská Dlhá Lúka	625	2579	0	4
+Krásna Lúka	1194	2820	0	11
+Králik	409	2319	0	1
+Kozelec	1241	2823	0	11
+Kováčová	641	2699	0	4
+Korytné	1011	2838	0	11
+Kopráš	676	2243	0	1
+Kolinovce	928	2852	4	4
+Kolbach	1017	2933	0	11
+Kolačkov	1261	2629	0	11
+Kojšov	822	2988	0	4
+Koceľovce	710	2344	0	4
+Kobeliarovo	745	2371	0	4
+Kluknava	924	2941	0	4
+Klčov	1004	2668	0	11
+Kežmarské Žľaby	1195	2299	0	11
+Kežmarok	1136	2434	6	11
+Kesovce	375	2353	0	1
+Kečovo	492	2485	0	4
+Katúň	974	2733	0	11
+Kaštieľ a Dvor Sťavník	988	2381	0	11
+Karkusz Pusta	433	2167	0	1
+Kamienka	1332	2615	0	11
+Kamenica	1189	2959	0	11
+Kameňany	577	2192	0	1
+Kaľava	934	2868	4	4
+Kače	1415	2736	0	11
+Kacagó	317	2200	0	1
+Jurské	1202	2525	5	11
+Jovice	631	2550	0	4
+Jezersko	1303	2350	0	11
+Jestice	219	2054	0	1
+Jesenské	306	2071	0	1
+Gemerské Teplice	602	2270	4	1
+Jelšava	629	2241	5	1
+Javorina	1267	2143	0	11
+Jasov	683	2976	5	4
+Jarabina	1336	2657	0	11
+Janovce	1017	2432	0	11
+Janík	555	2969	0	4
+Janice	280	2214	4	1
+Jamník	944	2663	5	4
+Jakubany	1248	2696	0	11
+Jaklovce	872	2988	0	4
+Jablonov nad Turnou	594	2674	0	4
+Jablonov	1017	2726	0	11
+Ivanice	329	2237	4	1
+Ilonahalma	483	2217	0	1
+Iliašovce	992	2527	5	4
+Huty	1399	2437	0	11
+Huta Matilda	822	2920	0	4
+Huta Maria	870	2962	0	4
+Huta	900	2517	0	4
+Huncovce	1115	2377	5	11
+Hucín	564	2297	0	1
+Hubovo	400	2369	0	1
+Hrušovo	513	2049	0	1
+Hrušov	582	2635	0	4
+Hromoš	1252	2794	0	11
+Hrlica	628	2051	0	1
+Hrkáč	478	2273	0	1
+Hrišovce	947	2908	0	4
+Hrhov	606	2751	0	4
+Hranovnica	989	2309	5	11
+Hraničné	1375	2700	0	11
+Hradisko	1058	2523	0	11
+Hrabušice	976	2409	5	4
+Hozelec	1034	2347	0	11
+Hosťovce nad Bodvou	567	2867	0	4
+Hostišovce	498	2116	0	1
+Hostice	234	2066	0	1
+Horný Smokovec	1143	2241	0	11
+Horné Zahorany	461	2008	0	1
+Horná Čobánka	300	2200	0	1
+Hôrka	1017	2033	0	11
+Horanské	1050	2400	0	11
+Honce	668	2405	0	4
+Holumnica	1234	2526	0	11
+Hodkovce	990	2785	0	4
+Hodejovec	282	2016	0	1
+Hodejov	301	1990	0	1
+Hnilec	841	2505	4	4
+Hnilčík	859	2575	4	4
+Hniezdne	1303	2633	0	11
+Hincovce	959	2726	4	4
+Henclová	787	2592	0	4
+Henckovce	713	2432	0	4
+Helenin Dvor	1100	2367	0	11
+Helcmanovce	831	2868	0	4
+Havrania Dolina	864	2428	0	4
+Havka	1345	2407	0	11
+Harichovce	962	2583	5	4
+Harakovce	998	2847	0	11
+Hanková	749	2314	0	4
+Haligovce	1363	2448	0	11
+Hajtovka	1296	2774	0	11
+Hájoldal	483	2150	0	1
+Háj	630	2853	0	4
+Hágy	1302	2376	0	11
+Hadušovce	968	2474	0	4
+Hačava	667	2833	0	4
+Gyu”rmajor	600	2867	0	4
+Grellenseif	850	2967	0	4
+Gregorovce	452	2188	5	1
+Granč-Petrovce	996	2805	4	11
+Gortva	295	2025	4	1
+Gombasek	568	2465	0	4
+Gočovo	759	2420	0	4
+Gočaltovo	638	2345	4	4
+Gerlachov	1099	2206	5	11
+Gemerský Milhosť	593	2288	0	1
+Gemerské Michalovce	438	2212	3	1
+Gemerské Dechtáre	248	2037	4	1
+Gemerská Panica	473	2350	4	4
+Gemerská Hôrka	535	2378	5	4
+Gemerček	318	1991	3	1
+Gemer	450	2316	5	1
+Gelnická Huta	817	2917	0	4
+Gelnica	856	2937	6	4
+Gánovce	1030	2328	5	11
+Fričovce	1017	2963	5	11
+Forbasy	1297	2611	0	11
+Filier	650	2059	0	1
+Filice	1028	2318	0	11
+Figa	399	2253	0	1
+Dvorníky	601	2840	0	4
+Dvorce	1083	2567	0	11
+Dúžava	351	1991	0	1
+Ďurkov	1241	2871	0	11
+Dulovo	374	2191	0	1
+Dúbrava	985	2847	0	11
+Dubovica	1136	2954	0	11
+Dubovec	293	2154	0	1
+Dubno	192	2002	0	1
+Držkovce	542	2236	0	1
+Drnava	639	2657	0	4
+Drňa	263	2116	0	1
+Drienovec	610	2947	0	4
+Drienčany	481	2072	0	1
+Dražice	437	2066	0	1
+Dravce	1020	2485	0	11
+Doščana	1367	2733	0	11
+Domanovce	960	2661	0	11
+Dolný Smokovec	1127	2251	0	11
+Dolinka	521	2299	0	1
+Dolina	1133	2733	0	11
+Levočská Dolina	1070	2607	0	11
+Doľany	1013	2656	0	11
+Dobšiná	821	2370	6	4
+Dobrá Vôľa	969	2783	0	4
+Dobrá	320	2101	0	1
+Dlhé Stráže	1027	2521	0	11
+Dlhá Ves	495	2439	0	4
+Dedinky	867	2379	0	4
+Debraď	651	2978	0	4
+Danišovce	950	2620	4	4
+Ďačov	1148	2929	0	11
+Čučma	692	2541	0	4
+Čoltovo	495	2375	0	4
+Číž	314	2280	0	1
+Čirč	1279	2924	5	11
+Čierna Lehota	717	2271	0	4
+Chyžnianská Voda	650	2200	0	1
+Chyžné	663	2201	0	1
+Chvalová	513	2177	0	1
+Chrasť nad Hornádom	927	2695	5	4
+Chrámec	279	2185	0	1
+Chorváty	565	2873	0	4
+Chmeľnica	1296	2730	0	11
+Chanava	336	2299	0	1
+Červený Kláštor	1393	2412	4	11
+Červená Skala	821	2136	0	1
+Čerťaž	1167	2733	0	11
+Čenčice	1024	2445	0	11
+Cakov	339	2225	0	1
+Bystrany	949	2760	6	4
+Bušovce	1218	2487	0	11
+Bukovinka	1042	2488	0	11
+Buglovce	986	2695	0	11
+Budzova	1267	2917	0	11
+Budulov	588	2992	0	4
+Budikovany	488	2088	0	1
+Brzotín	631	2496	0	4
+Brutovce	1086	2776	0	11
+Brusník	538	2153	0	1
+Brezovička	1129	2855	0	11
+Brezovica nad Torysou	1150	2850	0	11
+Bretka	488	2341	0	4
+Brdárka	767	2339	0	4
+Brádno	568	2017	0	1
+Bottovo	313	2150	0	1
+Borka	632	2764	0	4
+Bohúňvo	516	2383	0	4
+Bodoka	701	2833	0	4
+Blažov	1150	2750	0	11
+Bindt	871	2579	0	4
+Bijacovce	1024	2799	5	11
+Biele Vody	864	2397	0	4
+Betliar	703	2508	5	4
+Betlanovce	981	2390	4	4
+Belín	342	2109	0	1
+Behynce	422	2294	0	1
+Beharovce	1004	2813	0	11
+Bátka	379	2170	0	1
+Batizovce	1076	2185	0	11
+Barca	375	2230	0	1
+Baňa Lucia	722	2927	0	4
+Baňa	667	2517	0	4
+Baldovce	992	2714	0	11
+Bakta	392	2091	0	1
+Bajerovce	1214	2798	0	11
+Babínec	512	2005	0	1
+Arnutovce	979	2495	5	4
+Ardovo	532	2415	4	4
+Ardocska	533	2533	0	4
+Andrejovka	1288	2897	0	11
+Abrahamovce	1044	2439	4	11
+Abovce	319	2336	4	1
+Horná Ždáňa	569	750	0	1
+Nemce	762	1185	5	1
+Zvolenská Slatina	564	1260	0	1
+Zvolen	574	1153	7	1
+Zverín	833	800	0	17
+Župkov	525	630	5	1
+Zubrohlava	1445	1512	5	17
+Zuberec	1262	1615	5	17
+Zubák	1150	216	5	13
+Zorkovce	883	867	0	17
+Zombor	137	1447	0	1
+Zolná	600	1225	0	1
+Žofia	18	56	0	7
+Zlieň	1267	950	0	17
+Zliechov	952	435	4	13
+Zlatovce	904	8	0	13
+Zlatno	519	1819	0	1
+Zlatno	465	313	4	7
+Zlatníky	713	123	4	13
+Zlatna	551	1455	0	1
+Zlaté Moravce	386	401	6	7
+Žitná	766	351	0	13
+Žitavce	202	301	4	7
+Žirany	378	175	5	7
+Žilina	1223	739	7	17
+Žikava	444	382	4	7
+Žíhľava	223	1426	0	1
+Žigov Olvár	133	1002	0	7
+Zigovci	1227	288	0	13
+Žibritov	391	984	0	1
+Žiar nad Hronom	592	850	6	1
+Žiar	1131	1665	0	17
+Žemliare	148	604	0	7
+Zemiansky Vrbovok	335	1146	0	1
+Zemiansky Kvašov	1086	478	0	13
+Zemianske Mitice	820	118	0	13
+Zemianske Kostoľany	688	527	5	13
+Zemianska Závada	1058	500	0	13
+Zemianska Ludrová	1050	1333	0	17
+Zemianska Kotešová	1250	600	0	17
+Zemianska Dedina	1323	1515	0	17
+Žemberovce	258	740	0	7
+Želovce	124	1356	0	1
+Zelince	1400	567	0	17
+Želiezovce	51	654	6	7
+Železné	954	1394	0	17
+Železná Breznica	616	1013	0	1
+Zelené	432	1777	0	1
+Zdolžavina	500	617	0	1
+Ždiarik	772	1847	0	1
+Zbyňov	1121	649	0	17
+Zbrojníky	116	704	0	7
+Zborov nad Bystricou	1380	887	5	17
+Zbora	1184	282	0	13
+Zbehy	366	18	5	7
+Zázrivá	1275	1153	0	17
+Závozy	1433	950	0	17
+Závodie	1216	723	0	17
+Závažná Poruba	1054	1649	0	17
+Závadka nad Hronom	850	1912	0	1
+Závada	978	72	0	13
+Závada	824	358	0	13
+Závada	641	85	0	7
+Závada	337	452	0	7
+Závada	291	1488	0	1
+Záturčie	1092	918	0	17
+Zaťko	200	1117	0	1
+Zástranie	1243	818	0	17
+Žaškov	1172	1217	0	17
+Záskalie	1224	1296	0	17
+Záskalie	1136	517	4	13
+Žarnovická Huta	493	689	0	1
+Žarnovica	481	716	6	1
+Zárieč-Keblov	1262	642	0	17
+Zariečie	1184	243	4	13
+Zámostie	815	1441	0	1
+Zamarovce	911	50	5	13
+Zálubie	1350	517	0	17
+Zálogoš	67	517	0	7
+Zákopčie	1407	732	5	17
+Zaklepský Dvor	1167	433	0	13
+Zákamenné	1389	1293	6	17
+Záhrb	419	625	0	1
+Zahrabová	1200	1207	0	17
+Záhorčie	493	740	0	1
+Záhorce	112	1340	0	1
+Zádubnie	1241	772	0	17
+Zabzó	367	1883	0	1
+Zábrež	1194	1265	0	17
+Záborie	1037	984	0	17
+Žabokreky nad Nitrou	624	303	0	13
+Žabokreky	1024	924	0	17
+Zábiedovo	1321	1608	0	17
+Žabica	583	1617	0	1
+Zábava	408	1169	0	1
+Vystrkov	967	217	0	13
+Vystrkov	283	483	0	7
+Vysoká nad Kysucou	1379	544	5	17
+Vysoká	412	789	4	1
+Vysočany	679	319	3	13
+Vyšný Zadiel	1133	1500	0	17
+Vyšný Sliač	1056	1408	0	17
+Vyšný Skálnik	464	1964	0	1
+Vyšný Kubín	1184	1317	0	17
+Vyšné Vane	1364	861	0	17
+Vyšné Ráztoky	1100	1567	0	17
+Vyšné nad Hronom	163	584	0	7
+Vyšné Matiašovce	1165	1560	0	17
+Vyšné Malatíny	1054	1452	0	17
+Vyšná Revúca	909	1166	0	17
+Vyšná Labaja	1350	500	0	17
+Vyšná Korňa	1433	523	0	17
+Vyšná Boca	927	1753	0	17
+Vyškovce nad Ipľom	56	868	0	7
+Vyšehradné	887	669	0	13
+Vyhne	506	801	0	1
+Vydrovo	741	1655	0	1
+Vydrná	1207	254	4	13
+Východná	1059	1890	0	17
+Výčapy-Opatovce	411	82	5	7
+Výčapky	454	28	0	7
+Vrútky	1113	917	6	17
+Vrtižer	1150	468	0	13
+Vršek	1183	150	0	13
+Vršatské Podhradie	1065	154	4	13
+Vrícko	970	705	0	17
+Vrchteplá	1130	563	4	13
+Vrchrieka	1363	547	0	17
+Vrch Predmer	1478	564	0	17
+Vrchovany	947	546	0	13
+Vrbovka	91	1409	0	1
+Vrbovce nad Rimavicou	451	1959	0	1
+Vrbie	1100	1467	0	17
+Vrbica	1083	1617	0	17
+Vrbany	748	503	0	13
+Vranie	1258	741	0	17
+Vráble	244	308	6	7
+Vozokany nad Hronom	12	662	0	7
+Voznica	461	699	4	1
+V Oraviciach	1300	1750	0	17
+Volkovce	340	457	5	7
+Vlkolínec	1040	1278	2	17
+Vlkas	127	278	0	7
+Vlkanová	671	1146	5	1
+Vlčovo	578	1720	0	1
+Vlčkovo	763	206	0	13
+Vlašky	1098	1469	0	17
+Vlachy	1093	1478	0	17
+Vítkovce	576	97	0	7
+Vitanová	1355	1731	0	17
+Vitálišovce	1088	1650	0	17
+Visolaje	1067	363	5	13
+Višnové	1220	476	0	17
+Višňové	1161	784	5	17
+Vinice	100	467	0	7
+Vinica	117	1119	0	1
+Vígľašská Huta	490	1276	0	1
+Vígľaš	563	1303	0	1
+Vieska nad Žitavou	318	360	4	7
+Vieska-Bezdedov	1134	300	0	13
+Vieska	867	850	0	17
+Vieska	671	514	4	13
+Vieska	583	883	0	1
+Vieska	261	1467	0	1
+Vidosza	234	1897	0	1
+Vidiná	359	1654	0	1
+Víboch	367	1117	0	1
+Veterník	700	917	0	1
+Veterná Poruba	1109	1676	0	17
+Veselka	1421	503	0	17
+Veselé	120	608	0	7
+Velušovce	630	97	0	7
+Veľký Potok	1360	994	0	17
+Veľký Pesek	76	713	0	7
+Veľký Lom	338	1372	0	1
+Veľký Lapáš	291	181	5	7
+Veľký Kýr	182	157	5	7
+Veľký Krtíš	211	1350	6	1
+Veľký Kolačín	935	166	0	13
+Veľký Dvor	42	602	0	7
+Veľký Dubovec	117	367	0	7
+Veľký Cetín	220	191	5	7
+Veľký Čepčín	895	809	0	17
+Veľký Bysterec	1211	1285	0	17
+Veľké Zlievce	200	1456	0	1
+Veľké Zabre	283	1233	0	1
+Veľké Vozokany	321	412	4	7
+Veľké Uherce	607	441	0	13
+Veľké Teriakovce	433	1966	0	1
+Veľké Straciny	197	1398	0	1
+Šarovce	104	635	0	7
+Veľké Rovné	1291	584	6	17
+Veľké Pole	541	565	0	1
+Veľké Ostratice	645	280	0	13
+Veľké Lúky	866	230	0	13
+Veľké Lovce	62	339	0	7
+Veľké Kršteňany	645	412	0	13
+Veľké Krškany	213	675	0	7
+Veľké Kozmálovce	270	541	0	7
+Veľké Košecké Podhradie	979	312	0	13
+Veľké Jastrabie	1273	376	0	13
+Veľké Janíkovce	285	139	5	7
+Veľké Hoste	681	158	0	13
+Veľké Dvorany	556	75	0	7
+Veľké Dravce	346	1839	0	1
+Veľké Číky	67	100	0	7
+Veľké Chyndice	291	288	4	7
+Veľké Chrašťany	337	304	0	7
+Veľké Chlievany	703	230	0	13
+Veľké Bošany	583	283	0	13
+Veľké Borové	1198	1520	0	17
+Veľké Bielice	635	354	0	13
+Veľké Bedzany	606	153	0	7
+Veľká Ves nad Ipľom	79	1088	4	1
+Veľká Ves	382	1675	0	1
+Veľká Udiča	1167	400	0	13
+Veľká Suchá	431	1866	0	1
+Veľká Romháň	217	1717	0	1
+Veľká Maňa	156	289	0	7
+Veľká Lúka	630	1170	0	1
+Veľká Lehôtka	755	667	5	13
+Lehota pod Vtáčnikom	691	599	6	13
+Veľká Lehota	461	561	0	1
+Veľká Kotešová	1233	600	0	17
+Veľká Hradná	768	142	5	13
+Veľká Dolina	185	30	4	7
+Veľká Dolina	50	300	0	7
+Veľká Čierna	1091	591	0	17
+Veľká Čausa	778	696	4	13
+Veľká Čalomija	69	1201	0	1
+Veliká nad Ipľom	264	1619	0	1
+Veličná	1207	1247	0	17
+Velčice	414	304	5	7
+Večelkov	163	1935	0	1
+Važec	1060	1980	0	17
+Vavrišovo	1071	1762	0	17
+Vavrečka	1386	1466	0	17
+Vasiľov	1350	1385	0	17
+Varín	1202	871	6	17
+Vaňovka	1343	1352	0	17
+Valovna	484	1445	0	1
+Vaľkovo	469	1824	0	1
+Valentová	964	881	0	17
+Valentová	867	1136	0	1
+Valenga	1417	950	0	17
+Valča	1002	845	0	17
+Valaská Dubová	1141	1293	0	17
+Valaská Belá	888	395	0	13
+Valaská	808	1571	5	1
+Valacheje	600	417	0	13
+Valach	467	750	0	1
+Vajsov	383	1050	0	1
+Vajsková	825	1503	0	1
+Vajka nad Žitavou	217	285	0	7
+Utekáč	605	1804	5	1
+U Sykory	1383	833	0	17
+U Svinky	933	1333	0	17
+Ústie	1380	1584	0	17
+U Šimčiska	1467	867	0	17
+U Rovňanov	1433	683	0	17
+Urmínsky Majer	200	33	0	7
+Urmince	535	98	0	7
+Urbanová	433	1283	0	1
+Urban	549	516	0	1
+U Privary	1483	733	0	17
+U Potkana	933	1350	0	17
+Upohlav	1162	380	0	13
+Uňatín	296	1065	0	1
+Môce	860	1198	0	1
+U Medveďov	750	1617	0	1
+U Matíska	1467	817	0	17
+Úľany nad Žitavou	106	237	0	7
+Uľanka	784	1112	0	1
+U Kotyrov	1467	767	0	17
+Jergaly	864	1191	0	1
+Újazd	939	77	0	13
+Uhrovské Podhradie	764	379	0	13
+Uhrovec	749	338	0	13
+Uhorské	472	1749	0	1
+Uhorská Ves	1058	1682	0	17
+Uhliská	403	755	0	7
+Uhelné	1305	574	0	17
+U Hažov	1383	900	0	17
+U Gavlasov	1402	819	0	17
+U Galjerí	1267	917	0	17
+Uderiná	421	1608	0	1
+U Capkov	1500	850	0	17
+U Blažkov	1375	845	0	17
+Tvrdošovce	94	67	6	7
+Tvrdošín	1337	1556	6	17
+Tvrdomestice	637	132	0	7
+Tvarožná	1109	1470	0	17
+Tužina	895	616	5	13
+Turzovka	1404	623	6	17
+Turová	599	1054	0	1
+Turkov	1367	607	0	17
+Turík	1108	1383	0	17
+Turiepolské Lazy	417	1300	0	1
+Turie Pole	400	1333	0	1
+Turie	1149	750	0	17
+Turíčky	452	1669	0	1
+Turčiansky Svätý Peter	1031	889	0	17
+Turčiansky Svätý Michal	885	863	0	17
+Turčianske Teplice	862	860	6	17
+Turčianske Kľačany	1116	949	5	17
+Turčianky	581	322	0	13
+Turany	1118	1040	6	17
+Tupá	111	892	0	7
+Tunežice	1027	278	0	13
+Tuhár	429	1505	0	1
+Tuchyňa	1041	218	5	13
+Tryznovský	617	517	0	13
+Trubín	617	785	0	1
+Trubiansky	33	517	0	7
+Trstie	1039	437	0	13
+Trstené	1112	1619	0	17
+Trstená	1361	1612	6	17
+Trpín	625	1352	0	1
+Trpín	297	1140	0	1
+Trnovo	1016	859	0	17
+Trnové	1192	787	0	17
+Trnie	605	1035	0	1
+Trnavy	614	1389	0	1
+Trnavá Hora	590	954	0	1
+Tri Vody	727	1505	0	1
+Tri Duby	640	1140	0	1
+Trhyňa	62	716	0	7
+Trhanová	927	780	0	17
+Trenčín	895	44	7	13
+Trenčianske Teplice	911	167	6	13
+Trenčianske Jastrabie	801	109	5	13
+Trenčianske Biskupice	881	24	0	13
+Trenčianska Turná	851	20	5	13
+Trenčianska Teplá	937	117	0	13
+Trenč	224	1579	0	1
+Trebušovce	118	1195	0	1
+Trebule	1342	426	0	17
+Trebuľa	613	1099	0	1
+Trebostovo	1025	861	0	17
+Trebichava	822	301	0	13
+Trebeľovce	284	1714	0	1
+Trávnica	140	339	0	7
+Tovarníky	578	143	0	7
+Topoľčianky	416	413	5	7
+Topoľčany	564	167	7	7
+Tomčany	1062	943	0	17
+Tomášovce	371	1621	0	1
+Toma	550	583	0	1
+Točnica	413	1642	0	1
+Tlmače	289	532	5	7
+Tlmač	116	116	0	7
+Tlachačovia	1284	1102	0	17
+Tisovník	517	1583	0	1
+Tisovec	677	1944	5	1
+Tisove	1249	201	0	13
+Timoradza	812	235	0	13
+Tešmák	63	984	0	7
+Tesáre nad Žitavou	333	367	0	7
+Tesáre	602	87	0	7
+Teren	477	896	0	1
+Terchová	1259	1029	6	17
+Terany	180	893	0	1
+Teplička nad Váhom	1224	800	6	17
+Podhorie	499	919	4	1
+Temeš	869	477	0	13
+Telince	230	369	4	7
+Tekovský Hrádok	168	552	0	7
+Hontianske Trsťany	208	804	0	7
+Tekovské Nemce	356	530	5	7
+Tekovské Lužianky	101	546	0	7
+Tekovské Lužany	99	538	5	7
+Tekovská Nová Ves	273	632	0	7
+Tekovská Breznica	386	619	0	1
+Tehla	184	386	0	7
+Tauszova Samota	350	1650	0	1
+Tataria	1300	867	0	17
+ťapešovo	1374	1446	0	17
+Táňovo	532	1624	0	1
+Tajov	746	1070	4	1
+Tajná	265	363	4	7
+Tachty	155	1941	0	1
+Tabernaus	550	617	0	1
+Szépbokor	367	1933	0	1
+Sykoria	1300	950	0	17
+Svrčinovec	1481	796	5	17
+Švošov	1124	1198	0	17
+Svodov	83	650	0	7
+Svinský Dvor	50	150	0	7
+Svinná	788	164	5	13
+Svetlá	450	1900	0	1
+Sverepec	1080	408	0	13
+Svederník	1265	647	5	17
+Svätý Ondrej nad Hronom	800	1386	0	1
+Svätý Michal nad Žitavou	186	284	0	7
+Martin nad Žitavou	394	357	4	7
+Svätý Kríž	1050	1533	5	17
+Svätý Kríž	271	656	0	7
+Svätý Jur nad Hronom	127	630	0	7
+Jakub	768	1136	0	1
+Svätý ďur	950	850	0	17
+Svätý Beňadik	348	564	0	1
+Svätý Anton	419	940	5	1
+Svätuša	109	335	0	7
+Svätoplukovo	228	56	5	7
+Svätojurský Dvor	133	650	0	7
+Sväté Kríže	367	1833	0	1
+Svätá Túreň	433	1917	0	1
+Svatá Sidonie	1054	83	0	0
+Svätá Helena	1050	967	0	17
+Svarín	1011	1853	0	17
+Šváb	401	1016	0	1
+Šútovo	1150	1083	0	17
+Šutovce	802	537	0	13
+Sušany	413	1891	0	1
+Šurice	234	1914	0	1
+Šurianky	422	23	4	7
+Šurany	86	184	6	7
+Sülyk Puszta	167	1250	0	1
+Súľov-Hradná	1148	590	5	17
+Súlovce	464	168	0	7
+Sulov	1500	550	0	17
+Súľov	1165	589	0	17
+Šulci	1417	650	0	17
+Hruboňovo	443	26	4	7
+Sulanovci	490	1501	0	1
+Šuľa	359	1410	0	1
+Šuľ	357	1411	0	1
+Šuja	1069	629	0	17
+Sudovský Dvor	67	633	0	7
+Súdovce	211	835	0	1
+Sudince	213	873	0	1
+Suché Brezovo	309	1358	0	1
+Sucháň	314	1222	0	1
+Suchá Hora	1366	1790	0	17
+Suchá	1333	767	0	17
+Sučany	1100	991	6	17
+Stupné	1193	441	0	13
+Stukove	1367	1050	0	17
+Studničná	1135	1266	0	17
+Studená	160	1960	0	1
+Strmé	460	1339	0	1
+Striebornica	751	349	0	13
+Streženice	1108	306	5	13
+Strelníky	723	1392	5	1
+Strelenka	1186	144	0	13
+Stredný Sliač	1061	1385	0	17
+Stredný And	132	547	0	7
+Stredné Turovce	110	946	0	7
+Stredné Plachtince	226	1292	0	1
+Stredné Malatíny	1058	1456	0	17
+Stredná Revúca	921	1178	0	17
+Strečno	1188	864	0	17
+Štrbkovci	890	417	0	13
+Strážov	1235	704	0	17
+Strážisko	1191	338	0	13
+Stráža	1226	908	4	17
+Stránske	1120	707	0	17
+Stráňavy	1171	822	0	17
+Stožok	529	1358	0	1
+Stošice	1075	1670	0	17
+Štoliansko	569	1567	0	1
+Štiavnik	1238	467	6	17
+Štiavnické Bane	439	856	5	1
+Štiavnička	1086	1023	0	17
+Štiavnička	1069	1342	0	17
+Štiavnička	804	1551	0	1
+Stará dedina	30	422	0	7
+Štefanova	1234	1066	0	17
+Štefankov	550	667	0	1
+Stavinovia	1400	750	0	17
+Stavanie	815	373	0	13
+Staškov	1421	687	5	17
+Starý Tekov	245	537	0	7
+Starý Hrádok	151	639	0	7
+Starý Hájnik	533	0	0	7
+Starý Dvor	1229	1034	0	17
+Starovec	1200	517	0	17
+Staré Hory	839	1115	4	1
+Stará Kremnička	605	889	0	1
+Stará Huta	731	33	0	13
+Stará Huta	600	1000	0	1
+Stará Huta	475	1348	0	1
+Stará Huta	425	578	0	1
+Stará Černová	1091	1264	0	17
+Stará Bystrica	1347	949	5	17
+Stará Bašta	181	1945	0	1
+Stankovany	1142	1174	0	17
+Štampoch	389	780	0	1
+Srnosiete	566	892	0	1
+Srnkovo	846	1747	0	1
+Srňacie	1201	1365	0	17
+Šrámkovci	880	376	0	13
+Špania Dolina	808	1134	4	1
+Somorovejsa	758	492	0	13
+Šoltýska	581	1747	0	1
+Solka	867	654	0	13
+Solčianky	620	202	0	7
+Solčany	538	203	0	7
+Sokolníky	383	109	5	7
+Sokolče	1083	1500	0	17
+Sokol	976	288	0	13
+Socovce	951	867	0	17
+Soblahov	864	73	5	13
+Snohy	629	1549	0	1
+Snežnica	1265	787	5	17
+Smrečany	1119	1652	0	17
+Smelákovci	543	695	0	1
+Slovenské Pravno	909	759	0	17
+Slovenské Kľačany	264	1449	0	1
+Slovenské Ďarmoty	91	1296	4	1
+Slovenská Ľupča	765	1275	5	1
+Slovany	972	823	0	17
+Slovákov	444	1327	0	1
+Slopná	1049	406	0	13
+Sloboda	500	1417	0	1
+Sliačková	500	1367	0	1
+Liptovské Sliače	1063	1392	5	17
+Sliačany	875	1205	0	1
+Sliač	617	1137	6	1
+Slezina	1300	400	0	17
+Šlesarovia	1250	967	0	17
+Slepčany	310	340	5	7
+Slavnica	999	179	5	13
+Slatinské Lazy	499	1308	0	1
+Slatinné Kúpele	133	1383	0	1
+Slatinka nad Bebravou	846	241	0	13
+Slatinka	555	1210	0	1
+Slatinka	350	1700	0	1
+Slatina nad Bebravou	837	264	0	13
+Slatina	146	900	0	7
+Slaská	659	837	0	1
+Slanica	1401	1510	0	17
+Slanec	567	1518	0	1
+Slaná Lehota	455	1803	0	1
+Skýcov	503	421	5	7
+Skurová	1431	610	0	17
+Skubín	738	1105	0	1
+Škriavník	180	1290	0	1
+Skorinsko	157	1063	0	1
+Skliarovo	584	1454	0	1
+Sklené Teplice	528	862	0	1
+Sklené	786	829	0	17
+Sklená Huta	600	1533	0	1
+Sklabinský Podzámok	1052	1027	0	17
+Sklabiňa	1045	1003	0	17
+Sklabiná	158	1358	0	1
+Škarbov Dvor	567	600	0	1
+Skalka nad Váhom	926	70	5	13
+Skalité	1497	897	6	17
+Skalisko	582	1545	0	1
+Skala	916	68	0	13
+Skačany	662	382	0	13
+Sizrovna	1467	767	0	17
+Sitno	400	900	0	1
+Sitnianska Lehôtka	322	955	0	1
+Sitnianska	436	897	0	1
+Šišov	657	179	0	13
+Sirotov	1500	833	0	17
+Široké Lúky	404	1067	0	1
+Široká Lúka	370	888	0	1
+Široká	517	1100	0	1
+Siriny	593	1080	0	1
+Širákov	149	1186	4	1
+Šípok	607	420	0	13
+Šipkova	1292	1081	0	17
+Šipkov	853	295	0	13
+Sindel’né	1317	600	0	17
+Šimova Samota	310	1663	0	1
+Šimaškovia	1350	900	0	17
+Sihla	657	1647	0	1
+Sihelné	1508	1412	0	17
+Sielnica	633	1112	0	1
+Šíd	275	1879	5	1
+Sichli	1450	750	0	17
+Setechov	1258	493	0	17
+Senohradské Lazy	374	1220	0	1
+Senohrad	358	1198	0	1
+Senné	310	1396	0	1
+Senica	750	1189	0	1
+Semeteš	1359	578	0	17
+Semerovo	11	352	0	7
+Selišt’any	93	1335	0	1
+Selce	763	1203	5	1
+Selce	457	1876	0	1
+Selce	256	1043	0	1
+Selce	233	1383	0	1
+Selany	157	1190	0	1
+Sedmerovec	1014	174	4	13
+Sedliacka Dubová	1260	1430	0	17
+Sečnová	1350	583	0	17
+Sečianky	95	1080	4	1
+Seč	821	502	4	13
+Šebešt’anová	1159	460	0	13
+Sebeslavce	953	945	0	17
+Sebedruzka Mokrišarie	900	333	0	13
+Sebedražie	729	623	5	13
+Sebedín	634	1241	0	1
+Sebechleby	275	952	0	1
+Sazdice	88	797	0	7
+Šávol’	305	1827	0	1
+Savčina	1021	236	0	13
+Šatina	1355	510	0	17
+Šášovské Podhradie	576	899	0	1
+Sásová	755	1157	0	1
+Sása	436	1134	0	1
+Sarvašovci	533	1483	0	1
+Santovka	157	767	0	7
+Sándorhalma	230	467	0	7
+Šándor	17	733	0	7
+Sampor	629	1201	0	1
+Šalov	3	707	0	7
+Šalková	738	1217	0	1
+Salatín	1070	1155	0	17
+Salajka	545	1753	0	1
+Šajbov	484	572	0	1
+Šahy	74	949	6	7
+Sádok	560	263	0	13
+Sádočné	1019	544	0	13
+Rychtárovce	1265	279	0	13
+Richtárová	828	1133	0	1
+Rybové	1433	567	0	17
+Rybník	293	562	0	7
+Rybárpole	1087	1280	0	17
+Rybáre	612	1152	0	1
+Rybany	666	259	0	13
+Ružový Dvor	155	122	0	7
+Ružomberok	1075	1308	7	17
+Ružiná	430	1552	0	1
+Rusniak	367	1117	0	1
+Rusnáci	900	367	0	13
+Ruskovce	744	192	0	13
+Rudno nad Hronom	427	686	0	1
+Rudno	886	745	0	17
+Rudnianska Lehota	808	460	0	13
+Rudlová	754	1162	0	1
+Rudinská	1315	718	5	17
+Rudinka	1272	751	4	17
+Rudina	1289	735	5	17
+Rudica	602	508	0	13
+Rudica	584	451	0	13
+Rožňové Mitice	808	116	0	13
+Rožňová Neporadza	818	149	0	13
+Rozina	59	589	0	7
+Rovne	1459	890	0	17
+Rovňany	449	1740	0	1
+Rovnajovna	1450	617	0	17
+Rovńa	398	926	0	1
+Rosina	1183	767	5	17
+Rohožnica	305	443	0	7
+Rohožnica	211	465	0	7
+Rimavské Zalužany	501	1935	0	1
+Rimavské Brezovo	538	1957	0	1
+Rimavská Píla	649	1944	0	1
+Rimavská Lehota	513	1906	0	1
+Rimavská Baňa	512	1941	0	1
+Rimavica	517	1900	0	1
+Rieka	1256	220	0	13
+Riečnica	1325	1076	0	17
+Riečky	285	1313	0	1
+Riečka	756	1077	5	1
+Revištské Podzámčie	522	720	0	1
+Revišné	1220	1241	0	17
+Repište	516	847	0	1
+Repisko	467	767	0	1
+Reksale	1383	567	0	17
+Ráztoky	1340	545	0	17
+Ráztoka	1315	420	0	17
+Ráztoka	1292	282	0	13
+Ráztoka	820	1401	0	1
+Ráztočno	769	759	5	13
+Ratkovo	1133	1083	0	17
+Maršová-Rašov	1181	512	5	17
+Rárospuszta	209	1545	0	1
+Rapovce	274	1682	0	1
+Rakša	882	883	0	17
+Rakovo	989	882	0	17
+Rakovec	793	367	0	13
+Rakovec	289	1004	0	1
+Raková	1445	738	6	17
+Rajnohov Štál	501	551	0	1
+Rajecké Teplice	1127	687	5	17
+Rajecká Lesná	1044	636	0	17
+Rajec	1089	640	6	17
+Rajčany	610	234	0	7
+Radzovce	221	1829	0	1
+Radvaň	722	1134	0	1
+Radôstka	1319	939	5	17
+Radoľa	1294	792	5	17
+Radobica	583	502	0	13
+Radiša	776	345	0	13
+Radava	94	304	0	7
+Račice	708	458	0	13
+Rabčice	1507	1524	0	17
+Rabča	1486	1476	6	17
+Pusté	735	1687	0	1
+Pustatina Záhrada	631	55	0	7
+Pustatina Rozmarín	7	754	0	7
+Pustatina Jager	310	175	0	7
+Pustatina Čuda	224	651	0	7
+Pusta Sakáloš	164	1294	0	1
+Pusta Potok	135	843	0	7
+Pusta Paula	100	767	0	7
+Pupeovci	1226	377	0	13
+Pukanec	354	724	0	7
+Pucov	1218	1379	0	17
+Púchov	1125	326	6	13
+Pšurnovice	1241	517	0	17
+Pstruša	545	1320	0	1
+Psiare	329	554	0	1
+Pružina	1016	480	5	13
+Prusy	760	261	0	13
+Pruské	1026	213	5	13
+Prša	301	1791	0	1
+Prostredný Vadičov	1261	865	0	17
+Prostredničianské Lazy	250	1300	0	1
+Môlča	716	1228	4	1
+Prostredná Boca	950	1767	0	17
+Prosné	1182	390	0	13
+Prosiek	1146	1502	0	17
+Pronayovská	350	1683	0	1
+Prochot	609	708	0	1
+Prislop	1233	1033	0	17
+Prilesie	1156	203	0	13
+Príles	951	135	0	13
+Prílepy	359	418	0	7
+Príhondra	517	1583	0	1
+Prievidza	774	628	7	13
+Prieloh	229	1540	0	1
+Priekopa	1100	933	0	17
+Priechod	783	1235	5	1
+Pribylina	1099	1794	5	17
+Príbovce	1001	883	0	17
+Príboj	332	1414	0	1
+Pribiš	1221	1405	0	17
+Prestavlky	587	758	0	1
+Preseľany nad Ipľom	71	911	0	7
+Preseľany	451	99	0	7
+Prenčov	358	925	4	1
+Prelač	1476	721	0	17
+Prejta	975	210	0	13
+Predmier	1199	533	5	17
+Predmerská	1417	600	0	17
+Predhorie	1001	485	0	13
+Predajná	817	1461	0	1
+Prečín	1084	521	0	13
+Praznovce	567	210	0	7
+Praznov	1107	503	0	13
+Pravotice	683	292	0	13
+Pravica	317	1458	0	1
+Pravenec	856	649	5	13
+Prašnica	875	1134	0	1
+Prašice	643	111	0	7
+Praha	363	1509	3	1
+Požehy	846	811	0	17
+Pozba	115	387	0	7
+Povrazník	716	1364	4	1
+Povina	1312	810	5	17
+Považský Chlmec	1241	721	0	17
+Považské Podhradie	1135	452	0	13
+Považská Teplá	1142	475	0	13
+Považská Bystrica	1122	422	7	13
+Považan	483	783	0	1
+Pôtor	234	1421	0	1
+Potok	1112	1448	0	17
+Porúbka	1154	726	0	17
+Poruba	1196	1260	0	17
+Poruba	832	591	5	13
+Porečia	1400	1300	0	17
+Poniky	712	1293	5	1
+Ponická Huta	691	1303	0	1
+Pondelok	431	1852	0	1
+Pominovec	1002	194	0	13
+Poluvsie	1131	713	0	17
+Poluvsie	845	640	0	13
+Poltár	431	1794	6	1
+Polomka	852	1852	5	1
+Poloma	418	1105	0	1
+Poločáre	1367	800	0	17
+Poľný Kesov	165	67	4	7
+Polievkovia	1380	695	0	17
+Polichno	405	1497	0	1
+Polianky	612	1690	0	1
+Polianka	866	1223	0	1
+Polgrúň	1445	667	0	17
+Polerieka	937	783	0	17
+Pokryváč	1203	1394	0	17
+Pohronská Polhora	757	1793	0	1
+Pohranice	331	179	5	7
+Podžiar	1253	389	0	13
+Podzávoz	1458	777	0	17
+Podzámčok	503	1113	0	1
+Podvysoká	1413	665	5	17
+Podvažie	1168	471	0	13
+Podvažie	1013	224	0	13
+Podtureň	1053	1694	0	17
+Pod Stenámi	1300	850	0	17
+Pod Skalku	483	1283	0	1
+Podskalka	462	1145	0	1
+Podskalie	1045	455	0	13
+Podrečany	404	1599	0	1
+Podmanín	1111	491	0	13
+Podlysec	484	1237	0	1
+Podlužany	773	237	0	13
+Podlužany	254	606	0	7
+Podlužany	102	1325	0	1
+Podlavice	742	1106	0	1
+Podkriváň	511	1459	0	1
+Podkonice	800	1258	5	1
+Podkánová	815	1100	0	1
+Podjaškov	1217	417	0	13
+Podhradie	1086	1055	0	17
+Podhradie	685	634	4	13
+Podhradie	661	52	0	7
+Podhorskovia	1263	1094	0	17
+Podhorie	1172	644	0	17
+Podhorie	1038	316	0	13
+Podhorie	1015	160	0	13
+Podholie	841	1751	0	1
+Pod Dielom	433	1417	0	1
+Podbrezová	809	1526	6	1
+Podbiel	1308	1485	0	17
+Podbanské	1147	1907	0	17
+Počúvadlo	366	833	3	1
+Pochabany	691	144	0	13
+Počarová	1070	514	0	13
+Pôbišov	833	1767	0	1
+Ploštín	1056	1606	4	17
+Pliešovské Lazy	417	1233	0	1
+Pliešovce	426	1156	0	1
+Plevník	1169	497	0	13
+Plešivá	1267	1181	0	17
+Pleš	231	1749	0	1
+Plavé Vozokany	71	466	0	7
+Plášťovce	159	978	0	7
+Pláne	1294	507	0	17
+Plachtinské Lazy	249	1241	0	1
+Pivnice	300	967	0	1
+Pitelová	603	926	0	1
+Pišovci	533	617	0	1
+Pinczék	17	800	0	7
+Pinciná	359	1763	0	1
+Píla Kľak	650	683	0	13
+Píla	522	592	0	1
+Píla	483	1504	0	1
+Piková	9	62	0	7
+Piešť	509	1410	0	1
+Piesok	814	1559	0	1
+Piesky	819	1126	0	1
+Piesky	470	379	0	7
+Piechov	983	150	0	13
+Pežerne	112	743	0	7
+Petrovice	1258	523	5	17
+Petrova Lehota	870	174	4	13
+Petrová	590	1702	0	1
+Peťovka	854	161	0	13
+Peťová	683	1150	0	1
+Peťov	109	1501	0	0
+Petercovo	422	1397	0	1
+Peres Pusta	27	497	0	7
+Pereš Majer	100	400	0	7
+Pereš	26	498	0	7
+Peklo	750	1417	0	1
+Peklina	1204	652	0	17
+Pecho v Laze	1133	367	0	13
+Pečenice	298	771	0	7
+Pečeňany	675	227	0	13
+Pažiť	631	434	0	13
+Pavúci	1150	167	0	13
+Pavlusi	1371	728	0	17
+Pavlova Ves	1129	1584	0	17
+Pavčina Lehota	1033	1564	0	17
+Paulo	367	1150	0	1
+Paučica	650	517	0	13
+Patkôš	196	913	0	1
+Paština Závada	1210	643	0	17
+Paseky	584	1646	0	1
+Partizánske	629	385	7	13
+Partizánska ľupča	1065	1435	0	17
+Parovské Háje	285	14	0	7
+Párnica	1194	1198	5	17
+Parížovce	1117	1517	0	17
+Papradno	1230	412	5	13
+Papajci	1350	433	0	17
+Pánisie	883	433	0	13
+Panické Dravce	285	1653	0	1
+Paňa	233	228	4	7
+Palúdzka	1082	1596	0	17
+Paludza	1083	1533	0	17
+Pálova Pusta	0	333	0	7
+Pálháza	133	1233	0	1
+Palárikovo	44	72	6	7
+Pajty	217	1017	0	1
+Pajty	217	1000	0	1
+Pajty	183	1083	0	1
+Pagaňovce	1225	329	0	13
+Ozdín	470	1684	0	1
+Ožďany	378	1892	0	1
+Ovčiarsko	1224	665	0	17
+Otrhánky	694	207	0	13
+Otilia	650	1683	0	1
+Ostrý Grúň	569	664	0	1
+Ostré	1339	717	0	17
+Ostrá Lúka	545	1052	0	1
+Osrblie	756	1525	0	1
+Oslany	631	470	0	13
+Oškerda	1277	768	0	17
+Oselnica	1356	1110	0	17
+Oščadnica	1436	882	6	17
+Osádka	1185	1388	0	17
+Osada	1433	1600	0	17
+Orovnica	388	594	0	1
+Orlovský Dvor	1117	433	0	13
+Orlové	1129	428	0	13
+Orgoňovci	1246	345	0	13
+Oremov Laz	399	1256	0	1
+Oravský Podzámok	1259	1357	5	17
+Oravský Biely Potok	1286	1555	0	17
+Oravské Veselé	1466	1383	5	17
+Oravské Hámre	1417	1600	0	17
+Oravská Polhora	1527	1441	6	17
+Oravská Lesná	1368	1184	5	17
+Oravica	1383	1283	0	17
+Oravce	685	1263	4	1
+Oponice	469	146	0	7
+Opava	196	1177	3	1
+Opatská Pustatina	350	1950	0	1
+Opatovská Nová Ves	114	1278	0	1
+Opátove Moravce	186	845	0	1
+Opatovce nad Žitavou	399	420	0	7
+Opatovce nad Nitrou	764	572	5	13
+Opatová	913	93	0	13
+Opatová	341	1677	0	1
+Opatová	284	651	0	7
+Ondrochov	126	182	0	7
+Ondrejovce	138	519	0	7
+Ondrejkov	1350	967	0	17
+Ondrašová	942	807	0	17
+Omšenie	901	226	5	13
+Omastiná	778	388	0	13
+Olováry	153	1410	0	1
+Oleta	1417	700	0	17
+Olešná	1424	676	5	17
+Okrut	1150	383	0	13
+Očová	600	1288	0	1
+Ochodnica	1349	790	5	17
+Ochlanka	1333	383	0	17
+Obyce	427	456	5	7
+Obsolovce	501	15	0	7
+Obracaníkovia	1367	500	0	17
+Obeckov	170	1332	0	1
+Nýrovce	25	582	0	7
+Nozdrovice	1014	279	0	13
+Nozdrkovce	876	2	0	13
+Nový Vadalmáš	33	443	0	7
+Nový Tekov	247	517	0	7
+Nový Svet	777	1128	0	1
+Nový Svet	561	1611	0	1
+Nový Svet	250	950	0	1
+Nový Svet	99	148	0	7
+Nový Sad	322	1813	0	1
+Nový Majer	158	23	0	7
+Nový Majer	83	333	0	7
+Nový Dvor	309	1080	0	1
+Nový Dvor	89	860	0	7
+Nový Dvor	56	143	0	7
+Novoť	1429	1265	5	17
+Novoť	1217	1550	0	17
+Nové Rastislavice	130	99	0	7
+Nové Mlyny	619	70	0	7
+Nová Ves nad Žitavou	290	323	5	7
+Nová Ves	1033	250	0	13
+Nová Ves	169	1366	0	1
+Nová Lehota	673	734	0	13
+Nováky	711	534	6	13
+Nová Dubnica	935	146	6	13
+Nová Bystrica	1345	1014	5	17
+Nová Baňa	423	640	6	1
+Nosice	1130	356	0	13
+Norovce	631	181	0	7
+Nolčovo	1108	1079	0	17
+Nižný Sliač	1070	1387	0	17
+Nižný Skálnik	454	1971	0	1
+Nižný Petrovec	385	1753	0	1
+Nižný Kelčov	1398	490	0	17
+Nižné Ráztoky	1100	1550	0	17
+Nižné Matiašovce	1153	1546	0	17
+Nižné Malatíny	1069	1459	0	17
+Nižná Revúca	933	1209	0	17
+Nižná Labaja	1350	482	0	17
+Chylovci	1407	542	0	17
+Nižná Boca	948	1769	0	17
+Nižná	1310	1524	6	17
+Nitriansky Hrádok	71	205	0	7
+Nitrianske Sučany	734	468	0	13
+Nitrianske Rudno	795	477	0	13
+Nitrianske Pravno	868	634	5	13
+Nitrianske Hrnčiarovce	333	128	5	7
+Nitrianska Streda	518	175	0	7
+Nitra nad Ipľom	318	1774	0	1
+Nitra	308	85	7	7
+Nimnica	1140	357	4	13
+Nikelberg	383	1067	0	1
+Nežitovce	1117	1500	0	17
+Nezbudská Lúčka	1174	868	0	17
+Nevoľné	671	944	0	1
+Nevidzany	843	487	0	13
+Nevidzany	285	378	4	7
+Neverice	367	275	4	7
+Nesluša	1318	742	5	17
+Neresnica	435	1192	0	1
+Nenince	146	1260	0	1
+Nemšová	967	119	6	13
+Nemečky	673	117	0	7
+Nemecká Huta	406	562	0	7
+Nemecká	813	1415	5	1
+Nemecká	567	1447	0	1
+Nemcovo	817	767	0	17
+Nemčiňany	309	451	4	7
+Nemčice	555	119	0	7
+Neklen	534	1750	0	1
+Nedožery-Brezany	824	645	5	13
+Nedelište	391	1415	0	1
+Nededza	1222	836	0	17
+Nedašovce	669	314	0	13
+Nedanovce	594	296	0	13
+Necpaly nad Nitrou	786	643	0	13
+Necpaly	987	966	0	17
+Navojovce	649	364	0	13
+Na Starom Majeri	1133	183	5	13
+Námestovo	1408	1480	6	17
+Na Háj	965	299	0	13
+Nadomlin	1300	1500	0	17
+Na Dolinkách	467	1233	0	1
+Nadlice	623	247	0	13
+Nádaš	341	386	0	7
+Na Breh	1433	867	0	17
+Mýto pod Ďumbierom	852	1632	4	1
+Mýtne Ludany	164	664	0	7
+Mýtna Nová Ves	485	107	0	7
+Mýtna	468	1552	0	1
+Mútne	1462	1320	5	17
+Müller	545	510	0	1
+Muľka	279	1701	0	1
+Muľa	192	1526	0	1
+Mučín	244	1703	0	1
+Mraznica	993	359	0	13
+Mranov	1417	817	0	17
+Mračkov	1358	667	0	17
+Mozolovci	515	1137	0	1
+Motyčky	861	1170	3	1
+Môťvá	567	1150	0	1
+Mostište	1171	307	0	13
+Moštenica	808	1290	4	1
+Mošovce	909	885	5	17
+Moškovec	944	828	0	17
+Morovno	756	740	4	13
+Monosza	233	1867	0	1
+Mokraď	1233	1303	0	17
+Mojzesovo	133	233	5	7
+Mojtín	986	402	4	13
+Mojšova Lúčka	1195	811	0	17
+Mojš	1199	821	0	17
+Mojmírovce	207	66	5	7
+Mojín	342	1972	0	1
+Mogdove	483	733	0	1
+Modrý Kameň	241	1335	5	1
+Modlatín	1262	355	0	13
+Modlatín	1250	317	0	13
+Moderštôlňa	433	817	0	1
+Močiar	542	946	4	1
+Močiar	348	1243	0	1
+Mochovce	265	450	0	7
+Mnichova Lehota	836	61	5	13
+Mlynský Sek	111	173	0	7
+Mlynárce	310	46	0	7
+Tesárske Mlyňany	334	354	5	7
+Mlinčan	1317	533	0	17
+Mláky	597	1672	0	1
+Mládzovo	438	1704	0	1
+Mladoňov	1251	239	0	13
+Mladá Hora	295	941	0	1
+Mišúty	881	1232	0	1
+Mistríky	872	1236	0	1
+Milošová	1463	763	0	17
+Milochov	1138	383	0	13
+Mikušovce	1064	207	5	13
+Mikušovce	302	1685	0	1
+Mikula	68	662	0	7
+Mikšová	1191	505	0	17
+Mikova Ves	300	333	0	7
+Mikluše	1258	249	0	13
+Miezgovce	721	312	0	13
+Mičianovia	1283	1000	0	17
+Michalský Majer	183	250	0	7
+Michalová	768	1781	0	1
+Michalková	509	1155	0	1
+Michalie	900	400	0	13
+Mestečko	1173	260	4	13
+Mešťáci	1000	0	0	13
+Mešovka	197	1369	0	1
+Merovce	167	898	0	1
+Melek	202	328	4	7
+Melecký Dvor	198	348	0	7
+Méhes Pusta	100	33	0	7
+Medzihradné	1204	1311	0	17
+Medzibrodie nad Oravou	1235	1342	0	17
+Medzibrod	794	1354	5	1
+Medvedzie	1330	1545	0	17
+Medvecké	155	577	0	7
+Medovarce	235	1003	0	1
+Medné	1086	289	6	13
+Mechenice	376	120	0	7
+Mazuria	1317	917	0	17
+Mažgutovia	1244	993	0	17
+Max	567	550	0	13
+Mastinec	417	1083	0	1
+Mašková	333	1564	0	1
+Marušová	236	522	0	7
+Martinová	202	282	4	7
+Martinci	1350	367	0	0
+Martinček	1092	1339	0	17
+Martin	1067	924	7	17
+Mařová	1185	526	0	17
+Markovec	1100	400	0	13
+Marianská Čalaď	68	372	0	7
+Maria	33	400	0	7
+Marček	1264	675	0	17
+Mankovce	428	327	4	7
+Malý Valkáz	133	283	0	7
+Malý Pesek	99	715	0	7
+Malý Málaš	67	550	0	7
+Malý Lapáš	300	182	5	7
+Malý Kýr	167	167	0	7
+Malý Krtíš	190	1351	0	1
+Malý Kolačín	938	172	0	13
+Malý Kiar	181	677	0	7
+Malý Jatov	125	8	0	7
+Malý Dvor	47	566	0	7
+Malý Cetín	240	177	4	7
+Malý Čepčín	903	839	0	17
+Malý Bysterec	1214	1273	0	17
+Malužiná	980	1769	0	17
+Malinovec	149	777	0	7
+Malinová	854	614	5	13
+Málinec	498	1682	5	1
+Malé Zlievce	180	1446	0	1
+Malé Vozokany	309	398	4	7
+Malé Uherce	620	404	0	13
+Malé Teriakovce	439	1975	0	1
+Malé Straciny	210	1415	0	1
+Malé Ostratice	651	272	0	13
+Malé Lednice	1069	573	0	13
+Malé Kršteňany	639	428	0	13
+Malé Krškany	218	668	0	7
+Malé Kozmálovce	274	512	0	7
+Košecké Podhradie	973	306	5	13
+Malé Jastrabie	1267	367	0	13
+Malé Hoste	697	139	0	13
+Malé Dvorany	565	69	0	7
+Malé Dáľovce	241	1596	0	1
+Malé Chyndice	303	286	4	7
+Malé Chrašťany	322	305	0	7
+Malé Chlievany	722	239	0	13
+Malé Bošany	583	283	0	13
+Malé Borové	1227	1533	0	17
+Malé Bielice	631	332	0	13
+Malé Bedzany	592	176	0	7
+Malá Udiča	1167	400	0	13
+Malá Turá	142	587	0	7
+Malatiná	1186	1433	0	17
+Málaš	53	527	0	7
+Malá Romháň	233	1717	0	1
+Malá Maňa	145	265	5	7
+Malá Lehôtka	766	666	4	13
+Malá Lehota	701	616	0	13
+Malá Lehota	496	567	0	1
+Malá Hradná	759	160	0	13
+Malá Čierna	1103	597	0	17
+Malachov	710	1090	5	1
+Malá Čausa	800	702	4	13
+Malá Čalomija	84	1232	0	1
+Malá Bytča	1211	524	0	17
+Makov	1371	480	5	17
+Majtánky	1326	756	0	17
+Majer	735	1179	0	1
+Magurka	944	1432	0	17
+Magura	618	1597	0	1
+Magale	1326	438	0	17
+Madzín	1329	553	0	17
+Madočany	1110	1409	0	17
+Madačka	412	1414	0	1
+Macsé	0	483	0	7
+Mačov	772	501	0	13
+Mačkov	267	1217	0	1
+Machulince	412	432	5	7
+Lyukva	333	1919	0	1
+Lysica	1245	917	0	17
+Lysá pod Makytou	1197	196	5	13
+Lužianky	349	29	5	7
+Lužany	516	15	0	7
+ľutov	777	281	0	13
+Lutiše	1291	957	0	17
+Lutila	614	845	0	1
+Lupoč	360	1541	0	1
+ľupčianska Ulica	767	1267	0	1
+Lula	177	361	0	7
+Lúky	1289	679	0	17
+Lúky	1190	228	5	13
+Lukové	603	1194	0	1
+Lukavica	642	1209	0	1
+Lukačov Štál	484	490	0	7
+Lukačovci	1224	471	0	17
+Ludrová	1050	1333	0	17
+ľudovítov Dvor	33	117	0	7
+Ľudovítová	398	79	4	7
+Ludanice	496	116	0	7
+Lúčky	1129	1402	5	17
+Lúčky	700	893	0	1
+Lučenec	332	1667	7	1
+Lučatín	783	1320	4	1
+Luby	1350	550	0	17
+ľuboriečka	262	1527	0	1
+ľuboreč	311	1519	0	1
+Ľuborča	960	105	0	13
+Ľubochňa	1120	1169	0	17
+Ľubietová	745	1361	5	1
+ľubenka	583	1717	0	1
+ľubeľa	1052	1479	0	17
+Lovinobaňa	437	1591	0	1
+Lovčica	618	796	0	1
+Lovce	445	363	4	7
+Lovča	572	816	0	1
+Lopušné Pažite	1275	838	4	17
+Lopušná	1280	827	0	17
+Lopej	818	1495	0	1
+Lopaty	402	1217	0	1
+Lontov	42	777	0	7
+Lonec	419	1209	0	1
+Lomno	481	1188	0	1
+Lomnica	834	475	0	13
+Lom nad Rimavicou	642	1650	0	1
+Lomná	1360	1303	0	17
+Lokca	1368	1413	0	17
+Lok	184	461	0	7
+Lodno	1335	868	5	17
+Livinské Opatovce	648	234	0	13
+Livina	649	250	0	13
+Litava	299	1179	0	1
+Lišov	227	866	0	1
+Liskovo	1449	807	0	17
+Lisková	1090	1354	0	17
+Liptovský Trnovec	1120	1547	4	17
+Liptovský Svätý Peter	1050	1733	0	17
+Liptovský Ondrej	1097	1713	0	17
+Liptovský Mikuláš	1081	1622	7	17
+Liptovský Michal	1096	1438	0	17
+Liptovský Ján	1049	1679	0	17
+Liptovský Hrádok	1040	1723	6	17
+Liptovské Revúce	921	1180	0	17
+Liptovské Matiašovce	1161	1565	0	17
+Liptovské Kľačany	1033	1475	0	17
+Liptovské Beharovce	1137	1578	0	17
+Liptovská Teplá	1103	1410	0	17
+Liptovská Štiavnica	1051	1357	0	17
+Liptovská Sielnica	1143	1514	4	17
+Liptovská Porúbka	1031	1736	0	17
+Liptovská Osada	950	1262	0	17
+Liptovská Ondrašová	1095	1591	0	17
+Liptovská Mara	1100	1500	0	17
+Liptovská Lúžna	941	1324	0	17
+Liptovská Kokava	1089	1817	0	17
+Liptovská Anna	1147	1469	0	17
+Lipovník	569	11	0	7
+Lipovec	1129	927	5	17
+Lipník	780	711	4	13
+Likierské Vysoké Pece	567	1950	0	1
+Likier	560	1957	0	1
+Likavka	1093	1312	5	17
+Ligásovci	1267	317	0	13
+Lietavská Závadka	1183	634	0	17
+Lietavská Svinná	1152	677	0	17
+Lietavská Lúčka	1173	714	0	17
+Lietava	1170	675	5	17
+Liešťany	825	479	0	13
+Liešno	888	764	0	17
+Lieskovec	1239	235	0	13
+Lieskovec	967	200	0	13
+Lieskovec	573	1192	0	1
+Liesek	1361	1675	5	17
+Libichava	672	172	0	13
+Ležiachov	979	858	0	17
+Levice	216	607	7	7
+Levčíci	1303	346	0	13
+Leteskovie	1233	167	0	13
+Leštiny	1188	1352	4	17
+Lešt’ (vojenský obvod)	350	1317	3	1
+Lesenice	106	1247	0	1
+Lentvora	371	1452	0	1
+Leklinec	120	1153	0	1
+Lehôtka pod Brehy	543	808	0	1
+Lehôtka	976	879	0	17
+Lehotka	722	1297	0	1
+Lehôtka	340	1544	0	1
+Lednické Rovne	1066	285	6	13
+Lednická Lehota	1117	200	0	13
+Lednica	1106	216	5	13
+Lecsénypuszta	200	1483	0	1
+Lazy pod Makytou	1225	214	5	13
+Lazy	1144	263	0	13
+Lazy	1091	1391	0	17
+Lazy	294	1722	0	1
+Lazisko	1029	1541	0	17
+Lazík	983	333	0	13
+Lazany	980	794	0	17
+Lazany	821	619	5	13
+Lavovce	1133	517	0	13
+Lavkovo	1383	1550	0	17
+Latky	733	1700	0	1
+Látky	580	1636	4	1
+Látkovce	710	358	0	13
+Lászlómüve	217	567	0	7
+Lašťoky	400	1196	0	1
+Laskár	957	878	0	17
+Laskár	733	562	0	13
+Lapšovci	929	379	0	13
+Lalinek	1264	712	0	17
+Ladzany	268	905	0	1
+Ladomer	576	876	0	1
+Ladno	603	982	0	1
+Ladice	396	262	5	7
+Ladce	1040	287	5	13
+Laclavá	926	806	0	17
+Lackov	321	1187	3	1
+Kysucký Lieskovec	1339	816	5	17
+Kysucké Nové Mesto	1300	783	6	17
+Kyslá	891	1431	0	1
+Kyslá	467	767	0	1
+Kyselka	833	50	0	13
+Kyslá	849	1276	0	1
+Kynek	315	34	0	7
+Kynceľová	750	1186	4	1
+Kykula	1467	533	0	0
+Kýčerka	1317	1083	0	17
+Kýčerka	1376	616	0	17
+Kvašov	1070	227	4	13
+Kvarty	1252	446	0	17
+Kvačany	1168	1544	0	17
+Kuzmice	582	104	0	7
+Kutnárie	933	383	0	13
+Kuricovci	614	943	0	1
+Kunovec	1096	409	0	13
+Kunešov	732	869	0	1
+Kunerad	1098	713	0	17
+Ku Kyslej	867	1800	0	1
+Kukučinov	89	701	0	7
+Kuchari	1150	517	0	13
+Kučera	883	367	0	13
+Kučejovci	1214	168	0	13
+Kubuši	1442	875	0	17
+Kubrica	878	101	0	13
+Kubrá	894	87	0	13
+Kubáňovo	59	811	0	7
+Kšinná	807	353	0	13
+Kržel	1294	340	0	13
+Krušovce	588	205	0	7
+Krušetnica	1375	1339	5	17
+Krupina	355	1065	6	1
+Krtovce	542	12	0	7
+Krškov Laz	1059	384	0	13
+Krpeľany	1125	1090	0	17
+Krno	533	1533	0	1
+Krnišov	353	975	0	1
+Krnča	544	249	0	7
+Krná	510	1740	0	1
+Krmeš	1083	1480	0	17
+Krížna	418	860	0	1
+Krivoklát	1045	167	4	13
+Krivé	1241	223	0	13
+Kriváň	528	1448	0	1
+Krivá	1283	1480	0	17
+Krištofský	1383	583	0	17
+Kresanie	1133	533	0	13
+Kremnické Bane	736	907	4	1
+Kremnička	697	1128	0	1
+Kremnica	705	918	6	1
+Kremeni	1150	533	0	13
+Krátky	1186	161	0	13
+Krásno nad Kysucou	1396	834	6	17
+Krásno	597	310	0	13
+Krásna Ves	834	235	0	13
+Krasňany	1215	887	5	17
+Krásna Hôrka	1325	1546	0	17
+Krásna	420	1965	0	1
+Kraskovo	501	1990	0	1
+Kramlište	828	1463	0	1
+Krám	750	1629	0	1
+Kráľovce	349	981	0	1
+Kraľovany	1152	1131	0	17
+Kráľová Lehota	1023	1790	0	17
+Kráľová	718	1134	0	1
+Kráľová	492	1182	0	1
+Králiky	735	1037	4	1
+Krajek	1217	183	0	13
+Krahule	726	941	4	1
+Kozí Vrbovok	301	1119	0	1
+Kozinská	1286	1195	0	17
+Közép Rátka Pusta	245	1785	0	1
+Kozelník	512	997	4	1
+Kozárovce	317	526	0	7
+Kovarce	496	157	0	7
+Kovačovce	1350	517	0	17
+Kováčovce	94	1458	0	1
+Kováčová	601	1103	5	1
+Kováčová	209	355	0	7
+Kotrčiná Lúčka	1250	839	0	17
+Kotmanová	485	1580	0	1
+Kotešová	1241	599	5	17
+Košúty	1087	937	0	17
+Kostolný Sek	98	186	0	7
+Kostolné Moravce	189	853	0	1
+Kostolné Mitice	820	128	0	13
+Kostolné	437	1344	0	1
+Kostolná Ves	808	491	0	13
+Kostolná Bašta	167	1950	0	1
+Kostolec	1127	531	0	13
+Kostoľany pod Tribečom	415	243	4	7
+Kostiviarska	757	1143	0	1
+Koštikovce	1300	567	0	17
+Košťany nad Turcom	1030	904	0	17
+Kosorín	652	809	0	1
+Kosihy nad Ipľom	77	1174	0	1
+Kosihovce	182	1201	0	1
+Košecké Rovné	960	411	0	13
+Košeca	1009	261	5	13
+Koš	741	586	5	13
+Korytnica	890	1287	0	17
+Kornica	1456	548	0	17
+Kormanci	1400	833	0	17
+Kordiši	1397	732	0	17
+Kordíky	772	1022	4	1
+Kopernica	683	873	0	1
+Kopec	951	345	0	13
+Kopanice	435	802	0	1
+Kopanica Dolina	633	6	0	13
+Kopanica	1450	667	0	17
+Kopanica	945	242	0	13
+Kopačno	753	1847	0	1
+Konské	1099	1071	0	17
+Konská	1118	1718	4	17
+Konská	1111	678	0	17
+Konrádovce	300	1904	0	1
+Konopkovo	500	1367	0	1
+Koniarovce	428	93	0	7
+Konči Diel	517	1550	0	1
+Komov	742	1680	0	1
+Komjatná	1147	1244	5	17
+Komjatice	157	170	6	7
+Komárno	578	1596	0	1
+Komárno	117	317	7	7
+Kolta	17	412	5	7
+Kolíňany	361	197	5	7
+Kolenianky	1367	467	0	17
+Koláry	68	1259	0	1
+Kolárovice	1272	533	5	17
+Kolačno	592	426	0	13
+Kokošová	594	78	0	7
+Kokava nad Rimavicou	569	1843	0	1
+Kocurany	772	544	4	13
+Kociny	1267	983	0	17
+Kociha	479	1947	0	1
+Knezova Lehota	1149	662	0	17
+Kňazov Vrch	272	863	0	1
+Kňažice	402	411	0	7
+Kňažia	1234	1318	0	17
+Kmeťovo	168	280	0	7
+Kmeťovce	262	706	0	7
+Klukovia	1394	697	0	17
+Klukania	1289	630	0	17
+Kľúčové	947	92	0	13
+Klubinský Dvor	1383	933	0	17
+Klubina	1354	894	4	17
+Klokočov	1448	565	0	17
+Klokoč	502	1339	0	1
+Klobušice	986	219	0	13
+Klobučná	1304	1195	0	17
+Klížske Hradište	557	372	0	13
+Klíž	550	366	0	13
+Klin	1437	1493	0	17
+Klin	1317	1533	0	17
+Klieština	1182	355	0	13
+Klenovec	596	1891	5	1
+Kleňany	117	1074	0	1
+Klátova Nová Ves	566	305	0	13
+Kláštor pod Znievom	976	803	0	17
+Klastava	325	870	0	1
+Klasov	276	259	5	7
+Kľak	583	643	4	1
+Kladivovci	1276	447	0	17
+Kladívíkovo	236	1228	0	1
+Kľačno	916	659	5	13
+Kľačno	900	650	0	13
+Kľače	1106	648	0	17
+Kľačany	850	650	0	13
+Kľačany	608	963	0	1
+Kľačany	531	113	0	7
+Kiskora	1400	800	0	17
+Kiarov	110	1407	0	1
+Kevice	911	847	0	17
+Katarínska Huta	463	1634	0	1
+Kašubove	1364	1046	0	17
+Kastania	1317	517	0	17
+Kašova Lehôtka	618	1035	0	1
+Karolina	25	608	0	7
+Karol	414	1797	0	1
+Karlová	961	901	0	17
+Kardošova Vieska	1050	566	0	13
+Kanianka	816	585	6	13
+Kamenné Kosihy	142	1193	0	1
+Kamenná Poruba	1092	688	0	17
+Kameničcany	991	170	4	13
+Kamenec	254	669	0	7
+Kameň	1467	633	0	17
+Kamanová	475	102	0	7
+Kalonda	260	1656	0	1
+Kálnica	210	520	0	7
+Kálna	198	520	5	7
+Kalište	837	1218	0	1
+Kalinovo	392	1707	0	1
+Kalinka	492	1294	0	1
+Kalinčiakovo	200	659	0	7
+Kalameny	1125	1415	0	17
+Kaľamenová	889	776	0	17
+Kabancová	1267	1117	0	17
+Jurka	833	367	0	13
+Jurik	1383	667	0	17
+Juriga	1150	200	0	13
+Juráškovia	1317	1017	0	17
+Ježíci	1417	550	0	17
+Ješkova Ves nad Nitricou	778	489	0	13
+Ješkova Ves	550	345	0	13
+Jesenské	165	411	0	7
+Jergov	750	1650	0	1
+Jelšovec	282	1601	0	1
+Jelšovce	382	58	5	7
+Jelšava	1239	1304	0	17
+Jelenec	378	224	5	7
+Jelene	421	1898	0	1
+Jedľové Kostoľany	469	498	5	7
+Jazero	279	1463	0	1
+Jazernica	926	830	0	17
+Javor Štál	500	433	0	7
+Jastrabie	1350	717	0	17
+Jastrabie	1277	429	0	17
+Jastrabá	632	936	0	1
+Jašovci	1351	410	0	17
+Jasienka	602	1625	0	1
+Jasenovo	879	724	0	17
+Jasenové	1111	636	0	17
+Jasenová	1176	1296	0	17
+Jasenová	451	1362	0	1
+Jasenie	839	1460	0	1
+Jasenica	1390	1435	0	17
+Jasenica	1180	451	0	13
+Jarošov	17	367	0	7
+Jarok	30	690	0	7
+Jarmán	278	1044	0	1
+Jarky	1133	383	0	13
+Jarabá	889	1689	0	1
+Janova Ves	561	317	0	13
+Janova Lehota	655	784	0	1
+Jánošovka	743	1671	0	1
+Jánošovce	1134	1475	0	17
+Jánosháza	83	17	0	7
+Jančuly	1345	1036	0	17
+Jamník	1071	1710	0	17
+Jalovec	1136	1629	0	17
+Jalovec	771	742	4	13
+Jalná	583	956	0	1
+Jalakšová	281	745	0	7
+Jakubovany	1103	1725	4	17
+Jacovce	594	135	0	7
+Jabriková	746	1065	0	1
+Jablonovský Dvor	1233	517	0	17
+Jablonové	1184	564	0	17
+Jabloňovce	319	789	0	7
+Ižipovce	1141	1491	0	17
+Iviny	612	1399	0	1
+Ivanka pri Nitre	243	116	5	7
+Ivanka Majer	77	826	0	7
+Ivanič	483	900	0	1
+Ivančiná	1050	950	0	17
+Ivančiná	911	813	0	17
+Ivachnová	1099	1418	0	17
+Istok	567	583	0	1
+Istebník	904	32	0	13
+Istebné	1215	1222	0	17
+Ipeľský Sokolec	19	806	0	7
+Ipeľské Úľany	125	1050	0	7
+Ipeľské Predmostie	62	1056	0	1
+Ipeľ	567	1711	0	1
+Iňa	170	422	0	7
+Imrovka	283	1317	0	1
+Imrichov Kopec	329	1436	0	1
+Ilija	419	899	4	1
+Iliašovo	97	1268	0	1
+Iliaš	700	1143	0	1
+Ilianovo	1054	1620	0	17
+Iliavka	956	266	0	13
+Ilava	998	235	6	13
+Iľava	140	765	0	7
+Iklad Tanya	17	483	0	7
+Ihrište	1150	308	0	13
+Ihráč	655	953	0	1
+Hybe	1044	1829	5	17
+Hvozdnica	1210	489	5	17
+Huty	1222	1573	0	17
+Huta Sväté Sidonie	1053	83	0	0
+Huta	800	1583	0	1
+Huta	767	1350	0	1
+Huta	600	1650	0	1
+Husová	567	1383	0	1
+Husiná	343	1882	0	1
+Husín	303	966	0	1
+Husárovsko	417	702	0	1
+Hurbanovce	86	416	0	7
+Hulvínky	111	531	0	7
+Hul	99	263	0	7
+Hubová	1117	1190	0	17
+Hubáčov	490	595	0	1
+Hruštín	1324	1347	5	17
+Hrušovany	437	93	0	7
+Hrušov	154	1091	0	1
+Hrudková	533	938	0	1
+Hrozinovo	530	1683	0	1
+Hroši	1406	648	0	17
+Hronské Kosihy	266	595	0	7
+Hronské Kľačany	240	570	0	7
+Hronská Dúbrava	590	1002	0	1
+Hronská Breznica	568	997	0	1
+Hronsek	652	1157	4	1
+Hroniaková	426	1229	0	1
+Hronec	795	1582	0	1
+Hrončok	706	1529	0	1
+Hromy	1250	517	0	17
+Hrochoť	656	1313	5	1
+Hrnčiarske Zalužany	406	1871	0	1
+Hrkovce	88	903	0	7
+Hriňová	578	1526	6	1
+Hričovské Podhradie	1222	623	0	17
+Hrežďovce	717	233	0	13
+Hrboltová	1104	1249	0	17
+Hrašovci	517	1350	0	1
+Hradná	1138	592	0	17
+Hradište	684	375	0	13
+Hradište	491	1724	0	1
+Hradec	763	685	5	13
+Hrachovo	465	1951	0	1
+Hrabovo	390	1718	0	1
+Hrabovka	1117	311	0	13
+Hrabovka	934	38	4	13
+Hrabové	1205	566	0	17
+Hrabová	661	1191	0	1
+Hrabiny	584	1020	0	1
+Hrabičov	534	666	0	1
+Hosťovce	418	358	5	7
+Hosťová	338	205	4	7
+Hostínec Klin	877	458	0	13
+Hoštiná	1167	333	0	13
+Hostie	453	438	5	7
+Horša	240	693	0	7
+Horovce	1047	258	5	13
+Horný Vinodol	190	203	0	7
+Horný Vadičov	1275	894	5	17
+Horný Turček	758	926	0	17
+Horný Tisovník	417	1363	0	1
+Horný Štefanov	1362	1513	0	17
+Horný Riadok	659	192	0	13
+Horný Pial	155	450	4	7
+Horný Ohaj	257	325	0	7
+Horný Moštenec	1074	452	0	13
+Horný Lieskov	1065	436	4	13
+Horný Kerestúr	67	33	0	7
+Horný Keblov	1275	636	0	17
+Horný Kamenec	683	567	0	13
+Horný Kalník	1034	969	0	17
+Horný Jalšovík	319	1107	0	1
+Horný Hričov	1258	663	0	17
+Hastrgáň	54	389	0	7
+Horný Harmanec	822	1033	0	1
+Horný Fizík	83	617	0	7
+Horný D’ur	221	444	0	7
+Horný Dačov Lom	323	1250	0	1
+Horný Čížovec	580	35	0	7
+Horný Badín	279	1075	0	1
+Horný And	150	550	0	7
+Horný Jelenec	862	1150	0	1
+Horné Žemberovce	267	750	0	7
+Horné Záturčie	1083	917	0	17
+Horné Vestenice	713	429	0	13
+Horné Turovce	126	949	0	7
+Horné Terany	183	896	0	1
+Horné Strháre	270	1363	0	1
+Horné Štitáre	525	57	0	7
+Horné Štáliky	306	1417	0	1
+Horné Srnie	992	100	5	13
+Sl’ažany	395	328	5	7
+Horné Šipice	224	929	0	1
+Horné Semerovce	125	882	0	7
+Horné Rykynčice	209	972	0	1
+Horné Rakytovce	677	1127	0	1
+Horné Pršany	700	1083	4	1
+Horné Príbelce	196	1253	0	1
+Horné Plachtince	237	1283	0	1
+Horné Ozorovce	736	236	0	13
+Horné Orechové	922	35	0	13
+Horné Opatovce	558	852	0	1
+Horné Naštice	736	298	0	13
+Motešice	828	186	5	13
+Horné Mladonice	345	1151	0	1
+Horné Lelovce	723	532	0	13
+Horné Lefantovce	424	144	5	7
+Horné Kurt’any	300	1800	0	1
+Horné Krškany	284	89	0	7
+Horné Kostolište	1009	922	0	17
+Horné Kopanice	372	1106	0	1
+Horné Kočkovce	1118	334	0	13
+Horné Jaseno	1023	994	0	17
+Horné Hlboké	1214	590	0	17
+Horné Hámre	498	667	0	1
+Horné Držkovce	737	166	0	13
+Horné Chlebany	605	225	0	7
+Horné Brhlovce	217	739	0	7
+Horné Baby	267	1767	0	1
+Horná Ves	677	910	0	1
+Horná Ves	608	490	0	13
+Turecká	850	1083	4	1
+Horná Trnávka	579	759	0	1
+Horná Tižina	1317	1033	0	17
+Horná Štubňa	825	885	0	17
+Horná Strehová	280	1430	0	1
+Horná Strednia	939	390	0	13
+Horná Štefanovičová	204	115	0	7
+Horná Seč	195	544	0	7
+Horná Riečka	601	1513	0	1
+Horná Prievrana	404	1808	0	1
+Horná Poruba	941	305	5	13
+Horňany	778	195	4	13
+Horná Môlča	707	1237	0	1
+Horná Mičiná	699	1214	4	1
+Horná Mariková	1246	309	0	13
+Horná Malanta	324	144	0	7
+Horná Lehota	1254	1403	0	17
+Horná Lehota	833	1550	0	1
+Horná Gedra	167	317	0	7
+Horná Bzová	548	1526	0	1
+Horná Breznica	1110	250	4	13
+Horná Brestina	533	1544	0	1
+Horná Arma	61	501	0	7
+Hôrky	1205	693	0	17
+Hôrka	1074	299	0	13
+Horenice	1074	300	0	13
+Horelica	1426	819	0	17
+Horáreň	983	1683	0	17
+Hôra	1100	1733	0	17
+Hontianske Tesáre	204	920	0	1
+Hontianske Nemce	286	990	0	1
+Hontianska Vrbica	135	704	0	7
+Homok	62	958	0	7
+Holý Vrch Odrobinovo Pole	435	1026	0	1
+Holiša	308	1752	0	1
+Holadeji	1429	946	0	17
+Hokovce	155	870	0	7
+Hodruša	467	817	0	1
+Hnúšťa	573	1954	6	1
+Hlusák	1467	800	0	17
+Hloža	1051	313	0	13
+Hlohovec	1078	229	0	13
+Hlinka	452	1425	0	1
+Hliník nad Váhom	1234	576	0	17
+Hliník nad Hronom	535	787	0	1
+Hliník	1122	1489	0	17
+Hlinanov	1417	633	0	17
+Hlboké	586	387	0	13
+Hlaskonka	1433	767	0	17
+Hladovka	1370	1757	0	17
+Hidvéžská Pusta	83	1033	0	1
+Hiadeľ	811	1316	4	1
+Herman	500	1539	0	1
+Heľpa	861	1969	5	1
+Havrilov	619	1768	0	1
+Havrania	1298	1189	0	17
+Hatné	1186	382	0	13
+Dolný Harmanec	809	1054	4	1
+Hanka	433	1800	0	1
+Hangyás Majer	90	963	0	7
+Hanesy	879	1211	0	1
+Handlová	728	760	6	13
+Handersik	1233	333	0	13
+Hanci	950	17	0	13
+Hámry	847	45	0	13
+Hámričky	1343	1598	0	17
+Hámor	851	1891	0	1
+Hámor	550	1850	0	1
+Hámor	213	1525	0	1
+Halny	819	1667	0	1
+Halič	354	1576	0	1
+Halaksínec	849	758	0	17
+Haláčovce	702	197	0	13
+Hájniky	614	1130	0	1
+Hájniková	568	1318	0	1
+Hajná Nová Ves	537	37	0	7
+Hajnalvölgypusta	317	1967	0	1
+Hajnáčka	218	1958	0	1
+Hajašovia	1281	1058	0	17
+Hajasovia	1256	991	0	17
+Háj	864	884	0	17
+Hadviga	910	712	0	17
+Hadašovec	1217	317	0	13
+Hačava	625	1951	0	1
+Habovka	1273	1606	0	17
+Gurinovce	1194	245	0	13
+Gunda	562	1057	0	1
+Gubáň	383	1017	0	1
+Greguši	1334	456	0	17
+Gregorova Vieska	385	1579	4	1
+Gôtovany	1060	1504	4	17
+Gortva	247	1963	0	1
+Gondovo	287	650	0	7
+Golianovo	272	192	5	7
+Goldfuss	471	917	0	1
+Glabušovce	155	1458	3	1
+Geňa	186	604	0	7
+Gemerský Jablonec	194	1976	4	1
+Geceľ	1206	1268	0	17
+Gbelany	1212	845	5	17
+Gašparovo	826	1741	0	1
+Gápel	914	491	0	13
+Galovany	1074	1533	4	17
+Furmanici	1467	717	0	17
+Foltan	550	550	0	1
+Folkušová	969	948	0	17
+Flora	100	667	0	7
+Flajšová	1348	1161	0	17
+Filipovo	822	1733	0	1
+Fiľakovské Kováče	292	1776	5	1
+Fiľakovské Kľačany	290	1753	0	1
+Fiľakovo	268	1825	6	1
+Fiačice	1068	1500	0	17
+Farná	6	511	5	7
+Faluka	1367	817	0	17
+Fajtov	744	1677	0	1
+Fafáky	476	1593	0	1
+Fačkov	1011	603	4	17
+Dyčka	234	289	0	7
+Dvor Vilma	146	862	0	7
+Dvorský Majer	17	267	0	7
+Dvor Široká	1246	1339	0	17
+Dvor Rakovského	50	767	0	7
+Dvor pod Malenicou	1033	383	0	13
+Dvor Perkovce	400	28	0	7
+Dvorníky nad Nitricou	703	443	0	13
+Dvorníky	200	927	0	1
+Dvor Karlov	150	1333	0	1
+Dvor Jozef	102	1146	0	1
+Dvorec	908	806	0	17
+Dvorec	705	221	0	13
+Dvorce Svarín	1017	1883	0	17
+Dvor Borová	1067	1000	0	17
+Dvorany nad Nitrou	487	119	0	7
+Ďurkovka	637	1737	0	1
+Ďurkovce	138	1178	0	1
+Ďurkova Dolina	200	1867	0	1
+Durišove Štále	619	500	0	13
+Durica	433	1033	0	1
+Durenda Pusta	292	1955	0	1
+Ďurd’ové	1026	502	0	13
+Ďurčiná	1064	652	0	17
+Dunajov	1362	821	5	17
+Dulov	1039	257	5	13
+Dudince	171	888	5	1
+Duchonka	675	90	0	7
+Duchenec	255	1196	0	1
+Dúbravy	587	1369	0	1
+Dúbravica	680	1273	4	1
+Dúbrava	1039	1495	0	17
+Dúbrava	514	1174	0	1
+Dúbrava	500	1167	0	1
+Dubové	858	794	0	17
+Dubové	504	1046	0	1
+Dubová	816	1428	0	1
+Dubodiel	761	111	5	13
+Dubnička	767	304	0	13
+Dubnica nad Váhom	960	166	7	13
+Dubnica	792	590	0	13
+Dubková	1203	218	0	13
+Dubie	1298	761	0	17
+Ďubákovo	563	1735	0	1
+Drženice	287	697	0	7
+Druzgalov	1317	550	0	17
+Drienovo	230	1063	0	1
+Plevník-Drienové	1167	500	5	13
+Dražovce	353	59	0	7
+Drážovce	253	907	0	1
+Dražkovce	1051	957	0	17
+Drahošanka	1458	818	0	17
+Drábsko	649	1655	0	1
+Do Vraníkov	1183	167	0	13
+Dovalovo	1050	1761	0	17
+Donovaly	880	1222	4	1
+Domčikov	567	517	0	13
+Domaša	6	659	5	7
+Domanižská Lehota	1038	562	0	13
+Domaniža	1044	557	0	13
+Domaníky	263	988	0	1
+Domadice	176	780	0	7
+Dolný Vinodol	180	211	0	7
+Dolný Vadičov	1270	846	4	17
+Dolný Turček	764	906	0	17
+Dolný Tisovník	389	1377	0	1
+Dolný Štefanov	1362	1545	0	17
+Dolný Riadok	656	197	0	13
+Dolný Pial	132	462	0	7
+Dolný Ohaj	82	253	0	7
+Dolný Moštenec	1088	446	0	13
+Dolný Majer	47	425	0	7
+Dolný Lieskov	1052	421	0	13
+Dolný Kubín	1210	1303	6	17
+Dolný Kerestúr	50	50	0	7
+Dolný Keblov	1267	633	0	17
+Kamenec pod Vtáčnikom	673	551	5	13
+Dolný Kalník	1042	963	0	17
+Dolný Jatov	133	33	0	7
+Dolný Jalšovík	311	1103	0	1
+Dolný Hričov	1232	633	0	17
+Dolný Fizík	83	633	0	7
+Dolný Ďur	206	447	0	7
+Dolný Dačov Lom	317	1267	0	1
+Dolný Badín	270	1067	0	1
+Dolný And	133	567	0	7
+Dolný Jelenec	856	1148	0	1
+Dolné Žemberovce	267	750	0	7
+Dolné Záturčie	1100	917	0	17
+Dolné Zahorany	351	1904	0	1
+Dolné Vestenice	703	397	5	13
+Dolné Turovce	100	942	0	7
+Dolné Terany	181	902	0	1
+Dolné Strháre	249	1394	0	1
+Štitáre	350	160	5	7
+Dolné Štáliky	300	1417	0	1
+Dolné Sľažany	384	326	0	7
+Dolné Šipice	233	933	0	1
+Dolné Semerovce	111	853	0	7
+Dolné Rykynčice	199	971	0	1
+Dolné Rakytovce	677	1127	0	1
+Dolné Pršany	717	1100	0	1
+Dolné Príbelce	195	1261	0	1
+Dolné Podvažie	1167	400	0	13
+Dolné Plachtince	200	1310	0	1
+Dolné Peseraný	139	1357	0	1
+Dolné Ozorovce	727	243	0	13
+Dolné Orechové	903	39	0	13
+Dolné Obdokovce	313	210	5	7
+Dolné Naštice	694	250	0	13
+Dolné Motešice	818	178	0	13
+Dolné Mladonice	339	1128	0	1
+Dolné Lelovce	694	511	0	13
+Dolné Lefantovce	425	125	4	7
+Dolné Kurťany	285	1796	0	1
+Dolné Krškany	272	89	0	7
+Dolné Kostolište	1009	921	0	17
+Dolné Kočkovce	1094	325	5	13
+Dolné Jaseno	1031	989	0	17
+Dolné Hlboké	1217	583	0	17
+Dolné Hámre	462	743	0	1
+Dolné Držkovce	732	178	0	13
+Dolné Dačolomské Stodoly	300	1283	0	1
+Dolné Chlebany	599	214	0	7
+Dolné Brhlovce	214	738	0	7
+Dolná Ždaňa	546	762	0	1
+Dolná Ves	665	913	0	1
+Dolná Turecká	849	1086	0	1
+Dolná Trnávka	560	788	0	1
+Dolná Tižina	1216	916	0	17
+Dolná Súča	961	32	5	13
+Dolná Štubňa	847	862	0	17
+Dolná Strehová	251	1489	0	1
+Dolná Strednia	952	387	0	13
+Dolná Štefanovičová	185	108	0	7
+Dolná Seč	176	564	0	7
+Dolná Prievrana	400	1817	0	1
+Dolná Poruba	912	297	5	13
+Dolná Môlča	721	1223	0	1
+Dolná Mičiná	675	1222	4	1
+Dolná Mariková	1250	367	0	13
+Dolná Malanta	317	150	0	7
+Dolná Lehota	1262	1382	0	17
+Dolná Lehota	834	1505	0	1
+Dolná Gedra	167	300	0	7
+Dolná Bzová	523	1504	0	1
+Dolná Breznica	1081	261	5	13
+Dolná Brestina	533	1533	0	1
+Dolná Arma	67	500	0	7
+Dolinky	1215	257	0	13
+Dolinka	89	1153	0	1
+Dolina Baba	383	1933	0	1
+Dolina	1038	942	0	17
+Dolina	737	1615	0	1
+Dolina	650	1679	0	1
+Dolina	241	1319	0	1
+Dóla Pusta	350	1817	0	1
+Do Kráľového	1017	367	0	13
+Dojazové	1483	617	0	17
+Do Holuba	617	717	0	1
+Dohňany	1149	286	5	13
+Dogabari	1433	850	0	17
+Do Fedora	1500	917	0	17
+Do Drndoch	1367	717	0	17
+Do Buchy	1333	1100	0	17
+Dobrý Potok	554	1691	0	1
+Dobrošta	452	1912	0	1
+Dobročná	832	480	0	13
+Dobroč	733	1701	0	1
+Dobroč	475	1566	0	1
+Dobrá Niva	471	1106	0	1
+Dobrá	924	104	0	13
+Dobogó	172	626	0	7
+Do Beleša	1433	817	0	17
+Dlžín	810	514	0	13
+Dlhé Pole	1307	632	0	17
+Dlhé	850	383	0	13
+Dlhá nad Oravou	1267	1450	0	17
+Dlhá Lúka	1162	1537	0	17
+Dlhá	1382	646	0	17
+Divinka	1254	700	0	17
+Divina	1272	695	0	17
+Divín	450	1535	5	1
+Diviaky nad Nitricou	767	492	0	13
+Diviaky	881	847	0	17
+Diviacka Nová Ves	748	497	0	13
+Diel	584	432	0	13
+Diel	533	1567	0	1
+Diaková	1050	963	0	17
+Dežerice	763	216	0	13
+Devičie	308	1027	0	1
+Devičany	323	705	0	7
+Detvianske Lazy	550	1433	0	1
+Detvianska Huta	570	1592	0	1
+Detva	561	1420	6	1
+Dešná	1208	164	0	13
+Demecser	259	1688	0	1
+Demänová	1063	1584	0	17
+Demandice	126	783	0	7
+Dekýš	400	767	4	1
+Dedinka	66	422	0	7
+Dechtáre	1100	1517	0	17
+Debnárov	507	554	0	1
+Deba	1467	583	0	17
+Ďanová	977	914	0	17
+Dačov Lom	322	1250	0	1
+Čurgov	118	510	0	7
+Čure	217	1850	0	1
+Čuklasovce	739	140	0	13
+Csente	317	1900	0	1
+Črhľa	478	1329	0	1
+Čremošné	848	904	0	17
+Cremoš	626	1771	0	1
+Cövekfalva	300	1917	0	1
+Cisársko	616	1789	0	1
+Císarovci	467	1317	0	1
+Cinobaňa	447	1653	0	1
+Čímhová	1362	1692	0	17
+Cimenná	729	141	3	13
+Cigeľ	714	640	5	13
+Čifáre	232	392	4	7
+Čierny Potok	617	1850	0	1
+Čierny Balog	747	1651	6	1
+Čierne	1494	820	6	17
+Čiernavy	1031	1151	0	17
+Čierna Lehota	865	332	0	13
+Cieger	533	533	0	1
+Čičmany	955	516	4	17
+Cibajka	550	317	0	13
+Chyzerovce	368	390	0	7
+Chynorany	608	276	0	13
+Chvojnica	880	563	4	13
+Chudá Lehota	649	199	0	13
+Chrťany	292	1461	0	1
+Chromov	1483	883	0	17
+Chrib	233	1267	0	1
+Chrenovec-Brusno	779	727	5	13
+Chrenová	310	111	0	7
+Chrček	217	17	0	7
+Chrastková	1048	128	0	13
+Chrastince	90	1250	0	1
+Chrabrany	532	143	0	7
+Chovančovci	1400	567	0	17
+Chovanci	1150	200	0	13
+Chorvatice	119	896	0	7
+Choča	357	324	4	7
+Chmura	1383	1083	0	17
+Chmola	483	667	0	1
+Chmeľná	537	1664	0	1
+Chmelisko	1017	447	0	13
+Chmelince	1250	1000	0	17
+Chlmok	642	812	0	1
+Chlebnice	1232	1462	0	17
+Chladno	238	439	0	7
+Chladná Studňa	556	1723	0	1
+Chalmová	665	478	3	13
+České Brezovo	482	1804	0	1
+Červený Kameň	1090	177	4	13
+Červený Hrádok	302	387	4	7
+Červený Dvor	130	418	0	7
+Červené	1340	730	0	17
+Červenany	381	1388	0	1
+Čertov	1276	218	0	13
+Čerťažky	412	1310	0	1
+Čerťaž	348	1226	0	1
+Cerovo	255	1157	0	1
+Cerová	570	521	5	13
+Černík	152	226	0	7
+Černič	383	1133	0	1
+Čermany	469	36	0	7
+Čerín	661	1245	4	1
+Čerenčany	407	1989	0	1
+Čereňany	645	487	5	13
+Čemice	1100	1567	0	17
+Čelovce	183	1143	0	1
+Čelkova Lehota	1017	527	0	13
+Čeláry	143	1490	0	1
+Čeľadince	511	172	0	7
+Čeľadice	329	239	5	7
+Čekovce	353	1124	0	1
+Cegrit	167	783	0	7
+Čechynce	255	160	5	7
+Čechy	35	373	0	7
+Čechanky	549	1592	0	1
+Čebovce	180	1229	0	1
+Čavoj	886	497	0	13
+Čaradice	359	509	4	7
+Čankov	195	708	0	7
+Canier	467	1000	0	1
+Čamovce	250	1883	0	1
+Čambalovci	1304	710	0	17
+Čaltice	660	306	0	13
+Čakanovce	213	1815	0	1
+Čakajovce	372	38	5	7
+Čaka	39	469	0	7
+Čajkov	290	601	0	7
+Čadca	1435	789	7	17
+Čačín	667	1255	0	1
+Čabradský Vrbovok	258	1079	4	1
+Čabrad	241	1107	0	1
+Cabaj-Čápor	244	29	6	7
+Bzovská Lehôtka	414	1133	0	1
+Bzovík	322	1092	0	1
+Bziny	1227	1323	0	17
+Bzenica	530	742	0	1
+Bytčica	1186	735	0	17
+Bytčianska Lehota	1250	683	0	17
+Bytča	1224	559	6	17
+Bystrička	1050	883	0	17
+Bystrička	467	1700	0	1
+Bystričany	660	515	5	13
+Bystrá	850	1600	0	1
+Buzica	309	1800	0	1
+Bušince	175	1501	0	1
+Bulhary	294	1848	0	1
+Bukovina	1135	1471	0	17
+Bukovina	536	733	0	1
+Bukovina	416	571	0	1
+Bukovec	850	1190	0	1
+Bukovec	805	1392	0	1
+Bukovec	241	1457	0	1
+Bukovec	233	1400	0	1
+Buková	1260	594	0	17
+Bujakovo	821	1682	0	1
+Budiš	873	758	0	17
+Budiná	457	1478	0	1
+Budička	600	1021	0	1
+Budča	574	1069	0	1
+Budatínska Lehota	1298	800	0	17
+Budatín	1239	742	0	17
+Bucsi Majer	233	250	0	7
+Brvnište	1211	431	0	13
+Brusno	792	1382	5	1
+Brusno	772	725	5	13
+Brusník	299	1402	0	1
+Brtalovce	1333	550	0	17
+Bršlica	1303	507	0	17
+Brodzany	608	345	0	13
+Brodno	1256	760	0	17
+Brnice	1138	1511	0	17
+Brieštie	921	736	0	17
+Briestené	1016	507	0	13
+Briač	355	1091	0	1
+Brezový Dvor	1217	783	0	17
+Brezovo	504	1472	0	1
+Brezovo	500	507	0	7
+Brezovo	183	1006	0	7
+Brezovica	1342	1653	0	17
+Brezová	567	495	0	13
+Brezová	403	1107	0	1
+Brezolupy	701	300	0	13
+Brežnovci	1233	467	0	17
+Brezno	804	1636	7	1
+Breznička	422	1736	0	1
+Breziny	516	1103	0	1
+Březina	1467	550	0	17
+Brezina	377	759	0	7
+Brezany	1189	672	0	17
+Breza	1388	1384	5	17
+Brehy	407	652	0	1
+Bražinov	1300	550	0	17
+Braväcovo	839	1745	0	1
+Bratkovica	593	1615	0	1
+Branovo	23	308	0	7
+Branica	1233	983	0	17
+Branč	219	144	5	7
+Bošianska Neporadza	824	153	0	13
+Bošenovo	467	1483	0	1
+Bošany	579	249	6	13
+Bory	181	752	0	7
+Boroviny	545	1273	0	1
+Borová Hora	600	1133	0	1
+Borisko	483	483	0	7
+Borcová	929	839	0	17
+Borčice	978	141	5	13
+Borčany	659	220	0	13
+Boľkovce	337	1770	0	1
+Bolešov	987	155	5	13
+Bojnice	785	586	6	13
+Bojná	575	55	0	7
+Bohunice	1019	196	5	13
+Bohunice	331	752	0	7
+Bodovice	938	842	0	17
+Bodorová	905	850	0	17
+Bodiná	1108	564	0	13
+Bodice	1059	1575	0	17
+Bobrovník	1116	1477	0	17
+Bobrovec	1121	1614	0	17
+Bobrovček	1144	1605	0	17
+Bobrov	1429	1541	0	17
+Bobotská Lehota	802	195	0	13
+Bobot	806	191	5	13
+Bobíci	1352	450	0	17
+Bobek	541	1170	0	1
+Blýskavica	466	1292	0	1
+Blhovce	275	1954	0	1
+Blh nad Ipľom	78	1131	0	1
+Blesovce	559	37	0	7
+Blážovce	940	844	0	17
+Blažkov	500	567	0	1
+Baláže	814	1196	4	1
+Blato	577	1466	0	1
+Blatnický Hrad	947	949	0	17
+Blatnica	937	924	0	17
+Bitarová	1208	672	0	17
+Biskupice	710	243	0	13
+Bimbula	83	500	0	7
+Bieščari	1312	571	0	17
+Biely Vrch	516	661	0	1
+Biely Potok	1043	1304	0	17
+Biele Vody	623	1631	0	1
+Biela Voda	890	488	0	13
+Biela Bukovina	687	25	0	7
+Biela	1241	1134	0	17
+Beznákovejsa	762	506	0	13
+Betlehem	717	617	0	13
+Besné	1217	365	0	13
+Bešeňová	1100	1435	5	17
+Bešeňov	45	264	0	7
+Beša	143	401	0	7
+Berchtold Majer	83	117	0	7
+Beňušovce	1137	1553	0	17
+Beňuš	829	1762	0	1
+Beňov Vrch	503	680	0	1
+Beňova Lehota	1231	1263	0	17
+Beňov	1187	486	0	17
+Beníky	1145	1584	0	17
+Benice	1074	1563	0	17
+Benice	996	872	0	17
+Bencleje	583	483	0	13
+Beňadovo	1432	1342	0	17
+Beňadiková	1076	1680	0	17
+Beluša	1065	327	6	13
+Beluja	203	1075	0	1
+Beluj	350	896	3	1
+Belonia	1349	481	0	17
+Belince	460	101	0	7
+Belina	243	1851	0	1
+Belek	104	355	0	7
+Belajky	1365	791	0	17
+Beladice	344	290	5	7
+Belá	1234	946	0	17
+Belá-Dulice	1002	980	0	17
+Belá	862	20	0	13
+Begovci	450	1317	0	1
+Bečov	651	1241	0	1
+Bauhovci	1233	200	0	13
+Bátovce	291	746	0	7
+Bátorová	134	1271	0	1
+Bataháza	200	1950	0	1
+Baštín	560	238	0	13
+Bartošova Lehotka	653	918	0	1
+Bártik	350	1100	0	1
+Bártik	267	1183	0	1
+Baromút	333	1883	0	1
+Bardoňovo	109	422	0	7
+Barak Majer	133	395	0	7
+Banský Studenec	449	967	4	1
+Banská Štiavnica	449	910	6	1
+Banská Bystrica	739	1149	7	1
+Banská Belá	475	934	5	1
+Bánovce nad Bebravou	721	258	6	13
+Bánová	1201	722	0	17
+Bánov	47	188	5	7
+Banky	781	495	0	13
+Bálovia	1278	712	0	17
+Balince	395	1912	0	1
+Bakóháza	167	1983	0	1
+Bajka	151	518	0	7
+Badín	664	1123	5	1
+Bádice	399	126	4	7
+Bad’an	332	840	4	1
+Bacúrov	520	1060	0	1
+Bacúch	859	1806	0	1
+Báčovce	238	916	0	1
+Bačín	1214	940	0	17
+Bačala Majer	183	0	0	7
+Babkov	1157	641	0	17
+Babišis	1335	506	0	17
+Babindol	289	238	5	7
+Babiná	435	1091	0	1
+Babín	1331	1381	0	17
+Apollo Majer	100	17	0	7
+Antalova Pusta	363	1945	0	1
+Anna Majer	67	133	0	7
+Andrašová	579	402	0	13
+Andice	1073	1552	0	17
+Almáš	200	183	0	7
+Albertinský Dvor	1033	167	0	13
+Agov	17	583	0	7
+Ágota Majer	74	760	0	7
+Abramová	936	796	4	17
+Abraham	515	619	5	1
+Ábelová	412	1433	4	1
+Čakanov	1025	62	0	13
+Tatranská Štrba	1088	2073	0	11
+Gúg	6	97	0	7
+Donovaly rekreačná oblasť	878	1227	0	1
+Nová Polianka	1118	2153	0	11
+Podhájska	102	340	0	7
+Kisülés	498	569	0	1
+Háj	841	2923	0	4
+Demänovská Dolina	971	1584	4	17
+Mlynky	852	2430	4	4
+Čimany	953	502	0	17
+Oravice	1300	1746	0	17
+Nová Bašta	171	1944	0	1
+Holcov Majer	575	1329	0	1
+Dobšinská Maša	861	2373	0	4
+Zajezová	459	1212	0	1
+Krpacovo	874	1550	0	1
+Kakaslomnic	1114	2357	0	11
+Hontianske Moravce	186	849	0	1
+Kisvisk	62	862	0	7
+Zlatné	1191	836	0	17
+Čierne Kľačany	352	418	5	7
+Štefanovičová	187	86	4	7
+Magnezitovce	670	2226	4	1
+Harmanec	794	1081	5	1
+Pohronský Bukovec	836	1376	3	1
+Sebedín-Bečov	637	1240	4	1
+Vajce	1083	1303	0	17
+Gemerská Ves	477	2273	5	1
+Ihľany	1181	2541	5	11
+Hrčava	1520	832	4	6
+Zverčince	1350	117	0	14
+Zubří	1500	100	0	14
+Zubří	1466	92	6	14
+Zpupná Lhota	1762	610	0	6
+Životice	1770	476	0	6
+Životice u Nového Jičína	1560	45	4	6
+Žilina	1585	33	0	6
+Žihla	1572	788	0	6
+Žermanice	1738	443	4	6
+Ženklava	1564	107	5	6
+Zelinkovice	1663	292	0	6
+Zděchov	1261	78	4	14
+Zbyslavice	1805	75	4	6
+Závišice	1613	103	5	6
+Závada	1954	166	4	6
+Závada	1899	490	0	6
+Zašová	1474	44	5	14
+Zahůří	1583	783	0	6
+Zábřeh	1922	83	0	6
+Záblatí	1883	371	0	6
+Žabeň	1709	304	4	6
+Vyžní Mrázci	1367	0	0	14
+Vyšný Kelčov	1411	473	0	6
+Vyšní Lísky	1558	775	0	6
+Vyšní Lhoty	1636	457	5	6
+Výškovice	1789	223	0	6
+Vřesina	1946	190	5	6
+Vřesina	1824	126	5	6
+Vrbka	1985	12	0	6
+Vrbice	1883	317	5	6
+Vrba	1250	133	0	14
+Vratimov	1770	310	6	6
+Vrablovec	1884	220	0	6
+V Ondrových	1433	333	0	14
+Volovec	1722	487	0	6
+Vojkovice	1682	468	5	6
+Vlčovice	1592	192	0	6
+Vlaský	1587	509	0	6
+Vigantice	1444	184	5	14
+Vidče	1442	95	5	14
+Větřkovice	1614	182	0	6
+Véska	1641	156	0	6
+Veselá	1462	28	0	14
+Veřovice	1539	114	5	6
+Věřňovice	1927	415	0	6
+Vendryně	1667	713	6	6
+Vělopolí	1700	571	4	6
+Velký Lipový	1609	545	0	6
+Velký	1484	406	0	6
+Velké Karlovice	1361	284	5	14
+Velké Albrechtice	1750	44	5	6
+Velká Polom	1864	93	5	6
+Velká Louka	1532	724	0	6
+Velká Lhota	1438	36	4	14
+V Dlouhém	1283	17	0	14
+V Buckovém	1420	304	0	14
+Valašské Příkazy	1166	54	4	14
+Valašské Klobouky	1141	8	6	14
+Valašská Senice	1225	117	4	14
+Valašská Bystřice	1415	110	5	14
+Václavovice u Frýdku	1742	387	0	6
+Václavovice	1755	372	5	6
+Václavce	1317	233	0	14
+U Zajíců	1400	0	0	14
+U Vaculů	1250	0	0	14
+U Tkalců	1333	67	0	14
+Ústí	1308	3	4	14
+Uspolka	1563	552	0	6
+U Krupů	1233	100	0	14
+U Karolů	1333	83	0	14
+Tyra	1621	648	0	6
+Tylovice	1455	151	0	14
+Trtice	1267	117	0	14
+Trojanovice	1520	238	5	6
+Trnávka	1685	178	4	6
+Třinec	1678	671	7	6
+Třebovice	1831	193	0	6
+Třebom	2046	25	4	6
+Tísek	1793	15	5	6
+Tichá	1570	221	5	6
+Těškovice	1814	21	5	6
+Sýkorec	1606	169	0	6
+Svoboda	1970	13	0	6
+Svinov	1821	202	0	6
+Svibice	1731	616	0	6
+Sviadnov	1689	328	5	6
+Světlov	1735	221	0	6
+Svatý Štěpán	1048	31	0	14
+Suška	1317	67	0	14
+Šumbark	1796	405	0	6
+Šuláci	1333	167	0	14
+Sudice	2032	68	4	6
+Študlov	1162	83	4	14
+Studénka	1723	79	6	6
+Střítež	1679	569	5	6
+Střítež nad Bečvou	1459	51	5	14
+Stříbrník	1282	59	0	14
+Střelná	1177	98	4	14
+Straník	1545	2	0	6
+Štramberk	1592	117	5	6
+Strahovice	2002	87	5	6
+Stonava	1817	525	5	6
+Štítina	1915	12	5	6
+Stikovec	1650	152	0	6
+Štěpánkovice	1957	37	5	6
+Starý Dvůr	1733	233	0	6
+Staříč	1686	273	5	6
+Staré Město	1847	508	0	6
+Staré Město	1670	363	5	6
+Staré Hamry	1473	446	4	6
+Stará Ves nad Ondřejnicí	1728	189	5	6
+Stará Plesná	1858	152	0	6
+Stará Bělá	1763	205	0	6
+Stanislavice	1759	545	0	6
+Špluchov	1750	417	0	6
+Solanec pod Soláněm	1423	222	0	14
+Snož	1350	33	0	14
+Smolkov	1904	73	0	6
+Smilovice	1661	572	4	6
+Slezáci	1433	500	0	6
+Slavíč	1550	617	0	6
+Skřečoň	1903	381	0	6
+Skorotín	1665	140	0	6
+Skalice	1653	405	0	6
+Sirkové Lázně	1607	49	0	6
+Šilheřovice	1926	270	5	6
+Šenov	1793	376	6	6
+Sedlnice	1658	87	5	6
+Sedliště	1718	369	5	6
+Salajka	1413	418	0	6
+Rychvald	1866	376	6	6
+Rychaltice	1640	217	0	6
+Rybí	1601	76	5	6
+Rožnov pod Radhoštěm	1459	143	6	14
+Rovniny	1900	217	0	6
+Ropice	1705	613	5	6
+Rohov	2016	71	4	6
+Řepiště	1733	317	5	6
+Řeka	1641	571	4	6
+Raškovice	1620	473	5	6
+Rakovec	1755	341	0	6
+Rakovec	1674	591	0	6
+Ráj	1846	571	0	6
+Radvanice	1815	340	0	6
+Račne	1206	30	0	14
+Pustkovec	1842	164	0	6
+Pustevny	1490	265	0	14
+Pustějov	1701	4	5	6
+Půlgrun	1517	800	0	6
+Pulčín	1220	79	0	14
+Pudlov	1895	332	0	6
+Pstruží	1565	348	5	6
+Prstná	1913	548	0	6
+Prostřední Suchá	1801	452	0	6
+Prostřední Bludovice	1759	464	0	6
+Prostřední Bečva	1436	252	5	14
+Proskovice	1753	198	0	6
+Příbor	1641	145	6	6
+Přelač	1514	651	0	6
+Prchalov	1647	120	0	6
+Pražmo	1609	486	5	6
+Poteč	1154	35	5	14
+Poruba	1862	428	0	6
+Poruba	1838	158	0	6
+Polanka	1783	167	0	6
+Polanka	1548	782	0	6
+Podstupně	1474	272	0	14
+Pod Růždkou	1417	0	0	14
+Podlesí	1853	374	0	6
+Podlesí	1686	454	0	6
+Podhůří	1650	300	0	6
+Plánisko	1310	202	0	14
+Pláčník	1683	250	0	6
+Pitrov	1733	467	0	6
+Píšť	1979	193	5	6
+Písek	1559	802	5	6
+Písečná	1575	787	5	6
+Petřvaldík	1722	135	0	6
+Petřvald	1831	389	6	6
+Petřvald	1709	157	5	6
+Petrovice u Karviné	1896	548	6	6
+Petrova Studně	1053	47	0	14
+Petřkovice	1876	275	0	6
+Pazderna	1704	434	4	6
+Paskov	1732	290	6	6
+Paseky	1127	94	0	14
+Papaje	1283	183	0	14
+Panské Nové Dvory	1682	386	0	6
+Palkovice	1635	315	5	6
+Pajurcanky	1473	345	0	6
+Ostravice	1535	392	5	6
+Ostrava	1835	282	8	6
+Orlová	1845	430	7	6
+Oprštěnovice	1450	350	0	6
+Oprechtice	1726	265	0	6
+Oldřichovice	1647	638	0	6
+Olbramice	1790	89	4	6
+Nýdek	1656	757	5	6
+Nový Jičín	1594	10	7	6
+Nový Hrozenkov	1337	198	5	14
+Nové Sedlice	1902	1	4	6
+Nová Ves	1578	371	0	6
+Nová Staříč	1683	283	0	6
+Nová Plesná	1867	133	0	6
+Nová Horka	1691	70	0	6
+Nová Bělá	1754	255	0	6
+Nošovice	1661	426	5	6
+Nižní Mrázci	1367	0	0	14
+Nižní Lísky	1567	783	0	6
+Nižní Lhoty	1646	437	4	6
+Neratov	1233	0	0	14
+Němčanka	1450	414	0	6
+Nedašova Lhota	1121	80	4	14
+Nedašov	1108	70	5	14
+Nebory	1680	614	0	6
+Návsí	1587	759	6	6
+Návojná	1108	53	4	14
+Na Studnách	1317	17	0	14
+Na Skále	1459	274	0	14
+Na Mirčici	1430	310	0	14
+Nádraží	1717	67	0	6
+Na Bařině	1383	400	0	14
+Myslík	1617	270	0	6
+Muglinov	1859	306	0	6
+Msadla	1417	342	0	14
+Mosty u Jablunkova	1527	754	5	6
+Mosty u Českého Těšína	1751	592	0	6
+Mošnov	1689	132	4	6
+Mořkov	1537	60	5	6
+Morávka	1596	525	5	6
+Mokré Lazce	1905	30	5	6
+Mohyla	1467	333	0	6
+Mniší	1601	199	0	6
+Mizerov	1857	560	0	6
+Mistřovice	1748	580	0	6
+Místek	1667	333	0	6
+Minařik	1333	300	0	14
+Minařice	1350	317	0	14
+Milíkov	1586	719	5	6
+Michálkovice	1845	362	0	6
+Mexiko	1805	126	0	6
+Metylovice	1607	339	5	6
+Měrkovice	1601	241	0	6
+Martinov	1857	178	0	6
+Markvartovice	1906	236	5	6
+Malý Skalník	1350	33	0	14
+Malý Lipový	1613	524	0	6
+Malenovice	1580	410	5	6
+Malé Karlovice	1347	298	0	14
+Malá Lhota	1440	19	0	14
+Malá Bystřice	1409	49	4	14
+Lyžbice	1674	680	0	6
+Lysůvky	1667	300	0	6
+Lužná	1240	20	4	14
+Ludgeřovice	1890	240	6	6
+Lučovec	1436	376	0	6
+Lučná	1483	483	0	6
+Lubojaty	1781	50	0	6
+Lubno	1600	380	0	6
+Louky	1810	579	0	6
+Lomná Městská	1561	742	0	6
+Lojkaščanka	1467	433	0	6
+Lískovec	1711	328	0	6
+Lidečko	1203	51	5	14
+Lichnov	1564	169	5	6
+Libhošť	1624	74	5	6
+Lhotka	1859	227	0	6
+Lhotka	1777	68	0	6
+Lhotka	1597	298	4	6
+Lhota	1906	48	0	6
+Leskové	1371	357	0	14
+Lazy	1833	433	0	6
+Láze u Mrlinů	1400	33	0	14
+Lačnov	1535	619	0	6
+Lačnov	1179	17	5	14
+Labuť	1754	11	0	6
+Kyjovice	1832	42	5	6
+Kychová	1300	126	0	14
+Kyčera	1421	395	0	6
+Kunčičky u Bašky	1646	363	0	6
+Kunčičky	1807	296	0	6
+Kunčice pod Ondřejníkem	1551	261	5	6
+Kunčice	1794	300	0	6
+Kubalanka	1528	789	0	6
+Kršle	1397	74	0	14
+Krmelín	1729	235	5	6
+Krhová	1488	3	5	14
+Kretík	1333	317	0	14
+Kravaře	1932	5	6	6
+Krásné Pole	1844	123	0	6
+Krásná	1581	477	4	6
+Kozmice	1913	156	5	6
+Kozlovice	1590	257	5	6
+Kouty	1928	35	0	6
+Koukolná	1886	483	0	6
+Koty	1733	583	0	6
+Košuti	1327	252	0	14
+Kostelec	1758	525	0	6
+Košatka nad Odrou	1732	151	0	6
+Košařiska	1601	694	0	6
+Košařiska	1590	695	4	6
+Kopytov	1941	355	0	6
+Kopřivnice	1599	145	7	6
+Konská	1684	631	0	6
+Koňákov	1737	555	0	6
+Komorní Lhotka	1658	528	5	6
+Kojkovice	1703	691	0	6
+Kocurovice	1696	451	0	6
+Koblov	1875	283	0	6
+Kobeřice	1985	52	5	6
+Klokočov	1650	155	0	6
+Klimkovice	1788	126	6	6
+Kateřinice	1669	188	4	6
+Kateřina	1800	517	0	6
+Karviná	1854	542	7	6
+Karpentná	1638	698	0	6
+Karolinka	1351	240	5	14
+Kaňovice	1744	396	4	6
+Kamenitý	1562	648	0	6
+Kaluz	1333	283	0	14
+Josefovice	1874	68	0	6
+Josefovice	1772	110	0	6
+Jistebník	1754	131	5	6
+Jilešovice	1896	141	0	6
+Ježanky	1522	549	0	6
+Jasenka	1353	0	0	14
+Janovice	1621	406	5	6
+Janova	1805	169	0	6
+Janová	1312	20	5	14
+Jamník	1483	449	0	6
+Jáma Ignát	1833	233	0	6
+Jáma Františka	1833	500	0	6
+Jáma František	1867	267	0	6
+Jáma	1203	135	0	14
+Jablunkov	1577	765	6	6
+Hýlov	1797	105	0	6
+HuťSvatého Štěpána	1033	33	0	14
+Hutisko	1431	220	0	14
+Hůrky	1983	183	0	6
+Hukvaldy	1624	222	5	6
+Hukovice	1650	22	0	6
+Hrušov	1867	300	0	6
+Hrubý Skalník	1350	33	0	14
+Hrádky	1479	11	0	14
+Hradiště	1738	525	0	6
+Hrádek	1617	737	5	6
+Hrachovec	1467	4	0	14
+Hrabyně	1882	55	5	6
+Hrabová	1771	284	0	6
+Hovízky	1311	66	0	14
+Hovězí	1304	61	5	14
+Hošťálkovice	1849	214	0	6
+Horní Žukov	1718	566	0	6
+Horní Třanovice	1702	538	0	6
+Horní Tošanovice	1692	505	4	6
+Horní Těrlicko	1752	483	6	6
+Horní Suchá	1798	482	6	6
+Horní Soběšovice	1728	464	0	6
+Horní Sklenov	1624	212	0	6
+Horní Lutyně	1877	422	0	6
+Horní Lomná	1529	638	4	6
+Horní Líštná	1692	705	0	6
+Horní Lideč	1181	61	5	14
+Horní Lhota	1853	68	4	6
+Horní Domaslavice	1696	459	4	6
+Horní Datyně	1767	367	0	6
+Horní Bludovice	1750	437	5	6
+Horní Bečva	1432	289	5	14
+Hodslavice	1539	24	5	6
+Hodoňovice	1635	354	0	6
+Hnojník	1682	541	5	6
+Hněvošice	2003	8	5	6
+Hlučín	1898	192	6	6
+Hluboče	1058	38	0	14
+Hlavatá	1417	383	0	6
+Heřmanice	1859	333	0	6
+Hážovice	1448	173	0	14
+Havířov	1780	437	7	6
+Hať	1946	239	5	6
+Harty	1717	133	0	6
+Halenkov	1317	147	5	14
+Háj ve Slezsku	1899	95	5	6
+Hájov	1637	190	0	6
+Hajdi	1250	100	0	14
+Guty	1646	595	0	6
+Gachovky	1467	467	0	6
+Frýdlant nad Ostravicí	1593	360	6	6
+Frýdek-Místek	1683	350	7	6
+Fryčovice	1667	223	5	6
+Frenštát pod Radhoštěm	1548	211	6	6
+Francova Lhota	1202	112	5	14
+Fonovice	1772	140	0	6
+Filipka	1616	791	0	6
+Dvůr Kostelník	1533	267	0	6
+Dvořisko	1925	8	0	6
+Dvorek	1695	143	0	6
+Drnholec	1621	161	0	6
+Doubrava	1859	480	5	6
+Domoraz	1517	17	0	6
+Dolní Žukov	1720	591	0	6
+Dolní Třanovice	1710	535	0	6
+Dolní Tošanovice	1684	488	4	6
+Dolní Těrlicko	1767	517	0	6
+Dolní Suchá	1810	440	0	6
+Dolní Soběšovice	1723	437	0	6
+Dolní Sklenov	1630	229	0	6
+Dolní Marklovice	1900	567	0	6
+Dolní Lutyně	1899	428	6	6
+Dolní Lomná	1547	694	5	6
+Dolní Líštná	1687	687	0	6
+Dolní Lhota	1842	92	5	6
+Dolní Domaslavice	1710	477	5	6
+Dolní Datyně	1761	407	0	6
+Dolní Bludovice	1767	433	0	6
+Dolní Benešov	1921	108	6	6
+Dolní Bečva	1455	194	5	14
+Dobroslavice	1880	141	4	6
+Dobratice	1660	492	5	6
+Dobrá	1674	414	5	6
+Díly	1617	783	0	6
+Dibalka	1405	466	0	6
+Dětmarovice	1894	461	6	6
+Děhylov	1869	163	4	6
+Darkovičky	1921	202	0	6
+Darkovice	1936	222	5	6
+Darkov	1838	555	0	6
+Darebňa	1300	83	0	14
+Chuchelná	1987	117	5	6
+Chotěbuz	1768	569	5	6
+Chlebovice	1658	280	0	6
+Chabičov	1895	107	0	6
+Český Těšín	1746	626	7	6
+Černé Vroble	1466	487	0	6
+Čeladná	1549	338	5	6
+Čavisov	1829	81	4	6
+Bystřice	1637	720	6	6
+Bylnice	1074	11	0	14
+Byčinec	1513	563	0	6
+Butovice	1717	33	0	6
+Búřov	1467	250	0	14
+Buřanov	1367	367	0	14
+Bumbalka	1399	410	0	6
+Bukovice	1661	468	0	6
+Bukovec	1551	827	5	6
+Bukeryše	1383	133	0	14
+Budišovice	1861	40	4	6
+Bruzovice	1717	410	5	6
+Brušperk	1700	222	5	6
+Brumov	1093	26	0	14
+Břestový	1478	391	0	6
+Bravantice	1757	83	5	6
+Borovec	1639	96	0	6
+Borová	1959	105	0	6
+Borošín	1694	238	0	6
+Bordovice	1547	153	4	6
+Bolatice	1952	84	6	6
+Bohuslavice	1942	129	5	6
+Bohumín	1904	358	7	6
+Bocanovice	1569	738	4	6
+Bobrovníky	1872	209	0	6
+Bludovice	1775	434	0	6
+Bludovice	1574	21	0	6
+Bítov	1800	47	4	6
+Bílovec	1756	16	6	6
+Bílov	1734	2	4	6
+Bílá	1442	453	4	6
+Bezkyd	1400	450	0	6
+Bělá	1972	145	4	6
+Bečvice	1418	359	0	14
+Bechov	1217	133	0	14
+Baška	1646	372	6	6
+Bartovice	1798	345	0	6
+Bartošovice	1669	55	5	6
+Bařiny	1311	117	0	14
+Bahno	1657	353	0	6
+Bahenec	1582	825	0	6
+Bácov	1453	252	0	14
+Antošovice	1904	315	0	6
+Albrechtičky	1702	96	4	6
+Albrechtice	1786	524	6	6
+Martínek	1437	301	0	14
+Soláň	1396	246	5	14
+Skotnice	1657	134	5	6
+Lučina	1721	448	5	6
+Krásná - pod Krásnou	1608	440	4	6
+Ostrava-Kunčice	1790	292	0	6
+Brumov-Bylnice	1092	22	6	14
+Písek u Jablunkova	1559	802	0	6
+Bezručova Osada	1748	145	0	6
+Pržno	1614	362	5	6
+Huslenky	1303	91	5	14
+Soběšovice	1727	463	5	6
+Třanovice	1712	529	5	6
+Hutisko-Solanec	1429	218	5	14
+Těrlicko	1753	489	6	6
+Varbó	163	2622	5	2
+Vadna	267	2567	4	2
+Tarnalelesz	50	2183	5	3
+Tardona	167	2533	5	2
+Szuhakálló	283	2652	5	2
+Szirmabesenyő	150	2800	6	2
+Szilvásvárad	100	2400	5	3
+Szikszó	200	2933	6	2
+Szendrő	400	2733	6	2
+Sáta	183	2400	5	2
+Sajóvámos	182	2831	5	2
+Sajószentpéter	217	2717	6	2
+Sajópetri	35	2888	5	2
+Sajópálfala	167	2850	4	2
+Sajólád	40	2902	5	2
+Sajókaza	283	2583	5	2
+Sajóivánka	267	2583	4	2
+Sajóecseg	200	2783	5	2
+Sajóbábony	167	2733	5	2
+Rudolftelep	309	2670	4	2
+Rudabánya	383	2633	5	2
+Radostyán	179	2653	4	2
+Putnok	300	2433	6	2
+Pétervására	17	2100	5	3
+Perkupa	467	2700	5	2
+Parasznya	167	2650	5	2
+Ózd	217	2300	7	2
+Ormosbánya	350	2650	5	2
+Ónod	0	2917	5	2
+Onga	117	2917	6	2
+Nekézseny	167	2433	4	2
+Nagyvisnyó	133	2433	5	3
+Nagybarca	250	2533	5	2
+Múcsony	267	2683	5	2
+Miskolc	103	2778	8	2
+Mikófalva	50	2317	4	3
+Mályi	17	2833	6	2
+Lak	350	2867	4	2
+Kurityán	317	2633	5	2
+Kistokaj	40	2839	5	2
+Kisgyőr	17	2700	5	2
+Kazincbarcika	250	2633	7	2
+Járdánháza	150	2250	5	2
+Izsófalva	300	2667	5	2
+Istenmezeje	79	2051	5	3
+Hevesaranyos	17	2233	4	3
+Hernádnémeti	67	2983	5	2
+Hernádkak	89	2964	5	2
+Hangony	233	2200	5	2
+Gesztely	100	2967	5	2
+Felsőzsolca	100	2867	6	2
+Felsőnyárád	333	2600	5	2
+Farkaslyuk	183	2317	5	2
+Erdőkövesd	33	2100	4	3
+Egercsehi	50	2283	5	3
+Edelény	300	2733	6	2
+Domaháza	183	2117	5	2
+Dédestapolcsány	183	2483	5	2
+Csokvaomány	167	2383	4	2
+Csernely	150	2350	4	2
+Bükkszentkereszt	67	2633	5	2
+Bükkszenterzsébet	55	2163	5	3
+Borsodszentgyörgy	183	2200	5	2
+Borsodnádasd	117	2250	5	2
+Borsodbóta	217	2400	5	2
+Boldva	217	2800	5	2
+Bőcs	50	2967	5	2
+Berzék	17	2950	5	2
+Berente	233	2667	5	2
+Bélapátfalva	50	2367	5	3
+Bekölce	83	2283	4	3
+Bánhorváti	233	2517	5	2
+Balaton	93	2306	5	3
+Aszaló	217	2967	5	2
+Arnót	131	2858	5	2
+Arló	183	2267	5	2
+Alsózsolca	70	2880	6	2
+Alsóvadász	250	2917	5	2
+Alacska	217	2650	5	2
+Aggtelek	467	2517	4	2
+Vizslás	52	1820	5	8
+Varsány	39	1490	5	8
+Szügy	35	1325	5	8
+Szécsény	81	1520	6	8
+Sóshartyán	73	1679	5	8
+Somoskőújfalu	164	1823	5	8
+Salgótarján	99	1803	7	8
+Ságújfalu	104	1680	5	8
+Rimóc	37	1530	5	8
+Piliny	141	1599	4	8
+Patvarc	65	1347	5	8
+Patak	23	1145	5	8
+Őrhalom	78	1411	5	8
+Nógrádszakál	183	1526	4	8
+Nógrádsipek	8	1503	4	8
+Nógrádmegyer	68	1625	5	8
+Nemti	8	1898	4	8
+Nagyoroszi	5	1090	5	8
+Nagylóc	34	1578	5	8
+Mátraterenye	33	1948	5	8
+Mátraszele	55	1896	5	8
+Mátranovák	38	1983	5	8
+Magyargéc	83	1603	5	8
+Ludányhalászi	133	1522	5	8
+Lucfalva	30	1690	4	8
+Litke	212	1597	5	8
+Kemence	18	892	5	10
+Kazár	50	1861	5	8
+Karancsság	117	1659	5	8
+Karancslapujtő	150	1733	5	8
+Karancskeszi	164	1697	5	8
+Karancsberény	184	1748	4	8
+Karancsalja	137	1752	5	8
+Ipolyvece	61	1107	4	8
+Hugyag	89	1431	5	8
+Etes	111	1719	5	8
+Endrefalva	127	1577	5	8
+Egyházasgerge	180	1646	4	8
+Drégelypalánk	47	1052	5	8
+Dejtár	37	1165	5	8
+Cered	147	1966	5	8
+Bernecebaráti	34	914	5	10
+Bárna	100	1936	5	8
+Balassagyarmat	73	1296	6	8
+Miskolctapolca	63	2748	6	2
+Martin Kertváros	92	2814	6	2
+Ipolyszög	52	1232	4	8
+Zręczyce	1887	2218	4	5
+Złota	2382	2594	5	16
+Złota	1881	2693	5	5
+Żegocina	1814	2420	5	5
+Zasań	1821	2049	5	5
+Zakliczyn	1856	2809	5	5
+Zagorzyn	1578	2408	5	5
+Zagnańsk	2980	2663	5	16
+Zaborów	2147	2690	4	5
+Żabno	2133	2886	6	5
+Zabierzów Bocheński	2068	2319	5	5
+Zabawa	2120	2822	5	5
+Zabawa	1995	2091	5	5
+Wysokie	1654	2544	4	5
+Wróblowice	1877	2855	4	5
+Wola Zabierzowska	2073	2332	5	5
+Wola Jachowa	2845	2858	5	16
+Wola Dębińska	1982	2688	5	5
+Wola Batorska	2053	2266	5	5
+Wokowice	2006	2700	4	5
+Wojnicz	1958	2838	5	5
+Wodzisław	2520	2192	5	16
+Wiśniowa	1788	2115	5	5
+Wiślica	2349	2674	4	16
+Wilczyce	1667	2201	4	5
+Wietrzychowice	2191	2765	4	5
+Wierzchosławice	2025	2857	5	5
+Wielka Wieś	1936	2823	5	5
+Wieliczka	1987	2065	6	5
+Widuchowa	2490	2797	4	16
+Węgrzce Wielkie	2015	2111	5	5
+Węglówka	1734	2086	5	5
+Wawrzeńczyce	2110	2316	5	5
+Waksmund	1482	2076	5	5
+Uście Solne	2119	2514	5	5
+Tymbark	1729	2325	5	5
+Tuczępy	2517	2992	4	16
+Trzemeśnia	1828	2022	5	5
+Trzciana	1845	2374	5	5
+Trąbki	1962	2142	5	5
+Tarnowiec	1982	2987	5	5
+Tarnów	2014	2987	8	5
+Targowisko	1985	2293	5	5
+Szlembark	1475	2212	4	5
+Szczytniki	1974	2230	4	5
+Szczyrzyc	1783	2190	4	5
+Szczurowa	2119	2636	5	5
+Szczepanów	2005	2654	5	5
+Szczawnica	1424	2485	6	5
+Szarów	1995	2270	5	5
+Szaflary	1427	2027	5	5
+Swarzów	2195	2956	5	5
+Strzelce Wielkie	2094	2581	5	5
+Strawczyn	2942	2421	5	16
+Stopnica	2440	2938	5	16
+Stary Wiśnicz	1925	2486	5	5
+Stary Sącz	1564	2635	6	5
+Stanisławice	1986	2351	5	5
+Solec-Zdrój	2366	2890	5	16
+Sobków	2700	2451	5	16
+Słopnice	1685	2343	6	5
+Słomniki	2240	2082	6	5
+Śledziejowice	2004	2082	5	5
+Skrzydlna	1753	2186	5	5
+Skalbmierz	2320	2399	5	16
+Osiedle-Nowiny	2818	2541	5	16
+Sieradza	2135	2929	5	5
+Siemiechów	1854	2906	5	5
+Siedliska	1872	2996	5	5
+Siedlec	1954	2319	5	5
+Siedlce	2743	2493	4	16
+Siedlce	1688	2776	4	5
+Sędziszów	2566	2056	6	16
+Rzezawa	1990	2515	5	5
+Rytro	1489	2666	5	5
+Rychwałd	1907	2938	4	5
+Rudy-Rysie	2061	2638	4	5
+Radłów	2084	2850	5	5
+Racławice	2326	2237	4	5
+Raciechowice	1844	2143	5	5
+Przybysławice	2161	2803	4	5
+Przyborów	2030	2663	5	5
+Proszowice	2193	2289	6	5
+Potok Wielki	2601	2227	4	16
+Poronin	1338	2003	5	5
+Poręba Spytkowska	1940	2554	5	5
+Poręba	1796	2017	5	5
+Porąbka Uszewska	1943	2691	5	5
+Podłęże	2015	2168	5	5
+Podegrodzie	1577	2589	5	5
+Pleśna	1926	2945	5	5
+Piwniczna-Zdrój	1441	2714	6	5
+Pińczów	2521	2526	6	16
+Pierzchów	1935	2281	4	5
+Pierzchnica	2698	2755	5	16
+Piekoszów	2880	2464	5	16
+Pawlikowice	1953	2055	5	5
+Pałecznica	2290	2303	4	5
+Ostrowsko	1476	2101	5	5
+Osieczany	1843	1982	5	5
+Opatowiec	2243	2723	4	16
+Olszyny	1892	2818	5	5
+Olszówka	1615	2029	5	5
+Olszanka	1556	2542	4	5
+Olszana	1567	2521	5	5
+Olesno	2202	2926	5	5
+Oksa	2729	2101	5	16
+Okocim	1949	2602	5	5
+Odporyszów	2152	2912	5	5
+Ochotnica Górna	1509	2243	5	5
+Ochotnica Dolna	1527	2343	5	5
+Oblęgórek	2954	2484	5	16
+Nowy Wiśnicz	1915	2461	5	5
+Nowy Targ	1478	2032	7	5
+Nowy Sącz	1622	2697	7	5
+Nowy Korczyn	2301	2808	5	16
+Nowe Brzesko	2132	2377	5	5
+Niepołomice	2041	2223	6	5
+Niedźwiedza	1897	2717	4	5
+Niedźwiedź	2224	2094	4	5
+Niedźwiedź	1621	2078	5	5
+Niedzica	1410	2303	5	5
+Niedomice	2107	2895	5	5
+Nieciecza	2152	2849	5	5
+Nawojowa	1567	2739	5	5
+Naszacowice	1564	2556	5	5
+Nagłowice	2678	2107	5	16
+Muszyna	1357	2897	6	5
+Murzasichle	1302	2040	5	5
+Mszana Górna	1662	2097	5	5
+Mszana Dolna	1674	2080	6	5
+Morawica	2747	2618	5	16
+Miłocice	2233	2043	5	5
+Miedziana Góra	2937	2551	5	16
+Miechowice Wielkie	2191	2744	4	5
+Miechowice Małe	2169	2770	4	5
+Miechów	2356	2028	6	5
+Michałów	2495	2462	5	16
+Mędrzechów	2282	2947	5	5
+Maszkienice	1989	2687	5	5
+Masłów	2901	2723	5	16
+Masłomiąca	2162	2001	4	5
+Marszowice	1917	2237	5	5
+Marcinowice	2503	1996	4	5
+Maniowy	1460	2265	5	5
+Małogoszcz	2812	2264	6	16
+Łukowica	1611	2483	5	5
+Łukowa	2725	2539	5	16
+Łukowa	2093	2975	5	5
+Luborzyca	2136	2114	4	5
+Lubomierz	1609	2202	5	5
+Łososina Dolna	1750	2631	5	5
+Łopuszno	2949	2251	5	16
+Łopuszna	1473	2130	5	5
+Łoniowa	1916	2694	5	5
+Lipnik	1789	2085	5	5
+Lipnica Wielka	1705	2868	5	5
+Lipnica Murowana	1859	2526	5	5
+Limanowa	1706	2422	6	5
+Leśnica	1401	2060	5	5
+Łęki	1835	2017	5	5
+Laskowa	1761	2450	5	5
+Łapsze Niżne	1398	2243	5	5
+Łapczyca	1960	2384	5	5
+Łapanów	1865	2291	5	5
+Łącko	1558	2436	5	5
+Łabowa	1528	2855	5	5
+Książ Wielki	2444	2140	5	5
+Książnice	1950	2295	5	5
+Krzeczów	1989	2488	5	5
+Krynica-Zdrój	1422	2959	6	5
+Krośnica	1448	2340	5	5
+Krasocin	2889	2119	5	16
+Krasne-Lasocice	1813	2229	4	5
+Kozłów	2827	2161	5	16
+Kozłów	2484	2025	5	5
+Koszyce	2170	2579	5	5
+Koszyce	1972	2942	5	5
+Kostomłoty Drugie	2927	2565	5	16
+Kościelec	2201	2391	4	5
+Korzenna	1686	2844	5	5
+Korytnica	2658	2515	5	16
+Kornatka	1851	2085	5	5
+Kokotów	2013	2078	5	5
+Kocmyrzów	2130	2132	5	5
+Kluszkowce	1451	2302	5	5
+Klimontów	2228	2320	5	5
+Kłaj	1992	2299	5	5
+Kije	2607	2571	4	16
+Kielce	2870	2628	8	16
+Kazimierza Wielka	2266	2494	6	16
+Kasina Wielka	1730	2136	5	5
+Kaniów	2986	2664	5	16
+Kamionka Wielka	1568	2824	5	5
+Kamienica	1575	2345	5	5
+Jodłownik	1775	2236	5	5
+Jodłówka	1993	2548	5	5
+Jędrzejów	2639	2305	6	16
+Jaworsko	1906	2750	4	5
+Jastrzębie	1593	2478	4	5
+Jastrzębia	1797	2881	5	5
+Jasień	1970	2572	5	5
+Janowice	1892	2861	5	5
+Jadowniki Mokre	2165	2728	5	5
+Jadowniki	1959	2644	6	5
+Iwkowa	1817	2590	5	5
+Imielno	2586	2448	4	16
+Gwoździec	1892	2759	5	5
+Grybów	1624	2948	6	5
+Gromnik	1838	2961	5	5
+Gródek Nad Dunajcem	1747	2732	5	5
+Grobla	2126	2426	5	5
+Gręboszów	2245	2777	4	5
+Gózd	2984	2766	4	16
+Gorzyce	2184	2861	5	5
+Górno	2848	2825	5	16
+Gnojno	2603	2849	5	16
+Gnojnik	1894	2609	5	5
+Gierczyce	1950	2344	4	5
+Gdów	1908	2199	6	5
+Frydman	1449	2230	5	5
+Dziewin	2076	2455	5	5
+Działoszyce	2365	2352	5	16
+Drwinia	2098	2442	4	5
+Domaszowice	2875	2683	5	16
+Dojazdów	2122	2112	5	5
+Dobra	1718	2253	5	5
+Dobczyce	1881	2089	6	5
+Dębno	1967	2720	5	5
+Dębno	1466	2206	5	5
+Damienice	1992	2397	5	5
+Daleszyce	2802	2808	5	16
+Dąbrowa Tarnowska	2175	2986	6	5
+Dąbrowa	2006	2254	5	5
+Czchów	1837	2681	5	5
+Czarnocin	2341	2516	4	16
+Czarnochowice	2005	2068	5	5
+Czarna Góra	1377	2130	5	5
+Ciężkowice	1786	2973	5	5
+Cichawa	1951	2267	4	5
+Chmielnik	2614	2752	6	16
+Chełmiec	1631	2664	5	5
+Chęciny	2800	2462	6	16
+Busko-Zdrój	2471	2719	6	16
+Bukowina Tatrzańska	1343	2108	5	5
+Brzezowa	1857	2056	5	5
+Brzeźnica	1958	2491	5	5
+Brzeziny	2773	2573	5	16
+Brzesko	1969	2606	6	5
+Brzączowice	1875	2037	5	5
+Borzęcin	2065	2711	6	5
+Borek	2018	2531	5	5
+Bolesław	2273	2901	4	5
+Bogumiłowice	2007	2867	5	5
+Bodzentyn	2941	2957	5	16
+Bochnia	1969	2430	7	5
+Bobowa	1709	2948	5	5
+Błonie	1952	2903	4	5
+Biskupice Radłowskie	2121	2859	5	5
+Biskupice	1964	2121	5	5
+Bieńczyce	2088	2028	7	5
+Bieliny	2849	2941	5	16
+Biały Dunajec	1374	2009	6	5
+Białka Tatrzańska	1390	2105	5	5
+Bejsce	2239	2598	5	16
+Baczków	2034	2441	5	5
+Żywiec	1685	1192	7	12
+Żytno	2927	1628	4	15
+Zwardoń	1504	976	5	12
+Zubrzyca Górna	1562	1650	5	5
+Zubrzyca Dolna	1527	1673	5	5
+Żory	2045	701	7	12
+Zimna Wódka	2437	316	5	9
+Zielonki	2121	1922	5	5
+Żernica	2248	615	5	12
+Zembrzyce	1775	1601	5	5
+Zelków	2159	1795	4	5
+Zebrzydowice	1890	1673	5	5
+Zebrzydowice	1878	611	6	12
+Zębowice	2763	344	5	9
+Zdzieszowice	2425	123	6	9
+Zdów	2604	1528	4	12
+Zbytków	1923	727	5	12
+Zbrosławice	2416	754	5	12
+Zawoja	1644	1542	6	5
+Zawiercie	2488	1417	7	12
+Zawadzkie	2605	485	6	9
+Zator	1996	1438	6	5
+Zarzyce Wielkie	1882	1731	4	5
+Zarzecze	2367	1696	5	5
+Zarzecze	1719	1175	5	12
+Żarnowiec	2479	1861	5	12
+Żarki	2625	1364	6	12
+Żarki	2083	1352	6	5
+Zamarski	1783	670	5	12
+Załuczne	1492	1818	4	5
+Zalas	2080	1621	5	5
+Zakrzów	1826	1650	5	5
+Zakopane	1299	1949	7	5
+Zagórze	2094	1404	5	5
+Zagórnik	1837	1379	5	5
+Zachełmna	1799	1689	4	5
+Zabrzeg	1916	943	5	12
+Zabrze	2325	786	8	12
+Zaborze	2022	1241	5	5
+Zaborze	1873	804	5	12
+Żabnica	1581	1156	5	12
+Zabłocie	1903	781	5	12
+Zabierzów	2114	1798	6	5
+Wysoka Lelowska	2636	1338	4	12
+Wysoka	2430	1354	5	12
+Wysoka	1907	1604	5	5
+Wysoka	1620	1848	5	5
+Wyry	2133	901	5	12
+Wymysłów	2411	987	4	12
+Wrząsowice	1959	1947	5	5
+Wróblówka	1454	1889	4	5
+Wręczyca Wielka	2846	921	5	12
+Wożniki	2589	1060	6	12
+Woźniki	1938	1491	5	5
+Wołowice	1989	1726	5	5
+Wolbrom	2380	1758	6	5
+Wola Wiśniowa	2825	1997	5	16
+Wola Radziszowska	1906	1788	5	5
+Wola Filipowska	2134	1580	5	5
+Wola	2017	1123	6	12
+Wojkowice	2365	1037	6	12
+Wojciechów	2897	392	5	9
+Wodzisław Śląski	2004	472	7	12
+Włoszczowa	2853	1966	6	16
+Włosienica	2018	1317	5	5
+Włodowice	2556	1452	5	12
+Witów	1325	1825	5	5
+Witkowice	1907	1280	5	5
+Witanowice	1918	1526	5	5
+Wiślica	1821	783	4	12
+Wisła	1656	859	6	12
+Wilkowice	1763	1090	6	12
+Wilcza	2189	597	5	12
+Wilamowice	1917	1152	5	12
+Wieszowa	2384	759	5	12
+Wierzchowisko	2375	1815	5	5
+Wieprz	1891	1357	6	5
+Wieprz	1647	1180	5	12
+Wielowieś	2510	616	5	12
+Wielka Wieś	2157	1844	5	5
+Większyce	2337	102	5	9
+Więckowice	2137	1764	4	5
+Węgry	2743	17	5	9
+Węgierska Górka	1608	1116	6	12
+Walce	2373	4	5	9
+Wadowice	1883	1493	6	5
+Ustroń	1722	802	6	12
+Ujsoły	1483	1138	5	12
+Ujazd	2389	349	5	9
+Tychy	2137	966	8	12
+Tworóg	2531	716	5	12
+Tworków	2006	236	5	12
+Turze	2194	265	5	12
+Turza Śląska	1972	438	5	12
+Turawa	2740	77	5	9
+Trzyciąż	2310	1767	5	5
+Trzebunia	1791	1847	5	5
+Trzebinia	2159	1470	6	5
+Trzebinia	1650	1223	5	12
+Truskolasy	2867	827	5	12
+Tresna	1737	1208	5	12
+Toszek	2454	522	5	12
+Toporzysko	1625	1802	5	5
+Tomice	1898	1484	5	5
+Tomaszowice	2136	1847	4	5
+Tokarnia	1727	1872	5	5
+Tenczynek	2120	1613	5	5
+Tarnowskie Góry	2445	861	7	12
+Tarnów Opolski	2576	84	6	9
+Tarnawa Dolna	1780	1565	5	5
+Targanice	1806	1324	6	5
+Szczyrk	1717	1032	6	12
+Szczyglice	2092	1828	4	5
+Szczekociny	2627	1825	6	12
+Syrynia	2020	346	5	12
+Świnna Poręba	1836	1521	4	5
+Świnna	1658	1254	5	12
+Świętoszówka	1805	900	4	12
+Świętochłowice	2296	917	7	12
+Świerklany Górne	2028	590	6	12
+Świerklany Dolne	2018	577	5	12
+Świerklaniec	2442	937	6	12
+Świątniki Górne	1934	1954	5	5
+Suszec	2030	792	6	12
+Sułoszowa	2268	1733	6	5
+Sułkowice	1841	1801	6	5
+Sułkowice	1819	1360	6	5
+Sucha Beskidzka	1742	1594	6	5
+Studzionka	1962	773	5	12
+Strzyżowice	2387	1080	5	12
+Strzelce Opolskie	2511	301	7	9
+Strzebiń	2616	898	6	12
+Stryszów	1826	1618	5	5
+Stryszawa	1713	1522	6	5
+Strumień	1921	766	5	12
+Stróża	1796	1924	5	5
+Stronie	1831	1675	5	5
+Starokrzepice	2949	653	5	12
+Starcza	2664	1042	5	12
+Stanowice	2130	671	5	12
+Stanisław Górny	1912	1629	5	5
+Stanisław Dolny	1905	1653	5	5
+Spytkowice	1997	1511	6	5
+Spytkowice	1577	1833	5	5
+Sosnowiec	2287	1104	8	12
+Sosnowice	1940	1715	5	5
+Sośnicowice	2272	530	5	12
+Sopotnia Wielka	1569	1283	5	12
+Szczerbice	2094	449	5	12
+Sól	1488	1042	5	12
+Sokolniki	2639	1598	5	12
+Soborzyce	2860	1615	5	12
+Słupia	2601	1974	5	16
+Słotwina	1700	1074	5	12
+Ślemień	1718	1367	5	12
+Sławków	2299	1390	6	12
+Skrzyszów	1949	489	5	12
+Skomielna Czarna	1727	1836	5	5
+Skoczów	1801	788	6	12
+Skidziń	1979	1199	5	5
+Skawinki	1823	1713	5	5
+Skawina	1975	1829	7	5
+Skawica	1677	1623	5	5
+Skała	2231	1854	5	5
+Simoradz	1812	760	5	12
+Siewierz	2467	1230	6	12
+Sieraków Śląski	2803	575	5	12
+Siepraw	1914	1959	6	5
+Sieniczno	2268	1612	4	5
+Sieniawa	1539	1930	5	5
+Siemianowice Śląskie	2327	1029	7	12
+Siedlec Duży	2630	1132	5	12
+Siedlec	2694	1365	4	12
+Sieciechowice	2244	1973	5	5
+Sidzina	1591	1711	5	5
+Secemin	2767	1836	5	16
+Ściejowice	2005	1780	5	5
+Ściborzyce Wielkie	2020	30	4	9
+Sarnów	2374	1151	5	12
+Sąspów	2229	1770	5	5
+Sanka	2069	1646	5	5
+Sączów	2435	1030	5	12
+Soblówka	1436	1143	4	12
+Rzyki	1811	1396	5	5
+Rzozów	1954	1797	5	5
+Rzeszotary	1946	1973	5	5
+Rząska	2097	1845	5	5
+Rydułtowy	2059	417	7	12
+Ryczów	1981	1550	5	5
+Rycerka Górna	1444	1016	5	12
+Rycerka Dolna	1478	1062	5	12
+Rybnik	2097	542	8	12
+Rybarzowice	1730	1102	5	12
+Rusocice	1996	1606	5	5
+Rudziniec	2353	409	5	12
+Rudziczka	2036	762	5	12
+Rudy	2190	453	5	12
+Rudno	2099	1577	5	5
+Rudnik Wielki	2663	1086	5	12
+Rudniki	2879	1246	5	12
+Rudniki	2521	1431	5	12
+Rudnik	2127	186	5	12
+Rudnik	1852	1847	5	5
+Rudawa	2122	1712	5	5
+Ruda Śląska	2258	856	8	12
+Rozwadza	2435	100	5	9
+Rozkochów	2045	1490	5	5
+Rokitno Szlacheckie	2432	1433	5	12
+Rokitno	2585	1782	5	12
+Rokiciny	1572	1923	5	5
+Rogoźnik	2391	1038	5	12
+Rogów	1991	351	5	12
+Roczyny	1854	1316	6	5
+Reńska Wieś	2316	126	5	9
+Regulice	2083	1528	5	5
+Rędziny	2859	1216	6	12
+Raszowa	2398	177	5	9
+Raszczyce	2122	300	5	12
+Rajsko	2012	1193	5	5
+Rajcza	1509	1113	5	12
+Radziszów	1935	1815	5	5
+Radzionków	2400	902	6	12
+Radziechowy	1647	1131	6	12
+Radostowice	2003	881	5	12
+Radocza	1918	1475	5	5
+Radłow	2933	535	4	9
+Radlin	2050	476	6	12
+Radków	2714	1987	4	16
+Rączna	2010	1768	5	5
+Racławice	2193	1677	5	5
+Racibórz	2092	219	7	12
+Rabka-Zdrój	1609	1967	6	5
+Raba Wyżna	1567	1880	6	5
+Pyzówka	1515	1937	5	5
+Pyskowice	2400	633	6	12
+Puńców	1718	662	5	12
+Pszów	2040	395	6	12
+Pszczyna	1980	954	7	12
+Psary	2730	1824	4	16
+Psary	2615	970	5	12
+Psary	2380	1115	5	12
+Psary	2172	1530	5	5
+Przytkowice	1918	1686	5	5
+Przyszowice	2248	746	5	12
+Przystajń	2885	692	5	12
+Przyrów	2801	1528	5	12
+Przybynów	2653	1317	5	12
+Przyborów	1621	1387	5	12
+Przeginia Narodowa	2010	1659	4	5
+Przeginia Duchowna	2021	1654	5	5
+Przeginia	2238	1689	5	5
+Przeciszów	2006	1376	6	5
+Przecieszyn	1978	1170	5	5
+Pruchna	1865	682	5	12
+Pozowice	1974	1698	4	5
+Potok Złoty	2707	1431	5	12
+Poręba Wielka	2011	1284	5	5
+Poręba Górna	2354	1791	4	5
+Cynków	2562	1120	5	12
+Poręba	2488	1339	6	12
+Poraj	2678	1215	6	12
+Porąbka	1817	1218	6	12
+Ponikiew	1833	1466	5	5
+Polska Cerekiew	2228	127	5	9
+Połomia	1992	551	5	12
+Polanka Wielka	1985	1326	6	5
+Polanka	1862	1939	5	5
+Pogwizdów	1804	601	5	12
+Pogrzebień	2067	299	5	12
+Pogorzyce	2102	1422	5	5
+Podwilk	1548	1739	5	5
+Podsarnie	1553	1790	5	5
+Poczesna	2714	1133	5	12
+Poborszów	2375	83	4	9
+Płoki	2206	1515	5	5
+Płaza	2100	1465	6	5
+Pławno	2978	1455	5	15
+Pisarzowice	1884	1146	6	12
+Pińczyce	2537	1228	5	12
+Pilica	2468	1657	5	12
+Pilchowice	2217	561	5	12
+Piła Kościelecka	2132	1463	4	5
+Pietrzykowice	1696	1160	6	12
+Pietrowice Wielkie	2085	91	5	12
+Pierściec	1833	814	5	12
+Pieniążkowice	1498	1880	5	5
+Pielgrzymowice	1905	649	5	12
+Piekielnik	1477	1768	5	5
+Piekary Śląskie	2380	927	7	12
+Piekary	2025	1796	5	5
+Piasek	2011	948	5	12
+Pewel Wielka	1675	1375	5	12
+Pewel Ślemieńska	1690	1334	5	12
+Pcim	1752	1971	6	5
+Pawonków	2695	581	5	12
+Pawłowiczki	2247	49	5	9
+Pawłowice	1961	718	6	12
+Pawłów	2111	129	5	12
+Paszkówka	1939	1678	5	5
+Panki	2883	752	5	12
+Paniówki	2231	781	5	12
+Palcza	1805	1744	5	5
+Ozimek	2679	214	6	9
+Ożarowice	2462	1043	5	12
+Oświęcim	2034	1210	7	5
+Ostrożnica	2244	83	5	9
+Ostrowy nad Okszą	2978	1054	5	12
+Ostrężnica	2193	1571	5	5
+Osielec	1681	1782	5	5
+Osiek	2244	1600	5	5
+Osiek	1951	1264	6	5
+Orzesze	2156	779	6	12
+Orzech	2427	923	5	12
+Ornontowice	2194	754	6	12
+Orawka	1514	1724	5	5
+Opatów	2956	819	5	12
+Olza	1954	339	5	12
+Olszyny	2053	1452	5	5
+Olsztyn	2752	1267	5	12
+Olkusz	2281	1565	7	5
+Olesno	2877	421	6	9
+Okleśna	2031	1531	5	5
+Ogrodzona	1768	729	5	12
+Ogrodzieniec	2452	1520	6	12
+Odrowąż	1497	1853	5	5
+Ochojno	1953	1975	5	5
+Ochodza	1966	1743	4	5
+Ochaby	1843	769	5	12
+Nowa Wieś Szlachecka	2027	1697	5	5
+Nowa Wieś	1907	1216	5	5
+Nowa Góra	2173	1591	5	5
+Niesułowice	2223	1557	4	5
+Nielepice	2108	1701	5	5
+Niegowonice	2389	1423	5	12
+Niegowa	2641	1484	5	12
+Nieboczowy	2044	259	4	12
+Nidek	1905	1325	5	5
+Nędza	2161	311	5	12
+Naprawa	1647	1879	5	5
+Nakło	2656	1726	4	12
+Nakło	2580	118	5	9
+Nakło	2437	911	6	12
+Myszków	2575	1325	7	12
+Mysłowice	2207	1167	7	12
+Myślenice	1834	1938	6	5
+Myślachowice	2185	1481	5	5
+Mykanów	2924	1201	5	12
+Mucharz	1812	1548	5	12
+Mszana	1969	528	5	12
+Mstów	2830	1285	5	12
+Moskorzew	2647	1936	4	16
+Morawica	2075	1753	5	5
+Mogilany	1939	1890	5	5
+Modlniczka	2117	1855	5	5
+Modlnica	2130	1865	5	5
+Mników	2060	1726	5	5
+Mnich	1889	807	5	12
+Milówka	1555	1091	6	12
+Mikuszowice	1781	1053	6	12
+Mikołów	2171	904	7	12
+Mierzęcice	2445	1129	5	12
+Miękinia	2156	1609	5	5
+Miedzyświec	1784	765	5	12
+Międzyrzecze Górne	1844	942	5	12
+Międzyrzecze Dolne	1855	954	5	12
+Międzyrzecze	2025	1065	5	12
+Międzybrodzie Bialskie	1787	1197	5	12
+Miedzno	2970	981	5	12
+Miedźna	1982	1049	5	12
+Miechów Charsznica	2396	1950	5	5
+Michałowice	2159	1980	5	5
+Mętków	2053	1375	5	5
+Meszna	1746	1056	5	12
+Mazańcowice	1858	977	5	12
+Markłowice	2017	521	6	12
+Marcyporęba	1945	1613	5	5
+Marcówka	1793	1619	4	5
+Malec	1921	1245	5	5
+Maków Podhalański	1730	1677	6	5
+Maków	2109	83	4	12
+Lyski	2120	391	5	12
+Luszowice	2174	1404	5	5
+Lusina	1969	1931	5	5
+Ludźmierz	1467	1983	5	5
+Lubsza	2604	1000	5	12
+Lubomia	2040	308	6	12
+Łubniany	2786	1	5	9
+Lubliniec	2669	684	7	12
+Lubieszów	2260	266	4	9
+Lubień	1719	1978	5	5
+Łodygowice	1730	1139	6	12
+Łobodno	2931	991	5	12
+Liszki	2039	1768	5	5
+Lipowa	1676	1094	6	12
+Lipnica Wielka	1474	1639	6	5
+Lipnica Mała	1515	1635	5	5
+Ligota	1899	951	6	12
+Libiąż	2104	1316	6	5
+Libertów	1972	1895	5	5
+Lgota Górna	2600	1242	5	12
+Lgota	2207	1555	5	5
+Leśnica	2431	187	5	9
+Leśna	1670	1128	5	12
+Leńcze	1899	1735	5	5
+Lelów	2683	1626	5	12
+Łękawica	1722	1265	5	12
+Lędziny	2143	1131	6	12
+Łazy	2428	1395	6	12
+Łaziska Górne	2150	842	7	12
+Łaziska	2586	366	4	9
+Łaziska	1936	447	5	12
+Lasowice Wielkie	2870	227	5	9
+Lasowice Małe	2905	255	4	9
+Lasek	1509	1981	5	5
+Lanckorona	1845	1716	5	5
+Laliki	1534	1005	5	12
+Łączany	1984	1579	5	5
+Lachowice	1716	1475	5	5
+Kwaczała	2064	1492	5	5
+Kuźnia Raciborska	2201	311	6	12
+Kurów	1722	1435	4	5
+Kuków	1733	1485	5	5
+Książenice	2155	599	5	12
+Krzyżowice	1985	673	5	12
+Krzyżowa	1592	1345	5	12
+Krzyżanowice	1982	268	5	12
+Krzywaczka	1894	1832	5	5
+Krzyszkowice	1883	1923	5	5
+Krzykawka	2312	1420	5	5
+Krzeszowice	2142	1632	6	5
+Krzeszów	1759	1489	5	5
+Krzepice	2971	729	6	12
+Krzęcin	1943	1742	5	5
+Krzczonów	1738	1918	5	5
+Krzanowice	2018	123	5	12
+Kryspinów	2044	1798	5	5
+Kryry	2017	806	5	12
+Kruszyna	2967	1277	5	12
+Krupski Młyn	2573	623	5	12
+Kroczyce	2562	1570	5	12
+Krauszów	1475	1957	4	5
+Kraków	2061	1937	9	5
+Kozy	1848	1149	6	12
+Kozłów	2307	564	5	12
+Koziegłowy	2600	1163	5	12
+Koziegłówki	2587	1184	5	12
+Kowale	1826	840	4	12
+Koszarawa	1645	1401	5	12
+Kostkowice	1795	701	4	12
+Kosorowice	2571	46	5	9
+Koszęcin	2634	841	6	12
+Kościelisko	1291	1889	6	5
+Kościelec	2897	1216	5	12
+Kornowac	2072	328	5	12
+Korbielów	1568	1350	5	12
+Kopanka	1983	1793	5	5
+Konopiska	2727	1008	5	12
+Koniecpol	2775	1689	6	12
+Koniaków	1551	949	5	12
+Kończyce Wielkie	1835	645	5	12
+Kończyce Małe	1858	630	5	12
+Konary	1945	1922	5	5
+Komorowice Śląskie	1849	1027	5	12
+Kolonowskie	2653	385	5	9
+Kochanowice	2705	749	5	12
+Kobylany	2150	1761	5	5
+Kobyła	2092	304	5	12
+Kobiór	2061	935	6	12
+Kobiernice	1855	1216	5	12
+Knurów	2220	651	7	12
+Kluczewsko	2928	1919	5	16
+Klucze	2336	1562	6	5
+Kluczbork	2973	218	7	9
+Kłomnice	2922	1357	5	12
+Kłobuck	2901	937	6	12
+Klikuszowa	1519	1985	5	5
+Kleszczów	2348	527	5	12
+Klecza Górna	1864	1557	4	5
+Klecza Dolna	1883	1538	5	5
+Kietrz	2080	4	6	9
+Kiczyce	1825	803	5	12
+Kęty	1882	1223	6	5
+Kępie	2459	1937	4	5
+Kędzierzyn-Koźle	2350	226	7	9
+Katowice	2260	1022	8	12
+Kaszów	2039	1719	5	5
+Kaniów	1943	1051	5	12
+Kamyk	2902	1029	5	12
+Kamienica Polska	2671	1123	5	12
+Kamienica	2636	993	4	12
+Kamień	2012	1585	5	5
+Kamesznica	1565	1021	5	12
+Kalwaria Zebrzydowska	1868	1677	6	5
+Kalna	1709	1104	5	12
+Kalety	2563	893	6	12
+Kalej	2837	984	5	12
+Kaczyce	1828	592	5	12
+Juszczyna	1630	1220	5	12
+Juszczyn	1693	1691	5	5
+Jordanów	1649	1830	6	5
+Jeziorzany	1995	1776	5	5
+Jerzmanowice	2213	1747	5	5
+Jemielnica	2546	378	5	9
+Jeleśnia	1642	1327	6	12
+Jejkowice	2108	468	6	12
+Jaworzynka	1540	870	5	12
+Jaworzno	2205	1275	7	12
+Jaworznik	2609	1408	5	12
+Jaworze	1794	948	6	12
+Jawornik	1856	1893	5	5
+Jastrzębie Zdrój	1955	575	7	12
+Jastrzębia	1847	1757	4	5
+Jastrząb	2670	1182	5	12
+Jasienica	1823	1842	5	5
+Jasienica	1813	922	6	12
+Jaroszowiec	2336	1602	5	5
+Jaroszowice	1863	1520	5	5
+Januszkowice	2392	137	5	9
+Janowice	1885	1094	5	12
+Janów	2723	1433	5	12
+Jankowice Rybnickie	2045	547	6	12
+Jankowice	2044	1442	5	5
+Jankowice	2001	989	5	12
+Jachówka	1758	1695	5	5
+Jabłonka	1480	1694	6	5
+Izdebnik	1872	1768	5	5
+Izbicko	2572	156	5	9
+Iwanowice	2226	1961	4	5
+Istebna	1563	906	6	12
+Iskrzyczyn	1796	744	4	12
+Irządze	2627	1685	4	12
+Inwałd	1864	1393	5	5
+Imielin	2145	1186	6	12
+Herby	2753	888	5	12
+Hażlach	1807	652	5	12
+Harmęże	2021	1162	4	5
+Harkabuz	1538	1836	4	5
+Harbutowice	1812	1780	5	5
+Harbutowice	1779	808	5	12
+Hałcnów	1850	1100	6	12
+Górki Śląskie	2141	388	5	12
+Grzegórzki	2064	1968	7	5
+Grzechynia	1714	1646	5	5
+Grojec	2090	1557	5	5
+Grojec	1981	1238	5	5
+Grodziec	1803	869	5	12
+Gródków	2363	1106	5	12
+Graboszyce	1945	1449	5	5
+Gostyń	2105	882	5	12
+Gorzyczki	1949	403	5	12
+Gorzyce	1959	399	5	12
+Górki Wielkie	1780	831	5	12
+Górki Małe	1765	857	5	12
+Gorenice	2208	1620	5	5
+Górażdże	2529	10	5	9
+Góra Włodowska	2577	1448	4	12
+Góra	1980	1105	5	12
+Gołkowice	1914	514	5	12
+Goleszów	1736	737	6	12
+Goleniowy	2634	1877	5	12
+Gogołowa	1987	590	5	12
+Gogolin	2492	20	6	9
+Godziszka	1713	1076	5	12
+Godów	1925	478	5	12
+Goczałkowice Zdrój	1945	969	6	12
+Gniazdów	2596	1111	5	12
+Gwoździany	2722	530	5	12
+Głogoczów	1895	1874	5	5
+Gliwice	2298	677	8	12
+Glinka	1463	1162	5	12
+Gilowice	1995	1096	5	12
+Gilowice	1713	1310	6	12
+Gierałtowice	2225	734	6	12
+Gierałtowice	1944	1391	5	5
+Cielmice	2088	1019	5	12
+Giebułtów	2146	1879	5	5
+Gidle	2962	1472	5	15
+Gaszowice	2109	430	5	12
+Frydrychowice	1905	1419	5	5
+Frydek	1996	1073	5	12
+Frelichów	1909	812	4	12
+Filipowice	2156	1566	5	5
+Facimiech	1967	1720	4	5
+Dziergowice	2242	286	5	9
+Dzięgielów	1723	705	5	12
+Drogomyśl	1870	757	5	12
+Drochlin	2729	1639	4	12
+Dobrodzień	2729	445	6	9
+Dobieszowice	2397	1013	5	12
+Dobieszowice	2363	26	4	9
+Długomiłowice	2283	149	5	9
+Dębowiec	1814	721	5	12
+Dąbrowno	2672	1541	4	12
+Dąbrowa Zielona	2844	1557	5	12
+Dąbrowa Górnicza	2334	1205	8	12
+Czyżowice	1985	404	5	12
+Czułów	2060	1701	5	5
+Częstochowa	2796	1124	8	12
+Czerwionka-Leszczyny	2150	678	7	12
+Czernichów	1989	1681	5	5
+Czernichów	1754	1209	5	12
+Czernica	2084	401	5	12
+Czeladź	2315	1078	7	12
+Czechowice-Dziedzice	1913	1005	7	12
+Czarny Dunajec	1437	1852	5	5
+Czarków	2018	907	5	12
+Czaniec	1851	1254	6	12
+Cisownica	1723	762	5	12
+Cisiec	1592	1105	5	12
+Cisek	2282	200	5	9
+Cieszyn	1751	632	7	12
+Cięcina	1602	1141	6	12
+Ciasna	2754	608	5	12
+Ciągowice	2447	1364	4	12
+Chyżne	1427	1670	5	5
+Chybie	1902	828	6	12
+Chrząstowice	2666	73	5	9
+Chrząstowice	2346	1681	4	5
+Chrzanów	2135	1402	7	5
+Chruszczobród	2415	1327	5	12
+Chorzów	2306	974	8	12
+Choroń	2682	1261	5	12
+Cholerzyn	2059	1764	5	5
+Chocznia	1874	1454	6	5
+Chełm Śląski	2108	1196	6	12
+Chełmek	2102	1248	6	5
+Chałupki	1926	317	5	12
+Bytom	2348	933	8	12
+Bystra	1760	1060	6	12
+Bystra	1648	1780	5	5
+Bystra	1620	1188	5	12
+Bulowice	1876	1289	6	5
+Bukowno	2265	1460	6	5
+Buków	1946	1846	4	5
+Bujaków	1852	1194	5	12
+Budzów	1776	1673	5	5
+Budziska	2203	279	5	12
+Buczkowice	1729	1069	6	12
+Brzoskwinia	2094	1713	5	5
+Brzeźnica	2148	221	4	12
+Brzeźnica	1965	1620	5	5
+Brzezinka	2136	1739	4	5
+Brzezinka	2042	1190	5	5
+Brzezinka	1838	1306	5	5
+Brzezie	2123	1823	5	5
+Brzeszcze	1982	1152	6	5
+Bronów	1878	921	5	12
+Brody	1867	1697	5	5
+Brodła	2043	1589	5	5
+Brenna	1726	902	6	12
+Borzęta	1862	1979	5	5
+Borucin	2008	157	5	12
+Borowno	2932	1274	5	12
+Boronów	2675	907	5	12
+Borek Szlachecki	1965	1776	5	5
+Bolesław	2297	1481	5	5
+Bolęcin	2117	1481	5	5
+Bolechowice	2148	1793	5	5
+Bojszowy Nowe	2053	1050	5	12
+Bojszowy	2058	1101	5	12
+Bojanów	2029	165	5	12
+Bogusławice	2956	1259	4	12
+Bogunice	2138	369	5	12
+Bobrowniki	2380	987	5	12
+Bliżyce	2633	1557	4	12
+Blachownia	2780	964	6	12
+Bieruń	2090	1093	7	12
+Bieruń Nowy	2073	1182	6	12
+Biertowice	1872	1793	5	5
+Bierdzany	2819	158	5	9
+Bierawa	2281	242	5	9
+Bieńkówka	1776	1772	5	5
+Bielsko-Biala	1822	1047	8	12
+Białka	1693	1670	5	5
+Bestwinka	1933	1067	5	12
+Bestwina	1897	1058	6	12
+Bęczyn	1935	1660	4	5
+Bełsznica	1978	363	5	12
+Bełk	2130	717	5	12
+Będzin	2326	1126	7	12
+Bęczarka	1878	1867	5	5
+Bębło	2181	1787	5	5
+Bażanowice	1738	703	5	12
+Balice	2088	1795	5	5
+Bąków	1893	715	5	12
+Baczyn	1793	1721	5	5
+Bachowice	1958	1494	5	5
+Babice	2143	297	5	12
+Babice	2069	1449	5	5
+Babice	2056	1200	5	5
+Andrychów	1855	1338	7	5
+Alwernia	2061	1540	5	5
+Aleksandrowice	2082	1765	5	5
+Adamowice	2132	333	5	12
+Krościenko nad Dunajcem	1441	2426	5	5
+Żarki-Letnisko	2623	1275	5	12
+Pogórze	1800	843	5	12
+Przybędza	1631	1125	5	12
+Koszyce Wielkie	1981	2946	5	5
+Baranówka	2144	2103	5	5
+Tomaszkowice	1979	2100	4	5
+Pokrzywnica	2333	62	5	9
+Komorno	2357	75	4	9
+Borkowice	2941	158	5	9
+Łętownia	1697	1871	5	5
+Sterkowiec	1995	2681	5	5
+Karniowice	2150	1779	5	5
+Trute	1492	1968	4	5
+Zlote Lany	1814	1072	6	12
+Buchcice	1895	2988	4	5

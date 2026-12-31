@@ -1,0 +1,69 @@
+Beni Mellal-Khenifra	Casablanca-Settat	Rabat-Salé-Kénitra	Tanger-Tetouan-Al Hoceima
+Tit Mellil	558	1514	7	1
+Tiflet	895	2694	7	2
+Temara	929	2093	8	2
+Tiddas	570	2734	6	2
+Souq Larb’a al Gharb	1687	2997	7	2
+Jem’at Oulad ’Abbou	115	1066	6	1
+Sidi Yahya Zaer	830	2087	6	2
+Sidi Yahia El Gharb	1305	2696	7	2
+Sidi Rahal	477	1064	7	1
+Bouknadel	1118	2261	7	2
+Sidi Allal Tazi	1523	2678	6	2
+Sidi Allal El Bahraoui	1008	2469	6	2
+Settat	1	1383	8	1
+Salé	1053	2202	9	2
+Rabat	1013	2167	9	2
+Oulmes	426	2999	6	2
+Zawyat an Nwaçer	380	1381	7	1
+Moulay Bousselham	1882	2705	6	2
+Moulay Bou ’azza	226	2802	6	0
+Moulay Abdallah	197	412	6	1
+Mohammedia	686	1617	8	1
+Mehdya	1256	2327	7	2
+Mediouna	452	1480	7	1
+Larache	2193	2844	8	3
+Lalla Mimouna	1846	2934	6	2
+Khemis Sahel	2253	2920	6	3
+Kenitra	1261	2420	8	2
+Ezzhiliga	300	2470	6	2
+El Jadida	257	491	8	1
+El Harhoura	945	2069	6	2
+El Gara	277	1768	7	1
+Laouamra	2069	2912	6	3
+Douar el Caïd el Gueddari	1421	2909	6	2
+Ad Darwa	375	1464	7	1
+Riah	151	1625	0	1
+Dar Bouazza	515	1183	8	1
+Casablanca	588	1389	9	1
+Bouznika	789	1840	7	1
+Bouskoura	450	1348	8	1
+Bir Jdid	374	1005	7	1
+Benslimane	616	1878	7	1
+Ben Ahmed	66	1758	7	1
+Berrechid	266	1412	8	1
+Azemmour	290	658	7	1
+Asilah	2465	2966	7	3
+Ar Rommani	528	2397	6	2
+Al M’aziz	671	2684	6	2
+El Mansouria	746	1698	7	1
+Beni Yakhlef	684	1661	7	1
+Khemisset	824	2934	8	2
+Aïn Harrouda	637	1550	7	1
+Ain El Aouda	803	2205	7	2
+Skhirate	853	1968	7	2
+Mellila	380	1860	0	1
+Tamesna	818	2083	7	2
+Sidi Bouzid	232	449	6	1
+Sidi Taibi	1187	2318	7	2
+Salé Al Jadida	997	2260	8	2
+Souq Khmis Aït Yadine	972	2983	6	2
+Oulad El Rhadabne	175	394	6	1
+Had Bouhssoussen	149	2920	5	0
+Méchouar de Casablanca	579	1394	5	1
+Sidi Ali Ben Hamdouche	287	673	6	1
+Had Soualem	420	1148	7	1
+Lahraouyine	541	1472	7	1
+Mers El Kheir	863	2070	6	2
+Aïn Attig	888	2032	7	2
+Souk El Arbaa	1685	2997	7	2

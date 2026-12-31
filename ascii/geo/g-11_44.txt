@@ -1,0 +1,5 @@
+South Australia
+Streaky Bay	204	2209	5	0
+Smoky Bay	622	1934	4	0
+Ceduna	873	1673	5	0
+Thevenard	854	1649	4	0

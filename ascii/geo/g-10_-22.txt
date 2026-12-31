@@ -1,0 +1,52 @@
+Catamarca	Cordoba	Santiago del Estero	Tucuman
+Villa Ojo de Agua	497	2305	6	2
+Villa de María	93	2277	6	1
+Villa Atamisqui	1504	2183	5	2
+Termas de Río Hondo	2506	1140	7	2
+Suncho Corral	2068	2570	6	2
+Sumampa	618	2523	6	2
+Simoca	2737	642	6	3
+Santiago del Estero	2200	1737	8	2
+San Pedro de Guasayán	2046	833	5	2
+San José	1612	299	6	0
+San Isidro	1542	275	7	0
+San Francisco del Chañar	212	2056	5	1
+Catamarca	1530	215	8	0
+San Antonio	1990	291	6	0
+Recreo	718	939	6	0
+Quirós	1214	889	5	0
+Pozo Hondo	2833	1509	0	2
+Monteros	2832	501	7	3
+Miraflores	1401	96	5	0
+Los Varela	2070	128	5	0
+Los Telares	1015	2550	5	2
+Los Altos	1955	502	6	0
+La Puerta	1844	206	0	0
+La Merced	1846	341	5	0
+La Cocha	2231	413	6	3
+La Cañada	2290	2227	0	2
+La Banda	2270	1756	0	2
+Icaño	1081	670	5	0
+Huillapima	1274	21	5	0
+Herrera	1517	2934	0	2
+Graneros	2351	560	6	3
+Garza	1847	2461	0	2
+Frías	1362	871	0	2
+Fernández	2075	2105	0	2
+Famaillá	2945	598	7	3
+El Simbolar	2028	1105	0	2
+El Rodeo	1787	124	5	0
+El Hoyo	2985	2766	5	2
+El Alto	1689	636	0	0
+Concepción	2659	404	0	3
+Clodomira	2423	1868	6	2
+Brea Pozo	1756	2047	0	2
+Beltrán	2173	1942	6	2
+Bella Vista	2966	698	6	3
+Bañado de Ovanta	1894	682	5	0
+Árraga	1949	1776	0	2
+Ancasti	1187	499	5	0
+Alijilán	1821	505	5	0
+Aguilares	2568	385	7	3
+Colonia Nueva Coneta	1421	164	5	0
+Villa Las Pirquitas	1720	268	5	0

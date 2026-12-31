@@ -1,0 +1,15 @@
+Chuuk	Pohnpei State
+Nukuoro	836	1971	0	1
+Namoluk	2924	152	0	0
+Ettal	2584	586	0	0
+Lukunor	2507	821	0	0
+Lukunor Village	2507	821	5	0
+Oneop	2507	710	0	0
+Oneop Village	2507	711	4	0
+Moch	2492	540	0	0
+Moch Village	2492	541	5	0
+Kuttu	2453	458	0	0
+Kuttu Village	2457	460	5	0
+Ta	2284	648	0	0
+Satowan	2334	738	0	0
+Satowan Village	2334	738	5	0

@@ -1,0 +1,146 @@
+Maine	New Brunswick	Quebec
+Blacks Harbour	59	2215	5	1
+Devon	964	2383	5	1
+Douglas	994	2235	6	1
+Forest Hills	312	2988	5	1
+Fredericton	945	2334	7	1
+Fredericton Junction	660	2386	5	1
+Fundy Heights	252	2928	5	1
+Gagetown	770	2838	5	1
+Grand Bay-Westfield	341	2747	6	1
+Greendale	253	2897	5	1
+Indiantown	275	2922	5	1
+Island View Heights	234	2873	5	1
+Keswick Ridge	1000	2118	5	1
+Kingsclear	884	2091	5	1
+Lepreau	170	2533	5	1
+Lincoln	900	2418	5	1
+Lorneville	183	2844	5	1
+Manners Sutton	689	1960	5	1
+Marysville	983	2418	5	1
+Maugerville	872	2555	5	1
+McAdam	592	1693	5	1
+Millidgeville	302	2897	6	1
+Minto	1085	2938	5	1
+Nackawic	997	1760	5	1
+New Maryland	897	2318	6	1
+Noonan	967	2468	5	1
+North Devon	971	2367	5	1
+Oromocto	835	2521	6	1
+Pennfield	102	2261	5	1
+Quinton Heights	252	2880	5	1
+Red Head	249	3000	5	1
+Rusagonis	803	2380	6	1
+Saint Andrews	74	1947	5	1
+Saint John	271	2944	7	1
+Saint John East	288	2959	6	1
+Saint John West	259	2922	6	1
+Silverwood	965	2236	5	1
+St. George	127	2169	5	1
+St. Stephen	180	1705	6	1
+Tracy	677	2316	4	1
+Westmorland Heights	292	2958	5	1
+Woodstock	1158	1416	6	1
+Lac-des-Aigles	2990	322	4	2
+Edmundston	2374	675	6	1
+Grand Falls	2046	1258	6	1
+Kedgwick	2645	1657	5	1
+Perth-Andover	1736	1296	5	1
+Saint-Quentin	2513	1607	5	1
+Doaktown	1557	2874	5	1
+Cabano	2681	122	5	2
+Dégelis	2547	357	5	2
+Plaster Rock	1907	1610	5	1
+Hartland	1300	1483	5	1
+Saint-Léonard	2163	1075	5	1
+Florenceville-Bristol	1444	1385	5	1
+Rivière-Verte	2320	857	5	1
+Lac Baker	2335	357	4	1
+Saint-Basile	2391	729	4	1
+Clair	2254	394	5	1
+Atholville	2989	2287	5	1
+Hanwell	883	2231	6	1
+Carlisle Road	988	2241	5	1
+Pepper Creek	953	2410	5	1
+Lorne	2874	2873	4	1
+Sainte-Anne-de-Madawaska	2250	969	5	1
+Drummond	2035	1317	5	1
+Balmoral	2973	2555	5	1
+St-André	2101	1241	5	1
+Tide Head	2985	2222	5	1
+Estey's Bridge	1035	2286	5	1
+Saint-Louis-du-Ha! Ha!	2666	24	5	2
+Arcadia	808	2936	5	1
+Haut-Madawaska	2261	363	5	1
+Vallée-des-Rivières	2215	1039	6	1
+Bois-Joli	2991	2488	6	1
+Upper Miramichi	1466	2589	5	1
+Fundy Shores	167	2608	5	1
+Eastern Charlotte	103	2205	6	1
+Sunbury-York South	838	2390	6	1
+Central York	1005	2092	6	1
+Lakeland Ridges	971	1510	5	1
+Nackawic-Millville	1078	1767	6	1
+Centreville	1430	1289	4	1
+Carleton North	1499	1442	6	1
+Southern Victoria	1774	1279	5	1
+Tobique Valley	1935	1609	5	1
+Baker-Brook	2304	489	4	1
+Dennis-Weston	242	1715	5	1
+Saint-Michel-du-Squatec	2882	281	5	2
+Saint-François-d'Assise	2984	1839	4	2
+Saint-Eusèbe	2543	81	4	2
+Témiscouata-sur-le-Lac	2678	123	6	2
+Alexander	89	1532	4	0
+Alton	31	271	5	0
+Ashland	1631	594	4	0
+Bradford	67	62	5	0
+Bridgewater	1428	1157	4	0
+Calais	184	1723	5	0
+Caribou	1861	988	6	0
+Chester	409	500	4	0
+Danforth	660	1132	4	0
+Eagle Lake	2040	411	4	0
+East Millinocket	628	426	5	0
+Easton	1641	1091	5	0
+Enfield	249	432	5	0
+Fort Fairfield	1772	1166	5	0
+Fort Kent	2259	411	5	0
+Frenchville	2281	620	5	0
+Grand Isle	2305	848	4	0
+Greenbush	80	349	5	0
+Hodgdon	1054	1133	5	0
+Houlton	1126	1160	6	0
+Howland	239	336	5	0
+Hudson	1	119	5	0
+Island Falls	1009	729	5	0
+Lagrange	167	156	5	0
+Lee	360	714	5	0
+Limestone	1909	1174	5	0
+Lincoln	362	495	5	0
+Linneus	1039	1040	5	0
+Littleton	1231	1159	5	0
+Madawaska	2355	678	5	0
+Madawaska	1884	1053	5	0
+Mapleton	1682	837	4	0
+Mars Hill	1516	1134	5	0
+Mattawamkeag	514	646	5	0
+Medway	609	469	5	0
+Millinocket	657	290	6	0
+Milo	254	14	5	0
+Monticello	1308	1157	5	0
+New Limerick	1101	1040	4	0
+New Sweden Station	1954	899	4	0
+Oakfield	1099	850	5	0
+Patten	996	554	5	0
+Presque Isle	1681	984	6	0
+Princeton	223	1428	5	0
+Robbinston	78	1891	4	0
+Saint Agatha	2243	686	5	0
+Saint Francis	2171	110	4	0
+Sherman	871	582	5	0
+Van Buren	2157	1065	5	0
+Wallagrass	2129	403	4	0
+Washburn	1790	842	5	0
+Westfield	1570	1077	4	0
+Woodland	157	1595	5	0

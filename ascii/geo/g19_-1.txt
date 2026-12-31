@@ -1,0 +1,69 @@
+Scotland
+Whitehills	677	421	5	0
+Turriff	538	541	6	0
+Torphins	106	376	5	0
+Tarves	371	778	5	0
+Tarland	128	140	5	0
+Stuartfield	503	954	4	0
+Strichen	587	909	5	0
+Sandhaven	697	937	5	0
+Saint Margaret's Hope	1825	42	4	0
+Saint Fergus	560	1157	5	0
+Saint Combs	658	1089	4	0
+Rothienorman	411	535	5	0
+Rosehearty	697	887	5	0
+Portsoy	681	310	5	0
+Portlethen	69	868	6	0
+Portknockie	702	140	5	0
+Port Erroll	414	1154	5	0
+Pitmedden	337	820	5	0
+Pierowall	2319	9	4	0
+Peterhead	505	1216	6	0
+Peterculter	99	734	6	0
+Oldmeldrum	335	680	5	0
+Newtonhill	33	850	5	0
+New Pitsligo	590	805	5	0
+Newmacher	267	817	5	0
+New Deer	514	805	4	0
+Newburgh	317	996	5	0
+Mintlaw	524	999	5	0
+Milltimber	104	759	5	0
+Maud	522	874	5	0
+Macduff	670	503	6	0
+Lumphanan	127	312	4	0
+Longside	517	1060	5	0
+Kirkwall	1985	41	6	0
+Kintore	237	655	6	0
+Kemnay	236	556	6	0
+Keith	536	52	6	0
+Inverurie	284	623	6	0
+Insch	343	387	5	0
+Huntly	447	214	6	0
+Hatton	424	1078	5	0
+Gardenstown	672	662	4	0
+Fraserburgh	687	982	6	0
+Findochty	697	99	5	0
+Ellon	364	927	6	0
+Cuminestown	542	665	4	0
+Cults	117	833	5	0
+Cullen	690	182	5	0
+Crimond	601	1084	5	0
+Cove	100	917	6	0
+Buckie	676	38	6	0
+Bridgend	400	183	5	0
+Boddam	471	1220	5	0
+Blackburn	204	712	5	0
+Banff	665	470	6	0
+Banchory	52	512	6	0
+Balmedie	251	938	5	0
+Alford	233	297	5	0
+Aboyne	75	220	5	0
+Aberdeen	144	902	8	0
+Aberchirder	560	371	5	0
+Dubford	206	899	5	0
+Westhill	153	720	6	0
+Drumoak	80	655	5	0
+Cruden Bay	418	1147	5	0
+Kingswells	158	776	6	0
+Kingseat	262	841	5	0
+Potterton	231	909	5	0

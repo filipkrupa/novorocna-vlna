@@ -1,0 +1,31 @@
+Catamarca	La Rioja
+Vinchina	1240	793	5	1
+Villa Unión	683	773	0	1
+Villa Castelli	986	777	0	1
+Villa Bustos	714	1979	5	1
+Tinogasta	1934	1436	6	0
+Siján	1739	2776	5	0
+Saujil	1825	2784	5	0
+Sañogasta	905	1884	0	1
+San Blas	1592	1908	0	1
+Puerta de Corral Quemado	2772	2067	5	0
+Pomán	1605	2782	5	0
+Palo Blanco	2665	1245	5	0
+Mutquin	1685	2852	5	0
+Medanitos	2475	1411	5	0
+Londres	2287	1864	5	0
+La Rioja	587	2144	8	1
+Puerta de San José	2452	1994	5	0
+Hualfín	2775	2167	5	0
+Fiambalá	2328	1381	6	0
+Famatina	1077	1480	0	1
+Copacabana	1824	1512	5	0
+Colpes	1941	2802	5	0
+Chumbicha	1147	2762	6	0
+Chilecito	838	1501	7	1
+Capayán	1226	2953	6	0
+Belén	2350	1974	6	0
+Arauco	1419	2207	6	1
+Andalgalá	2418	2684	6	0
+Aminga	1152	2070	0	1
+Aimogasta	1440	2193	6	1

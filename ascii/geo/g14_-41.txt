@@ -1,0 +1,48 @@
+Oregon
+Altamont	207	1263	6	0
+Ashland	195	291	7	0
+Aumsville	2841	129	6	0
+Bend	2058	1685	7	0
+Brownsville	2393	15	5	0
+Central Point	376	84	6	0
+Chiloquin	578	1134	5	0
+Culp Creek	1703	152	5	0
+Culver	2526	1787	5	0
+Deschutes River Woods	1992	1642	6	0
+Eagle Point	473	197	6	0
+Fossil	2998	2784	4	0
+Four Corners	2928	16	6	0
+Hayesville	2986	17	7	0
+Jacksonville	313	33	5	0
+Klamath Falls	225	1218	7	0
+La Pine	1670	1496	5	0
+Lacomb	2585	257	4	0
+Lakeview	189	2654	5	0
+Lebanon	2537	93	6	0
+Lowell	1918	216	5	0
+Lyons	2775	385	5	0
+Madras	2633	1871	6	0
+Malin	13	1591	5	0
+Medford	327	124	7	0
+Merrill	25	1399	5	0
+Metolius	2587	1822	5	0
+Mill City	2754	522	5	0
+Oakridge	1747	538	5	0
+Phoenix	275	182	6	0
+Prineville	2300	2166	6	0
+Redmond	2273	1826	7	0
+Scio	2705	151	5	0
+Shady Cove	611	187	5	0
+Sisters	2291	1451	5	0
+South Lebanon	2506	97	5	0
+Stayton	2801	205	6	0
+Sublimity	2830	205	5	0
+Sunriver	1884	1561	5	0
+Sweet Home	2398	264	6	0
+Talent	246	211	6	0
+Terrebonne	2353	1822	5	0
+Three Rivers	1820	1531	5	0
+Trail	648	189	4	0
+Turner	2843	47	5	0
+Warm Springs	2763	1734	5	0
+White City	437	168	6	0

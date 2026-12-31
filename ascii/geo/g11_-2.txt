@@ -1,0 +1,155 @@
+Beni Mellal-Khenifra	Ceuta	Fes-Meknes	Oriental	Rabat-Salé-Kénitra	Tanger-Tetouan-Al Hoceima
+San Amaro	2896	700	0	1
+Benzú	2917	627	5	1
+Ceuta	2889	680	7	1
+El Jaral	2903	651	0	1
+La Solanilla	2897	639	0	1
+Las Cuevas	2902	714	0	1
+El Serrallo	2886	643	0	1
+Zoumi	1803	655	6	5
+Zinat	2430	600	0	5
+Saddina	2614	548	0	5
+Za Bougrine	855	1512	6	2
+Tnine Sidi Lyamani	2369	28	5	5
+Tmourghout	907	1973	5	2
+Tiztoutine	1972	2847	6	3
+Tizi Ouzli	1762	2204	5	2
+Tissa	1288	1336	6	2
+Tirhanimîne	2236	2045	7	5
+Timahdit	237	940	6	2
+Timezgana	1580	1270	0	2
+Tétouan	2578	632	8	5
+Tazouta	670	1366	0	2
+Tazarine	883	1814	0	2
+Taza	1210	1990	8	2
+Teroual	1675	727	0	4
+Targuist	1938	1681	6	5
+Taounate	1537	1360	7	2
+Tangier	2767	200	9	5
+Tamorot	1936	1221	0	5
+Tamassint	2072	2039	5	5
+Talzemt	590	1810	0	2
+Taïneste	1554	1864	5	2
+Dhar Souk	1652	1721	6	2
+Tahla	1050	1578	7	2
+Tafersit	2009	2459	5	3
+Tabouda	1719	860	0	2
+Souk et Tnine Jorf el Mellah	1492	492	7	4
+Senada	2075	1784	0	5
+Skoura	519	1456	5	2
+Sidi Slimane	1265	74	8	4
+Sidi Redouane	1687	555	0	4
+Sidi Kacem	1221	292	7	4
+Sidi Harazem	1027	1117	0	2
+Sidi Bousber	1563	638	0	4
+Gueznaia	2702	110	7	5
+Zeghanghane	2156	2998	7	3
+Sefrou	832	1172	7	2
+Sebt Bni Garfett	2258	167	6	5
+Rouadi	2141	1864	0	5
+Ghouazi	1477	698	0	2
+Ratba	1778	1060	0	2
+Ras el Ma	974	904	7	2
+Outat Oulad Al Haj	345	2296	6	2
+Ourtzagh	1535	1031	0	2
+Oulad Tayeb	946	1005	6	2
+Oulad Daoud	1404	1307	0	2
+Oued Laou	2448	904	6	5
+Oued Amlil	1200	1720	6	2
+Ouezzane	1796	422	7	5
+Moulay Yacoub	1088	818	6	2
+Moulay Driss Zerhoun	1056	479	6	2
+Moulay Bouchta	1489	870	0	2
+Al Aaroui	2011	2991	7	3
+Mokrisset	1930	647	5	5
+Missour	49	2011	7	2
+Midar	1940	2467	6	3
+Melqa el Ouidane	1560	2977	6	3
+Meknes	894	453	9	2
+Mechraa Bel Ksiri	1574	44	7	4
+Mdiq	2683	671	7	5
+Matmata	1099	1448	5	2
+Martil	2617	725	7	5
+Ksar El Kebir	2000	96	8	5
+Khenichet-sur Ouerrha	1440	321	6	4
+Dar Kebdani	2122	2669	6	3
+Karia Ba Mohamed	1371	786	7	2
+Mrirt	164	433	7	0
+Imouzzer Kandar	729	989	7	2
+Imouzzer des Marmoucha	470	1704	6	2
+Ifrane	527	890	7	2
+Haj Kaddour	825	575	6	2
+Had Kourt	1616	260	6	4
+Guercif	1226	2646	7	2
+Ghafsaï	1628	1087	6	2
+Galaz	1544	1196	0	2
+Fnidek	2849	643	7	5
+Fifi	1949	752	0	5
+Fes	1033	1000	9	2
+Bni Hadifa	2023	1860	5	5
+Essekhinat	1034	1138	6	2
+El Menzel	838	1455	6	2
+Jebha	2205	1335	6	5
+El Hajeb	688	629	7	2
+Imzouren	2146	2149	7	5
+Driouch	1977	2621	6	3
+Douar Toulal	885	403	7	2
+Derdara	2110	710	0	5
+Debdou	982	2957	6	3
+Dar Chaoui	2538	283	5	5
+Ben Qarrich	2511	580	6	5
+Chefchaouen	2169	736	7	5
+Brikcha	1967	427	5	5
+Boureït	1998	1107	6	5
+Boulemane	364	1271	6	2
+Bou Fekrane	761	513	6	2
+Boudinar	2156	2376	0	3
+Bhalil	852	1128	6	2
+Ben Taieb	2044	2546	6	3
+Bab Taza	2062	802	6	5
+Azrou	434	779	7	2
+Arbaoua	1902	51	5	4
+Almis du Guigou	387	1171	6	2
+Almis Marmoucha	320	1820	0	2
+Al Hoceïma	2252	2063	8	5
+Aknoul	1654	2132	6	2
+Ajdir	2195	2088	6	5
+Ajdir	1743	2024	5	2
+Aïn Taoujdat	936	787	7	2
+Aïn Leuh	290	661	6	2
+Aïn Jemaa	1026	206	5	2
+Ain Dourij	1614	713	5	5
+Aïn Cheggag	893	963	6	2
+Ain Aicha	1461	1310	6	2
+Aguelmous	161	154	6	0
+Agouraï	630	420	6	2
+Had Beni Chiker	2277	2985	6	3
+Tizgane	2412	932	0	5
+Bouarouss	1360	1190	0	2
+Azla	2553	755	7	5
+Boukhalef	2733	100	0	5
+Zerarda	970	1620	6	2
+Ribat Al Khayr	815	1593	6	2
+Douar Sidi Bouafif	2172	2133	5	5
+Had Oulad Zbair	1289	1680	6	2
+Cap Negro II	2660	715	6	5
+Bni Bouayach	2105	2160	7	5
+Sebt Jahjouh	716	331	6	2
+Ain Karma	1007	384	6	2
+Bouderbala	817	724	6	2
+Lemhaya	977	749	6	2
+Sabaa Aiyoun	903	631	7	2
+Korouna	2116	2358	5	3
+Mahroun	2043	766	4	5
+Tighza	187	376	5	0
+Sidi ’Addi	396	667	6	2
+Souq al Had	292	509	5	2
+N'zalat	1123	569	5	2
+Kantina	732	421	6	2
+Al Machouar - Stinia	885	444	6	2
+Zoualet	937	535	6	2
+Ouislane	914	510	7	2
+Kassita	1890	2273	5	3
+Zirara	1241	258	6	4
+Karia	2467	203	5	5
+Issaguen	1919	1431	5	5

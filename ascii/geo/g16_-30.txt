@@ -1,0 +1,11 @@
+Ontario
+Amethyst Harbour	543	1127	5	0
+Greenstone	1733	2833	6	0
+Lappe	567	650	5	0
+Neebing	167	583	5	0
+Nipigon	1017	1733	5	0
+Schreiber	813	2735	5	0
+Terrace Bay	783	2900	5	0
+Thunder Bay	382	750	8	0
+Shuniah Township	524	885	5	0
+Red Rock	945	1740	5	0

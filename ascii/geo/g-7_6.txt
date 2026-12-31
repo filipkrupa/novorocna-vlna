@@ -1,0 +1,6 @@
+Kavango East	Otjozondjupa Region
+Tsumkwe	1406	2502	5	1
+Ndiyona	2961	2701	7	0
+Okondjatu	18	224	5	1
+Grootfontein	1427	100	7	1
+Otjituuo	1359	595	4	1

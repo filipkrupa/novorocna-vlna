@@ -1,0 +1,10 @@
+Blue Nile	Bīnshangul Gumuz	Oromiya
+Nejo	500	2500	7	2
+Mendī	800	2100	7	2
+Gimbi	170	2835	7	2
+Bambesi	750	1733	7	1
+Āsosa	1067	1533	7	1
+Kurmuk	1557	1287	6	0
+Ash Shallāl	2800	1400	6	0
+Er Roseires	2866	1387	7	0
+Ad-Damazin	2789	1359	8	0

@@ -1,0 +1,51 @@
+Idaho	Montana
+Rathdrum	2812	103	6	0
+Athol	2948	292	4	0
+Coeur d'Alene	2678	220	7	0
+Cottonwood	1048	650	5	0
+Dalton Gardens	2730	230	5	0
+Deary	1799	444	4	0
+Genesee	1551	75	5	0
+Grangeville	927	878	5	0
+Hayden	2766	213	6	0
+Hayden Lake	2759	243	4	0
+Juliaetta	1579	294	4	0
+Kamiah	1227	971	5	0
+Kellogg	2538	881	5	0
+Kooskia	1145	1022	4	0
+Lapwai	1405	195	5	0
+Lewiston Orchards	1380	25	7	0
+Mullan	2470	1198	4	0
+Nezperce	1235	759	4	0
+Orofino	1479	745	5	0
+Osburn	2506	1001	5	0
+Pinehurst	2539	763	5	0
+Plummer	2335	111	5	0
+Post Falls	2718	48	7	0
+Potlatch	1922	102	5	0
+Saint Maries	2314	437	5	0
+Smelterville	2543	818	4	0
+Spirit Lake	2966	131	5	0
+Troy	1737	230	5	0
+Wallace	2474	1072	5	0
+Arlee	2162	2915	4	1
+Carlton	1676	2921	4	1
+Corvallis	1314	2887	5	1
+Darby	1023	2822	5	1
+Florence	1632	2921	5	1
+Frenchtown	2015	2770	5	1
+Hamilton	1247	2840	6	1
+Hot Springs	2609	2331	4	1
+Lolo	1759	2919	6	1
+Orchard Homes	1863	2952	6	1
+Pablo	2600	2881	5	1
+Pinesdale	1329	2783	5	1
+Plains	2460	2117	5	1
+Polson	2694	2837	6	1
+Ronan	2529	2898	5	1
+Saint Ignatius	2320	2906	5	1
+Stevensville	1510	2907	5	1
+Superior	2192	2108	5	1
+Thompson Falls	2595	1662	5	1
+Victor	1417	2850	5	1
+Wye	1953	2879	4	1

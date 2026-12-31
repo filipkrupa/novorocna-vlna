@@ -1,0 +1,6 @@
+Bas-Uele	Mongala	Tshopo
+Lisala	2151	517	8	1
+Bumba	2188	1468	8	1
+Bongandanga	1507	73	6	1
+Basoko	1239	2616	7	2
+Aketi	2739	2783	7	0

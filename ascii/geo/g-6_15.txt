@@ -1,0 +1,13 @@
+Betsiboka	Boeny	Melaky	Sofia
+Tsaratanana	1203	2652	7	0
+Soalala	1900	317	6	1
+Sitampiky	1333	1100	7	1
+Boriziny	2450	2667	7	3
+Marovoay	1889	1644	7	1
+Marovatolena	2817	2650	6	3
+Marovantaza	2617	2667	6	3
+Mampikony	1908	2647	7	3
+Mahajanga	2283	1317	8	1
+Mahabe	917	333	6	2
+Maevatanana	1050	1833	7	0
+Ambato Boeny	1533	1717	7	1

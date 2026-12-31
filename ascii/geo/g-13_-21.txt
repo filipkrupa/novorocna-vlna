@@ -1,0 +1,28 @@
+Buenos Aires
+Tres Lomas	2541	138	6	0
+Tres Arroyos	623	2724	7	0
+Tornquist	899	777	6	0
+Tapalqué	2644	2975	6	0
+Sierra de la Ventana	862	1205	5	0
+San Carlos de Bolívar	2769	1884	7	0
+Salliqueló	2248	41	6	0
+Punta Alta	120	925	7	0
+Puán	1452	232	6	0
+Pigüé	1397	592	6	0
+Olavarría	2106	2677	7	0
+Monte Hermoso	17	1705	6	0
+Médanos	171	307	6	0
+Laprida	1456	2199	6	0
+Henderson	2702	1281	6	0
+Guaminí	1986	581	5	0
+General La Madrid	1753	1737	6	0
+General Daniel Cerri	281	605	6	0
+General Alvear	2978	2986	6	0
+Daireaux	2400	1250	6	0
+Coronel Suárez	1541	1067	7	0
+Coronel Pringles	1014	1650	7	0
+Coronel Dorrego	281	1712	6	0
+Carhué	1821	240	0	0
+Claromecó	143	2927	5	0
+Bahía Blanca	282	735	8	0
+Adolfo Gonzáles Chaves	968	2901	0	0

@@ -1,0 +1,11 @@
+Ömnögovĭ	Övörhangay
+Tsoohor	1307	2074	0	0
+Sharhulsan	2650	2050	0	0
+Saynshand	1617	533	0	0
+Ögöömör	1783	2481	0	0
+Noyon Suma	1174	132	0	0
+Hovd	2667	383	0	1
+Bogd	2670	175	7	1
+Dalay	1468	1513	0	0
+Dalandzadgad	1571	2425	7	0
+Bulgan	2097	1543	0	0

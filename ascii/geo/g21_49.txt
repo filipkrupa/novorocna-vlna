@@ -1,0 +1,4 @@
+Magadan Oblast
+Shirokiy	75	1044	4	0
+Myaundzha	44	182	5	0
+Kadykchan	79	11	5	0

@@ -1,0 +1,101 @@
+Atlántico	Bolívar	Cesar Department	La Guajira Department	Magdalena Department	Sucre Department	Zulia
+Zambrano	747	184	6	1
+Villanueva	1608	2021	6	3
+Valledupar	1465	1747	8	2
+Usiacurí	1743	24	6	0
+Urumita	1561	1987	6	3
+Uribia	2715	2734	6	3
+Tubará	1876	21	6	0
+Tenerife	901	140	0	4
+Talaigua Viejo	312	415	6	1
+Talaigua Nuevo	303	435	0	1
+Suan	1333	120	6	0
+Soledad	1918	235	8	0
+Sitionuevo	1777	280	7	4
+Prado-Sevilla	1763	861	6	4
+San Zenón	242	500	6	4
+Santo Tomás	1758	245	7	0
+Santa Marta	2239	806	8	4
+Santa Lucía	1324	40	6	0
+Santa Ana	321	432	6	4
+San Sebastián de Buenavista	238	648	0	4
+San Juan del Cesar	1771	1997	7	3
+San Fernando	280	466	5	1
+San Diego	1334	1820	6	2
+San Antonio	933	307	6	4
+San Ángel	1030	785	0	4
+Salamina	1490	205	6	4
+Sabanalarga	1631	78	8	0
+Sabanagrande	1791	239	7	0
+Riohacha	2544	2093	8	3
+Remolino	1702	284	6	4
+Punta de Piedras	1169	283	0	4
+Puerto Colombia	1988	45	7	0
+Puebloviejo	1994	716	7	4
+Pueblo Bello	1417	1420	0	2
+Ponedera	1643	246	7	0
+Polonuevo	1777	147	7	0
+Pivijay	1462	384	7	4
+Santa Bárbara de Pinto	433	296	0	4
+Pijiño del Carmen	329	547	6	4
+Pedraza	1187	85	5	4
+Palmar de Varela	1741	246	7	0
+Nueva Granada	802	607	6	4
+Mompós	242	573	7	1
+Margarita	156	734	6	1
+Manaure	2775	2556	6	3
+Manatí	1446	41	6	0
+Malambo	1860	226	8	0
+Maicao	2378	2760	8	3
+Magangué	242	245	8	1
+La Paz	1384	1827	6	2
+La Jagua del Pilar	1510	1928	5	3
+La Jagua de Ibirico	562	1666	7	2
+Hatonuevo	2069	2233	7	3
+Guamal	143	776	7	4
+Galapa	1897	114	7	0
+Fundación	1521	815	7	4
+Fonseca	1886	2151	7	3
+El Retén	1611	732	7	4
+El Piñón	1403	176	6	4
+El Paso	657	1253	6	2
+El Molino	1653	2075	6	3
+El Guamo	1032	24	6	1
+El Difícil	850	764	0	4
+El Copey	1150	1039	7	2
+El Banco	1	1024	7	4
+Algarrobo	1186	939	0	4
+Distracción	1898	2113	6	3
+Dibulla	2273	1691	6	3
+Curumaní	200	1457	7	2
+Córdoba	586	173	6	1
+Concordia	1258	167	0	4
+Concordia	835	545	6	4
+Ciénaga	2007	752	7	4
+Cicuco	278	357	6	1
+Chivolo	1025	377	6	4
+Chiriguaná	362	1397	7	2
+Chimichagua	258	1188	7	2
+Cerro de San Antonio	1326	131	6	4
+Candelaria	1459	120	6	0
+Campo de la Cruz	1378	116	7	0
+Calamar	1253	84	6	1
+Buenavista	319	26	0	5
+Buenavista	214	686	6	4
+Bosconia	971	1112	7	2
+Becerril	704	1721	7	2
+Barranquilla	1969	219	9	0
+Barrancas	1957	2205	7	3
+Baranoa	1794	84	7	0
+Astrea	498	1024	6	2
+Ariguaní	1250	1000	7	2
+Aracataca	1592	810	7	4
+Algarrobo	1187	425	6	4
+Albania	2161	2408	7	3
+Agustín Codazzi	1037	1764	7	2
+Manaure Balcón del Cesar	1393	1968	6	2
+Plato	790	218	7	4
+San Fernando	211	682	0	1
+La Villa del Rosario	1326	2687	7	6
+Machiques	1061	2448	8	6
+Encontrados	60	2765	7	6

@@ -1,0 +1,278 @@
+Bahia	Ceará	Paraíba	Pernambuco	Rio Grande do Norte
+Zabelê	924	1902	5	2
+Verdejante	1074	28	6	3
+Venturosa	425	2126	6	3
+Várzea	2228	2008	5	2
+Umari	2352	300	6	1
+Uiraúna	2482	588	6	2
+Tuparetama	1398	1689	6	3
+Tupanatinga	247	1660	7	3
+Triunfo	1162	898	6	3
+Triunfo	2433	400	6	2
+Toritama	993	2943	7	3
+Timbaúba dos Batistas	2535	1726	5	4
+Tenório	2058	2371	5	2
+Tenente Ananias	2532	821	6	4
+Teixeira	1777	1746	6	2
+Tavares	1364	1122	6	2
+Taquaritinga do Norte	1097	2956	7	3
+Taperoá	1793	2173	6	2
+Tacaimbó	684	2707	6	3
+Tabira	1409	1461	7	3
+Sumé	1328	2120	6	2
+Sousa	2241	772	7	2
+Sossêgo	2231	2747	5	2
+Solidão	1400	1348	6	3
+Soledade	1943	2637	6	2
+Sertânia	926	1736	7	3
+Serrinha dos Pintos	2890	1044	6	4
+Serra Talhada	1008	702	7	3
+Serra Negra do Norte	2334	1603	6	4
+Serra Grande	1785	630	5	2
+Serra Branca	1517	2335	6	2
+Serra Branca	2467	733	6	2
+São Vicente do Seridó	2066	2598	6	2
+São Vicente	2783	2316	6	4
+São Sebastião do Umbuzeiro	848	1990	5	2
+São Miguel	2788	503	7	4
+São Mamede	2073	1904	6	2
+São José do Seridó	2551	2122	6	4
+São José dos Cordeiros	1609	2192	5	2
+São José do Sabugi	2224	2201	6	2
+São José do Egito	1521	1726	7	3
+São José do Bonfim	1838	1691	5	2
+São José do Belmonte	1139	240	7	3
+São José de Piranhas	1879	498	7	2
+São José de Caiana	1751	699	6	2
+São José de Espinharas	2153	1674	6	2
+São José da Lagoa Tapada	2059	838	6	2
+São José de Princesa	1258	901	5	2
+São João do Tigre	921	2152	6	2
+São João do Sabugi	2282	1799	6	4
+São João do Cariri	1609	2467	6	2
+São João	124	2633	7	3
+São Francisco	2381	906	5	2
+São Fernando	2624	1816	5	4
+São Domingos	2184	1058	5	2
+São Caitano	674	2857	7	3
+Boa Ventura	1586	784	6	2
+São Bento do Una	477	2556	7	3
+São Bento do Trairi	2658	2913	6	4
+São Bentinho	2109	1274	6	2
+São Bento	2717	1250	7	2
+Santo André	1782	2367	5	2
+Santa Teresinha	1961	1555	6	2
+Santana dos Garrotes	1616	1014	6	2
+Santana de Mangueira	1445	668	6	2
+Santana do Seridó	2228	2265	5	4
+Santa Luzia	2128	2081	6	2
+Santa Inês	1379	446	5	2
+Santa Helena	2280	362	6	2
+Santa Cruz do Capibaribe	1043	2795	8	3
+Santa Cruz da Baixa Verde	1179	847	6	3
+Santa Cruz	2467	938	6	2
+Santa Cruz	2771	2977	7	4
+Sanharó	639	2434	6	3
+Saloá	24	2312	6	3
+Salgadinho	1897	2155	5	2
+Rodelas	154	233	6	0
+Riacho dos Cavalos	2562	1349	6	2
+Riacho de Santo Antônio	1307	2843	5	2
+Riacho de Santana	2737	684	6	4
+Rafael Fernandes	2805	774	6	4
+Quixabá	1280	1152	6	3
+Quixaba	1969	1851	5	2
+Quipapá	172	2988	6	3
+Princesa Isabel	1263	1007	7	2
+Prata	1309	1920	6	2
+Barra de São Miguel	1249	2682	6	2
+Portalegre	2976	1012	6	4
+Pombal	2230	1198	7	2
+Poço Dantas	2595	503	6	2
+Pocinhos	1923	2939	6	2
+Poção	814	2295	6	3
+Picuí	2489	2653	6	2
+Piancó	1802	1071	6	2
+Pesqueira	642	2304	7	3
+Pereiro	2958	540	6	1
+Pedra Lavrada	2242	2529	6	2
+Pedra Branca	1573	932	6	2
+Pedra	503	2059	7	3
+Paulista	2406	1376	6	2
+Pau dos Ferros	2891	796	7	4
+Patu	2890	1363	6	4
+Patos	1976	1720	7	2
+Passagem	1862	1951	5	2
+Parelhas	2312	2343	7	4
+Parari	1679	2344	5	2
+Paranatama	79	2342	6	3
+Panelas	336	2994	7	3
+Ouro Velho	1377	1851	5	2
+Ouro Branco	2299	2054	6	4
+Orós	2756	86	7	1
+Olivedos	2009	2756	5	2
+Olho d'Água	1772	1249	6	2
+Nova Palmeira	2322	2579	6	2
+Nova Olinda	1520	958	6	2
+Nova Floresta	2545	2797	6	2
+Nazarezinho	2084	675	6	2
+Monteiro	1111	1880	7	2
+Monte Horebe	1796	413	6	2
+Frutuoso Gomes	2840	1158	6	4
+Mirandiba	880	271	6	3
+Milagres	1687	54	7	1
+Mauriti	1611	226	7	1
+Maturéia	1733	1649	6	2
+Mato Grosso	2457	1285	0	2
+Martins	2912	1089	6	4
+Marizópolis	2158	653	6	2
+Marcelino Vieira	2706	833	6	4
+Manari	36	1372	7	3
+Manaíra	1294	846	6	2
+Malta	2096	1478	6	2
+Major Sales	2594	676	6	4
+Mãe d'Água	1741	1573	5	2
+Luís Gomes	2586	611	6	4
+Lucrécia	2880	1184	5	4
+Livramento	1626	2054	6	2
+Lavras da Mangabeira	2247	36	7	1
+Lastro	2484	820	5	2
+Lajes Pintadas	2850	2883	6	4
+Lajedo	336	2680	7	3
+Lagoa Nova	2906	2528	6	4
+Lagoa	2429	1084	6	2
+Juru	1463	1181	6	2
+Jurema	282	2864	6	3
+Jupi	288	2585	6	3
+Junco do Seridó	2003	2287	6	2
+Jucurutu	2966	1980	6	4
+Jucati	294	2511	6	3
+José da Penha	2683	719	6	4
+Encanto	2889	695	6	4
+João Dias	2726	1204	5	4
+Jericó	2446	1191	6	2
+Jataúba	1010	2504	6	3
+Jardim do Seridó	2416	2226	6	4
+Jardim de Piranhas	2621	1648	6	4
+Janduís	2984	1591	6	4
+Jaçanã	2574	2795	6	4
+Itaporanga	1696	850	7	2
+Itapetim	1622	1810	6	3
+Itaíba	53	1577	7	3
+Itacuruba	273	317	6	3
+Ipueira	2186	1801	5	4
+Ipaumirim	2210	281	6	1
+Ingazeira	367	350	6	3
+Inajá	98	1176	7	3
+Imaculada	1610	1491	6	2
+Iguaraci	1165	1485	6	3
+Icó	2599	138	7	1
+Ibirajuba	419	2821	6	3
+Ibimirim	459	1310	7	3
+Ibiara	1499	595	6	2
+Gurjão	1751	2506	5	2
+Garanhuns	118	2498	8	3
+Frei Martinho	2597	2544	5	2
+Francisco Dantas	2911	877	5	4
+Floresta	399	431	7	3
+Flores	1132	1025	7	3
+Florânia	2873	2182	6	4
+Ereré	2968	651	6	1
+Equador	2055	2282	6	4
+Emas	1892	1284	5	2
+Doutor Severiano	2906	625	6	4
+Diamante	1572	736	6	2
+Desterro	1709	1906	6	2
+Custódia	912	1357	7	3
+Curral Velho	1419	802	5	2
+Currais Novos	2739	2482	7	4
+Cuité	2516	2846	7	2
+Cruzeta	2588	2210	6	4
+Coxixola	1373	2394	5	2
+Coronel João Pessoa	2740	556	6	4
+Coronel Ezequiel	2617	2785	6	4
+Coremas	1986	1054	6	2
+Congo	1203	2340	6	2
+Condado	2090	1400	0	2
+Conceição	1438	491	6	2
+Cerro Corá	2954	2654	6	4
+Caturité	1580	2973	6	2
+Catolé do Rocha	2656	1253	7	2
+Catingueira	1874	1391	6	2
+Carrapateira	1961	656	5	2
+Carnaúba dos Dantas	2444	2405	6	4
+Carnaubeira da Penha	681	256	6	3
+Carnaíba	300	1333	6	3
+Carnaíba	1195	1206	7	3
+Caraúbas	1279	2506	6	2
+Capoeiras	265	2373	6	3
+Canhotinho	118	2809	7	3
+Campo Redondo	2759	2818	6	4
+Camalaú	1111	2177	6	2
+Calumbi	1059	850	6	3
+Calçado	258	2666	6	3
+Cajazeirinhas	2039	1194	5	2
+Cajazeiras	2110	445	7	2
+Caicó	2542	1902	7	4
+Caetés	227	2377	7	3
+Cacimbas	1789	1943	6	2
+Cacimba de Areia	1871	1843	5	2
+Cachoeirinha	514	2767	7	3
+Cachoeira dos Índios	2073	326	6	2
+Cabaceiras	1511	2713	6	2
+Buíque	377	1844	7	3
+Brejo Santo	1507	13	7	1
+Brejo dos Santos	2623	1175	6	2
+Brejo do Cruz	2651	1502	6	2
+Brejo da Madre de Deus	854	2629	7	3
+Brejinho	1651	1714	6	3
+Boqueirão	1518	2868	6	2
+Bonito de Santa Fé	1687	485	6	2
+Bom Sucesso	2555	1071	6	2
+Bom Jesus	2184	346	5	2
+Boa Vista	1741	2760	6	2
+Betânia	725	966	6	3
+Belo Jardim	664	2576	7	3
+Belém do Brejo do Cruz	2811	1464	6	2
+Belém de São Francisco	246	34	6	3
+Barro	1822	220	7	1
+Barro	2283	133	6	1
+Barra de Santa Rosa	2280	2939	6	2
+Baraúna	2357	2746	6	2
+Baixio	2270	283	6	1
+Aurora	2058	32	7	1
+Assunção	1926	2269	6	2
+Areia de Baraúnas	1877	2059	5	2
+Arcoverde	581	1946	7	3
+Aparecida	2216	913	6	2
+Antônio Martins	2787	1094	6	4
+São João do Rio do Peixe	2271	551	6	2
+Angelim	110	2714	6	3
+Amparo	1432	1936	5	2
+Altinho	510	2941	7	3
+Almino Afonso	2848	1234	6	4
+Algodão de Jandaíra	2096	2992	5	2
+Alexandria	2588	984	6	4
+Alcantil	1256	2944	6	2
+Alagoinha	534	2224	6	3
+Aguiar	1908	829	6	2
+Água Nova	2794	708	5	4
+Água Branca	1488	1359	6	2
+Afogados da Ingazeira	1249	1361	7	3
+Acari	2564	2361	6	4
+Bernardino Batista	2548	449	5	2
+Igaracy	1819	851	6	2
+Messias Targino	2921	1486	6	4
+Paraná	2514	687	6	4
+Petrolândia	21	781	7	3
+Poço de José de Moura	2425	488	6	2
+Rafael Godeiro	2924	1283	5	4
+Santa Terezinha	1622	1520	6	3
+São Domingos do Cariri	1364	2567	5	2
+São José do Brejo do Cruz	2787	1648	5	2
+Tenente Laurentino Cruz	2852	2281	6	4
+Venha-Ver	2674	516	5	4
+Vieirópolis	2456	722	6	2
+Vista Serrana	2262	1433	5	2
+Cubati	2134	2649	6	2
+Umburanas	1553	277	6	1

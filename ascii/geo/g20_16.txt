@@ -1,0 +1,16 @@
+Arkhangelskaya	Komi
+Zheshart	2073	1573	6	1
+Zelenets	1885	2749	5	1
+Yemva	2588	2863	6	1
+Yarensk	2174	1098	6	0
+Vyl’gort	1624	2757	0	1
+Vizinga	1073	2078	6	1
+Ust’-Vym’	2226	2391	5	1
+Urdoma	1753	544	6	0
+Syktyvkar	1664	2816	8	1
+Sedkyrkeshch	1724	2952	5	1
+Mikun’	2355	2077	6	1
+Krasnozatonskiy	1676	2979	6	1
+Yb	1272	2580	4	1
+Ezhva	1813	2728	7	1
+Aykino	2225	1994	5	1

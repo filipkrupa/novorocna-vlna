@@ -1,0 +1,25 @@
+La Pampa	Neuquen	Rio Negro
+Vista Alegre Norte	266	829	5	1
+Veinticinco de Mayo	1225	1286	6	0
+Santa Isabel	2770	2061	5	0
+Plottier	33	767	7	1
+Neuquén	49	941	8	1
+Limay Mahuida	1840	2326	0	0
+La Humada	2651	986	5	0
+General Fernández Oro	47	1075	6	2
+Ferri	112	992	5	2
+Contralmirante Cordero	244	900	5	2
+Cipolletti	66	1010	7	2
+Cinco Saltos	178	937	7	2
+Centenario	170	868	7	1
+Catriel	1124	1205	6	2
+Barda del Medio	274	846	5	2
+Añelo	646	212	6	1
+Allen	23	1173	7	2
+Algarrobo del Águila	2599	1855	4	0
+Rincón de Los Sauces	1602	71	0	1
+Las Perlas	14	858	6	2
+Vista Alegre Sur	227	865	5	1
+Paraje Arroyón	274	959	5	2
+Barrio María Elvira	8	1035	5	2
+Villa Manzano	319	784	5	2

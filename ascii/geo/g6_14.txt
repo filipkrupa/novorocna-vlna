@@ -1,0 +1,9 @@
+'Asir Region	Najran Region
+Tathlīth	1532	1520	0	0
+Tabālah	1950	400	6	0
+Bīshah	2001	605	8	0
+Khamis Mushait	300	733	8	0
+An Nimas	1145	120	7	0
+Abha	216	505	8	0
+Yadamah	529	2203	6	1
+Sarāt ‘Abīdah	89	1132	7	0

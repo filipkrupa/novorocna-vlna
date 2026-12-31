@@ -1,0 +1,19 @@
+Zabaykalskiy (Transbaikal) Kray
+Vershino-Darasunskiy	1366	1530	6	0
+Verkh-Usugli	1700	1167	5	0
+Verkh-Usugli	1687	1187	0	0
+Shilka	851	2029	6	0
+Priiskovyy	919	2621	5	0
+Pervomayskiy	663	1624	6	0
+Orlovskiy	42	848	5	0
+Nerchinsk	980	2587	6	0
+Mogoytuy	288	932	6	0
+Kholbon	900	2250	5	0
+Karymskoye	627	337	6	0
+Kalanguy	11	2519	5	0
+Bukachacha	1982	2901	5	0
+Bol’shaya Tura	616	112	5	0
+Baley	582	2634	6	0
+Arbagar	944	2279	4	0
+Aginskoye	108	542	6	0
+Novoorlovsk	75	726	5	0

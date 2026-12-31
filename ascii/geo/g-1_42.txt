@@ -1,0 +1,6 @@
+Maluku	North Maluku
+Taniwel	148	2477	0	0
+Laiwui	1648	1669	0	1
+Labuha	2375	1478	6	1
+Kawasi	1409	1407	7	1
+Dufa-Dufa	2538	1150	0	1

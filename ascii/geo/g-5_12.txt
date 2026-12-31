@@ -1,0 +1,7 @@
+Cabo Delgado Province	Nampula	Niassa Province
+Montepuez	1874	3000	7	0
+Marrupa	1811	1505	6	2
+Cuamba	197	537	7	2
+Mutuáli	129	1004	7	1
+Malema	53	1416	7	1
+Ribáuè	55	2324	7	1

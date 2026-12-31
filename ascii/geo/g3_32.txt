@@ -1,0 +1,14 @@
+Chumphon	Phang Nga	Ranong province	Surat Thani	Tanintharyi Region
+Me Taw	2717	2630	6	4
+Kawthoung	982	2550	7	4
+Bokpyin	2266	2761	6	4
+Ranong	966	2635	7	2
+Phato	791	2777	0	0
+La-Un	1116	2750	0	2
+Kra Buri	1404	2773	0	2
+Khura Buri	194	2415	0	1
+Tha Khanon	30	2953	6	3
+Kapoe	585	2596	0	2
+Ban Nam Yuen	877	2866	6	0
+Suk Samran	345	2429	0	2
+Takuk Nuea	239	2979	0	3

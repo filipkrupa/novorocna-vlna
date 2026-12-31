@@ -1,0 +1,37 @@
+Autonomous Region in Muslim Mindanao	East Kalimantan	North Kalimantan	Sabah
+Tarakan	313	592	8	2
+Sesayap	585	8	0	2
+Sebuku	1002	35	0	2
+Nunukan	1138	651	7	2
+Atap	857	47	0	2
+Sungai Nyamuk	1144	911	0	1
+Binalawan	1092	773	0	2
+Sekatak Bengara	88	213	0	2
+Kerangagung	1	217	0	2
+Kampung Kunak	1686	1249	6	3
+Semporna	1482	1611	7	3
+Kampong Indarasabak	1300	1167	5	3
+Lahad Datu	2023	1329	8	3
+Beluran	2896	556	5	3
+Sandakan	2840	1118	8	3
+Wallace Bay	1255	668	5	3
+Tawau	1245	891	8	3
+Kobang	1442	1693	6	3
+Taman Rajawali	2895	1046	6	3
+Kinabatangan	2586	851	6	3
+Taungoh	1707	2493	5	0
+Tampakan	1923	2794	6	0
+Sitangkai	1661	2396	6	0
+Simunul	1898	2849	6	0
+Parangan	2084	2938	5	0
+New Batu Batu	2067	2883	6	0
+Manuk Mangkaw	1800	2850	6	0
+Luuk Datan	1812	2845	5	0
+Ligayan	1654	2471	5	0
+Larap	1762	2405	6	0
+Kolape	2070	2897	5	0
+Bongao	2029	2773	7	0
+Balimbing	2082	2966	6	0
+Bakung	1891	2794	5	0
+Sanga-Sanga	2072	2785	6	0
+Ungus-Ungus	2051	2840	5	0

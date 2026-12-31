@@ -1,0 +1,23 @@
+Qinghai	Sichuan	Tibet
+Yanduo	657	1573	0	2
+Xiao Surmang	2350	1233	0	0
+Xialaxiu	2667	611	0	0
+Xangda	2206	478	0	0
+Shanglaxiu	2854	584	0	0
+Racaka	1400	517	0	2
+Qümong	2978	2098	0	1
+Qamdo	1130	1180	7	2
+Nyagla	2041	841	0	0
+Mozhong	2270	820	0	0
+Jomda	1496	2212	0	2
+Jiqu	1950	117	0	0
+Jinisai	2067	2	0	0
+Gyobrag	2567	155	0	0
+Gengqing	1817	2581	7	1
+Molo	860	2273	0	2
+Qiezha	2075	514	0	0
+Baitang	2824	1155	0	0
+Baimai	300	17	4	2
+Baima	58	919	0	2
+Moluo	804	2100	0	2
+Samdo	1214	599	0	2

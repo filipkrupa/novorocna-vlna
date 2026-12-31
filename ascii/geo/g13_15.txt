@@ -1,0 +1,321 @@
+	Ararat	Ardabil Province	Ağcabǝdi	Ağdam	Ağdaş	Ağstafa	Balakan District	Barda	Beyləqan	Dagestan	Daşkǝsǝn	East Azerbaijan	Fuzuli District	Gadabay District	Gegharkunik	Goranboy District	Goygol Rayon	Göyçay	Gǝncǝ	Jabrayil	Kakheti	Kalbajar	Khojaly	Khojavend	Kvemo Kartli	Lachin Rayon	Mingacevir City	Naftalan	Nakhchivan	Oğuz	Qabala District	Qax	Qazax	Qubadlı	Samux	Shaki	Shaki City	Shusha	Syunik	Tartar District	Tavush	Tbilisi	Tovuz District	Ucar	Vayots Dzor	West Azerbaijan	Xankǝndi	Yevlax	Yevlax City	Zangilan District	Zaqatala District	Zardab	İmişli	Şǝmkir
+Zaritap	639	511	5	45
+Zangakatun	822	42	5	1
+Yeghegnadzor	764	333	6	45
+Vernashen	792	364	5	45
+Verishen	531	1318	5	39
+Vayk	690	469	6	45
+Vaghatin	505	1120	4	39
+Tegh	558	1481	5	39
+Tatev	386	1245	5	39
+Sisian	522	1027	6	39
+Shinuhayr	437	1318	5	39
+Shatin	836	303	5	45
+Shaki	565	999	5	39
+Shaghat	568	906	5	39
+Rind	761	178	5	45
+Malishka	738	391	6	45
+Kornidzor	548	1530	5	39
+Khot	444	1337	5	39
+Khndzorut	553	405	4	45
+Khndzoresk	513	1431	5	39
+Khnatsakh	606	1392	5	39
+Khachik	622	208	5	45
+Kechut	804	671	5	45
+Karahunj	474	1360	5	39
+Karaglukh	893	268	5	45
+Kapan	208	1407	7	39
+Kajaran	151	1157	6	39
+Jermuk	839	671	6	45
+Goris	511	1342	6	39
+Gndevaz	761	622	5	45
+Gladzor	781	347	5	45
+Getap	764	308	5	45
+Herher	775	542	4	45
+Halidzor	412	1296	4	39
+Yelpin	808	110	5	45
+Davit Bek	320	1495	4	39
+Darbas	442	1124	4	39
+Chiva	767	136	5	45
+Akner	535	1307	5	39
+Brnakot	497	972	5	39
+Azatek	650	439	4	45
+Artsvanik	263	1474	5	39
+Areni	722	184	5	45
+Angeghakot	570	945	5	39
+Akhlatyan	439	1042	4	39
+Aghavnadzor	782	227	5	45
+Agarakadzor	736	356	5	45
+Harzhis	434	1222	5	39
+Arpi	739	267	5	45
+Artabuynk	867	328	5	45
+Karmirgyugh	1331	146	6	15
+Zolakar	1125	381	6	15
+Sotk	1200	870	5	15
+Yeranos	1204	192	6	15
+Yenokavan	1913	107	4	41
+Lchavan	1149	611	4	15
+Voskevan	2121	64	5	41
+Voskepar	2065	56	4	41
+Verin Karmiraghbyur	1880	442	5	41
+Verin Getashen	1131	253	6	15
+Vazashen	1996	280	5	41
+Vardenis	1183	732	6	15
+Vardenik	1137	429	6	15
+Vahan	1575	398	5	15
+Vaghashen	1136	331	6	15
+Ttujur	1646	316	5	15
+Tsovinar	1160	468	6	15
+Tsovazard	1475	50	5	15
+Tsovak	1183	633	5	15
+Tsakkar	1174	222	5	15
+Verin Tsaghkavan	1941	331	4	41
+Tavush	1918	405	5	41
+Tsovasar	1138	191	5	15
+Getahovit	1895	136	5	41
+Shoghakat	1502	274	4	15
+Sevkar	2016	142	5	41
+Sarukhan	1292	131	6	15
+Sarigyugh	2035	145	5	41
+Pokr Masrik	1257	722	4	15
+Paravakar	1982	367	5	41
+Norashen	1877	457	5	41
+Norashen	1503	23	4	15
+Norakert	1265	699	5	15
+Noratus	1378	180	6	15
+Nerkin Karmiraghbyur	1943	438	5	41
+Nerkin Getashen	1142	271	6	15
+Artsvanist	1149	509	5	15
+Navur	1867	342	5	41
+Movses	1905	488	5	41
+Mets Masrik	1219	764	5	15
+Martuni	1665	254	4	15
+Martuni	1140	302	6	15
+Madina	1076	255	5	15
+Lusadzor	1937	148	4	41
+Lichk	1159	235	6	15
+Lchap	1456	75	5	15
+Lanjaghbyur	1269	144	5	15
+Koti	2132	130	5	41
+Khashtarak	1937	182	5	41
+Khachaghbyur	1168	693	5	15
+Karchaghbyur	1170	578	5	15
+Karanlukh	1104	290	6	15
+Gavar	1354	124	6	15
+Ijevan	1880	148	7	41
+Geghamasar	1311	679	5	15
+Gosh	1731	0	5	41
+Gegharkunik	1256	147	5	15
+Dzoragyugh	1168	194	6	15
+Jil	1450	450	4	15
+Drakhtik	1565	237	5	15
+Dprabak	1688	125	4	15
+Dovegh	2184	28	4	41
+Choratan	1862	488	4	41
+Chinari	1855	578	5	41
+Chambarak	1597	355	6	15
+Berd	1881	389	6	41
+Gandzak	1323	110	6	15
+Baghanis	2109	57	5	41
+Hayravank	1431	95	4	15
+Aygut	1683	176	5	15
+Aygehovit	1980	250	5	41
+Aygedzor	1831	545	5	41
+Astghadzor	1122	356	6	15
+Artanish	1497	364	4	15
+Akunk	1157	726	5	15
+Varagavan	1963	353	4	41
+Gandzakar	1843	161	5	41
+Vardadzor	1188	194	5	15
+Achajur	1988	150	6	41
+Azatamut	1988	207	5	41
+Artsvaberd	1839	470	5	41
+Geghhovit	1105	285	6	15
+Lusakunk	1178	691	5	15
+Hartashen	484	1381	4	39
+Syunik	202	1472	4	39
+Zangilan	84	1660	6	50
+Khojavend	795	2112	5	24
+Khankendi	818	1753	5	47
+Shusha	760	1750	7	38
+Shahbuz	407	574	6	29
+Qubadlı	344	1582	6	34
+Orjonikidze	636	2712	5	9
+Nehram	116	462	6	29
+Naxçıvan	209	412	7	29
+Mincivan	30	1723	6	50
+Laçın	637	1550	5	26
+Givrag	399	115	6	29
+Karkijahan	803	1736	5	47
+Khojaly	914	1792	6	23
+Horadiz	450	2335	6	13
+Fuzuli	601	2145	7	13
+Jabrayil	399	2028	6	20
+Dünyamalılar	773	2759	6	9
+Jahri	348	416	6	29
+Bahramtepe	745	2955	6	53
+Beylagan	776	2619	6	9
+Badamli	450	532	4	29
+Babak	155	443	6	29
+Askyaran	939	1832	5	23
+Arafsa	294	788	5	29
+Aghdam	991	1927	7	4
+Abrakunis	136	637	5	29
+Turshsu	688	1643	5	38
+Avşar	974	2424	6	3
+Birinci Aşıqlı	819	2679	5	9
+Yuxarı Aran	734	2655	5	9
+Zardob	1218	2712	6	52
+Zaqatala	2632	1645	7	51
+Yuxarı Salahlı	2243	267	5	33
+Yevlakh	1618	2150	8	49
+Yanıqlı	1843	680	5	43
+Goygol	1586	1319	7	17
+Yukhari Dashkasan	1494	1072	5	11
+Vank	1053	1544	5	22
+Ujar	1519	2654	6	44
+Tovuz	1992	628	6	43
+Tikanlı	2021	2755	5	31
+Tartar	1342	1932	7	40
+Şirvanlı	2019	2502	5	30
+Shamkhir	1830	1018	7	54
+Saloghlu	2275	353	5	6
+Sheki	2192	2171	7	37
+Samukh	1765	1409	6	35
+Gazakh	2092	366	7	33
+Qax	2418	1920	6	32
+Aghlavashli	1812	1259	5	54
+Qabala	1981	2846	6	31
+Poylu	2228	443	5	6
+Oğuz	2071	2465	6	30
+Novosaratovka	1598	601	5	14
+Naftalan	1508	1820	6	28
+Nadil	1739	1291	5	17
+Muxtariyyat	1819	1105	5	54
+Mollalı	1965	2631	4	30
+Mingachevir	1764	2062	8	27
+Mamrux	2542	1767	5	51
+Chinarli	1775	1113	6	54
+Gizilhajili	1577	1858	6	16
+Kur	1906	1185	6	54
+Guzanli	1159	2165	5	4
+Kyudyurlyu	2083	2129	4	36
+Qudula	2151	2042	5	36
+Govlar	1946	732	6	43
+Alabashli	1782	1265	5	35
+Gazanbulag	1619	1649	5	16
+Garayeri	1787	1314	6	35
+Qaramanlı	1481	1993	5	48
+Qaraxanlı	2044	655	5	43
+Qarabaldır	1980	2440	4	30
+Qandax	2475	1541	5	51
+Vurghun	2095	471	5	6
+Kalbajar	1110	1044	6	22
+Qax İngiloy	2424	1939	5	32
+Qaxbaş	2433	1965	5	32
+Göyçay	1651	2742	7	18
+Goranboy	1610	1790	6	16
+Hindarkh	1068	2206	6	3
+Ganja	1682	1361	8	19
+Gamzali	2000	2804	5	31
+Gadabay	1571	812	6	14
+Filfili	2117	2595	5	30
+Faldarlı	2469	1516	5	51
+Calut	2075	2426	5	30
+Zayam	1903	886	6	54
+Dondar Quşçu	1954	619	5	43
+Dashkasan	1524	1082	6	11
+Dallar	1863	1035	6	54
+Dalimammadli	1694	1574	6	16
+Dollyar-Dzhagir	1882	1037	6	54
+Çobansığnaq	1752	706	5	43
+Çinarlı	2470	1916	6	32
+Çatax	1726	559	5	43
+Bum	2014	2778	6	31
+Bucaq	2078	2370	5	30
+Banovshalar	1126	2080	4	4
+Begimli	1252	2823	5	52
+Baş Göynük	2326	2114	5	36
+Barda	1376	2126	7	8
+Belokany	2726	1405	6	7
+Hajimalik	1633	1410	5	17
+Aşağı Küngüt	2065	2255	5	36
+Ashaghi Aghjakand	1418	1565	5	16
+Arıqıran	1540	614	5	14
+Arıqdam	1593	799	5	14
+Alvand	1107	2874	5	52
+Alunitdagh	1530	1052	4	11
+Aliabad	2483	1635	6	51
+Alakol	1907	770	5	43
+Aghstafa	2119	454	6	6
+Ağdaş	1647	2474	7	5
+Aghjabadi	1050	2459	7	3
+Böyük Qaramurad	1576	637	5	14
+Qabaqçöl	2701	1262	5	7
+Daşüz	2097	2084	5	36
+Mahmudlu	1853	1160	5	54
+Garaaghajli	1940	1379	5	35
+Aran	1625	1976	6	48
+Soyugbulag	2323	270	5	6
+Garayazi	2306	241	4	6
+Samuxlu	1508	2170	5	8
+Shikharkh	1331	1886	5	40
+Bahar	730	2725	5	9
+Samad Vurghun	1919	1191	5	54
+Fuzuli	1821	1132	5	54
+Institut	1719	1412	5	35
+Birinci Guzanli	1163	2224	5	4
+Birinji Zobujug	563	2408	5	13
+Dordunju Zobujug	570	2402	5	13
+Beshinji Zobujug	576	2396	5	13
+Uchunju Zobujug	571	2389	5	13
+Ikinji Zobujug	556	2398	5	13
+Gizilgaya	1640	1342	5	17
+Ch’iauri	2703	1150	5	21
+Tsnori	2618	979	6	21
+Ts’inandali	2893	571	5	21
+Telavi	2920	470	7	21
+Sighnaghi	2619	922	5	21
+Sartich’ala	2718	176	6	25
+Sagarejo	2737	326	6	21
+Kvareli	2955	817	6	21
+Mart’q’opi	2787	23	6	25
+Lagodekhi	2827	1275	6	21
+K’urdghelauri	2929	488	6	21
+K’ardenakhi	2674	889	6	21
+Gurjaani	2744	802	6	21
+Gardabani	2460	90	6	25
+Dedoplistsqaro	2466	1104	6	21
+Bagdadi	2817	1033	6	0
+Ts’inubani	2701	12	5	42
+Angut	44	2745	5	2
+Tūprāq Kandī	552	2662	4	2
+Pareh Vānlū	623	2793	5	2
+Qayah Bāshī	110	2218	5	12
+Jānān Lū	121	1882	5	12
+Beneh	80	2991	4	2
+Owltān	607	2770	5	2
+Ajīrlū	621	2918	6	2
+Poldasht	348	71	7	46
+Pārsābād	648	2917	8	2
+Mūlān	78	2185	5	12
+Khomārlū	159	2033	5	12
+Kalāntar	67	2332	4	12
+Īrānābād	584	2959	5	2
+Aşlān Dūz	444	2406	6	2
+‘Alalūlū	42	2358	4	12
+Mardīlū	62	2493	4	12
+Majīdābād	635	2953	4	2
+Abīsh Aḩmad	43	2316	5	12
+Lomeh Daraq	81	2395	4	12
+Eslāmābād	583	2715	5	2
+Usukhchay	2422	2913	5	10
+Tpig	2781	2589	5	10
+Rutul	2534	2424	6	10
+Miskindzha	2424	2847	5	10
+Kurush	2284	2835	5	10
+Kurakh	2585	2782	5	10
+Khuchni	2951	2949	5	10
+Khiv	2755	2931	5	10
+Akhty	2459	2732	6	10
+Lutkun	2481	2686	5	10

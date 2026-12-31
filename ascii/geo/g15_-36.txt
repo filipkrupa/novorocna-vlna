@@ -1,0 +1,15 @@
+Montana
+Ashland	594	1729	5	0
+Broadus	444	2589	4	0
+Busby	537	1044	5	0
+Circle	2417	2408	4	0
+Colstrip	884	1376	5	0
+Crow Agency	602	539	5	0
+Forsyth	1266	1322	5	0
+Hardin	732	388	6	0
+Hysham	1293	766	4	0
+Jordan	2321	1090	4	0
+Lame Deer	623	1333	5	0
+Miles City	1408	2159	6	0
+Muddy	622	1240	4	0
+Terry	1793	2688	4	0

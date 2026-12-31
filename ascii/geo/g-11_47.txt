@@ -1,0 +1,4 @@
+New South Wales
+Wilcannia	1441	2377	5	0
+Menindee	607	1418	4	0
+Broken Hill	1035	451	6	0

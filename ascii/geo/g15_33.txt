@@ -1,0 +1,22 @@
+Arkhangai Province	Bayankhongor	Övörhangay
+Jargalant	2150	633	0	1
+Hunt	2867	467	0	0
+Dzag	1942	167	0	1
+Dzadgay	1211	599	0	1
+Bayansayr	555	433	0	1
+Ulaan-Uul	1067	1817	0	1
+Tsetserleg	2475	2454	7	0
+Tsagaan-Ovoo	964	2460	0	2
+Tavanbulag	2382	2908	0	0
+Jargalant	2793	2972	0	0
+Jargalant	2533	1217	0	0
+Horiult	200	1767	5	1
+Bayan Uula Sumu	167	2400	0	2
+Höhbürd	1286	1448	0	1
+Erdenetsogt	1418	1822	0	1
+Dzaanhoshuu	2493	1878	0	0
+Bulagiyn Denj	2319	2116	0	0
+Bodĭ	412	1574	0	1
+Bayanhoshuu	1702	1143	0	1
+Bayanhongor	1194	1718	7	1
+Altan-Ovoo	2447	2755	0	0

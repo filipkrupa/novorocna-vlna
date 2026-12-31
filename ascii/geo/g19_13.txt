@@ -1,0 +1,62 @@
+Ivanovo Oblast	Kostroma Oblast	Vologda Oblast	Yaroslavl Oblast
+Yaroslavl	630	874	9	3
+Vyatskoye	867	1265	5	3
+Vologda	2224	884	8	2
+Volgorechensk	444	2163	6	1
+Vokhtoga	1809	2062	6	2
+Vichuga	215	2926	7	0
+Ust’ye	2630	736	6	2
+Tutayev	873	530	7	3
+Tunoshna	546	1125	5	3
+Susanino	1150	2594	6	1
+Sudislavl’	882	2707	6	1
+Staraya Vichuga	268	2879	6	0
+Sokol	2462	1121	7	2
+Shuyskoye	2374	2030	5	2
+Semibratovo	305	537	6	3
+Rostov Veliky	191	413	7	3
+Rodniki	105	2736	7	0
+Privolzhsk	384	2292	6	0
+Prechistoye	1424	1328	6	3
+Poshekhon’ye	1499	135	6	3
+Porech’ye-Rybnoye	98	384	5	3
+Plyos	459	2516	5	0
+Pistsovo	179	1530	5	0
+Petrovsk	10	269	6	3
+Pesochnoye	1006	177	5	3
+Novo-Talitsy	4	1859	6	0
+Novopistsovo	322	2853	5	0
+Nerekhta	458	1572	7	1
+Nekrasovskoye	680	1365	6	3
+Navoloki	466	2963	6	0
+Molochnoye	2292	679	6	2
+Markovo	19	1495	5	0
+Lyubim	1362	1687	6	3
+Levashevo	645	1524	5	3
+Kurba	561	498	5	3
+Kukoboy	1701	914	5	3
+Krasnyy Profintern	745	1435	5	3
+Krasnyye Tkachi	493	756	6	3
+Krasnoye-na-Volge	515	2239	6	1
+Kostroma	766	1928	8	1
+Kosmynino	582	1764	5	1
+Konstantinovskiy	830	590	6	3
+Komsomol’sk	29	1376	6	0
+Kharovsk	2964	1191	6	2
+Kaminskiy	152	2473	5	0
+Kamenka	392	2794	6	0
+Kadnikov	2502	1338	6	2
+Ishnya	191	360	5	3
+Gryazovets	1880	1252	6	2
+Greshnevo	707	1211	4	3
+Gavrilov-Yam	303	853	6	3
+Furmanov	254	2111	7	0
+Dulyapino	258	1815	5	0
+Dubki	528	738	5	3
+Danilov	1191	1171	6	3
+Buy	1480	2536	7	1
+Burmakino	417	1237	5	3
+Borisoglebskiy	262	154	6	3
+Bogorodskoye	47	2014	5	0
+Chistyye Bory	1369	2650	6	1
+Nagornyy	561	838	4	3

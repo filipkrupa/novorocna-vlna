@@ -1,0 +1,11 @@
+Canterbury	Otago	West Coast
+Waikowhai	1550	1883	6	2
+Wanaka	300	1150	6	1
+Hakataramea	267	2483	5	0
+Fairlie	900	2833	5	0
+Cardrona	117	1000	5	1
+Arthurs Point	17	667	5	1
+Hokitika	2283	2967	5	2
+Arrowtown	62	810	5	1
+Lake Hawea	392	1260	5	1
+Twizel	742	2101	5	0

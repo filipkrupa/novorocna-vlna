@@ -1,0 +1,22 @@
+Chaco	Formosa	Salta	Santiago del Estero
+Tres Isletas	659	2568	7	0
+Sachayoj	324	1186	5	3
+Rivadavia	2814	115	0	2
+Quitilipi	129	2785	7	0
+Presidencia Roque Sáenz Peña	209	2559	7	0
+Pozo del Tigre	2102	2676	6	1
+Pampa de los Guanacos	770	1162	6	3
+Pampa del Infierno	496	1823	6	0
+Napenay	270	2383	5	0
+Monte Quemado	1196	170	0	3
+Machagai	74	2951	7	0
+Los Frentones	593	1587	6	0
+Las Lomitas	2292	2408	6	1
+Laguna Yema	2744	1755	5	1
+Estanislao del Campo	1946	2909	6	1
+Corzuela	49	2030	6	0
+Concepción del Bermejo	400	2054	6	0
+Juan José Castelli	1053	2380	7	0
+Campo Largo	200	2161	6	0
+Campo Gallo	416	153	6	3
+Avia Terai	313	2272	6	0

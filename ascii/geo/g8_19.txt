@@ -1,0 +1,33 @@
+Hormozgan	Sistan and Baluchestan
+Gazdān	1766	796	5	0
+Sarmast	2994	91	5	0
+Sham‘ Jū	2497	130	5	0
+Sīrīk	2514	103	6	0
+Zīārat	2681	75	4	0
+Sardasht	2456	903	5	0
+Pāhtek	2586	871	4	0
+Līrdaf	1638	1865	5	0
+Kotīj	2723	2135	5	1
+Kūhestak	2802	27	5	0
+Kow’īk	1794	777	4	0
+Khomeynī Shahr	2620	1033	5	0
+Kartī	1459	2087	4	0
+Konārjū	2741	105	5	0
+Karīān	2958	217	6	0
+Jāsk-e Kohneh	1743	773	5	0
+Jask	1645	776	6	0
+Harangān	2142	247	4	0
+Gerdū	2848	27	5	0
+Gazī	2072	231	4	0
+Garūk	2588	94	6	0
+Fannūj	2575	2641	6	1
+Banjī Meskī	1896	314	4	0
+Bondārān	2615	91	4	0
+Bīāhī	1469	1992	4	0
+Gūharān	2595	897	5	0
+Malūrān	2302	2804	5	1
+Bent	2293	2518	6	1
+Bemānī	2830	47	4	0
+Sarzeh	2441	259	5	0
+Jakdān	2430	746	5	0
+Chāhān	2077	2736	5	1

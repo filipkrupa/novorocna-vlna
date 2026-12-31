@@ -1,0 +1,4 @@
+Khabarovsk	Primorye
+Vostok	1452	828	5	1
+Terney	50	1612	6	1
+Pereyaslavka	2965	64	6	0

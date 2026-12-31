@@ -1,0 +1,5 @@
+Djanet	Ghat
+Djanet	555	485	0	0
+Ghat	963	1180	6	1
+Al ‘Awinat	1781	1561	6	1
+Al Barakāt	894	1183	6	1

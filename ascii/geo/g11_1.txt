@@ -1,0 +1,36 @@
+Batna	Biskra	Bordj Bou Arréridj	Djelfa	El Mghair	M'Sila	Medea	Ouled Djellal	Sétif
+Tolga	1722	2378	7	1
+Sidi Okba	1745	2898	7	1
+Sidi Khaled	1387	1988	7	7
+Sidi Aïssa	2885	772	7	5
+Salah Bey	2855	2291	7	8
+Râs el Oued	2944	2031	7	2
+Râs el Aïoun	2674	2645	7	0
+Oumache	1693	2681	6	1
+Ouled Djellal	1430	2061	7	7
+N’Gaous	2555	2611	7	0
+M'Sila	2709	1537	8	5
+Messaad	1154	503	7	3
+Merouana	2631	2912	7	0
+Melouza	2980	1187	7	5
+Draa Klalouche	2792	2977	6	0
+Hassi Bahbah	2071	30	7	3
+Feidh el Botma	1500	767	7	3
+El Meghaïer	951	2922	7	4
+Djelfa	1673	263	8	3
+Djamaa	534	2993	7	4
+Dar Chioukh	1896	485	7	3
+Chellalat el Adhaouara	2940	416	7	6
+Bou Saâda	2209	1174	8	5
+Boumagueur	2505	2552	6	0
+Bordj Ghdir	2901	1898	7	2
+Biskra	1850	2728	8	1
+Birine	2635	225	7	3
+Barika	2389	2366	7	0
+Aïn Touta	2377	2900	7	0
+Aïn Oulmene	2923	2296	7	8
+’Aïn el Melh	1841	1164	7	5
+Ain el Hadjel	2670	882	7	5
+’Aïn el Bell	1344	225	7	3
+’Aïn Boucif	2891	159	6	6
+’Aïn Azel	2818	2511	7	8

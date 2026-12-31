@@ -1,0 +1,20 @@
+Eastern Province	North Central Province	Southern Province	Uva Province
+Wattegama	799	481	6	3
+Wanduruppa	111	19	5	2
+Vakarai	2133	433	7	0
+Trincomalee	2578	229	8	0
+Pottuvil	876	827	7	0
+Polonnaruwa	1940	3	6	1
+Monaragala	871	349	6	3
+Kataragama	413	335	7	3
+Kalmunai	1409	835	8	0
+Hambantota	124	118	7	2
+Eravur Town	1778	604	7	0
+Ella Town	876	46	6	3
+Ekkassa	117	0	5	2
+Bogahakumbura	1087	22	5	3
+Batticaloa	1710	692	7	0
+Badulla	980	58	7	3
+Ampara	1298	682	7	0
+Ambalantota	120	21	7	2
+Wellawaya	737	103	6	3

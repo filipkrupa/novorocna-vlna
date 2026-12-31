@@ -1,0 +1,7 @@
+Al Jazirah	Kassala	River Nile
+Wad Rāwah	160	140	6	0
+Shendi	1692	434	7	2
+New Halfa	330	2599	7	1
+Atbara	2702	986	8	2
+El Matama	1709	356	6	2
+Ad-Damir	2599	972	8	2

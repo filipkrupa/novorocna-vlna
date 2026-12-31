@@ -1,0 +1,9 @@
+East Aimak	Inner Mongolia
+Yirshi	2300	2750	0	1
+Handgai	2500	2400	0	1
+Eren Gobi	1183	1300	0	1
+Burgastai	125	1974	0	1
+Mositai	535	2667	0	1
+Wenquan	2176	2948	7	1
+Alatan Hada	2958	2596	0	1
+Sümber	2659	1510	0	0

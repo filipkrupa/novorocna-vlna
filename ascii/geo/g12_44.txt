@@ -1,0 +1,5 @@
+Shimane
+Funagoshi	105	1009	5	0
+Ama	93	1092	5	0
+Kōri	14	1041	4	0
+Nishida	200	1305	6	0

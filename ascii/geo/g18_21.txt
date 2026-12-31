@@ -1,0 +1,35 @@
+Kostanay	Kurgan Oblast	Sverdlovsk Oblast	Tyumen Oblast
+Uzynköl	38	2335	0	0
+Zverinogolovskoye	454	1852	6	1
+Zavodouspenskoye	2863	2016	5	2
+Yurgamysh	1375	1460	6	1
+Yertarskiy	2790	1300	5	2
+Vvedenskoye	1474	2084	6	1
+Vinzili	2959	2771	6	3
+Vargashi	1376	2811	0	1
+Vargashi	1356	2847	6	1
+Tselinnoye	504	676	6	1
+Shumikha	1229	286	6	1
+Shatrovo	2520	1633	6	1
+Shadrinsk	2086	638	7	1
+Pyshma	2953	252	6	2
+Prosvet	1570	2082	5	1
+Polovinnoye	791	2990	6	1
+Onokhino	2925	2539	5	3
+Mishkino	1338	915	6	1
+Lugovskoy	2958	1529	5	2
+Lesnikovo	1282	2317	6	1
+Kurtamysh	910	1432	6	1
+Kurgan	1449	2343	8	1
+Krasnyy Oktyabr’	1657	1813	6	1
+Ketovo	1348	2331	6	1
+Kargapol’ye	1955	1433	6	1
+Isetskoye	2483	2316	6	3
+Ikovka	1609	1938	6	1
+Glyadyanskoye	910	2088	6	1
+Chervishevo	2946	2428	5	3
+Cheremysh	2859	54	5	2
+Butka	2718	787	5	2
+Bogandinskiy	2894	2894	6	3
+Belozerskoye	1824	2588	6	1
+Al’menevo	945	576	0	1

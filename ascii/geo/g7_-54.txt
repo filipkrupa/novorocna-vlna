@@ -1,0 +1,25 @@
+Hawaii
+Kalāheo	924	2473	6	0
+Kapa‘a	1075	2681	6	0
+Kaumakani	916	2380	5	0
+Kekaha	967	2288	5	0
+Kīlauea	1212	2587	5	0
+Koloa	904	2533	5	0
+Lawai	922	2496	5	0
+Lihue	981	2628	6	0
+‘Ōma‘o	926	2512	5	0
+Po‘ipū	874	2551	5	0
+Princeville	1218	2521	5	0
+Puhi	969	2600	5	0
+Wailua	1053	2662	5	0
+Waimea	957	2331	5	0
+‘Ele‘ele	907	2417	5	0
+Hanamā‘ulu	994	2645	6	0
+Hanapēpē	907	2406	5	0
+Hanapēpē Heights	916	2410	5	0
+Anahola	1142	2686	5	0
+Wailua Homesteads	1072	2623	6	0
+Koloa-Poipu	894	2535	5	0
+Omao-Kukuiula	901	2514	5	0
+Kaumakani-Hanapepe	924	2457	6	0
+Kekaha-Waimea	972	2307	6	0

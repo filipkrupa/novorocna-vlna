@@ -1,0 +1,195 @@
+Akkar	Aleppo	Baalbek-Hermel Governorate	Damascus Governorate	Daraa	Hama	Hatay	Homs	Idlib	Latakia	Mafraq	North Lebanon	Raqqa	Rif-dimashq	Suwayda	Tartus
+Rukban	314	2703	7	10
+Sîr ed Danniyé	1385	31	0	11
+Chmistâr	965	17	7	2
+Chaat	1142	231	6	2
+Aarsâl	1179	421	7	2
+Halba	1543	80	6	0
+Deïr el Ahmar	1125	131	6	2
+Boudaï	1061	61	6	2
+Bsharri	1251	11	7	11
+Brîtel	934	149	6	2
+Baalbek	1006	218	7	2
+Aïnâta	1187	81	5	2
+El Hermel	1394	385	7	2
+Ayn Halaqim	1940	322	0	5
+Aş Şūrah aş Şaghīrah	32	574	0	14
+Zākīyah	334	159	6	13
+Yabrūd	969	657	7	13
+Wādī al ‘Uyūn	2001	187	0	5
+‘Uqayribāt	2043	1464	0	5
+Ţayyibat al Imām	2266	712	7	5
+Tall Salḩab	2259	385	0	5
+Tallkalakh	1668	260	7	7
+Talldaww	1876	524	0	7
+Tall aḑ Ḑamān	2808	1254	0	1
+Tālīn	2148	33	0	15
+Tallbīsah	1841	731	7	7
+Taftanāz	2998	786	0	8
+Tadmur	1562	2284	7	7
+Şūrān	2292	748	7	5
+As Suqaylibīyah	2367	394	6	5
+Şlinfah	2598	188	0	9
+Sirghāyā	810	158	0	13
+Sinjār	2590	1005	0	8
+Shīn	1779	424	0	7
+Shaţḩah	2505	244	6	5
+Şaydnāyā	695	371	0	13
+Sa‘sa‘	282	19	0	13
+Sarmīn	2904	725	0	8
+Saraqib	2864	806	7	8
+As Salamīyah	2011	1053	7	5
+Şaḩnāyā	425	226	7	13
+Şāfītā	1821	118	7	15
+Şadad	1312	926	0	7
+Şabbūrah	2156	1209	0	5
+As Sab‘ Biyār	780	1684	0	13
+Ar Riqāmā	1539	919	0	7
+Rankūs	756	388	0	13
+Al Quţaylibīyah	2292	16	0	9
+Qaţanā	438	79	6	13
+Qārah	1156	743	7	13
+Al Qamşīyah	2034	15	0	15
+Qal‘at al Maḑīq	2415	391	0	5
+Qadsayyā	548	216	0	13
+Al Muzayri‘ah	2532	70	0	9
+Mūrak	2376	690	6	5
+al-Yarmūk	470	302	8	3
+Mukharram al Fawqānī	1815	1087	6	7
+Maharda	2248	572	6	5
+Muḩambal	2787	472	0	8
+Muadamiyat al-Sham	465	202	7	13
+Maşyāf	2065	341	7	5
+Maskanah	2966	2042	0	1
+Mashtá al Ḩulw	1875	251	0	15
+Ma‘lūlā	845	545	6	13
+Mahīn	1242	1058	0	7
+Maḑāyā	690	104	0	13
+Ma‘arrat an Nu‘mān	2648	677	0	8
+Kurnāz	2390	488	0	5
+Kinnsibbā	2744	164	0	9
+Rabī‘ah	2787	38	0	9
+Khirbat Tīn Nūr	1701	557	0	7
+Al Qabw	1843	455	0	7
+Khirbat al Ma‘azzah	1805	1	0	15
+Khān Shaykhūn	2442	651	7	8
+Khanāşir	2782	1499	0	1
+Ra’s al Khashūfah	1827	52	0	15
+Al Karīmah	1669	75	0	15
+Kanākir	267	96	6	13
+Kafr Zaytā	2374	603	7	5
+Kafr Shams	118	106	6	4
+Kafr Nāsij	151	39	5	4
+Kafranbel	2614	564	7	8
+Kafr Lāhā	1895	496	7	7
+Kafr Buhum	2060	699	6	5
+Kafr Baţnā	512	373	0	13
+Junaynat Raslān	1928	124	0	15
+Jubb Ramlah	2209	431	0	5
+Jubb al Jarrāḩ	1834	1324	0	7
+Jisr ash Shughūr	2814	320	7	8
+Jayrūd	807	739	7	13
+Jawbat Burghāl	2490	175	0	9
+Jaramānā	486	346	8	13
+Lislāmīn	2857	904	5	8
+‘Irbīn	537	366	7	13
+Inkhil	18	128	7	4
+Idlib	2931	634	8	8
+Ḩisyā’	1412	759	0	7
+Ḩīsh	2548	644	0	8
+Homs	1724	726	9	7
+Ḩimmīn	1900	40	0	15
+Ḩarrān al ‘Awāmīd	449	560	0	13
+Ḩarf al Musaytirah	2388	134	0	9
+Ḩarbinafsah	1937	622	0	5
+Ḩarastā	559	365	7	13
+Ḩammām Wāşil	2074	87	0	15
+Ḩamāh	2132	758	8	5
+Ḩalfāyā	2260	606	7	5
+Ḩadīdah	1673	397	0	7
+Al Ḩāḑir	2990	1051	0	1
+Ghabāghib	182	225	0	4
+Al Furqlus	1606	1087	0	7
+Al Fākhūrah	2498	10	0	9
+Duwayr Raslān	1949	182	0	15
+Ad Duraykīsh	1895	143	6	15
+Aḑ Ḑumayr	644	694	0	13
+Dūmā	572	403	8	13
+Damascus	510	291	9	3
+Dayr Mākir	233	28	5	13
+Dayr ‘Aţīyah	1095	768	0	13
+Dayr al ‘Aşāfīr	466	420	6	13
+Darkūsh	2992	394	0	8
+Dārayyā	458	233	7	13
+Buraydīj	2387	461	5	5
+Brummānat al Mashāyikh	2019	171	0	15
+Binnish	2957	714	7	8
+Bdāmā	2812	196	0	8
+Başīr	63	232	5	4
+Barrī ash Sharqī	1981	1201	0	5
+Banān	2974	1302	0	1
+Babīlā	471	331	7	13
+Az Ziyārah	2685	339	0	5
+Az Zabadānī	725	100	7	13
+Ayyūbīyah	2033	736	5	5
+‘Ayn at Tīnah	2564	101	0	9
+Sabbah	1903	237	0	15
+‘Ayn Shiqāq	2394	30	0	9
+‘Ayn ash Sharqīyah	2332	100	0	9
+‘Ayn al Kurūm	2353	264	7	5
+‘Ayn al Fījah	615	183	0	13
+‘Aynab	2428	240	6	5
+‘Awaj	1907	404	0	5
+Aţ Ţawāḩīn	2128	214	0	15
+At Tamāni‘ah	2458	748	0	8
+At Tall	610	311	7	13
+Al-Tabqa	2838	2548	7	12
+As Sukhnah	1885	2871	0	7
+As Sīsnīyah	1781	143	0	15
+Aş Şanamayn	72	183	7	4
+‘Assāl al Ward	865	414	0	13
+Aş Şafşāfah	1735	53	0	15
+As Si‘in	2264	1374	0	5
+Ash Shaykh Badr	1992	84	0	15
+Ar Ruḩaybah	744	704	0	13
+Ar Rastan	1927	732	7	7
+Arīḩā	2814	610	0	8
+‘Aqrabā	109	7	6	4
+An Nashābīyah	511	486	0	13
+An Nabk	1024	728	7	13
+‘Ammūrīn	2322	382	5	5
+Al Ghanţū	1822	696	6	7
+Al Quţayfah	738	601	6	13
+Al Quşayr	1508	580	7	7
+Al Qaryatayn	1230	1241	7	7
+Al Qardāḩah	2456	59	0	9
+Al Qadmūs	2099	160	0	15
+Al Mulayḩah	485	376	0	13
+Mismīyah	129	394	0	4
+Al Kiswah	358	242	7	13
+An Nāşirah	1788	286	0	7
+Al Jānūdīyah	2885	291	0	8
+Al Ḩawāsh	1760	321	0	7
+Al Ḩamrā’	2315	1086	0	5
+Al Ḩājib	2864	1397	0	1
+Al Ḩaffah	2598	30	0	9
+Al Ghizlānīyah	397	455	0	13
+Al Bāriqīyah	1829	229	0	15
+Al ‘Annāzah	2195	66	0	15
+Iḩsim	2721	556	0	8
+Afis	2907	804	6	8
+Ad Dīmās	587	93	0	13
+Ad Dālīyah	2236	144	0	9
+Abū az̧ Z̧uhūr	2741	1045	0	8
+‘Abr Bayt Sayf	2378	317	5	5
+Kaff al-Jaa	2086	206	5	15
+‘Ayn an Nasr	1841	928	0	7
+Nāḩiyat as Sab‘ Biyār	532	2008	0	13
+Al Ḩajar al Aswad	458	304	0	13
+Al Manşūrah	2839	2743	0	12
+Bayt Yāshūţ	2310	115	0	9
+Tremseh	2272	504	6	5
+Yiğityolu	2996	260	0	6
+Yeditepe	2968	15	0	6
+Yayladağı	2903	63	6	6
+Kışlak	2968	157	5	6

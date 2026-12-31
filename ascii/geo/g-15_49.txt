@@ -1,0 +1,33 @@
+Tasmania
+Triabunna	2492	911	5	0
+Swansea	2877	1074	5	0
+South Arm	1974	422	5	0
+Snug	1933	255	5	0
+Sandford	2067	500	5	0
+Richmond	2264	438	5	0
+Ranelagh	1990	38	5	0
+Pontville	2313	269	4	0
+Orford	2440	872	4	0
+Oatlands	2697	367	4	0
+New Norfolk	2217	59	6	0
+Margate	1972	263	6	0
+Magra	2250	67	4	0
+Lewisham	2167	617	4	0
+Lachlan	2167	50	5	0
+Kettering	1874	246	5	0
+Huonville	1969	48	5	0
+Hobart	2121	329	8	0
+Franklin	1911	9	5	0
+Forcett	2200	633	5	0
+Dromedary	2267	167	4	0
+Dover	1686	15	5	0
+Cygnet	1847	73	5	0
+Carlton	2138	655	5	0
+Campania	2335	423	5	0
+Bellerive	2124	370	6	0
+Bagdad	2370	223	5	0
+Austins Ferry	2233	250	5	0
+Seven Mile Beach	2141	505	5	0
+Cremorne	2042	531	4	0
+Midway Point	2205	529	5	0
+Mountain River	2051	133	4	0

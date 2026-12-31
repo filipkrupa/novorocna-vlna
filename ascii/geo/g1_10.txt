@@ -1,0 +1,13 @@
+Central Equatoria	Eastern Equatoria	Northern Region
+Yei	1094	676	8	0
+Torit	1412	2570	7	1
+Juba	1852	1582	8	0
+Pajok	865	2482	7	1
+Yumbe	465	1247	7	2
+Moyo	661	1725	6	2
+Maracha	270	955	0	2
+Koboko	414	960	7	2
+Kitgum	278	2887	7	2
+Arua	20	911	7	2
+Adjumani	378	1791	7	2
+Lamwo	530	2802	0	2

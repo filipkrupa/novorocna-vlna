@@ -1,0 +1,64 @@
+Australian Capital Territory	New South Wales
+Young	1687	1301	6	1
+Yass	1160	1910	6	1
+Wyalong	2074	243	4	1
+Woodstock	2255	1849	4	1
+West Wyalong	2076	205	5	1
+Tumut	694	1218	6	1
+Tumbarumba	222	1012	5	1
+Tuggeranong	584	2070	7	0
+The Rock	727	114	5	1
+Temora	1552	536	6	1
+Sutton	833	2250	5	1
+South Gundagai	918	1099	5	1
+Royalla	483	2150	5	1
+Raglan	2583	2667	5	1
+Queanbeyan	645	2232	6	1
+Portland	2643	2981	5	1
+Perthville	2513	2546	4	1
+Parkes	2863	1176	6	1
+Orange	2716	2100	7	1
+Oberon	2296	2859	5	1
+Murrumbateman	1028	2030	5	1
+Mullion Creek	2875	2128	4	1
+Molong	2908	1870	5	1
+Millthorpe	2554	2185	5	1
+Michelago	283	2167	4	1
+Manildra	2818	1689	5	1
+Kelso	2583	2600	6	1
+Junee	1132	583	6	1
+Holbrook	279	316	5	1
+Henty	479	34	5	1
+Gunning	1217	2266	4	1
+Gundaroo	967	2250	5	1
+Gundagai	936	1104	5	1
+Grenfell	2105	1164	5	1
+Goulburn	1248	2721	7	1
+Ganmain	1207	39	5	1
+Forbes	2616	1008	6	1
+Eugowra	2573	1371	5	1
+Eglinton	2623	2547	5	1
+Culcairn	333	38	5	1
+Cudal	2714	1741	4	1
+Crookwell	1541	2471	5	1
+Cowra	2164	1697	6	1
+Cootamundra	1359	1028	6	1
+Coolamon	1184	196	5	1
+Condobolin	2911	151	5	1
+Cargo	2576	1809	4	1
+Captains Flat	409	2445	4	1
+Canowindra	2438	1664	5	1
+Canberra	717	2128	8	0
+Bywong	835	2329	5	1
+Bungendore	746	2440	6	1
+Braidwood	559	2800	5	1
+Bowning	1255	1809	4	1
+Boorowa	1563	1716	5	1
+Blayney	2468	2254	5	1
+Binalong	1328	1635	4	1
+Batlow	480	1147	5	1
+Bathurst	2583	2581	7	1
+Adelong	695	1069	5	1
+Clifton Grove	2745	2156	5	1
+Charles Sturt University	939	354	5	1
+Gormans Hill	2533	2595	5	1

@@ -1,0 +1,38 @@
+Bafatá	Boké Region	Conakry	Gabú	Kindia	Labé Region	Mamou Region	Northern Province	Quinara	Tombali
+Wendou Borou	2433	1117	7	1
+Touba	2600	1967	0	1
+Tondon	1367	1650	6	4
+Télimélé	1900	1967	7	4
+Sanguéya	1700	633	6	1
+Sangarédi	2100	1233	7	1
+Kamsar	1650	383	8	1
+Pita	2059	2605	7	6
+Manéah	733	1583	8	4
+Mamou	1375	2909	7	6
+Labé	2318	2717	8	5
+Koumbia	2800	1500	7	1
+Kindia	1057	2134	8	4
+Kimbo	1400	1450	6	1
+Gaoual	2750	1800	6	1
+Fria	1367	1417	7	1
+Forécariah	431	1912	7	4
+Dubréka	791	1477	8	4
+Dixinn	551	1327	8	2
+Dalaba	1692	2750	6	6
+Coyah	706	1615	7	4
+Conakry	538	1323	9	2
+Camayenne	535	1312	9	2
+Boké	1932	709	7	1
+Boffa	1167	967	6	1
+Lélouma	2424	2318	6	5
+Donghol-Sigon	2800	2783	7	5
+Kolenté	1286	2563	7	4
+Kolaboui	1796	600	7	1
+Xitole	2733	183	7	0
+Quebo	2333	67	6	9
+Madina do Boé	2748	789	6	3
+Buba	2589	4	6	8
+Loma	759	2966	5	7
+Kukuna	398	2335	6	7
+Kambia	125	2082	6	7
+Kamakwie	497	2759	6	7

@@ -1,0 +1,110 @@
+British Columbia	Washington
+Abbotsford	1058	747	8	0
+Agassiz	1233	1231	6	0
+Anmore	1316	147	5	0
+Ashcroft	2724	1718	5	0
+Belcarra	1318	70	4	0
+Bradner	1100	583	5	0
+Burnaby	1266	47	8	0
+Burquitlam	1267	117	6	0
+Cache Creek	2810	1675	5	0
+Campbell Creek	2657	2917	4	0
+Chilliwack	1166	1047	8	0
+Clayburn	1069	738	6	0
+Coquitlam	1285	218	8	0
+Cultus Lake	1067	1033	5	0
+Dewdney	1167	800	4	0
+Essondale	1230	189	5	0
+Fleetwood	1167	200	7	0
+Harrison Hot Springs	1300	1214	5	0
+Heffley Creek	2857	2725	4	0
+Hope	1383	1559	6	0
+Kamloops	2666	2681	8	0
+Langley	1101	341	8	0
+Logan Lake	2492	2185	5	0
+Lower Nicola	2150	2114	5	0
+Maple Ridge	1219	398	7	0
+Merritt	2112	2206	6	0
+Mission	1133	697	7	0
+Mount Currie	2317	283	5	0
+Mount Lehman	1117	617	5	0
+New Westminster	1207	89	7	0
+Pemberton	2316	197	5	0
+Pitt Meadows	1221	310	6	0
+Port Coquitlam	1266	231	7	0
+Port Moody	1281	175	7	0
+Princeton	1458	2489	5	0
+River Springs	1283	233	5	0
+Savona	2753	2156	4	0
+Strawberry Hill	1133	117	7	0
+Surrey	1106	175	9	0
+West End	1200	67	5	0
+Westridge	1283	50	5	0
+Whistler	2118	46	6	0
+White Rock	1020	205	7	0
+Lillooet	2686	1058	5	0
+Popkum	1204	1262	5	0
+Bell Acres	1078	1132	4	0
+Baker Trails	1087	1063	4	0
+Yarrow	1082	950	5	0
+Aldergrove	1058	529	6	0
+Aldergrove East	1056	545	5	0
+Mount Currie 6	2329	336	5	0
+Skowkale 10	1136	1058	4	0
+Hatzic Island	1164	762	4	0
+Rose Hill	2635	2742	5	0
+Anacortes	513	387	6	1
+Arlington Heights	202	938	5	1
+Arlington	199	875	6	1
+Bay View	484	522	4	1
+Bellingham	760	512	7	1
+Big Lake	403	759	5	1
+Birch Bay	918	255	6	1
+Blaine	994	253	6	1
+Bryant	239	842	5	1
+Burlington	476	675	6	1
+Camano	174	472	6	1
+Cathan	114	723	4	1
+Clear Lake	464	766	5	1
+Concrete	539	1254	4	1
+Coupeville	220	314	5	1
+Darrington	255	1398	5	1
+Everson	920	657	5	1
+Ferndale	846	409	6	1
+Freeland	10	474	5	1
+Geneva	746	598	5	1
+Granite Falls	84	1031	5	1
+John Sam Lake	109	754	5	1
+La Conner	389	504	5	1
+Lake Bosworth	45	1032	4	1
+Lake Ketchum	285	656	5	1
+Lake Stevens	15	936	7	1
+Langley	40	594	5	1
+Lochsloy	51	968	5	1
+Lynden	947	548	6	1
+Marietta	787	420	5	1
+Marrowstone	53	311	5	1
+Marysville	52	823	7	1
+Mount Vernon	421	666	7	1
+Nooksack	928	678	5	1
+Oak Harbor	293	357	7	1
+Port Townsend	117	239	6	1
+Priest Point	37	749	5	1
+Sedro-Woolley	504	764	6	1
+Shaker Church	53	772	5	1
+Sisco Heights	115	903	5	1
+Smokey Point	152	817	5	1
+Stanwood	241	629	6	1
+Stimson Crossing	123	817	5	1
+Sudden Valley	723	653	6	1
+Sumas	1000	735	5	1
+Swede Heaven	284	1272	5	1
+Tulalip	68	708	6	1
+Tulalip Bay	37	690	5	1
+Twisp	363	2878	5	1
+Warm Beach	171	635	5	1
+Weallup Lake	110	694	5	1
+Peaceful Valley	938	853	5	1
+Ault Field	338	326	5	1
+Marietta-Alderwood	790	446	6	1
+Port Hadlock-Irondale	33	215	5	1

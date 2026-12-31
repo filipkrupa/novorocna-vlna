@@ -1,0 +1,9 @@
+Newfoundland and Labrador	Nova Scotia
+Burgeo	2617	2385	5	0
+Burnt Islands	2600	1118	4	0
+Channel-Port aux Basques	2573	862	5	0
+Donkin	1183	135	4	1
+Glace Bay	1197	43	6	1
+Isle aux Morts	2583	1018	4	0
+Louisbourg	920	29	5	1
+Port Morien	1134	126	4	1

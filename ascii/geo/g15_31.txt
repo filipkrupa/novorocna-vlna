@@ -1,0 +1,13 @@
+Govi-Altai Province	Hovd
+Tsetsegnuur	1600	267	0	1
+Tseel	567	2867	0	0
+Tögrög	830	1815	0	0
+Sharga	1250	2267	0	0
+Sayn-Ust	2357	1524	0	0
+Dzüyl	1307	904	0	0
+Darvi	1450	1117	0	0
+Buyanbat	1978	2925	0	0
+Darvi	1937	617	0	1
+Buga	2650	2001	0	0
+Bayangol	557	1364	0	0
+Bayan	1993	2200	0	0

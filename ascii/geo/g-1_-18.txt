@@ -1,0 +1,12 @@
+Amapá	Pará
+Senador José Porfírio	409	2046	6	1
+Prainha	1200	520	7	1
+Santana	2962	2825	8	0
+Porto de Moz	1252	1762	7	1
+Mazagão	2885	2711	7	0
+Gurupá	1595	2360	7	1
+Almeirim	1477	1418	7	1
+Laranjal do Jari	2174	1494	7	0
+Vitória do Jari	2193	1547	6	0
+Vitória do Xingu	120	1990	6	1
+Vitória do Jari	2074	1576	0	0

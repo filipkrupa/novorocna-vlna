@@ -1,0 +1,103 @@
+Aragua	Carabobo	Cojedes	Dependencias Federales	Distrito Federal	Falcón	Guárico	Miranda	Portuguesa	Vargas	Yaracuy
+Caricuao	1433	2017	0	4
+Tocuyito	1113	932	0	1
+Yumare	1597	327	6	10
+Yaracal	1970	454	0	5
+Villa de Cura	1039	1511	7	0
+Valle de La Pascua	216	2993	8	6
+Valencia	1162	1000	9	1
+Turmero	1229	1526	8	0
+Tucacas	1790	674	7	5
+Tocuyo de La Costa	2036	626	6	5
+Tinaquillo	919	695	8	2
+Tinaco	699	567	7	2
+Santa Teresa del Tuy	1233	2335	8	7
+Santa Lucía	1305	2340	0	7
+Santa Cruz	1180	1488	0	0
+San Rafael de Onoto	678	27	6	8
+San Pablo	1249	156	0	10
+San Mateo	1213	1576	7	0
+San Juan de los Morros	912	1646	8	6
+San Juan de los Cayos	2172	587	0	5
+San Joaquín	1261	1207	7	1
+San Francisco de Yare	1178	2254	0	7
+San Felipe	1340	257	8	10
+San Diego	1261	1046	0	1
+San Casimiro	1002	1985	0	0
+San Carlos	664	413	8	2
+San Antonio de Los Altos	1389	2048	7	7
+Puerto Cabello	1473	987	8	1
+Petare	1477	2192	8	7
+Palo Negro	1174	1458	8	0
+Palmasola	233	2283	0	6
+Ortiz	622	1710	0	6
+Ocumare del Tuy	1118	2225	8	7
+Ocumare de la Costa	1461	1231	0	0
+Nirgua	1150	435	7	10
+Naiguatá	1620	2262	0	9
+Naguanagua	1256	984	0	1
+Morón	1487	799	7	1
+Montalbán	1213	673	7	1
+Mirimire	2160	274	0	5
+Miranda	1151	607	7	1
+Mariara	1295	1282	8	1
+Maracay	1250	1405	8	0
+Mamporal	1366	2866	7	7
+Maiquetía	1594	2044	7	9
+Macuto	1605	2103	0	9
+Los Teques	1350	1957	8	7
+Los Guayos	1189	1062	0	1
+Los Dos Caminos	1494	2171	7	7
+Libertad	357	308	0	2
+La Victoria	1227	1669	8	0
+Las Vegas	537	370	7	2
+Las Tejerías	1254	1827	7	0
+Las Mercedes	110	2604	0	6
+La Sabana	1619	2618	0	9
+Lander	1183	2300	8	7
+La Guaira	1602	2067	7	9
+Jacura	2074	144	0	5
+Higuerote	1483	2899	7	7
+Güigüe	1083	1222	7	1
+Guatire	1474	2458	8	7
+Guarenas	1470	2381	8	7
+Guama	1266	180	7	10
+Guacara	1226	1123	8	1
+Farriar	1470	441	0	10
+El Sombrero	386	1942	7	6
+Los Roques	2948	2322	5	3
+El Pao	639	871	6	2
+El Limón	1306	1368	8	0
+El Hatillo	1424	2174	7	7
+El Consejo	1238	1730	0	0
+Cúa	1162	2118	8	7
+Cojedes	622	82	0	2
+Cocorote	1320	217	7	10
+Chivacoa	1160	105	7	10
+Chichiriviche	1929	727	6	5
+Charallave	1242	2143	8	7
+Chaguaramas	338	2747	6	6
+Chacao	1496	2146	7	7
+Tacarigua	1086	1080	7	1
+Caucagüito	1487	2262	7	7
+Caucagua	1283	2624	7	7
+Catia La Mar	1605	1968	8	9
+Carrizal	1350	2014	7	7
+Caracas	1488	2121	9	4
+Caraballeda	1612	2148	7	9
+Camatagua	788	2094	0	0
+Cagua	1186	1541	8	0
+Boraure	1248	230	7	10
+Boca de Aroa	1682	702	6	5
+Bejuma	1174	741	7	1
+Baruta	1434	2124	8	7
+Barbacoas	479	2025	0	0
+Aroa	1439	105	7	10
+Altagracia de Orituco	860	2619	7	6
+Santa Rita	1205	1441	0	0
+Palmasola	1594	456	0	5
+La Aguada	2277	1536	6	5
+Macapo	825	561	0	2
+San Sebastián	941	1828	0	0
+Independencia	1334	245	0	10
+El Junko	1472	1916	0	9

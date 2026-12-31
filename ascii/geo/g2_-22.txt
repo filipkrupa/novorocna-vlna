@@ -1,0 +1,12 @@
+Anzoátegui	Bolívar	Guárico
+Soledad	2162	2435	7	0
+Santa María de Ipire	2816	677	0	2
+San José de Guanipa	2887	1835	7	0
+Pariaguán	2844	1289	7	0
+Maripa	1416	810	0	1
+Mapire	1741	1290	0	0
+La Paragua	833	2667	6	1
+El Tigre	2889	1747	8	0
+El Socorro	2994	258	0	2
+Ciudad Piar	1452	2680	7	1
+Ciudad Bolívar	2124	2453	8	1

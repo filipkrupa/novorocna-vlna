@@ -1,0 +1,48 @@
+Bas-Congo	Bouenza	Cabinda	Kouilou	Lékoumou	Niari	Pointe-Noire	Pool	Zaire
+Tando Zinze	633	500	0	2
+Pedra do Feitiço	81	963	0	8
+Nóqui	125	1432	0	8
+Necuto	1050	617	0	2
+Miconje	1550	883	0	2
+Massabi	1033	83	0	2
+Malembo	663	188	0	2
+Luvo	151	2084	0	8
+Luvaca	17	2767	0	8
+Luali	909	474	0	2
+Inhuca	1150	400	0	2
+Dinge	1000	333	0	2
+Cacongo	761	144	6	2
+Cabinda	438	195	9	2
+Buela	83	2550	0	8
+Buco Zau	1233	550	7	2
+Belize	1350	767	7	2
+Liambo	443	283	0	2
+Sende	355	213	0	2
+Tshela	1003	948	7	0
+Seke-Banza	662	1281	6	0
+Moanda	72	371	8	0
+Mbanza-Ngungu	742	2858	8	0
+Matadi	161	1463	8	0
+Kimpese	439	2432	7	0
+Kenge	235	1657	7	0
+Boma	149	1054	8	0
+Sibiti	2318	1350	7	4
+Mvouti	1754	489	5	3
+Mouyondzi	2006	1927	6	1
+Makabana	2537	606	6	5
+Madingou	1846	1550	5	1
+Mabombo	2024	1577	5	1
+Loutété	1704	1851	7	1
+Loudima	1884	1068	7	1
+Dolisie	1802	667	8	5
+Bouansa	1781	1762	7	1
+Komono	2722	1226	6	4
+Kinkala	1641	2765	6	7
+Kindamba	2272	2521	6	7
+Kibangou	1833	67	5	3
+Kayes	1795	1286	7	1
+Hinda	1387	44	6	3
+Baratier	1846	2902	5	7
+Kimongo	1525	943	6	5
+Nzassi	1019	40	6	6
+Nkayi	1816	1286	8	1

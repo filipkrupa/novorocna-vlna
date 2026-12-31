@@ -1,0 +1,1206 @@
+Connecticut	New Jersey	New York	Pennsylvania
+Absecon	428	504	6	1
+Atco	770	113	6	1
+Atlantic City	364	577	7	1
+Avalon	101	282	5	1
+Barnegat	753	777	5	1
+Barnegat Light	758	894	4	1
+Bayville	909	845	7	1
+Beach Haven	559	757	5	1
+Beach Haven West	670	768	6	1
+Beachwood	939	807	6	1
+Belleplain	269	133	4	1
+Berlin	791	71	6	1
+Brigantine	410	635	6	1
+Browns Mills	973	417	6	1
+Buena	514	75	6	1
+Burleigh	47	150	5	1
+Cape May Court House	83	176	6	1
+Cedar Glen Lakes	952	600	5	1
+Chesilhurst	732	119	5	1
+Cinnaminson	997	7	6	1
+Clementon	812	17	6	1
+Collings Lakes	596	118	5	1
+Country Lake Estates	943	456	6	1
+Crestwood Village	948	639	6	1
+Dover Beaches North	991	936	5	1
+Dover Beaches South	956	926	5	1
+Echelon	848	4	6	1
+Egg Harbor City	529	352	6	1
+Elwood	577	283	5	1
+Estell Manor	412	258	5	1
+Folsom	602	157	5	1
+Forked River	840	810	6	1
+Gibbsboro	838	35	5	1
+Greentree	897	44	6	1
+Hammonton	637	198	6	1
+Holiday Heights	946	746	5	1
+Island Heights	942	850	5	1
+Jackson	776	138	7	1
+Kingston Estates	924	12	6	1
+Lavallette	970	931	5	1
+Leisuretowne	892	298	5	1
+Lindenwold	824	2	6	1
+Linwood	340	425	6	1
+Longport	314	475	5	1
+Lumberton	966	195	6	1
+Magnolia	950	339	6	1
+Manahawkin	695	741	5	1
+Maple Shade	953	8	6	1
+Margate City	328	497	6	1
+Marlton	891	78	6	1
+Mays Landing	452	272	5	1
+Medford Lakes	858	197	6	1
+Mount Holly	993	212	6	1
+Mount Laurel	934	109	7	1
+Mystic Island	544	618	6	1
+North Beach Haven	573	768	5	1
+North Wildwood	1	201	6	1
+Northfield	370	450	6	1
+Ocean Acres	743	719	6	1
+Ocean City	278	425	6	1
+Ocean Gate	927	866	5	1
+Pemberton	972	317	5	1
+Pemberton Heights	963	321	5	1
+Pine Beach	936	829	5	1
+Pine Hill	784	8	6	1
+Pine Ridge at Crestwood	955	685	5	1
+Pleasantville	390	476	7	1
+Pomona	478	425	6	1
+Port Republic	521	514	5	1
+Presidential Lakes Estates	914	435	5	1
+Ramblewood	929	56	6	1
+Rio Grande	15	118	5	1
+Sea Isle City	153	307	5	1
+Seaside Heights	944	927	5	1
+Seaside Park	927	923	5	1
+Ship Bottom	643	820	5	1
+Sicklerville	717	31	7	1
+Silver Ridge	963	762	5	1
+Smithville	494	543	6	1
+Somers Point	318	405	6	1
+South Toms River	942	796	6	1
+Springdale	881	30	6	1
+Stone Harbor	51	242	5	1
+Surf City	662	835	5	1
+Toms River	954	802	7	1
+Tuckerton	603	660	5	1
+Ventnor City	340	523	6	1
+Victory Lakes	633	34	5	1
+Villas	29	61	6	1
+Vincentown	934	252	7	1
+Waretown	792	805	5	1
+West Wildwood	2	176	4	1
+Whitesboro	39	143	5	1
+Williamstown	686	5	6	1
+Woodbine	242	185	5	1
+Florence	734	82	6	1
+Norfolk	2994	1798	4	0
+South Coventry	2770	2695	5	0
+Tariffville	2909	2240	5	0
+Union	2991	2843	5	0
+Cos Cob	2033	1400	6	0
+Coventry Lake	2772	2667	5	0
+Cromwell	2595	2355	6	0
+Crystal Lake	2932	2622	5	0
+Danbury	2395	1546	7	0
+Darien	2079	1531	7	0
+Derby	2321	1911	6	0
+Yardville	1181	336	6	1
+Durham	2482	2319	5	0
+East Haddam	2453	2539	6	0
+East Hampton	2576	2497	5	0
+East Hartford	2782	2388	7	0
+East Haven	2276	2132	7	0
+East Norwalk	2106	1602	7	0
+Easton	2253	1703	6	0
+Ellington	2904	2530	6	0
+Enfield	2976	2408	7	0
+Fairfield	2141	1736	7	0
+Falls Village	2956	1637	4	0
+Farmington	2720	2168	7	0
+Gales Ferry	2430	2918	5	0
+Georgetown	2256	1565	5	0
+Glastonbury	2712	2392	7	0
+Glastonbury Center	2701	2400	6	0
+Glenville	2035	1340	5	0
+Greenwich	2026	1372	6	0
+Groton	2350	2922	6	0
+Groton Long Point	2315	2992	4	0
+Guilford	2289	2318	7	0
+Hamden	2396	2103	7	0
+Hartford	2764	2315	8	0
+Hazardville	2987	2455	6	0
+Hebron	2658	2634	6	0
+Heritage Village	2486	1762	6	0
+Higganum	2497	2443	5	0
+Kensington	2635	2231	6	0
+Kent	2725	1523	5	0
+Killingworth	2358	2436	6	0
+Lake Pocotopaug	2598	2490	5	0
+Lakeville	2965	1560	5	0
+Ledyard	2440	2986	6	0
+Lisbon	2604	2988	6	0
+Litchfield	2747	1811	5	0
+Long Hill	2354	2948	6	0
+Madison	2280	2402	6	0
+Manchester	2776	2479	7	0
+Mansfield Center	2765	2802	5	0
+Mansfield City	2766	2766	7	0
+Meriden	2538	2193	7	0
+Middlebury	2528	1872	6	0
+Middletown	2562	2349	7	0
+Milford	2222	1944	7	0
+Montville Center	2479	2849	7	0
+Moodus	2503	2550	5	0
+Naugatuck	2486	1949	7	0
+New Britain	2661	2220	7	0
+New Canaan	2147	1505	7	0
+New Fairfield	2466	1514	6	0
+New Haven	2308	2072	8	0
+New London	2356	2900	7	0
+New Milford	2577	1592	6	0
+New Preston	2675	1648	5	0
+Newington	2698	2276	7	0
+Niantic	2325	2807	5	0
+North Branford	2328	2233	6	0
+North Granby	2996	2170	5	0
+North Haven	2391	2140	7	0
+North Stamford	2138	1457	8	0
+Norwalk	2118	1592	7	0
+Norwich	2524	2924	7	0
+Oakville	2593	1915	6	0
+Old Greenwich	2023	1435	6	0
+Old Saybrook	2292	2624	6	0
+Orange	2278	1974	6	0
+Oxford	2434	1883	6	0
+Pemberwick	2026	1339	5	0
+Plainville	2675	2142	6	0
+Plymouth	2672	1947	6	0
+Poquonock Bridge	2345	2975	5	0
+Portland	2573	2359	6	0
+Prospect	2502	2021	6	0
+Ridgefield	2281	1502	6	0
+Riverside	2034	1422	6	0
+Rockville	2867	2550	6	0
+Salem	2490	2725	6	0
+Salmon Brook	2956	2205	5	0
+Saybrook Manor	2285	2601	5	0
+Seymour	2397	1924	6	0
+Sharon	2879	1523	5	0
+Shelton	2316	1907	7	0
+Sherman	2579	1504	6	0
+Somers	2985	2554	5	0
+South Windham	2680	2830	5	0
+South Windsor	2824	2379	7	0
+Southbury	2481	1787	7	0
+Southington	2596	2122	7	0
+Southport	2136	1717	5	0
+Southwood Acres	2963	2429	6	0
+Stafford	2985	2711	6	0
+Stafford Springs	2954	2698	6	0
+Stamford	2053	1461	8	0
+Storrs	2808	2750	6	0
+Stratford	2185	1867	7	0
+Suffield Depot	2981	2350	5	0
+Terramuggus	2635	2530	5	0
+Terryville	2678	1989	6	0
+Thomaston	2674	1927	5	0
+Thompsonville	2997	2401	6	0
+Tolland	2871	2631	6	0
+Torrington	2801	1879	7	0
+Trumbull	2243	1799	7	0
+Uncasville	2435	2890	5	0
+Wallingford	2457	2177	6	0
+Washington	2631	1689	5	0
+Waterbury	2558	1948	8	0
+Watertown	2606	1882	5	0
+Weatogue	2844	2172	5	0
+West Hartford	2762	2258	7	0
+West Haven	2271	2053	7	0
+West Simsbury	2873	2142	5	0
+West Torrington	2818	1856	7	0
+Westport	2141	1642	7	0
+Wethersfield	2714	2347	7	0
+Willimantic	2711	2792	6	0
+Wilton	2195	1562	6	0
+Winchester Center	2900	1865	6	0
+Windham	2700	2843	7	0
+Windsor	2853	2356	7	0
+Windsor Locks	2929	2373	6	0
+Winsted	2921	1940	6	0
+Wolcott	2602	2013	6	0
+Woodbridge	2353	1992	6	0
+Woodbury	2545	1791	6	0
+Woodmont	2228	2009	5	0
+Allendale	2041	871	6	1
+Allentown	1178	417	5	1
+Allenwood	1142	900	5	1
+Alpine	1956	1069	5	1
+Andover	1986	258	4	1
+Annandale	1641	119	5	1
+Asbury Park	1220	988	6	1
+Atlantic Highlands	1408	966	6	1
+Avenel	1580	715	6	1
+Avon-by-the-Sea	1192	984	5	1
+Basking Ridge	1706	451	7	1
+Bay Head	1072	946	5	1
+Bayonne	1669	886	7	1
+Beattystown	1813	157	6	1
+Bedminster	1681	355	6	1
+Belleville	1794	850	7	1
+Belford	1426	913	5	1
+Belmar	1178	978	6	1
+Bergenfield	1928	1003	7	1
+Berkeley Heights	1683	557	6	1
+Bernardsville	1719	431	6	1
+Beverly	1065	81	5	1
+Blackwells Mills	1484	423	5	1
+Blairstown	1983	40	4	1
+Bloomfield	1807	815	7	1
+Bloomingdale	2002	673	6	1
+Bloomingdale	1498	353	6	1
+Bogota	1876	970	6	1
+Boonton	1903	593	6	1
+Bordentown	1146	288	6	1
+Bound Brook	1568	462	6	1
+Bradley Beach	1202	988	6	1
+Bradley Gardens	1563	345	6	1
+Branchville	2146	248	5	1
+Brick	1059	863	7	1
+Brielle	1108	943	6	1
+Brownville	1401	705	5	1
+Brookdale	1834	817	6	1
+Budd Lake	1871	266	6	1
+Burlington	1071	135	6	1
+Butler	2004	658	6	1
+Caldwell	1840	723	6	1
+Califon	1720	164	5	1
+Carlstadt	1840	909	6	1
+Carteret	1577	772	7	1
+Cedar Glen West	1042	707	5	1
+Cedar Grove	1852	771	6	1
+Cedar Knolls	1822	551	6	1
+Chatham	1741	616	6	1
+Chester	1784	303	5	1
+Clark	1630	690	6	1
+Clearbrook Park	1310	535	5	1
+Cliffside Park	1821	1012	7	1
+Cliffwood Beach	1442	783	5	1
+Clifton	1858	836	7	1
+Clinton	1637	90	5	1
+Closter	1973	1038	6	1
+Colonia	1575	698	6	1
+Colts Neck	1288	828	6	1
+Columbus	1073	279	6	1
+Concordia	1311	552	5	1
+Cranbury	1316	486	5	1
+Crandon Lakes	2124	160	5	1
+Cranford	1658	700	7	1
+Cresskill	1941	1041	6	1
+Dayton	1373	490	6	1
+Deal	1243	999	5	1
+Delanco	1051	46	5	1
+Demarest	1957	1037	6	1
+Denville	1892	523	6	1
+Dover	1884	438	6	1
+Dunellen	1589	528	6	1
+Dumont	1941	1003	6	1
+East Brunswick	1428	584	7	1
+East Freehold	1281	749	6	1
+East Hanover	1820	635	6	1
+East Millstone	1501	419	4	1
+East Newark	1748	838	5	1
+East Orange	1767	795	7	1
+East Rutherford	1834	903	6	1
+Eatontown	1296	949	6	1
+Edgewater Park	1068	99	6	1
+Edison	1519	588	8	1
+Edgewater	1827	1024	6	1
+Elizabeth	1664	789	8	1
+Elmwood Park	1904	882	7	1
+Emerson	1976	974	6	1
+Englewood	1893	1027	7	1
+Englewood Cliffs	1885	1048	6	1
+Englishtown	1297	642	5	1
+Essex Fells	1825	715	5	1
+Ewing	1270	200	7	1
+Fair Haven	1361	962	6	1
+Fair Lawn	1940	868	7	1
+Fairfield	1884	694	6	1
+Fairview	1813	1001	6	1
+Fairview	1373	913	6	1
+Fanwood	1641	617	6	1
+Far Hills	1684	364	5	1
+Borough of Far Hills	1690	378	5	1
+Farmingdale	1197	832	5	1
+Fieldsboro	1136	271	4	1
+Finderne	1563	422	6	1
+Florence	1120	195	6	1
+Florham Park	1788	612	6	1
+Fords	1529	684	6	1
+Flemington	1512	141	6	1
+Fort Dix	1030	382	6	1
+Fort Lee	1851	1030	7	1
+Franklin	2122	420	6	1
+Franklin Lakes	2017	794	6	1
+Franklin Park	1436	445	6	1
+Freehold	1260	726	6	1
+Garfield	1881	887	7	1
+Garwood	1652	677	6	1
+Gladstone	1723	335	5	1
+Glen Gardner	1697	59	5	1
+Glen Ridge	1805	796	6	1
+Glen Rock	1963	867	6	1
+Green Knoll	1600	388	6	1
+Griggstown	1438	387	5	1
+Groveville	1170	328	5	1
+Guttenberg	1792	996	6	1
+Hackensack	1886	957	7	1
+Hackettstown	1854	171	6	1
+Hamburg	2153	424	5	1
+Hamilton Square	1227	347	6	1
+Hampton	1707	44	5	1
+Haledon	1936	814	6	1
+Hanover	1805	633	6	1
+Hardwick	2055	68	5	1
+Harrington Park	1984	1020	6	1
+Harrison	1746	844	6	1
+Hasbrouck Heights	1858	919	6	1
+Haskell	2028	704	6	1
+Haworth	1961	1010	5	1
+Hawthorne	1949	846	6	1
+Heathcote	1389	424	6	1
+Helmetta	1377	575	5	1
+High Bridge	1667	104	5	1
+Highland Lake	2177	543	6	1
+Highland Park	1496	576	6	1
+Highlands	1404	1008	6	1
+Hightstown	1270	477	6	1
+Hillsborough	1506	326	7	1
+Hillsdale	2003	960	6	1
+Hillside	1701	770	7	1
+Ho-Ho-Kus	1996	899	6	1
+Hoboken	1744	968	7	1
+Hopatcong	1933	341	6	1
+Hopatcong Hills	1944	329	6	1
+Hopewell	1389	238	5	1
+Interlaken	1233	984	5	1
+Irvington	1732	765	7	1
+Iselin	1575	678	6	1
+Jamesburg	1353	560	6	1
+Jersey City	1728	922	8	1
+Keansburg	1442	870	6	1
+Kearny	1768	855	7	1
+Kendall Park	1421	439	6	1
+Kenvil	1880	382	5	1
+Kenilworth	1676	709	6	1
+Keyport	1433	800	6	1
+Kingston	1375	387	5	1
+Kinnelon	2002	633	6	1
+Lake Como	1160	972	5	1
+Lake Hiawatha	1883	618	6	1
+Lake Hopatcong	1948	383	6	1
+Lake Mohawk	2018	340	6	1
+Lake Telemark	1957	502	5	1
+Lakehurst	1015	689	5	1
+Lakewood	1098	782	7	1
+Lambertville	1366	57	6	1
+Landing	1905	335	6	1
+Laurence Harbor	1457	753	6	1
+Lawrenceville	1297	270	6	1
+Lebanon	1642	164	5	1
+Leisure Knoll	1019	708	5	1
+Leisure Village	1043	815	6	1
+Leisure Village East	1030	836	6	1
+Leonardo	1417	938	5	1
+Leonia	1861	1012	6	1
+Lincoln Park	1924	698	6	1
+Lincroft	1331	879	6	1
+Linden	1622	755	7	1
+Little Falls	1869	792	6	1
+Little Ferry	1853	958	6	1
+Little Silver	1337	953	6	1
+Livingston	1796	685	7	1
+Lodi	1882	917	7	1
+Long Branch	1304	1008	7	1
+Long Valley	1786	220	5	1
+Lyndhurst	1812	876	7	1
+Madison	1760	583	6	1
+Madison Park	1452	692	6	1
+Mahwah	2089	856	7	1
+Manasquan	1126	951	6	1
+Manville	1541	412	6	1
+Maplewood	1731	727	7	1
+Marlboro	1315	754	7	1
+Martinsville	1601	441	6	1
+Matawan	1415	770	6	1
+Maywood	1903	938	6	1
+Mendham	1776	399	6	1
+Mercerville	1237	313	6	1
+Metuchen	1543	637	6	1
+Middlebush	1498	471	5	1
+Middlesex	1573	507	6	1
+Middletown	1394	883	7	1
+Midland Park	1989	859	6	1
+Milltown	1456	557	6	1
+Monmouth Beach	1330	1018	5	1
+Monmouth Junction	1379	453	5	1
+Montclair	1826	791	7	1
+Montvale	2047	977	6	1
+Moonachie	1841	955	5	1
+Morganville	1376	756	6	1
+Morris Plains	1822	519	6	1
+Morristown	1797	518	6	1
+Mount Arlington	1926	365	6	1
+Mountain Lakes	1895	567	6	1
+Mountainside	1672	643	6	1
+Navesink	1400	965	5	1
+Neptune City	1200	972	6	1
+Netcong	1899	293	5	1
+New Brunswick	1486	548	7	1
+New Egypt	1068	469	5	1
+New Milford	1935	981	6	1
+New Providence	1698	598	6	1
+Newark	1736	828	8	1
+Newton	2058	247	6	1
+North Arlington	1788	867	6	1
+North Bergen	1804	988	7	1
+North Caldwell	1865	742	6	1
+North Haledon	1955	814	6	1
+North Middletown	1440	881	5	1
+North Plainfield	1630	573	7	1
+Northfield	1774	675	6	1
+Northvale	2006	1051	6	1
+Norwood	1998	1038	6	1
+Nutley	1822	840	7	1
+Oakhurst	1271	984	6	1
+Oakland	2013	736	6	1
+Ocean Grove	1212	993	5	1
+Oceanport	1318	985	6	1
+Ogdensburg	2082	408	5	1
+Old Bridge	1415	635	7	1
+Old Tappan	2011	1009	6	1
+Oradell	1959	963	6	1
+Orange	1771	767	7	1
+Oxford	1803	10	5	1
+Palisades Park	1848	1002	7	1
+Paramus	1945	925	7	1
+Park Ridge	2038	959	6	1
+Parsippany	1858	574	7	1
+Passaic	1857	872	7	1
+Paterson	1917	828	8	1
+Peapack	1717	343	5	1
+Pennington	1328	209	5	1
+Perth Amboy	1507	735	7	1
+Pine Lake Park	1003	743	6	1
+Piscataway	1499	601	7	1
+Plainfield	1634	593	7	1
+Plainsboro Center	1332	405	5	1
+Pleasant Plains	1448	442	5	1
+Point Pleasant	1083	932	6	1
+Point Pleasant Beach	1091	952	6	1
+Pompton Lakes	2005	709	6	1
+Port Monmouth	1430	902	6	1
+Port Reading	1565	740	6	1
+Princeton	1349	341	7	1
+Princeton Junction	1317	380	5	1
+Princeton Meadows	1332	436	6	1
+Prospect Park	1240	234	6	1
+Prospect Park	1937	826	6	1
+Rahway	1608	722	7	1
+Ramsey	2057	859	6	1
+Ramtown	1121	856	6	1
+Raritan	1570	367	6	1
+Red Bank	1347	936	6	1
+Ridgefield	1834	991	6	1
+Ridgefield Park	1857	978	6	1
+Ridgewood	1979	883	7	1
+Ringwood	2113	755	6	1
+River Edge	1929	960	6	1
+River Vale	1995	988	6	1
+Riverdale	1994	697	6	1
+Robbinsville	1215	381	5	1
+Robertsville	1346	712	6	1
+Rochelle Park	1907	925	6	1
+Rockaway	1901	486	6	1
+Rockleigh	2000	1070	4	1
+Rocky Hill	1400	366	4	1
+Roebling	1116	214	5	1
+Roosevelt	1220	527	5	1
+Roseland	1821	706	6	1
+Roselle	1652	741	7	1
+Roselle Park	1665	736	6	1
+Rossmoor	1337	527	5	1
+Rumson	1372	1001	6	1
+Rutherford	1826	893	6	1
+Saddle River	2032	898	5	1
+Saddle Brook	1899	907	6	1
+Sayreville	1459	639	7	1
+Sayreville Junction	1465	670	7	1
+Scotch Plains	1655	610	7	1
+Sea Bright	1361	1026	5	1
+Sea Girt	1132	965	5	1
+Secaucus	1790	943	6	1
+Sewaren	1552	741	5	1
+Shark River Hills	1194	951	5	1
+Shiloh	1918	69	4	1
+Short Hills	1748	675	6	1
+Shrewsbury	1183	471	6	1
+Shrewsbury	1330	938	6	1
+Singac	1887	759	5	1
+Sixmile Run	1458	488	5	1
+Society Hill	1534	542	6	1
+Somerset	1498	512	7	1
+Somerville	1574	390	6	1
+South Amboy	1478	709	6	1
+South Belmar	1171	973	5	1
+South Bound Brook	1553	468	6	1
+South Old Bridge	1408	646	7	1
+South Orange	1749	739	6	1
+South Plainfield	1579	588	7	1
+South River	1446	614	6	1
+South Hackensack	1863	952	5	1
+Sparta	2033	362	7	1
+Spotswood	1392	602	6	1
+Spring Lake	1153	972	5	1
+Spring Lake Heights	1152	961	6	1
+Springfield Downtown	1705	683	5	1
+Stanhope	1903	291	5	1
+Stockton	1408	22	4	1
+Strathmore	1396	787	6	1
+Succasunna	1868	360	6	1
+Summit	1716	635	7	1
+Sussex	2210	392	5	1
+Teaneck	1898	984	7	1
+Ten Mile Run	1413	398	5	1
+Tenafly	1925	1037	6	1
+Tinton Falls	1304	900	6	1
+Totowa	1905	790	6	1
+Trenton	1217	257	7	1
+Twin Rivers	1264	509	6	1
+Union	1698	737	7	1
+Union Beach	1447	822	6	1
+Union City	1780	976	7	1
+Upper Montclair	1846	799	6	1
+Upper Saddle River	2058	902	6	1
+Verona	1830	760	6	1
+Victory Gardens	1876	458	5	1
+Vienna	1869	111	5	1
+Vista Center	1159	682	5	1
+Voorhees	1480	509	5	1
+Vernon Valley	2237	513	5	1
+Waldwick	2011	882	6	1
+Wallington	1853	886	6	1
+Wanaque	2038	706	6	1
+Wanamassa	1232	975	6	1
+Washington	1758	21	6	1
+Watchung	1638	549	6	1
+Wayne	1925	723	7	1
+Weehawken	1770	980	6	1
+West Belmar	1169	965	5	1
+West Freehold	1242	699	6	1
+West Long Branch	1290	982	6	1
+West Milford	2131	633	7	1
+West New York	1788	986	7	1
+West Orange	1799	761	7	1
+Woodland Park	1890	805	6	1
+Westfield	1659	653	7	1
+Weston	1522	422	5	1
+Westville	1845	700	6	1
+Westwood	1991	967	6	1
+Wharton	1893	418	6	1
+Whippany	1825	583	6	1
+White Horse	1191	298	6	1
+White Meadow Lake	1924	489	6	1
+Whitehouse Station	1615	230	5	1
+Willingboro	1028	131	7	1
+Winfield	1643	715	5	1
+Wood-Ridge	1846	912	6	1
+Woodbridge	1558	715	6	1
+Woodcliff Lake	2023	933	6	1
+Wrightstown	1036	382	5	1
+Wyckoff	2010	827	6	1
+Yorketown	1308	662	6	1
+Accord	2786	771	4	2
+Airmont	2101	884	6	2
+Albertson	1773	1357	6	2
+Amagansett	1974	2856	5	2
+Amenia	2849	1443	5	2
+Amityville	1679	1583	6	2
+Aquebogue	1945	2373	5	2
+Ardsley	2011	1156	6	2
+Arlington	2696	1103	6	2
+Armonk	2126	1286	6	2
+Asharoken	1928	1640	4	2
+Atlantic Beach	1589	1271	5	2
+Babylon	1696	1674	6	2
+Baiting Hollow	1956	2256	5	2
+Baldwin	1656	1391	7	2
+Baldwin Harbor	1640	1392	6	2
+Balmville	2535	985	5	2
+Bardonia	2110	1004	6	2
+Barnum Island	1605	1356	5	2
+Barryville	2478	89	5	2
+Bay Park	1633	1330	5	2
+Bay Shore	1725	1755	7	2
+Baxter Estates	1835	1305	5	2
+Bay Wood	1750	1709	6	2
+Bayport	1738	1949	6	2
+Bayville	1911	1438	6	2
+Beacon	2505	1030	6	2
+Bedford	2204	1356	5	2
+Bedford Hills	2237	1305	5	2
+Belle Terre	1960	1932	5	2
+Bellerose	1724	1285	5	2
+Bellerose Terrace	1721	1274	5	2
+Bellmore	1669	1473	6	2
+Bellport	1757	2061	5	2
+Bethpage	1744	1518	6	2
+Blauvelt	2063	1042	6	2
+Blue Point	1744	1965	6	2
+Bohemia	1769	1885	6	2
+Brentwood	1781	1754	7	2
+Brewster	2397	1383	5	2
+Brewster Hill	2424	1396	5	2
+Briarcliff Manor	2146	1176	6	2
+Bridgehampton	1938	2699	5	2
+Brightwaters	1721	1733	5	2
+Brinckerhoff	2544	1132	5	2
+The Bronx	1850	1134	9	2
+Bronxville	1938	1168	6	2
+Brookhaven	1779	2085	5	2
+Brooklyn	1650	1050	9	2
+Brookville	1813	1433	5	2
+Brownville	2800	619	5	2
+Buchanan	2262	1062	5	2
+Calverton	1906	2257	6	2
+Carle Place	1753	1390	6	2
+Carmel	2430	1320	6	2
+Cedarhurst	1623	1276	6	2
+Center Moriches	1800	2210	6	2
+Centereach	1858	1900	7	2
+Centerport	1885	1624	6	2
+Central Islip	1791	1798	7	2
+Central Valley	2332	879	5	2
+Chappaqua	2160	1235	5	2
+Chester	2363	729	6	2
+Chestnut Ridge	2084	944	6	2
+Clinton Corners	2830	1238	5	2
+Clintondale	2695	949	5	2
+Cold Spring	2420	1045	5	2
+Cold Spring Harbor	1871	1543	6	2
+Commack	1843	1707	7	2
+Congers	2151	1055	6	2
+Copiague	1681	1600	7	2
+Coram	1869	1999	7	2
+Cornwall	2445	984	5	2
+Crompond	2288	1152	5	2
+Croton-on-Hudson	2208	1109	6	2
+Crown Heights	2642	1071	5	2
+Crugers	2233	1077	5	2
+Cutchogue	2011	2515	5	2
+Davis Park	1684	1995	4	2
+Deer Park	1762	1671	7	2
+Dix Hills	1805	1664	7	2
+Dobbs Ferry	2015	1127	6	2
+Dover Plains	2741	1423	5	2
+East Atlantic Beach	1790	1253	5	2
+East Farmingdale	1729	1583	6	2
+East Garden City	1731	1402	6	2
+East Hampton	1963	2815	5	2
+East Hills	1794	1373	6	2
+East Islip	1732	1814	6	2
+East Marion	2128	2660	5	2
+East Meadow	1714	1441	7	2
+East Massapequa	1673	1563	6	2
+East Moriches	1805	2239	6	2
+East Northport	1877	1675	7	2
+East Norwich	1847	1465	5	2
+East Patchogue	1767	2004	7	2
+East Quogue	1841	2419	6	2
+East Rockaway	1642	1330	6	2
+East Setauket	1939	1897	6	2
+East Shoreham	1945	2120	6	2
+East Williston	1758	1365	5	2
+Eastport	1826	2268	5	2
+Eatons Neck	1931	1598	5	2
+Eden	2289	506	6	2
+Ellenville	2717	604	6	2
+Elmont	1701	1287	7	2
+Elmsford	2055	1180	6	2
+Elwood	1845	1665	6	2
+Fairview	2724	1080	6	2
+Fairview	2043	1203	5	2
+Fallsburg	2732	399	6	2
+Farmingdale	1733	1555	6	2
+Farmingville	1831	1970	6	2
+Firthcliffe	2439	955	6	2
+Fishkill	2536	1101	5	2
+Flanders	1903	2382	6	2
+Floral Park	1724	1295	6	2
+Florida	2332	643	5	2
+Flower Hill	1807	1319	6	2
+Fort Montgomery	2331	1013	5	2
+Fort Salonga	1913	1699	6	2
+Franklin Square	1707	1324	7	2
+Freeport	1658	1417	7	2
+Garden City	1727	1366	7	2
+Garden City Park	1741	1337	6	2
+Garden City South	1712	1339	6	2
+Gardiner	2680	850	5	2
+Gardnertown	2535	930	6	2
+Glen Cove	1862	1366	7	2
+Glen Head	1835	1376	6	2
+Glenwood Landing	1831	1361	6	2
+Goldens Bridge	2293	1323	5	2
+Gordon Heights	1859	2029	6	2
+Goshen	2402	676	6	2
+Great Neck	1801	1272	6	2
+Great Neck Gardens	1797	1276	5	2
+Great Neck Plaza	1787	1273	6	2
+Great River	1721	1842	5	2
+Great Neck Estates	1787	1263	5	2
+Greenburgh	2033	1157	7	2
+Greenlawn	1869	1635	6	2
+Greenport	2103	2641	5	2
+Greenvale	1811	1372	5	2
+Greenville	1993	1180	6	2
+Greenwood Lake	2223	706	5	2
+Halesite	1888	1585	5	2
+Hampton Bays	1869	2482	6	2
+Harbor Hills	1791	1253	4	2
+Harbor Isle	1603	1335	5	2
+Harriman	2308	855	5	2
+Harrison	1969	1287	7	2
+Hartsdale	2019	1202	6	2
+Hastings-on-Hudson	1995	1121	6	2
+Hauppauge	1826	1797	7	2
+Haverstraw	2198	1035	6	2
+Haviland	2767	1098	5	2
+Hawthorne	2107	1204	6	2
+Head of the Harbor	1903	1842	5	2
+Hempstead	1706	1381	7	2
+New Hempstead	2150	966	6	2
+Heritage Hills	2340	1303	6	2
+Herricks	1755	1333	6	2
+Hewlett	1643	1304	6	2
+Hewlett Harbor	1636	1318	5	2
+Hicksville	1768	1475	7	2
+High Falls	2827	874	4	2
+Highland	2721	1040	6	2
+Highland Falls	2369	1034	6	2
+Highland Mills	2347	874	6	2
+Hillburn	2124	831	5	2
+Hillcrest	2128	959	6	2
+Hillside	2918	965	5	2
+Hillside Lake	2615	1202	5	2
+Holbrook	1812	1922	7	2
+Holtsville	1815	1955	7	2
+Huntington	1868	1574	6	2
+Huntington Bay	1900	1585	5	2
+Huntington Station	1853	1588	7	2
+Hurley	2925	939	5	2
+Hyde Park	2785	1067	5	2
+Inwood	1622	1253	6	2
+Irvington	2039	1132	6	2
+Island Park	1604	1345	6	2
+Islandia	1804	1831	5	2
+Islip	1730	1790	6	2
+Islip Terrace	1750	1806	6	2
+Jamesport	1950	2419	5	2
+Jericho	1792	1460	6	2
+Kaser	2121	933	6	2
+Katonah	2259	1315	5	2
+Kensington	1793	1278	5	2
+Kerhonkson	2775	702	5	2
+Kings Park	1886	1743	6	2
+Kings Point	1820	1265	6	2
+Kingston	2927	1003	7	2
+Kiryas Joel	2342	832	7	2
+Lake Carmel	2461	1329	6	2
+Lake Grove	1853	1885	6	2
+Lake Katrine	2986	1012	5	2
+Lake Mohegan	2318	1154	6	2
+Lake Ronkonkoma	1835	1869	7	2
+Lake Success	1771	1282	5	2
+Lakeview	1682	1346	6	2
+Larchmont	1928	1248	6	2
+Lattingtown	1895	1399	5	2
+Laurel	1970	2438	5	2
+Laurel Hollow	1857	1530	5	2
+Lawrence	1616	1270	6	2
+Levittown	1726	1486	7	2
+Liberty	2801	253	6	2
+Lido Beach	1589	1375	5	2
+Lincoln Park	2951	1006	5	2
+Lincolndale	2323	1282	5	2
+Lindenhurst	1687	1627	7	2
+Livingston Manor	2900	172	5	2
+Lloyd Harbor	1903	1540	5	2
+Locust Valley	1876	1403	5	2
+Long Beach	1588	1342	7	2
+Lynbrook	1655	1328	7	2
+Mahopac	2372	1267	6	2
+Malverne	1679	1326	6	2
+Mamaroneck	1949	1267	7	2
+Malverne Park Oaks	1633	1330	4	2
+Manhasset	1798	1300	6	2
+Manhasset Hills	1759	1320	5	2
+Manhattan	1783	1034	9	2
+Manorhaven	1843	1285	6	2
+Manorville	1874	2192	6	2
+Marbletown	2883	887	6	2
+Marlboro	2606	1028	5	2
+Massapequa	1681	1526	7	2
+Massapequa Park	1680	1545	6	2
+Mastic	1802	2159	6	2
+Mastic Beach	1767	2148	6	2
+Matinecock	1876	1423	5	2
+Mattituck	1991	2466	6	2
+Maybrook	2484	782	5	2
+Mechanicstown	2443	612	6	2
+Medford	1818	2000	7	2
+Melville	1793	1585	6	2
+Merrick	1663	1448	7	2
+Middle Island	1884	2063	6	2
+Middletown	2446	577	7	2
+Mill Neck	1887	1445	5	2
+Millbrook	2785	1306	5	2
+Miller Place	1960	2004	6	2
+Millerton	2954	1489	5	2
+Milton	2660	1043	5	2
+Mineola	1749	1359	6	2
+Monroe	2331	813	6	2
+Monsey	2111	932	6	2
+Montebello	2136	882	6	2
+Montgomery	2528	763	6	2
+Monticello	2656	311	6	2
+Montrose	2252	1068	5	2
+Moriches	1807	2179	5	2
+Mount Ivy	2187	965	6	2
+Mount Kisco	2204	1273	6	2
+Mount Sinai	1947	1970	6	2
+Mount Vernon	1913	1163	7	2
+Mountain Lodge Park	2388	858	5	2
+Munsey Park	1799	1320	5	2
+Myers Corner	2606	1127	6	2
+Muttontown	1824	1452	5	2
+Nanuet	2089	987	6	2
+Napanoch	2744	628	5	2
+Nelsonville	2425	1053	4	2
+Nesconset	1852	1846	6	2
+New Cassel	1759	1430	6	2
+New City	2148	1011	7	2
+New Hyde Park	1735	1312	6	2
+New Paltz	2748	913	6	2
+New Rochelle	1911	1218	7	2
+New Square	2140	971	6	2
+New Windsor	2477	976	6	2
+New York City	1714	994	9	2
+Newburgh	2503	990	7	2
+Nissequogue	1904	1802	5	2
+North Amityville	1698	1575	6	2
+North Babylon	1716	1678	6	2
+North Bay Shore	1753	1740	6	2
+North Bellmore	1691	1467	7	2
+North Bellport	1774	2057	6	2
+North Great River	1759	1828	6	2
+North Haven	2013	2687	5	2
+North Hills	1781	1323	6	2
+North Lindenhurst	1714	1618	6	2
+North Lynbrook	1667	1326	5	2
+North Massapequa	1701	1538	6	2
+North Merrick	1691	1437	6	2
+North New Hyde Park	1743	1307	6	2
+North Patchogue	1782	1981	6	2
+North Sea	1933	2586	6	2
+North Valley Stream	1685	1298	6	2
+North Wantagh	1696	1488	6	2
+Northampton	1889	2310	4	2
+Northport	1901	1657	6	2
+Northville	1970	2381	5	2
+Northwest Harbor	2010	2779	5	2
+Noyack	1996	2659	5	2
+Nyack	2091	1082	6	2
+Oakdale	1744	1861	6	2
+Oceanside	1639	1360	7	2
+Old Bethpage	1763	1547	6	2
+Old Brookville	1832	1395	5	2
+Old Field	1960	1870	5	2
+Old Westbury	1789	1400	6	2
+Orange Lake	2540	902	6	2
+Orangeburg	2046	1050	6	2
+Orient	2139	2697	5	2
+Ossining	2163	1138	7	2
+Otisville	2473	462	5	2
+Oyster Bay	1866	1468	6	2
+Oyster Bay Cove	1871	1489	5	2
+Patchogue	1766	1985	6	2
+Pawling	2562	1397	5	2
+Peach Lake	2368	1422	5	2
+Pearl River	2059	978	6	2
+Peconic	2048	2537	4	2
+Peekskill	2290	1080	7	2
+Pelham	1910	1192	6	2
+Pelham Manor	1895	1193	6	2
+Piermont	2042	1082	5	2
+Pine Bush	2608	701	5	2
+Pine Plains	2980	1344	5	2
+Plainedge	1717	1516	6	2
+Plainview	1776	1533	7	2
+Plandome	1807	1297	5	2
+Plandome Heights	1803	1296	5	2
+Plandome Manor	1816	1303	5	2
+Plattekill	2618	924	5	2
+Pleasant Valley	2745	1179	5	2
+Pleasantville	2133	1207	6	2
+Point Lookout	1592	1419	5	2
+Pomona	2167	957	5	2
+Poquott	1951	1916	5	2
+Port Chester	2002	1334	7	2
+Port Ewen	2905	1024	5	2
+Port Jefferson	1946	1931	6	2
+Port Jefferson Station	1925	1953	6	2
+Port Jervis	2375	307	6	2
+Port Washington	1826	1302	6	2
+Port Washington North	1845	1298	5	2
+Poughkeepsie	2700	1079	7	2
+Pound Ridge	2209	1425	6	2
+Purchase	2041	1285	6	2
+Putnam Lake	2462	1454	6	2
+Queens	1681	1163	9	2
+Quogue	1823	2390	5	2
+Quiogue	1820	2371	5	2
+Red Hook	2995	1125	5	2
+Red Oaks Mill	2656	1125	5	2
+Rhinebeck	2927	1087	5	2
+Ridge	1894	2104	6	2
+Riverhead	1917	2338	6	2
+Riverside	1911	2345	5	2
+Rock Hill	2626	402	5	2
+Rockville Centre	1659	1359	7	2
+Rocky Point	1953	2075	6	2
+Ronkonkoma	1821	1857	6	2
+Roosevelt	1679	1411	6	2
+Roscoe	2933	87	4	2
+Roslyn	1800	1349	5	2
+Roslyn Estates	1794	1340	5	2
+Roslyn Harbor	1816	1363	5	2
+Roslyn Heights	1789	1353	6	2
+Russell Gardens	1781	1275	5	2
+Rye	1981	1316	6	2
+Rye Brook	2019	1317	6	2
+Sag Harbor	1998	2707	5	2
+Saddle Rock	1794	1252	5	2
+Saint James	1879	1843	6	2
+Salisbury	1746	1440	6	2
+Salisbury Mills	2431	881	4	2
+Sands Point	1852	1281	5	2
+Sayville	1736	1918	6	2
+Scarsdale	2005	1215	6	2
+Scotchtown	2481	640	6	2
+Scotts Corners	2189	1449	4	2
+Sea Cliff	1849	1355	6	2
+Seaford	1666	1512	6	2
+Searingtown	1775	1344	6	2
+Selden	1866	1964	7	2
+Shelter Island	2068	2661	5	2
+Shelter Island Heights	2084	2644	5	2
+Shenorock	2332	1262	5	2
+Shinnecock Hills	1891	2536	5	2
+Shirley	1801	2132	7	2
+Shokan	2973	788	5	2
+Shoreham	1957	2092	4	2
+Shrub Oak	2329	1174	5	2
+Sleepy Hollow	2086	1142	6	2
+Sloatsburg	2155	807	5	2
+Smallwood	2665	181	4	2
+Smithtown	1856	1799	7	2
+Sound Beach	1956	2032	6	2
+South Fallsburg	2708	368	5	2
+South Farmingdale	1721	1560	6	2
+South Floral Park	1714	1300	5	2
+South Hempstead	1681	1385	5	2
+South Huntington	1824	1601	6	2
+South Nyack	2083	1080	5	2
+South Valley Stream	1656	1282	6	2
+Southampton	1884	2610	5	2
+Southold	2065	2574	6	2
+Spackenkill	2656	1087	6	2
+Sparkill	2029	1070	5	2
+Sparrow Bush	2400	277	5	2
+Springs	2016	2841	6	2
+Spring Valley	2113	956	7	2
+Staten Island	1562	860	8	2
+Stewart Manor	1719	1312	5	2
+Stone Ridge	2853	861	5	2
+Stony Brook	1926	1859	6	2
+Stony Point	2230	1013	6	2
+Suffern	2115	850	6	2
+Syosset	1826	1498	6	2
+Tappan	2022	1053	6	2
+Tarrytown	2076	1141	6	2
+Terryville	1909	1935	6	2
+Thiells	2211	982	6	2
+Thomaston	1786	1286	5	2
+Thornwood	2123	1221	6	2
+Tillson	2829	932	5	2
+Titusville	2668	1126	5	2
+Tuckahoe	1899	2589	5	2
+Tuxedo Park	2201	790	4	2
+Uniondale	1700	1407	7	2
+Unionville	2302	438	4	2
+University Gardens	1777	1277	6	2
+Upper Brookville	1839	1435	5	2
+Upper Nyack	2107	1080	5	2
+Vails Gate	2454	942	5	2
+Valhalla	2075	1225	5	2
+Valley Cottage	2118	1045	6	2
+Valley Stream	1664	1292	7	2
+Verplanck	2253	1040	5	2
+Village of the Branch	1856	1813	5	2
+Viola	2136	918	6	2
+Wading River	1950	2157	6	2
+Wainscott	1937	2757	4	2
+Walden	2561	812	6	2
+Walker Valley	2634	622	5	2
+Wallkill	2606	816	5	2
+Walton Park	2310	771	5	2
+Wantagh	1684	1490	6	2
+Wappingers Falls	2596	1089	6	2
+Warwick	2256	640	6	2
+Washington Heights	2470	584	5	2
+Washingtonville	2428	834	6	2
+Water Mill	1920	2657	5	2
+Wawarsing	2759	643	6	2
+Wesley Hills	2159	930	6	2
+West Babylon	1718	1646	7	2
+West Bay Shore	1709	1719	6	2
+West Haverstraw	2210	1015	6	2
+West Hempstead	1705	1350	6	2
+West Hills	1816	1568	6	2
+West Hurley	2997	895	5	2
+West Islip	1706	1694	7	2
+West Nyack	2096	1027	5	2
+West Point	2391	1044	6	2
+West Sayville	1728	1902	6	2
+Westbury	1756	1412	6	2
+Westhampton	1825	2334	5	2
+Westhampton Beach	1803	2385	5	2
+Wheatley Heights	1764	1630	6	2
+White Plains	2034	1237	7	2
+Williston Park	1756	1355	6	2
+Woodbury	1826	1532	6	2
+Woodbury	2365	894	6	2
+Woodmere	1632	1287	6	2
+Woodridge	2711	426	5	2
+Woodsburgh	1624	1292	5	2
+Wurtsboro	2577	513	5	2
+Wyandanch	1754	1640	6	2
+Wykagyl	1941	1201	6	2
+Yaphank	1837	2083	6	2
+Yonkers	1930	1102	8	2
+Yorktown Heights	2271	1222	5	2
+Bensalem	1105	49	7	3
+Birchwood Lakes	2255	82	5	3
+Bristol	1101	148	6	3
+Conashaugh Lakes	2306	10	5	3
+Cornwells Heights	1077	51	5	3
+Croydon	1087	97	6	3
+Eddington	1085	55	5	3
+Fairless Hills	1180	145	6	3
+Feasterville	1150	3	5	3
+Gold Key Lake	2306	61	5	3
+Hulmeville	1143	89	5	3
+Langhorne	1175	77	5	3
+Langhorne Manor	1167	82	5	3
+Levittown	1155	171	7	3
+Matamoras	2369	300	5	3
+Milford	2322	198	5	3
+Morrisville	1212	212	6	3
+New Hope	1364	49	5	3
+Newtown	1229	63	5	3
+Newtown Grant	1260	45	5	3
+Penndel	1152	83	5	3
+Pocono Mountain Lake Estates	2155	40	5	3
+Pocono Ranch Lands	2165	48	5	3
+Sunrise Lake	2310	33	5	3
+Trevose	1146	15	5	3
+Tullytown	1139	185	5	3
+Village Shires	1203	30	6	3
+Woodbourne	1192	111	6	3
+Woodside	1232	140	5	3
+Yardley	1246	154	5	3
+Baltic	2617	2915	5	0
+Newtown	2414	1697	5	0
+Ansonia	2346	1921	6	0
+Avon	2810	2169	6	0
+Bantam	2725	1764	5	0
+Barkhamsted	2929	2086	5	0
+Bethel	2371	1586	6	0
+Bloomfield	2826	2270	7	0
+Blue Hills	2813	2302	5	0
+Bridgeport	2179	1811	8	0
+Bristol	2672	2051	7	0
+East Windsor	2912	2455	6	0
+Branford	2280	2185	7	0
+Byram	2004	1346	6	0
+Canton Valley	2834	2108	5	0
+Cheshire	2499	2099	7	0
+Clinton	2279	2472	5	0
+Colchester	2576	2668	6	0
+Collinsville	2813	2080	6	0
+Millburn	1725	696	7	1
+North Brunswick	1454	518	7	1
+South Blooming Grove	2373	822	5	2
+City of Milford (balance)	2224	1938	7	0
+North Castle	2140	1316	6	2
+Conning Towers-Nautilus Park	2385	2931	6	0
+Deep River Center	2382	2561	5	0
+Essex Village	2355	2609	5	0
+Guilford Center	2282	2324	5	0
+Madison Center	2279	2400	5	0
+New Hartford Center	2880	2025	5	0
+Northwest Harwinton	2777	1921	5	0
+Old Saybrook Center	2291	2628	5	0
+Oxoboxo River	2444	2875	5	0
+Simsbury Center	2881	2189	6	0
+Wallingford Center	2450	2181	6	0
+Westbrook Center	2280	2557	5	0
+Woodbury Center	2545	1795	5	0
+Bethlehem Village	2640	1797	5	0
+Branford Center	2277	2185	6	0
+Central Waterford	2345	2871	5	0
+Cheshire Village	2503	2100	6	0
+Chester Center	2401	2547	5	0
+Beaverdam Lake-Salisbury Mills	2442	884	5	2
+Carmel Hamlet	2415	1315	6	2
+East Hampton North	1973	2811	6	2
+McGuire AFB	1040	418	5	1
+Mercerville-Hamilton Square	1231	328	7	1
+Moorestown-Lenola	966	36	6	1
+Remsenburg-Speonk	1826	2303	5	2
+Rosendale Village	2850	926	5	2
+Greenport West	2102	2628	5	2
+Holiday City South	953	762	5	1
+Holiday City-Berkeley	964	722	6	1
+Jefferson Valley-Yorktown	2318	1199	6	2
+Leisure Village West-Pine Lake Park	1004	734	5	1
+Setauket-East Setauket	1931	1898	6	2
+Springfield	1699	674	6	1
+West Caldwell	1849	703	0	1
+Whitesboro-Burleigh	43	135	5	1
+Whittingham	1330	555	5	1
+East Franklin	1493	529	6	1
+Franklin Center	1532	459	6	1
+Vernon Center	2189	496	5	1
+Merritt Park	2538	1128	5	2
+Pine Ridge	2146	9	5	3
+Beaver Dam Lake	2447	885	5	2
+Bridgewater	1601	352	7	1
+Warren Township	1608	482	6	1
+Randolph	1848	419	7	1
+Waterford	2342	2864	6	0
+Watchtower	2638	740	5	2
+Cortlandt Manor	2280	1128	7	2

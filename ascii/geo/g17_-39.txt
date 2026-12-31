@@ -1,0 +1,25 @@
+Alberta	British Columbia
+Airdrie	300	2965	7	0
+Banff	176	1430	6	0
+Bearspaw	133	2698	6	0
+Bentley	1465	2950	5	0
+Bowden	929	2965	5	0
+Calgary	50	2915	9	0
+Canmore	83	1648	6	0
+Carstairs	567	2898	6	0
+Cochrane	183	2531	7	0
+Crossfield	433	2965	5	0
+Didsbury	667	2865	6	0
+Drayton Valley	2217	2015	6	0
+Eckville	1363	2630	5	0
+Edson	2583	564	6	0
+Golden	300	31	6	1
+Lake Louise	425	821	5	0
+Mayerthorpe	2950	1865	5	0
+Olds	783	2898	6	0
+Rimbey	1633	2765	5	0
+Rocky Mountain House	1367	2081	6	0
+Stony Plain	2533	2998	6	0
+Sundre	800	2365	5	0
+Sylvan Lake	1311	2916	6	0
+Thorsby	2233	2948	5	0

@@ -1,0 +1,65 @@
+Maranhão	Pará
+Viseu	1803	1860	7	1
+Turiaçu	1337	2628	7	0
+Tracuateua	1924	1097	7	1
+Terra Alta	1959	93	6	1
+São Miguel do Guamá	1373	517	7	1
+São João de Pirabas	2225	823	7	1
+São João da Ponta	2150	80	6	1
+São Domingos do Capim	1326	229	7	1
+Santarém Novo	2071	603	6	1
+Santa Maria do Pará	1650	424	7	1
+Santa Helena	769	2700	7	0
+Salinópolis	2379	646	7	1
+Quatipuru	2103	995	6	1
+Primavera	2060	884	6	1
+Pinheiro	479	2917	7	0
+Peixe-Boi	1808	688	6	1
+Paragominas	4	645	8	1
+Ourém	1448	886	6	1
+Nova Timboteua	1792	608	6	1
+Marapanim	2282	300	7	1
+Maracanã	2229	548	7	1
+Maracaçumé	957	2041	7	0
+Luís Domingues	1673	2102	6	0
+Irituia	1229	562	7	1
+Inhangapi	1570	80	6	1
+Igarapé-Açu	1871	380	7	1
+Curuçá	2271	152	7	1
+Castanhal	1706	74	8	1
+Carutapera	1793	1976	7	0
+Capitão Poço	1254	941	7	1
+Capanema	1804	819	7	1
+Cândido Mendes	1547	2272	7	0
+Bragança	1946	1234	8	1
+Bonito	1638	694	6	1
+Bacuri	1272	2858	6	0
+Augusto Corrêa	1978	1365	7	1
+Araguanã	54	2339	6	0
+Aurora do Pará	866	441	7	1
+Boa Vista do Gurupi	1212	1697	6	0
+Cachoeira do Piriá	1240	1455	7	1
+Concórdia do Pará	998	50	7	1
+Garrafão do Norte	1066	947	7	1
+Godofredo Viana	1585	2228	6	0
+Governador Nunes Freire	874	2115	7	0
+Ipixuna do Pará	442	505	7	1
+Mãe do Rio	954	449	7	1
+Magalhães Barata	2206	401	6	1
+Maranhãozinho	757	2143	6	0
+Nova Esperança do Piriá	732	1032	7	1
+Nova Olinda do Maranhão	190	2297	6	0
+Pedro do Rosário	28	2649	7	0
+Presidente Médici	613	2180	6	0
+Presidente Sarney	409	2636	6	0
+Santa Luzia do Pará	1476	1102	7	1
+São Francisco do Pará	1831	205	6	1
+Serrano do Maranhão	1144	2877	6	0
+Nova Olina do Marnhao	158	2302	0	0
+Apicum-Açu	1472	2921	6	0
+Junco do Maranhão	1121	1928	6	0
+Centro Novo do Maranhão	859	1876	6	0
+Turilândia	780	2694	7	0
+Santa Luzia do Paruá	456	2225	7	0
+Amapá do Maranhão	1324	1987	6	0
+Centro do Guilherme	549	1961	6	0

@@ -1,0 +1,67 @@
+Acoua	Bandraboua	Bandrele	Bouéni	Chiconi	Chirongui	Dembeni	Dzaoudzi	Kani-Kéli	Koungou	M'Tsangamouji	Mamoudzou	Mtsamboro	Ouangani	Pamandzi	Sada	Sofia	Tsingoni
+Antsohihy	120	2988	7	16
+Analalava	367	2750	6	16
+Passamainty	2198	208	6	11
+Pamandzi	2203	279	6	14
+Mamoudzou	2218	229	7	11
+Dzumogne	2283	117	6	1
+Dzaoudzi	2217	257	6	7
+Dembeni	2156	184	6	6
+Combani	2200	167	6	11
+Acoua	2276	58	6	0
+Mtsahara	2319	83	5	12
+Handréma	2319	100	5	1
+Mtsangamboua	2310	109	5	1
+Bandraboua	2296	122	6	1
+Hamjago	2312	75	5	12
+Mtsamboro	2300	69	6	12
+Mtsangadoua	2289	51	5	0
+Chembényoumba	2235	78	5	10
+M'Tsangamouji	2241	84	6	10
+Tsingoni	2213	103	6	17
+Mrowalé	2211	128	5	17
+Miréréni	2211	141	5	17
+Bouyouni	2265	139	5	1
+Longoni	2266	163	6	9
+Kangani	2268	187	5	9
+Trévani	2266	199	6	9
+Koungou	2266	204	6	9
+Majikavo Koropa	2253	221	6	9
+Majikavo Lamir	2244	230	5	11
+Kaouéni	2229	224	6	11
+Tsoundzou 1	2194	202	6	11
+Tsoundzou 2	2182	197	5	11
+Vahibé	2210	177	6	11
+Sohoa	2178	106	5	4
+Labattoir	2223	282	6	7
+Tsararano	2165	174	6	6
+Ongojou	2161	160	5	6
+Barakani	2162	131	5	13
+Ouangani	2154	136	6	13
+Kahani	2176	131	5	13
+Mangajou	2156	117	5	15
+Chiconi	2167	111	6	4
+Sada	2149	102	6	15
+Iloni	2154	190	5	6
+Hajangoua	2134	199	5	6
+Poroani	2108	141	5	5
+Miréréni	2093	153	5	5
+Hamouro	2119	215	5	2
+Bandrele	2087	193	6	2
+Nyambadao	2107	202	5	2
+Bambo Est	2071	177	4	2
+Malamani	2080	158	5	5
+Mramadoudou	2072	153	5	5
+Chirongui	2068	148	6	5
+Mtsamoudou	2038	174	5	2
+Dapani	2029	161	5	2
+Mbouini	2010	137	4	8
+Mronabéja	2021	124	4	8
+Choungui	2038	127	5	8
+Tsimkoura	2061	137	5	5
+Mzouazia	2073	103	5	3
+Hanyoundrou	2097	101	5	3
+Mouanatrindri	2100	98	5	3
+Bouéni	2098	76	6	3
+Kani-Kéli	2046	103	6	8
+Kani Bé	2036	112	5	8

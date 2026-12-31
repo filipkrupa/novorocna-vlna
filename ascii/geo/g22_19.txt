@@ -1,0 +1,4 @@
+Komi	Nenets
+Parma	0	700	5	0
+Khoreyver	1422	1049	5	1
+Usinsk	9	531	7	0

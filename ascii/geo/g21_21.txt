@@ -1,0 +1,5 @@
+Khanty-Mansia	Yamalo-Nenets
+Ovgort	1817	983	5	1
+Muzhi	2400	1703	5	1
+Igrim	191	1416	6	0
+Berëzovo	938	2042	6	0

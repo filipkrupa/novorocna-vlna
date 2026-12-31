@@ -1,0 +1,4 @@
+Krasnoyarsk Krai
+Manzya	1492	262	5	0
+Chunoyar	448	1329	5	0
+Boguchany	1383	1449	6	0

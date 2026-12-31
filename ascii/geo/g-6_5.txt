@@ -1,0 +1,34 @@
+	Cubango	Cunene	Huíla	Ohangwena Region	Omusati Region	Oshana Region	Oshikoto Region
+Savate	1167	2962	0	1
+Ondjiva	933	733	8	2
+Nehone	1363	1030	0	2
+Namacunde	694	845	0	2
+Mupa	1823	746	0	2
+Mulondo	2357	197	0	3
+Môngua	1274	355	0	2
+Evale	1447	740	0	2
+Cuvelai	2336	803	0	2
+Ombala yo Mungu	917	127	0	2
+Chinguanja	2970	1936	0	1
+Chiéde	827	994	0	2
+Cassinga	2882	1086	0	3
+Caiundo	2300	2458	0	1
+Jamba Cueio	2575	2976	0	0
+Tchimporo-Yonde	1679	1696	0	2
+Chissuata	2653	1881	0	2
+Oshikuku	364	482	5	5
+Oshikango	598	891	5	4
+Oshakati	212	704	7	6
+Oniipa	83	1033	6	7
+Ongwediva	228	766	7	6
+Ongenga	558	674	4	4
+Ongandjera	122	70	5	5
+Ondangwa	92	980	7	6
+Omungwelume	493	634	5	4
+Ekongo	433	2217	5	4
+Okalongo	560	332	5	5
+Okahao	112	67	6	5
+Ogongo	321	296	4	5
+Eenhana	515	1329	6	4
+Helao Nafidi	607	891	7	4
+Ondangwa East	70	1017	6	7

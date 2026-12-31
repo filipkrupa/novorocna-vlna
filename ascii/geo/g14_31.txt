@@ -1,0 +1,6 @@
+Govi-Altai Province	Xinjiang
+Hami	834	506	8	1
+Barkol	1599	9	0	1
+Yiwu	1250	1688	0	1
+Yizhou	824	516	0	1
+Bayan-Ovoo	2617	1917	0	0

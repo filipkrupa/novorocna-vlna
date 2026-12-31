@@ -1,0 +1,3 @@
+Omsk Oblast
+Znamenskoye	127	1826	6	0
+Tevriz	512	398	6	0

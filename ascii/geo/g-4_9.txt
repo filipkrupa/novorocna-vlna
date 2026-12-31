@@ -1,0 +1,14 @@
+Copperbelt	Haut-Katanga	Luapula Province	Northern Province
+Lubumbashi	339	479	9	1
+Kipushi	239	251	8	1
+Nchelenge	2655	1734	7	2
+Mununga	2951	2043	6	2
+Kawambwa	2209	2079	7	2
+Samfya	635	2557	7	2
+Mwense	1616	1698	6	2
+Mansa	800	1894	8	2
+Luwingu	1738	2927	7	3
+Lubwe	883	2646	6	2
+Kataba	117	2783	6	0
+Chilubi	885	2946	6	3
+Mwansabombwe	2178	1760	6	2

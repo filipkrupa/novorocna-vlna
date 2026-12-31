@@ -1,0 +1,12 @@
+North-Western	Western Province
+Solwezi	2831	2389	8	0
+Mufumbwe	1317	800	6	0
+Manyinga	1584	335	7	0
+Kasempa	1542	1834	7	0
+Kaoma	217	800	7	1
+Kansanshi	2905	2427	7	0
+Kalengwa	1534	1003	6	0
+Kabompo	1407	201	6	0
+Chisasa	2891	1496	6	0
+Manyama	2685	1849	7	0
+Mufumbwe	1863	1007	7	0

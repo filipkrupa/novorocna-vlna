@@ -1,0 +1,6 @@
+Balochistan
+Turbat	2001	48	7	0
+Pasni	1263	469	7	0
+Panjgur	2972	1095	0	0
+Ormara	1210	1636	6	0
+Awaran	2457	2231	0	0

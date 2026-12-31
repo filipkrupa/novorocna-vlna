@@ -1,0 +1,4 @@
+Yukon
+Carmacks	2088	1707	4	0
+Haines Junction	752	489	4	0
+Whitehorse	716	2946	7	0

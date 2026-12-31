@@ -1,6 +1,6 @@
 // obloha.js (E) — write on the sky: text, emoji or a photo, drawn by a swarm of drones or by fireworks (quiet mode: fireflies or flowers).
 import { TIERS, LINK, YEAR, rng, safeRect, worldOf, screenOf, clipRect } from '../contract.js';
-import { textPoints, imagePoints, pages, cleanText, MAX_CHARS } from '../core/shape.js';
+import { textPoints, imagePoints, cleanText, MAX_CHARS } from '../core/shape.js';
 import { createDrones } from '../core/drones.js';
 
 const DRONES = 0, FIRE = 1, STRIDE = 8;
@@ -44,14 +44,13 @@ function mount(ctx) {
 
   /* ───────── preparing: one picture per frame, so nothing stutters ───────── */
   function prepare(o) {
-    const N = Math.max(420, TIERS[ctx.scene.tier]?.stars || 480), ink = INKS[Math.floor(rng(o.seed ^ 0x51f)() * INKS.length)], id = ++runId, list = o.text ? pages(o.text, N) : [], b = box();
+    const N = Math.max(420, TIERS[ctx.scene.tier]?.stars || 480), ink = INKS[Math.floor(rng(o.seed ^ 0x51f)() * INKS.length)], id = ++runId, list = o.text ? [cleanText(o.text)] : [], b = box(), chars = o.text ? [...list[0].replace(/ /g, '')].length : 0, NT = Math.max(N, Math.min(1500, chars * 25)), fine = NT > N ? { gap: .0142 * Math.sqrt(N / NT) } : {};   // the whole sentence at once
     show = { ...o, id, N, items: [], final: o.final !== false && list[list.length - 1] !== String(YEAR), ready: 0, want: 0, photoWait: !!o.photo }; const S = show, add = (slot, fn) => { S.want++; work.push(() => { if (S.id !== runId) return; let r = null; try { r = fn(); } catch (e) { console.error(e); } if (r && r.pts.length) S.items[slot] = r; S.ready++; }); };
     if (o.photo) { S.want++; (async () => {
-      let face = null, cut = null; const im = o.photo; if (o.look) { face = o.look.face; cut = o.look.cut; }
-      else { try { const r = await within(ctx.body.detectOnce(im, 'face'), 7000), q = r && r.faces && r.faces.reduce((a, c) => (!a || c.box[2] * c.box[3] > a.box[2] * a.box[3] ? c : a), null); if (q) face = Array.from(q.box); } catch { /* no model */ } try { const r = await within(ctx.body.detectOnce(im, 'selfie'), 7000); if (r && r.mask) cut = r.mask; } catch { /* whole picture */ } try { ctx.body.unload(); } catch { /* fine */ } }
-      if (dead || S.id !== runId) return; o.look = S.look = last.look = { face, cut }; work.push(() => { if (S.id !== runId) return; try { const r = imagePoints(im, [1000, 1300, 1500][ctx.scene.tier] || 1300, { box: b, cut, face, seed: o.seed }); if (r.pts.length) { r.photo = true; S.items[0] = r; } } catch (e) { console.error(e); } S.ready++; });
+      const im = o.photo, face = null, cut = null; await 0;                                    // always the whole picture, never a crop
+      if (dead || S.id !== runId) return; o.look = S.look = last.look = { face, cut }; work.push(() => { if (S.id !== runId) return; try { const r = imagePoints(im, [1300, 1900, 2400][ctx.scene.tier] || 1900, { box: b, whole: true, gap: .0088, seed: o.seed }); if (r.pts.length) { r.photo = true; S.items[0] = r; } } catch (e) { console.error(e); } S.ready++; });
     })(); }
-    const off = o.photo ? 1 : 0; list.forEach((p, i) => add(off + i, () => textPoints(p, N, { box: b, ink, seed: o.seed })));
+    const off = o.photo ? 1 : 0; list.forEach((p, i) => add(off + i, () => textPoints(p, NT, { box: b, ink, seed: o.seed, ...fine })));
     if (S.final) add(off + list.length, () => textPoints(String(YEAR), N, { box: b, ink: INKS[(INKS.indexOf(ink) + 3) % INKS.length], seed: o.seed }));
   }
 
@@ -68,14 +67,14 @@ function mount(ctx) {
     const fast = S.record || S.auto || S.received;
     if (S.mode === FIRE && !quiet()) {
       const f = ctx.frame, W = width(s), n = s.pts.length / 2, pts = new Float32Array(n * 2), c = home.at; for (let i = 0; i < n; i++) { pts[i * 2] = c[0] + s.pts[i * 2] * W; pts[i * 2 + 1] = c[1] + s.pts[i * 2 + 1] * W; }
-      const end = page === S.items.length - 1, hold = end ? (fast ? 2.6 : 5) : 2.5, bursts = s.photo ? 6 : Math.max(3, Math.min(6, Math.round(n / 110))); S.len = 1.35 + 1.9 + hold + (end ? 1.6 : .9);
+      const end = page === S.items.length - 1, hold = (end ? (fast ? 2.6 : 5) : 2.5) + (S.text && !s.photo ? Math.min(3, S.text.length * .06) : 0), bursts = s.photo ? 6 : Math.max(3, Math.min(6, Math.round(n / 110))); S.len = 1.35 + 1.9 + hold + (end ? 1.6 : .9);
       sound('whistle', 1.1, { gain: .45 }); paints.push(ctx.fx.paint({ pts, col: s.col, space: 'world', bursts, hold, fade: end ? 2.4 : 1.3, size: 1, twinkle: .3, onBurst: e => { if (!dead) { sound('boom', { size: .35 + .1 * (e.index % 3), delay: .12 + .1 * e.index, gain: .5, pan: (e.index % 3 - 1) * .5 }); if (e.index === 0) sound('crackle', { sec: 1.6, delay: .5 }); } } })); if (paints.length > 8) paints.shift();
       if (end) accents(c, W, s, f);
     } else {
       const style = S.mode === FIRE ? 'petal' : quiet() ? 'firefly' : 'drone', max = Math.max(...S.items.filter(Boolean).map(q => q.pts.length / 2));
       if (!swarm || !swarm.active || swarm.style !== style || swarm.count < s.pts.length / 2) { swarm = createDrones({ count: max, seed: S.seed + 17, style }); swarm.style = style; if (out.length < max * STRIDE) out = new Float32Array(max * STRIDE); }
       const fresh = !swarm.active; if (fresh) swarm.place(home.at[0], home.at[1], width(s), true, home.base); else swarm.place(swarm.goal[0], swarm.goal[1], width(s));
-      const secs = fresh ? (fast ? 4.7 : 5.2) : 2; swarm.show(s, { secs }); S.len = secs + (page === S.items.length - 1 ? (fast ? 2.3 : 4) : s.photo ? 3 : 2.1);
+      const secs = fresh ? (fast ? 4.7 : 5.2) : 2; swarm.show(s, { secs }); S.len = secs + (page === S.items.length - 1 ? (fast ? 2.3 : 4) : s.photo ? 3.5 : 2.1 + Math.min(3, (S.text || '').length * .06));
       if (fresh && style === 'petal') bed(); else if (style === 'drone') sound('whoosh', { gain: .25 });
     }
   }

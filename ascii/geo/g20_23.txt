@@ -1,0 +1,6 @@
+Khanty-Mansia
+Salym	62	2479	6	0
+Poykovskiy	1001	2892	7	0
+Khanty-Mansiysk	1002	27	8	0
+Gornopravdinsk	50	900	6	0
+Nizhnesortymskiy	2440	2760	6	0

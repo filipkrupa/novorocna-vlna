@@ -1,0 +1,687 @@
+Apulia	Berat County	Bogovinje	Brvenica	Centar Zhupa	Debar	Debarca	Dibër County	Durrës County	Elbasan County	Epirus	Fier County	Gjirokastër County	Gostivar	Ionian Islands	Kichevo	Korçë County	Kukës County	Lezhë County	Mavrovo and Rostuša	Ohrid	Shkodër County	Struga	Tetovo	Tirana	Ulcinj	Vevchani	Vlorë County	Vrapchishte
+Xarrë	728	2054	6	27
+Sarandë	875	2005	7	27
+Mesopotam	910	2092	5	27
+Markat	733	2195	5	27
+Livadhja	789	2122	0	27
+Konispol	659	2181	5	27
+Kakavijë	908	2358	0	12
+Janjar	703	2260	4	27
+Finiq	906	2058	5	27
+Dhivër	836	2169	0	27
+Delvinë	951	2098	6	27
+Aliko	859	2079	0	27
+Buçimas	1891	2681	0	16
+Zhepë	1678	2287	5	1
+Zgërbonjë	1586	2087	4	1
+Zerqan	2502	2361	6	7
+Zavalinë	1981	2281	0	9
+Zall-Reç	2876	2320	4	7
+Zall-Dardhë	2807	2336	5	7
+Xibër-Murrizë	2455	2026	0	7
+Vreshtas	1797	2777	0	16
+Voskopojë	1633	2589	0	16
+Voskop	1612	2690	0	16
+Vodicë	1677	2009	4	1
+Vithkuq	1525	2582	0	16
+Vithkuq	1205	2259	0	12
+Vërtop	1629	2054	6	1
+Vergo	1007	2009	0	27
+Vendresha e Vogël	1507	2135	3	1
+Velçan	1955	2462	0	16
+Ujmisht	2908	2347	5	17
+Udënisht	1963	2639	0	16
+Tunjë	1834	2112	0	9
+Tregan	2025	2078	0	9
+Trebisht-Muçinë	2411	2536	0	7
+Trebinjë	1913	2553	0	16
+Topojan	1377	2213	0	12
+Tomor i Madh	1697	2102	5	1
+Tomin	2691	2422	0	7
+Tepelenë	1296	2019	6	12
+Surroj	2992	2344	0	17
+Sult	1885	2099	0	9
+Sukë	1375	2155	0	12
+Suç	2577	2051	0	7
+Stravaj	2005	2423	5	9
+Steblevë	2337	2470	0	9
+Sllovë	2801	2408	0	7
+Skore	1107	2366	0	12
+Skënderbegas	1776	2241	0	9
+Shushicë	2097	2148	6	9
+Shupenzë	2530	2424	6	7
+Shishtavec	2980	2606	0	17
+Shirgjan	2052	2053	0	9
+Shëngjin	2926	2188	0	18
+Selishtë	2627	2279	0	7
+Saraqinishtë	1105	2229	0	12
+Rukaj	2684	2019	0	7
+Rajcë	2090	2576	6	9
+Roshnik Qender	1733	2039	5	1
+Reps	2866	2026	5	18
+Qukës-Skënderbe	2084	2438	0	9
+Qukës-Shkumbin	2093	2448	4	9
+Qestorat	1117	2200	0	12
+Qereshnik	1763	2010	5	1
+Përrenjas-Fshat	2067	2535	6	9
+Përrenjas	2073	2549	6	9
+Proptisht	1986	2503	0	16
+Progër	1694	2940	0	16
+Potom	1488	2373	5	1
+Poroçan	1942	2299	0	9
+Polis-Gostimë	2133	2258	0	9
+Poliçan	1612	2098	6	1
+Pojan	1726	2837	0	16
+Pogradec	1903	2652	7	16
+Pishaj	1881	2183	6	9
+Pirg	1785	2706	0	16
+Gjinkar	1199	2406	5	12
+Petran	1209	2418	0	12
+Peshkopi	2685	2429	6	7
+Përmet	1234	2352	6	12
+Ostreni i Math	2431	2456	0	7
+Orosh	2833	2083	0	18
+Orenjë	2285	2212	0	9
+Odrie	1133	2167	0	12
+Novoselë	1761	2698	0	16
+Picar	1167	2048	0	12
+Mollas	1927	2004	0	9
+Mollas	1426	2674	0	16
+Mollaj	1560	2740	0	16
+Miras	1509	2928	0	16
+Melan	2654	2465	0	7
+Mbrakull	1629	2067	4	1
+Mborje	1603	2803	6	16
+Martanesh	2400	2200	0	7
+Maqellarë	2589	2483	0	7
+Maliq	1706	2700	6	16
+Malinat	1612	2033	5	1
+Macukull	2689	2110	0	7
+Lunik	2289	2324	0	9
+Lis	2627	2085	0	7
+Liqenas	1787	2902	0	16
+Librazhd	2179	2315	7	9
+Libonik	1704	2709	0	16
+Libohovë	1031	2263	5	12
+Leskovik	1151	2597	5	16
+Leshnjë	1537	2313	4	1
+Lenias	1767	2391	0	9
+Lekas	1602	2512	0	16
+Lazarat	1047	2148	0	12
+Labinot-Mal	2201	2152	0	9
+Labinot-Fushë	2141	2146	0	9
+Kushovë	1789	2189	0	9
+Kurbnesh	2780	2084	5	18
+Kukur	1868	2364	0	9
+Kthella e Epërme	2812	2059	0	18
+Krastë	2423	2205	5	7
+Korçë	1619	2781	7	16
+Kodovjat	1806	2251	0	9
+Klos	2507	2087	6	7
+Klos	1946	2010	5	9
+Këlcyrë	1313	2189	6	12
+Kastriot	2729	2377	0	7
+Kardhiq	1122	2027	0	12
+Kapinovë	1636	2121	4	1
+Kalis	2839	2367	0	17
+Hotolisht	2157	2397	6	9
+Hoçisht	1608	2914	6	16
+Gramsh	1870	2184	6	9
+Gostimë	2146	2240	0	9
+Gjorica e Sipërme	2534	2450	0	7
+Gjirokastër	1076	2139	7	12
+Gjinar	2023	2189	0	9
+Gjergjan	2043	2030	0	9
+Gjegjan	2938	2011	0	21
+Fushë-Muhurr	2680	2331	0	7
+Fushë-Lurë	2806	2232	0	7
+Fushë-Çidhnë	2761	2341	0	7
+Fushë-Bulqizë	2522	2282	0	7
+Frashër	1369	2424	0	12
+Ersekë	1338	2679	6	16
+Elbasan	2111	2082	8	9
+Drenovë	1583	2792	0	16
+Dishnicë	1651	2814	0	16
+Derjan	2674	2058	0	7
+Gjerbës	1629	2251	5	1
+Çorovodë	1504	2227	6	1
+Çlirim	1417	2550	0	16
+Cerava	1851	2725	0	16
+Çepan	1421	2261	0	1
+Çarshovë	1118	2541	0	12
+Kokaj	2878	2505	0	17
+Buz	1445	2005	0	12
+Bushtricë	2879	2422	0	17
+Burrel	2610	2009	6	7
+Bulqizë	2492	2222	7	7
+Bradashesh	2105	2023	0	9
+Blinisht	2861	2000	0	18
+Bilisht	1627	2990	6	16
+Bicaj	2995	2413	0	17
+Dardhas	1846	2657	0	16
+Barmash	1278	2618	0	16
+Ballaban	1417	2134	0	12
+Arrëz	1501	2840	4	16
+Arrën	2913	2288	0	17
+Arras	2736	2324	5	7
+Librazhd-Qendër	2197	2336	6	9
+Funarë	2196	2060	0	9
+Lumas	1969	2010	5	9
+Moglicë	1718	2438	0	16
+Bogovë	1571	2150	5	1
+Çepan	1623	2074	5	1
+Piskovë	1279	2273	0	12
+Lukovë	992	1914	0	27
+Ksamil	769	2000	5	27
+Zharrëz	1709	1650	6	11
+Zejmen	2708	1689	0	18
+Zall-Herr	2389	1828	6	24
+Zall-Bastar	2430	1930	5	24
+Xhafzotaj	2344	1547	6	8
+Vrap	2148	1788	5	24
+Vranisht	1210	1691	0	27
+Vorë	2391	1655	6	24
+Vlorë	1470	1484	8	27
+Vlashuk	1854	1902	4	1
+Veterrik	1736	1910	5	1
+Velipojë	2878	1406	0	21
+Veleshnjë	1629	1938	4	1
+Velagosht	1837	1968	5	1
+Velabisht	1702	1932	6	1
+Vaqarr	2299	1744	0	24
+Uznovë	1697	1980	5	1
+Ura Vajgurore	1769	1878	6	1
+Ungrej	2875	1795	0	18
+Ullinjas	1744	1972	5	1
+Ulëz	2683	1893	5	7
+Topojë	1763	1433	0	11
+Tirana	2327	1819	8	24
+Thumanë	2547	1678	6	8
+Tërbuf	2040	1614	0	11
+Tapi	1794	1880	5	1
+Syzës	1823	1820	4	1
+Synej	2180	1543	0	24
+Sukth	2381	1538	6	8
+Strum	1751	1738	0	11
+Starovë	1717	1918	5	1
+Sqepur	1784	1819	4	1
+Skrevan	1748	1825	5	1
+Sinjë	1647	1869	5	1
+Sinaballaj	2069	1699	0	24
+Shijak	2346	1567	6	8
+Shezë	2024	1816	0	9
+Shënkoll	2691	1653	0	18
+Shëngjin	2814	1594	6	18
+Shëngjergj	2183	1533	0	24
+Shalës	1999	1948	0	9
+Sevaster	1396	1730	0	27
+Selitë	2635	1755	0	18
+Selenicë	1531	1636	6	27
+Samaticë	1806	1752	5	1
+Ruzhdie	1671	1698	0	11
+Rubik	2774	1786	5	18
+Rrogozhinë	2076	1665	6	24
+Rrëshen	2767	1876	6	18
+Rërëz	1777	1761	5	1
+Rrashbull	2323	1510	7	8
+Rrasa e Sipërme	1968	1821	0	9
+Roskovec	1737	1702	6	11
+Remas	1886	1511	0	11
+Progonat	1213	1945	0	12
+Prezë	2427	1673	0	24
+Poshnjë	1780	1844	6	1
+Portëz	1699	1574	0	11
+Pobrat	1767	1786	5	1
+Peza e Madhe	2218	1696	0	24
+Petrelë	2253	1853	6	24
+Përparim	2050	1799	0	9
+Perondi	1779	1923	6	1
+Peqin	2046	1751	6	9
+Patos Fshat	1643	1651	7	11
+Patos	1683	1619	6	11
+Paskuqan	2354	1807	0	24
+Pashalli	1770	1861	5	1
+Papër	2052	1961	6	9
+Pajovë	2055	1837	0	9
+Otllak	1744	1935	6	1
+Orikum	1325	1471	5	27
+Novoselë	1625	1467	6	27
+Nikël	2444	1748	6	8
+Ngraçan	1644	1793	4	11
+Ndroq	2264	1656	6	24
+Moravë	1760	1904	5	1
+Milot	2684	1716	5	18
+Memaliaj	1352	1980	6	12
+Mbrostar-Urë	1754	1579	0	11
+Manzë	2429	1593	6	8
+Mamurras	2578	1692	6	18
+Maminas	2379	1608	0	8
+Magjatë	1792	1929	5	1
+Luzi i Vogël	2127	1574	0	24
+Lushnjë	1942	1705	7	11
+Luftinjë	1443	1954	0	12
+Libofshë	1834	1552	0	11
+Lezhë	2784	1644	6	18
+Levan	1676	1490	0	11
+Lekaj	2114	1610	0	24
+Lapardha Një	1755	1948	5	1
+Laç	2636	1713	6	18
+Kutë	1473	1766	0	11
+Kutalli	1784	1787	6	1
+Kurjan	1718	1746	0	11
+Kuman	1727	1687	0	11
+Kuçovë	1800	1917	7	1
+Kryevidh	2101	1527	0	24
+Krutja e Poshtme	1872	1681	0	11
+Krujë	2509	1793	7	8
+Krrabë	2216	1971	5	24
+Krahës	1439	1844	0	12
+Kozarë	1831	1901	6	1
+Kotë	1389	1602	0	27
+Konizbaltë	1751	1862	4	1
+Kombësi	2582	1986	0	7
+Kolonjë	1824	1604	0	11
+Kolç	2787	1676	0	18
+Kavajë	2186	1557	7	24
+Katundi i Ri	2403	1518	0	8
+Kashar	2350	1710	0	24
+Karinë	2063	1716	0	9
+Karbunara e Vogël	1922	1718	0	11
+Kamëz	2382	1760	6	24
+Kallmeti i Madh	2849	1687	0	18
+Kallmet	2418	1821	0	24
+Kalenjë	1590	1778	0	11
+Kajan	1914	1889	0	9
+Kaçinar	2893	1899	0	18
+Ishëm	2545	1600	6	8
+Hysgjokaj	1972	1790	0	11
+Hingë	1840	1782	5	1
+Himarë	1102	1745	6	27
+Helmas	2180	1607	0	24
+Hekal	1562	1736	0	11
+Havaleas	1820	1897	5	1
+Hasan	2483	1700	0	8
+Hajmel	2953	1638	0	21
+Gurra e Vogël	2536	1991	0	7
+Guri i Bardhë	1765	1849	4	1
+Greshicë	1552	1778	0	11
+Grekan	1929	1948	0	9
+Gradishtë	1888	1586	0	11
+Gracen	2152	1964	0	9
+Grabjan	1953	1581	0	11
+Gosë e Madhe	2091	1625	0	24
+Çlirim	1810	1784	5	1
+Goraj	1812	1948	5	1
+Golem	1968	1685	6	11
+Gjoçaj	2026	1724	0	9
+Gjoroven	1656	1927	4	1
+Gjepalaj	2333	1578	0	8
+Gjadër, Dajc	2880	1591	5	18
+Gërmenj i Madh	1991	1573	5	11
+Gegë	1837	1926	5	1
+Gajdë	1847	1819	4	1
+Fushëkuqe	2650	1620	0	18
+Fushë-Krujë	2478	1718	6	8
+Fratar	1500	1817	0	11
+Frakulla e Madhe	1656	1503	0	11
+Fier-Shegan	1867	1785	0	11
+Fier	1725	1558	7	11
+Farka e Madhe	2312	1871	0	24
+Dushnik	1732	1953	5	1
+Durrës	2324	1455	8	8
+Duhanas	1721	1993	5	1
+Drobonik	1679	1957	4	1
+Drizë	1840	1948	4	1
+Drenovicë	1792	1768	5	1
+Drenovë	1601	1701	0	11
+Donofrosë	1743	1789	5	1
+Divjakë	1997	1529	6	11
+Dhërmi	1151	1639	5	27
+Dërmënas	1746	1494	0	11
+Dajt	2394	1916	0	24
+Dajç	2992	1411	0	21
+Dajç	2916	1604	0	18
+Cukalat	1730	1791	5	1
+Cudhi Zall	2509	1846	0	8
+Cërrik	2032	1976	6	9
+Cakran	1603	1626	0	11
+Bubullimë	1818	1641	0	11
+Bubq	2474	1652	6	8
+Brataj	1268	1669	5	27
+Bistrovicë	1719	1829	5	1
+Bilçë	1683	1976	5	1
+Bërzhitë	2245	1901	0	24
+Bërxull	2380	1688	0	24
+Berat	1706	1952	7	1
+Belsh	1975	1882	0	9
+Baz	2632	1929	0	7
+Banaj	1825	1841	5	1
+Ballsh	1599	1735	6	11
+Ballagat	1995	1765	0	11
+Baldushk	2214	1797	0	24
+Armen	1536	1596	0	27
+Aranitas	1594	1807	0	11
+Allkaj	1858	1755	0	11
+Allambres	1703	1802	5	1
+Golem	2246	1535	0	24
+Balldreni i Ri	2819	1640	0	18
+Kodër-Vorë	2383	1660	5	24
+Fierzë	1921	1847	0	9
+Lapardha Dy	1763	1961	5	1
+Rreth Tapi	1800	1876	5	1
+Dushk	1727	1757	0	11
+Çiflik	1779	1864	5	1
+Goriçan	1817	1982	5	1
+Selitë	1547	1848	0	11
+Vllahinë	1457	1644	0	27
+Lumas	1818	1994	6	1
+Qendër Skrapar	1508	2234	5	1
+Zoodóchos	692	2765	4	10
+Zítsa	754	2650	4	10
+Gymnótopos	290	2904	4	10
+Vouvopótamos	310	2609	4	10
+Vounoplagiá	692	2786	5	10
+Thesprotikó	251	2785	5	10
+Amfithéa	691	2865	4	10
+Stefáni	181	2790	4	10
+Stavráki	656	2818	5	10
+Sývota	407	2248	5	10
+Sagiáda	623	2194	5	10
+Rókka	167	2944	4	10
+Rodotópi	708	2727	5	10
+Rizovoúni	259	2811	5	10
+Ráchi	114	2900	4	10
+Platariá	450	2278	5	10
+Pétra	157	2819	4	10
+Perivóli	419	2015	5	14
+Pérdika	370	2304	5	10
+Pérama	693	2847	5	10
+Pediní	600	2843	5	10
+Gáïos	197	2186	4	14
+Párga	286	2400	6	10
+Parapótamos	549	2324	5	10
+Paramythiá	471	2511	5	10
+Parakálamos	863	2565	5	10
+Pappadátes	314	2793	5	10
+Oropós	164	2718	5	10
+Neochorópoulo	626	2836	5	10
+Neokaisáreia	587	2876	5	10
+Néa Sinópi	83	2724	4	10
+Néa Seléfkeia	525	2255	5	10
+Néa Sampsoúnta	89	2743	4	10
+Néa Kerasoúnta	157	2857	5	10
+Mesopótamo	238	2530	4	10
+Mazarakiá	418	2375	4	10
+Mármara	655	2796	4	10
+Margaríti	358	2439	5	10
+Loúros	166	2756	6	10
+Longádes	659	2939	5	10
+Lefkímmi	423	2071	6	14
+Kranéa	247	2747	4	10
+Koutselió	588	2912	5	10
+Kostakioí	137	2958	5	10
+Kosmirá	592	2805	4	10
+Chalkiádes	160	2933	5	10
+Kávos	390	2108	4	14
+Katsikás	623	2888	6	10
+Kastrítsa	631	2922	4	10
+Kastrí	552	2274	4	10
+Kanaláki	234	2600	5	10
+Kanáli	70	2700	5	10
+Kampí	218	2900	5	10
+Kalpáki	888	2624	4	10
+Kalóvatos	127	2918	4	10
+Kalamiá	165	2932	5	10
+Ioánnina	663	2852	7	10
+Iliókali	618	2968	4	10
+Igoumenítsa	503	2267	6	10
+Grammenítsa	184	2979	5	10
+Graikochóri	498	2276	5	10
+Gardíki	359	2565	4	10
+Filippiáda	205	2882	6	10
+Filiátes	601	2312	5	10
+Eleoúsa	706	2793	5	10
+Eleoúsa	153	2962	5	10
+Drosochóri	628	2972	5	10
+Dodóni	543	2773	6	10
+Dervíziana	399	2782	5	10
+Delvináki	934	2465	5	10
+Báfra	599	2875	5	10
+Ágios Geórgios	267	2854	5	10
+Ágios Spyrídon	144	2863	5	10
+Ágios Ioánnis	697	2813	5	10
+Agía Paraskeví	99	2991	4	10
+Agiá	313	2359	5	10
+Asprángeloi	823	2729	4	10
+Árta	160	2986	7	10
+Archángelos	93	2702	5	10
+Anthoúsa	299	2373	4	10
+Anógeio	374	2939	4	10
+Anéza	87	2923	5	10
+Anatolí	635	2866	6	10
+Ammótopos	271	2943	4	10
+Néos Oropós	151	2736	5	10
+Petrití	453	1998	4	14
+Kónitsa	1049	2757	5	10
+Kefalóvryso	1012	2558	5	10
+Giannádes	631	1763	4	14
+Virós	583	1883	5	14
+Spartýlas	721	1841	4	14
+Sinarádes	566	1848	5	14
+Róda	787	1793	4	14
+Potamós	624	1878	6	14
+Perouládes	786	1673	4	14
+Othonoí	842	1405	5	14
+Nýmfes	756	1785	5	14
+Moraḯtika	485	1925	4	14
+Liapádes	669	1740	5	14
+Kontokáli	644	1852	5	14
+Kompítsion	605	1867	5	14
+Kokkínion	609	1815	4	14
+Kynopiástes	568	1884	5	14
+Corfu	624	1920	7	14
+Kavvadádes	746	1679	4	14
+Káto Korakiána	690	1828	5	14
+Káto Garoúna	539	1865	4	14
+Kastanéa	593	1885	5	14
+Kassiopi	788	1921	5	14
+Karousádes	780	1745	5	14
+Kanáli	606	1892	6	14
+Ypsos	695	1837	5	14
+Gouviá	653	1843	5	14
+Gastoúri	561	1898	4	14
+Doukádes	690	1741	4	14
+Benítses	544	1914	4	14
+Ágios Matthaíos	495	1873	5	14
+Ágios Ioánnis	616	1848	4	14
+Avliótes	778	1664	5	14
+Argyrádes	435	1976	4	14
+Áno Korakiána	706	1792	5	14
+Alepoú	616	1896	5	14
+Áfra	622	1858	5	14
+Agios Geórgios Argyrádon	427	1949	4	14
+Acharávi	794	1817	5	14
+Agios Georgis	724	1700	6	14
+Zagorochória	881	2873	5	10
+Agía Kyriakí	523	2884	3	10
+Metamórfosi	790	2739	4	10
+Perama	583	1912	5	14
+Chrysiída	590	1897	5	14
+Kyrá Chrysikoú	640	1835	4	14
+Límni	663	1848	5	14
+Káto Agios Márkos	706	1833	5	14
+Kardamítsia	678	2820	5	10
+Káto Mármara	643	2828	4	10
+Velissários	650	2839	4	10
+Pentéli	665	2837	4	10
+Tsiflikópoulo	656	2839	5	10
+Eksochí	687	2822	5	10
+Káto Neochorópoulo	640	2841	5	10
+Ugento	927	158	6	0
+Tricase	930	354	6	0
+Tiggiano	903	365	5	0
+Taviano	982	82	6	0
+Taurisano	957	215	6	0
+Specchia	939	298	6	0
+Salve	861	295	6	0
+Ruffano	982	250	6	0
+Racale	961	92	6	0
+Presicce	901	263	6	0
+Patù	841	338	5	0
+Morciano di Leuca	847	311	5	0
+Montesardo	876	340	5	0
+Montesano Salentino	975	323	5	0
+Miggiano	962	311	5	0
+Melissano	973	121	6	0
+Marittima	996	399	5	0
+Lucugnano	935	322	5	0
+Leuca	799	358	5	0
+Giuliano	849	337	4	0
+Gemini	911	187	5	0
+Gagliano del Capo	843	370	6	0
+Felline	937	118	5	0
+Diso	1009	391	5	0
+Depressa	959	362	5	0
+Corsano	889	367	6	0
+Castrignano del Capo	833	351	5	0
+Castiglione	983	350	5	0
+Casarano	1011	162	7	0
+Barbarano del Capo	863	327	5	0
+Andrano	985	382	5	0
+Alliste	948	90	6	0
+Alessano	894	332	6	0
+Acquarica del Capo	910	247	6	0
+Zollino	1206	248	5	0
+Vitigliano	1040	412	5	0
+Vignacastrisi	1016	407	5	0
+Vernole	1288	302	5	0
+Uggiano la Chiesa	1101	449	5	0
+Tuglie	1073	99	6	0
+Trepuzzi	1405	76	6	0
+Torchiarolo	1483	51	6	0
+Surbo	1394	135	6	0
+Surano	1028	346	5	0
+Supersano	1017	242	6	0
+Strudà	1320	282	5	0
+Sternatia	1220	227	5	0
+Squinzano	1435	41	6	0
+Spongano	1018	366	5	0
+Soleto	1188	206	6	0
+Sogliano Cavour	1148	197	6	0
+Serrano	1184	352	5	0
+Seclì	1119	109	5	0
+Scorrano	1090	300	6	0
+Santa Cesarea Terme	1036	455	4	0
+San Pietro in Lama	1307	128	5	0
+Sannicola	1092	68	6	0
+San Donato di Lecce	1267	183	6	0
+San Cesario di Lecce	1302	161	6	0
+San Cassiano	1056	334	5	0
+Sanarica	1089	348	5	0
+Poggiardo	1053	378	6	0
+Pisignano	1305	272	5	0
+Parabita	1051	127	6	0
+Palmariggi	1131	379	5	0
+Otranto	1148	487	6	0
+Ortelle	1034	391	5	0
+Novoli	1377	48	6	0
+Noha	1153	166	5	0
+Nociglia	1038	328	5	0
+Neviano	1106	115	6	0
+Nardò	1180	32	7	0
+Muro Leccese	1103	337	6	0
+Monteroni di Lecce	1319	92	6	0
+Minervino di Lecce	1090	421	5	0
+Merine	1334	224	6	0
+Melpignano	1156	292	5	0
+Melendugno	1273	338	6	0
+Matino	1031	136	6	0
+Martignano	1238	256	5	0
+Martano	1202	302	6	0
+Maglie	1121	298	6	0
+Magliano	1337	63	5	0
+Lizzanello	1305	223	6	0
+Lequile	1306	140	6	0
+Lecce	1355	172	7	0
+Giurdignano	1124	432	5	0
+Giuggianello	1094	369	5	0
+Galugnano	1256	215	5	0
+Galatone	1147	69	6	0
+Galatina	1174	170	7	0
+Cutrofiano	1126	203	6	0
+Cursi	1148	316	6	0
+Corigliano d'Otranto	1159	256	6	0
+Copertino	1268	54	7	0
+Collepasso	1071	162	6	0
+Collemeto	1209	103	5	0
+Cocumola	1066	430	5	0
+Chiesanuova	1088	55	5	0
+Cerfignano	1061	443	5	0
+Cavallino	1310	202	6	0
+Castrignano De' Greci	1173	296	6	0
+Castri di Lecce	1274	262	5	0
+Casamassella	1114	451	5	0
+Carpignano Salentino	1195	338	5	0
+Carmiano	1344	42	6	0
+Caprarica di Lecce	1261	244	5	0
+Cannole	1166	365	5	0
+Campi Salentina	1397	21	6	0
+Calimera	1249	280	6	0
+Botrugno	1064	323	5	0
+Borgagne	1241	377	5	0
+Bagnolo del Salento	1149	352	5	0
+Arnesano	1337	91	5	0
+Aradeo	1129	130	6	0
+Alezio	1062	57	6	0
+Acquarica	1306	316	5	0
+Castro	1007	426	5	0
+Torre San Giovanni	890	112	5	0
+Torre Suda	956	34	4	0
+Marina di Mancaversa	967	23	4	0
+Castromediano	1328	179	6	0
+Giorgilorio	1387	149	5	0
+Santa Maria di Leuca	800	357	5	0
+Riesci	1346	93	5	0
+Aria Sana	1329	166	5	0
+Complesso Agave	1350	205	4	0
+Masseria Seminario	1385	171	4	0
+Ruggiano	870	316	4	0
+Ulcinj	2929	1224	6	25
+Zajas	2607	2938	6	15
+Vrutok	2769	2839	6	13
+Vrapčište	2835	2886	6	28
+Vevčani	2240	2593	5	26
+Velesta	2241	2644	6	22
+Struga	2178	2679	7	22
+Srbinovo	2706	2959	5	13
+Rostusa	2610	2600	6	19
+Radolista	2164	2623	5	22
+Pirok	2911	2911	6	23
+Oktisi	2233	2607	5	22
+Ohrid	2117	2802	7	20
+Negotino	2878	2884	6	28
+Mislesevo	2185	2709	5	22
+Mešeišta	2238	2774	5	6
+Mavrovi Anovi	2702	2757	5	19
+Lukovo	2353	2606	5	22
+Labunista	2269	2596	6	22
+Kosel	2174	2836	5	20
+Kičevo	2513	2959	7	15
+Kamenjane	2946	2929	6	2
+Gradec	2897	2904	6	28
+Gostivar	2796	2908	7	13
+Gorno Strogomište	2606	2966	5	15
+Golema Rečica	2988	2945	5	23
+Forino	2823	2962	5	13
+Drugovo	2485	2926	5	15
+Dolno Palčište	2969	2929	5	2
+Dolna Banjica	2786	2906	6	13
+Dobri Dol	2865	2890	6	28
+Delogožda	2257	2722	6	22
+Debar	2523	2522	6	5
+Cegrane	2839	2976	6	13
+Brvenica	2967	2981	6	3
+Bogovinje	2922	2915	6	2
+Belčišta	2303	2830	5	6
+Gorni Dlapkin Dol	2559	2935	4	15
+Centar Župa	2478	2559	7	4

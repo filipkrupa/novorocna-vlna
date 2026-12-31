@@ -1,0 +1,320 @@
+Illinois	Indiana	Kentucky	Missouri	Tennessee
+Paducah	1083	1400	7	2
+Albers	2543	388	5	0
+Albion	2378	1944	5	0
+Alhambra	2888	269	4	0
+Anna	1460	753	6	0
+Ashley	2329	809	4	0
+Ava	1888	505	4	0
+Aviston	2607	392	5	0
+Bartelso	2536	534	4	0
+Beckemeyer	2606	564	5	0
+Benton	1997	1080	6	0
+Belleville	2520	16	7	0
+Bluford	2331	1274	4	0
+Breese	2611	473	6	0
+Bridgeport	2706	2240	5	0
+Brookport	1124	1370	5	0
+Brownstown	2996	1047	5	0
+Cairo	1005	824	5	0
+Cambria	1781	881	5	0
+Carbondale	1727	783	7	0
+Carlyle	2610	627	5	0
+Carmi	2091	1841	6	0
+Carrier Mills	1684	1367	5	0
+Carterville	1760	923	6	0
+Central City	2549	873	5	0
+Centralia	2525	867	6	0
+Chester	1914	178	6	0
+Christopher	1973	947	5	0
+Cisne	2516	1562	4	0
+Clay City	2689	1646	5	0
+Cobden	1531	747	5	0
+Coello	1994	933	4	0
+Collinsville	2670	15	7	0
+Coulterville	2186	394	5	0
+Crainville	1752	932	5	0
+Creal Springs	1619	1163	4	0
+Crossville	2162	1935	5	0
+Dahlgren	2198	1316	4	0
+De Soto	1818	772	5	0
+Dongola	1361	834	4	0
+Du Quoin	2011	764	6	0
+Edwardsville	2811	47	7	0
+Eldorado	1814	1562	6	0
+Elizabethtown	1446	1695	4	0
+Elkville	1910	764	5	0
+Energy	1774	974	5	0
+Enfield	2099	1662	4	0
+Equality	1734	1657	4	0
+Evansville	2090	62	4	0
+Fairfield	2379	1640	6	0
+Fairview Heights	2589	10	6	0
+Farina	2834	1228	4	0
+Flora	2669	1514	6	0
+Freeburg	2428	86	6	0
+Galatia	1841	1391	5	0
+Germantown	2554	462	5	0
+Glen Carbon	2748	17	6	0
+Golconda	1367	1514	4	0
+Goreville	1554	1028	5	0
+Grand Tower	1626	502	4	0
+Grayville	2258	2006	5	0
+Greenville	2892	587	6	0
+Hamel	2889	155	5	0
+Harrisburg	1738	1459	6	0
+Harrison	1797	663	5	0
+Herrin	1803	972	6	0
+Highland	2739	329	6	0
+Holiday Shores	2922	59	5	0
+Hoyleton	2442	726	4	0
+Hurst	1833	857	5	0
+Ina	2151	1096	5	0
+Irvington	2439	837	4	0
+Johnston City	1821	1072	5	0
+Jonesboro	1452	732	5	0
+Kinmundy	2773	1153	5	0
+Lawrenceville	2729	2318	6	0
+Lebanon	2604	193	6	0
+Livingston	2968	236	5	0
+Louisville	2772	1497	5	0
+Makanda	1618	791	4	0
+Marine	2786	222	5	0
+Marion	1731	1067	6	0
+Marissa	2250	250	5	0
+Maryville	2724	44	6	0
+Mascoutah	2490	207	6	0
+McLeansboro	2093	1464	5	0
+Metropolis	1151	1268	6	0
+Mound City	1085	837	4	0
+Mounds	1114	802	5	0
+Mount Carmel	2411	2239	6	0
+Mount Vernon	2317	1097	6	0
+Mulberry Grove	2925	731	4	0
+Murphysboro	1764	665	6	0
+Nashville	2344	619	5	0
+New Athens	2326	123	5	0
+New Baden	2535	299	5	0
+Noble	2698	1776	4	0
+Norris City	1981	1671	5	0
+O'Fallon	2592	89	7	0
+Odin	2617	948	5	0
+Okawville	2434	450	5	0
+Olive Branch	1169	648	4	0
+Olney	2731	1915	6	0
+Patoka	2755	905	4	0
+Percy	2016	381	5	0
+Pierron	2780	402	4	0
+Pinckneyville	2080	618	6	0
+Pittsburg	1777	1150	4	0
+Pocahontas	2828	460	5	0
+Red Bud	2212	6	5	0
+Ridgway	1799	1739	5	0
+Rosiclare	1424	1654	5	0
+Royalton	1877	885	5	0
+Saint Francisville	2591	2353	4	0
+Saint Jacob	2714	232	5	0
+Saint Libory	2363	290	4	0
+Salem	2627	1054	6	0
+Sandoval	2616	886	5	0
+Sesser	2092	950	5	0
+Shawneetown	1713	1813	5	0
+Shiloh	2561	103	6	0
+Smithton	2409	8	5	0
+Sparta	2123	298	6	0
+Steeleville	2007	342	5	0
+Sumner	2717	2139	5	0
+Swansea	2534	11	6	0
+Tamaroa	2138	770	4	0
+Thompsonville	1918	1238	4	0
+Tilden	2212	317	5	0
+Trenton	2606	318	5	0
+Troy	2729	117	6	0
+Valier	2015	957	4	0
+Vandalia	2961	906	6	0
+Vienna	1415	1102	5	0
+Wamac	2509	859	5	0
+Wayne City	2345	1412	5	0
+West City	1994	1065	4	0
+West Frankfort	1898	1069	6	0
+West Salem	2521	1995	5	0
+Willisville	1984	410	4	0
+Woodlawn	2330	967	4	0
+Worden	2931	161	5	0
+Zeigler	1899	948	5	0
+Bicknell	2774	2692	5	1
+Boonville	2049	2726	6	1
+Carlisle	2968	2594	4	1
+Chandler	2042	2632	5	1
+Cynthiana	2188	2290	4	1
+Darmstadt	2099	2421	5	1
+Elberfeld	2160	2552	4	1
+Elnora	2878	2914	4	1
+Evansville	1975	2444	8	1
+Fort Branch	2251	2419	5	1
+Freelandville	2865	2694	4	1
+Hatfield	1903	2776	5	1
+Haubstadt	2205	2426	5	1
+Highland	2048	2438	6	1
+Holland	2246	2964	4	1
+Lynnville	2196	2703	5	1
+Lyons	2989	2918	5	1
+Melody Hill	2026	2484	5	1
+Monroe City	2615	2646	4	1
+Mount Vernon	1932	2105	6	1
+New Harmony	2130	2065	5	1
+Newburgh	1944	2595	5	1
+Oakland City	2339	2655	5	1
+Oaktown	2871	2559	4	1
+Owensville	2272	2312	5	1
+Parkers Settlement	2047	2284	4	1
+Patoka	2407	2414	5	1
+Petersburg	2492	2721	5	1
+Poseyville	2170	2217	5	1
+Princeton	2355	2432	6	1
+Rockport	1883	2951	5	1
+Vincennes	2677	2471	6	1
+Washington	2659	2827	6	1
+Winslow	2382	2787	5	1
+Bardwell	871	990	4	2
+Barlow	1052	953	4	2
+Beechmont	1174	2968	4	2
+Benton	857	1650	6	2
+Breckinridge Center	1683	2137	5	2
+Cadiz	865	2165	5	2
+Calhoun	1539	2742	5	2
+Calvert City	1033	1650	5	2
+Central City	1294	2877	6	2
+Clay	1477	2180	5	2
+Clinton	667	1007	5	2
+Corydon	1743	2296	4	2
+Crofton	1048	2515	5	2
+Dawson Springs	1167	2307	5	2
+Dixon	1518	2310	5	2
+Drakesboro	1218	2951	4	2
+Earlington	1274	2488	5	2
+Eddyville	1094	1920	5	2
+Elkton	810	2846	5	2
+Fulton	504	1126	5	2
+Greenville	1201	2821	6	2
+Guthrie	648	2834	5	2
+Hanson	1417	2519	5	2
+Hardin	765	1705	4	2
+Henderson	1836	2410	7	2
+Hendron	1039	1371	6	2
+Hickman	571	814	5	2
+Hopkinsville	866	2509	7	2
+Kevil	1085	1113	4	2
+La Center	1077	1026	5	2
+Kuttawa	1059	1867	4	2
+Ledbetter	1048	1523	5	2
+Livermore	1493	2868	5	2
+Madisonville	1328	2501	7	2
+Marion	1333	1919	5	2
+Masonville	1675	2965	5	2
+Massac	1029	1314	6	2
+Mayfield	742	1363	6	2
+Morehead	1271	2824	6	2
+Morganfield	1683	2083	5	2
+Mortons Gap	1237	2525	5	2
+Murray	610	1685	6	2
+Nortonville	1191	2547	5	2
+Oak Grove	665	2557	6	2
+Owensboro	1774	2887	7	2
+Pembroke	776	2644	5	2
+Powderly	1237	2841	5	2
+Princeton	1109	2118	6	2
+Providence	1398	2237	5	2
+Reidland	1018	1469	6	2
+Robards	1674	2453	4	2
+Salem	1264	1756	5	2
+Sebree	1607	2471	5	2
+Smithland	1139	1597	4	2
+Sturgis	1547	2016	5	2
+Symsonia	920	1480	4	2
+Uniontown	1775	2069	5	2
+White Plains	1184	2616	5	2
+Wickliffe	965	911	4	2
+Wingo	642	1261	4	2
+Advance	1105	90	5	3
+Benton	1098	437	5	3
+Bernie	669	31	5	3
+Bertrand	910	547	5	3
+Bloomfield	886	71	5	3
+Cape Girardeau	1306	482	7	3
+Caruthersville	193	344	6	3
+Chaffee	1180	345	5	3
+Charleston	921	649	6	3
+Clarkton	452	33	5	3
+Dexter	796	42	6	3
+East Prairie	780	614	5	3
+Gideon	452	81	5	3
+Hayti	234	250	5	3
+Hayti Heights	234	230	4	3
+Jackson	1382	334	6	3
+Kelso	1191	450	4	3
+Lilbourn	592	385	5	3
+Malden	557	34	6	3
+Marble Hill	1306	30	5	3
+Matthews	759	413	4	3
+Miner	891	462	5	3
+Morehouse	847	315	5	3
+Morley	1044	390	4	3
+New Madrid	586	472	5	3
+Oran	1085	345	5	3
+Parma	614	184	4	3
+Perryville	1724	139	6	3
+Portageville	425	300	5	3
+Scott City	1217	475	6	3
+Sikeston	877	412	6	3
+Steele	84	171	5	3
+Adams	582	2934	4	4
+Ashland City	274	2936	6	4
+Big Sandy	235	1915	4	4
+Bradford	76	1190	5	4
+Bruceton	38	1756	5	4
+Burns	53	2687	5	4
+Camden	59	1902	5	4
+Charlotte	177	2660	5	4
+Clarksville	530	2641	8	4
+Dickson	77	2612	6	4
+Dover	488	2162	5	4
+Dresden	291	1292	5	4
+Dyer	67	1006	5	4
+Dyersburg	35	614	6	4
+Englewood	367	845	5	4
+Erin	318	2305	5	4
+Gleason	214	1387	5	4
+Greenfield	153	1199	5	4
+Hollow Rock	38	1726	4	4
+Huntingdon	1	1572	6	4
+Johnsonville	60	2047	5	4
+Kenton	202	988	5	4
+Kingston Springs	102	2885	5	4
+Martin	343	1150	6	4
+McEwen	108	2367	5	4
+McKenzie	133	1481	6	4
+New Johnsonville	21	2033	5	4
+Newbern	113	738	5	4
+Obion	259	808	5	4
+Paris	302	1673	6	4
+Pegram	101	2949	5	4
+Pleasant Hill	133	1833	4	4
+Pleasant View	394	2963	6	4
+Puryear	444	1666	4	4
+Ridgely	263	512	5	4
+Rutherford	128	1014	5	4
+Sharon	233	1175	5	4
+South Fulton	501	1125	5	4
+Tennessee Ridge	312	2227	5	4
+Tiptonville	378	528	6	4
+Trezevant	11	1377	5	4
+Trimble	203	809	4	4
+Troy	339	836	5	4
+Union City	424	943	6	4
+Waverly	84	2205	6	4
+White Bluff	108	2779	5	4
+Newton	2991	1837	5	0
+Scott Air Force Base	2543	150	5	0
+Fort Campbell North	654	2539	6	2
+Farley	1046	1431	6	2

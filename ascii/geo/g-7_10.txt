@@ -1,0 +1,25 @@
+Harare	Manica	Manicaland	Mashonaland East Province	Mashonaland West	Masvingo Province	Midlands Province
+Manica	2066	2876	7	1
+Machipanda	2014	2736	6	1
+Zvishavane	673	66	7	5
+Shurugwi	1330	6	7	6
+Rusape	2472	2128	7	2
+Penhalonga	2109	2698	6	2
+Odzi	2038	2406	5	2
+Nyazura	2294	2168	5	2
+Nyanga	2783	2750	6	2
+Mvuma	1721	528	6	6
+Mutare	2029	2671	8	2
+Masvingo	936	828	7	5
+Mashava	963	482	6	5
+Marondera	2815	1552	7	3
+Macheke	2861	1849	5	3
+Lalapanzi	1668	178	5	6
+Headlands	2723	2051	5	2
+Dorowa Mining Lease	1933	1750	5	2
+Chivhu	1979	892	6	3
+Chipinge	812	2624	7	2
+Chimanimani	1200	2867	5	2
+Chegutu	2870	141	7	4
+Beatrice	2747	847	5	3
+Chitungwiza	2987	1076	8	0

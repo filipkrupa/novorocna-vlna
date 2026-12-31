@@ -1,0 +1,9 @@
+	Kgalagadi	Ngwaketsi	North West
+Werda	1733	2283	5	1
+Tshane	2967	900	5	1
+Tshabong	950	1450	6	1
+Lokwabe	2833	833	5	0
+Khuis	346	840	5	0
+Khakhea	2310	2494	5	2
+Pomfret	1184	2524	5	3
+Bray	1539	2697	5	3

@@ -1,0 +1,44 @@
+Chuquisaca Department	Jujuy	Potosí Department	Salta	Tarija Department
+Yuto	357	1528	6	1
+Valle Grande	524	1052	0	1
+Urundel	444	1602	5	3
+Tumbaya	142	533	0	1
+Los Toldos	1720	1301	5	3
+Tilcara	422	605	6	1
+Tartagal	1483	2194	7	3
+Santa Victoria	1749	1035	5	3
+Santa Rosa	606	1575	6	3
+San Ramón de la Nueva Orán	863	1676	7	3
+Profesor Salvador Mazza	1951	2309	7	3
+Pichanal	684	1782	7	3
+Palma Sola	22	1697	6	1
+Nazareno	1490	897	5	3
+Misión Chaqueña	739	2260	5	3
+Maimará	375	591	5	1
+Libertador General San Martín	187	1206	7	1
+La Quiaca	1896	404	6	1
+Iruya	1208	783	5	3
+Humahuaca	794	653	6	1
+Hickmann	788	2433	5	3
+General Mosconi	1404	2189	7	3
+Fraile Pintado	59	1199	6	1
+Embarcación	790	1900	7	3
+El Aguilar	784	320	5	1
+Dragones	751	2661	5	3
+Calilegua	226	1230	6	1
+Caimancito	259	1407	6	1
+Aguas Blancas	1264	1646	5	3
+Aguaray	1755	2265	6	3
+Abra Pampa	1277	303	6	1
+Hipólito Yrigoyen	754	1724	6	3
+Isla de Cañas	1101	1335	5	3
+Yacuiba	1984	2322	7	4
+Villazón	1913	406	7	2
+Villamontes	2738	2531	7	4
+Tupiza	2557	281	7	2
+Tarija	2465	1270	8	4
+San Juan	2733	700	0	0
+Las Carreras	2750	717	0	0
+Las Carreras	2792	790	0	0
+Entre Ríos	2473	1827	5	4
+Bermejo	1268	1663	7	4

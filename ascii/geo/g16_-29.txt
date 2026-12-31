@@ -1,0 +1,7 @@
+Ontario
+Geraldton	1727	52	5	0
+Hornepayne	1215	2224	5	0
+Manitouwadge	1122	1160	5	0
+White River	592	1722	4	0
+Dubreuilville	372	2474	4	0
+Longlac	1782	465	5	0

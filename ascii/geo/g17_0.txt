@@ -1,0 +1,769 @@
+England	Flanders	Hauts-de-France
+Zevekote	138	2921	4	1
+Zarren	18	2958	5	1
+Zandvoorde	199	2972	5	1
+Woumen	1	2870	5	1
+Wilskerke	181	2840	5	1
+Westende	160	2769	6	1
+Werken	29	2964	5	1
+Vladslo	46	2916	5	1
+Veurne	73	2668	6	1
+Stene	204	2913	6	1
+Snaaskerke	177	2939	5	1
+Slijpe	155	2848	5	1
+Ramskapelle	110	2764	4	1
+Pervijze	73	2794	5	1
+Ostend	216	2927	7	1
+Oostduinkerke	116	2682	6	1
+Nieuwpoort	130	2751	6	1
+Moere	123	2956	5	1
+Middelkerke	185	2821	6	1
+Lombardsijde	149	2757	5	1
+Leke	100	2891	5	1
+Leffinge	176	2876	5	1
+Koksijde	116	2638	7	1
+Koekelare	90	2978	6	1
+Keiem	81	2882	5	1
+Houtem	11	2609	4	1
+Gistel	156	2964	6	1
+Esen	29	2902	5	1
+Diksmuide	32	2864	6	1
+De Panne	98	2594	6	1
+Bulskamp	42	2649	4	1
+Bredene	235	2976	6	1
+Bovekerke	54	2963	5	1
+Beerst	60	2885	5	1
+Alveringem	12	2711	6	1
+Adinkerke	74	2599	5	1
+Zuydcoote	61	2493	5	2
+Uxem	22	2484	5	2
+Téteghem	19	2445	6	2
+Saint-Pol-sur-Mer	31	2340	7	2
+Les Moëres	14	2549	4	2
+Leffrinckoucke	35	2465	6	2
+Grande-Synthe	15	2300	7	2
+Ghyvelde	53	2526	5	2
+Fort-Mardyck	29	2307	6	2
+Dunkirk	34	2377	7	2
+Coudekerque-Branche	23	2394	7	2
+Coudekerque-Village	0	2417	5	2
+Bray-Dunes	78	2517	6	2
+Yoxford	1268	1507	5	0
+Yalding	224	429	5	0
+Wye	182	937	5	0
+Wrotham	309	309	5	0
+Writtle	729	429	6	0
+Wrentham	1384	1667	5	0
+Wrangle	2039	130	5	0
+Wouldham	350	458	5	0
+Worth	256	1348	4	0
+Worlingworth	1269	1254	5	0
+Worlington	1335	487	4	0
+Wootton	174	1179	6	0
+Woolwich	491	65	0	0
+Woolpit	1225	888	5	0
+Woodton	1495	1376	4	0
+Woodham Mortimer	709	623	4	0
+Woodford Green	609	23	7	0
+Woodchurch	76	773	5	0
+Woodbridge	1093	1320	6	0
+Wivenhoe	856	958	6	0
+Wittersham	14	708	5	0
+Withernsea	2731	32	6	0
+Witham	800	640	7	0
+Witchford	1387	206	5	0
+Wisbech	1666	159	7	0
+Wingham	272	1215	5	0
+Winfarthing	1431	1098	4	0
+Wimblington	1509	84	6	0
+Willingham	1314	58	6	0
+Wilburton	1352	177	5	0
+Widford	823	59	4	0
+Widdington	961	237	4	0
+Wickham Market	1153	1363	5	0
+Wickhambrook	1171	548	4	0
+Wickham Bishops	778	668	6	0
+Wickford	611	523	7	0
+Wicken	1313	297	4	0
+Whittlesford	1113	150	5	0
+Whitstable	361	1026	7	0
+Weybourne	1943	1141	4	0
+Wethersfield	954	489	4	0
+West Wratting	1143	347	4	0
+West Walton	1698	174	5	0
+West Thurrock	478	277	6	0
+West Runton	1938	1244	5	0
+West Mersea	778	919	6	0
+West Malling	293	409	5	0
+West Ham	533	17	6	0
+Westgate on Sea	382	1337	6	0
+Westerham	266	69	5	0
+West Bergholt	912	850	5	0
+Wereham	1586	481	4	0
+Welney	1523	248	4	0
+Wells-next-the-Sea	1952	851	5	0
+Welling	462	108	7	0
+Weeting	1464	615	5	0
+Watton	1567	833	6	0
+Wattisham	1125	939	5	0
+Wateringbury	255	423	5	0
+Waterbeach	1266	191	6	0
+Wanstead	577	25	6	0
+Walton-on-the-Naze	848	1267	6	0
+Wainfleet All Saints	2106	236	5	0
+Wadhurst	62	339	6	0
+Upwell	1602	222	6	0
+Upton	1658	1545	4	0
+Upminster	556	256	6	0
+Upchurch	376	648	5	0
+Ulcombe	211	645	4	0
+Trunch	1862	1397	5	0
+Tonbridge	195	274	7	0
+Tolleshunt Knights	799	777	5	0
+Tollesbury	759	835	5	0
+Tiptree	812	745	6	0
+Tillingham	697	882	5	0
+Tilbury	462	359	6	0
+Ticehurst	47	409	5	0
+Thurton	1557	1433	5	0
+Thurston	1252	807	5	0
+Thurlton	1529	1556	5	0
+Thorpe le Soken	856	1166	5	0
+Thorndon	1283	1133	4	0
+Theydon Bois	674	98	6	0
+Thetford	1417	750	7	0
+Thaxted	953	345	5	0
+Teynham	330	805	5	0
+Terrington Saint John	1705	274	5	0
+Terrington St Clement	1758	297	5	0
+Tenterden	68	688	6	0
+Takeley	871	266	5	0
+Swardeston	1576	1248	4	0
+Swanscombe	447	310	6	0
+Swanley	397	173	7	0
+Swaffham Prior	1254	296	5	0
+Swaffham Bulbeck	1238	277	4	0
+Swaffham	1648	686	6	0
+Sutton Bridge	1770	186	6	0
+Sutton	1388	119	6	0
+Sundridge	278	122	5	0
+Sudbury	1039	731	7	0
+Stutton	970	1132	4	0
+Sturry	301	1122	6	0
+Stretham	1347	219	5	0
+Stratford	533	0	7	0
+Stradbroke	1318	1273	5	0
+Stowmarket	1189	998	7	0
+Stow cum Quy	1223	225	4	0
+Stone	450	265	6	0
+Stone	0	767	6	0
+Stoke Holy Cross	1570	1295	5	0
+Stoke Ferry	1571	513	5	0
+Stoke by Clare	1062	538	4	0
+Upper Stoke	447	618	0	0
+Stock	664	443	5	0
+Stickney	2089	5	5	0
+Stetchworth	1200	400	4	0
+Steeple Bumpstead	1043	448	5	0
+Stebbing	891	414	5	0
+Staplehurst	161	552	6	0
+Stansted Mountfitchet	900	200	6	0
+Stanford-le-Hope	523	434	7	0
+Stalham	1771	1518	6	0
+Sprowston	1650	1333	0	0
+Sproughton	1062	1095	5	0
+Sporle	1666	732	5	0
+Spixworth	1685	1320	5	0
+Spilsby	2174	94	5	0
+Speldhurst	151	219	5	0
+Southwold	1327	1680	5	0
+South Ockendon	508	283	7	0
+Southminster	662	830	6	0
+Southfleet	416	320	5	0
+Southery	1527	388	5	0
+Southend-on-Sea	538	714	8	0
+South Creake	1885	765	4	0
+South Benfleet	553	560	7	0
+Somersham	1383	0	5	0
+Sole Street	386	378	5	0
+Soham	1335	337	6	0
+Snodland	330	443	6	0
+Snettisham	1879	501	5	0
+Snetterton	1476	929	0	0
+Snaresbrook	584	19	6	0
+Smarden	149	687	4	0
+Skegness	2144	336	7	0
+Sittingbourne	341	733	7	0
+Sissinghurst	109	560	5	0
+Sidcup	426	104	6	0
+Sibsey	2039	16	5	0
+Sible Hedingham	978	593	5	0
+Shropham	1500	924	4	0
+Shouldham	1653	475	4	0
+Shotley Gate	958	1269	5	0
+Shotley	969	1250	5	0
+Shoreham	333	178	5	0
+Shipdham	1629	886	5	0
+Sheringham	1941	1209	6	0
+Shepreth	1112	33	4	0
+Shepherdswell	187	1230	5	0
+Shenfield	632	332	6	0
+Sheerness	440	763	6	0
+Sheering	804	185	5	0
+Shadoxhurst	108	819	5	0
+Sevenoaks	273	189	7	0
+Sellindge	103	1005	5	0
+Sedgeford	1899	545	4	0
+Scole	1367	1157	5	0
+Saxmundham	1215	1488	6	0
+Saxlingham Nethergate	1530	1286	4	0
+Sawston	1121	169	6	0
+Sawbridgeworth	817	150	6	0
+Sandwich	272	1338	6	0
+Saltfleet	2422	186	4	0
+Salhouse	1674	1413	5	0
+Saint Peters	367	1417	8	0
+Saint Osyth	800	1083	5	0
+Saffron Walden	1023	242	6	0
+Runcton Holme	1655	389	4	0
+Roydon	772	40	5	0
+Royal Tunbridge Wells	133	263	7	0
+Rowhedge	857	945	5	0
+Roughton	1883	1300	4	0
+Romford	575	186	7	0
+Rolvenden	51	631	4	0
+Rollesby	1684	1634	4	0
+Rochford	582	707	6	0
+Rochester	388	505	7	0
+Risby	1264	633	5	0
+Ridgewell	1039	532	4	0
+Rickinghall	1336	993	5	0
+Rendlesham	1127	1415	5	0
+Reepham	1763	1111	5	0
+Reedham	1561	1571	5	0
+Rayne	867	583	5	0
+Rayleigh	586	605	7	0
+Ramsgate	336	1418	7	0
+Rainham	517	194	6	0
+Rainham	363	609	6	0
+Rackheath	1663	1380	5	0
+Queenborough	418	744	5	0
+Purleigh	687	658	4	0
+Purfleet-on-Thames	484	242	6	0
+Pulham St Mary	1423	1249	5	0
+Puckeridge	890	13	5	0
+Potter Heigham	1718	1575	5	0
+Poringland	1568	1350	6	0
+Plumstead	483	83	6	0
+Plaxtol	258	296	4	0
+Pitsea	564	509	7	0
+Penshurst	173	183	4	0
+Pembury	143	322	6	0
+Peldon	813	886	4	0
+Peasenhall	1271	1451	4	0
+Panfield	899	521	5	0
+Pakenham	1271	821	4	0
+Paddock Wood	182	382	6	0
+Overstrand	1916	1339	5	0
+Over	1317	17	5	0
+Outwell	1609	233	5	0
+Otley	1151	1220	4	0
+Otford	313	190	6	0
+Orsett	512	368	5	0
+Orpington	375	98	6	0
+Ormesby St Margaret	1675	1688	5	0
+Orford	1096	1534	4	0
+Old Newton	1223	1000	5	0
+Old Leake	2031	99	5	0
+Old Buckenham	1481	1041	5	0
+Occold	1293	1159	4	0
+Oakington	1260	68	5	0
+Norwich	1628	1298	8	0
+North Wootton	1783	433	5	0
+Northwold	1545	584	5	0
+North Walsham	1821	1387	6	0
+North Somercotes	2446	141	5	0
+Northrepps	1904	1337	5	0
+North Lopham	1404	992	4	0
+North Fambridge	643	675	5	0
+North Elmham	1746	946	5	0
+Newport	984	214	5	0
+Newmarket	1245	404	7	0
+Newington	352	668	5	0
+Needham Market	1156	1052	6	0
+Necton	1650	775	5	0
+Nayland	972	871	5	0
+Narborough	1683	583	5	0
+Murrow	1643	27	5	0
+Mundford	1509	650	5	0
+Mundesley	1878	1430	5	0
+Mulbarton	1559	1233	5	0
+Much Hadham	854	72	5	0
+Moulton	1252	483	5	0
+Monks Eleigh	1092	868	4	0
+Mistley	943	1083	5	0
+Mileham	1737	833	4	0
+Mildenhall	1344	511	6	0
+Methwold	1523	554	5	0
+Mersham	119	933	5	0
+Mepal	1404	115	5	0
+Meopham	368	360	6	0
+Mendlesham	1250	1081	5	0
+Mellis	1330	1080	4	0
+Meldreth	1094	8	5	0
+Melbourn	1081	15	6	0
+Mayland	680	767	5	0
+Mattishall	1659	1032	5	0
+Martham	1705	1636	5	0
+Marsham	1769	1253	4	0
+Marks Tey	876	764	5	0
+Marham	1659	522	5	0
+Margate	381	1386	7	0
+Margaretting	690	415	4	0
+Marden	175	489	5	0
+March	1551	88	7	0
+Manuden	919	167	4	0
+Manningtree	945	1061	6	0
+Manea	1485	179	5	0
+Manby	2363	97	5	0
+Maldon	731	675	7	0
+Maidstone	267	517	8	0
+Mablethorpe	2341	261	6	0
+Lynsted	312	786	4	0
+Lyng	1717	1067	5	0
+Lympne	78	1028	5	0
+Lyminge	130	1089	5	0
+Lydden	163	1235	4	0
+Lutton	1808	125	5	0
+Ludham	1710	1536	5	0
+Lowestoft	1475	1752	7	0
+Lower Halstow	374	668	5	0
+Long Stratton	1488	1235	6	0
+Longstanton	1281	46	5	0
+Long Melford	1075	716	5	0
+Longfield	397	302	6	0
+Loddon	1533	1482	5	0
+Little Walsingham	1895	874	4	0
+Littleport	1458	306	6	0
+Little Plumstead	1658	1419	4	0
+Little Dunmow	861	415	5	0
+Little Clacton	826	1142	6	0
+Littlebury	1035	210	4	0
+Littlebourne	274	1167	5	0
+Linton	1098	277	6	0
+Lingwood	1621	1486	5	0
+Leysdown-on-Sea	397	922	5	0
+Lenham	237	719	5	0
+Leiston	1206	1578	6	0
+Leigh-on-Sea	543	649	0	0
+Legbourne	2339	53	4	0
+Layer de la Haye	846	857	5	0
+Laxfield	1302	1366	5	0
+Lawshall	1155	728	4	0
+Lavenham	1109	796	5	0
+Latchingdon and Snoreham	672	726	5	0
+Lamberhurst	100	390	5	0
+Lakenheath	1418	522	6	0
+King's Lynn	1752	395	7	0
+Kidbrooke	467	27	6	0
+Kessingland	1420	1709	6	0
+Kennington	167	885	6	0
+Kenninghall	1435	997	4	0
+Kemsing	306	229	6	0
+Kelvedon Hatch	667	268	5	0
+Kelvedon	840	706	6	0
+Kedington	1093	487	5	0
+Ixworth	1299	834	5	0
+Iwade	378	729	5	0
+Ivychurch	13	889	0	0
+Isleham	1343	412	5	0
+Ipswich	1059	1155	8	0
+Ingrave	604	341	5	0
+Ingoldmells	2194	334	6	0
+Ingoldisthorpe	1865	504	5	0
+Ingatestone	670	384	6	0
+Ilford	558	73	8	0
+Ickleton	1072	177	4	0
+Hythe	72	1084	6	0
+Huttoft	2267	268	4	0
+Hunstanton	1950	500	6	0
+Hundon	1110	536	5	0
+Horton Kirby	395	245	5	0
+Horsmonden	139	429	5	0
+Horsford	1702	1240	6	0
+Horning	1705	1463	5	0
+Horndon on the Hill	524	405	5	0
+Hopton	1533	1733	5	0
+Hopton	1373	927	4	0
+Hoo	420	563	6	0
+Holt	1906	1089	6	0
+Holmpton	2688	66	0	0
+Hollym	2704	40	4	0
+Hollesley	1050	1431	4	0
+Holbrook	983	1159	5	0
+Holbeach	1804	14	6	0
+Hockwold cum Wilton	1464	546	5	0
+Hitcham	1124	894	5	0
+Histon	1252	106	6	0
+Hingham	1580	984	5	0
+Hindolveston	1823	1020	4	0
+Hilgay	1560	390	5	0
+Hildenborough	229	244	4	0
+High Ongar	710	262	5	0
+High Halstow	448	556	5	0
+High Halden	103	714	5	0
+High Easter	808	349	5	0
+Hevingham	1743	1255	5	0
+Hethersett	1598	1174	6	0
+Herne Bay	373	1129	7	0
+Hepworth	1333	913	4	0
+Henley	1118	1150	4	0
+Henham	933	248	5	0
+Hemsby	1697	1692	6	0
+Hempnall	1501	1300	5	0
+Headcorn	170	624	5	0
+Heacham	1908	494	6	0
+Hayes	378	17	6	0
+Hawkinge	113	1162	6	0
+Hawkhurst	48	511	6	0
+Haverhill	1082	439	7	0
+Hauxton	1149	102	4	0
+Haughley	1219	968	5	0
+Hatfield Peverel	776	595	6	0
+Hatfield Heath	812	212	5	0
+Hatfield Broad Oak	827	247	5	0
+Haslingfield	1150	56	5	0
+Harwich	942	1284	7	0
+Hartley	387	304	6	0
+Harston	1137	80	5	0
+Harrietsham	243	671	5	0
+Harlow	777	112	7	0
+Harleston	1403	1297	6	0
+Halvergate	1606	1576	4	0
+Halstead	945	639	6	0
+Halling	351	445	5	0
+Halesworth	1346	1503	6	0
+Hales	1522	1509	4	0
+Hadlow	224	339	5	0
+Hadleigh	1045	953	6	0
+Hadleigh	553	610	6	0
+Haddenham	1358	148	5	0
+Grundisburgh	1112	1246	5	0
+Groombridge	115	183	5	0
+Griston	1557	864	5	0
+Grimston	1773	548	5	0
+Greenhithe	450	285	6	0
+Great Yeldham	1013	565	5	0
+Great Yarmouth	1608	1731	7	0
+Great Wilbraham	1193	267	4	0
+Great Waltham	794	457	5	0
+Great Waldingfield	1055	774	5	0
+Great Wakering	552	804	6	0
+Great Totham	786	711	5	0
+Great Tey	899	749	4	0
+Great Sampford	992	391	4	0
+Great Ryburgh	1808	901	4	0
+Great Oakley	903	1188	4	0
+Great Massingham	1775	664	5	0
+Great Leighs	828	506	5	0
+Great Horkesley	938	876	5	0
+Great Finborough	1181	943	5	0
+Great Ellingham	1537	974	5	0
+Great Dunmow	872	363	6	0
+Great Chishill	1030	72	5	0
+Great Chesterford	1064	197	5	0
+Great Bentley	853	1064	5	0
+Great Barton	1273	767	5	0
+Great Bardfield	948	436	5	0
+Grays	476	325	7	0
+Gravesend	442	371	7	0
+Grainthorpe	2453	80	4	0
+Grain	456	711	5	0
+Goudhurst	113	456	5	0
+Gosfield	937	592	5	0
+Gorleston-on-Sea	1573	1731	6	0
+Goodmayes	563	111	6	0
+Goldhanger	748	752	4	0
+Glemsford	1104	669	5	0
+Gislingham	1304	1042	4	0
+Girton	1233	83	6	0
+Gimingham	1876	1392	4	0
+Gillingham	389	549	8	0
+Gazeley	1249	518	4	0
+Garboldisham	1395	947	4	0
+Fyfield	741	270	5	0
+Furneux Pelham	931	81	4	0
+Fulbourn	1183	220	5	0
+Frinton-on-Sea	831	1244	6	0
+Fressingfield	1347	1318	5	0
+Freethorpe	1593	1556	5	0
+Frant	98	272	5	0
+Framlingham	1221	1342	5	0
+Fowlmere	1093	74	5	0
+Foulsham	1782	1010	5	0
+Forest Row	96	33	5	0
+Fordham	1311	391	5	0
+Folkestone	82	1167	7	0
+Fleet	1793	59	5	0
+Fishtoft	1961	27	5	0
+Finchingfield	968	451	4	0
+Filby	1660	1643	5	0
+Feltwell	1486	519	5	0
+Felixstowe	964	1351	7	0
+Faversham	315	889	7	0
+Farnborough	359	69	6	0
+Fakenham	1830	848	6	0
+Eythorne	197	1266	5	0
+Eynsford	368	211	5	0
+Eye	1321	1146	5	0
+Exning	1266	374	5	0
+Erith	483	175	6	0
+Epping	698	111	6	0
+Emneth	1642	209	5	0
+Ely	1400	262	7	0
+Eltham	451	52	7	0
+Elsenham	914	229	5	0
+Elmswell	1236	912	6	0
+Ellingham	1481	1488	4	0
+Elham	152	1110	5	0
+Edenbridge	192	67	6	0
+East Winch	1720	512	5	0
+East Tilbury	481	417	6	0
+Eastry	246	1308	5	0
+East Rudham	1821	711	4	0
+East Peckham	212	386	5	0
+East Harling	1438	934	5	0
+East Hanningfield	683	559	5	0
+East Ham	533	50	0	0
+East Dereham	1683	933	6	0
+Eastchurch	407	858	5	0
+East Bergholt	978	1018	5	0
+Easington	2654	115	4	0
+Earsham	1452	1419	5	0
+Earls Colne	927	701	6	0
+Earith	1354	31	5	0
+Dymchurch	25	994	5	0
+Duxford	1094	159	5	0
+Dry Drayton	1242	18	4	0
+Downham Market	1607	384	6	0
+Dovercourt	936	1278	5	0
+Dover	126	1313	7	0
+Dormansland	160	6	5	0
+Doddington	1497	60	5	0
+Docking	1901	626	5	0
+Ditchingham	1467	1444	5	0
+Diss	1377	1109	6	0
+Dickleburgh	1397	1185	5	0
+Detling	295	570	4	0
+Dersingham	1845	503	6	0
+Dedham	959	993	5	0
+Debenham	1224	1182	5	0
+Deal	223	1403	7	0
+Dartford	447	214	7	0
+Darenth	421	258	5	0
+Danbury	716	582	6	0
+Dagenham	550	167	8	0
+Cuxton	374	457	6	0
+Crowborough	61	163	7	0
+Cromer	1931	1299	6	0
+Cringleford	1605	1243	5	0
+Cranbrook	97	536	6	0
+Cottenham	1287	125	6	0
+Coton	1211	61	5	0
+Costessey	1659	1210	5	0
+Corpusty	1828	1135	4	0
+Cooling	455	524	0	0
+Cookley	1317	1450	5	0
+Comberton	1187	19	5	0
+Coltishall	1728	1367	5	0
+Colkirk	1801	847	4	0
+Cold Norton	672	670	5	0
+Colchester	889	904	8	0
+Coggeshall	871	685	6	0
+Coddenham	1146	1117	4	0
+Cliffe	462	498	5	0
+Clenchwarton	1756	358	5	0
+Claydon	1107	1111	6	0
+Clavering	965	143	5	0
+Clare	1079	582	5	0
+Clacton-on-Sea	790	1156	7	0
+Chislehurst	417	69	6	0
+Chipping Ongar	704	245	6	0
+Chippenham	1302	436	4	0
+Chingford	630	1	7	0
+Chigwell	620	76	6	0
+Cheveley	1220	464	5	0
+Chelsfield	358	128	6	0
+Chelmsford	736	470	8	0
+Chelmondiston	989	1211	5	0
+Chedburgh	1190	617	4	0
+Chatteris	1456	52	6	0
+Chattenden	418	529	5	0
+Chatham	379	528	7	0
+Chartham	256	1018	5	0
+Charing	211	795	5	0
+Chapel Saint Leonards	2217	317	5	0
+Cawston	1767	1167	5	0
+Cavendish	1087	634	5	0
+Catfield	1740	1535	4	0
+Castle Hedingham	990	599	5	0
+Castle Camps	1063	380	4	0
+Castle Acre	1705	689	5	0
+Carbrooke	1581	876	4	0
+Capel Saint Mary	1004	1045	5	0
+Cantley	1579	1514	4	0
+Canterbury	279	1080	7	0
+Canewdon	618	745	5	0
+Cambridge	1200	117	8	0
+Caister-on-Sea	1648	1726	6	0
+Buxton	1753	1300	5	0
+Butterwick	1983	67	5	0
+Bury St Edmunds	1246	711	7	0
+Burwell	2293	35	6	0
+Burwell	1276	327	6	0
+Burston	1405	1141	4	0
+Burnham-on-Crouch	633	815	6	0
+Burnham Market	1945	726	5	0
+Burham	332	478	5	0
+Burgh le Marsh	2162	245	5	0
+Bures Saint Mary	972	775	5	0
+Bunwell	1502	1116	4	0
+Bungay	1454	1438	6	0
+Bucklesham	1030	1269	4	0
+Buckhurst Hill	624	33	6	0
+Brundall	1624	1435	6	0
+Brooke	1542	1371	5	0
+Bromley	406	15	0	0
+Brockley	1160	668	0	0
+Broadstairs	358	1442	7	0
+Briston	1854	1059	5	0
+Brightlingsea	812	1023	6	0
+Bridge	245	1126	5	0
+Brentwood	621	306	7	0
+Brenchley	151	398	5	0
+Braughing	907	28	5	0
+Brasted	277	111	5	0
+Bramford	1076	1097	5	0
+Braintree	878	553	7	0
+Boxted	949	910	5	0
+Boxley	302	542	0	0
+Boxford	1029	859	5	0
+Bottisham	1223	259	5	0
+Botesdale	1342	1004	5	0
+Borough Green	292	305	6	0
+Boreham	760	541	5	0
+Borden	334	700	5	0
+Bluntisham	1355	9	5	0
+Blean	307	1043	5	0
+Black Notley	853	568	5	0
+Blackmore	693	319	5	0
+Bishops Stortford	871	159	7	0
+Birchington-on-Sea	376	1305	6	0
+Birchanger	884	192	4	0
+Billericay	629	420	7	0
+Bildeston	1107	909	5	0
+Biggin Hill	313	34	6	0
+Biddenden	115	638	5	0
+Bicknacre	694	585	5	0
+Bickley	401	46	6	0
+Bexleyheath	463	139	0	0
+Bexley	442	149	8	0
+Bethersden	129	753	5	0
+Benenden	67	581	5	0
+Beetley	1718	925	5	0
+Beeston	1700	817	4	0
+Beccles	1459	1565	6	0
+Bawdeswell	1746	1029	5	0
+Basildon	568	458	8	0
+Barningham	1354	887	5	0
+Barnby	1448	1642	5	0
+Barley	1026	39	4	0
+Barkway	1002	15	5	0
+Barking	533	83	8	0
+Bardwell	1326	848	4	0
+Banham	1452	1037	5	0
+Balsham	1132	316	5	0
+Badwell Ash	1283	917	5	0
+Bacton	1267	1017	5	0
+Aylsham	1797	1251	6	0
+Aylesford	304	479	6	0
+Aveley	500	252	6	0
+Attleborough	1518	1016	6	0
+Ashley	1226	484	5	0
+Ashill	1604	786	5	0
+Ashford	146	874	7	0
+Ashdon	1055	313	4	0
+Ardleigh	926	985	5	0
+Althorne	657	761	5	0
+Alresford	854	1002	5	0
+Alpington	1567	1382	4	0
+Allhallows	469	637	5	0
+Alford	2259	176	6	0
+Aldington	92	945	5	0
+Aldeburgh	1155	1602	5	0
+Addington	307	374	5	0
+Acle	1637	1548	5	0
+Abberton	834	911	5	0
+Bar Hill	1249	29	6	0
+Kesgrave	1062	1236	6	0
+Tankerton	364	1049	6	0
+Densole	130	1158	5	0
+Horringer	1224	674	5	0
+Barham	206	1157	5	0
+Bowthorpe	1639	1219	7	0
+Kings Hill	274	402	5	0
+Grange Hill	612	86	6	0
+Mottingham	453	39	6	0
+Rickling Green	947	195	4	0
+Little Hallingbury	833	182	5	0
+Barton Mills	1335	521	5	0
+Eight Ash Green	896	823	5	0
+Larkfield	301	449	6	0
+Silver End	847	624	6	0
+Ash	279	1280	5	0
+Southchurch Village	540	729	5	0
+Pulham Market	1430	1230	5	0
+Blackheath	465	8	7	0
+St Mary's Bay	10	977	5	0
+Aylesham	225	1202	6	0
+Ford End	825	431	4	0
+Abbey Wood	487	107	6	0
+Elmstead Market	882	995	5	0
+Parson Drove	1657	24	5	0
+Lode	1241	244	4	0
+Beyton	1234	830	4	0
+Canvey Island	522	581	7	0
+Upstreet	325	1194	4	0
+Hogsthorpe	2226	299	5	0
+Hastingwood	748	151	4	0
+Romney Marsh	23	915	5	0
+Charlton	485	40	6	0
+Abridge	650	120	5	0
+Lee	456	5	6	0
+East Ruston	1795	1476	0	0
+Hoveton	1715	1411	5	0
+Surlingham	1607	1420	4	0
+Rockland Saint Mary	1586	1408	0	0
+Hellington	1579	1413	0	0
+Barton	1183	58	0	0
+Grantchester	1181	91	4	0
+Five Oak Green	183	355	5	0
+Upper Hartfield	93	91	5	0
+West Kingsdown	343	261	6	0
+Lower Stoke	453	635	5	0
+Rusthall	136	229	6	0
+Capel le Ferne	103	1212	5	0
+Wimbotsham	1620	389	4	0
+Shortlands	399	4	6	0
+Flimwell	55	445	5	0
+Bulphan	546	361	5	0
+Canning Town	514	19	7	0
+Manor Park	549	49	6	0
+Thamesmead	504	120	7	0
+Chrishall	1034	106	4	0
+Old Harlow	784	134	6	0
+Wentworth	1385	175	0	0
+Bradwell	1574	1700	6	0
+Istead Rise	406	351	5	0
+West Horndon	570	340	5	0
+Newbury Park	578	93	6	0

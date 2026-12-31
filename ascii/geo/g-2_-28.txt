@@ -1,0 +1,15 @@
+Piura
+Talara	1423	2728	7	0
+San Lucas ( Pueblo Nuevo de Colan)	1091	2943	6	0
+Salinera Colán	967	2933	6	0
+Paita	911	2886	7	0
+Negritos	1346	2695	0	0
+Máncora	1892	2953	6	0
+Los Organos	1822	2875	0	0
+Lobitos	1543	2715	0	0
+La Esmeralda	991	2935	4	0
+El Ñuro	1784	2828	5	0
+El Alto	1731	2783	6	0
+Arenal	1117	2972	0	0
+Amotape	1118	2984	0	0
+El Tambo	1113	2996	5	0

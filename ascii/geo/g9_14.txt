@@ -1,0 +1,5 @@
+Al-Qassim Region	Ha'il Region
+Tanūmah	100	2133	6	0
+Qibah	403	2328	6	0
+Baq‘ā’	906	389	7	1
+Turubah	1258	925	7	1

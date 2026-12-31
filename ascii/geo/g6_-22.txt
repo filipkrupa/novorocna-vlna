@@ -1,0 +1,91 @@
+	Blowing Point	Canóvanas	Carolina	Ceiba	Culebra	Fajardo	George Hill	Gurabo	Humacao	Island Harbour	Juncos	Las Piedras	Loíza	Luquillo	Maunabo	Naguabo	North Hill	North Side	Río Grande	Saint John Island	Saint Thomas Island	San Lorenzo	Sandy Ground	Sandy Hill	South Hill	Stoney Ground	The Farrington	The Quarter	The Valley	Vieques	West End	Yabucoa
+West End Village	172	2851	0	31
+The Valley	217	2942	5	29
+The Quarter	208	2958	0	28
+Farrington	215	2978	0	27
+Stoney Ground	220	2954	0	26
+South Hill Village	192	2912	0	25
+Sandy Ground Village	201	2910	4	23
+North Side	229	2956	0	18
+North Hill Village	205	2922	0	17
+Island Harbour	256	2990	0	10
+George Hill	199	2934	0	7
+Blowing Point Village	176	2906	5	1
+Sandy Hill	221	2987	4	24
+Saint-James	65	2914	5	0
+Colombier	72	2940	5	0
+Quartier d’Orléans	69	2965	5	0
+Marigot	68	2917	6	0
+Grand-Case	105	2946	6	0
+Sandy Ground	59	2901	5	0
+Concordia	65	2922	6	0
+Agrément	75	2922	5	0
+Oyster Pond	59	2984	5	0
+Aguas Claras	253	347	5	4
+Antón Ruiz	185	192	5	9
+Bajandas	158	218	5	9
+Bartolo	361	162	5	19
+Benitez	274	121	5	2
+Boqueron	207	151	5	12
+Campo Rico	337	102	5	2
+Candelero Arriba	102	163	5	9
+Canovanas	375	101	6	2
+Carolina	381	43	8	3
+Ceiba	264	352	6	4
+Celada	272	34	6	8
+Comunas	87	156	5	32
+Culebra	303	699	5	5
+Daguao	226	317	5	16
+Duque	237	258	5	16
+El Mangó	234	120	5	11
+El Negro	37	149	5	32
+Emajagua	1	117	5	15
+Esperanza	97	529	5	30
+Fajardo	326	348	7	6
+Gurabo	254	27	6	8
+Hato Candal	374	213	5	19
+Humacao	150	173	7	9
+Isabel Segunda	149	557	6	30
+Jagual	162	5	5	22
+Juncos	227	79	6	11
+La Dolores	375	144	5	19
+La Fermina	176	147	5	12
+Las Piedras	183	134	6	12
+Loíza	431	120	6	13
+Lomas	269	91	5	2
+Luis M. Cintron	300	362	5	6
+Luquillo	372	283	6	14
+Martorell	76	102	5	32
+Maunabo	7	101	5	15
+Naguabo	212	265	6	16
+Palmer	371	226	5	19
+Palo Seco	7	63	5	15
+Peña Pobre	216	178	5	16
+Playa Fortuna	380	255	5	14
+Playita	45	93	5	32
+Pueblito del Rio	228	137	5	12
+Punta Santiago	166	252	6	9
+Ramos	340	287	5	14
+Río Blanco	218	212	5	16
+Río Grande	380	169	6	19
+Rosa Sanchez	62	87	5	32
+San Isidro	392	115	6	2
+San Lorenzo	189	39	6	22
+Santa Barbara	394	81	6	2
+Suárez	430	147	5	13
+Vieques	425	167	6	13
+Yabucoa	51	121	6	32
+Upper Prince’s Quarter	33	2969	6	0
+Simson Bay Village	38	2881	4	0
+Philipsburg	26	2954	5	0
+Lower Prince’s Quarter	50	2962	6	0
+Cul de Sac	49	2935	6	0
+Koolbaai	40	2916	6	0
+Little Bay	26	2935	6	0
+Spanish Town	448	1565	6	0
+Road Town	427	1379	6	0
+Altona	339	1051	5	21
+Charlotte Amalie	342	1069	7	21
+Coral Bay	348	1287	4	20
+Cruz Bay	331	1206	5	20
+Tutu	339	1113	6	21

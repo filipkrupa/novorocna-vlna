@@ -1,0 +1,17 @@
+Papua
+Sarmi	1147	751	6	0
+Kasonawejo	718	35	0	0
+Betaf	886	1253	0	0
+Armopa	659	1633	0	0
+Sentani	431	2513	7	0
+Jayapura	466	2718	8	0
+Genyem	421	2149	0	0
+Depapre	513	2371	0	0
+Demta	641	2147	0	0
+Arso	97	2766	0	0
+Abepura	404	2632	7	0
+Arbais	1261	404	0	0
+Samanente	801	880	0	0
+Guay	497	1810	0	0
+Sawoi	375	2336	0	0
+Burmeso	674	41	0	0

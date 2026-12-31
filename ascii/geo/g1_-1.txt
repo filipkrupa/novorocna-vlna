@@ -1,0 +1,74 @@
+	Central	Comoé District	Eastern	Greater Accra	Western
+Toliesso	2500	100	6	2
+Nougoua	2342	223	6	2
+Nouamou	2181	102	5	2
+Noé	2294	215	6	2
+Mpossa	2483	150	6	2
+Malamalakro	2244	29	6	2
+Kouakro	2444	94	6	2
+Kotoka	2543	131	6	2
+Frambo	2127	39	5	2
+Edjambo	2198	38	6	2
+Diby	2658	22	6	2
+Dadressio	2503	166	5	2
+Baffia	2539	10	6	2
+Allakro	2294	109	6	2
+Alangouanou	2152	65	5	0
+Affiénou	2411	75	6	2
+Gaoussoukro	2248	29	6	2
+Nzabénou	2124	21	5	2
+Elokobabo	2176	75	5	2
+Kadja-Gnanzoukro	2166	254	5	2
+Ehanian-Tanoé	2242	234	5	2
+Bléoulékro	2175	60	5	2
+Aboulié	2455	77	5	2
+M'Gbasso	2446	113	5	2
+Mouassué	2562	212	5	2
+Niamienlessa	2463	163	6	2
+Kotouagnoa	2216	110	6	2
+Saykro	2274	216	6	2
+Winneba	2351	2377	7	1
+Twifu Praso	2614	1450	8	1
+Tema	2670	2983	8	4
+Tarkwa	2304	1010	7	5
+Takoradi	1898	1240	8	5
+Swedru	2537	2300	7	1
+Shama Junction	2018	1336	7	5
+Sekondi-Takoradi	1927	1242	8	5
+Saltpond	2209	1939	7	1
+Sakumona	2621	2948	7	4
+Prestea	2434	857	7	5
+Kasoa	2534	2583	7	1
+Akim Oda	2927	2014	7	3
+Nsawam	2809	2650	7	3
+Mumford	2262	2241	6	1
+Mankesim	2272	1985	7	1
+Medina Estates	2666	2837	8	4
+Gbawe	2577	2690	7	4
+Foso	2701	1713	7	1
+Elubo	2285	233	7	5
+Elmina	2085	1649	7	1
+Dunkwa	2960	1222	7	1
+Dome	2650	2764	7	4
+Dixcove	1795	1053	6	5
+Cape Coast	2105	1753	8	1
+Buduburam	2523	2523	7	1
+Esim	1866	758	7	5
+Ashaiman	2700	2965	8	4
+Asamankese	2860	2336	7	3
+Apam	2285	2254	7	1
+Amanfrom	2535	2602	8	4
+Akropong	2975	2915	6	3
+Akim Swedru	2894	1984	6	3
+Atsiaman	2698	2672	8	4
+Accra	2556	2803	9	4
+Aburi	2848	2826	6	3
+Aboso	2361	1051	6	5
+Adenta	2714	2846	7	4
+Awoshi	2584	2722	7	4
+Wassa-Akropong	2787	916	0	5
+Lashibi	2685	2960	7	4
+Assin Foso	2700	1350	7	1
+Sekondi	1934	1285	8	5
+Mandela	2552	2661	7	4
+Taifa	2658	2748	7	4

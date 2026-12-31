@@ -1,0 +1,15 @@
+Bíe	Cuando Province	Cubango	Moxico
+Sessa	1087	2796	0	3
+Muié	644	2412	0	3
+Lutuai	2342	2130	0	3
+Lucusse	2475	2819	0	3
+Cassongo	2890	2293	0	3
+Cassamba	1866	2299	0	3
+Cangombe	565	2035	0	3
+Alto Cuito	1567	867	0	3
+Munhango	2842	555	0	0
+Lupire	360	1603	0	1
+Longa	394	478	0	2
+Cuemba	2850	83	7	0
+Cangamba	1302	1860	0	3
+Calandula	1533	1617	6	3

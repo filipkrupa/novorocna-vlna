@@ -1,0 +1,238 @@
+Amnat Charoen	Bueng Kan	Buriram	Chaiyaphum	Kalasin	Khammouane Province	Khon Kaen	Loei	Maha Sarakham	Mukdahan	Nakhon Phanom	Nakhon Ratchasima	Nong Bua Lamphu	Nong Khai	Roi Et	Sakon Nakhon	Savannakhet Province	Si Sa Ket	Surin	Ubon Ratchathani	Udon Thani	Vientiane Prefecture	Yasothon
+Vientiane	2967	600	9	21
+Savannakhet	1570	2762	8	16
+Thakhèk	2410	2831	7	5
+Muang Hinboun	2591	2604	0	5
+Ban Xénô	1676	2988	7	16
+Ban Thakho	1883	2760	4	16
+Ban Thakham	1900	2787	5	16
+Ban Pông	1940	2748	4	16
+Ban Nongdeun	1618	2777	5	16
+Ban Nasang	1904	2767	5	16
+Ban Nalaotay	1573	2767	5	16
+Ban Bouakhai	1923	2755	5	16
+Ban Phônsavang-Nua	1585	2765	5	16
+Nong Kung Si	1650	1300	6	4
+Na Dun	717	1228	0	8
+Yang Si Surat	684	1103	0	8
+Mueang Yang	421	893	0	11
+Samran	1863	1541	0	4
+Pha Khao	2065	30	0	7
+Ban Nong Wua So	2267	1225	7	20
+Nong Wua So	2163	573	6	20
+Nong Na Kham	1804	336	0	6
+Nong Hi	611	1995	0	14
+Na Yung	2897	150	0	20
+Mueang Chan	160	2036	0	17
+Ban Haet	1196	760	0	6
+Ban Dan	108	1176	0	2
+Charoen Sin	2579	1540	0	15
+Na Klang	2307	189	7	12
+Yasothon	794	2145	7	22
+Yang Talat	1400	1368	6	4
+Yang Chum Noi	265	2398	0	17
+Warin Chamrap	193	2863	7	19
+Warichaphum	2294	1638	6	15
+Wapi Pathum	845	1377	6	8
+Wan Yai	1722	2741	0	9
+Wanon Niwat	2634	1752	0	15
+Wang Sam Mo	1953	1436	0	20
+Waeng Yai	955	547	0	6
+Waeng Noi	803	416	0	6
+Uthumphon Phisai	112	2140	0	17
+Udon Thani	2416	786	8	20
+Ubon Ratchathani	238	2849	8	19
+Khuean Ubonrat	1753	632	0	6
+Thung Fon	2472	1260	0	20
+Thawat Buri	1038	1746	0	14
+Tha Uthen	2576	2599	0	10
+Tha Tum	319	1675	0	18
+That Phanom	1936	2710	6	10
+Tha Khantho	1940	1246	0	4
+Tha Bo	2850	581	7	13
+Tao Ngoi	1997	2167	0	15
+Suwannaphum	603	1802	6	14
+Suwannakhuha	2563	280	0	12
+Somdet	1705	1749	0	4
+Si That	1974	1216	0	20
+Si Songkhram	2627	2251	0	10
+Si Sa Ket	115	2329	7	17
+Si Chomphu	1799	185	0	6
+Si Chiang Mai	2956	587	6	13
+Si Bun Rueang	1967	276	6	12
+Senangkhanikhom	1040	2669	0	0
+Selaphum	1030	1938	0	14
+Seka	2929	1955	6	1
+Sawang Daen Din	2475	1458	6	15
+Satuek	297	1292	6	2
+Sanom	204	1761	0	18
+Sang Khom	2826	1093	0	20
+Samrong Thap	23	1936	0	18
+Sakon Nakhon	2161	2147	7	15
+Sai Mun	945	2208	0	22
+Sahatsakhan	1712	1520	0	4
+Rong Kham	1269	1747	0	4
+Roi Et	1057	1653	7	14
+Renu Nakhon	2052	2677	0	10
+Rattanaburi	318	1849	0	18
+Rasi Salai	345	2155	0	17
+Pueai Noi	870	908	6	6
+Prathai	533	723	0	11
+Pla Pak	2181	2526	0	10
+Phu Wiang	1653	376	0	6
+Phutthaisong	548	1025	0	2
+Phu Khiao	1376	129	6	3
+Phra Yuen	1329	652	0	6
+Waeng	1300	1978	6	14
+Phon Sai	488	1996	0	14
+Phon	816	600	6	6
+Chai Wari	1328	1770	6	14
+Phimai	223	495	6	11
+Phen	2696	907	0	20
+Phayakkhaphum Phisai	516	1194	6	8
+Phanom Phrai	678	2110	0	14
+Phanna Nikhom	2352	1850	0	15
+Phang Khon	2391	1717	0	15
+Phana	682	2846	0	0
+Pa Tio	833	2387	0	22
+Pathum Rat	634	1343	0	14
+Non Thai	196	71	6	11
+Non Sung	180	257	6	11
+Non Sang	1869	566	6	12
+Non Sa-at	1979	894	0	20
+Nong Sung	1483	2347	0	9
+Nong Saeng	2167	781	0	20
+Nong Ruea	1493	433	0	6
+Nong Phok	1310	2202	0	14
+Nong Khai	2878	742	7	13
+Nong Han	2361	1105	0	20
+Nong Bua Lamphu	2204	441	7	12
+Nikhom Nam Un	2183	1718	0	15
+Nikhom Kham Soi	1372	2551	0	9
+Na Wa	2490	2101	6	10
+Na Pho	641	955	0	2
+Nam Som	2770	189	7	20
+Nam Phong	1702	856	0	6
+Na Mon	1577	1787	0	4
+Nakhon Phanom	2411	2779	7	10
+Na Kae	1946	2501	0	10
+Na Chueak	793	1032	0	8
+Mukdahan	1545	2724	7	9
+Mueang Suang	822	1729	0	14
+Muang Sam Sip	513	2726	0	19
+Moeiwadi	1389	2157	6	14
+Mancha Khiri	1130	537	0	6
+Maha Sarakham	1185	1301	7	8
+Maha Chana Chai	529	2238	0	22
+Loeng Nok Tha	1207	2555	0	22
+Lam Plai Mat	25	839	0	2
+Kut Khaopun	793	2998	0	19
+Kut Chum	1033	2339	0	22
+Kut Chap	2426	567	7	20
+Kut Bak	2089	1819	0	15
+Kusuman	2333	2331	0	15
+Kumphawapi	2109	1015	0	20
+Kuchinarai	1541	2050	7	4
+Kranuan	1707	1079	6	6
+Kosum Phisai	1249	1067	6	8
+Khu Mueang	272	1002	0	2
+Khueang Nai	390	2551	0	19
+Kho Wang	370	2352	0	22
+Khon Sawan	932	281	0	3
+Khon Kaen	1447	833	8	6
+Khong	444	329	0	11
+Khok Si Suphan	2045	2276	0	15
+Khao Wong	1700	2090	6	4
+Kham Ta Kla	2852	1757	0	15
+Kham Sakae Saeng	332	173	6	11
+Kham Muang	1929	1635	0	4
+Kham Khuean Kaeo	652	2309	0	22
+Khamcha-i	1578	2420	0	9
+Kaset Wisai	656	1584	6	14
+Kantharawichai	1327	1299	0	8
+Kanthararom	103	2573	0	17
+Kamalasai	1338	1576	7	4
+Kalasin	1433	1507	7	4
+Kaeng Khro	1109	258	7	3
+Kae Dam	1024	1384	0	8
+Hua Taphan	697	2492	0	0
+Huai Thap Than	53	2028	0	17
+Huai Phueng	1650	1910	0	4
+Huai Mek	1590	1235	6	4
+Don Tan	1317	2920	0	9
+Dong Luang	1816	2538	0	9
+Chum Phuang	349	742	0	11
+Chumphon Buri	349	1392	0	18
+Chum Phae	1544	99	7	6
+Chonnabot	1089	622	0	6
+Chom Phra	118	1607	0	18
+Chiang Yuen	1410	1098	0	8
+Chaturaphak Phiman	846	1557	0	14
+Chaloem Phra Kiat	5	270	0	11
+Chaiyaphum	810	29	7	3
+Chaiwan	2294	1234	0	20
+Bueng Khong Long	2961	2047	0	1
+Bua Yai	586	426	6	11
+Borabue	1042	1115	0	8
+Ban Yang Sak Krapho Lum	439	2811	5	19
+Ban Thaen	1405	342	0	3
+Ban Selaphum	1017	1950	6	14
+Ban Phue	2689	479	0	20
+Ban Phan Don	2143	973	7	20
+Ban Phai	1060	731	7	6
+Ban Phaeng	2965	2215	0	10
+Na Thom	2785	2091	0	10
+Na Khu	1764	2026	0	4
+Ban Muang	2851	1569	0	15
+Ban Lueam	609	129	0	11
+Lao Suea Kok	418	2924	0	19
+Kut Rang	1094	1010	0	8
+Kaeng Sanam Nang	750	255	0	11
+Ban I Toeng	2000	1917	6	15
+Ban Fang	1453	639	0	6
+Ban Dung	2699	1260	7	20
+Chakkarat	14	413	0	11
+Lue Amnat	695	2648	0	0
+At Samat	843	1878	0	14
+Amnat Charoen	859	2629	7	0
+Akat Amnuai	2596	1982	0	15
+Samrong	8	2784	0	19
+Bueng Bun	330	2045	0	17
+Song Dao	2336	1475	0	15
+Noen Sa-nga	564	1	0	3
+Khok Pho Chai	1084	399	0	6
+Na Wang	2324	78	0	12
+Lam Thamen Chai	354	918	0	11
+Non Daeng	411	540	0	11
+Ban Mai Chaiyaphot	574	833	0	2
+Non Sila	974	670	0	6
+Ubonratana	1753	632	0	6
+Ban Na Muang	2238	1009	0	20
+Sa Khrai	2675	751	0	13
+Si Somdet	998	1488	0	14
+Khong Chai	1260	1458	0	4
+Chuen Chom	1555	1177	0	8
+Sam Sung	1543	1080	0	6
+Ku Kaeo	2172	1153	0	20
+Phibun Rak	2553	1058	0	20
+Non Narai	238	1913	0	18
+Khwao Sinarin	2	1592	0	18
+Thung Khao Luang	994	1863	0	14
+Chiang Khwan	1163	1754	0	14
+Changhan	1139	1604	0	14
+Don Chan	1457	1696	0	4
+Phu Phan	1999	1973	0	15
+Pho Si Suwan	229	2077	0	17
+Sila Lat	472	2072	0	17
+Thai Charoen	1066	2440	0	22
+Phon Na Kaeo	2221	2290	0	15
+Wang Yang	2058	2453	0	10
+Nathom	2785	2091	0	10
+Pathum Ratchawongsa	892	2906	0	0
+Wiang Kao	1682	285	0	6
+Khaen Dong	325	1133	0	2
+Sida	550	567	0	11
+Sam Chai	1863	1541	0	4
+Ban I Lam	200	2176	4	17
+Bua Lai	665	499	0	11
+Pho Tak	2875	404	0	13

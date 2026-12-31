@@ -1,0 +1,60 @@
+Batna	Biskra	El Mghair	El Oued	Gafsa	Kasserine Governorate	Kebili Governorate	Kef Governorate	Khenchela	Oum el Bouaghi	Touggourt	Tozeur Governorate	Tébessa
+Zeribet el Oued	1683	511	7	1
+Touggourt	111	70	8	10
+Timgad	2493	470	6	0
+Tébessa	2404	2124	8	12
+Tebesbest	117	83	7	10
+Tazoult-Lambese	2482	261	7	0
+Tarhit Ouled Hellal	2081	334	5	0
+Taïbet	85	389	7	10
+Sidi Amrane	499	8	7	2
+Robbah	280	910	7	3
+Reguiba	564	703	7	3
+Oum el Bouaghi	2875	1114	7	9
+Ouenza	2953	2129	7	12
+Oued el Alennda	229	757	6	3
+Meskiana	2631	1666	7	9
+Megarine	192	87	7	10
+Khenchela	2436	1143	8	8
+Kaïs	2495	925	7	8
+Hammamet	2449	1952	7	12
+Guemar	485	797	7	3
+El Oued	356	863	8	3
+El Aouinet	2867	1887	7	12
+Debila	517	950	7	3
+Cheria	2273	1752	7	12
+Bir el Ater	1745	2060	7	12
+Batna	2556	174	8	0
+Arris	2259	347	7	0
+Aïn Kercha	2925	695	7	9
+Aïn Fakroun	2971	874	7	9
+Aïn Beïda	2796	1393	8	9
+Zaafrane	443	2921	5	6
+Moularès	1489	2269	7	4
+Thelepte	1978	2593	6	5
+Tozeur	920	2134	7	11
+Tamaghzah	1388	1943	5	11
+Thala	2572	2670	6	5
+Tajerouine	2892	2553	7	7
+Chebika	1319	1935	5	11
+Kebili	704	2969	7	6
+Kalaat es Senam	2768	2342	6	7
+Gafsa	1425	2784	7	4
+Nefta	873	1878	7	11
+Menzel Salem	2857	2477	5	7
+Kalaat Khasba	2663	2586	5	7
+Jerissa	2845	2630	6	7
+El-Hamma-Djerid	1012	2153	6	11
+Haïdra	2566	2444	5	5
+Feriana	1945	2568	7	5
+Degache	976	2208	6	11
+Dar Ouled Khalifa	2350	2617	6	5
+Dahmani	2944	2828	7	7
+Borj Mejen Bel Abbès	1750	2520	6	5
+Ar Rudayyif	1383	2155	7	4
+El Ksour	2896	2885	6	7
+El Guetar	1336	2950	6	4
+Kasserine	2168	2837	7	5
+Metlaoui	1321	2402	7	4
+M’dhilla	1251	2747	6	4
+Souk Lahad	776	2860	6	6

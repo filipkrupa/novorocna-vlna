@@ -1,0 +1,113 @@
+	Barbuda	Christ Church Nichola Town	Guadeloupe	Middle Island	Saint Andrew Parish	Saint Anne Sandy Point	Saint Anthony	Saint David Parish	Saint George Basseterre	Saint George Gingerland	Saint George Parish	Saint James Windwa	Saint John Capesterre	Saint John Figtree	Saint John Parish	Saint Joseph Parish	Saint Luke Parish	Saint Mark Parish	Saint Mary Cayon	Saint Mary Parish	Saint Patrick Parish	Saint Paul Capesterre	Saint Paul Charlestown	Saint Paul Parish	Saint Peter	Saint Peter Basseterre	Saint Peter Parish	Saint Philip Parish	Saint Thomas Lowland	Sint Eustatius	Trinity Palmetto Point
+Willikies	2087	1291	5	28
+Vernons	2092	1229	4	27
+Urlings	2027	1124	5	20
+Tomlinson	2113	1192	5	15
+Swetes	2050	1199	5	24
+Sea View Farm	2088	1197	5	11
+Saint Johnston Village	2119	1173	4	15
+Saint John’s	2121	1157	7	15
+Potters Village	2113	1180	5	15
+Piggotts	2117	1200	5	11
+Parham	2097	1230	5	27
+Pares	2085	1246	4	27
+Old Road	2017	1164	4	20
+New Winthorpes	2146	1187	5	11
+Liberta	2041	1209	5	24
+Jennings	2078	1134	4	28
+Herberts	2094	1186	5	15
+Grays Hill	2106	1153	4	15
+Freetown	2048	1297	4	28
+Freemans	2079	1214	5	27
+Falmouth	2027	1219	4	24
+English Harbour Town	2016	1233	5	24
+Crosbies	2166	1176	5	15
+Codrington	2639	1176	5	1
+Cedar Grove	2162	1182	5	15
+Carlisle	2132	1196	5	11
+Buckleys	2072	1187	5	15
+Bolands	2066	1125	5	20
+Bendals	2068	1164	5	15
+Barnes Hill	2142	1192	4	11
+All Saints	2067	1207	5	27
+Jolly Harbour	2066	1114	5	20
+Saint Clare	2085	1177	5	15
+Sugar Factory	2088	1182	5	15
+Jacks Hill	2109	1137	5	15
+St. Paul Parish	2023	1231	6	24
+Barbuda Parish	2624	1223	5	1
+St. George Parish	2117	1204	6	11
+St. Peter Parish	2085	1288	6	28
+St. Mary Parish	2072	1126	6	20
+St. Philip Parish	2054	1273	5	28
+Gustavia	2895	149	6	0
+Oranjestad	2483	14	5	30
+Golden Rock	2491	19	5	30
+Woodford Hill	581	1669	5	5
+Wesley	567	1683	5	5
+Vieille Case	614	1592	5	5
+Soufrière	234	1641	5	18
+Salisbury	437	1564	5	16
+Saint Joseph	406	1576	5	16
+Roseau	302	1612	6	11
+Rosalie	367	1733	5	8
+Portsmouth	583	1544	5	15
+Pont Cassé	367	1650	4	24
+Pointe Michel	260	1625	5	17
+Massacre	347	1608	5	24
+Marigot	537	1718	5	5
+Mahaut	364	1603	5	24
+La Plaine	328	1752	5	21
+Colihaut	485	1538	5	27
+Castle Bruce	444	1743	5	8
+Calibishie	593	1651	5	5
+Berekua	233	1683	5	21
+Bense	588	1624	5	5
+Castle Comfort	284	1630	5	11
+Vieux-Habitants	1059	1233	6	3
+Trois-Rivières	976	1355	6	3
+Petites Anses	850	1355	5	3
+Saint-François	1252	1727	6	3
+Sainte-Rose	1333	1303	7	3
+Sainte-Anne	1226	1619	7	3
+Saint-Claude	1025	1300	6	3
+Port-Louis	1417	1470	6	3
+Pointe-Noire	1232	1211	6	3
+Pointe-à-Pitre	1236	1465	6	3
+Petit-Canal	1379	1513	6	3
+Petit-Bourg	1192	1409	7	3
+Les Abymes	1273	1495	7	3
+Le Moule	1332	1653	7	3
+Le Gosier	1206	1507	7	3
+Lamentin	1270	1368	6	3
+Beauséjour	1304	1926	5	3
+Grand-Bourg	884	1685	6	3
+Gourbeyre	995	1308	6	3
+Deshaies	1307	1206	6	3
+Capesterre-Belle-Eau	1045	1436	7	3
+Basse-Terre	997	1268	6	3
+Baillif	1020	1254	6	3
+Baie-Mahault	1267	1415	7	3
+Anse-Bertrand	1472	1493	6	3
+Trinity	2300	224	5	31
+Sandy Point Town	2359	151	5	6
+Saint Paul’s	2406	164	5	22
+Sadlers	2405	207	5	13
+Old Road Town	2322	197	5	4
+Nicola Town	2380	247	5	2
+Newcastle	2200	417	4	12
+Monkey Hill	2323	271	4	26
+Middle Island	2326	189	5	4
+Market Shop	2132	427	5	10
+Mansion	2383	243	4	2
+Fig Tree	2126	397	5	14
+Dieppe Bay Town	2415	186	4	13
+Cotton Ground	2167	383	4	29
+Charlestown	2133	383	5	23
+Cayon	2350	267	5	19
+Boyd’s	2298	230	4	31
+Basseterre	2296	275	6	9
+Saint Peters	1773	783	0	25
+Plymouth	1706	787	0	7
+Brades	1792	789	5	25
+Lookout	1794	816	4	25

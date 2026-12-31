@@ -1,0 +1,4 @@
+Western Australia
+Denham	1073	2533	5	0
+Carnarvon	2117	2657	6	0
+East Carnarvon	2136	2678	5	0

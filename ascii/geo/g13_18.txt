@@ -1,0 +1,14 @@
+	Balkan
+Ýasga	708	1558	5	1
+Gulmaç	58	1936	5	1
+Paraw	32	2061	5	1
+Oglanly	848	494	5	1
+Balkanabat	511	367	7	1
+Hudaýberdi	942	782	4	1
+Gumdag	202	587	7	1
+Bereket	245	1515	7	1
+Jebel	631	238	6	1
+Gyzylgaýa	1621	1467	5	0
+Çagyl	1785	1381	5	1
+Isgender	77	1929	5	1
+Uzboý	338	149	5	1

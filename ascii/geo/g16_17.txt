@@ -1,0 +1,8 @@
+Atyrau Oblisi	West Kazakhstan
+Zhanama	818	863	5	1
+Miyaly	885	2792	6	0
+Karatobe	1689	2510	0	1
+Inderbor	550	783	6	0
+Zhympity	2256	1597	6	1
+Chapayev	2189	170	6	1
+Akkol’	774	2182	6	0

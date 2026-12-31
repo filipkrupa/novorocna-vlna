@@ -1,0 +1,3 @@
+Azores
+Santa Cruz das Flores	458	1870	5	0
+Lajes das Flores	377	1822	6	0

@@ -1,0 +1,13 @@
+Inhambane Province	Manica	Sofala
+Gorongosa	2324	1073	7	2
+Nhamatanda	1731	1213	7	2
+Dondo	1391	1743	7	2
+Nova Mambone	12	2022	5	0
+Marromeu	2709	2945	7	2
+Inhaminga	2585	2023	6	2
+Gondola	1912	649	7	1
+Chimoio	1884	483	8	1
+Catandica	2942	174	7	1
+Beira	1156	1839	9	2
+Búzi	1136	1467	6	2
+Messica	2008	82	6	1

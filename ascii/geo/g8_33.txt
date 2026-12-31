@@ -1,0 +1,67 @@
+Sichuan	Yunnan
+Zibihu	2114	953	7	1
+Yingpan	2450	150	7	1
+Shimen	1890	369	0	1
+Shigu	2869	956	7	1
+Dianyang	703	159	0	1
+Bonan	1463	528	7	1
+Jinhua	2538	917	7	1
+Jinding	2439	441	7	1
+Fengshan	583	900	0	1
+Dedang	12	240	0	1
+Youdian	829	592	0	1
+Baoshan	1116	164	9	1
+Zhongxin	2617	2272	7	1
+Zhanhe	2859	1914	7	1
+Aihua	417	1100	0	1
+Yunnanyi	1424	1689	7	1
+Yunhe	2560	1176	0	1
+Yuanmou	1706	2869	0	1
+Yongding	2041	2686	0	1
+Yongbei	2646	1781	7	1
+Xindian	1281	2558	7	1
+Xiazhuang	1400	1833	7	1
+Xiangcheng	1467	1562	8	1
+Weishan	1229	1307	0	1
+Tuodian	667	2633	0	1
+Shangjie	1670	958	0	1
+Rongjiang	2550	2250	7	1
+Renhe	2499	2739	0	0
+Renhe	2417	2017	7	1
+Qina	2309	1625	7	1
+Pianjiao	2017	1583	7	1
+Dadukou	2548	2705	0	0
+Nanjian	1045	1514	7	1
+Micheng	1343	1487	7	1
+Longchuan	1162	2294	0	1
+Jinping	434	1820	0	1
+Jinbi	1709	2337	0	1
+Tongzilin	2700	2851	0	0
+Huangshan	2826	1219	7	1
+Guangtong	1169	2749	7	1
+Gonghe	1256	2519	0	1
+Fengyi	1584	1312	7	1
+Dongchuan	1477	2285	0	1
+Lijiang	2869	1221	8	1
+Dali	1585	1212	8	1
+Chuxiong	1036	2546	9	1
+Yuquan	2605	2600	0	0
+Xiqu	2606	2598	0	0
+Jinniu	1801	1574	7	1
+Nanzhao	1222	1303	0	1
+Panzhihua	2585	2713	9	0
+Qianjin	2543	2697	0	0
+Jianshui	277	2224	8	1
+Taoyuan	2228	1560	7	1
+Dali Old Town	1689	1159	7	1
+Haidong Zhen	1710	1261	7	1
+Yinqiao Zhen	1754	1123	7	1
+Wanqiao Zhen	1789	1123	7	1
+Miaojie	1312	1280	7	1
+Yongjian	1425	1212	7	1
+Yousuo	2025	1068	7	1
+Sanchuan	2750	1659	7	1
+Chenghai	2462	1679	7	1
+Shunzhou	2621	1554	7	1
+Jiuhe	2763	992	7	1
+Shilongba	2579	2363	7	1

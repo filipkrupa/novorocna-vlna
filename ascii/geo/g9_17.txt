@@ -1,0 +1,222 @@
+Bushehr	Fars	Hormozgan
+Kalāt	460	1732	5	0
+Āb Garmak	902	1227	5	0
+Tall-e Gāv	2273	941	4	1
+Sarbast	2400	220	4	0
+Samal-e Jonūbī	2101	227	5	0
+Kūrūnī	2533	1505	6	1
+Kheyrābād	2666	1181	5	1
+Jamālābād	2512	1493	5	1
+Āb Pakhsh	2359	74	6	0
+Valī‘aşr	2259	1669	5	1
+Kavār	2205	1690	7	1
+Forūd	2229	1736	5	1
+Chāh Kūr	575	2090	5	1
+Shahrak-e Dastgheyb	1712	1701	5	1
+Emām Shahr	1447	2153	6	1
+Ābādeh	1832	2173	7	1
+‘Alavīyeh	1581	2767	5	1
+Narmān	502	2011	5	1
+Zīārat	2282	71	5	0
+Zarjān	1938	2215	5	1
+Zarqān	2772	1719	7	1
+Z̄arāt	2104	1842	4	1
+Maḩal-e Jadīd-e Zanjīrān	2056	1621	5	1
+Zangīābād	2976	1854	6	1
+Zāhed Shahr	1750	2802	6	1
+Varāvī	466	2054	6	1
+Tonbak	729	1177	5	0
+Tol-e Ashkī	2074	127	5	0
+Ţasūj	2267	1699	6	1
+Ābādeh Ţashk	2811	2727	6	1
+Bandar-e Sīraf	666	1346	6	0
+Tafīhān	2421	1664	6	1
+Solţānābād	2529	1544	6	1
+Shūrekī	1834	201	5	0
+Bandar-e Shīrīnū	626	1476	6	0
+Shiraz	2610	1531	9	1
+Shāpūr Jān	2532	1467	6	1
+Sarīzjān	2277	1009	4	1
+Sarvestān	2273	2220	6	1
+Sar Mashhad	2291	703	5	1
+Sar Korreh	2195	209	5	0
+Samal-e Shomālī	2107	226	5	0
+Sa‘dābād	2384	115	6	0
+Rūz Badān	1816	1615	5	1
+Rūnīz-e Soflá	2205	2671	5	1
+Rūnīz	2192	2769	6	1
+Rūdbāl	1719	1621	5	1
+Bandar-e Rostamī	1573	85	5	0
+Rīz	1052	1072	5	0
+Rāhdār	2336	264	5	0
+Qoţbābād	1641	2638	6	1
+Qīr	1483	2035	7	1
+Qalāt	2817	1325	6	1
+Qalāt	1369	2155	6	1
+Parak	651	1416	5	0
+Pā Qalāt	276	2721	5	1
+Pahlavān Koshī	1911	38	5	0
+Nūrā’ī-ye Now	359	2118	4	1
+Nūrābād	409	2006	5	1
+Nowrūzān	2205	1749	5	1
+Nowjeyn	2124	1013	6	1
+Naz̧ar Āqā	2376	182	5	0
+Anārestān	1031	1062	5	0
+Nakhl-e Taqī	498	1587	6	0
+Mūrd-e Shahrak	1869	1462	5	1
+Morghān	2562	1650	6	1
+Mohr	552	1882	6	1
+Mo‘ezzābād-e Jāberī	2482	2368	6	1
+Miyanshahr	1718	2858	6	1
+Meymand	1869	1750	6	1
+Mashtān	2565	642	5	1
+Marvdasht	2874	1803	8	1
+Efzar	1347	1967	5	1
+Makū	849	1423	7	0
+Maḩmūdābād-e Seh Dāng	2259	1720	5	1
+Leylak	1885	37	4	0
+Lapū’ī	2800	1653	6	1
+Lamerd	334	2179	7	1
+Kūshk-e Nār	251	1867	5	2
+Kūshk-e Sar Tang	1751	1850	5	1
+Gowrī	1181	1329	4	1
+Kūhanjān	2230	1959	5	1
+Kūdīān	2846	1205	5	1
+Kīānābād	2545	1465	6	1
+Khowsh Āb	2227	120	5	0
+Khūrmūj	1654	380	7	0
+Khūzī	448	1973	5	1
+Khonj	891	2434	6	1
+Khasht	235	2435	6	1
+Kherāmeh	2499	2312	6	1
+Khātūnak	2532	1518	5	1
+Khāneh Zenyān	2672	1148	6	1
+Kelestān	2885	1307	5	1
+Kāzerūn	2619	654	8	1
+Kateh Gonbad	2270	2143	5	1
+Karrī	1418	140	4	0
+Bandar-e Kangān	834	1063	7	0
+Kamālī	565	2129	5	1
+Kalameh	1943	460	5	0
+Kākī	1339	524	6	0
+Kaftarak	2575	1693	5	1
+Kafrī	2501	1486	5	1
+Jūyom	1255	2981	6	1
+Jowkān	2039	1571	4	1
+Jereh	2246	978	5	1
+Jetūţ	2357	147	5	0
+Jam	830	1325	7	0
+Jā’īnak	1788	69	5	0
+Jahrom	1500	2560	8	1
+Jadval-e Torkī	2270	908	5	1
+Jāydasht	1805	1634	6	1
+‘Īsvand	2151	98	5	0
+Halpah’ī	2406	166	5	0
+Hellak	2521	841	5	1
+Ḩājjīābād	2991	1922	5	1
+Gūyom	2823	1395	6	1
+Gūrak Sādāt	1946	53	5	0
+Gol Angūn	2098	209	4	0
+Gīkh	2267	1017	4	1
+Gheyb-e Elahī	599	2035	4	1
+Gerdkhūn	2543	1659	5	1
+Pārsiān	208	2036	6	2
+Gargūr	1871	47	5	0
+Galehdār	660	1657	6	1
+Gāhī	1546	88	4	0
+Gachī	2497	1563	5	1
+Fīshvar	798	2685	6	1
+Fīrūzābād	1845	1572	7	1
+Fereshteh Jūn	1218	2937	4	1
+Fatḩābād	2273	1652	6	1
+Kārzīn	1409	2108	6	1
+Fasā	1938	2648	7	1
+Fāryāb	1901	464	5	0
+Fārūq	2964	2045	6	1
+Farrāshband	1860	1095	7	1
+Fāl	630	1700	6	1
+Eshkanān	229	2608	6	1
+Asfal	1723	1938	4	1
+Eqbālābād	2560	1674	4	1
+Dūzeh	1701	1961	5	1
+Dūdej	2743	1694	5	1
+Dowdej	2543	1976	5	1
+Dowlatābād	2120	1839	4	1
+Doveyreh	2073	70	6	0
+Dūst-e Īrān	2785	784	5	1
+Dorūdgāh	2335	112	5	0
+Bahārestān	832	1354	6	0
+Do Kūhak	2792	1416	6	1
+Bandar-e Deyr	840	938	7	0
+Derāzī	1625	238	5	0
+Delvār	1763	70	6	0
+Dehram	1491	1303	5	1
+Deh Qā’ed	2298	194	6	0
+Deh Now	596	2051	5	1
+Dehnow	452	1736	5	0
+Deh-e Shīb	2088	1813	5	1
+Dashtī	178	2005	6	2
+Dasht-e Shūr	1348	2061	4	1
+Dārīūn	2564	1929	6	1
+Dālakī	2429	293	6	0
+Shāh Manz̧ar	2318	864	5	1
+Choghādak	1986	36	6	0
+Chāvoshī	1679	238	4	0
+Chāh Talkh-e Jonūbī	1837	48	4	0
+Būshkān	1831	700	5	0
+Bū ol Kheyr	1531	96	5	0
+Bozbāz	467	1721	5	0
+Borāzjān	2270	219	8	0
+Bonyād	1318	546	5	0
+Boneh Gaz	1946	114	5	0
+Bondārūz	2226	213	5	0
+Bīd Zard	2352	877	4	1
+Bīdkhūn	479	1667	6	0
+Beyram	432	2514	6	1
+Bāyegān	1866	1425	5	1
+Besātīn	385	1661	5	0
+Bardestān	873	961	6	0
+Banak	871	1027	6	0
+Bālā Shahr	1966	2157	4	1
+Vālāshāhr	2287	943	6	1
+Bālā Deh	402	2580	6	1
+Bāgh Dasht	2224	975	5	1
+Bāghān	2299	1649	5	1
+Bāghān	1210	882	5	0
+Bāghān	871	2115	5	1
+Bāb Anār	1975	2217	6	1
+Asīr	724	1665	5	1
+‘Askarī	418	1752	5	0
+Bandar-e ‘Asalūyah	474	1608	6	0
+Arsanjān	2912	2309	6	1
+Ard	728	2627	6	1
+‘Āmerī	1508	100	5	0
+‘Ālī Changī	1956	62	4	0
+‘Alāmardasht	625	1998	6	1
+Akhand	436	1750	6	0
+Akbarābād	2246	1781	6	1
+Ahram	1883	275	6	0
+Āghān	1656	2139	4	1
+Āb Ţavīl	2101	121	5	0
+Ābsard	1975	1933	5	1
+Ābdān	1080	768	6	0
+Ābādeh Ābgarm	2136	1857	5	1
+Shahrabad	2025	253	6	0
+Kārūn	685	1633	5	1
+Shamsābād-e Borzū	2966	1853	5	1
+Tarbor-e Lāy Bīsheh	2610	1900	5	1
+Jaresqān	2511	1546	5	1
+Vazīrābād	2537	1622	5	1
+Dowrāhak	947	961	6	0
+Chāh Talkh-e Shomālī	1853	46	5	0
+Deh Barm	1866	1497	5	1
+Chāh Kabkān	709	1617	5	1
+Vaḩdattīyeh	2484	231	6	0
+Maḩmūdābād-e Do Dāng	2253	1732	5	1
+Shahr-e Ṣadrā	2800	1502	8	1
+Karūnī	2536	1501	6	1
+Bast-e Malakhī	798	1371	5	0
+Jahādābād	1870	1477	5	1
+Qā’emīyeh	2852	588	7	1
+Lāvardeh	619	1553	4	0
+‘Ālī Shahr	1931	66	7	0

@@ -1,0 +1,216 @@
+Gaza Province	Hhohho Region	KwaZulu-Natal	Limpopo	Lubombo Region	Manzini Region	Maputo City	Maputo Province	Mpumalanga	Shiselweni
+Marracuene	1263	2676	6	7
+Ressano Garcia	1557	1995	8	7
+Namaacha	1025	2019	6	7
+Moamba	1397	2246	6	7
+Matola	1038	2459	9	7
+Maputo	1034	2583	9	6
+Manhiça	1598	2807	7	7
+Magude	1977	2648	6	7
+Chokwé	2467	2983	7	0
+Boane	958	2330	7	7
+Bela Vista	659	2667	5	7
+Bairro 25 de Junho A	1100	2556	0	6
+Bairro 25 de Junho B	1099	2578	0	6
+Ponta d'Ouro	152	2888	5	7
+Caniçado	2583	2943	6	0
+Xinavane	1840	2800	6	7
+Thunzini	1042	1727	5	4
+Siteki	547	1947	6	4
+Sidvokodvo	372	1420	5	5
+Piggs Peak	1039	1247	6	1
+Mhlume	974	1814	6	4
+Mhlambanyatsi	548	1052	5	5
+Mbabane	683	1133	7	1
+Manzini	501	1380	8	5
+Malkerns	471	1192	6	5
+Lobamba	533	1200	6	1
+Kwaluseni	523	1333	5	5
+Kubuta	120	1481	5	9
+Hlathikhulu	20	1326	5	9
+Ezulwini	600	1167	5	4
+Darkton	767	1033	5	1
+Bulembu	1046	1127	5	1
+Bhunya	462	1012	5	5
+Vuvulane	926	1877	6	4
+Ngwenya	772	1039	5	4
+Ntfonjeni	1173	1327	0	1
+Big Bend	209	1937	6	4
+Xanthia	2166	1149	5	3
+White River	1668	1012	7	8
+Welverdiend	2420	1326	6	3
+Wales	2300	983	5	8
+Tswafeng	2230	975	5	8
+Thulani	2362	1412	5	3
+Thulamahashi	2275	1199	6	3
+Steelpoort	2269	206	5	8
+Sheepmoor	283	299	5	8
+Hlengesha	1251	1540	6	8
+Schoemansdal	1291	1510	7	8
+Sabie	1900	780	6	8
+Rooiboklaagte B	2338	1059	5	8
+Pilgrim’s Rest	2095	753	5	8
+Penge	2613	288	5	3
+Oakley	2073	1229	6	8
+New Forest A	2255	1119	5	3
+Mbombela	1525	969	8	8
+Mpakeni	1514	1261	5	8
+Morolaneng	2244	975	6	8
+Moloro	2388	980	5	8
+Middelplaas	1282	1551	6	8
+Merry Pebble Stream	2234	1219	6	3
+Meetse	2147	1342	5	3
+Maviljan A	2152	1088	6	8
+Matsulu	1477	1357	7	8
+Marite	2028	1112	6	8
+Manguzi	9	2751	6	2
+Malelane	1505	1509	6	8
+Magogeni	1212	1608	6	8
+Madyembeni	2230	1028	6	8
+Madras A	2009	1148	6	8
+Machadodorp	1331	250	6	8
+Lydenburg	1904	444	7	8
+Luphisi	1594	1279	5	8
+Ludlow	2331	1279	6	3
+Lothair	611	435	6	8
+Masakeng	2181	1048	5	8
+eMbangweni	860	783	5	8
+Lillydale	2134	1369	6	3
+Emtfuntini	1316	1637	6	8
+Komatipoort	1567	1955	7	8
+Justicia	2120	1413	6	3
+Embhojeni	1282	1479	6	8
+Hundzukani	2081	1415	5	3
+Hoedspruit	2649	953	6	3
+Hluvukani	2355	1341	6	3
+Hectorspruit	1559	1684	5	8
+Hazyview	1956	1128	6	8
+Graskop	2069	842	6	8
+Ga-Maotole	2395	992	6	3
+Ga-Boelang	2401	968	5	8
+Elandshoek	1501	712	5	8
+Dwarsloop	2205	1103	7	3
+Dullstroom	1583	106	6	8
+Driekoppies	1302	1564	6	8
+Driefontein	35	436	7	8
+Chrissiesmeer	720	214	6	8
+Carolina	931	115	7	8
+Camden	399	89	4	8
+Calcutta	2017	1235	7	8
+Burgersfort	2324	329	6	8
+Mhlambanyatsi	1338	1516	6	8
+Bosfontein	1258	1618	6	8
+Bosbokrand	2164	1067	5	8
+Belfast	1310	35	7	8
+Barberton	1212	1053	7	8
+eManzana	1046	563	6	8
+Arthur’s Seat	2349	1022	5	8
+eMvelo	375	662	6	8
+Allandale A	2290	1276	5	3
+Hlanganani	2041	1170	7	8
+Acornhoek	2412	1095	7	3
+Marloth Park	1635	1785	5	8
+Tjakastad	1011	823	6	8
+Lukwatini	945	823	7	8
+Mkhuhlu	2012	1238	7	8
+Kamaqhekeza	1330	1863	7	8
+Skoonplaas	1243	1636	5	8
+Shatale	2204	1047	6	8
+Praktiseer	2416	317	7	3
+Bosoord	1768	331	5	8
+Betty's Goed	746	912	5	8
+Iswepe	159	535	5	8
+Warburton	771	476	5	8
+Ngodwana	1431	679	6	8
+Mapulaneng View	2150	1071	6	8
+Ekulindeni	954	1023	6	8
+Emgwenya	1363	324	6	8
+Kamhlushwa	1336	1683	6	8
+Empuluzu	695	774	6	8
+Tekwane	1522	1146	6	8
+Redhill	739	825	7	8
+Nhlazatje	960	793	7	8
+Mooiplaas	937	879	6	8
+Swalluwnest	768	871	5	8
+Glenmore	735	844	6	8
+Dundonald	753	818	6	8
+Fernie	610	787	6	8
+KwaThandeka	346	678	6	8
+Sidlamafa	1330	1690	6	8
+Matsamo	1281	1614	5	8
+Louieville	1323	1306	5	8
+Hlalakahle	2378	1432	5	8
+Thorndale	2352	1447	4	8
+Seville A	2331	1417	4	8
+Seville B	2323	1445	5	8
+Utlha B	2307	1447	4	8
+Utlha A	2299	1442	5	8
+Hlavekisa	2371	1380	5	8
+Eglington A	2343	1364	5	8
+Humulani	2290	1347	5	8
+Clare C	2351	1327	5	8
+Clare A	2367	1300	5	8
+Eglington B	2326	1317	5	8
+Islington	2376	1267	6	8
+Burlington	2375	1220	6	8
+Edinburgh B	2319	1228	5	8
+Edinburgh A	2310	1180	6	8
+Dumfries C	2253	1308	5	8
+Dumfries A	2229	1322	5	8
+Dumfries B	2234	1295	5	8
+Kumana	2250	1221	6	8
+Thulamahashe	2275	1212	6	8
+Godide	2271	1237	6	8
+New Forest B	2275	1154	6	8
+Dingleydale A	2299	1117	5	8
+Dingleydale B	2323	1136	5	8
+Bolla-Tau	2367	1131	6	8
+Xikhusese	2398	1135	6	8
+Mapaleng B	2385	1125	5	8
+Rooiboklaagte A	2371	1082	5	8
+Tsakani	2381	1051	6	8
+Kgapamadi	2391	1018	6	8
+Mamelodi	2402	1024	5	8
+Mapaleng A	2402	1011	5	8
+Pelindaba	2392	1012	5	8
+New Line	2361	1005	5	8
+Motlamogatsane	2362	1022	5	8
+Ga-Josepha	2332	1026	6	8
+Setlhake	2337	983	5	8
+Graigieburn	2330	996	5	8
+Motlamogale	2303	999	6	8
+Maboke	2275	1018	6	8
+Violetbank D	2263	1016	6	8
+Rivoni	2262	1030	5	8
+Orinoco A	2237	1065	6	8
+Relani	2225	1060	5	8
+Shata	2228	1039	5	8
+Thabakgolo	2200	1032	6	8
+Mafemani	2211	1079	7	8
+Orinoco B	2269	1065	5	8
+Orinoco C	2260	1101	5	8
+Buyisonto	2210	1130	6	8
+Maviljan B	2180	1087	6	8
+Masana	2150	1058	5	8
+Mphenyatsatsi	2162	1044	5	8
+Matsavana	2178	1260	6	8
+Manyakatana	2188	1280	6	8
+Croquet Lawn B	2165	1257	4	8
+Croquet Lawn A	2153	1289	5	8
+Matshaye	2190	1314	5	8
+Khomanani	2162	1310	5	8
+Sabi-Sand Game Reserve	2201	1499	5	8
+Rulani	2116	1378	5	8
+Mabharule	2099	1393	5	8
+Mahlobyanini	2099	1394	6	8
+eMakhazeni B	2049	1372	6	8
+Khokhamoya	2046	1321	6	8
+Kamalamule	2124	1312	6	8
+Malamule	2119	1298	5	8
+Tiyimeleni B	2108	1261	5	8
+Tiyimeleni A	2102	1208	6	8
+Fayini	2078	1299	5	8
+Teka Mahala	2037	1214	5	8
+Mahukule B	1985	1182	5	8
+Jim Brown	2020	1088	5	8
+Sekrepeng	2036	1094	5	8

@@ -1,0 +1,115 @@
+North Carolina
+Alliance	2145	1198	5	0
+Arapahoe	2026	1175	4	0
+Atlantic	1885	1660	4	0
+Atlantic Beach	1699	1260	5	0
+Aurora	2305	1211	4	0
+Avon	2352	2490	5	0
+Ayden	2473	584	6	0
+Bayboro	2143	1230	5	0
+Bayshore	1290	213	5	0
+Beaufort	1718	1338	6	0
+Belhaven	2540	1377	5	0
+Belville	1230	11	5	0
+Bethel	2807	621	5	0
+Beulaville	1924	226	5	0
+Black Creek	2635	67	5	0
+Bogue	1699	963	4	0
+Brices Creek	2056	912	5	0
+Broad Creek	1721	1064	5	0
+Burgaw	1552	74	6	0
+Buxton	2268	2458	5	0
+Cape Carteret	1692	937	5	0
+Carolina Beach	1035	106	6	0
+Castle Hayne	1356	100	5	0
+Cedar Point	1688	928	5	0
+Chocowinity	2513	899	5	0
+Columbia	2918	1748	5	0
+Elm City	2807	137	5	0
+Elroy	2343	91	6	0
+Emerald Isle	1678	1049	5	0
+Fairfield Harbour	2077	1036	5	0
+Farmville	2595	415	6	0
+Fremont	2545	25	5	0
+Gloucester	1726	1459	4	0
+Goldsboro	2385	7	7	0
+Grantsboro	2140	1158	4	0
+Greenevers	1822	73	4	0
+Greenville	2613	634	7	0
+Grifton	2373	563	5	0
+Half Moon	1826	541	6	0
+Hampstead	1368	289	6	0
+Harkers Island	1695	1441	5	0
+Hatteras	2219	2310	4	0
+Havelock	1879	1099	7	0
+Hightsville	1270	68	5	0
+Holly Ridge	1495	445	5	0
+Jacksonville	1754	570	7	0
+James City	2089	965	6	0
+Kenansville	1962	38	5	0
+Kings Grant	1263	136	6	0
+Kinston	2263	418	7	0
+Kirkland	1300	212	4	0
+Kure Beach	997	93	5	0
+La Grange	2307	212	5	0
+Manns Harbor	2886	2237	5	0
+Manteo	2908	2324	5	0
+Masonboro	1179	153	6	0
+Maury	2482	414	5	0
+Maysville	1905	769	5	0
+Morehead City	1723	1274	6	0
+Murraysville	1296	153	6	0
+Myrtle Grove	1135	118	6	0
+Nags Head	2957	2376	5	0
+Nashville	2975	34	6	0
+Neuse Forest	1964	1055	5	0
+New Bern	2108	956	7	0
+Newport	1787	1141	6	0
+North Topsail Beach	1490	568	5	0
+Ocracoke	2115	2019	5	0
+Ogden	1272	181	6	0
+Oriental	2031	1307	5	0
+Peletier	1730	916	4	0
+Pikeville	2497	18	4	0
+Pine Knoll Shores	1697	1187	5	0
+Pinetops	2788	362	5	0
+Piney Green	1718	687	6	0
+Pink Hill	2055	254	4	0
+Plymouth	2867	1251	5	0
+Princeville	2890	468	5	0
+Pumpkin Center	1792	628	5	0
+Richlands	1899	453	5	0
+River Bend	2069	853	5	0
+River Road	2507	1009	6	0
+Robersonville	2825	751	5	0
+Rocky Point	1435	112	5	0
+Rocky Mount	2938	209	7	0
+Roper	2878	1385	4	0
+Sea Breeze	1063	109	5	0
+Seagate	1209	156	6	0
+Sharpsburg	2867	171	5	0
+Silver Lake	1149	86	6	0
+Skippers Corner	1339	97	5	0
+Sneads Ferry	1553	603	5	0
+Snow Hill	2452	319	5	0
+Stantonsburg	2607	177	5	0
+Surf City	1427	454	5	0
+Swanquarter	2406	1671	4	0
+Swansboro	1688	881	5	0
+Tarboro	2897	464	6	0
+Trent Woods	2082	914	6	0
+Trenton	2067	647	4	0
+Vanceboro	2309	846	5	0
+Wallace	1736	5	6	0
+Walnut Creek	2307	135	5	0
+Wanchese	2843	2361	5	0
+Washington	2547	948	6	0
+Williamston	2855	944	6	0
+Wilmington	1236	54	8	0
+Wilson	2721	84	7	0
+Windsor	2998	1054	6	0
+Windsor	2553	639	5	0
+Winterville	2529	599	6	0
+Wrightsboro	1288	79	6	0
+Wrightsville Beach	1209	204	5	0
+Northchase	1308	123	6	0

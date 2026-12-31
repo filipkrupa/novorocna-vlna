@@ -1,0 +1,35 @@
+Altai Krai	Novosibirsk Oblast	Pavlodar Region
+Sharbaqty	1491	156	0	2
+Zav’yalovo	1838	2919	6	0
+Yarovoye	1927	575	7	0
+Volchikha	1020	2361	6	0
+Verkh-Suyetka	2304	2048	5	0
+Ust’yanka	2453	743	5	0
+Uglovskoye	361	2190	6	0
+Tabuny	1775	791	6	0
+Slavgorodskoye	2021	644	5	0
+Slavgorod	2000	647	7	0
+Severka	1133	1283	5	0
+Rodino	1498	2203	6	0
+Polovinnoye	2757	1243	5	1
+Podsosnovo	2372	918	5	0
+Pankrushikha	2829	2349	6	0
+Novoyegor’yevskoye	758	2895	0	0
+Novopeschanoye	2409	521	5	0
+Nikolayevka	926	1416	5	0
+Gal’bshtadt	2227	987	5	0
+Mikhaylovskoye	822	1721	6	0
+Malinovoye Ozero	675	1782	6	0
+Kulunda	1565	939	6	0
+Krasnozërskoye	2986	1240	6	1
+Klyuchi	1253	1169	6	0
+Khabary	2627	1537	6	0
+Karasuk	2740	44	7	1
+Grishkovka	2149	751	5	0
+Bursol’	2168	443	5	0
+Burla	2340	335	6	0
+Blagoveshchenka	1834	1875	6	0
+Bayevo	2271	2779	6	0
+Bastan	859	1474	5	0
+Kusak	2224	934	5	0
+Stepnoye Ozero	1779	1856	6	0

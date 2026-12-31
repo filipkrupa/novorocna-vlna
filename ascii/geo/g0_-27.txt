@@ -1,0 +1,94 @@
+Carchi	Esmeraldas	Imbabura	Manabí	Nariño	Pichincha	Santo Domingo de los Tsáchilas
+Tumaco	1791	2207	7	4
+San José	1697	2755	5	4
+Salahonda	2041	2341	6	4
+Payán	1766	2817	5	4
+Mosquera	2509	2549	6	4
+El Charco	2481	2890	7	4
+Bocas de Satinga	2348	2674	0	4
+Barbacoas	1672	2860	6	4
+La Tola	2399	2811	6	4
+Bolívar	446	956	0	1
+Viche	658	1459	0	1
+Valdez	1249	2017	6	1
+Urcuquí	418	2805	0	2
+Tupigachi	77	2819	0	5
+Tumbabiro	461	2808	0	2
+Tonchigüe	828	1054	0	1
+Tocachi	44	2711	0	5
+Timbiré	959	2135	0	1
+Telembí	808	2072	0	1
+La Bocana	860	1125	0	1
+Selva Alegre	932	2140	0	1
+Cuellaje	398	2473	0	2
+San Vicente de Pusir	493	2954	0	0
+Playa de Oro	876	2205	0	1
+San Roque	302	2767	0	2
+San Lorenzo de Esmeraldas	1286	2165	7	1
+San Juan de Ilumán	273	2766	0	2
+San José de Quichinche	237	2711	0	2
+Chamanga	269	1045	0	1
+San Gregorio	528	1030	0	1
+San Francisco de Onzole	887	1922	0	1
+San Blas	412	2795	0	2
+San Antonio	333	2830	0	2
+Salima	324	1036	0	1
+Rosa Zarate	328	1526	7	1
+Rocafuerte	1067	1626	0	1
+Río Verde	1073	1587	0	1
+Quiroga	283	2715	0	2
+Quingue	718	906	0	1
+Perucho	110	2576	0	5
+Pedro Vicente Maldonado	85	1949	0	5
+Pedernales	72	948	6	3
+Pacto	142	2233	0	5
+Pablo Arenas	501	2808	0	2
+Otavalo	235	2738	7	2
+San Francisco de Natabuela	338	2806	0	2
+Muisne	610	981	6	1
+Montalvo	1050	1688	0	1
+Mira	551	2960	0	0
+Malimpia	414	1571	0	1
+Maldonado	1070	2091	0	1
+Majua	704	1471	0	1
+La Unión	810	1134	0	1
+La Merced de Buenos Aires	618	2683	0	2
+La Esperanza	298	2881	0	2
+La Concordia	8	1605	0	6
+Concepción	605	2873	0	0
+Imantag	357	2751	0	2
+Ibarra	349	2875	8	2
+Uimbí	958	2228	0	1
+Galera	817	954	0	1
+Esmeraldas	959	1346	8	1
+Doctor Miguel Egas Cabezas	250	2756	0	2
+Daule	406	987	0	1
+Cube	574	1356	0	1
+Cotacachi	299	2734	6	2
+Concepción	1037	2171	0	1
+Cojimíes	366	964	0	3
+Yerbero	585	1516	0	1
+Chumundé	831	1581	0	1
+Chontaduro	931	1564	0	1
+Chinca	771	1432	0	1
+Cayambe	41	2854	7	5
+Carondelet	1126	2238	0	1
+Cahuasquí	514	2787	0	2
+Borbón	1088	2010	0	1
+Pampanal de Bolívar	1353	2106	5	1
+Atuntaqui	328	2781	6	2
+Camarones	854	2035	0	1
+Atacames	869	1152	0	1
+Anchayacu	955	1941	0	1
+Lagarto	1043	1720	0	1
+Colón Eloy del María	1019	2090	0	1
+Puerto Quito	121	1746	0	5
+Salinas	494	2869	0	2
+San José de Chaltura	354	2805	0	2
+Vacas Galindo	304	2433	0	2
+Tabacundo	48	2780	0	5
+Tonsupa	890	1190	0	1
+La Dolorasa del Priorato	385	2891	0	2
+Chontaduro	736	1243	0	1
+Valdez	984	2106	0	1
+Santo Domingo de Onzole	799	1930	0	1

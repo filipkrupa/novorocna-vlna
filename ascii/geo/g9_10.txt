@@ -1,0 +1,49 @@
+Asyut	Beni Suweif	Cairo	Faiyum	Giza	Minya	Red Sea	Suez
+Zaafarana	2110	2660	7	6
+Ţāmiyah	2476	961	7	3
+Sumusţā as Sulţānī	1917	850	7	1
+Sumusţā al Waqf	1921	854	7	1
+Sinnūris	2413	866	8	3
+Samālūţ	1312	710	8	5
+Maţāy	1419	779	7	5
+Manfalūţ	313	970	8	0
+Mallawī	733	841	8	5
+Maghāghah	1648	841	8	5
+6th of October City	2817	1050	8	4
+Iţsā	2238	789	7	3
+Ihnāsyā al Madīnah	2090	943	7	1
+Ihnāsīyah	2093	1020	7	1
+Ibshawāy	2359	681	7	3
+Ḩalwān	2841	1301	8	2
+Dayrūţ	556	811	8	0
+Dayr Mawās	641	850	7	5
+Būsh	2148	1127	8	1
+Bibā	1924	985	7	1
+Banī ‘Ubayd	952	781	7	5
+Banī Suwayf	2074	1098	8	1
+Banī Mazār	1495	805	8	5
+Al ‘Ayn as Sukhnah	2589	2336	7	7
+Aţfīḩ	2407	1253	7	4
+Assiut	181	1184	9	0
+Suez	2974	2526	9	7
+As Sāḩil	63	1344	7	0
+Aş Şaff	2565	1281	7	4
+Al Wāsiţah	2338	1206	7	3
+Al Qūşīyah	440	817	7	0
+Minya	1092	758	8	5
+Al ‘Idwah	1699	767	7	5
+Al Ḩawāmidīyah	2900	1250	8	4
+Al Fayyum	2310	842	9	3
+Al Fashn	1823	899	8	1
+Al Badrashayn	2850	1267	7	4
+Al ‘Ayyāţ	2620	1258	7	4
+Abū Tīj	45	1318	8	0
+Abū Qurqāş	930	838	7	5
+Abū an Numrus	2950	1200	7	4
+Abnūb	269	1152	8	0
+Banī Suwayf al Jadīdah	2033	1114	7	6
+An Nāşirīyah	206	1196	7	0
+Ain Sukhna	2600	2317	7	7
+Al-Minyā al-Jadīdah	1086	815	6	5
+Yūsuf aṣ-Ṣiddīq	2385	557	7	3
+New Bani Sewif City	2036	1118	7	1

@@ -1,0 +1,19 @@
+Neuquen	Rio Negro
+Villa Regina	2904	1916	7	1
+Valcheta	1320	2837	5	1
+Sierra Colorada	1414	1243	5	1
+Senillosa	2986	567	6	0
+Ministro Ramos Mexía	1493	1739	5	1
+Maquinchao	751	297	5	1
+Mainqué	2936	1694	5	1
+Los Menucos	1156	913	6	1
+Ingeniero Luis A. Huergo	2929	1762	6	1
+General Roca	2967	1417	7	1
+General Enrique Godoy	2921	1842	6	1
+El Cuy	2074	657	4	1
+Chimpay	2835	2854	6	1
+Chichinales	2885	2058	6	1
+Cervantes	2946	1606	6	1
+Paso Córdova	2893	1373	4	1
+Barrio Chacra Monte	2949	1364	5	1
+Barrio Costa Oeste	2972	1159	5	1

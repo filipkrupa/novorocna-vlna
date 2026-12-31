@@ -1,0 +1,14 @@
+Inner Mongolia	Zabaykalskiy (Transbaikal) Kray
+Shiwei	333	2900	0	0
+Zhireken	1826	306	6	1
+Vershino-Shakhtaminskiy	299	888	5	1
+Ust’-Karsk	1700	1800	5	1
+Sretensk	1249	709	6	1
+Shelopugino	652	562	5	1
+Nerchinskiy Zavod	308	2617	5	1
+Mogocha	2740	2769	6	1
+Kokuy	1208	553	6	1
+Klyuchevskiy	2533	2458	5	1
+Gazimurskiy Zavod	550	1329	5	1
+Davenda	2554	2318	5	1
+Chernyshevsk	1522	17	6	1

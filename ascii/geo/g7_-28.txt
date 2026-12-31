@@ -1,0 +1,68 @@
+Artemisa	Havana	Isla de la Juventud	Matanzas Province	Mayabeque	Pinar del Río
+Viñales	1619	293	7	5
+Varadero	2157	2756	7	3
+Unión de Reyes	1795	2463	7	3
+Tarará	2175	1793	6	1
+Soroa	1798	987	6	0
+Santiago de las Vegas	1970	1613	7	1
+Santa Cruz del Norte	2154	2077	6	4
+San Nicolás de Bari	1784	2087	6	4
+San Miguel del Padrón	2095	1673	8	1
+San Luis	1278	239	6	5
+San Juan y Martínez	1280	160	0	5
+San José de las Lajas	1961	1848	7	4
+San Francisco de Paula	2063	1704	5	1
+San Diego de Los Baños	1647	632	5	5
+San Cristobal	1717	944	7	0
+San Antonio de los Baños	1889	1494	7	0
+Regla	2126	1669	7	1
+Quivicán	1823	1644	6	4
+Playa Baracoa	2046	1433	6	0
+Pinar del Río	1416	303	8	5
+Perico	1769	2982	7	3
+Pedro Betancourt	1728	2711	7	3
+Nueva Paz	1762	2244	0	4
+Nueva Gerona	888	1193	7	2
+Minas de Matahambre	1587	54	7	5
+Melena del Sur	1788	1849	0	4
+Matanzas	2044	2417	8	3
+Mariel	1990	1246	7	0
+Madruga	1910	2143	7	4
+Los Palacios	1588	752	7	5
+Limonar	1950	2589	7	3
+Leader	2033	1750	6	1
+La Salud	1874	1580	7	4
+La Palma	1748	445	0	5
+Havana	2133	1617	9	1
+Puerto Esperanza	1769	268	5	5
+La Casualidad	2000	1783	6	4
+Jovellanos	1805	2808	7	3
+Jaruco	2044	1991	7	4
+Jamaica	1976	1831	6	4
+Jagüey Grande	1526	2871	7	3
+Güira de Melena	1797	1493	7	0
+Güines	1838	1973	7	4
+Guara	1810	1797	0	4
+Guanajay	1926	1313	7	0
+Guanabo	2168	1863	6	1
+Guanabacoa	2125	1699	8	1
+Mañalich	1811	1853	0	4
+Fontanar	2024	1592	8	1
+Corojal	1961	796	4	0
+Consolación del Sur	1505	487	7	5
+Cojímar	2165	1699	7	1
+Cárdenas	2036	2794	7	3
+Candelaria	1739	1040	6	0
+Campo Florido	1812	2998	6	3
+Caimito	1952	1402	0	0
+Cabañas	1979	1078	6	0
+Bolondrón	1763	2552	6	3
+Bejucal	1928	1611	6	4
+Bauta	1982	1452	7	0
+Batabanó	1717	1710	6	4
+Bahía Honda	1903	840	7	0
+Artemisa	1814	1242	7	0
+Arroyo Naranjo	2038	1623	8	1
+Alquízar	1805	1416	6	0
+Alacranes	1767	2432	6	3
+Australia	1499	2864	6	3

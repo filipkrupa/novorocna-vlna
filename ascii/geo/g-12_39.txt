@@ -1,0 +1,23 @@
+Western Australia
+Youngs	983	517	4	0
+Wagin	2691	343	5	0
+Mount Barker	1369	666	5	0
+Lake Grace	2897	1465	4	0
+Kojonup	2169	159	5	0
+Kendenup	1518	625	5	0
+Katanning	2312	558	5	0
+Gnowangerup	2063	1009	4	0
+Denmark	1039	353	5	0
+Albany	973	884	7	0
+Yakamia	996	878	5	0
+Gledhow	994	827	5	0
+Milpara	1013	865	5	0
+Willyung	1057	880	4	0
+Warrenup	1024	847	4	0
+Mount Clarence	976	893	4	0
+Mount Melville	978	871	5	0
+Lockyer	994	859	5	0
+McKail	1015	830	5	0
+Centennial Park	985	881	5	0
+Robinson	971	834	4	0
+Ocean Beach	986	290	5	0

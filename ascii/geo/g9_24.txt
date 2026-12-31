@@ -1,0 +1,67 @@
+Haryana	Punjab	Rajasthan
+Suratgarh	2322	1900	7	2
+Sūjāngarh	700	2467	8	2
+Karanpur	2840	1455	7	2
+Sri Dūngargarh	1096	2009	7	2
+Sardārshahr	1441	2491	7	2
+Sangariā	2799	2467	7	2
+Rāwatsār	2267	2403	7	2
+Ratangarh	1081	2619	7	2
+Rānia	2525	2837	7	0
+Rāmgarh	1171	2980	7	2
+Rājaldesar	1028	2474	7	2
+Rāisinghnagar	2536	1449	7	2
+Pilibangan	2450	2101	7	2
+Phalodi	131	368	7	2
+Padampur	2709	1625	6	2
+Nokha	562	1471	7	2
+Nohar	2183	2771	7	2
+Napāsar	961	1559	7	2
+Nāgaur	202	1734	8	2
+Mūndwa	63	1823	6	2
+Meethari Marwar	576	2687	6	2
+Mandi Dabwāli	2966	2700	7	0
+Makrāna	44	2724	7	2
+Losal	400	2917	7	2
+Lādnūn	653	2400	7	2
+Kuchāman	147	2857	7	2
+Kolāyat	838	960	6	2
+Kālānwāli	2836	2972	7	0
+Jasrāsar	707	1813	6	2
+Hanumāngarh	2582	2329	8	2
+Sri Ganganagar	2920	1875	8	2
+Fatehpur	995	2956	7	2
+Ellenabad	2453	2661	7	0
+Dīdwāna	401	2575	7	2
+Deshnoke	798	1343	6	2
+Dabwāli	2949	2738	7	0
+Chūru	1304	2967	8	2
+Chhāpar	819	2439	7	2
+Borāwar	24	2676	7	2
+Bikaner	1018	1315	9	2
+Bīdāsar	836	2318	7	2
+Bhuma	783	2933	6	2
+Bhādāsar	1315	2290	7	2
+Berīwāla	1705	642	6	2
+Basni	172	1645	7	2
+Anūpgarh	2191	1209	7	2
+Ratannagar	1213	2955	6	2
+Rāman	2950	2979	7	1
+Gajsinghpur	2660	1440	6	2
+Sadulshahar	2909	2176	7	2
+7LC	2403	1603	5	2
+Chenar Village	202	1760	6	2
+Kesrisinghpur	2948	1621	6	2
+3 b	2942	1845	5	2
+4 Arm (Kharwali)	1749	1067	5	2
+1 Arm (Surjanwali)	1747	1142	5	2
+Mailsi	2801	174	8	1
+Khairpur Tamewah	2581	238	7	1
+Hasilpur	2692	546	8	1
+Harunabad	2612	1138	8	1
+Fort Abbas	2193	855	7	1
+Faqirwali	2468	1035	7	1
+Dunga Bunga	2750	1243	7	1
+Dinan Bashnoian Wala	2766	1266	6	1
+Chishtian	2797	858	8	1
+Bahawalnagar	2998	1253	8	1

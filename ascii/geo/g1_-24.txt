@@ -1,0 +1,10 @@
+Casanare Department	Vichada Department
+Villanueva	2283	33	7	0
+Trinidad	2408	338	6	0
+Santa Rosalia	2134	1138	5	1
+San Luis de Palenque	2421	268	5	0
+Pore	2728	7	6	0
+Paz de Ariporo	2881	108	7	0
+Orocué	1790	661	5	0
+La Primavera	2491	1591	6	1
+Cumaribo	1446	2201	7	1

@@ -1,0 +1,6 @@
+Erongo Region
+Uis	2782	2866	5	0
+Swakopmund	1322	2527	7	0
+Henties Bay	1884	2284	6	0
+Arandis	1583	2974	6	0
+Walvis Bay	1043	2505	7	0

@@ -1,0 +1,33 @@
+Aceh
+Tangse	2014	2915	0	0
+Sigli	2385	2961	6	0
+Seulimeum	2362	2576	0	0
+Sabang	2890	2316	7	0
+Padangtiji	2374	2844	0	0
+Montasik	2503	2423	0	0
+Lhoong	2267	2250	0	0
+Lhoknga	2477	2245	0	0
+Lhokkruet	1880	2401	0	0
+Laweueng	2515	2847	0	0
+Lampuyang	2670	2135	0	0
+Lamno	2090	2373	0	0
+Kruengraya	2590	2514	0	0
+Calang	1631	2575	0	0
+Banda Aceh	2542	2333	8	0
+Drien Rampak	1311	2958	0	0
+Luthu	2314	2403	0	0
+Indrapuri	2477	2417	0	0
+Angan	2606	2391	0	0
+Lampuuk	2571	2390	0	0
+Sibreh	2519	2373	0	0
+Mata Ie	2528	2335	0	0
+Keumala	2249	2924	0	0
+Kalde Panga	1556	2715	0	0
+Lageun	1694	2530	0	0
+Blang Dalam	1896	2620	0	0
+Peukanbada	2536	2228	0	0
+Tiro	2192	2937	0	0
+Lampoih	2318	2986	0	0
+Caloue	2315	2971	0	0
+Lambaro	2556	2344	0	0
+Pidie	2363	2940	0	0

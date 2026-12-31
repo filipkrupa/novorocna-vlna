@@ -1,0 +1,26 @@
+Aimeliik	Airai	Angaur	Kayangel	Koror	Melekeok	Ngaraard	Ngarchelong	Ngardmau	Ngatpang	Ngchesar	Ngeremlengui	Ngiwal	Peleliu
+Ngermid Hamlet	1340	2502	5	4
+Ngerbeched Hamlet	1332	2476	5	4
+Koror	1340	2473	6	4
+Idid Hamlet	1343	2484	4	4
+Ngerchemai Hamlet	1350	2489	5	4
+Ulimang	1624	2642	4	6
+Meketii Hamlet	1347	2483	4	4
+Ngerekebesang Hamlet	1354	2446	4	4
+Meyungs Hamlet	1354	2460	5	4
+Melekeok Village	1496	2637	4	5
+Ngereklmadel	1488	2486	0	9
+Iyebukel Hamlet	1349	2486	4	4
+Imeong Hamlet	1531	2527	3	11
+Ngchesar Hamlet	1469	2610	4	10
+Ngerkeai	1555	2636	4	12
+Ngerkeseuaol Hamlet	1343	2489	4	4
+Mengellang	1696	2631	4	7
+Angaur State	906	2130	4	2
+Kayangel	2082	2717	4	3
+Kloulklubed	1042	2256	4	13
+Ngetkib	1365	2515	3	1
+Ngchemiangel	1446	2477	4	0
+Ngardmau	1610	2574	4	8
+Koror Town	1343	2479	6	4
+Ngerulmud	1501	2624	0	5

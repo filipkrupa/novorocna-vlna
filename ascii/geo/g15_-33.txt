@@ -1,0 +1,72 @@
+Minnesota	North Dakota	South Dakota
+Ada	2300	2485	5	0
+Appleton	197	2980	5	0
+Barnesville	1652	2580	5	0
+Breckenridge	1264	2412	5	0
+Browns Valley	595	2167	4	0
+Crookston	2774	2392	6	0
+Dilworth	1877	2297	6	0
+East Grand Forks	2930	1975	6	0
+Fergus Falls	1283	2922	6	0
+Fertile	2536	2720	5	0
+Glyndon	1875	2421	5	0
+Graceville	569	2565	4	0
+Halstad	2352	2171	4	0
+Hawley	1881	2683	5	0
+Lake Park	1886	2906	5	0
+Madison	10	2804	5	0
+Moorhead	1874	2230	7	0
+Oakport	1932	2221	5	0
+Ortonville	305	2555	5	0
+Pelican Rapids	1571	2917	5	0
+Red Lake Falls	2882	2726	5	0
+Sabin	1780	2347	4	0
+Twin Valley	2260	2741	5	0
+Ulen	2079	2741	4	0
+Wheaton	804	2501	5	0
+Casselton	1901	1789	5	1
+Cooperstown	2444	876	5	1
+Edgeley	1359	284	4	1
+Ellendale	1003	473	5	1
+Enderlin	1623	1399	5	1
+Fargo	1877	2210	8	1
+Finley	2514	1164	4	1
+Forman	1108	1364	4	1
+Fort Totten	2980	7	5	1
+Grand Forks	2925	1967	7	1
+Gwinner	1226	1337	5	1
+Hankinson	1070	2098	5	1
+Harwood	1979	2119	5	1
+Hatton	2640	1547	5	1
+Hillsboro	2404	1938	5	1
+Horace	1759	2096	5	1
+Jamestown	1911	292	6	1
+Kindred	1649	1983	5	1
+LaMoure	1357	705	5	1
+Larimore	2907	1373	5	1
+Lidgerwood	1076	1848	4	1
+Lisbon	1442	1319	5	1
+Mapleton	1889	1947	5	1
+Mayville	2498	1675	5	1
+Milnor	1259	1544	4	1
+Northwood	2734	1433	5	1
+Oakes	1139	910	5	1
+Portland	2498	1630	4	1
+Reiles Acres	1923	2135	4	1
+Sheldon	1586	1509	3	1
+Thompson	2774	1890	5	1
+Valley City	1923	997	6	1
+Wahpeton	1265	2394	6	1
+West Fargo	1875	2100	7	1
+Aberdeen	465	514	7	2
+Britton	792	1249	5	2
+Goodwill	567	1930	4	2
+Groton	447	901	5	2
+Leola	723	59	4	2
+Milbank	219	2364	5	2
+Sisseton	665	1950	5	2
+Veblen	863	1712	4	2
+Waubay	332	1695	4	2
+Webster	332	1480	5	2
+Wilmot	409	2142	4	2
+Grand Forks Air Force Base	2955	1613	5	1

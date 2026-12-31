@@ -1,0 +1,24 @@
+Chumphon	Prachuap Khiri Khan	Surat Thani
+Don Sak	317	692	6	2
+Thung Tako	1110	83	0	0
+Tha Sae	1665	173	0	0
+Thap Sakae	2500	622	0	1
+Tha Chang	264	192	0	2
+Tha Chana	572	166	0	2
+Surat Thani	140	333	8	2
+Sawi	1237	109	0	0
+Prachuap Khiri Khan	2821	784	7	1
+Tha Kham	111	232	7	2
+Pathio	1709	318	0	0
+Lang Suan	946	78	6	0
+Lamae	768	93	0	0
+Kanchanadit	166	470	0	2
+Chumphon	1496	180	7	0
+Chaiya	386	199	6	2
+Ko Samui	536	936	7	2
+Ban I Let	1382	237	6	0
+Bang Saphan Noi	2075	442	0	1
+Bang Saphan	2213	512	6	1
+Ko Pha Ngan	719	995	0	2
+Ko Pha Ngan	758	1029	6	2
+Koh Tao	1098	838	5	2

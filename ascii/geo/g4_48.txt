@@ -1,0 +1,28 @@
+Agana Heights	Agat	Asan	Barrigada	Chalan Pago-Ordot	Dededo	Hagatna	Inarajan	Mangilao	Merizo	Mongmong-Toto-Maite	Piti	Rota	Santa Rita	Sinajana	Talofofo	Tamuning	Tinian	Umatac	Yigo	Yona
+Piti Village	1463	693	5	11
+Santa Rita Village	1386	672	6	13
+Sinajana Village	1463	754	5	14
+Talofofo Village	1355	758	5	15
+Tamuning-Tumon-Harmon Village	1488	781	7	16
+Umatac Village	1298	663	5	18
+Yigo Village	1536	889	7	19
+Yona Village	1410	777	6	20
+Merizo Village	1266	669	5	9
+Inarajan Village	1274	748	5	7
+Agana Heights Village	1466	748	6	0
+Chalan Pago-Ordot Village	1447	759	6	4
+Barrigada Village	1469	799	6	3
+Agat Village	1383	660	5	1
+Asan-Maina Village	1472	717	5	2
+Dededo Village	1518	839	7	5
+Hagåtña	1476	749	5	6
+Mangilao Village	1448	801	6	8
+Mongmong-Toto-Maite Village	1469	782	6	10
+Hagåtña Village	1473	758	5	6
+Adacao	1492	845	5	8
+Anao	1529	918	5	19
+Apra Harbor	1428	653	5	13
+Chaguian	1572	881	5	19
+Ipan	1354	767	5	15
+Songsong	2140	1141	4	12
+San Jose Village	2968	1620	6	17

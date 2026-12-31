@@ -1,0 +1,184 @@
+Arizona	Baja California	California	Sonora
+Nuevo Uruapan	73	1292	5	1
+Venustiano Carranza	402	1108	5	1
+Lázaro Cárdenas	527	1069	6	1
+Camalú	844	938	6	1
+Licenciado Gustavo Díaz Ordaz	975	844	5	1
+Héroes de la Independencia	1611	1110	5	1
+Uruapan	1623	560	4	1
+Villa de Juárez	1969	345	5	1
+Francisco Zarco	2095	428	5	1
+Primo Tapia	2221	84	6	1
+Progreso	2582	1416	6	1
+Santa Isabel	2631	1430	7	1
+Ciudad Coahuila	2194	2000	6	1
+Doctor Alberto Oviedo Mota	2228	1832	6	1
+Colonia Venustiano Carranza	2230	1832	6	1
+Ciudad Guadalupe Victoria	2289	1897	6	1
+Estación Pescaderos	2311	1862	5	1
+Delta	2355	1804	6	1
+Ejido Tehuantepec	2550	1970	5	1
+Colonia Pólvora	2549	1809	4	1
+Ejido Sinaloa	2546	1729	5	1
+Ejido Tamaulipas	2550	1768	4	1
+Poblado Puente Treviño	2595	2015	4	1
+Benito Juárez	2568	2004	6	1
+Ejido Irapuato	2594	1875	4	1
+Islas Agrarias Grupo B	2600	1729	5	1
+Islas Agrarias Grupo A	2611	1669	5	1
+Zaragoza Segunda Sección	2600	1467	5	1
+San Vicente	1326	752	6	1
+Tecolotes	2567	2017	6	1
+Tecate	2566	368	7	1
+San Quintín	572	1054	6	1
+San Luis Río Colorado	2456	2230	8	3
+San Felipe	1025	2158	6	1
+Mexicali	2628	1546	9	1
+Rodolfo Sánchez Taboada	1723	428	7	1
+Los Algodones	2700	2267	6	1
+La Rumorosa	2526	945	5	1
+Lagunitas	2320	2104	5	3
+Ensenada	1871	399	8	1
+El Sauzal de Rodríguez	1895	307	6	1
+El Rosario de Arriba	60	1276	5	1
+Golfo de Santa Clara	1689	2505	6	3
+Ejido Yucatán	2605	1907	5	1
+Ejido Toluca	2430	1917	5	1
+Ejido Tabasco	2562	2074	5	1
+Ejido Tlaxcala	2446	1887	5	1
+Ejido Sonora	2287	1768	5	1
+Ejido San Luis Potosí	2509	1871	5	1
+Ejido Saltillo	2424	1875	5	1
+Ejido Quintana Roo	2469	1916	5	1
+Puebla	2566	1646	6	1
+Ejido Plan de Ayala	2220	1968	5	1
+Nuevo León	2410	1811	5	1
+Michoacán de Ocampo	2466	1692	5	1
+Ejido Mezquital	2498	2110	5	1
+Ejido México	2514	2024	4	1
+Ejido Mérida	2660	2081	4	1
+Ejido Lázaro Cárdenas	2606	1980	5	1
+Ejido Jiquilpan	2501	1936	5	1
+Poblado Janitzio	2528	2146	4	1
+Ejido Jalapa	2466	1802	4	1
+Islita	2385	2133	5	3
+Independencia	2250	2075	5	3
+Ejido Hermosillo	2512	2077	6	1
+Ejido Vicente Guerrero	2396	1859	5	1
+Ejido Guanajuato	2518	1662	5	1
+Ejido Guadalajara	2546	2134	4	1
+El Porvenir	2077	375	5	1
+Ejido Durango	2248	1748	5	1
+Ejido Distrito Federal	2494	1962	5	1
+Ejido Chihuahua	2487	1760	4	1
+El Descanso	2205	97	4	1
+Vicente Guerrero	731	1011	6	1
+Playas de la Vicente Guerrero	683	1017	4	1
+Colonia la Puerta	2329	1669	5	1
+Ejido Plan Nacional Agrario	1078	2114	4	1
+Ampliación Ejido Lázaro Cárdenas	2426	12	4	1
+Jesús Sansón Flores	2442	1627	4	1
+Poblado Alfredo V. Bonfil	2342	1931	4	1
+Poblado Lázaro Cárdenas (La Veintiocho)	2373	1935	5	1
+Venustiano Carranza	2167	102	4	1
+Ricardo Mazón Guerrero (Colonia Baja California 	2241	1896	5	1
+Ejido Doctor Alberto Oviedo Mota (El Indiviso)	2024	2016	5	1
+Colonia Francisco Santana Peralta	2681	2246	4	1
+San Luis	2432	46	6	1
+Las Delicias	2409	56	6	1
+Ejido Javier Rojo Gómez	2494	178	5	1
+Ejido Ojo de Agua	2476	211	5	1
+Valle Bonito	2426	117	4	1
+Santa Fe	680	1024	5	1
+Terrazas del Valle	2487	173	7	1
+Villa del Prado 2da Sección	2424	28	6	1
+Villa del Campo	2508	262	6	1
+El Niño	2508	208	6	1
+Maclovio Rojas	2473	197	6	1
+Lomas de Santa Anita	2543	349	6	1
+Benito García (El Zorrillo)	1671	489	6	1
+Emiliano Zapata	754	997	6	1
+Ciudad Coahuila (Kilómetro Cincuenta y Siete)	2196	1998	6	1
+Cereso del Hongo	2484	749	6	1
+Colonia Lomas de San Ramón (Triquis)	702	997	6	1
+Colonia Nueva Era	507	1078	5	1
+Los Valles	2392	45	5	1
+Rancho Verde	1916	412	5	1
+Viñas del Sol	2627	1453	5	1
+Luis Rodríguez (El Vergel)	407	1113	5	1
+Hacienda Tecate	2565	475	5	1
+Buenos Aires	2423	59	5	1
+Salvador Rosas Magallón	1901	452	5	1
+Ejido Pátzcuaro	2351	1934	5	1
+Poblado Chulavista (El Chorizo)	747	997	5	1
+Nuevo Michoacán (Estación Riíto)	2166	2038	5	3
+Colonia Gómez Morín	1882	456	5	1
+Santa Anita	2101	131	5	1
+La Providencia	969	841	5	1
+Maclovio Herrera (Colonia Aviación)	2542	364	5	1
+Alfonso Garzón [Granjas Familiares]	2547	383	5	1
+Ejido General Leandro Valle	622	1034	5	1
+Lomas de Tlatelolco	2483	198	5	1
+Las Brisas	961	836	5	1
+Ejido Netzahualcóyotl	2624	1938	5	1
+Fraccionamiento del Valle	1911	739	5	1
+Pueblo Benito García	516	1067	5	1
+Santa Candelaria	830	938	5	1
+Ejido Chiapas 1	2500	2037	5	1
+Vista Marina	2253	60	5	1
+Lomas del Pedregal	2489	206	5	1
+Ejido el Marítimo	2237	1846	5	1
+Tres M (Pérez)	2502	209	5	1
+Nuevo Progreso	2466	218	5	1
+San Rafael	1902	446	5	1
+Poblado Francisco Santana Peralta	2469	1932	5	1
+Artículo Ciento Quince	2081	425	5	1
+Partido del Trabajo	2477	204	5	1
+Colonia Militar Elpidio Berlanga de León	800	974	5	1
+Ejido el Choropo (Colonia Colorado Número Uno)	2528	1585	5	1
+Los Girasoles	2471	222	4	1
+Colonia Esperanza (Cañón San Carlos)	1756	450	4	1
+Batalla Nacional	2476	179	4	1
+Ladrillera Pescador	2250	64	4	1
+Lomas de Abasolo	2621	1635	4	1
+Reacomodo Río Colorado	2602	1474	4	1
+Represa Aurelio Benansini (Carehey)	2567	1901	4	1
+Genaro Vázquez Sección Tres	2438	24	4	1
+Fortuna Foothills	2658	2588	7	0
+San Luis	2487	2218	7	0
+Somerton	2596	2290	6	0
+Wellton	2673	2853	5	0
+Yuma	2725	2376	7	0
+Alpine	2835	234	6	2
+Bostonia	2813	56	6	2
+Brawley	2979	1470	7	2
+Calexico	2679	1501	7	2
+Campo	2606	531	5	2
+Crest	2807	132	5	2
+Descanso	2853	384	5	2
+El Cajon	2795	37	8	2
+El Centro	2792	1437	7	2
+Eucalyptus Hills	2880	53	6	2
+Granite Hills	2803	95	5	2
+Harbison Canyon	2820	170	6	2
+Heber	2731	1470	6	2
+Holtville	2811	1620	6	2
+Imperial	2848	1431	6	2
+Jacumba Hot Springs	2618	810	4	2
+Jamul	2717	124	6	2
+La Presa	2708	3	7	2
+Lakeside	2857	78	7	2
+Pine Valley	2821	471	5	2
+Potrero	2605	387	4	2
+Rancho San Diego	2747	65	7	2
+Santee	2838	26	7	2
+Seeley	2793	1309	5	2
+Spring Valley	2745	1	7	2
+Winter Gardens	2831	67	7	2
+Gadsden	2554	2215	4	0
+Casa de Oro-Mount Helix	2764	31	6	2
+Avenue B and C	2719	2340	6	0
+Donovan Estates	2709	2322	5	0
+El Prado Estates	2706	2479	4	0
+Orange Grove Mobile Manor	2598	2339	4	0
+Rancho Mesa Verde	2594	2345	4	0

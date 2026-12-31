@@ -1,0 +1,548 @@
+Michigan	Ohio	Ontario	West Virginia
+Colchester	2983	1067	5	2
+Albany	228	1798	5	1
+Amanda	650	1256	5	1
+Amsterdam	958	1622	4	1
+Andersonville	428	990	5	1
+Ashville	716	1047	6	1
+Athens	329	1899	7	1
+Bainbridge	228	730	5	1
+Baltimore	845	1399	5	1
+Barnesville	988	2823	6	1
+Belpre	274	2427	6	1
+Bethel	730	606	5	1
+Beverly	548	2360	5	1
+Bexley	969	1062	6	1
+Blacklick Estates	905	1136	6	1
+Blanchester	293	11	6	1
+Bloomingburg	605	605	5	1
+Buchtel	462	1818	4	1
+Buckeye Lake	934	1528	5	1
+Byesville	970	2463	5	1
+Caldwell	748	2483	5	1
+Canal Winchester	843	1195	6	1
+Carroll	799	1299	4	1
+Cedarville	744	191	6	1
+Chauncey	398	1871	5	1
+Choctaw Lake	960	515	5	1
+Circleville	601	1054	6	1
+Clarksville	401	19	4	1
+Columbus	961	1001	9	1
+Commercial Point	768	943	5	1
+Corning	603	1912	4	1
+Crooksville	769	1908	5	1
+Darbydale	854	817	5	1
+Devola	474	2521	5	1
+Duncan Falls	872	2091	5	1
+Enon	878	63	5	1
+Etna	957	1318	5	1
+Fairfield Beach	916	1525	5	1
+Frankfort	401	819	5	1
+Geneva	662	1567	6	1
+Glouster	503	1915	5	1
+Grandview Heights	980	959	6	1
+Green Meadows	869	56	5	1
+Greenfield	352	617	6	1
+Grove City	881	907	7	1
+Groveport	878	1116	6	1
+Hamden	160	1473	5	1
+Harbor Hills	937	1565	5	1
+Hebron	962	1509	5	1
+Hide-A-Way Hills	655	1523	5	1
+Hillsboro	202	388	6	1
+Holiday Valley	856	31	5	1
+Jackson	52	1363	6	1
+Jamestown	658	265	5	1
+Jeffersonville	654	436	5	1
+Junction City	721	1701	5	1
+Kingston	474	1089	5	1
+Kirkersville	960	1404	4	1
+Lake Darby	957	771	6	1
+Lancaster	714	1401	7	1
+Laurelville	473	1261	4	1
+Leesburg	345	447	5	1
+Lincoln Village	955	869	6	1
+Lisbon	861	365	5	1
+Lithopolis	803	1194	5	1
+Logan	540	1593	6	1
+Logan Elm Village	570	1048	5	1
+London	886	552	6	1
+Lowell	530	2494	4	1
+Lynchburg	242	209	5	1
+Malta	649	2138	4	1
+Marble Cliff	987	938	4	1
+Marietta	415	2545	6	1
+McArthur	246	1522	5	1
+McConnelsville	649	2147	5	1
+Middleport	2	1951	5	1
+Millersport	900	1466	5	1
+Mount Orab	28	80	5	1
+Mount Sterling	720	735	5	1
+Nelsonville	459	1768	6	1
+New Concord	994	2266	5	1
+New Holland	554	743	5	1
+New Lexington	714	1792	6	1
+New Matamoras	525	2933	5	1
+New Straitsville	578	1762	4	1
+New Vienna	324	309	5	1
+Newport	391	2773	5	1
+North Fork Village	336	971	5	1
+North Zanesville	979	1997	5	1
+Northridge	992	221	6	1
+Obetz	879	1049	6	1
+Pataskala	996	1326	6	1
+Philo	861	2093	5	1
+Pickerington	884	1246	7	1
+Piketon	68	986	5	1
+Pleasant Grove	952	2041	5	1
+Pleasantville	810	1478	5	1
+Pomeroy	28	1966	5	1
+Reno	373	2604	5	1
+Reynoldsburg	955	1188	7	1
+Roseville	807	1929	5	1
+Sabina	489	363	5	1
+Sardinia	8	191	5	1
+Shawnee	605	1788	4	1
+Shawnee Hills	653	213	5	1
+Somerset	807	1703	5	1
+South Bloomfield	718	1013	5	1
+South Charleston	825	366	5	1
+South Zanesville	899	1994	5	1
+Springfield	924	191	7	1
+Stoutsville	605	1171	4	1
+The Plains	369	1868	5	1
+Thornport	913	1589	5	1
+Thornville	896	1580	5	1
+Thurston	840	1454	4	1
+Upper Arlington	995	938	7	1
+Urbancrest	898	913	5	1
+Valley View	966	928	4	1
+Washington Court House	536	561	6	1
+Waverly	127	1015	6	1
+Wellston	123	1467	6	1
+West Jefferson	945	731	6	1
+Whitehall	967	1115	6	1
+Wilberforce	716	122	5	1
+Williamsport	586	880	5	1
+Wilmington	445	171	6	1
+Woodsfield	763	2885	5	1
+Xenia	685	70	7	1
+Yellow Springs	806	113	6	1
+Zanesville	940	1987	7	1
+Belmont	380	2742	5	3
+Blennerhassett	264	2371	5	3
+Boaz	361	2498	5	3
+Elizabeth	63	2605	5	3
+Harrisville	210	2948	5	3
+Hartford City	4	2011	4	3
+Lubeck	235	2369	5	3
+Mason	22	1971	5	3
+Mineral Wells	178	2488	5	3
+North Hills	316	2487	5	3
+Parkersburg	267	2438	7	3
+Saint Marys	392	2795	5	3
+Vienna	327	2452	6	3
+Washington	232	2325	5	3
+Williamstown	401	2552	5	3
+Bremen	702	1573	5	1
+Chillicothe	333	1018	7	1
+Camden	2238	1694	5	1
+Cleveland Heights	2520	2444	7	1
+Genoa	2518	641	5	1
+Blissfield	2833	138	5	0
+Britton	2987	169	4	0
+Deerfield	2889	221	5	0
+Detroit Beach	2931	673	5	0
+Dundee	2957	340	6	0
+Lambertville	2766	372	6	0
+Luna Pier	2807	558	5	0
+Monroe	2916	602	7	0
+Petersburg	2901	285	5	0
+South Monroe	2896	582	6	0
+Stony Point	2941	735	5	0
+Temperance	2779	431	6	0
+West Monroe	2914	568	5	0
+Woodland Beach	2940	687	5	0
+Ada	1770	177	6	1
+Akron	2081	2481	8	1
+Alexandria	1089	1388	4	1
+Alger	1706	156	5	1
+Alliance	1915	2894	7	1
+Amherst	2398	1778	6	1
+Apple Creek	1752	2161	5	1
+Arcadia	2108	483	4	1
+Arlington	1894	350	5	1
+Ashland	1869	1682	7	1
+Ashley	1409	1045	5	1
+Attica	2065	1112	5	1
+Atwater	2024	2837	5	1
+Aurora	2318	2655	6	1
+Avon	2452	1965	7	1
+Avon Center	2460	1980	6	1
+Avon Lake	2505	1972	7	1
+Bainbridge	2386	2660	5	1
+Ballville	2328	868	5	1
+Baltic	1440	2301	5	1
+Barberton	2013	2395	7	1
+Bay View	2469	1173	4	1
+Bay View	2433	1040	4	1
+Bay Village	2485	2078	6	1
+Beach City	1653	2419	5	1
+Beachwood	2465	2491	6	1
+Bedford	2393	2463	6	1
+Bedford Heights	2417	2473	6	1
+Beechwood Trails	1024	1349	5	1
+Belle Center	1507	252	5	1
+Bellefontaine	1361	240	6	1
+Bellevue	2274	1158	6	1
+Bellville	1620	1489	5	1
+Bentleyville	2413	2589	5	1
+Berea	2366	2146	6	1
+Berlin	1561	2206	5	1
+Berlin Heights	2325	1507	4	1
+Bethesda	1016	2927	5	1
+Bettsville	2246	764	4	1
+Bloomdale	2173	444	4	1
+Bloomville	2052	985	5	1
+Bluffton	1895	111	6	1
+Bolivar	1650	2548	5	1
+Boston Heights	2265	2487	5	1
+Bowling Green	2375	349	7	1
+Bradner	2324	561	5	1
+Bratenahl	2543	2374	5	1
+Brecksville	2320	2373	6	1
+Brewster	1707	2402	5	1
+Briarwood Beach	2077	2104	5	1
+Brimfield	2100	2653	5	1
+Broadview Heights	2314	2315	6	1
+Brook Park	2398	2195	6	1
+Brooklyn	2440	2265	6	1
+Brooklyn Heights	2425	2312	5	1
+Brunswick	2238	2158	7	1
+Bucyrus	1808	1025	6	1
+Burton	2471	2855	5	1
+Butler	1588	1575	5	1
+Caledonia	1636	1031	4	1
+Cambridge	1031	2412	6	1
+Canal Fulton	1890	2402	6	1
+Canton	1799	2622	7	1
+Cardington	1501	1106	5	1
+Carey	1953	618	5	1
+Carrollton	1573	2914	5	1
+Castalia	2400	1191	5	1
+Centerburg	1305	1304	5	1
+Chagrin Falls	2436	2614	6	1
+Chardon	2614	2851	6	1
+Chesterland	2522	2662	5	1
+Chippewa Lake	2070	2099	5	1
+Cleveland	2499	2305	8	1
+Clinton	1927	2370	5	1
+Clyde	2304	1025	6	1
+Collins	2259	1509	4	1
+Collinwood	2558	2431	7	1
+Copley	2099	2355	6	1
+Coshocton	1272	2140	6	1
+Crestline	1788	1263	6	1
+Creston	1987	2106	5	1
+Curtice	2618	632	5	1
+Cuyahoga Falls	2134	2515	7	1
+Cuyahoga Heights	2435	2343	4	1
+Cygnet	2240	357	4	1
+Dalton	1799	2305	5	1
+Danville	1448	1740	5	1
+De Graff	1312	84	5	1
+Delaware	1299	932	7	1
+Dennison	1393	2666	5	1
+Deshler	2208	101	5	1
+Dover	1521	2526	6	1
+Doylestown	1970	2303	5	1
+Dresden	1121	1989	5	1
+Dublin	1099	886	7	1
+Dunkirk	1789	357	5	1
+East Canton	1787	2717	5	1
+East Cleveland	2533	2421	6	1
+East Sparta	1667	2645	5	1
+Eastlake	2654	2550	6	1
+Eaton Estates	2309	1994	5	1
+Elmore	2476	704	5	1
+Elyria	2368	1892	7	1
+Euclid	2593	2473	7	1
+Fairlawn	2128	2390	6	1
+Fairport Harbor	2750	2726	5	1
+Fairview Park	2441	2136	6	1
+Findlay	2044	350	7	1
+Flushing	1150	2934	5	1
+Forest	1802	490	5	1
+Fostoria	2157	583	6	1
+Frazeysburg	1117	1881	5	1
+Fredericktown	1481	1459	5	1
+Fremont	2350	878	6	1
+Gahanna	1019	1121	7	1
+Galena	1215	1120	4	1
+Galion	1734	1210	6	1
+Gambier	1376	1603	5	1
+Garfield Heights	2417	2394	7	1
+Garrettsville	2284	2904	5	1
+Gates Mills	2518	2597	5	1
+Genoa	1783	2533	5	1
+Gibsonburg	2385	680	5	1
+Glendale	2397	2458	5	1
+Glenville	2533	2383	7	1
+Glenwillow	2362	2530	5	1
+Gnadenhutten	1358	2566	5	1
+Grafton	2273	1945	6	1
+Grand Rapids	2412	136	5	1
+Granville	1068	1480	6	1
+Green	1946	2517	7	1
+Green Springs	2256	948	5	1
+Greensburg	1932	2535	5	1
+Greentown	1928	2597	6	1
+Greenwich	2030	1484	5	1
+Hanover	1080	1739	5	1
+Hartville	1964	2669	5	1
+Haskins	2465	294	5	1
+Heath	1023	1555	6	1
+Highland Heights	2552	2522	6	1
+Highland Hills	2448	2481	5	1
+Hilliard	1033	842	7	1
+Hiram	2313	2856	5	1
+Holland	2622	288	5	1
+Hough	2512	2363	6	1
+Huber Ridge	1089	1083	6	1
+Hudson	2240	2559	7	1
+Hunting Valley	2489	2598	5	1
+Huron	2395	1445	6	1
+Independence	2369	2362	6	1
+Jeromesville	1804	1804	4	1
+Jewett	1368	2995	4	1
+Johnstown	1154	1315	6	1
+Kent	2154	2642	7	1
+Kenton	1647	390	6	1
+Killbuck	1495	2015	5	1
+Kidron	1741	2255	5	1
+Kirtland	2629	2638	6	1
+Kirtland Hills	2624	2693	4	1
+La Rue	1576	615	4	1
+Lagrange	2237	1880	5	1
+Lake Mohawk	1667	2801	5	1
+Lakemore	2021	2564	5	1
+Lakeside	2543	1251	4	1
+Lakeview	1485	77	5	1
+Lakewood	2482	2202	7	1
+Leipsic	2098	15	5	1
+Lewis Center	1198	990	6	1
+Lexington	1679	1418	6	1
+Lincoln Heights	1770	1519	6	1
+Lodi	2033	1988	5	1
+Lorain	2453	1818	7	1
+Loudonville	1635	1767	5	1
+Louisville	1837	2740	6	1
+Lucas	1705	1582	4	1
+Luckey	2451	513	5	1
+Lyndhurst	2520	2511	6	1
+Macedonia	2314	2492	6	1
+Madison	2771	2950	5	1
+Magnolia	1651	2701	5	1
+Malvern	1692	2819	5	1
+Manchester	1937	2431	5	1
+Mansfield	1758	1485	7	1
+Mantua	1078	2321	5	1
+Mantua	2284	2776	5	1
+Maple Heights	2415	2434	7	1
+Maple Ridge	1923	2949	5	1
+Marblehead	2540	1265	5	1
+Marion	1589	871	7	1
+Marne	1071	1691	5	1
+Marshallville	1902	2266	5	1
+Marysville	1236	633	7	1
+Massillon	1797	2478	7	1
+Maumee	2563	346	6	1
+Mayfield	2552	2561	5	1
+Mayfield Heights	2519	2542	6	1
+McClure	2371	58	4	1
+McComb	2108	207	5	1
+Mechanicsburg	1072	444	5	1
+Medina	2138	2136	7	1
+Mentor	2666	2660	7	1
+Mentor-on-the-Lake	2705	2640	6	1
+Metamora	2712	90	4	1
+Meyers Lake	1813	2584	4	1
+Middleburg Heights	2361	2187	6	1
+Middlefield	2462	2926	5	1
+Midvale	1438	2627	5	1
+Milan	2298	1395	5	1
+Milford Center	1179	565	5	1
+Millbury	2566	575	5	1
+Millersburg	1555	2082	5	1
+Mineral City	1601	2639	5	1
+Minerva	1730	2895	5	1
+Minerva Park	1076	1056	5	1
+Mogadore	2046	2602	6	1
+Monroeville	2244	1304	5	1
+Moreland Hills	2448	2572	5	1
+Mount Carmel	2271	1063	6	1
+Mount Gilead	1549	1173	5	1
+Mount Vernon	1393	1514	6	1
+Mount Victory	1535	480	4	1
+Munroe Falls	2145	2560	6	1
+Navarre	1724	2478	5	1
+Nevada	1819	870	5	1
+New Albany	1081	1191	6	1
+New California	1156	763	5	1
+New Franklin	1942	2458	6	1
+New London	2085	1600	5	1
+New Philadelphia	1490	2554	6	1
+New Washington	1962	1146	5	1
+Newark	1058	1599	7	1
+Newburgh Heights	2450	2337	5	1
+Newcomerstown	1272	2394	6	1
+North Baltimore	2183	322	5	1
+North Canton	1876	2598	6	1
+North Fairfield	2104	1388	4	1
+North Lewisburg	1223	443	5	1
+North Madison	2825	2944	6	1
+North Olmsted	2416	2077	7	1
+North Perry	2809	2881	5	1
+North Randall	2435	2474	5	1
+North Ridgeville	2389	1981	7	1
+North Royalton	2314	2275	7	1
+Northfield	2345	2472	5	1
+Northwood	1473	268	6	1
+Northwood	2607	531	6	1
+Norton	2029	2362	6	1
+Norwalk	2243	1384	6	1
+Oak Harbor	2507	853	5	1
+Oak Hill	1414	1759	5	1
+Oakwood	2365	2492	5	1
+Oberlin	2294	1783	6	1
+Olmsted Falls	2375	2092	6	1
+Ontario	1760	1410	6	1
+Orange	2450	2519	5	1
+Oregon	2644	513	7	1
+Orrville	1844	2236	6	1
+Ostrander	1266	787	4	1
+Ottawa Hills	2664	357	6	1
+Painesville	2724	2754	7	1
+Pandora	1948	39	5	1
+Parma	2405	2277	7	1
+Parma Heights	2390	2240	7	1
+Pemberville	2411	539	5	1
+Peninsula	2241	2447	4	1
+Pepper Pike	2478	2536	6	1
+Perry	2760	2859	5	1
+Perry Heights	1795	2527	6	1
+Perrysburg	2557	373	7	1
+Perrysville	1658	1688	5	1
+Pigeon Creek	2111	2327	5	1
+Plain City	1108	733	6	1
+Plymouth	1996	1333	5	1
+Port Clinton	2512	1062	6	1
+Port Washington	1328	2479	4	1
+Portage Lakes	2007	2473	6	1
+Powell	1158	925	6	1
+Prospect	1450	811	5	1
+Quincy	1299	31	4	1
+Ravenna	2158	2758	6	1
+Rawson	1959	216	4	1
+Reminderville	2346	2605	6	1
+Republic	2122	984	4	1
+Richfield	2240	2362	5	1
+Richmond Heights	2553	2490	6	1
+Richville	1751	2522	5	1
+Richwood	1426	703	5	1
+Risingsun	2270	575	4	1
+Rittman	1978	2218	6	1
+Riverlea	1082	975	4	1
+Rockford	1477	2692	5	1
+Rocky River	2476	2161	7	1
+Rossford	2610	436	6	1
+Rushsylvania	1461	330	4	1
+Russells Point	1471	107	5	1
+Saint Paris	1128	40	5	1
+Sandusky	2449	1292	7	1
+Sawyerwood	2038	2559	5	1
+Scio	1396	2915	5	1
+Sebring	1923	2981	6	1
+Seven Hills	2395	2324	6	1
+Seville	2010	2138	5	1
+Shaker Heights	2474	2463	7	1
+Shawnee Hills	1158	866	5	1
+Sheffield	2421	1904	6	1
+Sheffield Lake	2488	1898	6	1
+Shelby	1881	1338	6	1
+Shiloh	1967	1400	4	1
+Shreve	1681	1978	5	1
+Silver Lake	2159	2546	5	1
+Smithville	1862	2138	5	1
+Solon	2390	2559	7	1
+South Amherst	2356	1746	5	1
+South Euclid	2523	2482	7	1
+South Russell	2431	2635	6	1
+Spencer	2100	1877	5	1
+Stony Prairie	2345	859	5	1
+Stow	2160	2560	7	1
+Strasburg	1595	2473	5	1
+Streetsboro	2239	2654	6	1
+Strongsville	2315	2164	7	1
+Sugarcreek	1503	2359	5	1
+Sunbury	1243	1141	6	1
+Swanton	2589	109	6	1
+Sycamore	1950	829	5	1
+Sylvania	2719	287	6	1
+Tallmadge	2101	2558	6	1
+Tiffin	2114	822	6	1
+Timberlake	2666	2557	4	1
+Toledo	2664	445	8	1
+Tuscarawas	1395	2593	5	1
+Twinsburg	2313	2560	6	1
+Uhrichsville	1393	2653	6	1
+Uniontown	1975	2592	5	1
+University Heights	2498	2463	6	1
+Upper Sandusky	1827	719	6	1
+Urbana	1108	248	6	1
+Utica	1234	1549	5	1
+Valley View	2388	2395	5	1
+Vermilion	2422	1635	6	1
+Vermilion-on-the-Lake	2428	1676	6	1
+Wadsworth	2026	2270	7	1
+Wakeman	2254	1600	5	1
+Walbridge	2588	507	5	1
+Walnut Creek	1541	2278	5	1
+Walton Hills	2366	2439	5	1
+Warrensville Heights	2435	2464	6	1
+Warsaw	1335	1993	4	1
+Waterville	2501	282	6	1
+Wayne	2301	526	5	1
+Waynesburg	1960	1208	5	1
+Waynesburg	1668	2743	5	1
+Waynesfield	1601	25	5	1
+Wellington	2169	1782	6	1
+West Lafayette	1275	2249	5	1
+West Liberty	1252	244	5	1
+West Mansfield	1402	455	4	1
+West Salem	1971	1890	5	1
+Westerville	1126	1071	7	1
+Westfield Center	2026	2067	5	1
+Westlake	2455	2082	7	1
+Weston	2345	203	5	1
+Whitehouse	2519	196	6	1
+Wickliffe	2605	2547	6	1
+Willard	2053	1274	6	1
+Willoughby	2640	2594	7	1
+Willoughby Hills	2598	2582	6	1
+Willowick	2633	2531	6	1
+Windham	2235	2951	5	1
+Woodmere	2462	2519	5	1
+Woodville	2451	634	5	1
+Wooster	1805	2064	7	1
+Worthington	1093	982	6	1
+Granville South	1052	1458	5	1
+Montrose-Ghent	2154	2356	6	1
+Detroit-Shoreway	2478	2270	6	1
+Clark-Fulton	2464	2290	6	1
+Chippewa Park	1516	111	5	1
+Rocky Fork Point	191	509	4	1
+Highland Holiday	198	531	4	1
+Apple Valley	1439	1646	6	1
+Twinsburg Heights	2306	2540	5	1
+Sugarcreek Police Dept	1503	2358	5	1

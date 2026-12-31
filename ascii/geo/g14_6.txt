@@ -1,0 +1,532 @@
+	Andrijevica	Bar	Berane	Bijelo Polje	Brčko	Budva	Central Serbia	Cetinje	Danilovgrad	Dubrovnik-Neretva	Federation of B&H	Gjakova	Gusinje Municipality	Herceg Novi	Kotor	Kukës County	Mitrovica	Mojkovac	Opština Kolašin	Opština Nikšić	Opština Plav	Opština Plužine	Opština Šavnik	Opština Žabljak	Pec	Petnjica Municipality	Pljevlja	Podgorica	Pristina	Prizren	Rožaje Municipality	Shkodër County	Srpska	Tetovo	Tivat	Tuzi Municipality	Vojvodina	Vukovar-Srijem	Zeta
+Zapod	51	2552	0	16
+Shtiqën	41	2434	0	16
+Shënmëri	104	2238	0	16
+Qafëmal	93	2091	5	32
+Llugaj	341	2109	0	16
+Kukës	77	2422	7	16
+Krumë	197	2413	6	16
+Kolsh	78	2342	0	16
+Iballë	188	2003	5	32
+Golaj	248	2380	0	16
+Gjinaj	118	2436	0	16
+Fushë-Arrëz	62	2017	5	32
+Fierzë	261	2017	0	32
+Fajzë	167	2351	0	16
+Bujan	326	2076	5	16
+Blerim	161	2192	0	32
+Bytyç	310	2203	0	16
+Vukatanë	28	1548	5	32
+Shkodër	68	1513	7	32
+Nicaj-Shalë	299	1805	0	32
+Valbonë	451	1892	0	16
+Rrapë	44	1971	0	32
+Qerret	53	1837	0	32
+Qelëz	90	1895	0	32
+Pukë	44	1900	6	32
+Nicaj-Shosh	244	1758	0	32
+Lekbibaj	295	1932	0	16
+Kuç	40	1525	0	32
+Kopliku i Siperm	228	1467	5	32
+Koplik	214	1436	6	32
+Kastrat	352	1489	0	32
+Hot	362	1444	5	32
+Guri i Zi	45	1575	0	32
+Gruemirë	159	1519	0	32
+Vau i Dejës	10	1625	0	32
+Bushat	119	1900	0	32
+Bërdica e Madhe	15	1482	0	32
+Ivanaj	285	1438	5	32
+Aliaj	257	1427	5	32
+Grudë-Fushë	162	1497	0	32
+Bajram Curri	357	2077	6	16
+Zvornik	2386	1102	6	33
+Živinice	2449	650	6	11
+Žepče	2427	38	6	11
+Zavidovići	2446	150	6	11
+Zabrđe	2707	992	5	33
+Vukovije Donje	2462	749	5	11
+Vozuća	2359	354	5	0
+Vogošća	1902	344	6	11
+Vlasenica	2182	941	6	33
+Visoko	1989	178	6	11
+Višegrad	1783	1293	6	33
+Velika Obarska	2805	1162	5	33
+Vareš	2164	328	6	11
+Ustikolina	1583	791	6	11
+Tuzla	2538	667	8	11
+Tutnjevac	2719	939	5	33
+Trnovo	1666	446	0	33
+Trebinje	712	344	7	33
+Tojšići	2482	788	6	11
+Suho Polje	2691	1110	5	33
+Stupari	2314	684	6	0
+Stjepan-Polje	2716	258	6	11
+Srednja Trnova	2638	1070	4	33
+Srebrenik	2708	488	6	11
+Srebrenica	2107	1297	5	33
+Solina	2562	693	6	11
+Sokolac	1938	801	6	33
+Sladna	2729	426	6	11
+Simin Han	2528	742	5	11
+Šerići	2467	564	5	11
+Šekovići	2299	855	6	33
+Sarajevo	1849	356	9	11
+Sapna	2504	998	0	11
+Rudo	1618	1367	5	33
+Rogatica	1799	1004	6	33
+Puračić	2546	479	5	11
+Priboj	2602	932	6	33
+Prača	1764	765	0	11
+Popovi	2765	1287	5	33
+Podnovlje	2948	117	5	33
+Petkovci	2468	1075	5	33
+Pelagićevo	2901	592	1	33
+Pazarić	1789	160	6	11
+Patkovača	2727	1231	5	33
+Pasci Donji	2503	655	5	11
+Pale	1817	569	6	33
+Oštra Luka	2997	585	6	33
+Osmaci	2402	916	0	33
+Orahovica Donja	2653	370	6	11
+Olovo	2128	581	5	11
+Obudovac	2952	599	5	33
+Ugljevička Obrijež	2694	1040	5	33
+Obodnica Donja	2612	640	5	11
+Novi Šeher	2510	26	6	11
+Nevesinje	1259	113	6	33
+Mramor	2592	565	6	11
+Mionica	2866	466	6	11
+Milići	2170	1092	6	33
+Matuzići	2688	49	0	11
+Mahala	2012	255	6	11
+Maglaj	2548	100	6	11
+Lukavica	2765	169	6	11
+Lukavica	1827	383	0	33
+Lukavac	2542	526	7	11
+Lopare	2635	843	5	33
+Lončari	2942	684	5	33
+Ljubinje	951	87	6	33
+Lipnica Gornja	2595	623	5	11
+Teočak	2603	980	0	11
+Kreševo	1866	43	0	11
+Korenita	2755	948	4	33
+Kopači	1678	1028	0	33
+Kojčinovac	2690	1239	5	33
+Kobilja Glava	1882	389	5	11
+Klokotnica	2733	189	0	11
+Kladanj	2227	693	6	11
+Kiseljak	2489	570	5	11
+Kiseljak	1943	81	6	11
+Karadaglije	2571	18	5	11
+Kalinovik	1505	446	5	33
+Kalesija	2438	907	5	11
+Kakanj	2133	123	6	11
+Janja	2666	1247	6	33
+Ilijaš	1951	271	6	11
+Ilidža	1831	307	7	11
+Hreša	1878	497	0	33
+Han Pijesak	2082	953	6	33
+Hadžići	1822	207	6	11
+Gromiljak	1967	55	6	11
+Gradačac	2879	428	6	11
+Gračanica	2703	310	6	11
+Gračanica	1733	283	6	11
+Grabovica Donja	2549	712	5	11
+Gostovići	2411	170	6	11
+Gornje Živinice	2429	617	6	11
+Gornje Moštre	2019	155	6	11
+Gornja Tuzla	2557	762	5	11
+Goražde	1668	976	6	11
+Gnojnica	2621	447	6	11
+Gacko	1167	535	5	33
+Foča	1506	779	6	33
+Dubravica	2441	119	6	11
+Dubrave Gornje	2472	727	6	11
+Dubrave Donje	2481	697	6	11
+Donji Žabar	2943	647	5	33
+Donja Trnova	2658	1102	5	33
+Donja Međiđa	2802	405	6	11
+Dokanj	2597	693	5	11
+Dobrnja	2580	579	5	11
+Dobrinje	2050	120	6	11
+Doboj	2732	87	7	33
+Devetak	2551	457	5	11
+Čelić	2725	815	1	11
+Ćaklovici Gornji	2519	758	5	11
+Čajniče	1557	1072	6	33
+Brka	2828	724	5	5
+Breza	2019	261	0	11
+Breške	2610	655	4	11
+Brčko	2872	816	7	5
+Bratunac	2185	1331	6	33
+Petrovo	2628	353	0	33
+Bogutovo Selo	2662	977	4	33
+Bileća	876	430	6	33
+Bijeljina	2759	1214	7	33
+Berkovići	1095	170	0	33
+Banovići	2406	526	6	11
+Balatun	2863	1339	5	33
+Koran	1810	570	5	33
+Malešići	2738	273	6	11
+Svojat	2395	738	5	0
+Dvorovi	2808	1260	5	33
+Ravno Polje	2690	1066	4	33
+Karakaj	2414	1124	5	33
+Polje	1880	75	6	11
+Lipnica	2566	609	5	11
+Careva Ćuprija	2266	430	6	0
+Tešanjka	2672	11	6	11
+Ugljevik	2693	994	6	33
+Kovači	2449	205	6	11
+Liješnica	2495	76	5	11
+Ostojićevo	2859	1233	4	33
+Barice	2541	481	5	11
+Mramor Novi	2576	562	5	11
+Mihatovići	2543	567	5	11
+Šički Brod	2523	595	5	11
+Hotonj	1893	378	6	11
+Gornja Breza	2038	246	6	11
+Brodac-Gornji	2864	1264	5	33
+Modriča	2958	302	6	33
+Stari Ugljevik	2670	1009	5	33
+Zaton	691	38	5	10
+Vrbanja	2981	927	5	38
+Srebreno	623	196	4	10
+Soljani	2950	970	5	38
+Rajevo Selo	2924	777	4	38
+Račinovci	2864	955	4	38
+Podgajci Posavski	2951	831	5	38
+Petrača	633	193	5	10
+Orašac	702	8	5	10
+Mokošica	676	90	5	10
+Mlini	623	207	5	10
+Kupari	620	191	5	10
+Gunja	2888	826	5	38
+Gruda	518	374	5	10
+Dubrovnik	641	109	7	10
+Drenovci	2921	912	5	38
+Čibača	629	171	5	10
+Cavtat	581	218	5	10
+Zvekovica	577	239	4	10
+Brašina	627	198	5	10
+Čilipi	550	285	5	10
+Nova Mokošica	674	116	6	10
+Rožaje	833	2167	6	31
+Ibarac	836	2162	5	31
+Zagrad	750	1091	4	20
+Žabljak	1154	1123	5	24
+Vranj	326	1298	5	36
+Tuzi	366	1330	6	36
+Tivat	436	694	6	35
+Sutomore	143	1047	5	2
+Šula	1385	1073	5	27
+Stijena	519	1258	4	28
+Stari Bar	97	1136	5	2
+Spuž	515	1195	5	9
+Šavnik	957	1096	4	23
+Risan	515	696	5	15
+Prnjavor	598	1951	5	21
+Prčanj	458	742	5	15
+Podgorica	441	1263	8	28
+Plužine	1152	839	5	22
+Pljevlja	1357	1358	7	27
+Plav	597	1944	5	21
+Petrovac na Moru	206	942	5	6
+Pešca	829	1865	5	3
+Perast	487	699	4	15
+Njeguši	434	810	4	8
+Nikšić	773	944	7	20
+Muo	432	758	4	15
+Mrčevac	420	718	5	35
+Mojkovac	960	1583	6	18
+Mojanovići	342	1221	5	28
+Miločani	829	904	4	20
+Mataguži	324	1273	5	28
+Lipci	497	658	5	0
+Kuta	741	1119	5	20
+Kotor	421	768	6	15
+Kolašin	822	1517	5	19
+Berane	843	1873	6	3
+Igalo	460	506	6	14
+Herceg Novi	453	538	7	14
+Gusinje	562	1834	5	13
+Grbe	500	1196	4	9
+Goričani	332	1212	5	28
+Golubovci	335	1231	5	39
+Dučice	715	1123	4	20
+Donji Kokoti	401	1197	4	28
+Donja Lastva	443	689	4	35
+Dobrota	454	768	6	15
+Dobra Voda	49	1144	5	2
+Dinoša	419	1339	4	28
+Ðenovići	437	602	5	14
+Danilovgrad	554	1146	6	9
+Ćurilac	535	1117	4	9
+Cetinje	391	914	6	8
+Budva	287	839	6	6
+Botun	385	1200	4	28
+Bijelo Polje	1038	1748	6	4
+Bijelo Polje	303	1198	5	28
+Bijela	453	656	5	14
+Bečići	284	869	5	0
+Barice	1087	1485	4	4
+Bar	94	1098	6	2
+Baošići	443	630	4	14
+Andrijevica	734	1792	5	1
+Petnjica	910	1964	0	26
+Škaljari	419	766	4	15
+Šušanj	116	1088	5	2
+Tetovo	10	2971	7	34
+Šipkovica	35	2916	6	34
+Selce	35	2940	5	34
+Džepčište	33	2998	6	34
+Poroj	29	2993	5	34
+Zvečka	2640	2164	6	7
+Zuce	2698	2555	5	7
+Zemun	2846	2401	8	7
+Zapadni Mojstir	909	2415	4	7
+Vrnjačka Banja	1627	2896	6	7
+Vrčin	2668	2593	6	7
+Vranić	2602	2329	5	7
+Vračar	2793	2475	0	7
+Vojka	2937	2152	6	37
+Vinča	2759	2617	6	7
+Velika Moštanica	2665	2354	5	7
+Velika Ivanča	2426	2580	5	7
+Umka	2678	2305	6	7
+Ugrinovci	2876	2188	6	7
+Ugao	1050	2057	4	7
+Ub	2456	2074	0	7
+Tutin	990	2331	1	7
+Topola	2254	2683	0	7
+Surčin	2793	2280	6	7
+Stubline	2575	2135	5	7
+Stepojevac	2513	2295	5	7
+Stari Banovci	2984	2284	5	37
+Starčevo	2807	2705	6	37
+Stara Pazova	2985	2161	6	37
+Sremčica	2677	2392	7	7
+Sopot	2520	2574	0	7
+Smederevska Palanka	2365	2959	7	7
+Smederevo	2664	2928	7	7
+Šimanovci	2874	2092	5	37
+Rušanj	2685	2450	6	7
+Rudnik	2140	2494	5	7
+Ritopek	2738	2655	5	7
+Ripanj	2639	2521	6	7
+Ravanica	1748	2884	4	7
+Ralja	2572	2562	5	7
+Rakovica	2742	2441	0	7
+Rača	2227	2978	0	7
+Progar	2717	2160	5	7
+Požega	1849	2036	0	7
+Pančevo	2872	2642	7	37
+Ovča	2883	2533	5	7
+Ostružnica	2728	2318	6	7
+Obrenovac	2655	2200	6	7
+Novi Pazar	1137	2512	7	7
+Novi Beograd	2806	2424	8	7
+Novi Banovci	2957	2281	6	37
+Nova Pazova	2944	2219	6	37
+Mladenovac	2439	2699	0	7
+Mionica	2252	2082	0	7
+Mali Požarevac	2563	2654	5	7
+Mala Moštanica	2638	2306	5	7
+Mala Ivanča	2590	2616	5	7
+Lučani	1861	2138	0	7
+Ljig	2230	2238	5	7
+Lazarevac	2385	2256	7	7
+Lajkovac	2369	2165	0	7
+Kupinovo	2707	2050	5	37
+Kraljevo	1726	2689	7	7
+Kragujevac	2017	2917	8	7
+Kovin	2748	2976	6	37
+Jakovo	2754	2260	6	7
+Jajinci	2741	2486	5	7
+Ivanjica	1580	2231	0	7
+Grocka	2672	2716	0	7
+Grabovac	2600	2085	5	7
+Gornji Milanovac	2026	2462	7	7
+Golubinci	2985	2063	6	37
+Donja Dubona	2521	2727	5	7
+Dobanovci	2826	2225	6	7
+Čukarica	2782	2420	0	7
+Čačak	1891	2350	8	7
+Brezovica	1747	2414	5	7
+Borča	2870	2454	5	7
+Boljevci	2724	2223	6	7
+Belgrade	2804	2465	9	7
+Bečmen	2780	2206	5	7
+Bavanište	2819	2877	6	37
+Barič	2651	2259	6	7
+Barajevo	2579	2416	0	7
+Arilje	1753	2096	6	7
+Aranđelovac	2307	2560	7	7
+Raška	1287	2615	1	7
+Sokolovica	1215	2316	5	7
+Padinska Skela	2943	2425	6	7
+Kovilovo	2908	2423	5	7
+Voždovac	2778	2476	0	7
+Filmski Grad	2757	2438	6	7
+Zvezdara	2775	2532	0	7
+Preljina	1915	2407	5	7
+Prislonica	1952	2435	5	7
+Knić	1927	2719	0	7
+Donja Gorevnica	1877	2500	5	7
+Savski Venac	2779	2454	0	7
+Palilula	2812	2516	0	7
+Stari Grad	2818	2462	0	7
+Zminjak	2757	1471	5	7
+Zasavica Prva	2954	1489	5	37
+Vladimirci	2615	1785	5	7
+Višnjićevo	2967	1290	5	37
+Varna	2679	1651	5	7
+Valjevo	2275	1898	7	7
+Uzveće	2879	1604	5	7
+Užice	1859	1849	7	7
+Tršić	2495	1265	5	7
+Tekeriš	2557	1530	4	7
+Tabanović	2820	1641	5	7
+Štitar	2794	1595	5	7
+Sremska Rača	2921	1286	5	37
+Sremska Mitrovica	2976	1612	7	37
+Sjenica	1273	1999	0	7
+Sirogojno	1689	1887	4	7
+Sinošević	2615	1636	5	7
+Ševarice	2867	1660	5	7
+Šašinci	2965	1742	5	37
+Salaš Noćajski	2947	1586	5	37
+Salaš Crnobarski	2828	1394	5	7
+Šabac	2747	1690	7	7
+Ribari	2710	1425	5	7
+Ravnje	2943	1423	5	37
+Radenković	2922	1495	5	37
+Putinci	2993	1971	5	37
+Prnjavor	2701	1387	6	7
+Prijepolje	1390	1649	1	7
+Priboj	1583	1525	1	7
+Platičevo	2822	1795	5	37
+Petkovica	2666	1439	5	7
+Pećinci	2909	1966	5	37
+Osečina	2373	1601	5	7
+Novo Selo	2670	1345	5	7
+Nova Varoš	1461	1811	0	7
+Nikinci	2850	1823	5	37
+Nakučani	2601	1667	5	7
+Mrovska	2543	1675	4	7
+Mokra Gora	1789	1500	4	7
+Metković	2856	1547	5	7
+Mali Zvornik	2373	1107	1	7
+Majur	2771	1655	6	7
+Mačvanska Mitrovica	2967	1593	5	37
+Loznica	2531	1243	7	7
+Ljubovija	2189	1377	5	7
+Lipolist	2698	1501	5	7
+Lipnički Šor	2581	1266	5	7
+Lešnica	2653	1310	6	7
+Krupanj	2366	1362	6	7
+Krivaja	2550	1592	5	7
+Kremna	1838	1574	5	7
+Kozjak	2587	1284	5	7
+Kosjerić	1996	1907	0	7
+Koceljeva	2474	1812	0	7
+Klenje	2808	1435	5	7
+Klenak	2788	1710	5	37
+Kamenica	2343	1723	5	7
+Joševa	2588	1410	5	7
+Jevremovac	2722	1664	5	7
+Jelenča	2727	1735	5	7
+Jarebice	2540	1424	5	7
+Jarak	2918	1755	5	37
+Jadranska Lešnica	2586	1347	5	7
+Hrtkovci	2882	1764	5	37
+Grnčara	2535	1300	4	7
+Grabovci	2765	1845	5	37
+Gornji Dobrić	2583	1309	5	7
+Gornje Nedeljice	2516	1339	5	7
+Gornja Bukovica	2342	1786	5	7
+Glušci	2890	1549	5	7
+Glogovac	2863	1415	5	7
+Dublje	2801	1509	5	7
+Drenovac	2866	1709	5	7
+Draginje	2533	1762	5	7
+Donji Dobrić	2612	1331	5	7
+Donja Badanja	2506	1475	5	7
+Dobrić	2702	1579	5	7
+Culjković	2666	1546	5	7
+Crna Bara	2874	1395	5	7
+Čokešina	2653	1390	5	7
+Čajetina	1750	1713	5	7
+Bukor	2495	1571	5	7
+Buđanovci	2894	1863	5	37
+Brdarica	2554	1771	5	7
+Brasina	2465	1157	5	7
+Bosut	2930	1361	5	37
+Bogosavac	2718	1595	5	7
+Bogatić	2837	1481	6	7
+Belotić	2818	1548	5	7
+Belotić	2581	1719	5	7
+Banovo Polje	2910	1449	5	7
+Bajina Bašta	1971	1567	6	7
+Badovinci	2785	1371	6	7
+Pocerski Pričinović	2722	1707	6	7
+Ðurići	1847	1409	5	7
+Zlatibor	1729	1700	5	7
+Sokolovo Brdo	1137	1806	5	7
+Osječenik	1145	1859	5	7
+Rumska	2573	1590	5	7
+Zvečan	907	2840	6	17
+Zubin Potok	914	2690	6	17
+Vushtrri	823	2968	7	17
+Suva Reka	359	2825	7	30
+Srbica	747	2789	6	17
+Slup	509	2282	4	12
+Shipol	864	2849	6	17
+Shaptej	499	2379	4	12
+Irzniq	520	2347	5	12
+Prizren	214	2740	8	30
+Prilep	508	2318	5	12
+Pozhar	537	2351	4	12
+Peqan	384	2822	5	30
+Pejë	659	2288	7	25
+Pagaruša	420	2742	5	30
+Orahovac	399	2655	7	12
+Nishor	424	2802	5	30
+Mamuša	331	2727	6	30
+Mališevo	482	2746	5	30
+Llazicë	555	2763	7	30
+Ljušta	852	2829	4	17
+Lumbardhi	547	2347	5	12
+Lëbushë	563	2291	5	12
+Lybeniq	598	2291	5	25
+Leshan	328	2781	5	30
+Leposaviq	1104	2803	6	17
+Kosuriq	570	2465	5	25
+Mitrovicë	883	2867	8	17
+Klina	622	2578	6	25
+Junik	476	2277	1	12
+Istok	781	2488	7	25
+Isniq	557	2303	6	12
+Strellc i Epërm	578	2294	6	12
+Zhabari i Epërm	864	2832	5	17
+Lluka e Eperme	545	2308	5	12
+Glogovac	628	2894	7	29
+Gllogjan	507	2363	5	12
+Dubova (Driloni)	712	2370	5	25
+Dranoc	516	2292	5	12
+Dragash	26	2653	7	30
+Strellc i Ulët	581	2316	5	12
+Zhabari i Ultë	871	2841	6	17
+Gjinoc	318	2819	5	30
+Deçan	540	2288	7	12
+Gjakovë	380	2431	7	12
+Cerrcë	780	2453	5	25
+Čabra	907	2773	5	17
+Budakovo	355	2925	5	30
+Buqan	558	2453	5	25
+Broboniq	844	2794	5	17
+Papraqan	553	2331	5	12
+Lluka e Poshtme	546	2336	4	12
+Lloqan	524	2281	5	12
+Gropa e Erenikut	522	2169	6	0

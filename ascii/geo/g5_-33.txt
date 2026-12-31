@@ -1,0 +1,1180 @@
+Guerrero	Oaxaca	Puebla
+Zimatlán de Álvarez	1867	2215	6	1
+Zapotitlán Palmas	2890	1182	5	1
+San Jorge el Zapote	2913	1003	4	1
+La Zafra	1985	1112	4	1
+Zacoalpan	1743	712	6	0
+Zacatipa	2466	408	4	0
+San Andrés Zabache	1600	2142	5	1
+Villa de Zaachila	1950	2251	6	1
+Yutanduchi de Guerrero	2040	1702	5	1
+San Pedro Mártir Yucuxaco	2432	1390	4	1
+Santa María Yucunicoco	2238	1083	5	1
+Santos Reyes Yucuna	2777	999	4	1
+Yoloxóchitl	1816	314	5	0
+Yogana	1462	2212	5	1
+Magdalena Yodocono de Porfirio Díaz	2385	1645	5	1
+San Agustín Yatareni	2082	2334	5	1
+Yaxe	1725	2528	5	1
+Santa María Yaviche	2401	2706	4	1
+San Baltazar Yatzachi el Bajo	2227	2779	4	1
+Santo Domingo Yanhuitlán	2529	1657	5	1
+Xochistlahuaca	1794	759	6	0
+Xochihuehuetlán	2906	513	6	0
+Xixingo de los Reyes	2894	594	5	2
+Xalpatláhuac	2471	394	6	0
+Xaagá	1904	2672	5	1
+Trinidad de Viguera	2131	2250	6	1
+Trinidad Zaachila	1921	2236	5	1
+Totontepec Villa de Morelos	2257	2972	5	1
+Totomixtlahuaca	2158	198	5	0
+Santo Domingo Tomaltepec	2061	2377	5	1
+Tlatlauquitepec	2548	174	5	0
+Tlaquilzingo	2507	373	5	0
+Tlaquiltepec	2732	453	5	0
+Tlapa de Comonfort	2546	418	7	0
+Tlalquetzala	2706	463	5	0
+Tlalixtaquilla	2575	631	5	0
+Tlalixtac de Cabrera	2071	2353	6	1
+Tlacolula de Matamoros	1955	2522	6	1
+San Jerónimo Tlacochahuaya	2008	2418	5	1
+Tlacoachistlahuaca	1811	700	6	0
+Santiago Tillo	2461	1680	4	1
+San Martín Tilcajete	1860	2305	5	1
+Santiago Tilapa	2259	739	5	0
+Tierra Colorada	1447	359	5	0
+Tierra Blanca	1610	678	5	0
+Tezoatlán de Segura y Luna	2654	1189	0	1
+Santiago Tepitongo	2302	2969	4	1
+Teotitlán del Valle	2030	2480	6	1
+Tanetze de Zaragoza	2376	2699	5	1
+San Felipe Tejalápam	2111	2146	5	1
+San Juan Teitipac	1930	2394	5	1
+Barra de Tecoanapa	1509	268	5	0
+Santiago Apóstol	1804	2280	5	1
+San Sebastián del Monte	2678	978	5	1
+San Vicente Lachixío	1704	1981	5	1
+San Vicente Coatlán	1389	2156	5	1
+Mazaltepec	2172	2126	5	1
+Santo Tomás Jalieza	1844	2329	5	1
+Santos Reyes Tepejillo	2438	1062	5	1
+Santos Reyes Pápalo	2805	2139	5	1
+Santo Domingo Xagacía	2155	2732	5	1
+Santo Domingo Tlatayápam	2408	1653	4	1
+Tlaltinango	2240	2153	5	1
+Santo Domingo Tepuxtepec	1956	2944	5	1
+Santo Domingo Jalieza	1868	2371	5	1
+Santo Domingo Albarradas	2068	2799	5	1
+Santiago Zoochila	2221	2758	4	1
+Santiago Yaitepec	1226	1730	6	1
+Santiago Tapextla	1341	553	5	1
+Santiago Suchilquitongo	2248	2126	6	1
+Santiago Quetzalapa	2836	2368	4	1
+Pinotepa Nacional	1340	947	7	1
+Santiago Nuyoó	2015	1233	4	1
+Santiago Nundiche	2332	1326	3	1
+Santiago Nejapilla	2420	1626	4	1
+Santiago Nacaltepec	2508	2081	4	1
+Santiago Miltepec	2985	1310	4	1
+Santiago Matatlán	1865	2618	5	1
+Santiago Laxopa	2219	2687	4	1
+Santiago Lapaguía	1135	2809	4	1
+Santiago Lalopa	2418	2751	4	1
+Santiago Juxtlahuaca	2335	989	6	1
+Santiago Jocotepec	1128	1562	5	1
+Santiago Jamiltepec	1281	1177	6	1
+Santiago Huauclilla	2451	1929	4	1
+Santiago Huajolotitlán	2827	1268	5	1
+Santiago Comaltepec	2564	2452	4	1
+Santiago Ayuquililla	2933	1043	5	1
+Santiago Apoala	2648	1864	4	1
+Santiago Amoltepec	1643	1503	5	1
+Santa Martha Chichihualtepec	1649	2225	5	1
+Santa Martha Etla	2251	2193	5	1
+Santa María Zoquitlán	1559	2646	5	1
+Zaniza	1655	1662	5	1
+Zacatepec	1764	1010	6	1
+Santa María Yavesía	2235	2570	4	1
+Santa María Yalina	2240	2738	4	1
+Yacochi	2141	2950	5	1
+Santa María Xadani	949	2927	5	1
+Santa María Tonameca	747	2454	5	1
+Santa María Tlahuitoltepec	2098	2937	5	1
+Santa María Tepantlali	1998	2990	5	1
+Temaxcaltepec	1166	1803	5	1
+Tecomavaca	2956	1977	5	1
+Santa María Sola	1566	1987	4	1
+Santa María Peñoles	2080	1998	4	1
+Ozolotepec	1133	2629	5	1
+Santa María Nduayaco	2411	1503	3	1
+Santa María Nativitas	2662	1665	4	1
+Mixistlán	2140	2901	5	1
+Santa María Tiltepec	1063	1830	5	1
+Santa María Lovani	2516	2920	5	1
+Santa María Jicaltepec	1379	957	5	1
+Santa María Jaltianguis	2363	2471	4	1
+Santa María Jacatepec	2861	2788	5	1
+Ixcatlán	2853	1807	4	1
+Ipalapa	1639	968	5	1
+Santa María Huazolotitlán	1303	1087	6	1
+Santa María Huatulco	833	2679	6	1
+Santa María del Tule	2047	2364	6	1
+Santa María Cortijo	1451	714	5	1
+Santa María Colotepec	898	2062	5	1
+Santa María Chilapa de Díaz	2517	1317	5	1
+Santa María Chicometepec	1174	1035	5	1
+Santa María Chachoápam	2526	1716	4	1
+Santa María Camotlán	2899	1307	5	1
+Santa María Atzompa	2102	2223	7	1
+Ayoquezco de Aldama	1684	2156	6	1
+Heroica Ciudad de Tlaxiaco	2269	1320	6	1
+Santa María Asunción	2242	1002	4	1
+Santa María Apazco	2635	1899	4	1
+Santa María	1770	609	5	0
+Santa Lucía	1189	2386	5	1
+Santa Inés del Monte	1926	2138	4	1
+Santa Gertrudis	1786	2202	5	1
+Santa Cruz Zenzontepec	1534	1505	4	1
+Santa Cruz Yagavila	2438	2677	4	1
+Santa Cruz Xoxocotlán	2030	2265	7	1
+Santa Cruz Xitla	1322	2327	6	1
+Santa Cruz Tayata	2358	1431	3	1
+Santa Cruz Tacahua	1919	1508	4	1
+Santa Cruz Tacache de Mina	2829	847	5	1
+Santa Cruz Ozolotepec	1070	2698	5	1
+Santa Cruz Nundaco	2172	1276	4	1
+Monjas	1370	2358	4	1
+Santa Cruz Mixtepec	1792	2118	5	1
+Santa Cruz Lachixolana	2228	2144	5	1
+Santa Cruz Itundujia	1874	1340	5	1
+Santa Cecilia Jalieza	1884	2385	5	1
+Santa Catarina Ticuá	2072	1465	4	1
+Santa Catarina Tayata	2347	1442	4	1
+Santa Catarina Quioquitani	1315	2713	4	1
+Santa Catarina Quiané	1880	2260	5	1
+Santa Catalina Mixtepec	1894	2060	5	1
+Santa Catarina Minas	1779	2385	5	1
+Santa Catarina Mechoacán	1335	1164	6	1
+Santa Catarina Loxicha	1069	2245	5	1
+Santa Catarina Juquila	1238	1708	6	1
+Santa Catarina Ixtepeji	2267	2438	5	1
+Santa Catarina Cuixtla	1304	2356	5	1
+Santa Catarina Coatlán	1299	2226	4	1
+Santa Ana Yareni	2397	2389	5	1
+Santa Ana Tlapacoyan	1743	2163	5	1
+Santa Ana Rayón	2861	712	4	1
+Santa Ana del Valle	1995	2529	5	1
+Santa Ana	1341	2284	5	1
+San Simón Almolongas	1407	2281	5	1
+Yutanino	1791	1539	5	1
+San Sebastián Teitipac	1951	2386	5	1
+Tecomaxtlahuaca	2347	968	5	1
+San Sebastián Río Hondo	1184	2535	5	1
+Nopalera	1943	1222	5	1
+Ixcapa	1545	855	5	1
+San Sebastián Etla	2164	2217	5	1
+San Sebastián Coatlán	1202	2173	5	1
+San Sebastián Abasolo	1994	2413	5	1
+San Raymundo Jalpan	1971	2244	5	1
+Teposcolula	2511	1512	5	1
+Villa de Etla	2206	2201	6	1
+San Pedro y San Pablo Ayutla	2027	2924	5	1
+San Pedro Yólox	2589	2448	5	1
+San Pedro Totolápam	1667	2698	5	1
+San Pedro Topiltepec	2437	1657	4	1
+San Pedro Tidaá	2340	1623	5	1
+Teutila	2978	2294	5	1
+San Pedro Taviche	1638	2463	5	1
+San Pedro Quiatoni	1783	2969	5	1
+San Pedro Pochutla	746	2534	6	1
+San Pedro Mixtepec Distrito Veintiséis	1272	2716	6	1
+San Pedro Mixtepec Distrito Veintidós	983	1917	0	1
+San Pedro Mártir Quiechapa	1415	2754	5	1
+San Pedro Juchaltengo	1345	1910	5	1
+San Pedro Jocotipac	2769	1921	5	1
+San Pedro Jicayán	1451	986	6	1
+San Pedro Jaltepetongo	2688	1965	4	1
+San Pedro Ixtlahuaca	2064	2182	5	1
+San Pedro el Alto	2150	1539	5	1
+San Pedro el Alto	1809	1947	5	1
+San Pedro el Alto	1035	2526	4	1
+San Pedro Chicozapotes	2769	2042	5	1
+San Pedro Cajonos	2169	2738	5	1
+San Pedro Atoyac	1490	1014	5	1
+San Pedro Apóstol	1737	2275	5	1
+San Pedro Amatlán	1327	2551	4	1
+San Pedro del Río	1510	1519	4	1
+San Pablo Yaganiza	2145	2770	5	1
+San Pablo Villa de Mitla	1922	2637	6	1
+San Pablo Macuiltianguis	2534	2447	4	1
+San Pablo Huixtepec	1822	2219	6	1
+San Pablo Huitzo	2277	2115	6	1
+San Pablo Guilá	1803	2560	6	1
+San Pablo Etla	2144	2252	5	1
+San Pablo Coatlán	1224	2217	5	1
+Nicolás Hidalgo	2783	856	5	1
+San Nicolás	1417	482	5	0
+San Miguel Yogovana	1278	2369	4	1
+San Miguel Tlacamama	1415	937	5	1
+San Miguel Tilquiápam	1782	2419	5	1
+San Miguel Tetepelcingo	1398	1099	5	1
+Villa Talea de Castro	2360	2750	5	1
+San Miguel Suchixtepec	1094	2531	5	1
+Villa Sola de Vega	1518	2022	5	1
+San Miguel Reyes	1921	1107	5	1
+San Miguel Reagui	2460	2769	4	1
+San Miguel Peras	2324	761	4	0
+San Miguel Peras	1939	1989	5	1
+San Miguel Panixtlahuaca	1260	1623	6	1
+San Miguel el Grande	2245	764	5	0
+San Miguel el Grande	2046	1379	5	1
+San Miguel Ejutla	1580	2261	5	1
+San Miguel del Puerto	922	2825	5	1
+San Miguel Coatlán	1196	2306	5	1
+San Miguel Amatitlán	2892	975	4	1
+San Miguel Aloápam	2413	2308	5	1
+San Miguel Achiutla	2306	1511	4	1
+San Mateo Yucutindoo	1737	1517	4	1
+Sosola	2400	1882	4	1
+Sindihui	2005	1649	5	1
+San Mateo Río Hondo	1145	2554	5	1
+San Mateo Piñas	1000	2665	4	1
+San Mateo Nejápam	2656	583	5	1
+San Mateo Cajonos	2161	2792	4	1
+Peras	2359	763	5	0
+San Martín Huamelúlpam	2397	1398	3	1
+Heroica San Martín de los Cansecos	1656	2271	5	1
+San Marcos Tlapazola	1912	2476	5	1
+San Marcial Ozolotepec	1089	2594	5	1
+San Luis Amatlán	1389	2503	5	1
+San Luis Acatlán	1809	266	6	0
+San Lucas Quiaviní	1895	2531	5	1
+San Lorenzo Texmelúcan	1585	1801	0	1
+San Lorenzo Pápalo	2885	2120	4	1
+San Lorenzo	1394	1126	5	1
+San Lázaro Etla	2216	2175	5	1
+San Juan Yatzona	2402	2831	4	1
+Yalahui	2406	2862	4	1
+San Juan Yaeé	2430	2716	5	1
+San Juan Toavela	2527	2935	4	1
+San Juan Quiotepec	2601	2412	5	1
+San Juan Quiahue	1302	1683	5	1
+San Juan Piñas	2224	856	5	1
+San Juan Ozolotepec	1133	2741	4	1
+San Juan Mixtepec	2305	1168	0	1
+San Juan Mixtepec Distrito Veintiséis	1277	2700	0	1
+San Juan Luvina	2505	2450	4	1
+San Juan Lachigalla	1592	2452	5	1
+San Juan Juquila Vijanos	2355	2697	4	1
+San Juan Ihualtepec	2740	711	4	1
+San Juan Guivini	1100	2806	4	1
+San Juan Guelavía	1955	2456	5	1
+San Juan Diuxi	2282	1627	5	1
+San Juan del Río	1883	2839	5	1
+San Juan del Estado	2274	2201	5	1
+San Juan Copala	2186	1037	4	1
+San Juan la Ciénega	2851	719	4	1
+San Juan Chilateca	1830	2331	5	1
+San Juan Cacahuatepec	1615	845	6	1
+San Juan Bautista Valle Nacional	2775	2696	6	1
+San Juan Bautista Tlacoatzintepec	2860	2414	5	1
+San Juan Bautista Tlachichilco	2622	657	5	1
+San Juan Bautista Lo de Soto	1512	652	5	1
+San Juan Bautista Guelache	2230	2222	5	1
+Cuicatlan	2803	2041	6	1
+San Juan Bautista Coixtlahuaca	2725	1676	5	1
+Atatlahuaca	2535	2171	5	1
+Ánimas Trujano	1989	2286	5	1
+San Juan Atepec	2427	2461	5	1
+San Juan Achiutla	2344	1491	4	1
+San José Lachiguiri	1378	2664	5	1
+San José Estancia Grande	1365	749	5	1
+San José del Chilar	2711	2063	4	1
+San José Chiltepec	2947	2831	5	1
+San José Ayuquila	2942	1031	5	1
+San José del Progreso	1687	2315	5	1
+San Jerónimo Taviche	1714	2406	5	1
+San Jerónimo Sosola	2367	1967	3	1
+San Jerónimo Silacayoapilla	2811	1155	5	1
+San Jerónimo Coatlán	1232	2131	5	1
+San Jacinto Tlacotepec	1521	1614	4	1
+San Isidro Apango	810	2641	5	1
+San Ildefonso Villa Alta	2338	2847	5	1
+San Ildefonso Amatlán	1334	2508	5	1
+San Gregorio Ozolotepec	1131	2670	4	1
+San Gabriel Mixtepec	1096	1918	5	1
+San Francisco Tutepetongo	2716	2119	4	1
+San Francisco Telixtlahuaca	2296	2095	6	1
+San Francisco Sola	1516	2026	5	1
+Sayultepec	1596	870	4	1
+San Francisco Ozolotepec	1100	2779	5	1
+San Francisco Logueche	1354	2622	5	1
+San Francisco Lachigoló	2015	2401	5	1
+San Francisco Coatlán	1182	2239	5	1
+San Francisco Chindúa	2429	1688	5	1
+San Francisco Cajonos	2171	2750	4	1
+San Francisco Cahuacuá	1896	1694	4	1
+San Felipe Usila	2885	2473	6	1
+San Esteban Atatlahuca	2067	1322	4	1
+San Dionisio Ocotlán	1747	2320	5	1
+San Dionisio Ocotepec	1797	2604	6	1
+San Cristóbal Lachirioag	2336	2835	5	1
+San Cristóbal Amoltepec	2285	1430	4	1
+San Cristóbal Amatlán	1318	2591	6	1
+San Cristóbal	1822	598	5	0
+San Cristóbal	1484	1134	4	1
+San Carlos Yautepec	1498	2895	5	1
+San Bernardo Mixtepec	1825	2101	5	1
+San Bartolomé Loxicha	970	2291	5	1
+San Baltazar Loxicha	1074	2210	5	1
+San Baltazar Guelavila	1797	2697	5	1
+San Baltazar Chichicápam	1762	2510	5	1
+San Antonio Ocotlán	1649	834	5	1
+San Antonio Yodonduza Monteverde	2502	1270	5	1
+San Andrés Zautla	2187	2136	5	1
+San Andrés Yatuni	2251	2596	4	1
+San Andrés Yaá	2293	2847	4	1
+San Andrés Tepetlapa	2666	608	4	1
+San Andrés Teotilalpam	2954	2344	5	1
+San Andrés Solaga	2271	2763	4	1
+San Andrés Sinaxtla	2469	1717	4	1
+San Andrés Paxtlán	1216	2492	5	1
+San Andrés Ixtlahuaca	2071	2174	5	1
+San Andrés Huayápam	2103	2335	6	1
+San Andrés Huaxpaltepec	1330	1084	6	1
+San Agustín Loxicha	1017	2384	5	1
+San Agustín Etla	2187	2233	5	1
+San Agustín Amatengo	1510	2211	5	1
+San Agustin de las Juntas	2012	2288	6	1
+El Rosario	2043	2308	6	1
+San Roque	787	2537	5	1
+Río Grande	1011	1564	6	1
+Reyes Etla	2202	2182	5	1
+Santo Tomás Quieri	1348	2819	4	1
+Santa María Quiegolani	1277	2948	5	1
+Quetzalapa	1786	497	5	0
+Putla Villa de Guerrero	2026	1072	6	1
+Puerto Escondido	863	1932	7	1
+Puerto Ángel	669	2508	5	1
+Pluma Hidalgo	926	2581	4	1
+Pinotepa de Don Luis	1428	1023	6	1
+Piedra Ancha	1587	639	4	0
+Pie de la Cuesta	1621	874	4	1
+Petatlán	2581	10	5	0
+Paso de la Reina	1251	1404	4	1
+Santa Cruz Papalutla	1957	2416	5	1
+Santo Domingo Ozolotepec	1150	2690	5	1
+Ometepec	1686	595	7	0
+Olinalá	2778	261	6	0
+Ocotlán de Morelos	1792	2325	6	1
+Oaxaca	2060	2275	8	1
+Santa Catarina Noltepec	2296	938	4	1
+San Francisco Ixpantepec	1283	1753	4	1
+Montecillos	1390	503	5	0
+Miahuatlán de Porfirio Díaz	1329	2404	7	1
+Metlatónoc	2195	593	5	0
+Reyes Mantecón	1907	2273	6	1
+Mancuernas	1389	890	5	1
+Malinaltepec	2244	330	5	0
+San Francisco del Maguey	1510	696	5	1
+Magdalena Teitipac	1904	2442	6	1
+Magdalena Ocotlán	1709	2290	5	1
+Magdalena Mixtepec	1897	2094	4	1
+Magdalena Jaltepec	2323	1779	4	1
+San Andrés Lovene	1040	2797	5	1
+Lo de Candela	1397	864	4	1
+La Libertad	2746	261	5	0
+San Pedro Leapi	1334	2872	4	1
+La Soledad	1731	598	5	0
+La Soledad	1423	2378	4	1
+Santiago la Libertad	1562	2468	4	1
+La Guadalupe	1688	738	5	0
+La Concepción	1660	741	5	0
+Santiago Lachivía	1370	2784	5	1
+San Martín Lachila	1612	2151	5	1
+San Antonio de la Cal	2029	2299	7	1
+La Josefina	2657	2858	4	1
+Jicayán de Tovar	2127	764	5	0
+San Juan Bautista Jayacatlán	2423	2177	5	1
+Ixtlán de Juárez	2332	2512	5	1
+Santiago Ixtayutla	1566	1347	5	1
+Santiago Ixtaltepec	2029	2434	5	1
+Ixcateopan	2618	484	5	0
+Iliatenco	2045	314	5	0
+Igualapa	1745	523	5	0
+Huitzacotla	2559	94	4	0
+San Antonio Huitepec	1929	1853	5	1
+Huixtepec	1655	695	5	0
+Huamuxtitlán	2802	436	6	0
+Ciudad de Huajuapan de León	2808	1220	7	1
+Huajintepec	1610	770	5	1
+Villa Hidalgo Yalálag	2185	2821	5	1
+Hidalgo	1821	1286	4	1
+Hacienda Blanca	2140	2224	6	1
+Guixé	1470	2297	5	1
+San Pedro Guegorexe	1872	2327	5	1
+Guadalupe Hidalgo	2149	2189	5	1
+El Terrero	1562	561	5	0
+San José del Pacífico	1171	2498	4	1
+Corralero	1238	811	5	1
+El Ciruelo	1317	743	5	1
+Heroica Ciudad de Ejutla de Crespo	1565	2268	6	1
+San Juan Diquiyu	2575	1158	4	1
+Villa Díaz Ordaz	1996	2567	5	1
+Cuyamecalco Villa de Zaragoza	2965	2169	5	1
+Santiago Cuixtla	1062	1814	5	1
+Cuilápam de Guerrero	1996	2220	6	1
+Cualác	2743	340	5	0
+Cuajinicuilapa	1471	586	6	0
+San Antonio Cuajimoloyas	2119	2548	4	1
+Collantes	1187	1029	5	1
+Copanatoyac	2462	287	5	0
+Copala	1608	22	6	0
+Constancia del Rosario	2038	1059	5	1
+Concepción Pápalo	2842	2118	4	1
+Concepción del Progreso	2047	1138	4	1
+La Compañía	1558	2180	4	1
+Comaltepec	1579	529	4	0
+Coatecas Altas	1538	2332	5	1
+Coacoyulichán	1795	65	5	0
+Cieneguilla	1324	1682	5	1
+Cieneguilla	1182	2614	5	1
+Ciénega de Zimatlán	1893	2233	5	1
+Chiquihuitlán de Benito Juárez	2995	2256	5	1
+Santiago Camotlán	2446	2815	0	1
+Chichicaxtepec	2165	2907	4	1
+San Andrés Chicahuaxtla	2157	1163	5	1
+Chiaucingo	2741	303	5	0
+San Agustín Chayuco	1403	1192	5	1
+Villa Chalcatongo de Hidalgo	2032	1429	5	1
+Chacalapa	1808	542	5	0
+San José Chacalapa	830	2536	5	1
+El Carrizo	1254	969	5	1
+Cerro Cantor	935	2368	4	1
+Candelaria Loxicha	927	2508	5	1
+Calihualá	2532	722	4	1
+Cahuatache	2417	467	5	0
+Cochoapa	1722	626	6	0
+San Lorenzo Cacaotepec	2128	2198	6	1
+Santiago Cacaloxtepec	2720	1259	5	1
+Buenavista	1636	807	5	1
+San Melchor Betaza	2253	2846	5	1
+Benito Juárez	882	2676	5	1
+Barranca Larga	1493	2268	4	1
+Azoyú	1733	398	6	0
+Ayotzintepec	2672	2871	5	1
+Ayotzinapa	2557	237	5	0
+San Miguel Axoxuca	2549	338	5	0
+Asunción Atoyaquillo	1805	1217	5	1
+Atlixtac	2564	66	5	0
+Asunción Ocotlán	1761	2279	5	1
+Asunción Nochixtlán	2459	1774	6	1
+Asunción Cuyotepeji	2932	1324	5	1
+San Antonio Arrazola	2040	2210	5	1
+Arcelia del Progreso	1736	355	5	0
+Aquilpa	2544	291	5	0
+Apetzuca	2294	167	4	0
+San Pedro Amuzgos	1654	908	6	1
+Alpoyeca	2671	490	6	0
+Alcozauca de Guerrero	2463	616	5	0
+Ahuajutla	2430	710	5	0
+Ahuatepec Pueblo	2606	409	5	0
+Ahuacuotzingo	2714	65	5	0
+Ahuacatlán	2912	280	5	0
+Acatepec	1738	573	5	0
+Abejones	2437	2391	5	1
+Llano de la Canoa	2094	1782	5	1
+Buenos Aires	2951	2152	5	1
+San Juan Coyula	2915	2090	5	1
+San Miguel Huautla	2740	1857	4	1
+Valerio Trujano	2773	2020	5	1
+Santa María Pápalo	2784	2203	5	1
+Santa María Tlalixtac	2949	2263	5	1
+Flor Batavia	2985	2481	5	1
+La Mina	2987	2900	5	1
+La Reforma	2948	2929	5	1
+Pueblo Viejo	2908	2943	5	1
+Bethania	2919	2995	5	1
+Santa María Temaxcalapa	2380	2839	5	1
+Guelatao de Juárez	2317	2505	4	1
+San Juan Yucuita	2512	1730	4	1
+Lachicocana	2062	2837	4	1
+El Duraznal	2031	2832	4	1
+El Punto	2216	2414	4	1
+Magdalena Apasco	2241	2179	5	1
+San Miguel Tecomatlán	2394	1731	4	1
+Santa María Velato	1504	2355	5	1
+La Escalera	1469	2395	5	1
+El Zompantle	1443	2331	4	1
+Agua del Sol	1471	2269	5	1
+San Nicolás	1416	2260	5	1
+El Arador	1541	1818	5	1
+Cuajinicuil	1496	1620	4	1
+San José	1509	1542	4	1
+El Portillo	1517	1584	4	1
+El Carrizal	1532	1557	4	1
+Quinicuena	1531	1476	5	1
+San José de las Flores	1402	1257	5	1
+Santa María Yosocani	1430	1131	5	1
+El Carasol	1514	1219	4	1
+El Frutillo	1494	1224	4	1
+La Muralla	1492	1159	4	1
+Nuevo Progreso	1522	1106	5	1
+Santa María Nutío	1485	1096	5	1
+Siniyuvi	1476	1073	4	1
+San Juan Colorado	1461	1046	6	1
+San Juan Yosocani	1434	1100	4	1
+San Juan Jicayán	1476	987	5	1
+San Antonio Tepetlapa	1543	934	5	1
+Yutandayoo	1457	923	5	1
+Rancho Nuevo	1444	766	4	1
+Santiago Llano Grande	1488	710	5	1
+Santo Domingo Armenta	1332	622	5	1
+Llano Grande	1303	557	5	1
+Cerro de la Esperanza	1212	1021	5	1
+José María Morelos	1202	1071	5	1
+Paso del Jiote	1216	1041	4	1
+Piedra Blanca	1261	1003	5	1
+Rancho Viejo	1340	1036	5	1
+Cubitán de Dolores	1360	1109	4	1
+Santa Elena Comaltepec	1319	1201	5	1
+Santiago Tetepec	1322	1252	5	1
+Tataltepec de Valdés	1306	1454	5	1
+Tepenixtlahuaca	1292	1508	5	1
+Peñas Negras	1226	1511	4	1
+San Cristóbal Honduras	1325	1959	5	1
+San Pedro Coatlán	1254	2255	4	1
+Santo Tomás Tamazulapam	1271	2418	5	1
+San José del Peñasco	1320	2496	5	1
+Sitio de Xitlapehua	1351	2467	4	1
+San Vicente Yogodoy	1069	2383	4	1
+San José Llano Cieneguilla	1029	2092	5	1
+La Reforma	987	2018	4	1
+Soledad Piedra Larga	1135	1973	4	1
+Las Palmas	1139	1951	4	1
+San Juan Lachao	1159	1876	5	1
+Santos Reyes Nopala	1107	1856	6	1
+San Andrés Copala	999	1855	5	1
+Cerro del Aire	1110	1796	5	1
+Santa Lucía Teotepec	1143	1791	5	1
+San Marcos Zacatepec	1143	1643	5	1
+Santa Ana Tututepec	1182	1469	4	1
+La Luz	1115	1405	5	1
+San José del Progreso	1096	1303	6	1
+San José Río Verde (La Boquilla)	1137	1247	4	1
+Patria Nueva	1180	1203	5	1
+El Azufre	988	1219	4	1
+El Zapotalito	984	1451	5	1
+El Cacalote	954	1648	5	1
+Hidalgo	959	1747	4	1
+San José Manialtepec	975	1756	5	1
+Bajos de Chila	923	1879	6	1
+El Tomatal	786	2079	4	1
+La Barra de Colotepec	824	1972	5	1
+Ventanilla	813	2028	4	1
+San Bernardino	789	2184	5	1
+San Francisco Cozoaltepec	815	2276	5	1
+Magdalena Loxícha	902	2308	5	1
+Quelové	983	2321	5	1
+Santa Cruz Loxícha	1003	2319	4	1
+San Francisco Loxicha	907	2387	5	1
+Santo Domingo de Morelos	834	2333	5	1
+Las Cuevas	805	2391	4	1
+Mazunte	668	2446	5	1
+San Isidro del Palmar	721	2390	5	1
+San José Piedras Negras	836	2409	5	1
+Los Horcones	836	2423	5	1
+Toltepec	883	2546	4	1
+San Miguel Figueroa	786	2596	5	1
+El Vigía	721	2530	4	1
+Cuatode	733	2481	4	1
+San José de las Flores	1914	954	5	0
+San Juan Lagunas	1997	1069	5	1
+Zimatlán	1938	1168	4	1
+Agua del Toro	1992	1284	5	1
+Imperio	1917	1403	4	1
+Aldama	1966	1404	4	1
+Chapultepec	1984	1423	4	1
+Santiago Huaxolotipac	1974	1914	5	1
+Soledad Peras	1964	2059	4	1
+San Pablo Cuatro Venados	1982	2109	4	1
+San Mateo Mixtepec	1785	2057	4	1
+San Miguel Mixtepec	1778	2043	5	1
+Santa Catarina Cuanana	1814	1529	4	1
+Santiago Yosondúa	1876	1424	5	1
+El Rosario	1863	1022	5	1
+Aquiles Serdán	1846	1013	4	1
+El Tapanco	1815	1005	4	1
+San Vicente Piñas	1785	940	5	1
+Zocoteaca de León	1638	997	5	1
+San Juan Cabeza del Río	1753	1118	5	1
+Zaragoza	1669	1207	5	1
+La Independencia	1692	1376	5	1
+Santiago Textitlán	1692	1741	5	1
+Río Humo	1723	1760	4	1
+Santiago Sochiltepec	1666	1744	5	1
+Santa Rosa Matagallinas	1588	1980	4	1
+Santa María Lachixío	1727	1981	5	1
+Santo Domingo Teojomulco	1590	1774	5	1
+Mano del Señor	1585	1556	5	1
+Piedra Grande	1565	1464	5	1
+La Humedad	1582	1333	5	1
+Villa Nueva	1561	1176	4	1
+La Reforma	1624	1155	5	1
+Camotinchan	1559	876	5	1
+Mártires de Tacubaya	1538	747	5	1
+Santa Cruz Yucucani	2076	888	5	0
+San Miguel Copala	2061	1071	4	1
+Santa María Yucuhiti	2018	1230	4	1
+San Juan Teita	2097	1585	4	1
+Buenavista	2106	1501	4	1
+San Mateo Peñasco	2151	1467	5	1
+San José Xochixtlán	2203	1182	5	1
+La Laguna Guadalupe	2183	1150	4	1
+Tierra Blanca	2150	1089	5	1
+Río Metates	2121	1015	4	1
+El Jicaral	2126	803	5	1
+La Sabana	2196	1040	4	1
+Santiago Petlacala	2299	711	5	1
+San Miguel Cuevas	2245	950	4	1
+San Juan Ñumí	2398	1294	4	1
+San Pedro Ñumí	2377	1331	4	1
+Santa María del Rosario	2352	1405	3	1
+Santiago Tilantongo	2284	1660	4	1
+Santiago Tenango	2325	1995	4	1
+San Pedro Coxcaltepec Cántaros	2500	1862	4	1
+Magdalena Zahuatlán	2390	1772	4	1
+San Francisco Jaltepetongo	2386	1737	4	1
+San Francisco Nuxaño	2381	1656	4	1
+San Mateo Etlatongo	2415	1727	4	1
+San Juan Sayultepec	2453	1715	4	1
+San Vicente Nuñú	2456	1557	4	1
+Santiago Yolomécatl	2472	1430	5	1
+Sabinillo Ñumí	2454	1220	4	1
+Santiago Nuxaño	2405	988	4	1
+San Miguel Tlacotepec	2456	995	5	1
+San Francisco Tlapancingo	2483	732	4	1
+Guadalupe Nogales	2480	692	4	0
+Silacayoápam	2502	858	5	1
+Ixpantepec Nieves	2506	957	4	1
+San Sebastián Nicananduta	2518	1317	5	1
+San Miguel Chicahua	2637	1805	4	1
+San Bartolo Soyaltepec	2590	1693	3	1
+Santo Domingo Yodohino	2617	1317	4	1
+San Andrés Yutatío	2608	1106	4	1
+Santa Cruz de Bravo	2581	776	4	1
+San Miguel Ahuehuetitlán	2671	680	5	1
+Santiago Tamazola	2670	780	5	1
+San Lorenzo Victoria	2669	880	4	1
+San Jerónimo Nuchita	2644	906	4	1
+San Jorge Nuchita	2657	897	5	1
+Guadalupe de Morelos	2676	889	4	1
+Yetla de Juárez	2666	1009	5	1
+San Agustín Atenango	2612	989	5	1
+Yucuñuti de Benito Juárez	2636	1109	5	1
+Santo Domingo Tonalá	2675	1036	5	1
+San Marcos Arteaga	2720	1139	5	1
+San Andrés Dinicuiti	2688	1273	5	1
+Tamazulapam Villa del Progreso	2677	1427	6	1
+Santa María Texcatitlán	2713	1934	5	1
+Teotongo	2725	1465	4	1
+San Sebastián Progreso	2812	1309	4	1
+Corral de Piedra	2752	1264	4	1
+El Molino	2775	1248	5	1
+San Francisco Yosocuta	2746	1182	5	1
+Saucitlán de Morelos	2782	1165	4	1
+San Andrés Sabinillo	2741	968	5	1
+San Luis Morelia	2703	786	5	1
+Zapotitlán Lagunas	2756	610	5	1
+Guadalupe del Recreo	2800	667	4	1
+Guadalupe Ramírez	2758	835	5	1
+San Martín Zacatepec	2808	939	4	1
+Mariscala de Juárez	2860	859	5	1
+San Lorenzo Vista Hermosa	2959	931	5	1
+Santa Catarina Estancia	2956	988	5	1
+Acatilma	2827	1190	5	1
+Chila	2970	1139	5	2
+Santa Ana Cuauhtémoc	2985	2206	4	1
+Agua de Pescadito	2891	2674	5	1
+Fortino J. Pinacho	2990	2826	4	1
+San Miguel Santa Flor	2921	2201	4	1
+Tomellín	2759	2039	4	1
+San Pedro Cuyaltepec	2770	2210	4	1
+San Alejo el Progreso	2887	2276	4	1
+San Pedro Sochiápam	2825	2336	5	1
+Arroyo de Banco	2803	2652	5	1
+Paso Nuevo la Hamaca	2760	2774	5	1
+San Juan Petlapa	2469	2964	5	1
+Santa María Zoogochi	2432	2662	4	1
+San Pedro Yaneri	2420	2645	4	1
+Teococuilco de Marcos Pérez	2352	2385	5	1
+Natividad	2298	2568	4	1
+San Miguel Yotao	2371	2663	4	1
+Santo Domingo Roayaga	2338	2885	4	1
+San Juan Tabaá	2305	2793	5	1
+Santo Domingo Yojovi	2299	2790	5	1
+Trinidad Ixtlán	2267	2583	5	1
+Santa María Tiltepec	2233	2903	4	1
+San Miguel del Valle	2021	2583	5	1
+San Sebastián Tutla	2058	2324	6	1
+Rojas de Cuauhtémoc	2006	2381	5	1
+Emiliano Zapata	1935	2284	4	1
+San Jacinto Amilpas	2102	2238	6	1
+Guadalupe Etla	2173	2190	5	1
+Santa María Vigallo	1857	2183	5	1
+Santa Ana Zegache	1838	2272	5	1
+San Bartolomé Quialana	1902	2499	5	1
+Unión Zapata	1917	2587	4	1
+San Antonino Castillo Velasco	1801	2317	6	1
+San Jacinto Chilateca	1840	2316	4	1
+Santa Inés Yatzeche	1806	2243	5	1
+San Lucas Tlanichico	1972	2192	4	1
+Maguey Largo	1684	2344	5	1
+Santa María Albarradas	1965	2810	4	1
+San Francisco Guichina	1473	2894	4	1
+San Lorenzo Albarradas	1907	2741	5	1
+Llano Crucero	1910	2923	5	1
+San Pablo Lachiriega	1841	2989	4	1
+Santo Tomás de Arriba	1777	2764	4	1
+San Pablo Topiltepec	1179	2977	4	1
+Santiago Xanica	1010	2776	5	1
+San Felipe Lachilló	1010	2845	5	1
+Merced del Potrero	1047	2930	5	1
+Santa María Petatengo	969	2979	4	1
+Aguaje el Zapote	766	2740	4	1
+Santa María Limón	802	2631	4	1
+La Erradura	834	2665	5	1
+Santa María Guelacé	2001	2397	5	1
+San Nicolás Quialana	1843	2221	5	1
+La Lobera	1947	2164	4	1
+Valdeflores	1766	2176	5	1
+San Pedro Mártir	1744	2289	5	1
+San José la Garzona	1680	2361	5	1
+La Pe	1630	2201	5	1
+Santa Cruz Nexila	1634	2150	5	1
+Agua del Espino	1591	2198	5	1
+Taniche	1567	2247	5	1
+Los Ocotes	1615	2280	4	1
+El Camarón	1556	2971	5	1
+Las Ánimas	1623	2968	4	1
+Guadalupe Victoria	2977	614	4	0
+Olomatlán	2946	731	5	2
+Francisco Ibarra Ramos	2978	1083	5	1
+San Francisco Oztutla	2961	15	5	0
+Xalpitzáhuac	2426	122	5	0
+Tepetlacingo	2921	237	4	0
+Amatlicha	2827	196	4	0
+Tecolcuautla	2787	51	5	0
+Xitopontla	2712	157	5	0
+Pochutla	2660	102	5	0
+Cacahuatepec	2526	234	5	0
+Zontecomapa	2320	155	4	0
+Cuixinipa	2263	59	4	0
+Barranca Pobre	2250	118	4	0
+Yerba Santa	2200	117	4	0
+Tenamazapa	2216	175	5	0
+Llano Grande	2162	117	4	0
+Mexcaltepec	2102	114	5	0
+Caxitepec	2107	55	5	0
+Camalote	2063	17	4	0
+Colombia de Guadalupe	2089	241	5	0
+Tres Cruces	2017	74	5	0
+Tlaxcalixtlahuaca	1981	222	5	0
+Horcasitas	1889	254	5	0
+Miahuichán	1803	191	5	0
+El Llano	1696	46	4	0
+Marquelia	1582	184	6	0
+Tepantitlán	1631	170	4	0
+Zumpango	2934	317	5	0
+San Miguel Comitlipa	2965	448	5	0
+Santa Cruz	2766	429	5	0
+Coatlaco	2700	361	5	0
+Zacualpan	2674	398	4	0
+Coachimalco	2625	319	5	0
+Tenango Tepexi	2607	365	4	0
+Tlatzala	2615	450	5	0
+Tecoyame de Guadalupe	2624	548	4	0
+Santa Cruz	2531	599	5	0
+San Pedro Petlacala	2580	328	5	0
+La Soledad	2548	386	4	0
+Chiepetepec	2566	267	5	0
+Potoichán	2423	281	4	0
+Tototepec	2433	415	5	0
+Xalatzala	2473	427	5	0
+Cuba Libre	2480	502	5	0
+Cuyuxtlahuac	2481	656	5	0
+Almolonga de Ocampo (Almolonga)	2420	646	5	0
+El Tejocote	2329	342	5	0
+Xochapa	2383	550	5	0
+Cocuilotlazala	2301	574	4	0
+Paraje Montero (Paraje Montero de Zaragoza)	2163	296	5	0
+Tierra Blanca	2269	531	5	0
+Zilacayotitlán	2295	451	5	0
+Cochoapa el Grande	2192	545	5	0
+San Pablo Atzompa	2247	630	5	0
+La Trinidad	2073	816	5	0
+Arroyo Prieto	2073	690	4	0
+Joya Real	2083	613	5	0
+Cruztomáhuac	2046	363	4	0
+Chilixtlahuaca	2022	488	5	0
+Río Encajonado	2042	685	4	0
+Rancho Viejo (Rancho Nuevo de la Democracia)	2033	776	5	0
+Río Iguapa	1972	443	5	0
+San José Vista Hermosa	1992	319	5	0
+Potrerillo Coapinole	1966	294	4	0
+Pueblo Hidalgo	1952	344	5	0
+Llano Silleta	1938	388	4	0
+Buena Vista	1962	419	5	0
+Llano Grande de Juárez	1898	524	4	0
+El Capulín	1921	560	4	0
+Terrero Venado	1941	662	5	0
+El Carmen	1951	763	5	0
+Camalotillo (El Camalotillo)	1884	330	4	0
+San José Buenavista	1852	504	4	0
+Llano Grande de los Hilarios	1760	561	5	0
+Acalmani	1816	494	5	0
+Cuanacaxtitlán	1800	360	5	0
+Zoyatlán	1709	266	5	0
+Milpillas	1581	539	4	0
+Juchitán	1627	363	5	0
+Agua Zarca	1623	299	5	0
+Colonia Miguel Alemán Valdez	1535	473	5	0
+El Pitahayo	1532	473	5	0
+El Quiza	1523	595	4	0
+Maldonado	1484	392	5	0
+Crucecita	769	2865	6	1
+Vicente Guerrero	1933	2299	6	1
+Santa Cruz Amilpas	2058	2317	6	1
+Brisas de Zicatela	837	1958	6	1
+Santiago Etla	2152	2210	6	1
+Sector H Tres	766	2853	5	1
+Tamazulápam del Espíritu Santo	2055	2935	5	1
+Macuilxóchitl de Artigas Carranza	2016	2460	5	1
+El Rincón (Santa Cruz del Rincón)	1996	265	5	0
+Fraccionamiento Ciudad Yagul	1977	2538	5	1
+Fraccionamiento Ex-Hacienda Catano	2227	2184	5	1
+Guadalupe Victoria	1756	818	5	0
+Acatepec	2325	91	5	0
+Santa Rosa de Lima	1071	1377	5	1
+Cuatzoquitengo	2288	385	5	0
+San Vicente Zoyatlán	2323	636	5	0
+Huehuetán	1636	441	5	0
+Fraccionamiento San Miguel	2213	2213	5	1
+San Miguel Monteverde	2531	1207	5	1
+Alpuyecancingo de las Montañas	2671	148	5	0
+Fraccionamiento Real del Valle	1933	2232	5	1
+San Pedro Ozumacín	2679	2774	5	1
+San Jerónimo Yahuiche	2109	2230	5	1
+Atlamajac	2555	453	5	0
+San Pedro Tulixtlahuaca	1540	965	5	1
+Zapotitlán Tablas	2424	219	5	0
+Santa Catarina Roatina	1279	2482	5	1
+San Antonio Coyahuacán	2862	320	5	0
+San Antonio las Palmas	2672	2909	5	1
+Vista Hermosa	2796	1243	5	1
+San Isidro Monjas	2002	2251	5	1
+Praxedis de Guerrero	1720	2360	5	1
+Arroyo Choápam	2970	2843	5	1
+Xocoyolzintla	2713	18	5	0
+Jolotichán	1752	269	5	0
+Tlacoapa	2264	251	5	0
+Zoquitlán	2342	51	5	0
+El Potrerillo (Potrerillo del Rincón)	1958	269	5	0
+El Polvorín	1578	199	5	0
+Santa Anita	2426	281	5	0
+Ixcatla	2422	1	5	0
+Barrio San Diego	2279	1326	5	1
+Ahuacachahue (Ndog'yo Itún Tichi)	1829	14	5	0
+La Soledad	1920	833	5	0
+San Pedro Huitzapula Norte (Huitzapula Norte)	2426	194	5	0
+Tlahuapa	2375	662	5	0
+Colonia Renacimiento	1763	818	5	0
+Vega del Sol	2810	2783	5	1
+San Martín Itunyoso	2228	1119	5	1
+San Rafael	2227	576	5	0
+Cerro Armadillo Grande	2866	2691	5	1
+Cuapinolito (Azulillo)	822	2682	5	1
+La Luz de Juárez	2535	652	5	0
+San Pedro Cuitlapan	1973	748	5	0
+Patlicha	2439	278	5	0
+Atlamajalcingo del Río	2527	344	5	0
+Pascala del Oro	2055	190	5	0
+Cumbre de Barranca Honda	1732	663	5	0
+Escalerilla Lagunas	2378	153	5	0
+Fraccionamiento Riberas de San Jerónimo	2113	2223	5	1
+Colonia Constitución	2537	401	5	0
+San Francisco Javier	2029	2222	5	1
+Coyahualco	2741	433	5	0
+Los Naranjos Esquipulas	982	2541	5	1
+Caxitepec	2294	33	5	0
+Santa Fe y la Mar	2766	2684	5	1
+Ocotequila	2449	323	5	0
+Los Liros	1740	783	5	0
+Progreso	2045	1430	5	1
+San Juan Zapotitlán	2805	2394	5	1
+El Camalote	873	2376	5	1
+Santiago Chilixtlahuaca	2906	1105	5	1
+La Cañada	2070	2222	5	1
+Santa Rosa Caxtlahuaca	2303	983	5	1
+Villa Tejúpam de la Unión	2663	1529	5	1
+La Concordia	1906	24	5	0
+La Junta	2828	1254	5	1
+Peña Colorada	2478	1206	5	1
+Melchor Ocampo	2359	552	5	0
+Moyotepec (Moyotepec de Juárez)	2332	314	5	0
+San José Buenavista	2673	474	5	0
+Tomactilicán	2459	2	5	0
+Oztocingo	2490	322	5	0
+El Coyul	2058	747	5	0
+Cruz Blanca	2016	2239	5	1
+San Esteban Amatlán	1504	2450	5	1
+Lomazóyatl (Lomazoya)	2354	539	5	0
+Matadamas	2160	2183	5	1
+San Juan de los Llanos	1656	500	5	0
+Tierra Colorada	2153	802	5	1
+Colonia 24 de Julio	1923	2302	5	1
+Santa María Obispo	2998	2968	5	1
+Tecozajca (Tepehuaje)	2816	130	5	0
+Atlamajalcingo del Monte	2311	396	5	0
+Buenavista Loxicha	948	2446	5	1
+Plan de Pierna	1774	799	5	0
+Santo Domingo del Estado	2156	1152	5	1
+San Sebastián de las Grutas	1632	2043	5	1
+Barrio Morelos	2139	2227	5	1
+Santa Catalina Quierí	1320	2733	5	1
+Mexcalcingo	2386	1	5	0
+Chiepetlán (San Miguel Chiepetlán)	2655	355	5	0
+Llano Nuevo	1601	1492	5	1
+Chuparrosa	1460	951	5	1
+San Francisco Yovego	2551	2776	5	1
+Lomas de San Juan	2004	2234	5	1
+Huexoapa (San Juan Huexoapa)	2250	586	5	0
+Cacahuatepec	2396	32	5	0
+El Carmen	1813	242	5	0
+Santos Reyes Zochiquilazola	2266	816	5	1
+Xilotepec (Jilotepec Chiquito)	2405	448	5	0
+Atrixco	1634	65	5	0
+Piedra del Sol	872	2370	5	1
+Igualita	2460	484	5	0
+San Miguel Tlaltepexi	2915	577	5	2
+San Juan Bautista Coapala	2441	161	5	0
+Tilapa	2049	251	5	0
+El Vergel	2207	2207	5	1
+Tierra Blanca	2027	2953	5	1
+Alemán	2193	2162	5	1
+Ocoapa	2384	323	5	0
+Rodeo Arroyo Pepesca	2962	2921	5	1
+El Colorado	716	2521	5	1
+El Limoncillo	1523	1491	5	1
+Camalotal	2960	2969	5	1
+Huiztlatzala	2393	230	5	0
+Arroyo Cumiapa	1875	384	5	0
+San Jerónimo	1878	639	5	0
+Trapiche Santa Cruz	1762	2146	5	1
+Santiago Naranjos	2268	989	5	1
+Tlalchichiltipán Nuevo	2398	1	5	0
+San Juanito o la Botija	791	2214	5	1
+Tlalquetzalapa	2499	280	5	0
+Coyul	2177	805	5	1
+Zilacayota	2302	193	5	0
+Yosobee	2244	1307	5	1
+Santa María Ocotlán	1963	1270	5	1
+La Lobera	2264	1303	5	1
+San Juan Puerto Montaña	2279	480	5	0
+San Juan Teponaxtla	2031	1143	5	1
+Ninguno	1921	2295	5	1
+Colonia el Manantial	1921	2308	5	1
+Ayotoxtla	2394	164	5	0
+Nizagoche	1419	2655	5	1
+San Antonio	716	2418	5	1
+La Rinconada	2758	2801	5	1
+Tamaloya	2381	176	5	0
+Cerro Marín (Monte Flor)	2799	2729	5	1
+Malpica	2012	1091	5	1
+San Isidro Aloápam	2434	2342	5	1
+Barajillas (Barajilla)	1509	536	5	0
+Piedra del Tambor	1659	1478	5	1
+Mitlancingo	2831	19	5	0
+Cacalotepec	2385	114	5	0
+San Pedro Aytec	2698	474	5	0
+Charco Nduayoo	1170	1247	5	1
+Xonacatlán	2502	588	5	0
+Colonia Buena Vista	2824	1184	5	1
+San José Monteverde	2494	1276	5	1
+Loma Tuza	2353	131	5	0
+Las Vigas	1677	544	5	0
+Chimalapa	1931	537	5	0
+Agua Tordillo	2227	13	5	0
+El Salto	1685	4	5	0
+El Rastrojo	2158	1043	5	1
+El Vergel	1641	2249	5	1
+El Platanar (Santa María Guadalupe el Platanar)	2488	494	4	0
+Barra de Navidad	822	1978	4	1
+Villa de Guadalupe Victoria	2070	1389	4	1
+Loma Bonita (Paraje Jagüey)	2064	2211	4	1
+Toltecamila	2962	382	4	2
+San Isidro Chinantilla	2818	2761	4	1
+Mixtecapa	2237	373	4	0
+Ahuatepec Ejido	2544	402	4	0
+Reyes	817	2513	4	1
+Ostoyahualco	2715	32	4	0
+Vista Hermosa	1536	824	4	1
+San Marcos Xinicuesta	2293	881	4	1
+El Manzanito Tepantepec	1969	1969	4	1
+El Fortín Alto	2609	1802	4	1
+Carrizalillo	1609	237	4	0
+San Juan Teponaxtla	2718	2279	4	1
+Islaltepec (Las Parotas)	1578	160	4	0
+Paso Ancho	843	2684	4	1
+Pueblo Viejo	1551	1370	4	1
+Ojo de Agua	2135	1291	4	1
+El Santiago	1760	794	4	0
+La Sirena	971	2347	4	1
+San Isidro	2217	1429	4	1
+Macahuitera	830	2376	4	1
+Ampliación Barrio Grande y la Asunción	1234	1705	4	1
+San Francisco Caballúa	2491	1284	4	1
+San Isidro el Puente (El Puente)	1655	373	4	0
+La Guadalupe	1676	923	4	1
+Tenango	1666	466	4	0
+El Capulín	2293	202	4	0
+Villa de Guadalupe	2396	164	4	0
+Ciénega del Sauce	2032	52	4	0
+Plan de los Muertos	1756	765	4	0
+Tonalapa	2313	49	4	0
+Ahuixotitla	2392	196	4	0
+Santa Cruz Tutiahua	1768	1089	4	1
+Miramar	2001	1201	4	1
+Zapotitlán de la Fuente (El Zapote)	1728	377	4	0
+Colonia Libertad	869	1944	4	1
+Arroyo Frijol	2923	2814	4	1
+Tejas de Morelos	1760	2231	4	1
+El Cerro de las Huertas	1566	2299	4	1
+Yutecoso Cuauhtémoc	1923	1299	4	1
+Los Ángeles	2163	1199	4	1
+Piedra Virgen	948	2337	4	1
+Guadalupe Mano de León	1892	828	4	0
+Cerro del Indio (El Indio)	1533	511	4	0
+Francisco I. Madero	2306	491	4	0
+El Paraíso	2027	2224	4	1
+San Vicente Amole	2350	290	4	0
+Tercera Sección la Nopalera	2022	2302	4	1
+Santos Degollado	2221	2209	4	1
+El Limón Guadalupe	2142	761	4	0
+Poblado Morelos	2152	2225	4	1
+Los Naranjos [Fraccionamiento]	2786	1223	4	1
+El Costoche	1402	2609	4	1
+Fraccionamiento Rancho Valle del Lago	1974	2496	4	1
+Apanguito	2447	16	4	0
+San Isidro Naranjal	2889	2873	4	1
+Maxmadi	1768	412	4	0
+Diecinueve de Abril	2134	1218	4	1
+Rincón de Cozahuapa	2829	51	4	0
+San José Atotonilco	1106	1819	4	1
+Jalapa del Valle	2068	2122	4	1
+Laguna Seca (Sección Cuarta)	737	2536	4	1
+Fraccionamiento San Isidro	1363	934	4	1
+Asunción Etla	2213	2204	4	1
+Barrio la Guadalupe	1919	2221	4	1
+El Chirimoyo	2344	111	4	0
+Cañada de Guadalupe	1159	1841	4	1
+Aviación	2053	316	4	0
+San Isidro	2194	2172	4	1
+Colonia Ampliación Aeropuerto	2893	2484	4	1
+Yuvinani	2213	606	4	0
+Bajos de Santo Domingo	829	2314	4	1
+Hacienda Vieja	1540	2241	4	1
+Yojuela	1268	2589	4	1
+Cruz Verde II	1698	706	4	0
+Santa María Tonaya	2369	483	4	0
+San Isidro Chihuiro	1515	2963	4	1
+Huamuchititán (El Huamuchito)	1747	44	4	0
+Paso Escaleras	2920	2516	4	1
+Llano de Guadalupe	2168	1377	4	1
+San Antonio de León	2697	1265	4	1
+Tepecocatlán	2324	383	4	0
+Yoloxóchitl (Santiago Yoloxóchitl)	2006	778	4	0
+Santa Ana	2095	2945	4	1
+Santiago Tlatepusco	2825	2490	4	1
+El Mosco	1542	1344	4	1
+El Aserradero	2007	332	4	0
+Mesón Zapote	1860	33	4	0
+Morelos	1795	1323	4	1
+Tuxtepec (Cofradía)	1970	319	4	0
+Santa Cruz Tihuixte	1319	1337	4	1
+Las Pilas	796	2322	4	1
+Plan de Guadalupe	2216	1208	4	1
+La Gran Lucha	2777	2687	4	1
+Santa Cruz Lomalapa (Lomalapa)	2915	329	4	0
+San José Yutatuyaa	1449	957	4	1
+El Coquillo	1726	69	4	0
+Santa María Tepejipana	910	2472	4	1
+Bramadero	1388	2633	4	1
+Poza Verde	1804	92	4	0
+Emiliano Zapata	1761	2166	4	1
+Llano Verde	1549	1319	4	1
+Tierra y Libertad	2202	2154	4	1
+Villa Hidalgo	1726	603	4	0
+Concepción las Mesas	1880	1039	4	1
+Mazazontecomac	2456	27	4	0
+Barrio Nuevo	834	2345	4	1
+Huehuetepec	2268	409	4	0
+Huixolotepec (Huitzolotepec)	2368	92	4	0
+Duraznal	2067	2034	4	1
+El Capulín Chocolate	1666	241	4	0
+Monte del Toro	1677	2261	4	1
+El Porvenir	2530	2192	4	1
+Juan Diego	819	2090	4	1
+Agua Fría Campanario	1742	2087	4	1
+San Jerónimo Zegache	1851	2250	4	1
+Colonia Adolfo López Mateos	2297	1329	4	1
+Cerro Concha	2834	2809	4	1
+San Miguel	1064	1391	4	1
+Guadalupe Nuevo Centro	1797	1098	4	1
+Las Peñas	1997	2973	4	1
+La Conchita	1463	1551	4	1
+Colonia la Reforma	2424	282	4	0
+Cuarta Sección	1940	2297	4	1
+San Martín Jolalpan	2722	332	4	0
+Juanacatlán	2328	488	4	0
+Cerro Cuate	2067	317	4	0
+Lagunillas	1347	778	4	1
+El Tejocote	2273	194	4	0
+La Estancia	2793	1226	4	1
+Arroyo Gente	1730	802	4	0
+La Reforma	1239	2599	4	1
+Pensamiento Liberal Mexicano	1925	1955	4	1
+Asunción Lachixila	2562	2819	4	1
+Ignacio Zaragoza	2036	1397	4	1
+Cruz del Itacuán	1288	976	4	1
+Santa María Roaló	1917	2226	4	1
+San Pedro Siniyuvi	1984	1159	4	1
+Guadalupe Victoria	2070	2966	4	1
+El Mirador	2225	124	4	0
+Santa Cruz	2318	462	4	0
+Tapayoltepec	2186	297	4	0
+Rancho Pastor	2252	754	4	1
+Colonia de Jesús (La Cucaracha)	1642	1519	4	1
+Chichiltepec	2337	64	4	0
+San José Guelatová de Díaz	1789	2215	4	1
+Arroyo San Pedro	2037	276	4	0
+Ojo de Agua de Cuauhtémoc	2202	344	4	0
+Cruz de Corazón	1693	558	4	0
+Santiago Teotlasco	2446	2679	4	1
+El Huarumbo	992	1914	4	1
+5 de Mayo	2831	998	4	1
+Fraccionamiento Real Santa María	2118	2207	4	1
+La Alicia	2651	2987	4	1
+La Mancornada	1646	2980	4	1
+San Bartolo Coyotepec	1958	2291	6	1
+Santo Domingo Yolotepec	2812	1045	5	1
+Guadalupe Monteverde	2505	1289	4	1
+Concepción Carrizal	2155	1107	5	1
+San Juan Sautla	2858	2326	5	1
+Santa Lucía Ocotlán	1738	2321	5	1
+Santo Domingo Barrio Alto	2197	2210	5	1
+San Francisco Tutla	2071	2332	5	1
+Santa María Acatepec	1148	1487	5	1
+San Miguel Tlanichico	1935	2217	4	1
+San Juan Bautista la Raya	1986	2275	5	1
+Santiago Jicayán	1479	990	5	1

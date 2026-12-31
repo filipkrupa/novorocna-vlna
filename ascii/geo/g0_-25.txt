@@ -1,0 +1,11 @@
+Caquetá	Guaviare Department	Meta Department
+San Vicente del Caguán	2122	234	0	0
+Puerto Yuca	2938	1792	6	2
+Calamar	1960	2347	6	1
+El Dorado	2774	2132	5	2
+Cartagena del Chairá	1335	157	6	0
+El Retorno	2330	2372	6	1
+Mapiripán	2891	2867	6	2
+Puerto Concordia	2622	2243	6	2
+La Macarena	2183	1213	5	2
+San José del Guaviare	2568	2360	7	1

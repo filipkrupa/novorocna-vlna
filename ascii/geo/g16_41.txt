@@ -1,0 +1,62 @@
+Heilongjiang	Inner Mongolia
+Yilaha	821	2158	0	0
+Yadong	503	783	0	1
+Xinglong	32	657	0	0
+Xiaoyangqi	2800	1283	0	0
+Wulu Butie	1892	1346	0	1
+Tuozaminnutuke	2159	103	0	1
+Tengke	1011	1725	0	1
+Shuangshan	879	2246	0	0
+Pingyang	272	1348	0	0
+Nenjiang	1174	2220	7	0
+Nehe	479	1870	8	0
+Kuruqi	963	820	0	1
+Keshan	32	2867	0	0
+Keluo	1268	2760	0	0
+Jiwen	2574	186	0	1
+Jiagedaqi	2417	1117	8	1
+Huolongmen	1802	2778	0	0
+Hongyan	1510	1974	0	1
+Hadayang	1296	2211	0	1
+Guyuan	2937	1312	0	1
+Ganhe	2650	100	0	1
+Dongyang	12	1247	0	0
+Deliqi’er	635	718	0	1
+Dayangshu	1750	1567	0	1
+Chahayang	423	1292	0	0
+Borong	395	1494	0	1
+Baoshan	128	946	0	0
+Oroqen Zizhiqi	2567	717	7	1
+Oukenhe	1791	1801	0	1
+Bayan Ewenke Minzu	1462	1766	0	1
+Huo’erqi	338	326	0	1
+Gushan	331	768	0	1
+Sanchahe	689	442	0	1
+Sandaogou	12	394	0	1
+Liuhe	402	947	0	1
+Fuxing	199	257	0	1
+Honghualiangzi	113	246	0	1
+Taipingzhuang	446	612	0	1
+Yinhedahan’er	27	11	0	1
+Naketa	402	209	0	1
+Nuomin	1195	732	0	1
+Yili	1560	1209	0	1
+Guli	2067	1912	0	1
+Kuleqi	1668	1553	0	1
+Xiwa’ertu	665	1269	0	1
+Dula’er Ewenke Minzu	850	802	0	1
+E’erhe	1207	2087	0	1
+Tawen Aobao	1057	1113	0	1
+Hangu Erhe	260	1462	0	1
+Dengteke	598	1536	0	1
+Wu’erke	536	1293	0	1
+Kuilehe	1545	1456	0	1
+Woluohe	1311	1031	0	1
+Kunmi Erdi	860	1123	0	1
+A’erla	680	1100	0	1
+Baoshan	600	1104	0	1
+Dawo’er Minzu	15	0	0	1
+Changfu	1152	2295	0	0
+Linjiang	1094	1967	0	0
+Qianjin	1100	2209	0	0
+Duobaoshan	2133	2776	0	0

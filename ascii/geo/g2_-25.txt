@@ -1,0 +1,219 @@
+Antioquia	Bolívar	Boyacá	Casanare Department	Cesar Department	Córdoba	Norte de Santander Department	Santander Department	Sucre Department	Táchira	Zulia
+Zaragoza	1490	131	7	0
+Zapatoca	815	1732	6	7
+Yondó	1006	1090	6	0
+Yalí	675	166	6	0
+Villa del Rosario	1834	2526	7	6
+Villanueva	672	1826	5	7
+Villa Caro	1914	2029	0	6
+Vetas	1309	2129	5	7
+Vélez	13	1326	7	7
+Valle de San José	447	1856	5	7
+Tutazá	32	2144	4	2
+Tona	1202	2035	4	7
+Toledo	1310	2517	6	6
+Tipacoque	420	2308	5	2
+Tibú	2639	2264	6	6
+Teorama	2437	1713	0	6
+Tamalameque	2852	1188	6	4
+Susacón	230	2310	5	2
+Suratá	1366	2016	5	7
+Sucre	2811	279	7	8
+Suaita	101	1560	5	7
+Socotá	40	2365	5	2
+Socorro	468	1740	7	7
+Soatá	334	2317	6	2
+Simití	1958	1056	6	1
+Simacota	443	1663	5	7
+Silos	1205	2244	5	6
+Segovia	1080	301	7	0
+Sativasur	93	2288	4	2
+Sativanorte	132	2291	5	2
+Sardinata	2083	2199	6	6
+San Vicente de Chucurí	881	1590	6	7
+Santiago	1864	2284	5	6
+Santana	58	1519	5	2
+Santa Helena	300	1417	5	7
+Santa Bárbara	990	2093	4	7
+San Pablo	1478	1077	0	1
+San Miguel	576	2354	4	7
+San Mateo	402	2447	5	2
+San Luis	43	6	0	0
+San José de Pare	17	1453	5	2
+San José de Miranda	659	2267	5	7
+San Joaquín	430	2132	5	7
+San Jacinto del Cauca	2250	279	0	1
+San Gil	560	1864	7	7
+San Cayetano	1877	2376	5	6
+San Carlos	1792	227	6	0
+San Carlos	188	7	6	0
+San Calixto	2403	1792	5	6
+San Benito	133	1509	0	7
+San Andrés	811	2151	5	7
+San Alberto	1761	1608	6	4
+Sácama	99	2751	5	3
+Sabana de Torres	1391	1504	7	7
+Río Viejo	2589	1160	6	1
+Río de Oro	2292	1615	6	4
+Remedios	1028	306	6	0
+Regidor	2666	1178	6	1
+Ragonvalia	1577	2524	5	6
+Puerto Wilches	1348	1104	7	7
+Puerto Santander	2364	2594	6	6
+Puerto Parra	651	943	5	7
+Puerto Berrío	492	597	7	0
+Pueblo Nuevo	2241	42	6	5
+Pinillos	2919	532	7	1
+Pinchote	532	1827	4	7
+Piedecuesta	988	1950	8	7
+Pelaya	2688	1335	6	4
+Páramo	416	1830	5	7
+Panqueba	445	2537	4	2
+Pamplonita	1436	2362	5	6
+Pamplona	1376	2352	7	6
+Palmas del Socorro	408	1712	4	7
+Palmar	538	1708	4	7
+Pailitas	2957	1376	6	4
+Onzaga	344	2183	5	7
+Oiba	264	1701	6	7
+Ocaña	2238	1644	8	6
+Ocamonte	340	1878	5	7
+Norosí	2527	963	0	1
+Nechí	2094	224	7	0
+Mutiscua	1301	2253	5	6
+Morales	2276	1132	6	1
+Montecristo	2297	527	6	1
+Molagavita	673	2191	5	7
+Mogotes	476	2030	6	7
+Matanza	1322	1985	5	7
+Málaga	699	2268	7	7
+Majagual	2541	371	6	8
+Maceo	552	213	5	0
+Macaravita	506	2407	4	7
+Lourdes	1944	2167	5	6
+Los Santos	753	1895	0	7
+Los Patios	1838	2496	7	6
+Lebrija	1113	1782	6	7
+La Uvita	321	2437	5	2
+La Salina	132	2662	0	3
+La Playa	2213	1762	5	6
+La Paz	178	1411	5	7
+Landázuri	218	1189	6	7
+La Gloria	2620	1198	6	4
+La Esperanza	2210	2536	5	6
+Jordán	733	1904	3	7
+Jericó	146	2429	5	2
+Herrán	1506	2517	5	6
+Hato	543	1692	4	7
+Hatillo de Loba	2956	922	5	1
+Hacarí	2321	1854	6	6
+Güicán	466	2585	5	2
+Güepsa	25	1427	5	7
+Guaranda	2467	464	0	8
+Guapotá	308	1680	4	7
+Guadalupe	246	1582	5	7
+Guacamayas	462	2495	5	2
+Guaca	876	2144	5	7
+Gramalote	1888	2203	5	6
+González	2390	1620	6	4
+Girón	1068	1830	8	7
+Gamarra	2323	1258	6	4
+Galán	638	1711	5	7
+Floridablanca	1062	1914	8	7
+Enciso	668	2300	4	7
+Encino	137	1902	4	7
+El Zulia	1932	2399	7	6
+El Peñón	2989	1051	6	1
+El Peñón	550	2167	5	7
+El Peñón	55	1185	0	7
+El Guacamayo	245	1503	4	7
+El Espino	483	2503	5	2
+El Cocuy	412	2551	5	2
+El Carmen	2511	1552	6	6
+El Carmen de Chucurí	697	1489	6	7
+El Bagre	1603	190	7	0
+Durania	1713	2342	5	6
+Curití	605	1932	6	7
+Cucutilla	1539	2228	5	6
+Cúcuta	1907	2495	9	6
+Cubará	1006	2894	5	2
+Coromoro	295	1960	5	7
+Convención	2469	1663	0	6
+Contratación	290	1526	5	7
+Confines	356	1759	4	7
+Concepción	766	2306	5	7
+Cimitarra	314	1050	7	7
+Chitagá	1138	2335	6	6
+Chita	191	2524	5	2
+Chiscas	556	2496	5	2
+Chipatá	62	1363	5	7
+Chinácota	1607	2399	6	6
+Chima	344	1626	5	7
+Charta	1280	2032	4	7
+Charalá	286	1853	0	7
+Cerrito	843	2306	5	7
+Cepitá	754	2026	4	7
+Carcasí	627	2374	5	7
+Caracolí	409	243	5	0
+Capitanejo	529	2304	6	7
+Cantagallo	1379	1085	6	1
+California	1348	2054	4	7
+Cácota	1268	2358	5	6
+Cáchira	1741	1952	5	6
+Cabrera	593	1754	4	7
+Bucarasica	2041	2135	5	6
+Bucaramanga	1125	1881	9	7
+Bochalema	1611	2352	5	6
+Boavita	330	2415	6	2
+Betulia	901	1717	5	7
+Barranco de Loba	2946	894	6	1
+Barrancabermeja	1065	1145	8	7
+Barichara	636	1777	6	7
+Arenal	2459	1058	6	1
+Arboledas	1642	2201	5	6
+Aratoca	694	1981	5	7
+Aguachica	2308	1383	7	4
+Achí	2569	443	6	1
+Abrego	2082	1779	6	6
+Los Santos	1170	1907	5	7
+El Tarra	2575	1904	5	6
+Labateca	1299	2505	0	6
+Vegachí	761	205	6	0
+Altos del Rosario	2792	834	6	1
+Santa Rosa del Sur	1964	946	6	1
+Tiquisio	2557	736	6	1
+Covarachía	506	2267	4	2
+San Martín	2002	1489	7	4
+La Esperanza	1641	1672	0	6
+El Playón	1471	1797	6	7
+Santa Helena del Opón	340	1383	0	7
+Aguada	162	1478	0	7
+Rionegro	1265	1850	0	7
+Chitaraque	28	1553	0	2
+San Martín de Loba	2936	960	0	1
+La Florida village	335	43	0	0
+Ureña	1922	2556	7	9
+Umuquena	2266	2936	0	9
+Táriba	1821	2777	8	9
+Seboruco	2145	2927	0	9
+Santa Ana	2117	2978	0	9
+Santa Ana	1643	2724	7	9
+Colón	2031	2739	7	9
+San Cristóbal	1766	2764	8	9
+San Antonio del Táchira	1811	2556	7	9
+Rubio	1702	2644	7	9
+Queniquea	1918	2984	0	9
+Palmira	1838	2772	7	9
+Michelena	1956	2758	7	9
+Lobatera	1930	2753	6	9
+Capacho Viejo	1829	2681	0	9
+El Cobre	2034	2942	0	9
+Coloncito	2326	2913	7	9
+Casigua El Cubo	2746	2481	7	10
+Las Mesas	2171	2841	0	9
+San Josecito	1661	2780	7	9
+Cordero	1857	2819	0	9
+Delicias	1566	2552	0	9
+La Fría	2215	2751	7	9
+Capacho Nuevo	1825	2692	7	9
+Garcia de Hevia Municipality	2317	2748	0	9

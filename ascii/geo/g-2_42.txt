@@ -1,0 +1,17 @@
+Maluku
+Saparua	2427	2652	0	0
+Piru	2938	2195	0	0
+Pelau	2480	2468	0	0
+Passo	2370	2252	0	0
+Namrole	2155	726	7	0
+Namlea	2738	1093	7	0
+Leksula	2227	538	0	0
+Kairatu	2648	2369	0	0
+Hila	2413	2088	0	0
+Ambon	2304	2183	8	0
+Amahai	2660	2920	7	0
+Airbuaya	2897	421	0	0
+Tulehu	2412	2327	0	0
+Amahusu	2275	2147	0	0
+Masohi	2702	2969	7	0
+Waipia	2812	2903	0	0

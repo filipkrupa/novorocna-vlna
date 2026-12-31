@@ -1,0 +1,142 @@
+Kansas	Oklahoma
+Abilene	2917	1786	6	0
+Americus	2507	2738	5	0
+Andale	1791	1371	5	0
+Andover	1714	1864	6	0
+Anthony	1153	969	5	0
+Arkansas City	1062	1962	6	0
+Attica	1241	773	4	0
+Augusta	1687	2023	6	0
+Bellaire	1763	1733	6	0
+Belle Plaine	1394	1719	5	0
+Bentley	1886	1483	4	0
+Benton	1789	1891	5	0
+Buhler	2134	1230	5	0
+Burden	1313	2246	4	0
+Burrton	2024	1330	5	0
+Caldwell	1032	1393	5	0
+Canton	2386	1572	5	0
+Cedar Vale	1104	2500	4	0
+Chapman	2972	1977	5	0
+Cheney	1630	1217	5	0
+Claflin	2525	466	4	0
+Clay Center	1519	2229	6	0
+Clearwater	1503	1496	5	0
+Colwich	1779	1464	5	0
+Conway Springs	1390	1358	5	0
+Cottonwood Falls	2372	2457	5	0
+Council Grove	2661	2508	5	0
+Derby	1546	1731	7	0
+Douglass	1519	1987	5	0
+Eastborough	1688	1736	5	0
+El Dorado	1817	2138	6	0
+Ellinwood	2356	419	5	0
+Ellsworth	2731	772	5	0
+Emporia	2404	2818	7	0
+Enterprise	2903	1883	5	0
+Eskridge	2859	2891	4	0
+Eureka	1824	2711	5	0
+Galva	2382	1462	5	0
+Garden Plain	1658	1316	5	0
+Goddard	1660	1425	6	0
+Goessel	2246	1651	4	0
+Great Bend	2364	235	6	0
+Halstead	2001	1491	5	0
+Harper	1287	974	5	0
+Haven	1899	1217	5	0
+Haysville	1564	1648	6	0
+Herington	2671	2057	5	0
+Hesston	2138	1569	6	0
+Hillsboro	2352	1796	5	0
+Hoisington	2518	222	5	0
+Howard	1470	2736	4	0
+Hutchinson	2061	1070	7	0
+Inman	2232	1227	5	0
+Kechi	1796	1721	5	0
+Kingman	1646	886	5	0
+Kiowa	1017	515	5	0
+Leon	1690	2218	4	0
+Lindsborg	2574	1326	5	0
+Little River	2398	988	4	0
+Lyons	2345	798	5	0
+Macksville	1959	31	4	0
+Madison	2136	2864	4	0
+Maize	1779	1533	6	0
+Marion	2348	1983	5	0
+Marquette	2556	1166	4	0
+McPherson	2371	1336	6	0
+Medicine Lodge	1281	420	5	0
+Moundridge	2203	1481	5	0
+Mount Hope	1869	1335	5	0
+Mulvane	1474	1756	6	0
+Newton	2047	1655	6	0
+Nickerson	2147	916	5	0
+North Newton	2072	1654	5	0
+Olpe	2263	2833	4	0
+Oxford	1274	1831	5	0
+Park City	1800	1682	6	0
+Peabody	2169	1893	5	0
+Pratt	1644	262	6	0
+Pretty Prairie	1780	980	4	0
+Rose Hill	1558	1865	6	0
+Russell	2895	139	6	0
+Saint John	2002	240	5	0
+Saint Marys	1707	1360	5	0
+Salina	2840	1389	7	0
+Sedan	1127	2813	5	0
+Sedgwick	1917	1577	5	0
+Solomon	2919	1629	5	0
+South Hutchinson	2028	1060	5	0
+Stafford	1962	399	5	0
+Sterling	2210	793	5	0
+Towanda	1798	2000	5	0
+Udall	1388	1886	5	0
+Valley Center	1835	1627	6	0
+Wellington	1265	1628	6	0
+White City	2796	2264	4	0
+Whitewater	1965	1852	4	0
+Wichita	1692	1662	8	0
+Wilson	2825	525	5	0
+Winfield	1240	2004	6	0
+Alva	805	333	6	1
+Barnsdall	562	2838	5	1
+Billings	529	1556	4	1
+Blackwell	804	1717	6	1
+Canton	54	412	4	1
+Cherokee	754	643	5	1
+Cleveland	310	2534	5	1
+Covington	308	1414	4	1
+Enid	396	1122	7	1
+Fairfax	574	2296	5	1
+Fairview	269	520	5	1
+Garber	437	1414	5	1
+Glencoe	229	2074	4	1
+Helena	546	730	5	1
+Hennessey	109	1101	5	1
+Hominy	414	2605	5	1
+Lahoma	388	910	4	1
+Mannford	133	2646	5	1
+McCord	678	1960	5	1
+Medford	807	1266	5	1
+Morrison	297	1992	5	1
+Newkirk	882	1947	5	1
+North Enid	436	1131	5	1
+Oakhurst	77	2939	5	1
+Oilton	85	2416	5	1
+Okeene	116	683	5	1
+Pawhuska	668	2663	5	1
+Pawnee	338	2196	5	1
+Perry	289	1712	6	1
+Ponca City	707	1914	7	1
+Pond Creek	669	1199	5	1
+Ringwood	379	755	4	1
+Sand Springs	140	2891	7	1
+Seiling	148	76	5	1
+Skiatook	368	2999	6	1
+Stillwater	116	1942	7	1
+Taloga	39	36	4	1
+Tonkawa	678	1690	5	1
+Waukomis	280	1102	5	1
+Waynoka	582	120	5	1
+Yale	114	2301	5	1
+McConnell AFB	1630	1741	5	0

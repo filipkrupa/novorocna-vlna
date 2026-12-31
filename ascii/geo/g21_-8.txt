@@ -1,0 +1,26 @@
+Capital Region	South	Southern Peninsula	West	Westfjords
+Vogar	982	1615	5	2
+Patreksfjörður	2598	4	5	4
+Þorlákshöfn	856	2617	5	1
+Stykkishólmur	2075	1270	5	3
+Sandgerði	1038	1292	5	2
+Reykjavík	1135	2105	8	0
+Ólafsvík	1894	291	5	3
+Seltjarnarnes	1153	2005	6	0
+Mosfellsbær	1167	2300	6	0
+Kópavogur	1112	2087	7	0
+Keflavík	1005	1438	6	2
+Hveragerði	1000	2814	5	1
+Hellissandur	1918	114	4	3
+Hafnarfjörður	1067	2062	7	0
+Grundarfjörður	1924	737	5	3
+Grindavík	838	1561	5	2
+Garður	1071	1349	5	2
+Garðabær	1089	2077	6	0
+Eyrarbakki	863	2851	4	1
+Álftanes	1100	1983	5	0
+Borgarnes	1538	2079	5	3
+Akranes	1322	1925	6	3
+Grundarhverfi	1241	2163	4	0
+Reykjanesbær	998	1439	7	2
+Borgarnes	1562	2099	5	3

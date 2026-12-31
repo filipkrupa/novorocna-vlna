@@ -1,0 +1,143 @@
+Karnataka	Maharashtra	Telangana
+Wāshīm	2111	2133	7	1
+Waluj Buzurg	1796	226	7	1
+Umri	1039	2645	6	1
+Umarkhed	1601	2689	7	1
+Udgīr	393	2118	8	1
+Tuljāpur	8	1070	7	1
+Talni	1882	1473	6	1
+Sultanpur	2087	1519	6	1
+Soygaon	2596	618	7	1
+Sonpet	1026	1474	6	1
+Sivni	2688	2049	6	1
+Sindkhed Raja	1954	1126	6	1
+Sillod	2303	653	7	1
+Shegaon	2793	1699	7	1
+Shankrampet	49	2914	6	2
+Selu	1455	1441	7	1
+Risod	1977	1788	7	1
+Pusad	1913	2578	7	1
+Pūrna	1182	2026	7	1
+Pīpri	1794	535	7	1
+Pātūr	2461	1937	7	1
+Pāthri	1259	1434	7	1
+Pāthardi	1173	174	7	1
+Partūr	1599	1215	7	1
+Parola	2881	119	7	1
+Parli Vaijnāth	851	1532	7	1
+Parbhani	1269	1771	8	1
+Paithan	1475	386	7	1
+Pāchora	2667	353	7	1
+Dharashiv	182	1039	8	1
+Nilanga	117	1753	7	1
+Ner	2490	2866	7	1
+Nārāyankher	34	2773	6	2
+Nāndūra	2834	1459	7	1
+Nanded	1160	2315	9	1
+Murtajāpur	2733	2367	7	1
+Mukher	706	2368	7	1
+Mudkhed	1157	2503	7	1
+Mehkar	2151	1568	7	1
+Manwath	1301	1497	7	1
+Majalgaon	1155	1210	7	1
+Mangrūl Pīr	2314	2342	7	1
+Malkāpur	2886	1199	7	1
+Lonar	1985	1520	7	1
+Loha	945	2116	7	1
+Latur	397	1568	8	1
+Kurduvādi	93	416	7	1
+Kondalwādi	807	2770	6	1
+Khuldābād	2007	192	6	1
+Khāmgaon	2707	1568	7	1
+Karmāla	408	194	7	1
+Kāranja	2483	2489	7	1
+Kannad	2257	138	7	1
+Kandahār	873	2192	7	1
+Kamalnagar	231	2179	6	0
+Kalamnūri	1674	2311	7	1
+Kallam	575	1022	7	1
+Kaij	714	1067	7	1
+Jintūr	1612	1687	7	1
+Jāmner	2809	778	7	1
+Jāmkhed	735	313	7	1
+Jālna	1841	886	8	1
+Indāpur	115	29	7	1
+Hingoli	1715	2142	7	1
+Hadgāon	1496	2659	7	1
+Gevrai	1264	750	7	1
+Gangāpur	1697	10	7	1
+Gangākher	970	1749	7	1
+Sakharkherda	2206	1398	6	1
+Erandol	2922	326	7	1
+Ellora	2023	163	5	1
+Digras	2104	2718	7	1
+Deglur	548	2577	7	1
+Dhārūr	820	1109	7	1
+Dharmābād	891	2849	7	1
+Deūlgaon Rāja	2018	1038	7	1
+Daulatābād	1936	221	6	1
+Daryāpur	2925	2326	7	1
+Dārwha	2310	2773	7	1
+Chikhli	2350	1258	7	1
+Chāndūr	2814	2980	7	1
+Chalisgaon	2458	16	7	1
+Buldāna	2529	1185	7	1
+Bodhan	662	2886	7	2
+Beed	989	756	8	1
+Biloli	774	2725	6	1
+Bhoom	459	659	6	1
+Bhokardan	2258	770	7	1
+Bhokar	1219	2670	7	1
+Bhālki	43	2206	7	0
+Bhaisa	1113	2963	7	2
+Bhadgaon	2669	229	7	1
+Basmat	1329	2157	7	1
+Barshi	235	693	8	1
+Bānswāda	377	2880	7	2
+Bālāpur	2666	1774	7	1
+Ausa	247	1499	7	1
+Aurangabad	1878	342	9	1
+Aurād	254	2418	7	0
+Ashti	1377	1225	6	1
+Āshti	805	176	6	1
+Anshing	2041	2315	6	1
+Amravati	2933	2750	9	1
+Ambājogāi	733	1386	7	1
+Ambad	1613	789	7	1
+Akola	2710	1998	8	1
+Ahmadpur	706	1937	7	1
+Mop	1952	1655	5	1
+Mav Patoda	1460	1192	5	1
+Wājegaon	1144	2346	6	1
+Balīrāmpur	1121	2339	6	1
+Dhanegaon	1127	2337	6	1
+Umbri	2714	2026	7	1
+Khadki Buzurg	2668	2022	6	1
+Nashirabad	2586	2153	4	1
+Ajani Budruk	2586	2152	5	1
+Anjani Khurd	2067	1479	5	1
+Ārak	2302	2276	5	1
+Sivar	2692	2051	6	1
+Tākli	2471	24	6	1
+Pāl	2138	455	6	1
+Paranda	263	463	6	1
+Anjani Budruk	2172	1648	6	1
+Ajani Khurd	2573	2139	4	1
+Wadgaon Tejan	2052	1511	5	1
+Walhur	2056	1483	5	1
+Udanapur	2051	1491	5	1
+Koyali	2029	1491	5	1
+Pimpalkhuta	2015	1500	5	1
+Ajani Khurd	620	1941	5	1
+Ajani	256	2137	5	1
+Naigaon Dattapur	2244	1575	5	1
+Shivani Pisa	2096	1453	5	1
+Wadgaon Sarhad	1904	1482	5	1
+Rajani	2092	1478	4	1
+Anantpur	1933	12	6	1
+Deogiri	2319	2796	6	1
+Chitegaon	1758	290	6	1
+Aurangabad Cantonment	1876	292	6	1
+Ranjangaon S	1844	215	7	1
+Wadgaon Kolhati	1843	236	7	1
+Met	1615	2849	5	1

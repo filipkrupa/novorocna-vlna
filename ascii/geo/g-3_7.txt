@@ -1,0 +1,11 @@
+East Kasai	Lomami	Luanda Norte
+Luia	830	552	0	2
+Cassanguidi	1516	303	7	2
+Canzar	1377	563	0	2
+Cachimo	645	330	0	2
+Nzaji	1311	362	0	2
+Mwene-Ditu	1991	2453	8	1
+Miabi	2779	2393	7	0
+Mbuji-Mayi	2864	2590	9	0
+Luputa	1838	2701	7	1
+Gandajika	2255	2953	8	1

@@ -1,0 +1,7 @@
+Alaska
+Delta Junction	1038	1268	5	0
+Pleasant Valley	1881	131	5	0
+Big Delta	1153	1158	4	0
+Deltana	872	1782	5	0
+Fort Greely	970	1265	4	0
+Salcha	1524	98	5	0

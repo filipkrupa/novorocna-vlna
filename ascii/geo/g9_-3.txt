@@ -1,0 +1,6 @@
+Souss-Massa	Tindouf
+Tindouf	671	853	7	1
+Tata	2744	1027	7	0
+Tafraout	2724	25	6	0
+Akka	2389	745	6	0
+Fam El Hisn	2019	109	6	0

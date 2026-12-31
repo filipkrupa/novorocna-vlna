@@ -1,0 +1,78 @@
+Canelones	Durazno Department	Flores Department	Florida	Lavalleja	Maldonado	Montevideo Department	Rocha Department	San José Department	Treinta y Tres Department
+Zapicán	2477	2058	4	4
+Villa Sara	2747	2581	5	9
+Villa del Carmen	2761	991	5	1
+Velázquez	1964	2719	5	7
+25 de Mayo	1811	661	5	3
+25 de Agosto	1588	598	5	3
+Trinidad	2483	100	7	2
+Treinta y Tres	2769	2614	7	9
+Toledo	1262	905	6	0
+Tala	1657	1236	6	0
+Solís de Mataojo	1400	1532	5	4
+Soca	1316	1298	5	0
+Sauce	1348	936	6	0
+Sarandí Grande	2267	667	6	3
+Sarandí del Yi	2650	1367	6	1
+Santiago Vázquez	1210	650	5	6
+Santa Rosa	1502	962	6	0
+Santa Lucía	1547	609	6	0
+Santa Bernardina	2646	475	5	1
+San Ramón	1708	1044	6	0
+San José de Mayo	1661	287	7	8
+San Jacinto	1455	1128	6	0
+San Carlos	1209	2082	7	5
+San Bautista	1560	1041	5	0
+San Antonio	1549	920	5	0
+Salinas	1223	1160	6	0
+Rodríguez	1619	462	5	8
+Rocha	1520	2669	7	7
+Raigón	1660	337	5	8
+Rafael Perazza	1477	203	5	8
+Punta del Este	1053	2066	6	5
+Progreso	1333	782	6	0
+Piriápolis	1137	1725	6	5
+Paso de Carrasco	1140	948	6	0
+Pando	1283	1042	7	0
+Pan de Azúcar	1221	1764	6	5
+Montevideo	1097	812	9	6
+Montes	1507	1438	5	0
+Minas	1624	1762	7	4
+Migues	1512	1372	5	0
+Mariscala	1959	2223	5	4
+Maldonado	1102	2050	8	5
+Los Cerrillos	1395	644	5	0
+Libertad	1365	383	6	8
+Las Toscas	1267	1283	5	0
+Las Piedras	1270	781	7	0
+Lascano	2328	2794	6	7
+La Paz	1240	774	7	0
+La Paloma	1337	2835	5	7
+La Floresta	1244	1319	5	0
+José Pedro Varela	2545	2464	6	4
+José Batlle y Ordóñez	2526	1854	5	4
+Joaquín Suárez	1265	965	6	0
+Juanicó	1405	747	5	0
+Ituzaingó	1580	575	5	8
+Fray Marcos	1806	1266	5	3
+Florida	1900	785	7	3
+Empalme Olmos	1302	1107	6	0
+Durazno	2619	477	7	1
+Delta del Tigre	1235	636	6	8
+Alejandro Gallinal	2137	1457	5	3
+Casupá	1900	1352	5	3
+Carlos Reyles	2943	523	5	1
+Cardal	1709	611	5	3
+Capurro	1563	536	5	8
+Canelones	1476	718	7	0
+Atlántida	1228	1242	6	0
+Aiguá	1795	2243	5	5
+Aguas Corrientes	1478	606	5	0
+Puntas de Valdéz	1414	299	5	8
+Abayuba	1236	786	5	6
+Colonia Nicolich	1185	976	6	0
+Barra de Carrasco	1123	970	6	0
+Pajas Blancas	1198	666	5	6
+Costa Azul	1371	2847	5	7
+Barros Blancos	1248	997	7	0
+Marindia	1226	1176	5	0

@@ -1,0 +1,125 @@
+Baghlan	Kabul	Kapisa	Khowst	Khyber Pakhtunkhwa	Kunar	Laghman	Logar	Nangarhar	Nuristan	Paktia	Paktika	Panjshir	Parwan	Punjab
+Zōr Kōṯ	541	734	0	3
+Bati	1243	1729	0	8
+Zurmat	438	28	0	10
+Tagāb	1855	649	6	2
+Spērah	202	515	0	3
+S̲h̲ēwah	1572	1589	0	8
+Shaykh Amīr Kêlay	287	913	0	3
+Qāshqāl	2040	7	0	13
+Shwāk	424	377	0	10
+Wulêswālī Sayyid Karam	691	369	0	10
+Sidqābād	2023	351	6	2
+Sarōbī	1590	760	0	1
+Sar Kāṉī	1790	2110	0	5
+Sangar Sarāy	1407	1639	0	8
+Qarghah’ī	1554	1243	0	6
+Qal‘ah-ye Shāhī	1649	1591	0	8
+Pārūn	2421	1923	5	9
+Pul-e ‘Alam	995	23	6	7
+Nūrgal	1613	1765	0	5
+Now Dahānak	2624	1005	0	12
+Nāṟay	2220	2523	0	5
+Narang	1760	2047	0	5
+Nīkêh	189	272	0	11
+Muḩammad Āghah Wuluswālī	1214	100	0	7
+Mīr Bachah Kōṯ	1750	119	6	1
+Maīdān Khūlah	649	781	0	10
+Mehtar Lām	1671	1209	6	6
+Mandōl	2284	1170	0	9
+Māmā Khēl	1245	997	0	8
+Kōṯowāl	1103	1461	0	8
+Khōshī	999	216	0	7
+Khulbisāt	495	1006	0	3
+Khōst	340	920	7	3
+Khinj	2429	735	0	12
+Kaz̲h̲ah	1241	1183	0	8
+Kanḏay	1954	1779	0	5
+Kalakān	1784	150	0	1
+Kā’ī	1128	1718	0	8
+Kabul	1528	172	9	1
+Jalālābād	1426	1452	8	8
+Jabal os Saraj	2118	238	6	13
+Ḩājī Khēl	2109	433	0	2
+Ḩāfiz̧ān	1287	1372	0	8
+Gōshtah	1358	1763	0	8
+Gardez	597	226	8	10
+Istālif	1833	78	7	1
+Dowlat Shāh	1950	1071	0	6
+Deh-e Şalāḩ	2690	315	0	0
+Deh-e Now	1748	48	0	1
+Dwah Manḏay	282	585	0	3
+Dāngām	1992	2419	0	5
+Ḏanḏar	1791	475	0	13
+Tsowkêy	1692	1927	0	5
+Charikar	2014	171	7	13
+Tsapêraī	830	919	0	10
+Tsamkanī	803	817	0	10
+Chakaray	1341	438	0	1
+Muhmand Dara	1247	1872	6	8
+Barg-e Matāl	2673	2343	0	9
+Banū	2633	260	0	0
+Bagrāmī	1494	274	0	1
+Bagrām	1967	265	8	13
+Ḩukūmatī Azrah	1174	646	6	7
+Āsmār	2033	2358	6	5
+Asadābād	1873	2147	7	5
+’Unābah	2233	377	0	12
+‘Alī Shēr ‘Alāqahdārī	436	1067	0	3
+Wuluswālī ‘Alīngār	1835	1359	0	6
+‘Alī Khēl	943	719	0	10
+Alah Sāy	1897	720	0	2
+Pachīr wa Āgām	1200	1278	0	8
+Ghulām ‘Alī	1951	229	0	13
+Qarah Bāgh Bāzār	1853	171	0	1
+Zargarān	1788	59	0	1
+Surkh Bilandī	1685	29	0	1
+Pul-e Sangī	1600	260	0	1
+Bāgh-e Maīdān	2222	214	0	13
+Ibrāhīm Khān	2054	257	0	13
+Bāzārak	2313	515	7	12
+Shērwānī-ye Bālā	2015	599	0	2
+Kirāmān	2297	681	0	12
+Zīṟūk ‘Alāqahdārī	158	313	0	11
+Wuṯahpūr	1919	2099	0	5
+Karbōṟī	1966	2275	0	5
+Sulţānpūr-e ‘Ulyā	1412	1296	0	8
+Pul-e Ḩişār	2618	471	0	0
+Qal‘ah-ye Na‘īm	1400	167	0	1
+Markaz-e Woluswalī-ye Āchīn	1126	1708	6	8
+Māṉōgay	1990	1913	0	5
+Salām Khēl	671	330	0	10
+Inzari	1669	2389	6	4
+Timargara	1827	2844	0	4
+Maimola	1635	2611	4	4
+Batwar Salarzai	1926	2514	6	4
+Utmanzai	1188	2763	7	4
+Tangi	1301	2652	7	4
+Shinpokh	1330	2179	5	4
+Shabqadar	1216	2555	8	4
+Peshawar	1008	2578	9	4
+Parachinar	900	1100	0	4
+Pabbi	1010	2794	7	4
+Nowshera	1016	2981	0	4
+Miran Shah	1	1071	6	4
+Malakand	1566	2930	0	4
+Landi Kotal	1099	2141	5	4
+Lachi	383	2337	6	4
+Kohat	582	2449	8	4
+Karak	116	2094	6	4
+Khar	1736	2527	6	4
+Jamrud	1002	2380	7	4
+Hangu	532	2060	7	4
+Doaba	425	1737	6	4
+Upper Dir	2207	2877	7	4
+Chitral	2852	2786	7	4
+Cherat Cantonement	823	2893	5	4
+Charsadda	1148	2741	8	4
+Bat Khela	1618	2972	7	4
+Amangarh	1006	2930	7	4
+Alizai	536	1346	5	4
+Talagang	73	2932	7	14
+Nowshera Cantonment	998	2998	7	4
+Risalpur Cantonment	1060	2993	7	4
+Noorabad	1252	2967	5	4
+Nowshera Kalan	1019	2974	7	4

@@ -1,0 +1,44 @@
+North Dakota	South Dakota
+Ashley	1034	2629	5	0
+Carrington	2450	2874	5	0
+Fessenden	2649	2371	4	0
+Harvey	2770	2065	5	0
+Napoleon	1508	2229	5	0
+New Rockford	2680	2862	5	0
+Steele	1855	2084	4	0
+Wishek	1257	2443	5	0
+Bowdle	453	2346	4	1
+Eureka	769	2380	5	1
+Faulkton	35	2876	5	1
+Gettysburg	12	2044	5	1
+Ipswich	444	2971	5	1
+Wilton	2159	1217	5	0
+Baldwin	2027	1250	4	0
+Beulah	2263	222	5	0
+Bismarck	1808	1216	7	0
+Cannon Ball	1389	1406	5	0
+Carson	1418	435	4	0
+Center	2116	700	4	0
+Elgin	1404	154	4	0
+Fort Yates	1087	1370	4	0
+Garrison	2652	584	5	0
+Glen Ullin	1815	170	5	0
+Hazen	2294	377	5	0
+Lincoln	1762	1300	5	0
+Linton	1267	1767	5	0
+Mandan	1827	1110	7	0
+McClusky	2486	1557	4	0
+New Salem	1845	589	5	0
+Stanton	2321	618	4	0
+Underwood	2456	863	5	0
+Turtle Lake	2520	1110	4	0
+Washburn	2289	971	5	0
+Dupree	47	399	4	1
+Eagle Butte	2	767	5	1
+McIntosh	921	650	4	1
+McLaughlin	814	1190	4	1
+Mobridge	537	1572	5	1
+Mound City	725	1932	3	1
+North Eagle Butte	4	766	5	1
+Selby	506	1968	4	1
+Timber Lake	429	926	4	1

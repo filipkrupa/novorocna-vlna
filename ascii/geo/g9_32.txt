@@ -1,0 +1,17 @@
+Arunachal Pradesh	Kachin State	Sagaing Region	Tibet	Yunnan
+Zhowagoin	1659	1451	0	3
+Wangda	2674	1837	0	3
+Shengping	1486	2911	0	4
+Gyigang	1667	1517	0	3
+Gartog	2685	2595	0	3
+Cikai	763	2711	0	4
+Foshan	1734	2806	0	4
+Yunling	1293	2972	0	4
+Tezu	913	129	6	0
+Taipi Duidam	291	44	6	0
+Miāo	493	181	6	0
+Hayuliang	1073	543	5	0
+Hawai	887	802	5	0
+Putao	353	1400	6	1
+Pi Naung Sut	109	409	5	2
+Kye Tha Yauk(Sun Par)	108	374	4	2

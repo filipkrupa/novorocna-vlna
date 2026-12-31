@@ -1,0 +1,18 @@
+Al Butnan	Al Jabal al Akhdar	Al Marj	Darnah
+Mukhaylá	2160	1278	5	3
+Umm ar Rizam	2533	2009	6	3
+Tobruk	2090	2954	8	0
+Sūsah	2897	966	6	1
+Qirnādah	2732	904	6	1
+Qaşr Lībiyā	2633	417	6	1
+Qaryat ‘Umar al Mukhtār	2630	677	6	1
+Qandūlah	2538	575	6	1
+Massah	2752	628	6	1
+Martūbah	2574	1764	6	3
+Darnah	2767	1637	8	3
+Al Qubbah	2757	1241	7	3
+Qaryat al Bayyāḑah	2565	254	6	2
+Al Bayḑā’	2763	755	8	1
+Al Abraq	2790	1000	6	1
+Shahhat	2804	866	7	1
+Wardāmah	2797	791	6	1

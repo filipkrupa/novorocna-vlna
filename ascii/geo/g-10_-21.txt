@@ -1,0 +1,32 @@
+Chaco	Santa Fe	Santiago del Estero
+Villa Unión	586	210	0	2
+Villa Minetti	1378	1373	6	1
+Villa General Mitre	858	345	5	2
+Villa Berthet	2714	2584	6	0
+Villa Ángela	2423	2289	7	0
+Vera	540	2787	7	1
+Tostado	767	1231	6	1
+Tintina	2973	294	6	2
+Selva	232	952	0	2
+Santa Sylvina	2168	1864	6	0
+Santa Margarita	1687	1451	5	1
+San Bernardo	2713	2287	6	0
+Samuhú	2481	2606	5	0
+Quimilí	2354	583	6	2
+Los Juríes	1537	890	5	2
+La Tigra	2889	2412	6	0
+Las Breñas	2912	1918	7	0
+La Clotilde	2822	2370	5	0
+Hermoso Campo	2390	1656	6	0
+Gregoria Pérez de Denis	1773	1473	5	1
+General Pinedo	2675	1719	6	0
+Gancedo	2511	1325	6	0
+Coronel Du Graty	2318	2096	6	0
+Colonia Dora	1400	48	5	2
+Chorotis	2084	1597	5	0
+Charata	2782	1813	7	0
+Ceres	119	1055	6	1
+Calchaquí	112	2716	6	1
+Bandera	1112	731	0	2
+Añatuya	1540	166	7	2
+Gato Colorado	1978	1813	5	1

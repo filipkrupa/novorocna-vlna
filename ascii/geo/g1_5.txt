@@ -1,0 +1,14 @@
+East	Lobaye	Mambéré	Mambéré-Kadéï	Nana-Mambéré	Ombella-M'Poko	Ouham-Pendé	Sangha-Mbaéré
+Yaloké	2320	2101	7	5
+Nola	525	1046	7	7
+Mbaïki	868	2989	7	1
+Gamboula	1118	139	6	3
+Carnot	1943	877	8	2
+Bouar	2934	596	7	4
+Bossemtele I	2797	1518	6	6
+Bossembélé	2267	2650	6	5
+Boda	1319	2470	6	1
+Berbérati	1261	792	8	3
+Baoro	2667	967	6	4
+Abba	2334	152	7	4
+Yokadouma	517	50	7	0

@@ -1,0 +1,4 @@
+Antofagasta	Atacama
+Taltal	1593	1514	6	0
+Diego de Almagro	610	1954	6	1
+Chañaral	657	1384	0	1

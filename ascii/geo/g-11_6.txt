@@ -1,0 +1,22 @@
+Northern Cape	Western Cape
+Williston	1660	2915	5	0
+Brandvlei	2535	2487	5	0
+Vredendal	1332	501	7	1
+Velddrif	215	179	6	1
+Vanrhynsdorp	1391	740	6	1
+Saint Helena Bay	233	33	6	1
+Piketberg	97	757	6	1
+Noordhoek	282	1067	6	1
+Lutzville	1440	344	6	1
+Lamberts Bay	903	308	6	1
+Koekenaap	1473	291	5	1
+Klawer	1224	625	6	1
+Graafwater	845	603	5	1
+Goedverwag	132	694	5	1
+Elandsbaai	686	344	5	1
+Eendekuil	313	884	5	1
+Ebenhaeser	1418	225	5	1
+Doringbaai	1183	237	5	1
+Clanwilliam	818	892	6	1
+Citrusdal	408	1015	6	1
+Calvinia	1529	1776	6	0

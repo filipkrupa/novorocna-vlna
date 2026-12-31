@@ -1,0 +1,7 @@
+Western Australia
+Norseman	802	1779	4	0
+Kalgoorlie	2254	1474	7	0
+Coolgardie	2047	1163	5	0
+Kambalda West	1798	1631	5	0
+West Lamington	2253	1452	5	0
+Kambalda East	1794	1670	5	0

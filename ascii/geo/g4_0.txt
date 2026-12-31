@@ -1,0 +1,21 @@
+Dosso Region	Est	Niamey	Sahel	Tillabéri Region
+Sebba	1436	530	6	3
+Gayéri	648	493	6	1
+Fada N'gourma	62	358	7	1
+Diapaga	73	1788	6	1
+Boundoré	1441	907	0	3
+Birnin Gaouré	1082	2911	7	0
+Youri Kourtéré	1334	2248	7	4
+Torodi	1119	1799	6	4
+Tillabéri	2207	1454	7	4
+Téra	2008	753	7	4
+Say	1101	2369	6	4
+Ouallam	2316	2086	6	4
+Niamey	1514	2110	9	2
+Méhana	2394	1134	7	4
+Kollo	1304	2339	7	4
+Gothèye	1856	1567	6	4
+Falmey	595	2851	6	0
+Bankilaré	2577	727	6	4
+Baléyara	1784	2952	7	4
+Ayorou	2731	917	7	4

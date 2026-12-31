@@ -1,0 +1,7 @@
+	Dakhla-Oued Ed-Dahab	Dakhlet Nouadhibou
+El Aargub	2609	2133	6	0
+Bir Ganduz	603	1550	6	0
+Dakhla	2685	2042	8	0
+Bir Ghandouz	1053	1252	6	0
+Imlili	2234	1920	5	1
+Boulenouar	290	1476	5	2

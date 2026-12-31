@@ -1,0 +1,327 @@
+Minas Gerais	São Paulo
+Votorantim	453	562	8	1
+Virgínia	1667	2908	6	0
+Vinhedo	970	1025	7	1
+Várzea Paulista	789	1172	8	1
+Varginha	2449	2570	8	0
+Vargem Grande do Sul	2168	1106	7	1
+Vargem	1111	1586	6	1
+Valinhos	1029	1004	8	1
+Ubatuba	566	2929	7	1
+Tuiuti	1184	1306	6	1
+Três Pontas	2633	2487	7	0
+Três Corações	2303	2747	7	0
+Tremembé	1042	2451	7	1
+Toledo	1257	1628	6	0
+Tocos do Moji	1629	1904	6	0
+Tietê	898	285	7	1
+Terra Preta	1367	950	6	1
+Taubaté	974	2445	8	1
+Tatuí	644	143	8	1
+Tapiratiba	2532	1251	6	1
+Tapiraí	36	493	6	1
+Tambaú	2295	726	7	1
+Taboão da Serra	374	1208	8	1
+Suzano	457	1689	8	1
+Sumaré	1178	733	8	1
+Souzas	1121	1036	6	1
+Sorocaba	498	542	9	1
+Soledade de Minas	1940	2955	6	0
+Socorro	1409	1471	7	1
+Silvianópolis	1971	2165	6	0
+Sertãozinho	2862	10	8	1
+Serrania	2452	1960	6	0
+Serra Negra	1388	1299	7	1
+Serrana	2789	404	7	1
+Serra Azul	2689	434	6	1
+Senador José Bento	1836	1821	5	0
+Senador Amaral	1413	1823	6	0
+Sarapuí	359	175	6	1
+Sapucaí-Mirim	1252	2258	6	0
+São Vicente	37	1608	8	1
+São Simão	2521	449	6	1
+São Sebastião da Grama	2289	1179	6	1
+São Sebastião da Bela Vista	1841	2246	6	0
+São Sebastião	240	2590	7	1
+São Roque	471	865	7	1
+São Pedro da União	2873	1385	6	0
+São Pedro	1451	86	7	1
+São Paulo	453	1364	9	1
+São Miguel Arcanjo	122	3	7	1
+São Luís do Paraitinga	778	2690	6	1
+São Lourenço da Serra	148	1057	6	1
+São Lourenço	1884	2946	7	0
+São José dos Campos	821	2113	9	1
+São José do Rio Pardo	2404	1111	7	1
+São José do Alegre	1671	2474	6	0
+São João da Mata	2070	2071	5	0
+São João da Boa Vista	2031	1202	7	1
+São Gonçalo do Sapucaí	2108	2405	7	0
+São Carlos	1983	109	8	1
+São Caetano do Sul	377	1449	8	1
+São Bernardo do Campo	306	1435	9	1
+São Bento do Sapucaí	1311	2269	6	1
+Santos	39	1666	8	1
+Santo Antônio do Pinhal	1173	2337	6	1
+Santo Antônio do Jardim	1885	1316	6	1
+Santo Antônio de Posse	1394	1081	7	1
+Santo Antônio da Alegria	2913	849	6	1
+Santo André	336	1462	9	1
+Santa Rosa de Viterbo	2527	637	7	1
+Santa Rita do Sapucaí	1748	2297	7	0
+Santa Rita do Passa Quatro	2290	522	7	1
+Santa Rita de Caldas	1971	1663	6	0
+Santana de Parnaíba	556	1082	8	1
+Santana da Vargem	2751	2493	6	0
+Santa Isabel	684	1779	7	1
+Santa Gertrudes	1543	470	7	1
+Santa Cruz das Palmeiras	2173	751	7	1
+Santa Cruz da Conceição	1860	548	6	1
+Santa Branca	603	2116	6	1
+Santa Bárbara d'Oeste	1246	586	8	1
+Salto de Pirapora	351	427	7	1
+Salto	799	713	8	1
+Saltinho	1153	323	6	1
+Salesópolis	471	2151	6	1
+Roseira	1102	2695	6	1
+Rio Grande da Serra	256	1602	7	1
+Rio das Pedras	1157	394	7	1
+Rio Claro	1589	439	8	1
+Ribeirão Vermelho	2809	2938	6	0
+Ribeirão Preto	2823	190	9	1
+Ribeirão Pires	289	1587	8	1
+Turvolândia	2124	2213	0	0
+Redenção da Serra	718	2467	6	1
+Rafard	988	473	6	1
+Marmelópolis	1551	2835	5	0
+Pouso Alegre	1770	2064	8	0
+Porto Ferreira	2146	521	7	1
+Porto Feliz	785	476	7	1
+Poços de Caldas	2212	1439	8	0
+Poço Fundo	2219	2035	6	0
+Poá	472	1655	8	1
+Pirapora do Bom Jesus	603	998	6	1
+Piranguinho	1599	2468	6	0
+Piranguçu	1472	2505	6	0
+Pirassununga	2004	574	7	1
+Piracicaba	1275	351	8	1
+Piracaia	946	1642	7	1
+Piquete	1386	2824	6	1
+Pinhalzinho	1221	1409	6	1
+Espírito Santo do Pinhal	1804	1251	7	1
+Pindamonhangaba	1076	2538	8	1
+Pilar do Sul	187	284	7	1
+Piedade	288	572	7	1
+Pereiras	924	24	6	1
+Perdões	2909	2909	7	0
+Pedreira	1258	1099	7	1
+Pedralva	1757	2534	6	0
+Pedra Bela	1207	1557	6	1
+Paulínia	1239	846	8	1
+Paraisópolis	1446	2220	7	0
+Paraibuna	614	2338	6	1
+Paraguaçu	2453	2263	7	0
+Ouro Fino	1717	1631	7	0
+Osasco	468	1208	9	1
+Olímpio Noronha	1932	2736	5	0
+Nova Resende	2874	1580	6	0
+Nova Odessa	1223	704	7	1
+Nepomuceno	2767	2765	7	0
+Nazaré Paulista	819	1605	6	1
+Natividade da Serra	624	2558	6	1
+Natércia	1880	2488	6	0
+Muzambinho	2624	1474	7	0
+Munhoz	1387	1639	6	0
+Morungaba	1121	1204	6	1
+Monte Sião	1567	1428	7	0
+Monte Santo de Minas	2810	1020	7	0
+Monte Mor	1053	684	7	1
+Monteiro Lobato	1043	2160	6	1
+Monte Belo	2674	1633	6	0
+Monte Alegre do Sul	1318	1319	6	1
+Monsenhor Paulo	2242	2459	6	0
+Mombuca	1071	434	5	1
+Mogi Mirim	1568	1042	7	1
+Mogi Guaçu	1632	1054	8	1
+Mogi das Cruzes	477	1812	8	1
+Mococa	2532	995	7	1
+Mauá	332	1539	8	1
+Maria da Fé	1692	2625	6	0
+Mairiporã	681	1413	8	1
+Mairinque	454	817	7	1
+Machado	2325	2080	7	0
+Luís Antônio	2445	296	6	1
+Louveira	914	1049	7	1
+Lorena	1269	2875	7	1
+Lindóia	1477	1350	6	1
+Limeira	1435	598	8	1
+Leme	1814	610	8	1
+Laranjal Paulista	950	163	7	1
+Lambari	2024	2650	7	0
+Lagoinha	909	2810	6	1
+Juruaia	2747	1423	6	0
+Juquitiba	68	932	7	1
+Jundiaí	814	1116	8	1
+Jumirim	913	216	5	1
+Joaquim Egídio	1112	1057	5	1
+Joanópolis	1070	1724	6	1
+Jesuânia	2002	2709	6	0
+Jarinu	899	1272	7	1
+Jardinópolis	2982	236	7	1
+Jandira	473	1097	8	1
+Jambeiro	746	2312	6	1
+Jaguariúna	1294	1014	7	1
+Jacutinga	1714	1388	7	0
+Jacuí	2983	1259	6	0
+Jacareí	695	2034	8	1
+Itupeva	847	942	7	1
+Itu	736	701	8	1
+Itobi	2263	1025	6	1
+Itirapina	1747	177	6	1
+Itatiba	994	1161	8	1
+Itaquaquecetuba	514	1652	8	1
+Itapira	1564	1178	7	1
+Itapevi	451	1066	8	1
+Itapeva	1232	1779	6	0
+Itapecerica da Serra	283	1151	8	1
+Itamogi	2922	952	6	0
+Itajubá	1574	2547	7	0
+Iracemápolis	1419	481	7	1
+Ipuiúna	1901	1810	6	0
+Ipeúna	1564	281	6	1
+Iperó	650	311	7	1
+Indaiatuba	912	788	8	1
+Inconfidentes	1683	1672	6	0
+Ilhabela	222	2642	7	1
+Igaratá	796	1844	6	1
+Ibiúna	344	778	7	1
+Ibitiúra de Minas	1938	1560	5	0
+Ibaté	2045	3	7	1
+Hortolândia	1142	780	8	1
+Heliodora	1933	2458	6	0
+Guaxupé	2695	1287	7	0
+Guarulhos	537	1467	9	1
+Guarujá	7	1744	8	1
+Guaratinguetá	1184	2807	8	1
+Guararema	585	1965	7	1
+Guaranésia	2701	1197	6	0
+Engenheiro Coelho	1509	788	7	1
+Gonçalves	1341	2144	6	0
+Franco da Rocha	678	1273	8	1
+Francisco Morato	718	1255	8	1
+Ferraz de Vasconcelos	459	1631	8	1
+Fama	2594	2171	5	0
+Extrema	1145	1682	7	0
+Estiva	1537	1983	6	0
+Espírito Santo do Dourado	1954	2049	6	0
+São Bento Abade	2416	2928	6	0
+Embu-Guaçu	168	1189	7	1
+Embu das Artes	351	1148	8	1
+Elói Mendes	2390	2435	7	0
+Elias Fausto	957	626	6	1
+Dumont	2764	27	6	1
+Dom Viçoso	1746	2839	5	0
+Divisa Nova	2489	1804	6	0
+Divinolândia	2339	1261	6	1
+Diadema	314	1377	8	1
+Descalvado	2096	381	7	1
+Delfim Moreira	1491	2720	6	0
+Cubatão	105	1575	8	1
+Santa Cruz da Esperança	2709	570	5	1
+Cristina	1788	2736	6	0
+Cravinhos	2660	271	7	1
+Cotia	396	1081	8	1
+Cosmópolis	1354	804	7	1
+Corumbataí	1780	374	6	1
+Córrego do Bom Jesus	1370	1980	6	0
+Cordeirópolis	1518	543	7	1
+Coqueiral	2811	2559	6	0
+Consolação	1449	2079	5	0
+Congonhal	1847	1961	6	0
+Conchal	1670	828	7	1
+Conceição dos Ouros	1587	2202	6	0
+Conceição do Rio Verde	2119	2915	6	0
+Conceição das Pedras	1840	2545	5	0
+Conceição da Aparecida	2906	1796	6	0
+Charqueada	1490	222	6	1
+Cesário Lange	773	47	6	1
+Cerquilho	835	256	7	1
+Cássia dos Coqueiros	2717	830	5	1
+Casa Branca	2226	914	7	1
+Carmo de Minas	1878	2871	6	0
+Carmo da Cachoeira	2539	2776	6	0
+Careaçu	1957	2301	6	0
+Carapicuíba	477	1165	8	1
+Caraguatatuba	380	2587	8	1
+Capivari	1005	492	7	1
+Capela do Alto	529	265	7	1
+Cana Verde	2979	2818	6	0
+Canas	1296	2945	6	1
+Carvalhópolis	2221	2159	5	0
+Campos Gerais	2765	2241	7	0
+Campos do Jordão	1261	2409	7	1
+Campo Limpo Paulista	794	1216	7	1
+Campo do Meio	2893	2170	6	0
+Campinas	1094	939	9	1
+Campestre	2289	1754	7	0
+Campanha	2164	2599	6	0
+Cambuquira	2148	2704	6	0
+Cambuí	1388	1943	7	0
+Camanducaia	1245	1855	7	0
+Caldas	2076	1614	6	0
+Cajuru	2725	696	7	1
+Cajamar	644	1123	7	1
+Caieiras	636	1259	8	1
+Caconde	2471	1356	6	1
+Cachoeira Paulista	1335	2991	7	1
+Cachoeira de Minas	1645	2221	6	0
+Caçapava	899	2293	8	1
+Cabreúva	692	867	7	1
+Cabo Verde	2528	1604	6	0
+Bueno Brandão	1559	1649	6	0
+Brazópolis	1526	2392	6	0
+Bragança Paulista	1047	1456	8	1
+Botelhos	2367	1605	6	0
+Holambra	1367	944	6	1
+Borda da Mata	1726	1835	6	0
+Bom Repouso	1529	1855	6	0
+Bom Jesus dos Perdões	865	1535	7	1
+Bom Jesus da Penha	2983	1477	6	0
+Boituva	717	328	7	1
+Boa Esperança	2910	2434	7	0
+Biritiba Mirim	427	1961	7	1
+Wenceslau Braz	1465	2638	5	0
+Bertioga	146	1861	7	1
+Barueri	489	1124	8	1
+Bandeira do Sul	2272	1614	6	0
+Atibaia	883	1450	8	1
+Arujá	604	1679	7	1
+Artur Nogueira	1427	828	7	1
+Areado	2641	1854	6	0
+Arceburgo	2636	1060	6	0
+Arcadas	1277	1155	6	1
+Araras	1643	616	8	1
+Araçoiaba da Serra	495	386	7	1
+Araçariguama	561	939	7	1
+Aparecida	1153	2770	7	1
+Andradas	1932	1431	7	0
+Analândia	1874	337	6	1
+Amparo	1299	1236	7	1
+Americana	1261	669	8	1
+Altinópolis	2974	626	6	1
+Alterosa	2751	1857	6	0
+Alfenas	2571	2053	7	0
+Albertina	1799	1384	5	0
+Alambari	449	101	6	1
+Águas de São Pedro	1401	124	5	1
+Águas de Lindóia	1524	1367	6	1
+Águas da Prata	2063	1283	6	1
+Aguaí	1941	1021	7	1
+Alumínio	465	738	6	1
+Cordislândia	2207	2299	5	0
+Estiva Gerbi	1729	1055	6	1
+Jardim Presidente Dutra	569	1574	8	1
+Monte Verde	1136	1965	6	0
+Potim	1157	2749	7	1
+Vargem Grande Paulista	397	974	7	1
+Vila Galvão	528	1421	7	1

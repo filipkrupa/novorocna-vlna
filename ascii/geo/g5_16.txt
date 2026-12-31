@@ -1,0 +1,19 @@
+Al Mahrah Governorate	Muhafazat Hadramaout
+Daḩasuways	724	2729	0	0
+Thamūd	2292	1919	0	1
+Tarim	1057	999	0	1
+Şīf	314	330	0	1
+Shibām	927	627	6	1
+Sāh	577	851	0	1
+Ar Raydah	35	2479	0	1
+Minwakh	1800	109	0	1
+As Salāsil	1480	832	0	1
+Al Bilād	1138	1292	0	1
+Ḩurayḑah	599	183	0	1
+Al Qaţan	841	456	0	1
+Al Bāţinah	483	433	0	1
+Az̧ Z̧alī‘ah	17	17	0	1
+Suḩayl Shibām	914	639	4	1
+Rumāh	2455	2578	0	1
+Al ‘Ulayb	147	1073	0	1
+CPF	592	1136	6	1

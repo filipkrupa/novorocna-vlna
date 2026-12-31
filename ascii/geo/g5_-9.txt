@@ -1,0 +1,35 @@
+	Mosteiros	Paul	Porto Novo	Ribeira Brava	Ribeira Grande	São Filipe	São Vicente	Tarrafal de São Nicolau
+Ribeira Brava	1616	2702	5	4
+Tarrafal de Monte Trigo	1959	1690	4	3
+Tarrafal de São Nicolau	1566	2642	6	8
+São Pedro	1829	1934	5	7
+São Jorge	13	2571	4	6
+Salamansa	1903	2056	5	7
+Ribeira Ilhéu	37	2623	4	1
+Ribeira Grande	2183	1935	5	5
+Preguiça	1563	2719	4	4
+Porto Novo	2020	1935	6	3
+Ponta do Sol	2202	1908	5	5
+Pombas	2150	1980	5	2
+Mindelo	1890	2020	7	7
+Janela	2120	2014	5	2
+Igreja	33	2667	6	1
+Chã da Igreja	2158	1836	4	5
+Calhau	1852	2133	5	7
+Faja de Baixo	1649	2676	4	4
+Garça de Cima	2114	1835	5	5
+Alto Mira	2100	1783	5	3
+Corda	2136	1912	5	5
+Campanas de Baixo	16	2591	4	6
+Eito	2143	1976	5	0
+Lajedo	2020	1828	4	3
+Camp de Cão	2134	1960	4	2
+Fajã de Domingas Bento	2153	1929	4	5
+Queimada Guincho	41	2666	5	1
+Ribeira Julião	1856	2013	5	7
+Ribeira da Vinha	1862	2000	4	7
+Lugar de Guene	2169	1930	4	5
+Pinhão	2165	1943	4	5
+Chã de Pedras	2126	1886	5	5
+Figueiral	2156	1901	4	5
+Cabo da Ribeira	2122	1950	4	2

@@ -1,0 +1,62 @@
+Anzoátegui	Guárico	Miranda	Monagas	Nueva Esparta	Sucre
+La Guardia	1997	1982	7	4
+La Asunción	2033	2137	7	4
+El Chaparro	152	983	0	0
+Aragüita	913	808	6	0
+Anaco	430	1536	8	0
+Zaraza	350	675	7	1
+Valle de Guanape	910	326	6	0
+Urica	714	1992	6	0
+Tunapuy	1575	2892	0	5
+Tucupido	273	228	7	1
+Santa Bárbara	607	2391	0	3
+Santa Ana	2068	2077	6	4
+Santa Ana	306	1345	0	0
+San Pedro de Coche	1782	2004	6	4
+San Mateo	740	1451	6	0
+San Lorenzo	1223	2075	6	5
+San Juan Bautista	2012	2056	7	4
+San José de Barlovento	1301	9	7	2
+San José de Aerocuar	1600	2671	0	5
+San Antonio del Golfo	1442	2211	0	5
+San Antonio	1119	2275	6	3
+Río Chico	1319	22	7	2
+Río Caribe	1698	2891	0	5
+Quiriquire	979	2780	0	3
+Punta de Piedras	1901	1903	7	4
+Punta de Mata	691	2391	7	3
+Puerto Píritu	1059	963	7	0
+Puerto La Cruz	1214	1367	8	0
+Porlamar	1958	2130	8	4
+Píritu	1040	970	0	0
+La Plaza Paraguachi	2108	2145	0	4
+Pampatar	2001	2207	7	4
+Onoto	597	806	0	0
+Marigüitar	1448	2098	0	5
+Juan Griego	2082	2035	7	4
+Guanta	1235	1403	0	0
+El Valle del Espíritu Santo	1983	2117	0	4
+El Pilar	1548	2846	0	5
+Lecherías	1192	1308	7	0
+Cúpira	1161	300	0	2
+Cumanacoa	1251	2081	7	5
+Cumaná	1464	1821	8	5
+Clarines	940	835	7	0
+Casanay	1504	2583	7	5
+Carúpano	1665	2746	8	5
+Caripito	1111	2900	7	3
+Caripe	1173	2500	0	3
+Cariaco	1497	2447	7	5
+Cantaura	306	1642	7	0
+Caicara	818	2387	7	3
+Boca de Uchire	1132	578	6	0
+Boca de Río	1967	1820	0	4
+Barcelona	1138	1312	9	0
+Aricagua	1239	2102	6	5
+Arenas	1279	2063	6	5
+Araya	1580	1745	7	5
+Aragua	970	2513	0	3
+Aragua de Barcelona	456	1171	7	0
+Aguasay	425	2269	0	3
+San José de Guaribe	860	187	0	1
+Maturín	746	2817	9	3

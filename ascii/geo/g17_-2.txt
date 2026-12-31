@@ -1,0 +1,489 @@
+England	Wales
+Ystrad Mynach	643	2764	0	1
+Ystradgynlais	767	2233	0	1
+Ystalyfera	767	2219	6	1
+Woolacombe	173	1793	5	0
+Wiveliscombe	41	2687	5	0
+Wiston	826	1130	0	1
+Williton	162	2678	5	0
+Wick	439	2451	4	1
+Whitton	1300	2933	0	1
+Whittington	1873	2997	5	0
+Whitland	819	1385	5	1
+Whitford	2283	2717	0	1
+Whitchurch	512	2779	6	1
+West Kirby	2373	2816	6	0
+Wenvoe	448	2736	5	1
+Welshpool	1660	2853	6	1
+Watchet	182	2669	5	0
+Washford	161	2638	4	0
+Wallasey	2423	2935	7	0
+Valley	2285	1434	5	1
+Tycroes	778	1980	5	1
+Treuddyn	2115	2880	5	1
+Treorchy	660	2494	6	1
+Trelech	944	1500	0	1
+Treherbert	671	2470	0	1
+Treharris	665	2693	6	1
+Tregynon	1579	2667	5	1
+Tregarth	2190	1912	5	1
+Tregaron	1219	2067	5	1
+Trefriw	2151	2174	4	1
+Trefonen	1833	2900	5	0
+Trefnant	2225	2580	5	1
+Tredegar	773	2753	6	1
+Trawsfynydd	1902	2077	4	1
+Tonyrefail	584	2570	6	1
+Tenby	673	1296	6	1
+Templeton	772	1262	4	1
+Taunton	15	2897	7	0
+Talgarth	996	2768	5	1
+Taibach	583	2233	6	1
+Swimbridge	53	2029	4	0
+Swansea	621	2057	8	1
+Stogursey	180	2858	5	0
+Stepaside	735	1306	4	1
+Spittal	869	1058	4	1
+Southport	2646	2990	7	0
+South Molton	17	2167	6	0
+Solva	874	803	4	1
+Seven Sisters	767	2283	5	1
+Saundersfoot	709	1298	5	1
+Saint Davids	881	734	5	1
+Saint Clears	820	1502	5	1
+Saint Asaph	2258	2555	5	1
+Ruthin	2114	2682	6	1
+Ruabon	1988	2961	5	1
+Rosemarket	737	1033	4	1
+Risca	608	2899	7	1
+Rhymney	760	2714	6	1
+Rhyl	2319	2508	7	1
+Rhydymwyn	2193	2810	4	1
+Rhuddlan	2292	2530	5	1
+Rhosneigr	2232	1485	5	1
+Rhosllannerchrugog	2010	2942	7	1
+Rhoose	388	2646	6	1
+Rhondda	659	2551	7	1
+Rhayader	1302	2489	5	1
+Resolven	712	2303	5	1
+Radyr	519	2742	6	1
+Queensferry	2200	2967	0	1
+Pyle	517	2300	6	1
+Pwllheli	1890	1585	6	1
+Presteigne	1272	2994	5	1
+Prestatyn	2337	2592	6	1
+Port Talbot	592	2220	0	1
+Porthmadog	1929	1869	5	1
+Porthcawl	479	2296	6	1
+Porth	613	2596	0	1
+Porlock	209	2404	5	0
+Pontypridd	602	2658	7	1
+Pontypool	701	2956	7	1
+Pontycymer	611	2416	6	1
+Pontyberem	778	1831	5	1
+Pontyates	752	1783	5	1
+Pontrhydyfen	634	2255	5	1
+Pontrhydfendigaid	1283	2137	4	1
+Pontarddulais	714	1961	6	1
+Penygroes	2055	1715	5	1
+Penybont	1267	2700	0	1
+Pentyrch	529	2705	5	1
+Pentraeth	2284	1782	4	1
+Penrhyndeudraeth	1933	1933	5	1
+Penmaenmawr	2267	2067	5	1
+Penllyn	474	2521	0	1
+Pengam	665	2773	0	1
+Pencoed	524	2500	6	1
+Pen-clawdd	640	1901	5	1
+Pencader	1001	1734	5	1
+Penarth	439	2827	7	1
+Penally	660	1276	5	1
+Pembroke Dock	692	1060	6	1
+Pembroke	675	1087	6	1
+Pawlett	180	2998	5	0
+Pant	1790	2920	5	0
+Oswestry	1862	2945	6	0
+North Petherton	92	2985	5	0
+Northop	2207	2867	5	1
+North Molton	54	2201	5	0
+Northam	33	1783	6	0
+Neyland	710	1048	5	1
+New Tredegar	721	2759	6	1
+Newtown	1517	2700	6	1
+New Quay	1215	1641	4	1
+Newport	1017	1167	5	1
+Newcastle Emlyn	1041	1533	5	1
+Newbridge on Wye	1214	2559	4	1
+Newbridge	667	2867	6	1
+Nefyn	1935	1478	5	1
+Nevern	1024	1199	0	1
+Nether Stowey	151	2843	5	0
+Neston	2283	2950	6	0
+Nelson	653	2716	6	1
+Neath	663	2196	7	1
+Narberth	798	1257	5	1
+Nantgaredig	871	1811	4	1
+Meidrim	861	1514	4	1
+Mountain Ash	684	2620	6	1
+Mostyn	2313	2732	5	1
+Morriston	670	2071	0	1
+Morfa Nefyn	1933	1451	5	1
+Moreton	2400	2883	6	0
+Montgomery	1561	2854	5	1
+Mold	2167	2859	6	1
+Moelfre	2352	1763	4	1
+Mochdre	2283	2250	0	1
+Mochdre	1483	2633	0	1
+Minehead	205	2517	6	0
+Milverton	23	2748	5	0
+Milford Haven	713	966	6	1
+Merthyr Tydfil	748	2622	7	1
+Menai Bridge	2228	1831	5	1
+Mathry	946	913	0	1
+Marshfield	534	2927	5	1
+Manorbier	646	1201	0	1
+Mainstone	1483	2917	0	0
+Maesycwmmer	635	2768	0	1
+Maesteg	609	2342	7	1
+Maerdy	675	2513	0	1
+Maentwrog	1946	2012	0	1
+Maenclochog	912	1212	5	1
+Machynlleth	1590	2147	5	1
+Machen	596	2858	5	1
+Lynton	230	2159	5	0
+Llysfaen	2283	2333	0	1
+Llwynypia	633	2550	5	1
+Llwyngwril	1668	1916	4	1
+Lledrod	1300	2017	0	1
+Llechryd	1068	1392	5	1
+Llanymynech	1781	2911	5	1
+Llanwrtyd Wells	1107	2361	4	1
+Llanwnda	2101	1722	0	1
+Llanwinio	909	1469	0	1
+Llantwit Major	411	2514	6	1
+Llantwit Fardre	555	2668	6	1
+Llantrisant	540	2626	6	1
+Llansteffan	772	1609	4	1
+Llansawel	1000	1983	0	1
+Llansantffraid Glan Conwy	2267	2200	5	1
+Llansadwrn	950	2100	0	1
+Llanrwst	2140	2205	5	1
+Llanrug	2148	1804	5	1
+Llanrhian	938	826	0	1
+Llanrhystud	1306	1855	4	1
+Llanrhidian	606	1830	4	1
+Llan-non	1282	1823	4	1
+Llannon	755	1882	5	1
+Llanllwchaiarn	1183	1633	0	1
+Llanilar	1357	1974	5	1
+Llanidloes	1450	2460	5	1
+Llanharry	514	2568	5	1
+Llanharan	538	2561	6	1
+Llangynog	1833	2600	0	1
+Llangynidr	867	2772	5	1
+Llangybi	1150	1950	0	1
+Llangwm	1983	2467	0	1
+Llangollen	1968	2829	5	1
+Llangoed	2294	1912	5	1
+Llangeler	1028	1628	5	1
+Llangeinor	576	2431	5	1
+Llangefni	2256	1689	6	1
+Llangattock	852	2852	4	1
+Llangathen	880	1944	0	1
+Llangan	487	2499	0	1
+Llangain	818	1652	0	1
+Llanfynydd	928	1901	0	1
+Llanfyllin	1766	2728	5	1
+Llanfechell	2392	1544	4	1
+Llanfechain	1775	2797	0	1
+Llanfairpwllgwyngyll	2221	1797	5	1
+Llanfairfechan	2258	2026	5	1
+Llanfair Caereinion	1648	2673	5	1
+Llanfair	1844	1885	0	1
+Llanfaethlu	2352	1466	0	1
+Llanfachraeth	2312	1467	0	1
+Llanerchymedd	2331	1623	5	1
+Llanelli	682	1838	7	1
+Llanellen	793	2988	4	1
+Llandysul	1042	1691	5	1
+Llandyrnog	2175	2664	5	1
+Llandybie	820	1993	5	1
+Llandudno	2325	2169	6	1
+Llandrindod Wells	1242	2621	6	1
+Llandrillo	1923	2562	0	1
+Llanddowror	802	1469	0	1
+Llandovery	994	2204	5	1
+Llandissilio	858	1271	4	1
+Llandinam	1485	2563	4	1
+Llandeilo	885	2008	5	1
+Llandegla	2059	2801	0	1
+Llanddona	2293	1863	4	1
+Llanddeusant	906	2221	0	1
+Llanddarog	827	1826	0	1
+Llanbradach	606	2770	6	1
+Llanboidy	879	1407	0	1
+Llanberis	2118	1871	5	1
+Llanbedrog	1858	1513	4	1
+Llanbedr	1817	1900	4	1
+Llanarth	1194	1692	4	1
+Letterston	928	1009	5	1
+Leeswood	2133	2905	5	1
+Laugharne	771	1537	5	1
+Llangwm	748	1086	5	1
+Landore	644	2059	0	1
+Lamphey	666	1128	4	1
+Lampeter	1113	1920	5	1
+Knighton	1343	2953	5	1
+Kington	1204	2974	5	0
+Kilgetty	732	1280	5	1
+Kidwelly	736	1697	5	1
+Kerry	1502	2741	5	1
+Johnston	756	1003	5	1
+Jeffreyston	725	1232	0	1
+Instow	54	1821	4	0
+Ince Blundell	2524	2973	4	0
+Ilfracombe	209	1887	6	0
+Hoylake	2390	2819	6	0
+Hope	2117	2967	6	1
+Holywell	2275	2771	6	1
+Holyhead	2306	1368	6	1
+Hirwaun	739	2490	6	1
+Hightown	2525	2938	5	0
+Heswall	2327	2904	7	0
+Herbrandston	726	913	0	1
+Henllan	2200	2533	5	1
+Hengoed	651	2768	6	1
+Henfynyw Upper	1224	1728	4	1
+Hay	1070	2873	0	1
+Hawarden	2185	2974	7	1
+Haverfordwest	802	1031	6	1
+Harlech	1859	1892	5	1
+Halkyn	2226	2810	0	1
+Gwalchmai	2259	1583	4	1
+Guilsfield	1696	2843	5	1
+Groeslon	2079	1719	5	1
+Greenfield	2283	2783	5	1
+Govilon	819	2937	5	1
+Gorseinon	669	1958	7	1
+Goodwick	1005	1005	5	1
+Gobowen	1896	2963	5	0
+Glyn-neath	748	2382	6	1
+Glyncorrwg	679	2372	5	1
+Glanamman	800	2067	6	1
+Gilwern	825	2906	5	1
+Gilfach Goch	592	2527	5	1
+Gelligaer	664	2744	6	1
+Gaerwen	2221	1726	5	1
+Freystrop	763	1040	0	1
+Fremington	70	1863	6	0
+Four Crosses	1759	2919	5	1
+Formby	2558	2930	7	0
+Forden	1615	2877	5	1
+Fochriw	740	2701	5	1
+Flint	2245	2868	7	1
+Fleetwood	2925	2989	7	0
+Fishguard	994	1024	5	1
+Ffestiniog	1960	2068	0	1
+Ferryside	768	1631	5	1
+Ferndale	661	2552	6	1
+Ewenny	482	2426	5	1
+Ebbw Vale	777	2792	7	1
+Eardisley	1140	2992	4	0
+Dyserth	2300	2587	5	1
+Dunvant	625	1965	6	1
+Dulverton	40	2450	5	0
+Dolgellau	1742	2114	5	1
+Dinas Powys	435	2786	6	1
+Derwen	2033	2600	0	1
+Deri	708	2737	5	1
+Denbigh	2183	2583	6	1
+Deganwy	2304	2173	6	1
+Dale	709	827	0	1
+Cynwyd	1959	2593	4	1
+Cwmbran	654	2977	7	1
+Cwmafan	617	2238	6	1
+Cwmann	1103	1937	5	1
+Cwm	2283	2600	0	1
+Cwm	740	2820	5	1
+Crynant	729	2252	5	1
+Crymych	974	1353	4	1
+Crumlin	678	2865	6	1
+Croyde	130	1775	4	0
+Crosskeys	619	2876	0	1
+Cross Hands	793	1912	6	1
+Crickhowell	860	2862	5	1
+Criccieth	1921	1765	5	1
+Creech Saint Michael	23	2962	5	0
+Cray	900	2383	0	1
+Cowbridge	460	2558	6	1
+Cosheston	697	1111	5	1
+Corris	1651	2157	0	1
+Conwy	2281	2170	6	1
+Combe Martin	199	1977	5	0
+Colwyn Bay	2295	2273	7	1
+Coity	522	2445	7	1
+Coelbren	792	2330	4	1
+Coedpoeth	2054	2938	6	1
+Clyro	1085	2851	5	1
+Clunderwen	841	1268	4	1
+Clydach	810	2879	4	1
+Clydach	683	2100	7	1
+Clun	1421	2972	4	0
+Clifford	1100	2900	0	0
+Cleveleys	2877	2960	6	0
+Cilgerran	1055	1368	5	1
+Chwilog	1920	1668	4	1
+Chirk	1936	2943	6	1
+Cemaes Bay	2412	1548	5	1
+Castlemartin	645	983	0	1
+Carno	1560	2465	5	1
+Carmarthen	856	1695	6	1
+Carhampton	175	2579	4	0
+Cardigan	1084	1338	6	1
+Cardiff	480	2820	8	1
+Camrose	841	990	0	1
+Caerwys	2247	2693	5	1
+Caersws	1516	2571	5	1
+Caerphilly	575	2782	7	1
+Caernarfon	2141	1730	6	1
+Caergwrle	2110	2962	6	1
+Burton	2260	2975	4	0
+Burton	716	1078	0	1
+Burry Port	684	1753	6	1
+Builth Wells	1149	2595	5	1
+Buckley	2167	2917	7	1
+Brynmawr	800	2817	6	1
+Bryneglwys	2017	2717	0	1
+Brynamman	800	2133	6	1
+Bryn	616	2288	5	1
+Brymbo	2067	2933	6	1
+Broad Haven	780	897	5	1
+Briton Ferry	631	2181	7	1
+Bridgwater	128	2996	7	0
+Bridgend	506	2423	7	1
+Brecon	946	2611	6	1
+Brawdy	880	873	4	1
+Braunton	108	1839	6	0
+Bratton Fleming	123	2061	5	0
+Bow Street	1442	1972	5	1
+Borth	1489	1950	5	1
+Bootle	2467	2983	7	0
+Bodelwyddan	2268	2499	5	1
+Bodedern	2292	1497	5	1
+Blaenavon	774	2915	6	1
+Blaenau-Ffestiniog	1995	2063	6	1
+Blackpool	2817	2950	8	0
+Blackmill	568	2461	4	1
+Bishopston	578	1952	5	1
+Bishops Lydeard	59	2812	5	0
+Bishop's Castle	1492	2998	5	0
+Birkenhead	2393	2985	8	0
+Bideford	17	1792	7	0
+Betws-y-Coed	2094	2193	5	1
+Betws	569	2412	5	1
+Bethesda	2182	1942	6	1
+Berrynarbor	201	1938	5	0
+Bedwas	592	2801	6	1
+Bebington	2350	2983	7	0
+Beaumaris	2263	1908	5	1
+Barry	400	2716	7	1
+Barnstaple	80	1942	7	0
+Barmouth	1724	1943	5	1
+Bargoed	683	2767	6	1
+Bangor	2228	1871	6	1
+Bala	1911	2403	5	1
+Bagillt	2265	2834	5	1
+Appledore	50	1800	5	0
+Ammanford	793	2012	7	1
+Amlwch	2410	1653	5	1
+Acton	1450	2983	5	0
+Aberystwyth	1415	1917	6	1
+Abertillery	730	2866	6	1
+Abersoch	1824	1494	5	1
+Aberporth	1132	1458	5	1
+Abernant	881	1584	0	1
+Abermule	1543	2763	5	1
+Aberkenfig	540	2404	6	1
+Abergwili	866	1730	4	1
+Abergele	2284	2418	6	1
+Abergavenny	821	2983	6	1
+Aberffraw	2192	1535	4	1
+Aberfan	689	2658	5	1
+Aberdyfi	1544	1954	5	1
+Aberdare	714	2551	7	1
+Abercynon	645	2673	6	1
+Abercarn	647	2865	6	1
+Abercanaid	724	2634	6	1
+Aberaeron	1242	1741	5	1
+Aber	2233	1983	0	1
+Benllech	2320	1774	5	1
+Steynton	729	983	5	1
+Hundleton	667	1051	4	1
+Hill Mountain	737	1069	4	1
+Jameston	656	1187	4	1
+Glandwr	928	1367	5	1
+Pont Henri	761	1792	5	1
+Trimsaran	720	1758	5	1
+Carway	737	1772	4	1
+Tumble	784	1890	6	1
+Llangynog	821	1590	0	1
+Crofty	634	1871	5	1
+Pennard	576	1913	0	1
+Southgate	569	1910	5	1
+Three Crosses	629	1937	5	1
+Grovesend	685	1962	5	1
+Pontlliw	691	1989	5	1
+Ambleston	896	1093	0	1
+Scleddau	968	1007	0	1
+Hook	765	1068	5	1
+Crundale	824	1052	4	1
+Croeserw	645	2360	5	1
+Pont Rhyd-y-cyff	587	2364	5	1
+Price Town	618	2463	5	1
+Ogmore Vale	602	2458	5	1
+Tonypandy	622	2545	7	1
+Clydach Vale	627	2520	0	1
+Heol-y-Cyw	547	2478	4	1
+Cefn Cribwr	532	2347	5	1
+Merthyr Mawr	486	2391	0	1
+Ogmore-by-Sea	461	2370	5	1
+Brynna	538	2536	6	1
+Abertridwr	596	2732	6	1
+Beddau	554	2642	6	1
+Blackwood	668	2792	6	1
+Cwmbach	706	2591	6	1
+Blaengwynfi	656	2396	5	1
+Rhigos	742	2438	4	1
+New Inn	691	2991	0	1
+Tywyn	1586	1907	5	1
+Fairbourne	1697	1944	5	1
+Henlade	11	2958	4	0
+Prenton	2368	2945	6	0
+Great Marton	2812	2977	5	0
+Penparcau	1403	1926	5	1
+Y Felinheli	2187	1795	5	1
+Llanrhaeadr-ym-Mochnant	1825	2698	4	1
+Llan Ffestiniog	1958	2070	5	1
+Bedlinog	704	2687	5	1
+Bontnewydd	2116	1732	5	1
+Pontyclun	522	2609	6	1
+Pentre	654	2509	6	1
+Thornton-Cleveleys	2874	2978	7	0
+Deeside	2201	2962	7	1
+Llangadog	938	2117	4	1
+Dyffryn Ardudwy	1777	1935	5	1
+Penysarn	2390	1683	4	1
+Dwyran	2167	1678	4	1
+Penyffordd	2148	2954	5	1
+Rhiwbina	528	2786	6	1
+Mynytho	1851	1483	4	1
+Deiniolen	2148	1868	5	1
+Ynysybwl	639	2640	5	1
+Talysarn	2054	1742	5	1
+Gronant	2337	2640	5	1
+Greasby	2373	2877	6	0
+Tal-y-bont	1775	1908	5	1
+Rhosgadfan	2090	1767	4	1
+Cwmtillery	745	2868	6	1
+Six Bells	723	2873	6	1
+Thornhill	542	2807	6	1

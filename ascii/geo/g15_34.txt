@@ -1,0 +1,30 @@
+Arkhangai Province	Bulgan	Central Aimak	Middle Govĭ	Övörhangay
+Ulaanhudag	2333	2500	5	2
+Tsul-Ulaan	2833	2500	0	1
+Dashinchilling	2850	2050	5	1
+Shiree	850	1400	0	4
+Sangiyn Dalay	1650	1317	0	4
+Sangiyn Dalay	1008	2942	0	3
+Övt	1817	250	0	4
+Ongon	1983	1784	0	4
+Ongi	1467	283	0	4
+Ongi	450	1900	0	3
+Mönhbulag	1750	1517	0	4
+Mayhan	1091	1840	0	4
+Mardzad	950	50	0	4
+Hüremt	1302	446	0	4
+Khujirt	1897	769	0	4
+Hujirt	1600	2583	0	2
+Hotont	2363	468	0	0
+Hoolt	533	983	0	4
+Hashaat	243	2805	0	3
+Dzegstey	2668	550	0	0
+Bumbat	1497	2118	0	4
+Bayshint	2417	2817	0	2
+Bayan-Ulaan	1522	594	0	4
+Bayan	2450	1150	0	0
+Avdzaga	2633	1517	0	1
+Arvayheer	1264	775	7	4
+Arguut	463	421	0	4
+Ulaanshiveet	2289	1857	0	1
+Kharkhorin	2192	813	6	4

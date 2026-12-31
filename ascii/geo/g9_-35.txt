@@ -1,0 +1,12 @@
+Chihuahua	Coahuila	Texas
+La Esmeralda	287	1337	5	1
+Sierra Mojada	289	1299	4	1
+Ojinaga	2567	455	7	0
+Ocampo	315	2603	5	1
+Manuel Benavides	2107	1094	5	0
+La Perla	1307	450	5	0
+Manuel Ojinaga	2564	584	7	0
+Hércules	1043	1209	6	1
+Laguna del Rey (Químicas del Rey)	31	1633	5	1
+Chula Vista	41	1634	5	1
+Presidio	2561	628	6	2

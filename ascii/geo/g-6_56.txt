@@ -1,0 +1,6 @@
+Shefa
+Port-Vila	264	314	7	0
+Pango	217	283	5	0
+Mele	311	271	6	0
+Eton	250	550	6	0
+Eratap	214	363	6	0

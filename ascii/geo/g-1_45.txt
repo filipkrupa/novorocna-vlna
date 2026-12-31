@@ -1,0 +1,15 @@
+Papua
+Waren	736	1334	0	0
+Wardo	1938	842	0	0
+Insrom	1855	1031	5	0
+Sorendiweri	2266	736	0	0
+Serui	1120	1243	6	0
+Sumberbaba	1181	1758	0	0
+Korem	2100	1041	0	0
+Korido	2125	634	0	0
+Bosnik	1843	1228	0	0
+Biak	1823	1082	7	0
+Barapas	801	2001	0	0
+Ansus	1274	811	0	0
+Trimuris	1042	2837	0	0
+Botawa	790	1447	0	0

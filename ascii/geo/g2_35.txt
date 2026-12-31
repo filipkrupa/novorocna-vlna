@@ -1,0 +1,9 @@
+Ca Mau	Ho Chi Minh City (HCMC)
+Ông Do	2824	9	6	0
+Đầm Dơi	2992	196	0	0
+Tam Giang	2800	183	7	0
+Rạch Gốc	2612	5	6	0
+Côn Sơn	2686	1608	6	1
+Cái Nước	2942	14	0	0
+Côn Đảo	2703	1649	6	1
+Ngọc Hiển	2657	60	0	0

@@ -1,0 +1,16 @@
+Apure	Barinas	Bolívar	Cojedes	Guárico	Vichada Department
+Puerto Carreño	190	1516	7	5
+Santa Catalina	1924	83	0	1
+San Antonio	1964	566	0	1
+La Unión	2216	1233	0	1
+Guayabal	2001	1603	0	4
+Guadarrama	2535	951	0	1
+El Baúl	2962	705	6	3
+Camaguán	2107	1393	7	4
+Calabozo	2924	1571	8	4
+Caicara del Orinoco	1635	2832	7	2
+Biruaca	1845	1483	7	0
+Arismendi	2480	630	0	1
+Achaguas	1779	776	7	0
+San Fernando de Apure	1890	1528	8	0
+San Juan de Payara	1646	1393	0	0

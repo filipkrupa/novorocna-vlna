@@ -1,0 +1,151 @@
+Goiás	Minas Gerais	São Paulo
+Votuporanga	577	1027	8	2
+Vitória Brasil	803	516	5	2
+Viradouro	127	2703	6	2
+Veríssimo	1337	2692	5	1
+Valentim Gentil	578	913	6	2
+Urânia	754	357	6	2
+União Paulista	112	1102	5	2
+Uchoa	47	1825	6	2
+Uberlândia	2081	2723	9	1
+Turmalina	948	524	5	2
+Turiúba	51	892	5	2
+Tupaciguara	2408	2295	7	1
+Três Fronteiras	765	110	6	2
+Terra Roxa	211	2670	6	2
+Tanabi	374	1351	7	2
+Tabapuã	36	1968	6	2
+Sud Mennucci	309	76	6	2
+Severínia	191	2197	6	2
+Sebastianópolis do Sul	345	1079	5	2
+São Simão	2009	456	7	0
+São José do Rio Preto	180	1621	8	2
+São João de Iracema	487	648	5	2
+São João das Duas Pontes	611	622	5	2
+São Francisco de Sales	1137	1226	6	1
+Santa Vitória	2161	879	7	1
+Santa Rita d'Oeste	856	170	5	2
+Santana da Ponte Pensa	747	203	5	2
+Santa Fé do Sul	789	74	7	2
+Santa Clara d'Oeste	906	74	5	2
+Santa Albertina	968	272	6	2
+Riolândia	1019	1318	6	2
+Quirinópolis	2552	548	7	0
+Prata	1693	2076	7	1
+Populina	1067	462	6	2
+Pontes Gestal	833	1297	5	2
+Pontalinda	559	477	6	2
+Poloni	215	1176	6	2
+Planura	862	2298	6	1
+Pirajuba	1093	2299	6	1
+Pedranópolis	753	890	5	2
+Paulo de Faria	968	1594	6	2
+Parisi	696	985	5	2
+Paranapuã	896	413	6	2
+Panamá	2823	1646	5	0
+Palmeira d'Oeste	584	238	6	2
+Palestina	610	1567	6	2
+Orindiúva	818	1649	6	2
+Onda Verde	392	1705	6	2
+Olímpia	263	2085	7	2
+Nova Luzitânia	144	738	5	2
+Novais	8	2081	6	2
+Nova Granada	466	1686	7	2
+Nova Aurora	2942	2746	5	0
+Nipoã	87	1222	6	2
+Nhandeara	310	959	6	2
+Neves Paulista	154	1370	6	2
+Morro Agudo	269	2942	7	2
+Monte Azul Paulista	93	2359	6	2
+Monte Aprazível	227	1286	7	2
+Monte Alegre de Minas	2129	2119	7	1
+Monções	150	908	5	2
+Mirassolândia	383	1536	6	2
+Mirassol	181	1479	7	2
+Mira Estrela	1021	863	5	2
+Miguelópolis	821	2968	7	2
+Meridiano	641	827	6	2
+Marinópolis	559	177	5	2
+Magda	356	774	5	2
+Macedônia	854	806	6	2
+Macaubal	194	1036	6	2
+Lourdes	33	776	5	2
+Jales	731	454	7	2
+Jaci	118	1430	6	2
+Jaborandi	312	2587	6	2
+Iturama	1272	804	7	1
+Itumbiara	2581	1785	8	0
+Ituiutaba	2026	1538	8	1
+Itapagipe	1091	1619	6	1
+Ipuã	562	2988	6	2
+Ipiguá	343	1613	6	2
+Ipiaçu	2308	1057	6	1
+Indiaporã	1020	710	6	2
+Icém	658	1805	6	2
+Guzolândia	350	338	6	2
+Gurinhatã	1787	1214	6	1
+Guarani d'Oeste	925	661	5	2
+Guaraci	501	2055	6	2
+Guapiaçu	205	1780	7	2
+Guaíra	682	2689	7	2
+Goiatuba	2988	1645	7	0
+Goiandira	2868	2915	6	0
+General Salgado	352	639	6	2
+Gastão Vidigal	201	813	5	2
+Frutal	975	2059	7	1
+Floreal	323	855	5	2
+Fernandópolis	716	754	7	2
+Estrela d'Oeste	712	599	6	2
+Embaúba	17	2164	5	2
+Dolcinópolis	877	487	5	2
+Cumari	2737	2849	5	0
+Cosmorama	522	1222	6	2
+Corumbaíba	2858	2439	6	0
+Conceição das Alagoas	1085	2612	7	1
+Comendador Gomes	1302	1919	5	1
+Colômbia	824	2311	6	2
+Colina	287	2459	6	2
+Centralina	2416	1801	6	1
+Cedral	97	1732	6	2
+Nova Castilho	236	657	5	2
+Cardoso	918	1086	6	2
+Capinópolis	2318	1430	6	1
+Canápolis	2275	1796	6	1
+Campo Florido	1239	2428	6	1
+Campina Verde	1462	1512	6	1
+Cajobi	120	2191	6	2
+Cachoeira Dourada	2508	1525	6	0
+Cachoeira Dourada	2485	1499	5	1
+Cachoeira Alta	2237	58	6	0
+Buriti Alegre	2860	1960	6	0
+Bom Jesus de Goiás	2780	1270	7	0
+Bebedouro	51	2521	7	2
+Barretos	443	2432	8	2
+Bálsamo	265	1416	6	2
+Bady Bassitt	82	1555	7	2
+Auriflama	314	445	6	2
+Araporã	2564	1815	6	1
+Araguari	2353	2813	8	1
+Aparecida d'Oeste	551	120	6	2
+Anhanguera	2663	2781	5	0
+Américo de Campos	701	1268	6	2
+Álvares Florence	679	1089	6	2
+Altair	476	1941	5	2
+Água Limpa	2926	2238	5	0
+Água Comprida	944	2891	5	1
+Aspásia	841	273	5	2
+Carneirinho	1302	312	6	1
+Castelândia	2911	777	5	0
+Dirce Reis	534	394	5	2
+Fronteira	732	1801	6	1
+Inaciolândia	2512	1013	6	0
+Limeira do Oeste	1449	419	6	1
+Mesópolis	1034	362	5	2
+Nova Canaã Paulista	614	51	5	2
+Ouroeste	999	628	6	2
+Paranaiguara	2084	346	6	0
+Santa Salete	755	312	5	2
+Santo Antônio do Aracanguá	63	504	6	2
+São Francisco	641	303	5	2
+União de Minas	1471	666	6	1
+Gouvelândia	2560	865	6	0

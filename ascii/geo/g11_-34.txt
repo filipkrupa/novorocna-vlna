@@ -1,0 +1,81 @@
+Oklahoma	Texas
+Altus	1638	2666	6	0
+Blair	1780	2665	5	0
+Burns Flat	2349	2830	5	0
+Canute	2422	2720	4	0
+Cheyenne	2614	2329	5	0
+Dill City	2277	2865	4	0
+Elk City	2412	2596	6	0
+Erick	2215	2134	5	0
+Frederick	1392	2982	5	0
+Granite	1962	2619	5	0
+Hammon	2633	2618	4	0
+Hobart	2029	2907	5	0
+Hollis	1688	2088	5	0
+Mangum	1872	2496	5	0
+Olustee	1549	2578	4	0
+Sayre	2291	2360	6	0
+Sentinel	2158	2825	5	0
+Tipton	1503	2859	5	0
+Benjamin	584	2208	4	1
+Chillicothe	1256	2483	4	1
+Crowell	984	2275	5	1
+Haskell	158	2266	5	1
+Knox City	418	2181	5	1
+Munday	449	2377	5	1
+Quanah	1298	2260	5	1
+Rule	185	2106	4	1
+Seymour	594	2740	5	1
+Throckmorton	179	2822	5	1
+Vernon	1155	2734	6	1
+Abernathy	832	157	5	1
+Amarillo	2222	169	8	1
+Aspermont	133	1773	5	1
+Borger	2668	603	6	1
+Canadian	2913	1618	5	1
+Canyon	1980	81	6	1
+Childress	1426	1796	6	1
+Clarendon	1938	1112	5	1
+Claude	2112	637	5	1
+Crosbyton	660	762	5	1
+Dickens	622	1163	4	1
+Dumas	2866	27	6	1
+Floydada	985	662	5	1
+Fritch	2640	397	5	1
+Groom	2204	893	4	1
+Guthrie	621	1677	4	1
+Hale Center	1064	156	5	1
+Happy	1744	145	4	1
+Idalou	666	317	5	1
+Jayton	248	1426	4	1
+Kress	1366	251	4	1
+Lake Tanglewood	2068	213	5	1
+Lefors	2436	1194	4	1
+Lockney	1125	558	5	1
+Lorenzo	671	465	5	1
+Lubbock	578	145	8	1
+Matador	1012	1178	4	1
+McLean	2233	1400	5	1
+Memphis	1725	1466	5	1
+Miami	2691	1362	4	1
+New Deal	737	163	5	1
+Paducah	1012	1698	5	1
+Pampa	2536	1040	6	1
+Panhandle	2346	620	5	1
+Petersburg	870	403	5	1
+Plainview	1185	293	7	1
+Post	191	621	6	1
+Ransom Canyon	533	320	5	1
+Seth Ward	1212	310	5	1
+Shallowater	689	2	5	1
+Shamrock	2214	1751	5	1
+Silverton	1474	695	4	1
+Slaton	437	357	6	1
+Stinnett	2827	557	5	1
+Tahoka	167	206	5	1
+Tulia	1536	241	6	1
+Wellington	1856	1786	5	1
+Wheeler	2445	1729	5	1
+White Deer	2435	827	5	1
+Ralls	674	612	5	1
+Spur	476	1144	5	1

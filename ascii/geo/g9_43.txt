@@ -1,0 +1,10 @@
+Kagoshima
+Yamatohama	1361	394	5	0
+Uken	1300	233	5	0
+Tatsugō	1450	600	6	0
+Seisui	1137	331	6	0
+Naze	1367	483	7	0
+Nakanoshima	2867	867	5	0
+Akaren	1317	933	6	0
+Amami	1377	494	7	0
+Tokuwase	756	30	6	0

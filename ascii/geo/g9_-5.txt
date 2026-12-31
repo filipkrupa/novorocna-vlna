@@ -1,0 +1,150 @@
+	Canarias	Laayoune-Sakia El Hamra
+Ye	2191	1519	0	1
+Yaiza	1957	1235	6	1
+Villaverde	1633	1096	0	1
+Vegas de Tegoyo	1972	1319	0	1
+Vega de Río de Palmas	1391	915	0	1
+Valles de Ortega	1389	988	0	1
+Valle de Santa Inés	1460	960	0	1
+Vallebrón	1567	1083	0	1
+Uga	1950	1256	5	1
+Tuineje	1324	953	6	1
+Triquivijate	1428	1028	0	1
+Toto	1359	913	0	1
+Tostón	1684	990	0	1
+Tiscamanita	1352	960	0	1
+Tinguatón	2045	1304	0	1
+Tindaya	1584	1019	0	1
+Tinajo	2063	1324	6	1
+Tías	1961	1355	7	1
+Tiagua	2053	1369	0	1
+Tetir	1517	1067	0	1
+Tesejerague	1278	886	0	1
+Teseguite	2055	1471	0	1
+Teguitar	1273	1011	0	1
+Teguise	2060	1436	7	1
+Tefía	1524	1009	0	1
+Tarajalejo	1191	882	0	1
+Tao	2039	1375	0	1
+Tahiche	2019	1455	0	1
+Tabayesco	2127	1521	3	1
+Soo	2099	1378	4	1
+San Bartolomé	2001	1387	6	1
+Roque	1684	1006	0	1
+Punta de Mujeres	2147	1552	5	1
+Puerto del Rosario	1500	1137	7	1
+Puerto de las Lajas	1536	1162	0	1
+Puerto de la Peña	1402	847	0	1
+Puerto de la Cruz	1050	500	0	1
+Pozo Negro	1317	1117	0	1
+Pocetas	1400	1000	0	1
+Playa Blanca	1864	1172	6	1
+Pedro Barba	2261	1519	1	1
+Pájara	1350	892	7	1
+Órzola	2221	1548	0	1
+Nazaret	2038	1436	6	1
+Muñique	2071	1365	0	1
+Mozaga	2022	1386	0	1
+Morro del Jable	1050	648	0	1
+Montaña Hendida	1266	862	0	1
+Montaña Blanca	1988	1365	0	1
+Mesquer	1367	883	0	1
+Masdache	1999	1347	0	1
+Mala	2097	1528	4	1
+Máguez	2160	1507	0	1
+Mácher	1948	1309	5	1
+Los Valles	2085	1472	0	1
+Llanos de la Concepción	1476	968	0	1
+La Vegueta	2051	1349	0	1
+Las Salinas	1363	1126	0	1
+Las Playas	1228	1014	0	1
+Las Laderas	2083	1433	0	1
+Las Huertas	1250	833	0	1
+Las Casitas	1305	941	0	1
+Las Breñas	1920	1190	0	1
+La Santa	2107	1332	5	1
+La Oliva	1611	1071	7	1
+La Matilla	1557	1045	4	1
+La Lajita	1183	848	0	1
+Lajares	1680	1060	0	1
+La Guirra	1383	1117	0	1
+La Florida	1283	950	0	1
+La Costa	2100	1367	0	1
+La Cañada	1350	983	0	1
+La Caleta	2117	1433	0	1
+La Asomada	1961	1311	0	1
+La Ampuyenta	1461	1007	0	1
+Isla de Alegranza	2401	1490	0	1
+Hospinal	1433	1000	0	1
+Haría	2146	1500	6	1
+Guisguey	1555	1119	0	1
+Guinate	2181	1505	0	1
+Güime	1975	1388	0	1
+Guatiza	2074	1521	5	1
+Gran Tarajal	1211	979	0	1
+Giniginámar	1201	925	0	1
+Femés	1912	1221	0	1
+Fayagua	1302	854	0	1
+El Mojón	2063	1483	0	1
+El Matorral	1432	1133	0	1
+El Islote	2010	1359	0	1
+El Cuchillo	2081	1335	0	1
+El Cortijo de Tetuí	1351	922	0	1
+El Charco	1236	979	0	1
+Corralejo	1731	1133	6	1
+Conil	1966	1328	0	1
+Cofete	1099	610	0	1
+Chilegua	1252	822	0	1
+Casillas de Morales	1377	992	0	1
+Casillas del Ángel	1490	1034	0	1
+Cardón	1262	858	0	1
+Caleta de Sebo	2231	1497	4	1
+Caldereta	1585	1121	0	1
+Betancuría	1423	944	5	1
+Bargeda	1343	909	0	1
+Arrieta	2132	1540	4	1
+Arrecife	1963	1452	7	1
+Argana	1967	1433	0	1
+Antigua	1423	986	6	1
+Agua de Bueyes	1371	971	0	1
+Puerto Calero	1919	1295	0	1
+Puerto del Carmen	1923	1334	7	1
+Costa Teguise	1998	1501	6	1
+Costa Calma	1162	773	6	1
+Solana Matorral	1050	664	0	1
+Caleta de Fuste	1396	1141	0	1
+Esquinzo	1073	696	0	1
+Las Gaviotas	1057	681	0	1
+Urbanización Fuerteventura Golf Club	1388	1133	0	1
+Jandía	1097	714	0	1
+Urbanización Nuevo Horizonte	1415	1144	0	1
+El Castillo	1398	1146	0	1
+Los Mojones	1964	1356	0	1
+Playa del Cable	1956	1428	0	1
+El Cotillo	1683	994	5	1
+Playa Honda	1953	1409	0	1
+Las Playitas	1229	1013	0	1
+Ajuy	1399	846	3	1
+El Golfo	1982	1169	4	1
+Costa de Antigua	1413	1144	0	1
+Famara	2115	1452	0	1
+Charco del Palo (Lanzarote)	2084	1548	4	1
+Las Casitas de Femés	1931	1251	0	1
+Tenicosquey	1307	1046	0	1
+Parque Holandes	1607	1162	0	1
+Tamariche	1541	1061	0	1
+El Time	1553	1101	0	1
+Valhondo	1560	1091	0	1
+Playa Quemada	1907	1267	0	1
+La Hoya	1939	1186	0	1
+La Pared	1212	785	0	1
+Mancha Blanca	2043	1311	0	1
+El Marsa	96	1584	7	0
+Laayoune	142	1812	8	0
+Dchira	26	1948	5	0
+Uad Damran	462	2008	5	0
+Foum el Oued	174	1601	5	0
+Daoura	462	2006	5	0
+Tarfaya	939	2074	6	2
+Akhfennir	1095	2948	5	2
+Tah	673	2042	5	0

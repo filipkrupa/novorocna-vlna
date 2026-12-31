@@ -1,0 +1,45 @@
+Beni Mellal-Khenifra	Drâa-Tafilalet	Oriental
+Zayda	2819	1039	6	1
+Zawyat ech Cheïkh	2644	82	7	0
+Zaouïa Aït Ishak	2762	275	6	0
+Zagora	332	162	7	1
+Tounfit	2469	755	6	1
+Tirhassaline	2782	347	6	0
+Tinghir	1515	467	7	1
+Tinajdad	1508	967	6	1
+Tilmi	1818	232	0	1
+Talsint	2536	2559	6	2
+Sidi Yahya Ou Saad	2680	423	0	0
+Sidi Amar	2950	168	0	0
+Reçani	1283	1734	7	1
+Rich	2256	1498	7	1
+Aït Ouaoumana	2710	194	6	0
+Midelt	2685	1255	7	0
+Khenifra	2935	338	8	0
+Kerrouchen	2796	681	5	0
+Jorf	1494	1594	6	1
+Itzer	2878	949	6	0
+Imider	1373	206	0	1
+Imilchil	2153	375	0	1
+Gourrama	2340	1927	6	1
+Goulmima	1692	1047	6	1
+Fezna	1529	1544	0	1
+Arfoud	1435	1767	7	1
+Al Qbab	2741	480	6	0
+Boumia	2724	898	6	0
+Boumalne Dades	1380	12	6	1
+Boudenib	1952	2394	6	1
+Bou’nane	2037	2950	5	2
+Bni Tajjit	2289	2534	6	2
+Assoul	1953	792	0	1
+Aghbalou N Sardane	2680	701	5	1
+Aghbala	2481	357	6	0
+Aoufous	1680	1830	5	1
+Amouguer	2275	1065	0	1
+Amersid	2750	1529	0	0
+Alnif	1114	828	6	1
+Anergui	2069	60	0	0
+Jebel Tiskaouine	1027	884	5	1
+Errachidia	1931	1573	8	1
+Kahf Nssar	2914	41	6	0
+Moulay Ali Cherif	1282	1735	7	1

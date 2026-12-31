@@ -1,0 +1,19 @@
+Aqmola	North Kazakhstan
+Zhaksy	911	1317	6	0
+Zaporozhye	613	1425	5	0
+Saumalkol’	2293	2105	5	1
+Volodarskoye	1661	597	5	1
+Timiryazevo	2749	489	6	1
+Shantobe	1454	2175	6	0
+Sergeyevka	2881	1409	6	1
+Novoishimskoye	2203	814	0	1
+Krasnogorskiy	1246	521	5	0
+Esil	955	408	6	0
+Derzhavinsk	97	319	6	0
+Balkashino	1518	2752	6	0
+Atbasar	809	2358	7	0
+Arykbalyk	1956	2202	0	1
+Birlestik	2584	2354	5	1
+Novoishimskiy	2198	769	6	1
+Atbasar	800	2333	0	0
+Zhana Kiima	596	1589	0	0

@@ -1,0 +1,10 @@
+Hardap Region	Karas Region
+Schlip	2954	2128	5	0
+Mariental	2373	2965	6	0
+Maltahöhe	2161	1986	5	0
+Lüderitz	352	154	6	1
+Kalkrand	2926	2586	5	0
+Gibeon	1878	2769	5	0
+Bethanie	500	2160	6	1
+Berseba	1003	2768	5	1
+Aus	334	1261	5	1

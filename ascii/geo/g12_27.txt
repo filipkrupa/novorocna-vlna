@@ -1,0 +1,21 @@
+Xinjiang
+Yeyik	667	2233	0	0
+Darya Boyi	2383	1000	5	0
+Oytograk	833	933	6	0
+Nur	325	60	0	0
+Niya	1065	1680	0	0
+Kokyar	819	633	6	0
+Karaki	981	225	6	0
+Langgar	700	500	7	0
+Aqqan	467	967	6	0
+Arix	755	608	6	0
+Xambabazar	886	510	7	0
+Yengibag	966	678	6	0
+Rokiya	1079	1815	0	0
+Damiku	979	94	0	0
+Mugala	855	664	7	0
+Siyeke	885	523	7	0
+Arele	813	667	6	0
+Jiayi	855	635	6	0
+Tuogerigaizi	848	471	6	0
+Xiwule	982	365	6	0

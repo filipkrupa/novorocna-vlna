@@ -1,0 +1,4 @@
+Sakha
+Olyokminsk	374	420	6	0
+Khorintsy	663	1446	4	0
+Abaga	324	25	4	0

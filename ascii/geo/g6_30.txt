@@ -1,0 +1,14 @@
+Chittagong	Rakhine
+Teknāf	2858	2298	7	0
+Dakshinpāra	2757	2333	6	0
+Natun Pallānpāra	2865	2292	6	0
+Mahishkhālipāra	2860	2274	6	0
+Godārbīl	2859	2284	6	0
+Mathapanichara	2884	2257	6	0
+Nāzirpāra	2849	2304	6	0
+Bāhārchara	2836	2285	5	0
+Acharbania	2823	2312	5	0
+Dailpāra	2814	2310	5	0
+Sittwe	2146	2898	8	1
+Kyauktaw	2845	2975	7	1
+Buthidaung Town	2875	2530	7	1

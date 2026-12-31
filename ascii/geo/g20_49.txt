@@ -1,0 +1,6 @@
+Magadan Oblast
+Yagodnoye	2527	2625	6	0
+Ust’-Omchug	1137	2633	6	0
+Susuman	2780	1154	6	0
+Kholodnyy	2713	910	5	0
+Burkhala	2648	2114	4	0

@@ -1,0 +1,280 @@
+Ahuachapan	Baja Verapaz	Chiapas	Chimaltenango	El Progreso	Escuintla	Guatemala	Jalapa	Jutiapa	Quetzaltenango	Quiché	Retalhuleu	Sacatepéquez	San Marcos	Santa Rosa Department	Sololá	Suchitepeque	Totonicapán
+Zunilito	2613	1490	5	16
+Zunil	2785	1517	6	9
+Zaragoza	2650	2110	7	3
+Yepocapa	2502	2046	7	3
+Villa Nueva	2525	2415	9	6
+Villa Canales	2483	2466	8	6
+Totonicapán	2912	1639	8	17
+Tecpán Guatemala	2762	2008	7	3
+Taxisco	2067	2532	6	14
+Sumpango	2646	2266	7	12
+Sololá	2771	1817	7	15
+Siquinalá	2307	2033	0	5
+Sibilia	2994	1376	5	9
+San Vicente Pacaya	2415	2364	6	5
+Santo Tomás La Unión	2632	1589	6	16
+Santo Domingo Xenacoj	2681	2300	6	12
+Santo Domingo Suchitepéquez	2479	1517	6	16
+Santiago Sacatepéquez	2635	2323	7	12
+Santiago Atitlán	2638	1771	7	15
+Santa Rosa de Lima	2388	2704	6	14
+Santa María Visitación	2717	1692	5	15
+Santa María Ixhuatán	2190	2725	5	14
+Santa María de Jesús	2495	2290	7	12
+Santa Lucía Utatlán	2771	1733	5	15
+Santa Lucía Milpas Altas	2577	2324	6	12
+Santa Lucía Cotzumalguapa	2335	1977	8	5
+Santa Cruz Naranjo	2388	2630	6	14
+Santa Cruz Muluá	2582	1376	5	11
+Santa Cruz La Laguna	2744	1793	5	15
+Santa Cruz Balanyá	2685	2081	6	3
+Santa Clara La Laguna	2715	1696	6	15
+Santa Catarina Pinula	2570	2501	7	6
+Santa Catarina Palopó	2723	1866	5	15
+Santa Catarina Ixtahuacán	2798	1641	6	15
+Santa Catarina Barahona	2551	2214	5	12
+Santa Bárbara	2436	1773	6	16
+Santa Apolonia	2790	2027	5	3
+San Sebastián	2562	1351	7	11
+Sansare	2746	2884	6	4
+San Raimundo	2765	2405	6	6
+San Rafael Pie de la Cuesta	2931	1086	6	13
+San Rafael Las Flores	2476	2821	5	14
+San Pedro Sacatepéquez	2968	1238	7	13
+San Pedro Sacatepéquez	2686	2357	6	6
+San Pedro La Laguna	2693	1728	6	15
+San Pedro Ayampuc	2779	2547	7	6
+San Pablo La Laguna	2721	1728	6	15
+San Pablo Jocopilas	2589	1548	7	16
+San Pablo	2933	996	6	13
+San Miguel Sigüilá	2895	1385	6	9
+San Miguel Panán	2529	1633	5	16
+San Miguel Dueñas	2522	2201	6	12
+San Mateo	2858	1410	6	9
+San Martín Zapotitlán	2608	1394	6	11
+San Martín Sacatepéquez	2824	1358	5	9
+San Martín Jilotepeque	2780	2207	6	3
+San Marcos La Laguna	2725	1742	5	15
+San Marcos	2964	1205	7	13
+San Lucas Tolimán	2595	1853	6	15
+San Lucas Sacatepéquez	2611	2343	7	12
+San Lorenzo	2486	1487	5	16
+San Juan Tecuaco	2084	2734	5	14
+San Juan Sacatepéquez	2719	2356	8	6
+San Juan La Laguna	2695	1713	6	15
+San Juan Bautista	2423	1821	5	16
+San José Poaquil	2818	2088	6	3
+San José Pinula	2546	2587	7	6
+San José El Ídolo	2450	1578	5	16
+San José del Golfo	2764	2628	6	6
+San José Chacayá	2771	1784	5	15
+San José Acatempa	2265	2873	6	8
+San Gabriel	2511	1493	6	16
+San Francisco Zapotitlán	2589	1479	7	16
+San Francisco la Unión	2924	1458	5	9
+San Francisco El Alto	2945	1557	7	17
+San Felipe	2623	1405	7	11
+San Cristóbal Totonicapán	2917	1559	6	17
+San Cristóbal Cucho	2905	1219	6	13
+San Carlos Sija	2984	1451	6	9
+San Carlos Alzatate	2498	2940	0	7
+San Bernardino	2542	1542	6	16
+San Bartolomé Milpas Altas	2607	2322	6	12
+Sanarate	2788	2801	6	4
+San Antonio Suchitepéquez	2539	1586	6	16
+San Antonio Sacatepéquez	2961	1268	5	13
+San Antonio Palopó	2692	1884	5	15
+San Antonio La Paz	2759	2715	6	4
+San Antonio Aguas Calientes	2547	2219	6	12
+San Andrés Xecul	2905	1517	6	17
+San Andrés Villa Seca	2578	1415	6	11
+San Andrés Semetabaj	2745	1867	5	15
+San Andrés Itzapa	2622	2157	7	3
+Samayac	2581	1539	6	9
+Salcajá	2880	1543	7	9
+Río Bravo	2400	1683	6	16
+Retalhuleu	2536	1322	7	11
+Quetzaltenango	2845	1477	8	9
+Quesada	2270	2960	5	8
+Puerto San José	1922	2181	7	5
+Pueblo Nuevo Viñas	2226	2524	6	14
+Tiquisate	2284	1639	6	5
+Pueblo Nuevo	2647	1461	5	16
+Pochuta	2544	1911	6	3
+Petapa	2502	2438	8	6
+Patzún	2682	1986	7	3
+Patzité	2964	1792	5	10
+Patzicía	2632	2073	7	3
+Patulul	2423	1840	7	16
+Pastores	2594	2245	6	12
+Pasaco	1977	2794	5	8
+Parramos	2609	2197	6	3
+Panajachel	2742	1843	6	15
+Palín	2404	2303	7	5
+Palestina de los Altos	2933	1306	5	9
+Palencia	2667	2643	6	6
+Pajapita	2722	965	6	13
+Pachalum	2925	2337	5	10
+Ostuncalco	2869	1379	7	9
+Oratorio	2228	2824	6	14
+Olintepeque	2886	1485	0	9
+Ocós	2510	807	6	13
+Nuevo San Carlos	2593	1306	7	11
+Nuevo Progreso	2792	1081	6	13
+Nueva Santa Rosa	2381	2724	6	14
+Nueva Concepción	2200	1700	6	5
+Nahualá	2843	1682	7	15
+Moyuta	2039	2919	6	8
+Morazán	2933	2857	5	4
+Mixco	2631	2393	8	6
+Mazatenango	2534	1497	7	16
+Mataquescuintla	2529	2816	6	7
+Masagua	2203	2152	7	5
+Malacatán	2911	942	7	13
+Magdalena Milpas Altas	2548	2325	6	12
+La Reforma	2801	1178	6	13
+La Gomera	2082	1946	7	5
+La Esperanza	2872	1439	6	9
+La Democracia	2229	2052	6	5
+La Blanca	2579	859	0	13
+Joyabaj	2993	2198	6	10
+Jocotenango	2578	2262	6	12
+Jalpatagua	2137	2991	7	8
+Iztapa	1933	2293	6	5
+Guazacapán	2074	2583	6	14
+Guanagazapa	2226	2357	5	5
+Granados	2916	2477	5	1
+Génova	2622	1164	6	9
+Fraijanes	2465	2559	7	6
+Flores Costa Cuca	2632	1137	6	9
+Esquipulas Palo Gordo	2941	1174	5	13
+Escuintla	2301	2212	8	5
+El Tumbador	2864	1066	6	13
+El Tejar	2647	2209	6	3
+El Rodeo	2914	1024	5	13
+El Quetzal	2769	1182	6	13
+Guastatoya	2854	2930	7	4
+El Palmar	2651	1422	6	9
+El Chol	2961	2512	5	1
+El Asintal	2596	1273	6	11
+Cuyotenango	2540	1428	6	16
+Cuilapa	2275	2701	7	14
+Conguaco	2044	2969	5	8
+Concepción Chiquirichapa	2855	1376	6	9
+Concepción	2784	1852	5	15
+Comalapa	2741	2112	7	3
+Colomba	2707	1268	7	9
+Coatepeque	2704	1136	8	9
+Ciudad Vieja	2524	2237	7	12
+Ciudad Tecún Umán	2677	860	6	13
+Guatemala City	2641	2487	9	6
+Chuarrancho	2818	2484	6	6
+Chiquimulilla	2084	2615	6	14
+Chinautla	2703	2500	8	6
+Chimaltenango	2659	2178	7	3
+Chichicastenango	2943	1889	8	10
+Chicacao	2543	1674	7	16
+Champerico	2292	1087	6	11
+Catarina	2854	923	5	13
+Casillas	2419	2757	6	14
+Cantel	2812	1545	7	9
+Cajolá	2922	1385	5	9
+Barberena	2307	2638	7	14
+Antigua Guatemala	2556	2267	7	12
+Amatitlán	2477	2365	7	6
+Alotenango	2486	2196	7	12
+Almolonga	2816	1505	6	9
+Acatenango	2555	2056	6	3
+San Juan Ostuncalco	2873	1310	0	9
+La Máquina	2302	1433	0	16
+Viva México	2911	673	5	2
+Vicente Guerrero	2857	794	5	2
+Veinte de Noviembre	2977	735	6	2
+Tuxtla Chico	2940	833	6	2
+Tapachula de Córdova y Ordóñez	2911	735	8	2
+Brisas del Suchiate	2536	776	6	2
+Río Florido	2855	659	5	2
+Raymundo Enríquez	2867	686	5	2
+Puerto Madero	2721	579	6	2
+Plan de Ayala	2984	523	5	2
+Omoha	2838	773	5	2
+Miguel Alemán	2559	783	5	2
+Metapa de Domínguez	2836	809	5	2
+Mazatán	2863	551	6	2
+Marte R. Gómez	2927	556	5	2
+Manuel Lazos	2972	813	5	2
+La Victoria	2820	504	4	2
+Las Palmeras	2867	724	5	2
+Congregación Reforma	2782	686	5	2
+La Libertad	2592	807	6	2
+La Joya	2864	744	4	2
+Joaquín Miguel Gutiérrez (El Manzano)	2762	699	4	2
+Jesús	2640	825	5	2
+1ra. Sección de Izapa	2921	829	5	2
+Ignacio Zaragoza	2741	829	5	2
+Ignacio López Rayón	2622	813	5	2
+Guachipilín	2984	569	5	2
+Miguel Hidalgo	2937	790	4	2
+Hidalgo	2884	640	4	2
+Guadalupe Victoria	2804	749	5	2
+Guadalupe	2981	661	5	2
+Nueva Granada	2983	717	4	2
+Silvano Gatica	2960	794	5	2
+Frontera Hidalgo	2778	823	5	2
+Francisco I. Madero (La Bolsa de la Botella)	2854	620	4	2
+El Aguacate	2842	572	4	2
+Efraín A. Gutiérrez	2812	519	4	2
+Cuauhtémoc	2599	773	5	2
+Ciudad Hidalgo	2680	849	6	2
+Cacahoatán	2994	834	6	2
+Benito Juárez	2638	734	5	2
+Álvaro Obregón	2923	622	6	2
+Talismán	2963	853	5	2
+Adolfo Ruiz Cortines	2859	506	5	2
+Buenos Aires	2890	518	6	2
+Aquiles Serdán	2940	486	5	2
+Plan de Iguala	2960	496	4	2
+Unión Miramar	2945	648	5	2
+Manga de Clavo	2955	733	4	2
+El Chaparrón	2978	755	5	2
+El Triunfo	2991	778	5	2
+El Sacrificio	2889	771	5	2
+Texcaltic	2790	812	5	2
+El Gancho	2567	741	5	2
+Vida Mejor I	2870	692	6	2
+2da. Sección de Medio Monte	2882	816	6	2
+Los Cafetales	2867	698	5	2
+El Encanto	2731	590	5	2
+Llano de la Lima	2866	703	5	2
+Nuevo Pumpuapa (Cereso)	2926	635	5	2
+Cebadilla 1ra. Sección	2864	720	5	2
+Los Palacios	2857	742	5	2
+Octavio Paz	2858	736	5	2
+Tinajas 1ra. Sección	2717	671	5	2
+Cebadilla 2da. Sección	2820	694	5	2
+Guanacastal 1ra. Sección	2834	531	5	2
+San José el Amate	2995	563	5	2
+Leoncillos	2768	594	5	2
+Juan Sabines Gutiérrez (Poste Rojo)	2919	651	5	2
+San José de los Llanos	2886	546	5	2
+Dorado Nuevo	2674	789	5	2
+Sección la Toma	2963	836	5	2
+Barra de Cahoacán (El Chical)	2641	698	5	2
+Murillo	2816	705	5	2
+San José el Hueyate (Barra de San José)	2919	377	5	2
+Poblado Francisco I. Madero	2749	801	5	2
+San Cristóbal Buenavista	2801	625	4	2
+Los Encinos	2883	762	4	2
+Pacayalito Dos	2906	675	4	2
+Tinajas 3ra. Sección	2768	642	4	2
+Hermosillo	2994	803	4	2
+Tierra y Libertad	2565	746	4	2
+Cacahoatales	2806	796	4	2
+San Agustín Jitotol	2997	784	4	2
+Cuatro Caminos	2864	590	4	2
+El Arenal	2810	812	4	2
+General Manuel Ávila Camacho	2643	764	4	2
+Los Hules	2850	809	4	2
+El Campito	2676	825	4	2
+San Francisco Menéndez	1843	2984	5	0

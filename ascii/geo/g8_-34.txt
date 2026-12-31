@@ -1,0 +1,182 @@
+Coahuila	Nuevo León	San Luis Potosí	Tamaulipas	Texas	Zacatecas
+Plan de Ayala	52	2881	4	3
+La Soledad	83	2921	4	3
+Villa Mainero	560	2384	4	3
+Villagrán	473	2509	5	3
+Vallecillo	2661	2013	4	1
+Guillermo Zúñiga	20	2807	6	3
+San Juan	1542	2159	5	1
+San Isidro	1667	2257	4	1
+Pueblo Nuevo	1486	2238	5	1
+Paso Hondo	1282	2032	5	1
+Parás	2499	2477	5	1
+Pablillo	591	2004	5	1
+Nueva Ciudad Guerrero	2564	2774	6	3
+Montemorelos	1189	2171	7	1
+Mier	2430	2848	6	3
+Melchor Ocampo	2056	2457	4	1
+Los Ramones	1697	2375	5	1
+Los Herreras	1908	2594	5	1
+Los Guerra	2391	2921	6	3
+Los Aldamas	2064	2803	4	1
+Linares	858	2432	7	1
+Río Verde	901	2456	5	1
+La Escondida	907	2480	5	1
+Cruz y Cruz	98	2811	4	3
+Iturbide	726	2095	5	1
+Hualahuises	885	2326	6	1
+Oyama	127	2738	5	3
+Hidalgo	248	2562	6	3
+Guadalupe	894	2528	5	1
+General Treviño	2223	2515	5	1
+Ciudad General Terán	1259	2317	6	1
+General Bravo	1793	2820	6	1
+El Saucillo	506	2846	4	3
+El Fraile	1360	2066	4	1
+El Barranco Azul	400	2884	4	3
+General Lucio Blanco	733	2598	4	3
+Palmitos	1463	2030	4	1
+Doctor González	1858	2058	5	1
+Doctor Coss	1926	2817	5	1
+Ciudad Miguel Alemán	2398	2971	7	3
+China	1700	2765	6	1
+Ciudad Cerralvo	2086	2383	6	1
+Cadereyta Jiménez	1591	1999	7	1
+Cadereyta	1583	2017	7	1
+Barretal	83	2874	5	3
+Atongo de Abajo	1359	2014	5	1
+La Ascención	324	2086	5	1
+Aramberri	98	2185	5	1
+Agualeguas	2314	2462	5	1
+Congregación Calles	1225	2065	5	1
+Santa Isabel y Dolores	1535	2223	4	1
+San Tiburcio	146	515	4	5
+Tanque Nuevo	382	1033	5	5
+Zaragoza (La Vaca)	41	944	4	2
+Huachichil	1211	1174	5	0
+El Tunal	1421	1364	4	0
+El Derramadero	1290	717	5	0
+Ocho de Enero	2997	504	5	0
+Zacatecas	1811	1884	5	1
+Ciudad de Villaldama	2501	1573	5	1
+Frontera	2928	548	7	0
+García	1801	1414	7	1
+Terminal de Providencia	691	536	5	5
+Santiago	1426	1846	7	1
+Santa Rosa	1823	1780	6	1
+Santa Catarina	1673	1542	8	1
+El Salvador	521	1133	5	5
+San Rafael	1029	1446	5	1
+San Nicolás de los Garza	1742	1698	8	1
+San Juan de la Vaquería	1254	783	5	0
+San José de Raíces	570	1760	5	1
+San Antonio de las Alazanas	1271	1421	5	0
+San Antonio	1639	1942	5	1
+Saltillo	1426	1020	9	0
+Salinas Victoria	1964	1708	6	1
+Ciudad Sabinas Hidalgo	2502	1819	7	1
+Ramos Arizpe	1539	1053	7	0
+Pesquería	1786	1949	6	1
+Paredón	1946	1065	5	0
+Navidad	1071	1397	5	1
+Monterrey	1684	1683	9	1
+Monclova	2907	579	8	0
+Mina	2001	1470	6	1
+Los Medina	11	1620	4	1
+Mazapil	638	445	5	5
+Marín	1879	1969	5	1
+Mamulique	2117	1771	4	1
+Los Morales	2045	1681	5	1
+Los Lirios	1393	1412	4	0
+La Cruz	2993	503	5	0
+Ciudad Benito Juárez	1647	1909	8	1
+Higueras	1961	1983	5	1
+Guadalupe	1677	1741	9	1
+General Zuazua	1896	1892	6	1
+Ciudad General Escobedo	1797	1682	8	1
+General Cepeda	1378	524	6	0
+San Pedro Garza García	1662	1597	8	1
+Galeana	825	1924	6	1
+El Tepetate	174	1000	5	2
+El Potrero	2404	1570	4	1
+Catarino Rodríguez	845	1681	5	1
+Dulces Nombres	1728	1914	4	1
+Concepción del Oro	613	580	6	5
+Ciénega de Flores	1954	1834	6	1
+Cedros	678	228	5	5
+Castaños	2789	568	7	0
+Carmen	1937	1636	6	1
+Candela	2838	1334	5	0
+Bustamante	2532	1493	5	1
+Arteaga	1445	1153	6	0
+Ciudad Apodaca	1781	1811	8	1
+Ciudad de Allende	1281	1981	7	1
+Agua Nueva	1188	912	5	0
+Agua Fría	1812	1855	5	1
+Abasolo	1947	1602	5	1
+Melchor Ocampo	831	358	4	5
+La Trinidad	99	1941	4	1
+Laguna de Labradores	816	1883	4	1
+Las Delicias	897	1356	4	1
+Los Adobes	954	1474	4	1
+Puerto México	1179	1289	5	1
+Ciudad Satélite del Norte	1915	1734	5	1
+Hidalgo	1972	1548	6	1
+Los Villarreales	2049	1675	5	1
+Estación Santa Engracia	15	2798	6	3
+Guadalupe Victoria	75	2857	5	3
+La Curva	619	613	4	5
+Jardines de la Silla	1629	1812	7	1
+Fraccionamiento Real Palmas	1904	1840	7	1
+Parque Industrial Ciudad Mitras	1789	1552	6	1
+Mitras Poniente	1776	1574	6	1
+Misión San Pablo	1740	1856	6	1
+Emiliano Zapata	1910	1719	6	1
+Real del Sol	1938	1819	6	1
+Héctor Caballero	1636	1873	6	1
+Valle de Lincoln	1793	1522	6	1
+Monte Kristal	1626	1843	6	1
+Loma la Paz	1711	1865	6	1
+Villas de Alcalá	1915	1815	6	1
+Las Torres	1952	1682	6	1
+Alianza Real	1851	1617	6	1
+Colinas del Aeropuerto	1817	1897	6	1
+Hacienda San Pedro	1915	1837	5	1
+Simeprodeso (Colectivo Nuevo)	1853	1708	5	1
+Fraccionamiento Cosmópolis Octavo Sector	1825	1754	5	1
+Valle de Vaquerías	1633	1853	5	1
+Entronque Laredo-Salinas Victoria	1855	1753	5	1
+Portal de las Salinas	1982	1857	5	1
+Fraccionamiento Misión de San Javier	1746	1848	5	1
+Ladrillera (Entronque Pesquería)	1803	1899	5	1
+Colonia Diana Laura Riojas de Colosio	2977	519	5	0
+Buena Vista	1852	1640	5	1
+Bosques de San Pedro	1601	1820	5	1
+Artemio Treviño	1835	1857	5	1
+Los Parques	1791	1530	5	1
+Monclova Primer Sector	1815	1597	5	1
+Paseo de San Javier	1740	1866	5	1
+Lomas de San Martín	1747	1880	5	1
+Praderas de San Francisco	1818	1597	5	1
+Valle de Juárez	1638	1842	5	1
+Unión Agropecuarios Lázaro Cárdenas del Norte	1832	1616	5	1
+Las Torres de Guadalupe	1806	1377	5	1
+Paseos del Roble	1906	1800	5	1
+Balconcitos (Balcones)	11	2798	5	3
+Los Olmos	1733	1860	5	1
+Valle de San Felipe	1814	1364	5	1
+Colonia Fovissste	611	626	5	5
+Alberto Villarreal	1944	1588	4	1
+Dieciséis de Septiembre	1591	1850	4	1
+Centro Habitacional Burócratas de Guadalupe	1637	1847	4	1
+General Tapia (Mariano Escobedo)	1826	2960	4	1
+Garza Valdez	518	2613	4	3
+Aquiles Serdán (La Hediondilla)	961	1284	4	1
+Cuatro de Octubre	1446	1107	4	0
+Monclova Segundo Sector	1815	1603	5	1
+Falcon Lake Estates	2873	2745	5	4
+Medina	2921	2741	6	4
+Roma-Los Saenz	2405	2984	6	4
+Siesta Shores	2858	2746	5	4
+Zapata	2907	2729	6	4
+Roma	2405	2984	6	4

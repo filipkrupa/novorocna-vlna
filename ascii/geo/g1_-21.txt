@@ -1,0 +1,7 @@
+Bolívar	Roraima
+Amajari	652	1629	6	1
+Pacaraima	1431	1854	6	1
+Uiramutã	1596	2832	6	1
+Pacaraima	1482	1860	0	1
+Santa Elena de Uairén	1602	1890	7	0
+Kanavayén	2633	1200	5	0

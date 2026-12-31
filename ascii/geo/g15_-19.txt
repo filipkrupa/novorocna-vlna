@@ -1,0 +1,15 @@
+Miquelon-Langlade	Newfoundland and Labrador	Saint-Pierre
+Burin	2083	1809	5	1
+Fortune	2067	1168	5	1
+Garnish	2230	1644	4	1
+Grand Bank	2100	1235	6	1
+Harbour Breton	2483	1202	5	1
+Lawn	1950	1468	4	1
+Lewin's Cove	2083	1785	4	1
+Marystown	2167	1852	6	1
+Milltown-Head of Bay D'Espoir	2928	1272	4	1
+St. Alban's	2867	1152	5	1
+St. Jacques-Coomb's Cove	2467	1485	4	1
+St. Lawrence	1917	1602	5	1
+Saint-Pierre	1779	823	6	2
+Miquelon	2097	619	5	0

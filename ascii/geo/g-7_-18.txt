@@ -1,0 +1,30 @@
+Goiás	Mato Grosso do Sul	São Paulo
+Três Lagoas	212	2297	8	1
+Serranópolis	2694	2038	6	0
+Rubinéia	821	2998	6	2
+Ribas do Rio Pardo	557	241	7	1
+Pereira Barreto	362	2891	7	2
+Paranaíba	1323	2809	7	1
+Paraíso das Águas	1983	988	6	1
+Murutinga do Sul	7	2722	6	2
+Itarumã	2231	2652	6	0
+Itapura	354	2491	6	2
+Itajá	1933	2456	6	0
+Inocência	1274	2070	6	1
+Ilha Solteira	567	2657	7	2
+Castilho	128	2513	7	2
+Cassilândia	1887	2266	7	1
+Caçu	2443	2869	6	0
+Aporé	2035	2074	6	0
+Aparecida do Taboado	913	2906	7	1
+Andradina	104	2621	7	2
+Água Clara	552	1122	6	1
+Alcinópolis	2676	294	6	1
+Aparecida do Rio Doce	2701	2855	5	0
+Chapadão do Sul	2206	1377	7	1
+Costa Rica	2456	871	7	1
+Selvíria	633	2581	6	1
+Suzanápolis	499	2975	5	2
+Figueirão	2321	362	5	1
+Chapadão do Céu	2610	1327	6	0
+Lagoa Santa	1817	2600	5	0

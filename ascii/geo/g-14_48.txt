@@ -1,0 +1,37 @@
+Tasmania
+Zeehan	117	1336	5	0
+Wynyard	1010	1726	6	0
+Westbury	471	2839	5	0
+Ulverstone	840	2182	6	0
+Sulphur Creek	905	2023	4	0
+Stanley	1239	1296	4	0
+Spreyton	765	2351	5	0
+Somerset	959	1831	6	0
+Smithton	1154	1125	6	0
+Sheffield	601	2339	5	0
+Rosebery	221	1538	5	0
+Ridgley	852	1833	4	0
+Railton	654	2424	5	0
+Port Sorell	833	2553	5	0
+Penguin	877	2073	6	0
+Mole Creek	422	2404	4	0
+Low Head	920	2808	4	0
+Latrobe	754	2425	6	0
+Hillwood	756	2984	4	0
+Gravelly Beach	714	2975	4	0
+George Town	894	2826	6	0
+Gawler	806	2157	4	0
+Forth	789	2227	4	0
+Don	825	2319	4	0
+Devonport	823	2352	7	0
+Deloraine	475	2657	5	0
+Cooee	955	1873	4	0
+Burnie	944	1904	7	0
+Beauty Point	838	2821	5	0
+Beaconsfield	798	2817	5	0
+Turners Beach	839	2232	5	0
+Exeter	703	2951	4	0
+East Devonport	812	2387	6	0
+Romaine	901	1894	5	0
+Stony Rise	804	2330	4	0
+South Spreyton	743	2350	4	0

@@ -1,0 +1,44 @@
+Bashkortostan Republic	Orenburg Oblast	West Kazakhstan
+Shyngyrlau	100	84	6	2
+Zirgan	2222	1919	6	0
+Yumaguzino	1904	2393	6	0
+Yermolayevo	1704	1821	6	0
+Voskresenskoye	2123	2147	5	0
+Tyul’gan	1341	2162	6	1
+Tatarskaya Kargala	950	1173	5	1
+Sterlitamak	2638	1953	8	0
+Sterlibashevo	2438	1257	6	0
+Sol’-Iletsk	162	992	7	1
+Sharlyk	1926	741	6	1
+Shafranovo	2967	767	5	0
+Saraktash	787	2360	6	1
+Salavat	2383	1911	8	0
+Sakmara	984	1334	6	1
+Prigorodnyy	766	1266	5	1
+Ponomarëvka	2315	121	0	1
+Podgorodnyaya Pokrovka	828	987	5	1
+Mayskiy	2660	1450	4	0
+Perevolotskiy	878	190	6	1
+Orenburg	767	1099	9	1
+Oktyabr’skoye	1348	1502	0	1
+Novomikhaylovskiy	2900	133	5	0
+Nizhnepavlovka	713	801	5	1
+Nezhinka	768	1369	6	1
+Mrakovo	1716	2621	6	0
+Meleuz	1965	1933	7	0
+Mayachnyy	1684	1685	5	0
+Matveyevka	1150	2183	5	1
+Kumertau	1765	1788	7	0
+Krasnousol’skiy	2888	2472	0	0
+Krasnokholm	598	157	6	1
+Kirgiz-Miyaki	2631	804	6	0
+Isyangulovo	1189	2587	6	0
+Ishimbay	2448	2039	7	0
+Fëdorovka	2179	1186	0	0
+Dubenskiy	455	2634	4	1
+Cherkassy	809	2342	5	1
+Bizhbulyak	2695	264	6	0
+Belyayevka	397	2407	6	1
+Aleksandrovka	1683	413	0	1
+Akbulak	1	1620	0	1
+Krasnyy Kommunar	964	1367	6	1

@@ -1,0 +1,6 @@
+British Columbia
+Gold River	1781	2950	5	0
+Port Alice	2384	1549	5	0
+Port Hardy	2721	1508	6	0
+Port McNeill	2590	1914	5	0
+Sointula	2631	1982	4	0

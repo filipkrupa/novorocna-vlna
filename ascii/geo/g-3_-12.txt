@@ -1,0 +1,217 @@
+Alagoas	Paraíba	Pernambuco	Rio Grande do Norte
+Xexéu	198	373	6	2
+Vitória de Santo Antão	882	709	8	2
+Vila Flor	2686	923	5	3
+Conde	1740	1093	7	1
+Vicência	1343	673	7	2
+Vertentes	1097	12	7	2
+Vera Cruz	2956	572	6	3
+Várzea	2652	624	6	3
+Umbuzeiro	1304	336	6	1
+Tracunhaém	1195	760	6	2
+Timbaúba	1495	682	7	2
+Tibau do Sul	2813	908	6	3
+Tangará	2801	198	6	3
+Itambé	1590	887	7	2
+Tamandaré	244	900	7	2
+Tacima	2512	363	6	1
+Surubim	1167	245	7	2
+Solânea	2245	336	6	1
+Sítio Novo	2896	89	6	3
+Sirinhaém	409	884	7	2
+Serrinha	2724	501	6	3
+Serraria	2167	375	6	1
+Serra Redonda	1822	325	6	1
+Serra de São Bento	2583	296	6	3
+Serra da Raiz	2313	556	5	1
+Serra Caiada	2896	289	6	3
+Sapé	1904	767	7	1
+São Vicente Férrer	1409	509	6	2
+São Miguel de Taipu	1750	790	6	1
+São Lourenço da Mata	998	982	8	2
+São José do Campestre	2684	286	6	3
+São José de Mipibu	2925	762	7	3
+São José da Coroa Grande	102	852	7	2
+São José dos Ramos	1751	621	6	1
+São Joaquim do Monte	568	196	7	2
+Santo Antônio	2689	521	7	3
+Santa Rita	1886	1022	8	1
+Salgado de São Félix	1643	559	6	1
+Salgadinho	1064	367	6	2
+Sairé	672	294	6	2
+Rio Tinto	2197	919	7	1
+Rio Formoso	331	837	7	2
+Ribeirão	486	622	7	2
+Riacho das Almas	866	144	7	2
+Riachão do Bacamarte	1752	337	6	1
+Remígio	2034	205	6	1
+Recife	946	1119	9	2
+Queimadas	1642	102	7	1
+Puxinanã	1839	39	6	1
+Primavera	669	646	6	2
+Pombos	859	604	7	2
+Pitimbu	1529	1191	6	1
+Pirpirituba	2220	501	6	1
+Pilar	1733	740	6	1
+Pedro Velho	2561	779	6	3
+Pedras de Fogo	1598	884	7	1
+Paulista	1059	1127	8	2
+Paudalho	1103	820	7	2
+Passira	1005	419	7	2
+Passagem	2721	623	5	3
+Palmares	317	408	7	2
+Orobó	1255	398	7	2
+Olinda	991	1145	8	2
+Novo Lino	85	353	6	0
+Areial	1939	74	6	1
+Nova Cruz	2522	566	7	3
+Nísia Floresta	2909	791	7	3
+Nazaré da Mata	1258	772	7	2
+Natuba	1359	450	6	1
+Mulungu	1976	538	6	1
+Moreno	881	908	7	2
+Monte Alegre	2932	668	7	3
+Montanhas	2514	712	6	3
+Mogeiro	1701	521	6	1
+Matinhas	1875	233	6	1
+Mataraca	2399	949	6	1
+Massaranduba	1800	211	6	1
+Mari	1940	681	7	1
+Marcação	2230	985	6	1
+Maraial	217	191	6	2
+Mamanguape	2161	874	7	1
+Machados	1318	477	6	2
+Macaparana	1445	547	7	2
+Lucena	2100	1131	6	1
+Limoeiro	1125	550	7	2
+Lagoa Seca	1829	146	7	1
+Lagoa Salgada	2879	523	6	3
+Lagoa de Velhos	2996	128	5	3
+Lagoa dos Gatos	342	100	6	2
+Lagoa do Itaenga	1064	710	7	2
+Lagoa do Carro	1155	680	6	2
+Lagoa de Pedras	2851	562	6	3
+Juripiranga	1627	762	6	1
+Jundiá	65	426	6	0
+Juarez Távora	1828	417	6	1
+Joaquim Nabuco	376	467	6	2
+João Pessoa	1885	1137	9	1
+João Alfredo	1144	412	7	2
+Jaqueira	273	207	6	2
+Japi	2535	53	6	3
+Boa Saúde	2842	399	6	3
+Jacuípe	158	540	6	0
+Jacaraú	2388	707	6	1
+Itatuba	1625	372	6	1
+Itaquitinga	1332	898	6	2
+Itapororoca	2170	753	6	1
+Itapissuma	1224	1108	7	2
+Ilha de Itamaracá	1252	1174	7	2
+Itabaiana	1671	667	7	1
+São Benedito do Sul	193	67	6	2
+Ipojuca	601	936	8	2
+Ingá	1719	396	6	1
+Igarassu	1166	1094	8	2
+Ibateguara	27	61	6	0
+Gurinhém	1876	576	6	1
+Guarabira	2145	510	7	1
+Barra de Guabiraba	584	337	6	2
+Gravatá	799	435	7	2
+Goianinha	2734	790	7	3
+Goiana	1439	998	7	2
+Glória do Goitá	998	707	7	2
+Gameleira	416	613	6	2
+Frei Miguelinho	1060	88	6	2
+Ferreiros	1553	756	6	2
+Feira Nova	1049	611	7	2
+Fagundes	1645	225	6	1
+Espírito Santo	2668	691	6	3
+Esperança	1967	143	7	1
+Escada	641	776	7	2
+Duas Estradas	2311	583	5	1
+Dona Inês	2396	373	6	1
+Cupira	383	50	7	2
+Cumaru	994	303	6	2
+Cuitegi	2107	477	6	1
+Cruz do Espírito Santo	1860	914	6	1
+Cortês	530	459	6	2
+Condado	1414	894	6	2
+Colônia Leopoldina	84	276	6	2
+Chã Grande	762	538	7	2
+Chã de Alegria	999	787	6	2
+Catende	333	283	7	2
+Casinhas	1259	279	6	2
+Caruaru	717	24	8	2
+Carpina	1149	745	7	2
+Capim	2084	828	6	1
+Canguaretama	2620	871	7	3
+Camutanga	1593	726	6	2
+Campina Grande	1769	119	8	1
+Campestre	154	432	6	0
+Camocim de São Félix	641	238	6	2
+Camaragibe	978	1019	8	2
+Caiçara	2385	531	6	1
+Cacimba de Dentro	2358	210	6	1
+Cabo de Santo Agostinho	712	971	8	2
+Cabedelo	2019	1166	7	1
+Caaporã	1484	1092	7	1
+Brejinho	2809	643	6	3
+Borborema	2197	420	6	1
+Bonito	530	271	7	2
+Bom Jardim	1204	413	7	2
+Barra de Santana	1477	2	6	1
+Bezerros	767	203	7	2
+Belém de Maria	374	170	6	2
+Belém	2308	467	6	1
+Bayeux	1875	1068	7	1
+Barreiros	182	814	7	2
+Bananeiras	2250	367	7	1
+Baía Formosa	2631	992	6	3
+Baía da Traição	2312	1064	6	1
+Aroeiras	1455	292	6	1
+Arês	2806	840	6	3
+Areia	2037	308	7	1
+Araruna	2442	258	6	1
+Arara	2172	242	6	1
+Araçoiaba	1210	909	7	2
+Araçagi	2147	619	6	1
+Amaraji	617	547	6	2
+Aliança	1397	769	7	2
+Alhandra	1561	1086	7	1
+Alagoinha	2050	455	6	1
+Alagoa Nova	1929	242	7	1
+Alagoa Grande	1958	373	7	1
+São Sebastião de Lagoa de Roça	1894	131	6	1
+Água Preta	293	469	7	2
+Agrestina	542	55	7	2
+Abreu e Lima	1088	1097	8	2
+Caldas Brandão	1898	674	6	1
+Cuité de Mamanguape	2085	748	6	1
+Curral de Cima	2283	731	6	1
+Damião	2397	63	6	1
+Gado Bravo	1417	209	6	1
+Jaboatão dos Guararapes	887	985	9	2
+Lagoa d'Anta	2609	402	6	3
+Lagoa de Dentro	2327	621	6	1
+Montadas	1911	44	6	1
+Monte das Gameleiras	2560	213	5	3
+Passa e Fica	2564	357	6	3
+Pilõezinhos	2157	470	6	1
+Riachão	2457	371	5	1
+Riachão do Poço	1848	736	6	1
+Santa Cecília	1261	121	6	1
+Santa Maria do Cambucá	1171	119	6	2
+Senador Elói de Souza	2964	307	6	3
+Senador Georgino Avelino	2837	877	6	3
+Sertãozinho	2249	558	6	1
+Sobrado	1855	764	6	1
+Vertente do Lério	1229	150	6	2
+Casserengue	2218	182	6	1
+Damião	2368	95	0	1
+Pedro Régis	2360	724	6	1
+Caldas Brandão	1831	657	0	1
+Jundiá	2730	673	6	3
+Logradouro	2383	560	6	1
+Riachão	2459	339	0	1
+Buenos Aires	1277	674	0	2
+Pilões	2128	388	6	1

@@ -1,0 +1,81 @@
+Oregon
+O'Brien	67	2297	4	0
+Adair Village	2671	2782	5	0
+Agate Beach	2677	1938	6	0
+Albany	2637	2894	7	0
+Bandon	1119	1592	5	0
+Barview	1354	1687	5	0
+Brookings	53	1716	6	0
+Bunker Hill	1356	1795	5	0
+Canyonville	927	2719	5	0
+Cave Junction	163	2352	5	0
+Coburg	2137	2934	5	0
+Coos Bay	1367	1782	6	0
+Coquille	1177	1812	6	0
+Corvallis	2565	2738	7	0
+Cottage Grove	1798	2940	6	0
+Creswell	1918	2975	6	0
+Dallas	2919	2683	6	0
+Depoe Bay	2808	1937	5	0
+Drain	1659	2681	5	0
+Dunes City	1883	1885	5	0
+Eugene	2052	2913	8	0
+Falls City	2866	2564	5	0
+Florence	1983	1900	6	0
+Foots Creek	405	2861	5	0
+Glasgow	1435	1789	5	0
+Glendale	736	2577	5	0
+Glide	1302	2899	5	0
+Gold Hill	432	2949	5	0
+Grants Pass	439	2669	7	0
+Green	1160	2632	6	0
+Halsey	2384	2890	5	0
+Harbor	53	1732	5	0
+Harrisburg	2274	2829	5	0
+Independence	2851	2813	6	0
+Jefferson	2720	2990	5	0
+Junction City	2219	2794	6	0
+Keizer	2990	2974	7	0
+Kerby	194	2348	4	0
+Lakeside	1576	1825	5	0
+Lincoln Beach	2850	1953	5	0
+Lincoln City	2958	1982	6	0
+Lookingglass	1178	2514	5	0
+Melrose	1248	2541	5	0
+Merlin	517	2580	5	0
+Millersburg	2681	2939	5	0
+Monmouth	2848	2766	6	0
+Monroe	2314	2703	4	0
+Myrtle Creek	1020	2707	5	0
+Myrtle Point	1065	1861	5	0
+New Hope	362	2632	5	0
+Newport	2637	1947	6	0
+North Bend	1407	1776	6	0
+Oakland	1422	2702	5	0
+Philomath	2540	2632	6	0
+Port Orford	746	1503	5	0
+Powers	883	1927	4	0
+Redwood	422	2613	5	0
+Reedsport	1702	1903	6	0
+Riddle	951	2636	5	0
+Rogue River	436	2828	5	0
+Roseburg	1217	2658	7	0
+Ruch	246	2965	5	0
+Salem	2943	2965	8	0
+Selma	279	2384	4	0
+Siletz	2722	2080	5	0
+Springfield	2046	2978	7	0
+Sutherlin	1390	2687	6	0
+Tangent	2541	2892	5	0
+Toledo	2622	2062	5	0
+Tri-City	985	2688	6	0
+Veneta	2049	2649	6	0
+Waldport	2427	1931	5	0
+Williams	219	2726	5	0
+Wimer	539	2851	4	0
+Winston	1122	2587	6	0
+Yachats	2311	1895	4	0
+Yoncalla	1598	2717	5	0
+Fruitdale	422	2692	5	0
+Gold Beach	407	1578	5	0
+Roseburg North	1269	2649	6	0

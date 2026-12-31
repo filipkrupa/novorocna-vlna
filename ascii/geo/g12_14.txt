@@ -1,0 +1,262 @@
+Al-Hasakah	Bitlis	Duhok	Erbil	Hakkâri	Nineveh	Siirt	Sulaymaniyah	Van	West Azerbaijan	Şırnak
+Zāwītah	905	1145	6	2
+Zaxo	1149	686	8	2
+Tallkayf	491	1121	7	5
+Tall ‘Afar	379	448	0	5
+Ruye shen	1065	1882	5	2
+Sumayl	858	848	8	2
+Sīnah	809	1039	8	2
+Shaqlāwah	404	2326	7	3
+Taxa Cheya	1035	1761	5	2
+Pīrmām	385	2197	7	3
+Ṟuwandiz	611	2522	7	3
+Rānyah	255	2882	8	7
+Al-Hamdaniya	271	1378	7	5
+Hetite	1115	1710	5	2
+Mêrgasur	841	2302	0	3
+Mangêsh	1036	1096	5	2
+Qaryat Manārat Shabak	317	1331	6	5
+Koysinceq	83	2629	7	3
+Kānī Māsī	1228	1437	0	2
+Erbil	191	2009	9	3
+Hīrān	276	2494	0	3
+Ḩarir	551	2353	7	3
+Xebat	278	1671	7	3
+Soran	656	2542	7	3
+Dihok	866	988	8	2
+Derkar	1200	824	0	2
+Begova	1237	1163	6	2
+Batifa	1175	1012	7	2
+Barţalah	354	1381	6	5
+Bāmarnī	1122	1271	0	2
+Baḥarkah	316	2035	8	3
+Ash Shaykhān	696	1352	0	5
+‘Aynkāwah	231	1994	0	3
+‘Aqrah	760	1894	7	5
+Mosul	335	1119	9	5
+Al ‘Amādīyah	1092	1488	0	2
+Khaznah Tabah	363	1358	6	5
+'Ākra	734	1880	8	5
+Qushtepe	9	2032	0	3
+Dare Tû	126	2046	0	3
+Khasnahzān	201	2142	8	3
+Khalīfān	609	2405	7	3
+Hajiawa	236	2795	7	7
+Choman	637	2888	0	3
+Qaryat al Lakk	302	1263	5	5
+Ibrāhīm al Khalīl	1140	570	0	2
+Kays Qal‘ah	630	1304	6	5
+Nāḩiyat Hīrān	279	2488	0	3
+Hilora	999	1847	5	2
+Taxe Cheya Azadiye	1048	1360	5	2
+Dêrelûk Devera Nihêliya	1056	1652	7	2
+Simele	858	850	8	2
+Hetit	1038	1728	5	2
+Taxe Nerwa Doskiya	1025	1794	4	2
+Kuchka	1036	1850	5	3
+Shelādiz	1033	1776	7	2
+Al-Mūwaffaqiyah	356	1330	6	5
+Bābakān	2437	2792	4	9
+Gerdevān	1241	2943	5	9
+Gerdīk	1256	2876	5	9
+Berāsb	1236	2873	5	9
+Zharāzhī	1216	2886	4	9
+Lowrzīnī	1209	2901	5	9
+Rāzhān	1383	2867	6	9
+Qūlonjī	1934	2991	6	9
+Zāvīyeh-e Ḩasan Khān	2562	2878	5	9
+Yazdekān	2408	2795	5	9
+Solţān Aḩmad	2209	2930	5	9
+Sarnaq	2136	2770	5	9
+Patah Vīr	2151	2705	5	9
+Owlaq	2152	2746	4	9
+Kūchashmak	2150	2790	4	9
+Khāndīzaj	2437	2849	4	9
+Kalashān	2144	2795	5	9
+Haftvān	2167	2756	6	9
+Dereshk	2157	2819	4	9
+Dīzaj-e Jamshīd Khān	2648	2950	4	9
+Chāvoshqolī	2508	2871	4	9
+Bāghcheh Jīk	2174	2832	5	9
+Ḩamzeh Kandī	2222	2850	5	9
+‘Ezzatābād	2585	2969	5	9
+‘Az̄āb	2463	2961	5	9
+Vār	2530	2808	6	9
+Sīlvānā	1422	2853	5	9
+Salmās	2197	2765	7	9
+Qūrūq	2464	2930	5	9
+Moghānjūq	2233	2768	6	9
+Khūy	2550	2952	8	9
+Fīrūraq	2580	2836	6	9
+Dīzaj	1214	2928	6	9
+Anbī	1516	2766	5	9
+Pasak-e Soflá	2561	2802	5	9
+Rahāl	2479	2875	5	9
+Mollā Jonūd	2391	2922	4	9
+Ḩabashī	2204	2884	5	9
+Tāzeh Shahr	2176	2692	6	9
+Badalābād	2573	2925	6	9
+Al Mālikīyah	1177	140	7	0
+Al Ya‘rubīyah	811	62	0	0
+Çey	1262	2041	6	4
+Yumurtatepe	2559	293	4	1
+Yüksekova	1574	2287	7	4
+Yukarı Süphan	2825	857	5	1
+Yoldöndü	2391	803	4	8
+Yeşilyurt	1308	139	4	10
+Doski Vadisi	1416	2111	4	4
+Yeniköy	1271	423	5	10
+Yeniköprü	2729	417	5	1
+Yeniaydın	1881	432	4	6
+Yelkenli	2489	535	4	1
+Yapraktepe	1819	782	5	6
+Yalınca	1857	1522	0	8
+Başverimli	1203	538	6	10
+Van	2495	1383	9	8
+Uzungeçit	1494	993	6	10
+Uludere	1441	852	6	10
+Tatvan	2492	283	7	1
+Taşlı	1988	136	5	6
+Taşharman	2702	334	5	1
+Taşdibek	1950	296	4	6
+Taşdelen	1376	869	4	10
+Taşbaşı	1407	1458	5	4
+Sulak	1295	134	5	10
+Sözveren	1990	1080	4	8
+Şirvan	2063	25	6	6
+Tililan	1374	34	5	10
+Şırnak	1514	454	7	10
+Silopi	1244	463	8	10
+Erenkaya	1635	63	4	6
+Kırıkdağ	1556	1948	5	4
+Şenoba	1463	723	6	10
+Şemdinli	1305	2574	6	4
+Edremit	2421	1259	6	8
+Saray	2647	2161	0	8
+Sağınlı	2057	584	0	1
+Pirinçli	1522	1036	4	10
+Pınarönü	1280	335	5	10
+Pervari	1936	549	6	6
+Palamutlu	1898	202	5	6
+Özpınar	2005	244	0	6
+Özalp	2655	1989	6	8
+Oymakaya	1423	1232	5	10
+Övecek	1904	884	4	8
+Ovakışla	2817	316	0	1
+Otluyazı	2908	429	5	1
+Ortasu	1370	962	5	10
+Ortaköy	1328	1281	5	10
+Ortaköy	1197	448	5	10
+Ortabağ	1397	910	5	10
+Okçular	1739	438	5	6
+Narlı	1884	976	0	6
+Muradiye	2986	1753	0	8
+Balveren	1484	549	6	10
+Mezraa	1654	1188	6	10
+Meydandere	1927	96	5	6
+Kumçatı	1473	316	6	10
+Küçüksu	2439	319	0	1
+Kurucu	1234	69	5	10
+Konalga	1872	1051	5	8
+Kızılsu	1454	196	5	10
+Kırkgeçit	2136	1494	0	8
+Kavuştuk	2813	1064	5	1
+Kavaközü	1221	345	4	10
+Katran	1253	105	5	10
+Karşıyaka	2808	958	4	1
+Karlı	1491	2243	5	4
+Kaçıt	1933	989	5	8
+Hizan	2225	418	6	1
+Hilal	1473	789	5	10
+Heybeli	2949	1042	5	1
+Kavallı	1211	418	5	10
+Güzelsu	2759	192	5	1
+Güzelsu	2310	1799	0	8
+Gürpınar	2324	1410	0	8
+Güroymak	2576	16	7	1
+Gümüşören	1996	713	5	6
+Gümüşdüven	2980	1011	4	1
+Gülyazı	1390	989	5	10
+Güleçler	1953	539	5	6
+Cibri	1276	98	4	10
+Bisbin	1339	569	5	10
+Göllü	2447	613	4	1
+Gölgelikonak	1768	128	6	6
+Göldüzü	2813	1019	0	1
+Gökçekoru	1956	449	5	6
+Gökbudak	1903	649	5	6
+Gevaş	2292	1102	6	8
+Timar	2829	1433	0	8
+Geçitli	1587	1562	0	4
+Geçitboyu	1492	519	5	10
+Esendere	1711	2601	0	4
+Eruh	1749	180	6	6
+Erçek	2651	1644	0	8
+Elaçmaz	2466	1990	5	8
+Ekmekçiler	1885	126	4	6
+Düzova	1354	88	5	10
+Durankaya	1985	180	4	6
+Dorutay	2799	2067	0	8
+Doğanköy	1762	790	5	6
+Doğanca	1800	331	5	6
+Dikboğaz	1695	108	5	6
+Dicle	1289	67	5	10
+Dağlıca	1367	2085	0	4
+Serhatta	1663	141	5	6
+Dağdibi	1394	1102	5	10
+Çukurca	1248	1614	6	4
+Hakkâri	1574	1741	7	4
+Cizre	1330	185	8	10
+Çığlıca	1619	1136	4	10
+Çığlı	1323	1375	5	4
+Çiftlikköyü	1174	420	5	10
+Burcukaya	2813	221	4	1
+Cevizlik	2176	226	0	6
+Çatak	2003	1052	0	8
+Çanakdüzü	2470	638	4	1
+Çalışkan	1297	641	6	10
+Buğdaylı	1686	1230	5	10
+Buğdaylı	1167	407	5	10
+Bozalan	1328	264	5	10
+Bostancı	1177	329	5	10
+Bölükyazı	2327	174	4	1
+Bolağaç	1504	1053	4	10
+Boğazören	1527	1009	5	10
+Bitlis	2401	108	7	1
+Bilgi	2096	1261	5	8
+Beytüşşebap	1563	1166	6	10
+Belenoluk	1915	777	5	6
+Beğendik	1975	646	5	6
+Başkale	2045	2017	6	8
+Bahçesaray	2125	798	6	8
+Bahçedere	2801	638	5	1
+Dağlıca	1432	776	5	10
+Bağışlı	1718	2036	0	4
+Ayvalıbağ	1957	478	4	6
+Aydınocak	2393	843	5	8
+Tillo	1949	12	5	6
+Aşağıdereköy	1507	1119	4	10
+Altınsu	1322	2552	6	4
+Albayrak	2143	2201	0	8
+Alacabük	2379	742	4	1
+Akşar	2100	533	0	1
+Akdizgin	1442	0	4	10
+Akçıra	2851	1098	5	1
+Ahlat	2749	480	7	1
+Adilcevaz	2799	732	7	1
+Çardaklı	1232	584	5	10
+Ballı	1411	840	5	10
+Yemişli	1369	1078	5	10
+Gündeş	1307	1447	5	4
+Şivesor	1298	392	5	10
+Kayaboyun	1471	100	5	10
+İkizce	1466	340	5	10
+Ormandalı	1942	486	4	6
+Yukarı Balcılar	1917	599	4	6
+Kasrik	1402	179	5	10
+Basaran	1477	1130	5	10
+Ayvalık	1483	1115	5	10
+Akçayol	1533	1018	5	10
+Karasungur	1885	339	4	6
+Günyazı	1290	2598	5	4
+Değirmenaltı	2430	175	5	1

@@ -1,0 +1,24 @@
+Isiolo County	Laikipia	Marsabit County	Meru County	Nyandarua County	Samburu County
+Wamba	980	1323	6	5
+Timau	84	1239	6	3
+Rumuruti	272	538	6	1
+Nyahururu	38	363	7	1
+Nanyuki	6	1074	7	1
+Meru	46	1656	7	3
+Merti	1067	2666	6	0
+Maua	233	1941	7	3
+Marsabit	2335	1991	7	2
+Maralal	1097	698	7	5
+Lare	337	1937	6	3
+Laisamis	1593	1806	6	2
+Kinna	319	2205	6	0
+Kiirua	121	1560	5	3
+Isiolo	355	1582	7	0
+Garba Tula	534	2519	6	0
+Baragoi	1784	786	6	5
+Archers Post	640	1666	6	5
+Loiyangalani	2744	715	6	2
+Kiambur	408	295	6	1
+Mairo Inya	25	409	7	4
+Karuga	38	293	5	1
+Suguta	825	689	5	5

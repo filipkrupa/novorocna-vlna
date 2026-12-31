@@ -1,0 +1,21 @@
+Berry Islands	Black Point	Cat Island	Central Abaco	Central Eleuthera	Harbour Island	Hope Town	Mangrove Cay	Moore’s Island	New Providence	North Abaco	North Andros	North Eleuthera	South Abaco	South Andros	South Eleuthera	Spanish Wells
+Upper Bogue	1450	1333	4	12
+Spanish Wells	1547	1236	5	16
+Sandy Point	2021	610	4	13
+Nassau	1058	657	8	9
+Marsh Harbour	2541	936	6	3
+Mangrove Cay	260	337	0	7
+Killarney	1050	583	6	9
+Kemps Bay	27	467	4	14
+Hope Town	2539	1043	4	6
+Hard Bargain	2317	433	0	8
+Governor’s Harbour	1167	1767	0	4
+Dunmore Town	1502	1364	5	5
+Cooper’s Town	2871	489	6	10
+Bullocks Harbour	1752	131	4	0
+Black Point	90	1609	4	1
+Arthur’s Town	622	2328	5	2
+Andros Town	705	231	5	11
+Treasure Cay	2677	714	5	10
+Freetown	779	1723	5	15
+Rock Sound	866	1840	5	15

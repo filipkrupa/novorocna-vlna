@@ -1,0 +1,26 @@
+Borno State	Diffa	Far North	Kanem	Lac	Yobe State
+Makary	575	2455	6	2
+Blangwa	775	2553	7	2
+Nguigmi	2250	1109	7	1
+Maïné Soroa	1211	24	6	1
+Diffa	1315	611	7	1
+Bosso	1699	1310	6	1
+Rann	269	2466	0	0
+Ngala	341	2187	6	0
+Monguno	671	1612	7	0
+Marte	365	1829	6	0
+Magumeri	115	826	7	0
+Kukawa	925	1566	6	0
+Gudumbali	943	1178	0	0
+Gubio	497	781	0	0
+Gamboru	373	2207	7	0
+Gajiram	491	1212	0	0
+Dikwa	36	1918	7	0
+Damasak	1105	509	6	0
+Bornu Yassu	275	569	6	0
+Mallam Fatori	1675	1340	0	0
+Kanamma	1100	108	0	5
+Rig-Rig	2265	2352	4	3
+Nokou	2579	2779	6	3
+Bol	1467	2714	7	4
+Vadanakallu	2179	2179	5	4

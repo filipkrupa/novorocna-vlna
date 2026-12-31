@@ -1,0 +1,18 @@
+Amur Oblast	Heilongjiang
+Xinghua	1131	16	0	1
+Sanka	150	899	0	1
+Oupu	1783	57	0	1
+Huma	727	651	0	1
+Beijiang	38	93	0	1
+Jinshan	1146	507	0	1
+Zeya	2736	1256	7	0
+Ushumun	1786	542	5	0
+Tygda	2113	330	5	0
+Svobodnyy	375	2140	7	0
+Sivaki	1635	750	5	0
+Shimanovsk	1003	1676	7	0
+Seryshevo	94	2381	6	0
+Polyana	65	2408	5	0
+Ovsyanka	2580	901	5	0
+Novokiyevskiy Uval	660	2919	0	0
+Tsiolkovskiy	769	2120	6	0

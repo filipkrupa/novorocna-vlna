@@ -1,0 +1,10 @@
+Khabarovsk
+Vysokogornyy	2099	1123	6	0
+Gurskoye	2312	92	5	0
+Zavety Il’icha	1035	2259	6	0
+Vanino	1098	2252	6	0
+Sovetskaya Gavan’	972	2289	7	0
+Oktyabr’skiy	1057	2255	6	0
+Mayskiy	999	2206	5	0
+Lososina	999	2317	5	0
+Gatka	895	2134	5	0

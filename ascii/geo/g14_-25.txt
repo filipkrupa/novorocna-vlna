@@ -1,0 +1,468 @@
+Connecticut	Massachusetts	New Hampshire	New York	Vermont
+Watervliet	730	1299	6	3
+Sherwood Manor	13	2436	6	0
+Adams	624	1882	6	1
+Agawam	70	2385	7	1
+Amherst	367	2481	7	1
+Amherst Center	375	2481	6	1
+Ashfield	526	2212	5	1
+Athol	596	2773	6	1
+Baldwinville	608	2924	5	1
+Barre	423	2895	5	1
+Becket	332	1917	5	1
+Belchertown	277	2599	5	1
+Berkshire Heights	189	1631	6	1
+Bernardston	671	2450	5	1
+Bondsville	213	2655	5	1
+Brimfield	123	2799	5	1
+Brookfield	214	2898	5	1
+Buckland	592	2208	5	1
+Charlemont	628	2130	5	1
+Cheshire	562	1837	4	1
+Chester	279	2021	4	1
+Chesterfield	392	2160	5	1
+Chicopee	149	2392	7	1
+Colrain	673	2303	5	1
+Conway	510	2300	5	1
+Cummington	462	2106	5	1
+Dalton	474	1834	6	1
+Deerfield	545	2394	4	1
+East Brookfield	228	2953	5	1
+East Longmeadow	65	2487	6	1
+Easthampton	267	2331	6	1
+Erving	600	2602	5	1
+Fiskdale	116	2887	5	1
+Florida	667	1989	4	1
+Gill	640	2500	5	1
+Goshen	440	2200	5	1
+Granby	256	2484	5	1
+Granville	67	2139	5	1
+Great Barrington	196	1638	6	1
+Greenfield	588	2400	7	1
+Hadley	342	2412	6	1
+Hampden	64	2587	6	1
+Hancock	543	1676	5	1
+Hardwick	350	2800	5	1
+Hatfield	371	2402	5	1
+Heath	673	2178	5	1
+Hinsdale	439	1875	5	1
+Holland	64	2843	5	1
+Holyoke	204	2384	7	1
+Housatonic	254	1634	5	1
+Hubbardston	474	2994	6	1
+Huntington	236	2124	5	1
+Lanesborough	517	1772	5	1
+Lee	304	1752	5	1
+Lenox	356	1715	5	1
+Leverett	452	2499	5	1
+Leyden	700	2370	5	1
+Longmeadow	50	2417	6	1
+Ludlow	160	2524	7	1
+Middlefield	348	1985	4	1
+Millers Falls	582	2507	5	1
+Monson	104	2681	6	1
+Monterey	179	1788	5	1
+Montgomery	207	2195	4	1
+Montague	536	2465	6	1
+New Braintree	317	2874	5	1
+New Marlborough	123	1771	5	1
+New Salem	504	2668	5	1
+North Adams	701	1891	6	1
+North Amherst	410	2469	6	1
+North Brookfield	267	2917	5	1
+North Chicopee	183	2400	7	1
+Northampton	325	2359	7	1
+Northfield	696	2547	5	1
+Oakham	353	2955	5	1
+Orange	590	2690	6	1
+Otis	193	1908	5	1
+Palmer	158	2671	6	1
+Pelham	393	2596	5	1
+Peru	438	1954	5	1
+Phillipston	549	2867	5	1
+Pittsfield	450	1755	7	1
+Richmond	373	1632	5	1
+Royalston	678	2812	5	1
+Russell	190	2141	5	1
+Sandisfield	113	1857	5	1
+Savoy	567	1971	4	1
+Shelburne	590	2312	5	1
+Shelburne Falls	604	2261	5	1
+Shutesbury	456	2590	5	1
+South Amherst	340	2495	6	1
+South Deerfield	477	2392	5	1
+South Hadley	258	2425	6	1
+Southampton	229	2270	6	1
+Southbridge	75	2967	6	1
+Southwick	55	2230	6	1
+Springfield	101	2410	8	1
+Stockbridge	288	1680	5	1
+Sturbridge	108	2921	5	1
+Templeton	556	2932	6	1
+Turners Falls	604	2444	6	1
+Wales	70	2778	5	1
+Ware	260	2760	6	1
+Warren	213	2809	5	1
+Warwick	682	2661	5	1
+Washington	366	1884	4	1
+Wendell	548	2603	5	1
+West Brookfield	235	2859	5	1
+West Springfield	107	2380	7	1
+West Stockbridge	346	1634	5	1
+Westfield	125	2250	7	1
+Westhampton	303	2225	5	1
+Whately	440	2365	5	1
+Wilbraham	124	2569	6	1
+Williamsburg	393	2270	5	1
+Williamstown	712	1796	6	1
+Winchendon	686	2956	6	1
+Windsor	512	1942	5	1
+Acworth	1218	2708	5	2
+Alstead	1149	2639	5	2
+Canaan	1648	2988	4	2
+Charlestown	1239	2575	5	2
+Chesterfield	887	2530	6	2
+Claremont	1377	2653	6	2
+Croydon	1451	2837	4	2
+Dublin	908	2937	5	2
+Enfield	1641	2856	5	2
+Fitzwilliam	781	2858	5	2
+Gilsum	1048	2737	5	2
+Goshen	1301	2852	5	2
+Grantham	1490	2862	5	2
+Hanover	1702	2710	6	2
+Harrisville	945	2904	5	2
+Haverhill	2035	2936	6	2
+Hinsdale	786	2514	5	2
+Jaffrey	814	2977	5	2
+Keene	934	2722	7	2
+Langdon	1167	2620	4	2
+Lebanon	1642	2748	6	2
+Lempster	1238	2789	5	2
+Lyme	1810	2844	5	2
+Marlborough	904	2792	5	2
+Marlow	1116	2803	5	2
+Monroe	2260	2945	5	2
+Nelson	991	2869	4	2
+Newbury	1321	2964	5	2
+Newport	1365	2827	6	2
+North Haverhill	2090	2974	0	2
+North Walpole	1139	2552	5	2
+Orford	1905	2860	5	2
+Piermont	1970	2919	5	2
+Richmond	755	2728	5	2
+Rindge	751	2990	6	2
+Springfield	1495	2967	5	2
+Stoddard	1079	2885	5	2
+Sullivan	1013	2779	5	2
+Sunapee	1388	2912	5	2
+Surry	1018	2679	4	2
+Swanzey	870	2718	6	2
+Troy	824	2819	5	2
+Unity	1294	2740	5	2
+Walpole	1080	2574	4	2
+Washington	1176	2903	5	2
+West Swanzey	870	2678	5	2
+Westmoreland	962	2558	5	2
+Winchester	773	2617	5	2
+Woodsville	2152	2963	5	2
+Albany	653	1244	8	3
+Altamont	701	966	5	3
+Altona	2888	1344	5	3
+Amsterdam	939	812	6	3
+Athens	260	1190	5	3
+Athol	1493	1157	5	3
+Au Sable Forks	2442	1325	4	3
+Averill Park	634	1446	5	3
+Ballston Lake	912	1132	6	3
+Ballston Spa	1001	1151	6	3
+Berne	625	867	5	3
+Bolton Landing	1557	1345	4	3
+Braman Corners	809	781	5	3
+Brasher Falls	2808	226	4	3
+Broadalbin	1059	803	5	3
+Cairo	299	1002	5	3
+Cambridge	1028	1619	5	3
+Canajoharie	906	428	5	3
+Castleton-on-Hudson	518	1249	5	3
+Catskill	217	1135	6	3
+Central Bridge	711	661	4	3
+Champlain	2986	1553	5	3
+Chateaugay	2926	920	5	3
+Chatham	364	1405	5	3
+Chazy	2890	1564	4	3
+Cherry Valley	796	247	4	3
+Chestertown	1653	1199	4	3
+Clifton Park	866	1229	7	3
+Cobleskill	678	515	6	3
+Coeymans	474	1208	5	3
+Cohoes	774	1300	6	3
+Colonie	718	1167	6	3
+Cooperstown	700	76	5	3
+Copake Lake	139	1418	5	3
+Corinth	1245	1168	5	3
+Country Knolls	915	1195	5	3
+Coxsackie	351	1197	5	3
+Cropseyville	749	1443	5	3
+Crown Point	1950	1563	5	3
+Cumberland Head	2716	1597	5	3
+Dannemora	2721	1276	5	3
+Delhi	278	84	5	3
+Delmar	622	1167	6	3
+Dolgeville	1101	227	5	3
+Downsville	81	4	4	3
+Durham	400	828	5	3
+East Glenville	895	1072	6	3
+East Greenbush	591	1298	6	3
+East Nassau	508	1493	4	3
+Edinburg	1222	896	5	3
+Elizabethtown	2216	1409	5	3
+Fonda	955	623	5	3
+Fort Edward	1267	1415	5	3
+Fort Plain	931	377	5	3
+Fultonville	948	630	5	3
+Germantown	135	1108	5	3
+Ghent	329	1384	4	3
+Glasco	44	1053	5	3
+Glens Falls	1310	1356	6	3
+Glenville	929	948	7	3
+Gloversville	1053	656	6	3
+Granville	1408	1740	5	3
+Green Island	744	1308	5	3
+Greenville	415	978	4	3
+Greenwich	1091	1501	5	3
+Hadley	1317	1152	5	3
+Hagaman	975	849	5	3
+Hampton	1525	1748	5	3
+Hampton Manor	621	1272	5	3
+Hannawa Falls	2612	29	5	3
+Hartford	1364	1606	5	3
+Herkimer	1026	14	6	3
+Hoosick Falls	901	1648	5	3
+Hudson	253	1209	6	3
+Hudson Falls	1301	1414	6	3
+Jefferson Heights	234	1118	5	3
+Johnstown	1007	632	6	3
+Keeseville	2505	1520	5	3
+Kinderhook	395	1302	5	3
+Lake George	1426	1288	5	3
+Lake Luzerne	1313	1165	5	3
+Lake Placid	2280	1018	5	3
+Lake Pleasant	1471	587	5	3
+Latham	747	1241	7	3
+Little Falls	1043	140	6	3
+Long Lake	1973	579	4	3
+Lorenz Park	264	1232	5	3
+Malone	2849	705	6	3
+Margaretville	149	352	4	3
+Mariaville Lake	825	871	5	3
+Massena	2928	108	6	3
+Mayfield	1105	735	5	3
+McKownville	684	1152	5	3
+Mechanicville	903	1313	6	3
+Menands	692	1275	6	3
+Middleburgh	599	667	5	3
+Middleville	1139	32	4	3
+Milton	1034	1147	5	3
+Mineville	2093	1482	5	3
+Morrisonville	2693	1438	5	3
+Nassau	516	1390	5	3
+Nelliston	935	387	4	3
+Niskayuna	805	1107	6	3
+Niverville	441	1339	5	3
+Norfolk	2801	9	5	3
+North Creek	1698	1014	4	3
+North Elba	2243	1046	6	3
+Northumberland	1127	1412	6	3
+Northville	1226	828	5	3
+Norwood	2751	6	5	3
+Oakdale	251	1220	6	3
+Old Forge	1710	26	5	3
+Palatine Bridge	911	426	5	3
+Palenville	175	980	5	3
+Parishville	2629	186	4	3
+Paul Smiths	2439	747	4	3
+Perth	1018	806	5	3
+Peru	2578	1473	5	3
+Philmont	248	1347	5	3
+Plattsburgh	2699	1547	7	3
+Poestenkill	690	1435	5	3
+Port Henry	2048	1540	5	3
+Potsdam	2670	19	6	3
+Queensbury	1377	1387	7	3
+Ravena	468	1184	5	3
+Rensselaer	643	1257	6	3
+Richfield Springs	853	15	5	3
+Richmondville	634	436	5	3
+Roessleville	695	1193	6	3
+Rotterdam	787	1029	7	3
+Round Lake	939	1210	4	3
+Rouses Point	2994	1635	5	3
+Saint Johnsville	998	317	5	3
+Salem	1172	1672	5	3
+Saranac Lake	2330	869	6	3
+Saratoga Springs	1083	1215	7	3
+Saugerties	78	1047	6	3
+Schaghticoke	900	1415	4	3
+Schenectady	814	1060	7	3
+Schenevus	549	179	4	3
+Schoharie	666	690	5	3
+Schroon Lake	1839	1239	5	3
+Schuylerville	1100	1418	5	3
+Scotia	826	1036	6	3
+Sharon Springs	796	383	4	3
+South Glens Falls	1299	1365	5	3
+Springfield	836	147	5	3
+Stamford	407	386	5	3
+Stillwater	938	1347	5	3
+Stottville	286	1261	5	3
+Tannersville	196	866	4	3
+Ticonderoga	1849	1577	5	3
+Tivoli	58	1091	5	3
+Tribes Hill	955	715	5	3
+Troy	728	1308	7	3
+Tupper Lake	2224	536	5	3
+Valatie	413	1327	5	3
+Victory Mills	1088	1406	4	3
+Voorheesville	654	1071	5	3
+Warrensburg	1497	1224	5	3
+Waterford	793	1319	5	3
+Wellsville	876	728	6	3
+West Albany	683	1222	7	3
+West Chazy	2821	1493	4	3
+West Glens Falls	1300	1316	6	3
+West Sand Lake	643	1391	5	3
+Westmere	691	1131	6	3
+Westport	2184	1564	4	3
+Whitehall	1556	1596	5	3
+Willsboro	2357	1608	5	3
+Wilmington	2388	1185	5	3
+Wilton	1180	1256	6	3
+Winthrop	2795	213	4	3
+Woodstock	41	882	5	3
+Worcester	591	250	5	3
+Wynantskill	697	1356	5	3
+Zena	17	924	5	3
+Addison	2089	1697	5	4
+Ascutney	1407	2593	4	4
+Arlington	1075	1846	5	4
+Barre	2197	2498	6	4
+Barton	2748	2824	4	4
+Bellows Falls	1133	2556	5	4
+Bennington	878	1803	6	4
+Bethel	1833	2366	4	4
+Bridport	1985	1687	5	4
+Bradford	1993	2871	5	4
+Brandon	1798	1912	5	4
+Brattleboro	851	2442	6	4
+Bristol	2133	1921	5	4
+Burlington	2476	1788	7	4
+Charlotte	2310	1739	6	4
+Chelsea	1990	2552	5	4
+Chester	1263	2405	5	4
+Chittenden	1708	2052	5	4
+Colchester	2544	1852	6	4
+Danby	1346	2005	5	4
+Derby Center	2948	2867	4	4
+Dover	944	2196	5	4
+East Barre	2158	2550	5	4
+Enosburg Falls	2907	2193	5	4
+Essex Junction	2491	1889	6	4
+Fair Haven	1595	1734	5	4
+Ferrisburgh	2206	1754	5	4
+Graniteville	2151	2507	5	4
+Hardwick	2505	2632	5	4
+Hartford	1661	2662	6	4
+Hinesburg	2329	1889	6	4
+Holland	2969	2997	4	4
+Hyde Park	2594	2383	4	4
+Jamaica	1100	2222	5	4
+Jeffersonville	2644	2171	5	4
+Jericho	2504	2002	5	4
+Johnson	2636	2320	5	4
+Leicester	1867	1892	5	4
+Lincoln	2106	2003	5	4
+Londonderry	1226	2194	5	4
+Ludlow	1396	2299	5	4
+Lyndon	2514	2989	6	4
+Lyndonville	2534	2997	5	4
+Manchester	1164	1928	5	4
+Manchester Center	1177	1943	5	4
+Mendon	1652	2072	5	4
+Middlebury (village)	2016	1831	6	4
+Middlesex	2293	2321	5	4
+Milton	2640	1890	5	4
+Montgomery	2903	2362	5	4
+Montpelier	2260	2425	6	4
+Moretown	2251	2239	5	4
+Morristown	2557	2376	6	4
+Morrisville	2562	2402	5	4
+Mount Holly	1452	2175	5	4
+Newport	2936	2795	6	4
+Newfane	986	2344	3	4
+North Bennington	930	1757	5	4
+North Hero	2831	1727	5	4
+North Springfield	1333	2475	4	4
+North Troy	2994	2600	4	4
+Northfield	2151	2344	5	4
+Norwich	1715	2692	5	4
+Orleans	2817	2767	5	4
+Pawlet	1347	1824	5	4
+Pittsfield	1772	2187	4	4
+Pittsford	1707	1972	5	4
+Poultney	1517	1764	5	4
+Pownal	766	1764	5	4
+Putney	975	2478	4	4
+Quechee	1646	2582	4	4
+Randolph	1925	2334	5	4
+Richford	2997	2329	5	4
+Richmond	2405	2007	5	4
+Ripton	1974	1966	4	4
+Rockingham	1188	2511	6	4
+Rupert	1260	1777	4	4
+Rutland	1611	2027	6	4
+Saint Albans	2811	1917	6	4
+Saint Johnsbury	2419	2985	6	4
+Salisbury	1896	1900	5	4
+Saxtons River	1138	2490	4	4
+Shelburne	2381	1772	4	4
+South Barre	2177	2494	5	4
+South Burlington	2467	1829	6	4
+South Royalton	1821	2479	4	4
+South Shaftsbury	946	1789	4	4
+Springfield	1298	2518	6	4
+Starksboro	2227	1943	5	4
+Stowe	2465	2315	6	4
+Swanton	2918	1876	5	4
+Townshend	1047	2332	5	4
+Vergennes	2167	1746	5	4
+Wallingford	1472	2022	5	4
+Washington	2106	2567	5	4
+Waterbury	2338	2244	5	4
+Websterville	2161	2530	4	4
+West Brattleboro	856	2397	5	4
+West Pawlet	1354	1748	4	4
+West Rutland	1593	1955	5	4
+Weston	1291	2207	4	4
+White River Junction	1649	2681	5	4
+Wilder	1673	2691	5	4
+Williamstown	2122	2459	5	4
+Williston	2438	1932	6	4
+Windsor	1480	2615	5	4
+Winooski	2491	1814	6	4
+Woodstock	1624	2482	5	4
+Three Rivers	181	2639	5	1
+Sheffield	110	1645	5	1
+Castleton	1611	1820	5	4
+Caroga Lake	1138	519	4	3
+Canaan	27	1671	5	0
+St Johnsbury	2425	2985	6	4
+Monson Center	99	2695	5	1
+Claverack-Red Mills	226	1273	5	3
+North Ballston Spa	1020	1149	5	3
+Plattsburgh West	2683	1497	5	3
+Glens Falls North	1335	1317	6	3
+Saugerties South	61	1049	5	3
+Fort Covington Hamlet	2972	492	5	3
+Lyme Town Offices	1815	2851	0	2
+White River Junction VA Medical Center	830	2432	5	4

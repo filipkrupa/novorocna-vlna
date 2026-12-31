@@ -1,0 +1,190 @@
+Minnesota
+Aitkin	1533	2290	5	0
+Albany	630	1430	5	0
+Albertville	238	2346	6	0
+Alexandria	885	622	6	0
+Andover	233	2709	7	0
+Anoka	198	2613	6	0
+Annandale	263	1876	5	0
+Arden Hills	50	2843	6	0
+Atwater	139	1222	5	0
+Audubon	1863	18	4	0
+Avon	609	1548	5	0
+Bagley	2522	602	5	0
+Battle Lake	1281	286	5	0
+Baxter	1343	1713	6	0
+Becker	393	2123	6	0
+Belgrade	453	996	5	0
+Bemidji	2474	1120	6	0
+Benson	315	397	5	0
+Big Lake	332	2254	6	0
+Blackduck	2733	1451	5	0
+Blaine	161	2765	7	0
+Bovey	2295	2581	5	0
+Braham	723	2829	5	0
+Brainerd	1358	1799	6	0
+Breezy Point	1590	1780	5	0
+Brooklyn Center	76	2667	7	0
+Brooklyn Park	94	2644	7	0
+Brooten	501	876	5	0
+Browerville	1086	1134	5	0
+Buffalo	172	2125	6	0
+Cambridge	573	2776	6	0
+Cass Lake	2379	1396	5	0
+Centerville	163	2944	6	0
+Champlin	189	2603	7	0
+Circle Pines	149	2848	6	0
+Clarissa	1130	1051	4	0
+Clear Lake	445	2001	4	0
+Clearbrook	2692	569	4	0
+Clearwater	419	1951	5	0
+Cohasset	2264	2380	5	0
+Cokato	76	1810	5	0
+Coleraine	2289	2572	5	0
+Collegeville	594	1637	5	0
+Cold Spring	456	1571	6	0
+Columbia Heights	41	2737	7	0
+Coon Rapids	120	2712	7	0
+Corcoran	95	2453	6	0
+Crosby	1482	2042	5	0
+Crosslake	1659	1886	5	0
+Crystal	33	2640	7	0
+Dassel	82	1693	5	0
+Dayton	244	2485	6	0
+Deer River	2333	2207	5	0
+Delano	42	2211	6	0
+Deerwood	1474	2101	4	0
+Detroit Lakes	1817	155	6	0
+Eagle Bend	1165	961	4	0
+East Bethel	319	2798	6	0
+East Gull Lake	1408	1644	5	0
+Eden Valley	326	1454	5	0
+Elbow Lake	994	23	5	0
+Elk River	304	2433	7	0
+Emily	1731	2042	5	0
+Evansville	1004	317	4	0
+Foley	665	2090	5	0
+Foreston	734	2289	4	0
+Fosston	2576	249	5	0
+Frazee	1728	299	5	0
+Freeport	663	1310	4	0
+Fridley	86	2737	7	0
+Glenwood	650	610	5	0
+Golden Valley	10	2651	7	0
+Grand Rapids	2237	2470	6	0
+Greenfield	103	2309	5	0
+Grove City	151	1317	4	0
+Ham Lake	250	2750	6	0
+Hancock	497	203	5	0
+Hanover	156	2334	5	0
+Henning	1322	555	5	0
+Hill City	1993	2401	4	0
+Hilltop	53	2753	5	0
+Hoffman	829	208	4	0
+Holdingford	731	1530	4	0
+Howard Lake	61	1927	5	0
+Independence	25	2293	6	0
+Ironton	1477	2022	4	0
+Isanti	490	2752	6	0
+Isle	1138	2529	5	0
+Keewatin	2400	2928	5	0
+Kerkhoven	193	679	4	0
+Kimball	312	1700	5	0
+La Prairie	2228	2511	4	0
+Zimmerman	443	2410	6	0
+Lake Shore	1486	1639	5	0
+Lexington	142	2837	5	0
+Lino Lakes	160	2911	7	0
+Litchfield	127	1472	6	0
+Little Canada	27	2912	6	0
+Little Falls	976	1638	6	0
+Little Rock	2868	889	5	0
+Long Prairie	975	1134	5	0
+Loretto	55	2364	4	0
+Mahnomen	2315	31	5	0
+Maple Grove	72	2544	7	0
+Maple Lake	229	1998	5	0
+Maple Plain	7	2344	5	0
+Marble	2320	2701	4	0
+Martin Lake	381	2905	5	0
+McIntosh	2637	114	4	0
+Medina	35	2418	6	0
+Melrose	675	1192	5	0
+Menahga	1754	902	5	0
+Milaca	756	2346	5	0
+Monticello	306	2206	6	0
+Montrose	65	2089	5	0
+Mora	877	2706	5	0
+Morris	586	86	6	0
+Motley	1337	1354	4	0
+Mounds View	105	2791	6	0
+Nashwauk	2380	2832	5	0
+Naytahwaush	2263	374	4	0
+New Brighton	66	2798	7	0
+New Hope	38	2613	7	0
+New London	301	1056	5	0
+New York Mills	1518	624	5	0
+Nisswa	1521	1711	5	0
+North Oaks	103	2921	6	0
+Oak Grove	341	2673	6	0
+Onamia	1071	2332	5	0
+Osakis	867	848	5	0
+Osseo	119	2598	5	0
+Otsego	274	2409	6	0
+Ottertail	1426	443	4	0
+Park Rapids	1922	941	6	0
+Parkers Prairie	1153	671	5	0
+Paynesville	381	1288	5	0
+Pennock	149	824	4	0
+Pequot Lakes	1603	1691	5	0
+Perham	1594	427	5	0
+Pierz	982	1895	5	0
+Pine River	1718	1596	5	0
+Pleasant Lake	498	1713	4	0
+Plymouth	11	2544	7	0
+Princeton	570	2418	6	0
+Ramsey	261	2550	7	0
+Randall	1091	1496	4	0
+Raymond	16	761	5	0
+Red Lake	2876	983	5	0
+Redby	2879	1087	5	0
+Rice	752	1780	5	0
+Richmond	454	1482	5	0
+Robbinsdale	32	2661	6	0
+Rockford	88	2266	6	0
+Rockville	472	1659	5	0
+Rogers	189	2447	6	0
+Roseville	6	2843	7	0
+Royalton	830	1706	5	0
+Saint Anthony	21	2782	6	0
+Saint Augusta	479	1846	5	0
+Saint Cloud	561	1838	7	0
+Saint Francis	387	2641	6	0
+Saint Joseph	565	1682	6	0
+Saint Michael	210	2335	6	0
+Saint Stephen	703	1726	5	0
+Sartell	622	1793	6	0
+Sauk Centre	737	1047	6	0
+Sauk Rapids	592	1834	6	0
+Sebeka	1630	911	4	0
+Shoreview	79	2853	7	0
+Spicer	233	1060	5	0
+Spring Lake Park	108	2762	6	0
+Saint Augusta	458	1802	5	0
+Staples	1356	1208	5	0
+Starbuck	614	469	5	0
+Taconite	2313	2618	4	0
+Vadnais Heights	57	2926	6	0
+Verndale	1398	985	4	0
+Vineland	1164	2243	5	0
+Wadena	1442	864	6	0
+Waite Park	557	1776	6	0
+Walker	2101	1413	5	0
+Watkins	315	1591	5	0
+Waverly	67	2034	5	0
+West Coon Rapids	160	2650	7	0
+White Bear Lake	85	2990	7	0
+White Earth	2097	157	4	0
+Willmar	122	957	7	0
+Nowthen	328	2530	6	0
+Columbus	265	2950	6	0

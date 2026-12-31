@@ -1,0 +1,16 @@
+Quebec
+Albanel	883	2551	5	0
+Chambord	433	2934	5	0
+Chapais	1783	151	5	0
+Chibougamau	1917	634	6	0
+Dolbeau-Mistassini	879	2769	6	0
+Leblanc	267	651	5	0
+Métabetchouan	367	2984	5	0
+Mistissini	2418	1131	5	0
+Normandin	833	2468	5	0
+Pont Rouge	883	2918	6	0
+Roberval	517	2768	6	0
+Sainte-Jeanne-d'Arc	867	2918	5	0
+Saint-Félicien	650	2551	6	0
+Saint-Prime	592	2664	5	0
+Scott	1817	418	5	0

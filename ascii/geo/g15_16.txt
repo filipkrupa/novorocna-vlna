@@ -1,0 +1,16 @@
+Astrakhan Oblast
+Yaksatovo	1243	15	5	0
+Volodarskiy	1404	539	6	0
+Uvary	1046	36	5	0
+Tumak	1234	506	5	0
+Solyanka	1389	18	5	0
+Sizyy Bugor	1213	505	5	0
+Nachalovo	1338	198	6	0
+Marfino	1409	714	5	0
+Krasnyy Yar	1532	345	6	0
+Kirovskiy	846	125	5	0
+Karalat	916	307	5	0
+Kamyzyak	1105	78	6	0
+Astrakhan	1350	41	9	0
+Aksarayskiy	1792	12	5	0
+Altynzhar	1275	506	5	0

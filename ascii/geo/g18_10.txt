@@ -1,0 +1,53 @@
+Mogilev	Pskov Oblast	Smolensk Oblast	Tver Oblast	Vitebsk
+Viciebsk	1190	205	8	4
+Surazh	1409	725	5	4
+Smolyany	599	64	4	4
+Shklov	213	287	6	0
+Orsha	514	404	8	4
+Mscislau	19	1722	6	0
+Myezhava	626	309	5	4
+Lotva	101	264	5	0
+Liozno	1020	797	6	4
+Kopys’	321	288	5	4
+Kamyennyya Lavy	90	296	5	0
+Horki	286	986	7	0
+Gorodishche	190	619	4	0
+Dubrowna	572	691	6	4
+Drybin	121	1090	5	0
+Baran’	477	309	6	4
+Bolbasovo	417	288	5	4
+Zhizhitsa	2279	1353	4	1
+Zharkovskiy	1849	2267	6	3
+Zapadnaya Dvina	2259	2075	6	3
+Yartsevo	1065	2697	7	2
+Velizh	1604	1199	6	2
+Velikiye Luki	2341	544	8	1
+Usvyaty	1743	752	5	1
+Toropets	2500	1639	6	3
+Talashkino	655	2183	5	2
+Stodolishche	186	2649	5	2
+Staraya Toropa	2280	1670	5	3
+Smolensk	778	2051	8	2
+Shatalovo	334	2447	6	2
+Rudnya	947	1092	6	2
+Przheval’skoye	1509	1848	5	2
+Pochinok	405	2439	6	2
+Peno	2925	2744	6	3
+Pechersk	854	2032	6	2
+Ozërnyy	1580	2413	6	2
+Oster	17	2802	5	2
+Novosokol’niki	2348	157	6	1
+Nelidovo	2228	2775	7	3
+Monastyrshchina	350	1841	6	2
+Loknya	2826	141	6	1
+Kun’ya	2293	980	0	1
+Krasnyy	566	1432	0	2
+Khislavichi	187	2158	6	2
+Katyn'	775	1690	5	2
+Kardymovo	890	2432	6	2
+Golynki	870	1386	6	2
+Glinka	644	2873	5	2
+Dukhovshchina	1192	2411	6	2
+Demidov	1270	1516	6	2
+Belyy	1841	2941	6	3
+Andreapol’	2651	2264	6	3

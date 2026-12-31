@@ -1,0 +1,43 @@
+Anbar	Baghdad	Diyala	Erbil	Kirkuk	Nineveh	Salah ad Din	Sulaymaniyah
+Ţūz Khūrmātū	1888	2633	8	6
+Tikrīt	1616	1679	7	6
+Tāzah Khūrmātū	2302	2326	7	4
+Dāqūq	2139	2449	0	4
+Ash Sharqāt	2517	1228	8	6
+Sarājīq	1024	2742	6	2
+Sāmarrā’	1196	1886	8	6
+Habhab	784	2507	7	2
+Mexmur	2776	1580	0	3
+Kifrī	1690	2961	7	2
+Kirkuk	2468	2392	9	4
+Al ‘Abbāsī	2275	1596	0	4
+Hīt	637	828	7	0
+Al Ḩaqlānīyah	1086	362	0	0
+Ḩadīthah	1137	377	7	0
+Dukan	2929	2963	0	7
+Dibis	2675	2071	0	4
+Jamjamāl	2534	2834	7	7
+Bayjī	1929	1489	8	6
+Baqubah	754	2605	8	2
+Balad	1015	2146	7	6
+Baghdad	341	2401	9	1
+Aţ Ţārmīyah	674	2396	0	1
+Ar Riyāḑ	2270	1911	0	4
+Ramadi	421	1308	8	0
+Al Qayyārah	2799	1294	0	5
+Al Miqdādīyah	979	2937	8	2
+Al Maḩmūdīyah	62	2366	8	1
+Al Khāliş	851	2520	0	2
+Khāliş	808	2533	7	2
+Al Ḩaḑar	2573	734	0	5
+Al Fallūjah	349	1786	8	0
+Al ‘Awjah	1533	1733	0	6
+Ad Dujayl	847	2234	7	6
+Ad Dawr	1456	1793	0	6
+Abū Ghurayb	306	2185	9	1
+Al Ḩawījah	2326	1773	0	4
+Al-'Alam	1709	1695	7	6
+Sadr City	389	2458	9	1
+AlZwya	2261	1407	6	6
+Hawe Ben Alean	2271	1378	5	6
+Shūrash	2516	2843	7	7

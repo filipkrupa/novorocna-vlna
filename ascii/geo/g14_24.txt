@@ -1,0 +1,22 @@
+	Bishkek	Chuy Region	Talas Region	Zhambyl
+Kojomkul	874	2441	7	2
+Talas	523	242	7	3
+Sosnovka	637	1896	6	2
+Sokuluk	854	2303	0	2
+Lebedinovka	885	2678	7	2
+Kara-Balta	814	1848	7	2
+Kant	891	2851	7	2
+Kaindy	825	1676	6	2
+Ivanovo-Alekseyevka	547	209	0	3
+Bishkek	870	2590	9	1
+Belovodskoye	829	2108	7	2
+Talas	355	657	0	0
+Shu	1605	1762	7	4
+Oytal	906	1270	6	4
+Merke	872	1196	6	4
+Kulan	910	716	6	4
+Lugovoy	942	761	6	4
+Khantau	2226	1794	5	4
+Granitogorsk	744	1468	5	4
+Korday	1039	2713	6	4
+Moyynkum	2283	944	6	4

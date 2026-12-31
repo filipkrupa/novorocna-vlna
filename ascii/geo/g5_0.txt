@@ -1,0 +1,4 @@
+Gao	Ménaka	Tillabéri Region
+Ménaka	920	2396	6	1
+Ansongo	660	502	5	0
+Bani Bangou	42	2704	6	2

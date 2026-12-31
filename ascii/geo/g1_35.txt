@@ -1,0 +1,6 @@
+Riau Islands
+Tarempa	216	1217	0	0
+Sabang Barat	7	2754	0	0
+Kelarik	1008	2999	0	0
+Tobong	291	1291	6	0
+Matak	348	1291	0	0

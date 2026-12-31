@@ -1,0 +1,76 @@
+Leningradskaya Oblast'	Novgorod Oblast	Pskov Oblast	St. Petersburg	Tver Oblast
+Zanevka	2939	513	4	0
+Vyritsa	2408	348	6	0
+Volot	928	703	5	1
+Volkhovskiy	1580	1316	5	1
+Volkhov	2923	2340	7	0
+Utorgosh	1281	253	5	1
+Ust’-Izhora	2812	581	5	3
+Ul’yanovka	2639	765	6	0
+Tyarlevo	2708	445	5	3
+Tosno	2540	878	7	0
+Taytsy	2664	115	5	0
+Strel'na	2852	36	6	3
+Staraya Russa	996	1360	7	1
+Staraya Ladoga	2999	2294	5	0
+Staraya	2927	628	6	0
+Sol’tsy	1122	318	6	1
+Siverskiy	2354	78	6	0
+Sinyavino	2908	1071	5	0
+Shushary	2809	382	6	3
+Shlissel’burg	2947	1038	6	0
+Shimsk	1210	718	6	1
+Sapërnyy	2776	661	5	3
+Saint Petersburg	2939	314	9	3
+Ryabovo	2400	1133	5	0
+Pushkin	2714	396	7	3
+Proletariy	1434	1705	6	1
+Pontonnyy	2787	615	6	3
+Poddor’ye	469	1111	5	1
+Petro-Slavyanka	2802	507	5	3
+Pavlovsk	2683	435	6	3
+Pavlovo	2809	897	5	0
+Parfino	973	1648	6	1
+Pankovka	1500	1200	6	1
+Otradnoye	2778	818	7	0
+Nurma	2550	1017	5	0
+Novosel’ye	2808	73	6	0
+Velikiy Novgorod	1521	1271	8	1
+Nikol’skoye	2701	785	6	0
+Mga	2750	1067	6	0
+Metallostroy	2801	548	7	3
+Marëvo	311	2079	5	1
+Maloye Verevo	2614	173	6	0
+Malaya Vishera	1845	2222	6	1
+Lyuban’	2350	1217	6	0
+Kudrovo	2903	511	7	0
+Kresttsy	1248	2518	6	1
+Krechevitsy	1617	1401	5	1
+Krasnyy Luch	67	90	5	2
+Krasnyy Bor	2682	668	6	0
+Krasnofarfornyy	2136	1850	5	1
+Kommunar	2621	390	6	0
+Koltushi	2930	645	6	0
+Kolpino	2751	589	8	3
+Yanino-1	2948	559	6	0
+Kobrinskoye	2422	124	5	0
+Kirovsk	2880	995	7	0
+Kirishi	2474	2040	7	0
+Khvalovo	2948	2737	5	0
+Kholm	2267	2850	6	1
+Kholm	149	1182	6	1
+Imeni Sverdlova	2796	666	6	0
+Imeni Morozova	2976	1038	6	0
+Gatchina	2576	128	7	0
+Fornosovo	2569	554	6	0
+Fëdorovskoye	2663	532	5	0
+Dubrovka	2845	934	6	0
+Druzhnaya Gorka	2280	127	5	0
+Demyansk	645	2466	6	1
+Chudovo	2122	1681	6	1
+Budogoshch’	2282	2471	6	0
+Batetskiy	1646	303	5	1
+Annino	2771	56	5	0
+Aleksandrovskaya	2731	332	5	3
+Priladozhskiy	2872	1318	6	0
+Berëzovskiy Ryadok	307	2798	4	4

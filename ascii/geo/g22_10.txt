@@ -1,0 +1,12 @@
+Murmansk
+Zelenoborskiy	845	2362	6	0
+Zasheyek	1404	2548	5	0
+Verkhnetulomskiy	2607	1796	5	0
+Poyakonda	594	2821	5	0
+Polyarnyye Zori	1366	2498	6	0
+Murmashi	2815	2811	6	0
+Monchegorsk	1940	2874	7	0
+Kovdor	1566	478	7	0
+Kandalaksha	1151	2413	7	0
+Alakurtti	967	349	6	0
+Afrikanda	1443	2783	5	0

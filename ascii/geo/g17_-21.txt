@@ -1,0 +1,4 @@
+Newfoundland and Labrador
+Happy Valley-Goose Bay	2304	2674	6	0
+North West River	2527	2856	4	0
+Sheshatshiu	2519	2854	5	0

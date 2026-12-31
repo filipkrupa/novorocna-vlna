@@ -1,0 +1,17 @@
+Heilongjiang	Jewish Autonomous Oblast	Khabarovsk	Primorye
+Raohe	1796	2007	0	0
+Fujin	2247	30	7	0
+Baoqing	1325	190	7	0
+Hulin	765	960	0	0
+Vyazemskiy	2533	2758	6	2
+Novopokrovka	853	2501	6	3
+Luchegorsk	1445	2293	7	3
+Lesozavodsk	472	1398	7	3
+Lermontovka	2146	2339	6	2
+Leninskoye	2943	619	6	1
+Lazo	870	1646	5	3
+Kirovskiy	92	1501	6	3
+Khor	2884	2956	6	2
+Gornyye Klyuchi	245	1500	6	3
+Dalnerechensk	931	1739	7	3
+Bikin	1813	2250	7	2

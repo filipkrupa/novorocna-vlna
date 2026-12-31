@@ -1,0 +1,16 @@
+Aysén	Chubut	Los Lagos Region
+Trevelin	1914	536	6	1
+Tecka	1507	1189	0	1
+Río Pico	821	632	5	1
+Paso de Indios	1136	2953	5	1
+Leleque	2587	929	0	1
+Lago Puelo	2933	396	6	1
+José de San Martín	949	1530	5	1
+El Hoyo	2936	481	5	1
+Gobernador Costa	950	1402	5	1
+Gastre	2738	2779	0	1
+Esquel	2089	681	7	1
+El Maitén	2950	832	6	1
+Palena	1381	196	5	2
+Lago Verde	760	150	5	0
+Futaleufú	1815	133	5	2

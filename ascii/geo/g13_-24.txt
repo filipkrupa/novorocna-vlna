@@ -1,0 +1,169 @@
+Connecticut	Massachusetts	New York	Rhode Island
+East Falmouth	2578	1441	6	1
+West Barnstable	2706	1626	5	1
+Danielson	2803	114	6	0
+East Brooklyn	2797	103	5	0
+Jewett City	2607	19	5	0
+Killingly Center	2839	131	6	0
+Moosup	2713	119	5	0
+Mystic	2354	34	6	0
+Noank	2328	9	5	0
+North Grosvenor Dale	2986	101	5	0
+Old Mystic	2391	38	5	0
+Pawcatuck	2377	166	6	0
+Plainfield	2676	85	6	0
+Preston City	2529	26	6	0
+Putnam	2915	91	6	0
+South Woodstock	2939	40	5	0
+Stonington	2336	94	5	0
+Thompson	2959	137	6	0
+Wauregan	2744	91	5	0
+Acushnet	2681	1092	6	1
+Assonet	2796	932	6	1
+Attleboro	2945	714	7	1
+Barnstable	2700	1701	7	1
+Berkley	2846	917	6	1
+Bliss Corner	2612	1062	6	1
+Bourne	2741	1401	5	1
+Brewster	2760	1917	5	1
+Bridgewater	2990	1025	6	1
+Buzzards Bay	2745	1382	6	1
+Carver	2883	1237	6	1
+Centerville	2649	1652	6	1
+Chatham	2682	2040	5	1
+Chilmark	2343	1255	5	1
+Cotuit	2617	1563	5	1
+Dennis Port	2658	1871	5	1
+Dighton	2814	880	6	1
+East Dennis	2743	1838	5	1
+East Harwich	2700	1973	6	1
+East Sandwich	2742	1548	6	1
+Eastham	2830	2026	6	1
+Edgartown	2389	1487	6	1
+Fairhaven	2638	1096	6	1
+Fall River	2701	845	7	1
+Falmouth	2551	1385	6	1
+Forestdale	2692	1501	6	1
+Freetown	2767	967	6	1
+Halifax	2991	1138	6	1
+Harwich	2686	1924	6	1
+Harwich Port	2667	1921	5	1
+Head of Westport	2621	938	6	1
+Hyannis	2653	1717	6	1
+Kingston	2995	1276	6	1
+Marion	2700	1237	6	1
+Marstons Mills	2656	1584	6	1
+Mashpee	2648	1519	6	1
+Mashpee Neck	2610	1535	5	1
+Mattapoisett	2658	1184	6	1
+Middleborough	2893	1089	7	1
+Monument Beach	2720	1388	5	1
+Nantucket	2283	1901	6	1
+New Bedford	2635	1073	8	1
+New Seabury	2572	1525	4	1
+North Eastham	2865	2009	5	1
+North Falmouth	2646	1382	5	1
+North Lakeville	2858	1058	5	1
+North Plymouth	2971	1317	5	1
+North Seekonk	2889	670	5	1
+North Westport	2660	912	6	1
+Norton	2967	813	7	1
+Oak Bluffs	2456	1432	6	1
+Ocean Grove	2729	791	5	1
+Onset	2742	1342	5	1
+Orleans	2790	2010	5	1
+Osterville	2628	1613	5	1
+Plymouth	2958	1333	6	1
+Plympton	2953	1186	5	1
+Pocasset	2686	1384	5	1
+Raynham	2949	927	6	1
+Raynham Center	2924	948	6	1
+Rehoboth	2840	751	6	1
+Rochester	2732	1180	6	1
+Sagamore	2770	1472	5	1
+Sandwich	2759	1506	5	1
+Seekonk	2808	663	6	1
+Smith Mills	2639	1009	6	1
+Somerset	2770	871	6	1
+South Dennis	2690	1844	5	1
+South Yarmouth	2667	1815	6	1
+Swansea	2748	810	6	1
+Taunton	2900	910	7	1
+Teaticket	2565	1404	5	1
+Truro	2993	1950	5	1
+Vineyard Haven	2454	1399	5	1
+Wareham Center	2767	1274	5	1
+Wellfleet	2938	1967	5	1
+West Chatham	2681	2009	5	1
+West Dennis	2665	1827	5	1
+West Falmouth	2604	1366	5	1
+West Tisbury	2381	1326	5	1
+West Wareham	2790	1240	5	1
+West Yarmouth	2650	1759	6	1
+Weweantic	2735	1268	5	1
+White Island Shores	2800	1365	5	1
+Yarmouth	2706	1771	7	1
+Yarmouth Port	2702	1751	6	1
+Montauk	2036	45	5	2
+Ashaway	2423	214	5	3
+Barrington	2741	691	6	3
+Bradford	2399	263	5	3
+Bristol	2677	734	7	3
+Carolina	2457	337	5	3
+Central Falls	2891	608	6	3
+Charlestown	2383	358	6	3
+Chepachet	2915	329	5	3
+Coventry	2700	317	7	3
+Cranston	2780	563	7	3
+Cumberland	2967	567	7	3
+Cumberland Hill	2975	533	6	3
+East Greenwich	2660	544	6	3
+East Providence	2814	630	7	3
+Exeter	2578	462	6	3
+Foster	2854	242	6	3
+Greene	2691	254	5	3
+Greenville	2871	448	6	3
+Harmony	2888	403	5	3
+Harrisville	2966	325	5	3
+Hope Valley	2508	284	5	3
+Hopkinton	2461	222	6	3
+Jamestown	2497	633	6	3
+Kingston	2480	477	6	3
+Melville	2587	717	5	3
+Middletown	2546	709	6	3
+Narragansett	2450	550	6	3
+Narragansett Pier	2432	544	5	3
+New Shoreham	2172	442	5	3
+Newport	2490	687	7	3
+North Kingstown	2550	534	7	3
+North Providence	2850	534	7	3
+North Scituate	2832	413	6	3
+North Smithfield	2967	450	6	3
+Pascoag	2956	298	6	3
+Pawtucket	2879	617	7	3
+Portsmouth	2602	750	6	3
+Providence	2824	587	8	3
+Smithfield	2922	450	7	3
+Tiverton	2626	787	6	3
+Valley Falls	2907	609	6	3
+Warren	2730	717	6	3
+Warwick	2700	584	7	3
+West Warwick	2697	478	7	3
+Westerly	2378	173	6	3
+Brooklyn	2788	50	5	0
+Plainfield Village	2677	75	5	0
+Acushnet Center	2685	1094	5	1
+Harwich Center	2692	1931	5	1
+Newport East	2516	712	6	3
+Wakefield-Peacedale	2446	500	6	3
+Marion Center	2704	1237	5	1
+Mattapoisett Center	2666	1193	5	1
+Middleborough Center	2895	1074	6	1
+North Attleborough Center	2973	675	6	1
+Northwest Harwich	2690	1897	6	1
+Norton Center	2973	815	5	1
+The Pinehills	2888	1400	5	1
+West Greenwich	2637	340	6	3
+South Kingstown	2447	475	7	3
+Lincoln	2921	565	7	3
+Johnston	2822	493	7	3

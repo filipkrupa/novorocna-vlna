@@ -1,0 +1,418 @@
+California
+Cool	2887	1985	6	0
+Middletown	2752	385	5	0
+Vine Hill	2009	904	6	0
+Agua Caliente	2324	512	7	0
+Alameda	1771	739	7	0
+Alamo	1850	968	6	0
+Albany	1887	702	7	0
+Allendale	2445	1057	5	0
+American Canyon	2175	739	7	0
+Amesti	964	1221	5	0
+Angels Camp	2068	2460	5	0
+Angwin	2576	550	5	0
+Antelope	2708	1670	7	0
+Antioch	2005	1194	8	0
+Aptos	977	1101	6	0
+Arnold	2255	2649	6	0
+Aromas	889	1357	5	0
+Ashland	1695	886	7	0
+Atherton	1461	802	6	0
+Atwater	1348	2391	7	0
+Auburn	2897	1923	6	0
+Auburn Lake Trails	2914	2048	5	0
+August	1979	1738	6	0
+Avenal	4	2871	6	0
+Avery	2204	2630	4	0
+Bay Point	2029	1038	7	0
+Belmont	1520	724	7	0
+Belvedere	1873	536	5	0
+Ben Lomond	1089	914	6	0
+Benicia	2049	841	7	0
+Berkeley	1872	727	8	0
+Bethel Island	2015	1359	5	0
+Big Sur	270	1193	5	0
+Biola	802	2984	5	0
+Blackhawk	1821	1092	6	0
+Bolinas	1909	314	5	0
+Bonny Doon	1042	849	5	0
+Boronda	699	1325	5	0
+Boulder Creek	1126	878	6	0
+Boyes Hot Springs	2314	518	6	0
+Brentwood	1932	1304	7	0
+Brisbane	1681	600	6	0
+Broadmoor	1687	517	6	0
+Brookdale	1106	894	5	0
+Burlingame	1584	634	7	0
+Byron	1867	1362	5	0
+Bystrom	1621	2014	6	0
+Calistoga	2579	420	6	0
+Camanche Village	2270	2027	5	0
+Cameron Park	2669	2013	6	0
+Camino	2738	2325	5	0
+Camp Meeker	2425	41	5	0
+Campbell	1287	1050	7	0
+Capitola	975	1047	6	0
+Carmel Valley Village	506	1234	6	0
+Carmel-by-the-Sea	555	1077	6	0
+Carmichael	2617	1672	7	0
+Castro Valley	1694	914	7	0
+Castroville	766	1242	6	0
+Catheys Valley	1432	2902	5	0
+Cedar Ridge	2066	2723	5	0
+Ceres	1595	2042	7	0
+Cherryland	1679	897	6	0
+Chowchilla	1123	2740	6	0
+Chualar	571	1481	5	0
+Citrus Heights	2707	1719	7	0
+Clay	2336	1841	5	0
+Clayton	1941	1064	6	0
+Clear Lake Riviera	2954	279	5	0
+Clearlake	2958	374	6	0
+Clyde	2025	971	4	0
+Coalinga	140	2640	6	0
+Cobb	2822	277	5	0
+Collierville	2215	1731	5	0
+Colma	1677	540	5	0
+Coloma	2800	2110	4	0
+Columbia	2036	2599	5	0
+Concord	1978	969	8	0
+Copperopolis	1981	2358	5	0
+Corralitos	989	1194	5	0
+Corte Madera	1925	473	6	0
+Cotati	2327	293	6	0
+Cottonwood	2658	1029	6	0
+Crockett	2052	787	5	0
+Cupertino	1323	968	7	0
+Daly City	1706	538	8	0
+Danville	1822	1000	7	0
+Davis	2545	1259	7	0
+Day Valley	1036	1138	5	0
+Deer Park	2533	530	5	0
+Del Monte Forest	586	1053	6	0
+Del Rey Oaks	593	1165	5	0
+Del Rio	1744	1988	5	0
+Delhi	1432	2221	6	0
+Denair	1526	2203	6	0
+Diablo	1835	1042	5	0
+Diamond Springs	2695	2185	6	0
+Discovery Bay	1909	1400	6	0
+Dixon	2445	1177	7	0
+Dogtown	2214	1911	5	0
+Dorrington	2301	2723	4	0
+Dos Palos	986	2373	6	0
+Dublin	1702	1064	7	0
+Dunnigan	2885	1030	5	0
+East Foothills	1381	1183	6	0
+East Oakdale	1788	2196	5	0
+East Palo Alto	1469	859	7	0
+East Richmond Heights	1945	686	5	0
+East Sonora	1978	2639	5	0
+El Cerrito	1916	688	7	0
+El Dorado Hills	2686	1918	7	0
+El Granada	1503	531	6	0
+El Sobrante	1977	705	6	0
+El Verano	2298	508	6	0
+Eldridge	2340	491	5	0
+Elk Grove	2409	1628	8	0
+Elkhorn	824	1260	5	0
+Elverta	2714	1537	6	0
+Emerald Lake Hills	1465	732	6	0
+Emeryville	1831	715	6	0
+Empire	1638	2098	6	0
+Escalon	1798	2002	6	0
+Esparto	2692	983	5	0
+Fair Oaks	2645	1728	7	0
+Fairfax	1987	411	6	0
+Fairfield	2249	960	8	0
+Fairmead	1076	2807	5	0
+Fairview	1679	954	6	0
+Felton	1051	927	6	0
+Firebaugh	859	2544	6	0
+Florin	2496	1591	7	0
+Folsom	2678	1824	7	0
+Foothill Farms	2679	1649	7	0
+Forest Meadows	2169	2593	5	0
+Forestville	2474	110	5	0
+Fort Jones	2257	2580	4	0
+Foster City	1559	729	7	0
+Fremont	1548	1011	8	0
+French Camp	1884	1729	5	0
+Fulton	2496	230	4	0
+Galt	2255	1700	7	0
+Garden Acres	1964	1771	6	0
+Georgetown	2907	2161	5	0
+Geyserville	2708	97	5	0
+Gilroy	1006	1432	7	0
+Glen Ellen	2364	476	5	0
+Gold River	2626	1753	6	0
+Gonzales	507	1556	6	0
+Granite Bay	2763	1836	7	0
+Graton	2436	130	5	0
+Grayson	1564	1821	5	0
+Greeley Hill	1745	2870	5	0
+Green Valley	2253	838	5	0
+Greenfield	321	1756	6	0
+Grizzly Flats	2636	2473	5	0
+Groveland	1838	2767	4	0
+Guerneville	2502	4	6	0
+Gustine	1258	2001	6	0
+Half Moon Bay	1464	571	6	0
+Hartley	2417	1053	5	0
+Hayward	1669	919	8	0
+Healdsburg	2610	131	6	0
+Herald	2296	1756	5	0
+Hercules	2017	711	7	0
+Hickman	1624	2246	4	0
+Hidden Valley Lake	2808	442	6	0
+Hillsborough	1574	621	6	0
+Hollister	852	1598	7	0
+Hughson	1597	2134	6	0
+Huron	203	2897	6	0
+Interlaken	951	1266	6	0
+Inverness	2101	143	5	0
+Ione	2353	2067	6	0
+Isleton	2162	1388	5	0
+Jackson	2349	2226	6	0
+Jamestown	1953	2577	5	0
+Kelseyville	2978	161	5	0
+Kennedy	1930	1747	5	0
+Kensington	1910	720	6	0
+Kentfield	1952	443	6	0
+Kenwood	2414	454	5	0
+Kerman	724	2940	6	0
+Keyes	1557	2085	6	0
+King City	213	1874	6	0
+Knights Landing	2800	1282	5	0
+Knightsen	1969	1332	5	0
+La Honda	1319	726	5	0
+La Riviera	2567	1643	6	0
+La Selva Beach	937	1135	5	0
+Ladera	1400	802	5	0
+Lafayette	1886	882	7	0
+Larkspur	1934	465	6	0
+Las Lomas	865	1265	5	0
+Lathrop	1823	1723	7	0
+Le Grand	1229	2752	5	0
+Lexington Hills	1165	1027	5	0
+Lincoln	2892	1707	7	0
+Linden	2021	1916	5	0
+Live Oak	984	1019	6	0
+Livingston	1387	2276	6	0
+Livermore	1682	1232	7	0
+Lockeford	2164	1850	5	0
+Lodi	2130	1728	7	0
+Lompico	1105	947	5	0
+Loomis	2821	1807	6	0
+Los Altos	1385	886	7	0
+Los Altos Hills	1380	863	6	0
+Los Banos	1058	2150	7	0
+Los Gatos	1227	1025	7	0
+Lower Lake	2910	390	5	0
+Loyola	1351	899	5	0
+Madera	961	2939	7	0
+Madera Acres	1019	2933	6	0
+Madison	2679	1032	4	0
+Manteca	1797	1784	7	0
+Marin City	1869	491	5	0
+Marina	684	1198	7	0
+Martinez	2019	866	7	0
+Mendota	754	2618	6	0
+Menlo Park	1454	818	7	0
+Merced	1302	2517	7	0
+Mi-Wuk Village	2066	2815	5	0
+Mill Valley	1906	455	6	0
+Millbrae	1599	613	7	0
+Milpitas	1428	1093	7	0
+Modesto	1639	2003	8	0
+Mokelumne Hill	2300	2294	4	0
+Mono Vista	1998	2730	5	0
+Montalvin	1995	667	5	0
+Montara	1542	484	5	0
+Monte Sereno	1236	1008	5	0
+Monterey	600	1105	7	0
+Morada	2039	1754	6	0
+Moraga	1835	870	6	0
+Morgan Hill	1130	1346	7	0
+Moss Beach	1527	487	5	0
+Mount Hermon	1051	941	5	0
+Mountain House	1783	1457	6	0
+Mountain Ranch	2228	2459	5	0
+Mountain View	2009	883	5	0
+Mountain View	1386	916	7	0
+Murphys	2138	2539	5	0
+Napa	2297	714	7	0
+Newark	1530	960	7	0
+Newcastle	2874	1867	5	0
+Newman	1314	1979	6	0
+North Auburn	2931	1918	6	0
+North Highlands	2686	1628	7	0
+North Richmond	1959	633	5	0
+Novato	2107	430	7	0
+Oakdale	1767	2153	7	0
+Oakland	1804	729	8	0
+Oakley	1997	1288	7	0
+Occidental	2407	52	5	0
+Orangevale	2679	1774	7	0
+Orinda	1877	820	6	0
+Pacheco	1984	925	5	0
+Pacifica	1614	513	7	0
+Pacific Grove	618	1083	6	0
+Pajaro	904	1251	5	0
+Palo Alto	1442	857	7	0
+Parksdale	947	2977	5	0
+Parkway	2496	1541	6	0
+Parkwood	927	2955	5	0
+Pasatiempo	1004	974	5	0
+Patterson	1472	1870	7	0
+Penngrove	2300	333	5	0
+Penryn	2852	1831	5	0
+Pescadero	1255	619	4	0
+Petaluma	2232	363	7	0
+Peters	1981	1952	4	0
+Piedmont	1824	768	6	0
+Pine Grove	2413	2341	5	0
+Pinole	2004	701	6	0
+Pioneer	2432	2428	5	0
+Pittsburg	2028	1115	7	0
+Placerville	2730	2201	6	0
+Planada	1291	2681	6	0
+Pleasant Hill	1948	939	7	0
+Pleasanton	1662	1125	7	0
+Plymouth	2482	2155	5	0
+Point Reyes Station	2069	193	5	0
+Pollock Pines	2762	2414	6	0
+Portola Valley	1384	765	6	0
+Prunedale	776	1330	6	0
+Rancho Calaveras	2127	2142	6	0
+Rancho Cordova	2589	1697	7	0
+Rancho Murieta	2502	1905	6	0
+Redwood City	1485	764	7	0
+Richmond	1936	652	8	0
+Ridgemark	812	1634	5	0
+Rio Del Mar	968	1100	6	0
+Rio Linda	2691	1551	6	0
+Ripon	1742	1876	6	0
+Riverbank	1736	2065	7	0
+Riverdale Park	1610	1959	5	0
+Rocklin	2791	1764	7	0
+Rodeo	2033	733	6	0
+Rohnert Park	2340	299	7	0
+Rollingwood	1965	670	5	0
+Rosemont	2552	1635	7	0
+Roseville	2752	1712	8	0
+Ross	1962	445	5	0
+Sacramento	2582	1506	9	0
+Saint Helena	2505	530	6	0
+Salida	1706	1915	6	0
+Salinas	678	1344	8	0
+San Andreas	2196	2320	5	0
+San Anselmo	1975	438	6	0
+San Ardo	21	2095	4	0
+San Bruno	1630	589	7	0
+San Carlos	1507	739	7	0
+San Francisco	1775	581	9	0
+San Joaquin	607	2811	6	0
+San Jose	1339	1105	9	0
+San Juan Bautista	846	1462	5	0
+San Leandro	1725	844	7	0
+San Lorenzo	1674	867	7	0
+San Martin	1085	1390	6	0
+San Mateo	1563	674	8	0
+San Pablo	1962	654	7	0
+San Rafael	1974	469	7	0
+San Ramon	1780	1022	7	0
+Santa Clara	1354	1045	8	0
+Santa Cruz	974	969	7	0
+Santa Rosa	2440	286	8	0
+Santa Venetia	1999	475	6	0
+Saranap	1885	924	6	0
+Saratoga	1264	977	7	0
+Sausalito	1859	515	6	0
+Scotts Valley	1051	985	6	0
+Seacliff	974	1084	5	0
+Seaside	611	1148	7	0
+Sebastopol	2402	176	6	0
+Shingle Springs	2666	2074	6	0
+Sleepy Hollow	2010	416	5	0
+Soledad	425	1674	7	0
+Sonoma	2292	542	6	0
+Somerset	2648	2314	5	0
+Sonora	1984	2618	6	0
+Soquel	988	1043	6	0
+Soulsbyville	1985	2736	5	0
+South Dos Palos	964	2347	5	0
+South San Francisco	1655	592	7	0
+Spreckels	622	1353	4	0
+Stanford	1424	834	6	0
+Stinson Beach	1900	356	4	0
+Stockton	1958	1709	8	0
+Strawberry	1897	491	6	0
+Suisun	2238	960	7	0
+Sunnyvale	1369	964	8	0
+Sunol	1594	1111	5	0
+Sutter Creek	2393	2198	5	0
+Tamalpais Valley	1880	454	6	0
+Tara Hills	1994	684	6	0
+Temelec	2267	507	5	0
+Thornton	2226	1575	5	0
+Tiburon	1874	543	6	0
+Tracy	1740	1574	7	0
+Tranquillity	649	2747	5	0
+Tuolumne City	1963	2759	5	0
+Turlock	1495	2153	7	0
+Tuttletown	1992	2540	4	0
+Twain Harte	2040	2767	5	0
+Twin Lakes	967	1002	6	0
+Union City	1596	981	7	0
+Vacaville	2357	1012	7	0
+Vallejo	2104	743	8	0
+Valley Springs	2192	2171	5	0
+Waldon	1926	944	6	0
+Walnut Creek	1906	935	7	0
+Walnut Grove	2242	1488	5	0
+Waterford	1641	2240	6	0
+Waterloo	2035	1813	4	0
+Watsonville	910	1243	7	0
+West Menlo Park	1434	797	5	0
+West Point	2399	2473	4	0
+West Sacramento	2580	1470	7	0
+Westley	1549	1801	4	0
+Wilton	2412	1728	6	0
+Windsor	2547	184	7	0
+Winters	2525	1029	6	0
+Winton	1389	2387	6	0
+Woodacre	2013	355	5	0
+Woodbridge	2154	1699	6	0
+Woodland	2679	1227	7	0
+Woodside	1430	746	6	0
+Yountville	2402	639	5	0
+Zayante	1092	956	4	0
+Alto	1904	483	4	0
+Sheridan	2980	1624	5	0
+Bayview	2007	681	5	0
+Vineyard	2464	1653	7	0
+Aptos Hills-Larkin Valley	961	1166	5	0
+Arden-Arcade	2602	1621	7	0
+Black Point-Green Point	2115	487	5	0
+Lucas Valley-Marinwood	2040	424	6	0
+Fetters Hot Springs-Agua Caliente	2321	513	6	0
+Highlands-Baywood Park	1523	655	6	0
+Hilmar-Irwin	1405	2150	6	0
+Lagunitas-Forest Knolls	2018	309	5	0
+Larkfield-Wikiup	2513	249	6	0
+West Modesto	1618	1961	6	0
+Tamalpais-Homestead Valley	1878	464	6	0
+Acalanes Ridge	1905	921	5	0
+Camanche North Shore	2244	2046	5	0
+Diablo Grande	1400	1737	5	0
+Fruitridge Pocket	2533	1544	6	0
+McClellan Park	2662	1598	5	0
+Monument Hills	2664	1124	5	0
+North Gate	1906	1002	4	0
+Red Corral	2412	2394	5	0
+Rio Vista	2164	1304	6	0
+Contra Costa Centre	1928	942	6	0
+Phoenix Lake	2006	2693	6	0
+Buckhorn	2452	2471	5	0
+Bayview-Hunters Point	1729	619	7	0

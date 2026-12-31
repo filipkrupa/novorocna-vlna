@@ -1,0 +1,8 @@
+Murzuq District	Wadi al Hayat
+Umm al Arānib	2134	2737	6	0
+Tarāghin	1923	2421	6	0
+Murzuk	1916	1918	7	0
+Ubari	2590	775	7	1
+Al Qaţrūn	951	2649	6	0
+Al Ghurayfah	2522	1011	7	1
+Wādī 'Utbah	2095	1557	6	0

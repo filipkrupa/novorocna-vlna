@@ -1,0 +1,18 @@
+Karelia	Murmansk
+Umba	687	1343	6	1
+Tumannyy	2885	2694	5	1
+Shonguy	2743	158	5	1
+Revda	1937	1561	6	1
+Olenegorsk	2143	253	7	1
+Murmansk	2968	99	8	1
+Lovozero	2006	2019	5	1
+Loukhi	75	49	6	0
+Kola	2881	18	6	1
+Kirovsk	1615	673	7	1
+Abram Mys	2978	19	5	1
+Chupa	270	55	6	0
+Apatity	1583	413	7	1
+Molochnyy	2854	20	6	1
+Severomorsk-3	2879	726	5	1
+Vysokiy	2136	419	6	1
+Koashva	1656	1082	5	1

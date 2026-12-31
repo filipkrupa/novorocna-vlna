@@ -1,0 +1,142 @@
+Paraná	Santa Catarina	São Paulo
+Witmarsum	74	1204	6	1
+Ventania	2754	757	6	0
+Três Barras	894	678	7	1
+Timbó	177	1728	7	1
+Tijucas do Sul	1072	1820	6	0
+Tibagi	2491	586	7	0
+Telêmaco Borba	2676	384	7	0
+Teixeira Soares	1632	539	6	0
+Sengés	2887	1537	7	0
+Schroeder	587	1927	7	1
+São Mateus do Sul	1126	617	7	0
+São José dos Pinhais	1470	1792	8	0
+São João do Triunfo	1317	703	6	0
+São Francisco do Sul	757	2362	7	1
+São Bento do Sul	750	1621	7	1
+Santa Cecília	39	573	6	1
+Rodeio	77	1634	0	1
+Rio Negro	894	1203	7	0
+Rio Negrinho	746	1482	7	1
+Rio dos Cedros	262	1726	6	1
+Rio do Campo	51	859	6	1
+Rio Branco do Sul	1810	1686	7	0
+Rio Azul	1267	204	6	0
+Salete	21	995	0	1
+Ribeirão Branco	2779	2234	6	2
+Ribeira	2343	1991	5	2
+Reserva	2350	149	7	0
+Rebouças	1379	307	6	0
+Quatro Barras	1634	1923	7	0
+Prudentópolis	1787	22	7	0
+Porto Amazonas	1455	1110	6	0
+Ponta Grossa	1905	838	8	0
+Pomerode	259	1823	7	1
+Piraquara	1558	1932	8	0
+Piraí do Sul	2474	1051	7	0
+Piên	902	1571	6	0
+Balneário Piçarras	236	2328	7	1
+Penha	231	2354	7	1
+Paulo Frontin	960	164	6	0
+Paula Freitas	792	62	6	0
+Paranaguá	1484	2475	8	0
+Papanduva	630	856	6	1
+Palmeira	1571	994	7	0
+Ortigueira	2792	51	7	0
+Navegantes	101	2346	7	1
+Morretes	1523	2166	6	0
+Monte Castelo	538	769	6	1
+Matinhos	1168	2460	7	0
+Massaranduba	389	1992	6	1
+Mandirituba	1221	1674	7	0
+Mallet	1122	179	6	0
+Major Vieira	632	672	6	1
+Mafra	889	1195	7	1
+Luiz Alves	279	2067	6	1
+Lebon Régis	71	305	6	1
+Lapa	1230	1284	7	0
+José Boiteux	42	1372	6	1
+Joinville	696	2154	9	1
+Jaraguá do Sul	514	1933	8	1
+Jaguariaíva	2756	1291	7	0
+Jacupiranga	2308	2998	6	2
+Ivaí	1989	141	6	0
+Itararé	2887	1668	7	2
+Itapirapuã Paulista	2426	1829	6	2
+Itaperuçu	1780	1652	7	0
+Itapoá	883	2384	7	1
+Itaoca	2360	2157	5	2
+Itajaí	92	2338	8	1
+Itaiópolis	664	1094	7	1
+Irati	1533	349	7	0
+Iporanga	2414	2407	6	2
+Ipiranga	1976	416	6	0
+Indaial	102	1768	7	1
+Imbituva	1770	396	7	0
+Imbaú	2555	239	6	0
+Ilhota	100	2173	6	1
+Guaratuba	1117	2425	7	0
+Guaraqueçaba	1693	2671	6	0
+Guaramirim	527	1997	7	1
+Guapiara	2815	2467	6	2
+Guamiranga	1809	195	6	0
+Gaspar	69	2041	7	1
+Garuva	973	2145	6	1
+Fernandes Pinheiro	1587	453	6	0
+Eldorado	2480	2892	6	2
+Doutor Pedrinho	286	1517	5	1
+Curiúva	2968	542	6	0
+Curitiba	1572	1727	9	0
+Corupá	575	1757	6	1
+Contenda	1321	1463	6	0
+Colombo	1708	1776	8	0
+Cerro Azul	2176	1739	6	0
+Castro	2211	988	7	0
+Carambeí	2047	884	7	0
+Capão Bonito	2994	2651	7	2
+Canoinhas	823	610	7	1
+Campo Magro	1631	1549	7	0
+Campo Largo	1540	1470	8	0
+Campo do Tenente	1022	1317	6	0
+Campo Alegre	808	1734	6	1
+Campina Grande do Sul	1694	1945	7	0
+Cajati	2264	2877	7	2
+Bocaiúva do Sul	1794	1885	6	0
+Blumenau	81	1934	8	1
+Benedito Novo	217	1636	6	1
+Bela Vista do Toldo	727	536	6	1
+Barra Velha	368	2315	7	1
+Barra do Turvo	2244	2495	6	2
+Barra do Chapéu	2527	1976	6	2
+Balneário Barra do Sul	537	2387	0	1
+Balsa Nova	1416	1364	6	0
+Balneário Camboriú	9	2365	8	1
+Ascurra	45	1624	6	1
+Araucária	1407	1590	8	0
+Araquari	630	2278	7	1
+Arapoti	2842	1173	7	0
+Apiaí	2491	2157	7	2
+Antônio Olinto	1014	803	6	0
+Antonina	1571	2288	6	0
+Almirante Tamandaré	1675	1690	8	0
+Agudos do Sul	1008	1665	6	0
+Adrianópolis	2343	2009	6	0
+Pontal do Paraná	1326	2489	7	0
+Doutor Ulysses	2432	1580	6	0
+Fazenda Rio Grande	1343	1692	8	0
+Irineópolis	761	200	6	1
+Nova Campina	2879	2096	6	2
+Pinhais	1555	1807	8	0
+Quitandinha	1128	1502	6	0
+Ribeirão Grande	2901	2635	6	2
+Santa Terezinha	221	992	6	1
+São João do Itaperiú	382	2232	6	1
+Timbó Grande	385	326	6	1
+Tunas do Paraná	2026	1914	6	0
+Dona Emma	13	1277	6	1
+Vitor Meireles	118	1165	6	1
+Bom Sucesso de Itararé	2681	1856	5	2
+Residência Fuck	290	712	4	1
+Residencia Moacir PU5BHV	90	1635	6	1
+Itapoá	930	2383	0	1
+Pinhais	1582	1824	0	0

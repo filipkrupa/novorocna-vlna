@@ -1,0 +1,4 @@
+Al Kufrah
+At Tāj	205	2286	7	0
+Al Jawf	199	2291	7	0
+Tāzirbū	1673	73	6	0

@@ -1,0 +1,84 @@
+Ontario	Quebec
+Arnprior	433	1651	6	0
+Aumond	1500	2167	5	1
+Bancroft	58	143	6	0
+Bells Corners	316	2170	6	0
+Blackburn Hamlet	437	2435	6	0
+Blossom Park	349	2373	6	0
+Bouchette	1217	2034	4	1
+Bourget	435	2840	5	0
+Bridlewood	285	2143	7	0
+Bristol	532	1543	5	1
+Cantley	567	2217	6	1
+Carleton Place	133	1851	6	0
+Carp	350	1967	5	0
+Casselman	317	2917	5	0
+Chalk River	1017	551	5	0
+Chelsea	500	2217	6	1
+Clarence-Rockland	550	2709	7	0
+Clarendon	650	1484	5	1
+Cobden	633	1117	5	0
+Constance Bay	500	1917	5	0
+Deep River	1100	501	6	0
+Egan-Sud	1433	2001	4	1
+Eganville	533	901	5	0
+Elmvale Acres	397	2368	5	0
+Ferme-Neuve	1700	2551	5	1
+Fort-Coulonge	842	1261	5	1
+Gatineau	477	2298	8	1
+Glen Cairn	293	2120	6	0
+Gloucester	350	2367	8	0
+Greely	261	2439	6	0
+Hintonburg	404	2272	6	0
+Kanata	300	2084	7	0
+Kazabazua	950	1984	5	1
+Limoges	333	2751	5	0
+Lowertown	432	2307	6	0
+Maniwaki	1383	2034	6	1
+Metcalfe	233	2534	5	0
+Mississippi Mills	233	1801	6	0
+Mont-Laurier	1550	2501	6	1
+Munster	165	2060	5	0
+Nepean	336	2278	8	0
+New Edinburgh	441	2312	5	0
+Notre-Dame-du-Mont-Carmel	1017	2917	5	1
+Osgoode	149	2402	5	0
+Ottawa	411	2302	9	0
+Ottawa South	392	2313	8	0
+Otter Lake	850	1567	5	1
+Overbrook	427	2348	6	0
+Papineauville	617	2984	5	1
+Pembroke	817	884	6	0
+Petawawa	895	720	6	0
+Queenswood Heights	471	2494	6	0
+Renfrew	467	1317	6	0
+Richmond	183	2167	6	0
+Ripon	783	2901	5	1
+Rockcliffe Park	450	2317	5	0
+Russell	250	2634	6	0
+Saint-Alexandre	500	2251	5	1
+Saint-André-Avellin	717	2934	5	1
+Saint-Boniface	1500	2017	5	1
+Saint-Raphaël	1250	1984	5	1
+Sandy Hill	425	2321	6	0
+Shawville	600	1517	5	1
+Stittsville	250	2084	7	0
+Thorne	741	1610	4	1
+Thurso	600	2751	5	1
+Val-des-Monts	650	2334	6	1
+Vanier	440	2335	6	0
+Viscount Alexander Park	453	2369	6	0
+Wakefield	667	2167	5	1
+Winchester	83	2651	5	0
+Gracefield	1100	1951	5	1
+Aylmer	400	2194	7	1
+Buckingham	586	2579	6	1
+ByWard Market	427	2308	5	0
+Almonte	230	1804	6	0
+Orléans	457	2496	8	0
+Embrun	276	2727	6	0
+Le Plateau	435	2220	6	1
+Wendover	573	2872	5	0
+Fallingbrook	476	2516	7	0
+Denholm	813	2244	4	1
+Saint-Aimé-du-Lac-des-Îles	1406	2489	5	1

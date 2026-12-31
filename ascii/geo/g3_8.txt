@@ -1,0 +1,6 @@
+Eastern Darfur	Southern Darfur	Western Bahr al Ghazal
+Tullus	2090	530	7	1
+Burām	1858	1159	7	1
+El Daein	2462	2126	8	0
+Gereida	2275	1140	8	1
+Kafia Kingi	273	417	6	2

@@ -1,0 +1,7 @@
+Heilongjiang	Qinghai	Xinjiang
+Tomorlog	2256	312	0	1
+Qilanbulak	2386	157	0	2
+Mangnai Zhen	2386	156	6	1
+Huatugou	2255	868	7	1
+Gasi	2146	905	0	1
+Qimantage	1306	342	0	0

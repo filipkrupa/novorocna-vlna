@@ -1,0 +1,18 @@
+	Brava	Mosteiros	Santa Catarina do Fogo	São Filipe
+Nova Sintra	2871	2304	5	1
+Tongom	2925	2525	5	4
+São Filipe	2896	2504	6	4
+Relva	2977	2702	5	2
+Patim	2873	2574	5	4
+Galinheiros	2999	2556	4	4
+Furna	2887	2319	4	1
+Cova Figueira	2891	2707	5	3
+Lomba	2969	2550	4	0
+Santo António	2944	2520	4	4
+Santa Filomena	2896	2511	5	4
+Ribeira Filipe	2987	2569	4	4
+Ponta Verde	2982	2540	5	4
+Centro Histórico	2895	2501	5	4
+Lem de Cima	2896	2503	4	4
+Lem Rural	2882	2301	4	1
+Tomé Barraz	2857	2274	4	1

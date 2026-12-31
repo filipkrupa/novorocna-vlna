@@ -1,0 +1,11 @@
+	Acklins	Crooked Island and Long Cay	Long Island	Mayaguana	Rum Cay
+Port Nelson	2650	158	3	5
+Masons Bay	1544	1122	0	1
+Colonel Hill	1755	796	4	2
+Clarence Town	2100	17	5	3
+Abraham’s Bay	1367	2033	4	4
+The Bight Settlements	780	2796	5	0
+Five Cays Settlement	757	2732	5	0
+Blue Hills Settlements	807	2723	5	0
+Wheeland	814	2718	5	0
+Providenciales	783	2748	7	0

@@ -1,0 +1,9 @@
+Bas-Uele	Basse-Kotto	Mbomou	Nord-Ubangi
+Gbadolite	1279	3	7	3
+Bondo	815	2687	6	0
+Ouango	1313	1555	6	2
+Mobaye	1319	179	6	1
+Kembé	1623	886	6	1
+Gambo	1648	1263	6	2
+Bangassou	1741	1818	7	2
+Alindao	2027	209	7	1

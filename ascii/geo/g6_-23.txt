@@ -1,0 +1,157 @@
+Adjuntas	Aguada	Aguadilla	Aguas Buenas	Aibonito	Arecibo	Arroyo	Añasco	Barceloneta	Barranquitas	Bayamón	Cabo Rojo	Caguas	Camuy	Cataño	Cayey	Ciales	Cidra	Coamo	Comerío	Corozal	Dorado	Florida	Guayama	Guayanilla	Guaynabo	Hatillo	Hormigueros	Isabela	Jayuya	Juana Díaz	La Altagracia Province	La Romana	Lajas	Lares	Las Marías	Manatí	Maricao	Mayagüez	Moca	Morovis	Naranjito	Orocovis	Patillas	Peñuelas	Ponce	Quebradillas	Rincón	Sabana Grande	Salinas	San Germán	San Juan	San Sebastián	Santa Isabel	Toa Alta	Toa Baja	Trujillo Alto	Utuado	Vega Alta	Vega Baja	Villalba	Yauco
+San Rafael del Yuma	430	326	6	31
+Salvaleón de Higüey	615	292	8	31
+Punta Cana	582	596	8	31
+Otra Banda	650	337	6	31
+La Romana	423	34	8	32
+Guaymate	588	21	6	32
+Boca de Yuma	378	391	5	31
+Aceitunas	443	1935	5	39
+Adjuntas	163	2278	6	0
+Aguada	379	1812	6	1
+Aguadilla	427	1846	6	2
+Aguas Buenas	257	2897	6	3
+Aguilita	23	2465	6	30
+Aibonito	140	2734	6	4
+Añasco	283	1860	6	7
+Animas	445	2365	5	5
+Arecibo	472	2284	7	5
+Bairoa	259	2960	5	12
+Bajadero	427	2317	6	5
+Barahona	351	2555	5	40
+Barceloneta	451	2461	7	8
+Barranquitas	187	2694	5	9
+Bayamón	399	2844	8	10
+Bayamon	178	2887	5	17
+Betances	30	1865	5	11
+Boquerón	27	1831	5	11
+Brenas	467	2659	5	58
+Bufalo	418	2427	5	8
+Caban	443	1864	6	2
+Cabo Rojo	87	1854	6	11
+Cacao	437	2063	5	46
+Caguas	234	2951	7	12
+Campanilla	421	2763	6	55
+Camuy	484	2155	6	13
+Candelaria	404	2791	6	55
+Candelaria Arenas	417	2783	6	55
+Capitanejo	15	2466	5	30
+Carrizales	482	2210	5	26
+Cataño	441	2882	7	14
+Cayey	112	2834	6	15
+Cayuco	291	2261	5	57
+Ceiba	446	2649	6	58
+Ciales	336	2531	5	16
+Cidra	176	2839	6	17
+Coamo	80	2642	6	18
+Coco	7	2741	6	49
+Comerío	218	2774	6	19
+Corcovado	459	2224	5	26
+Corozal	341	2683	6	20
+Coto Laurel	50	2449	5	45
+Coto Norte	431	2558	5	59
+Dorado	459	2732	6	21
+El Ojo	4	2608	5	53
+Eleanor Roosevelt	416	2936	6	51
+Espino	276	1881	5	7
+Estancias de Florida	367	2430	6	22
+Florida	362	2439	6	22
+Franquez	340	2572	5	40
+G. L. Garcia	127	2896	5	15
+Galateo	362	2741	5	54
+Garrochales	454	2434	5	8
+Guayabal	81	2499	5	30
+Guayanilla	19	2208	6	24
+Guaynabo	357	2889	7	25
+H. Rivera Colon	348	2726	5	54
+Hatillo	486	2175	6	26
+Hato Arriba	356	1966	5	52
+Hormigueros	140	1873	6	27
+Imbery	437	2448	5	8
+Ingenio	442	2774	6	55
+Isabela	501	1976	6	28
+Jayuya	219	2408	5	29
+Juana Díaz	52	2493	6	30
+Juncal	314	2081	5	52
+La Alianza	397	2398	5	5
+La Luisa	449	2490	5	36
+La Playa	287	1813	5	7
+La Plena	47	2795	5	49
+Lajas	50	1941	6	33
+Lares	295	2123	6	34
+Las Marias	293	1854	5	7
+Las Marías	252	2008	5	35
+Las Ollas	14	2579	5	53
+Levittown	450	2818	7	55
+Liborio Negron Torres	43	2058	5	48
+Lluveras	38	2095	5	48
+Los Llanos	55	2594	5	18
+Luis Llorens Torres	57	2473	5	30
+Luyando	364	1843	5	1
+Magas Arriba	17	2231	5	24
+Manatí	427	2508	6	36
+Mariano Colón	23	2668	5	18
+Maricao	181	2020	5	37
+Marueño	58	2344	5	45
+Miranda	387	2616	5	59
+Moca	395	1887	6	39
+Monserrate	437	2640	5	59
+Monte Grande	87	1893	5	11
+Mora	463	1967	5	28
+Morovis	326	2593	5	40
+Mucarabones	391	2784	5	54
+Mayagüez	201	1860	7	38
+Naranjito	301	2755	5	41
+Olimpo	2	2892	5	23
+Orocovis	227	2609	5	42
+Pájaros	369	2783	6	54
+Pajonal	382	2444	5	22
+Palmarejo	68	2675	5	18
+Palmarejo	40	1923	5	33
+Palomas	232	2744	5	19
+Palomas	14	2127	5	61
+Parcelas La Milagrosa	171	2812	5	17
+Parcelas Nuevas	140	2828	5	17
+Pastos	118	2741	5	4
+Patillas	6	2984	6	43
+Peñuelas	56	2278	6	44
+Piedra Gorda	430	2112	5	13
+Ponce	10	2376	8	45
+Puerto Real	75	1813	6	11
+Quebrada	357	2168	5	13
+Quebradillas	474	2061	6	46
+Rafael Capo	407	2218	5	26
+Rafael Gonzalez	427	2213	5	26
+Rafael Hernandez	471	1921	5	2
+Rincón	340	1750	5	47
+Río Cañas Abajo	38	2532	5	30
+Río Lajas	395	2732	5	21
+Sabana	461	2641	5	59
+Sabana Eneas	86	1919	5	50
+Sabana Grande	78	2040	6	48
+Sabana Hoyos	434	2386	5	5
+Sabana Seca	427	2815	6	55
+San Antonio	492	1901	5	2
+San Antonio	449	2697	6	21
+San Antonio	440	2069	5	46
+San Germán	82	1955	6	50
+San José	398	2744	5	55
+San Juan	466	2894	8	51
+San Sebastián	337	2010	6	52
+Santa Clara	215	2868	5	3
+Santo Domingo	63	2248	5	44
+Stella	322	1753	5	47
+Sumidero	219	2871	5	3
+Tallaboa Alta	51	2300	5	44
+Tiburones	432	2419	4	8
+Tierras Nuevas Poniente	462	2511	5	36
+Toa Alta	388	2752	6	54
+Toa Baja	444	2740	5	55
+Trujillo Alto	355	2993	7	56
+Utuado	266	2300	6	57
+Vázquez	66	2761	5	49
+Vega Alta	412	2669	6	58
+Vega Baja	444	2612	7	59
+Villalba	127	2508	6	60
+Yauco	35	2150	7	61
+Yaurel	27	2943	5	6

@@ -1,0 +1,99 @@
+Hawke's Bay Region	Manawatu-Wanganui	Marlborough	Taranaki Region	Wellington Region
+Whakatu	2400	2883	4	0
+Whakarongo	1667	1667	5	1
+Wellington	713	776	8	4
+Waverley	2233	633	5	3
+Whanganui	2067	1050	7	1
+Wallaceville	867	1050	5	4
+Waiouru	2522	1668	5	1
+Wainuiomata	733	950	7	4
+Waikawa	733	50	5	2
+Waikanae	1117	1067	6	4
+Wadestown	733	767	6	4
+Tokomaru	1527	1509	4	1
+Titahi Bay	900	833	6	4
+Te Horo	1200	1100	4	4
+Te Awanga	2367	2983	5	0
+Takapau	1967	2350	4	0
+Silverstream	850	1000	5	4
+Seddon	333	83	4	2
+Sanson	1780	1424	4	1
+Rongotea	1707	1425	4	1
+Raumati Beach	1083	983	6	4
+Ratapiko	2800	317	4	3
+Pukerua Bay	967	900	5	4
+Porirua	867	850	7	4
+Plimmerton	917	867	5	4
+Pauatahanui	900	917	5	4
+Paremata	883	867	5	4
+Paraparaumu	1083	1017	7	4
+Palmerston North	1644	1611	7	1
+Paekakariki	1015	954	5	4
+Otane	2117	2633	4	0
+Otaki Beach	1250	1117	5	4
+Onekawa	2491	2890	6	0
+Ohariu	800	767	5	4
+Normanby	2467	283	5	3
+Ngaio	750	774	6	4
+New Plymouth	2933	83	7	3
+Napier	2507	2912	7	0
+Moturoa	2936	36	6	3
+Moawhango	2420	1862	4	1
+Mangorei	2850	83	5	3
+Manaia	2450	133	5	3
+Lower Hutt	783	917	8	4
+Kopuaranga	1167	1667	5	4
+Kilbirnie	682	795	6	4
+Khandallah	755	794	6	4
+Kelvin Grove	1671	1645	6	1
+Karori	716	741	6	4
+Judgeford	883	933	5	4
+Johnsonville	779	803	6	4
+Jerusalem	2450	1067	5	1
+Himatangi	1609	1315	4	1
+Heretaunga	850	1033	5	4
+Havelock North	2333	2883	6	0
+Haumoana	2396	2946	5	0
+Hastings	2362	2849	7	0
+Halcombe	1857	1494	4	1
+Gladstone	917	1650	5	4
+Foxton Beach	1536	1227	5	1
+Fitzroy	2950	100	5	3
+Clive	2417	2917	5	0
+Castlepoint	1100	2217	5	4
+Bunnythorpe	1717	1633	5	1
+Bulls	1825	1385	5	1
+Brooklyn	694	763	6	4
+Bell Block	2967	150	6	3
+Bay View	2580	2867	5	0
+Ashhurst	1709	1755	5	1
+Aokautere	1633	1667	5	1
+Eltham	2571	300	5	3
+Hawera	2408	283	6	3
+Patea	2242	483	5	3
+Foxton	1527	1286	6	1
+Levin	1367	1275	7	1
+Otaki	1242	1150	6	4
+Eastbourne	700	900	5	4
+Waipawa	588	1515	5	4
+Masterton	1040	1657	7	4
+Waitara	2998	238	6	3
+Inglewood	2842	180	6	3
+Stratford	2662	284	6	3
+Marton	1931	1378	6	1
+Raetihi	2571	1277	5	1
+Ohakune	2592	1400	5	1
+Aotea	2372	1310	6	4
+Shannon	1452	1420	5	1
+Greytown	922	1460	5	4
+Carterton	982	1530	6	4
+Martinborough	792	1430	5	4
+Featherston	892	1320	5	4
+Taihape	2322	1798	5	1
+Pahiatua	1547	1841	5	1
+Woodville	1663	1867	5	1
+Picton	709	8	6	2
+Newtown	689	779	6	4
+Mount Victoria	703	794	6	4
+Upper Hutt	862	1050	7	4
+Dannevirke	1795	2101	6	1

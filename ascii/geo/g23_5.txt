@@ -1,0 +1,6 @@
+Nordland	Troms
+Myre	106	963	5	0
+Finnsnes	230	2981	6	1
+Berg	450	2250	5	1
+Andenes	314	1119	5	0
+Brøstadbotn	89	2695	0	1

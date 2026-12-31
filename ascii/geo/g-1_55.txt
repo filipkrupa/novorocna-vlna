@@ -1,0 +1,16 @@
+Aiwo District	Anabar District	Anetan District	Anibare District	Baiti District	Boe District	Buada District	Denigomodu District	Ewa District	Ijuw District	Meneng District	Nibok District	Uaboe District	Yaren District
+Yangor	2465	1910	5	0
+Uaboe	2486	1924	4	12
+Ronave	2496	1943	5	2
+Baiti	2492	1929	5	4
+Ijuw	2479	1958	4	9
+Arubo	2495	1932	4	8
+Anibare	2472	1952	4	3
+Anabar	2492	1953	4	1
+Yaren	2449	1925	5	13
+Arijejen	2475	1912	5	0
+Arenibek	2467	1924	5	6
+Boe	2459	1913	5	5
+Menen	2455	1949	5	10
+Nibok	2482	1921	4	11
+Denigomodu	2474	1913	5	7

@@ -1,0 +1,62 @@
+Kelantan	Negeri Sembilan	Pahang	Terengganu
+Jerantut	936	363	7	2
+Maran	586	773	8	2
+Cukai	1250	1417	7	3
+Kemasik	1426	1454	6	3
+Kuala Lipis	1184	47	6	2
+Dungun	1775	1416	7	3
+Paka	1637	1437	7	3
+Kertih	1514	1448	7	3
+Kuala Terengganu	2330	1141	8	3
+Marang	2206	1206	7	3
+Ajil	2083	1086	6	3
+Pekan	484	1400	7	2
+Nenasi	137	1444	4	2
+Bukit Ibam	164	978	5	2
+Karak	400	33	6	2
+Mentakab	485	348	7	2
+Temerluh	451	418	7	2
+Kuala Geris	2383	67	5	0
+Dabong	2377	10	5	0
+Sungai Lembing	918	1036	6	2
+Kuantan	808	1326	9	2
+Kuala Pahang	532	1462	6	2
+Gambang	707	1100	5	2
+Melor	2966	294	6	0
+Ketereh	2957	248	0	0
+Pulai Chondong	2871	232	0	0
+Pasir Puteh	2833	400	8	0
+Cherang Ruku	2871	495	6	0
+Tanah Merah	2800	150	7	0
+Kuala Krai	2531	199	8	0
+Kuala Besut	2833	555	5	3
+Jertih	2734	490	6	3
+Kampong Tok Bali	2892	484	6	0
+Kampung Telaga Papan	2763	639	5	3
+Kampong Pangkal Kalong	2917	217	7	0
+Bandar Permaisuri	2522	749	5	3
+Kampung Kuala Besut	2833	551	5	3
+Kampung Perak	868	586	7	2
+Bandar Al-Muktafi Billah Shah	1611	1209	6	3
+Kampung Batu Sembilan Luar	1349	1394	5	3
+Neram Satu	1013	1277	5	3
+Kemajuan Tanah Bukit Goh	913	1257	6	2
+Kemajuan Tanah Sungai Pancing Timur	818	1199	5	2
+FELDA Bukit Damar	540	119	5	2
+Kemajuan Tanah Sungai Pancing Selatan	787	1168	5	2
+Kampung Simpang Durian	101	222	5	1
+Kemajuan Tanah Tembangau	32	523	6	2
+Muadzam Shah	63	1089	6	2
+Kampung Teh	961	347	6	2
+Kampung Gedung Siam	694	963	5	2
+Kampung Ladang Sawit Lepar	583	1096	5	2
+Kemajuan Tanah Bukit Kepayang	323	579	5	2
+Kemajuan Tanah Sebertak	256	597	5	2
+Kemajuan Tanah Tementi	271	608	6	2
+Kemajuan Tanah Rentam	268	623	6	2
+Kemayan	136	362	6	2
+Kemajuan Tanah Sungai Pancing Utara	838	1160	5	2
+Kuala Nerus	2373	1021	7	3
+FELDA Kemansul	286	226	5	2
+Ketengah Jaya	1572	1319	6	3
+FELDA Chini	375	943	6	2

@@ -1,0 +1,22 @@
+Mato Grosso	Santa Cruz Department
+San Matías	1640	1600	6	1
+Puerto Quijarro	217	2233	6	1
+Porto Estrela	2676	2773	5	0
+Porto Esperidião	2147	1540	6	0
+Pontes e Lacerda	2774	665	7	0
+Vila Bela da Santíssima Trindade	2992	49	6	0
+Cáceres	1929	2321	7	0
+Barra do Bugres	2928	2819	7	0
+Araputanga	2529	1647	6	0
+Curvelândia	2398	2077	6	0
+Figueirópolis dOeste	2555	1260	5	0
+Indiavaí	2506	1427	5	0
+Jauru	2658	1134	6	0
+Lambari d'Oeste	2677	1996	7	0
+Rio Branco	2759	1884	6	0
+Salto do Céu	2870	1873	5	0
+Vale de São Domingos	2702	933	5	0
+São José dos Quatro Marcos	2379	1824	6	0
+Mirassol d'Oeste	2324	1910	7	0
+Reserva do Cabaçal	2878	1617	5	0
+Glória d’Oeste	2231	1690	5	0

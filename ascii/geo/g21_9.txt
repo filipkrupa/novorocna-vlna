@@ -1,0 +1,25 @@
+Kainuu	North Karelia	North Ostrobothnia	North Savo
+Vuokatti	1145	1282	6	0
+Vieremä	750	17	5	3
+Varpaisjärvi	359	755	5	3
+Valtimo	667	1800	5	1
+Taivalkoski	2567	1250	5	2
+Suomussalmi	1887	1908	6	0
+Sotkamo	1133	1417	6	0
+Sonkajärvi	667	517	5	3
+Siilinjärvi	83	667	7	3
+Ristijärvi	1500	1217	5	0
+Rautavaara	483	1300	5	3
+Puolanka	1867	667	5	0
+Paltamo	1417	833	5	0
+Nurmes	542	2140	6	1
+Nilsiä	207	1082	6	3
+Maaninka	155	299	5	3
+Lapinlahti	367	400	6	3
+Kuusamo	2964	2189	6	2
+Kuhmo	1133	2517	6	0
+Kajaani	1227	728	7	0
+Juuka	233	2250	6	1
+Juankoski	65	1329	6	3
+Iisalmi	559	191	7	3
+Hyrynsalmi	1667	1533	5	0

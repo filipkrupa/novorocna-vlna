@@ -1,0 +1,7 @@
+Beni Abbes	Béchar	Naama	Oriental
+Béni Abbès	133	834	6	0
+Béchar	1617	783	8	1
+Aïn Sefra	2750	2417	7	2
+Abadla	1019	276	6	1
+Figuig	2109	1771	6	3
+Bouarfa	2534	1038	7	3

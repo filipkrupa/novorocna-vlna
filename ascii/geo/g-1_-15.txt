@@ -1,0 +1,36 @@
+Maranhão
+Tutóia	238	2726	7	0
+São Vicente Ferrer	106	120	7	0
+São Luís	470	697	9	0
+São José de Ribamar	444	940	8	0
+São João Batista	45	193	7	0
+São Bento	304	179	7	0
+Santo Amaro do Maranhão	496	1749	0	0
+Rosário	60	751	7	0
+Primeira Cruz	490	1562	6	0
+Peri Mirim	422	146	6	0
+Paulino Neves	281	2467	6	0
+Morros	136	961	6	0
+Mirinzal	935	216	6	0
+Icatu	224	934	7	0
+Humberto de Campos	402	1539	7	0
+Guimarães	867	399	6	0
+Cururupu	1172	132	7	0
+Cajapió	119	325	6	0
+Cachoeira Grande	70	946	0	0
+Bequimão	551	218	7	0
+Barreirinhas	244	2174	7	0
+Bacurituba	294	262	6	0
+Axixá	163	947	6	0
+Alcântara	596	583	6	0
+Água Doce do Maranhão	159	2888	6	0
+Bacabeira	29	684	6	0
+Cedral	1000	464	6	0
+Central do Maranhão	801	174	6	0
+Olinda Nova do Maranhão	2	3	6	0
+Paço do Lumiar	468	892	8	0
+Palmeirândia	355	105	7	0
+Porto Rico do Maranhão	1140	414	6	0
+Presidente Juscelino	72	935	6	0
+Raposa	577	897	7	0
+Atins	430	2258	5	0

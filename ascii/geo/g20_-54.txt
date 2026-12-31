@@ -1,0 +1,5 @@
+Alaska
+Kwethluk	810	575	5	0
+Akiachak	909	569	4	0
+Aniak	1578	2478	4	0
+Bethel	792	244	6	0

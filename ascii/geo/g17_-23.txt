@@ -1,0 +1,5 @@
+Newfoundland and Labrador	Quebec
+Fermont	1794	1916	5	1
+Godefroy	750	918	5	1
+Labrador City	1946	2089	6	0
+Wabush	1900	2135	5	0

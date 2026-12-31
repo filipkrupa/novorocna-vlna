@@ -1,0 +1,29 @@
+Michigan	Ontario	Wisconsin
+Sault Ste. Marie	1517	2667	7	1
+Wawa	2989	2226	5	1
+Alanson	444	2213	5	0
+Atlanta	5	2856	5	0
+Bay Shore	358	1903	5	0
+Boyne City	217	1986	6	0
+Central Lake	70	1735	5	0
+Charlevoix	318	1742	5	0
+Cheboygan	647	2526	6	0
+East Jordan	158	1876	5	0
+Gaylord	28	2325	5	0
+Harbor Springs	432	2008	5	0
+Horton Bay	284	1921	4	0
+Indian River	413	2387	5	0
+Leland	23	1240	4	0
+Mackinaw City	778	2270	5	0
+Manistique	958	754	5	0
+Munising	1411	351	5	0
+Newberry	1355	1490	5	0
+Northport	131	1383	4	0
+Onaway	358	2776	5	0
+Pellston	553	2215	5	0
+Petoskey	373	2045	6	0
+Saint Ignace	866	2272	5	0
+Sault Ste. Marie	1495	2655	6	0
+Vanderbilt	143	2340	4	0
+Washington	395	68	5	2
+Bay Harbor	364	1918	6	0

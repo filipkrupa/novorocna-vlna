@@ -1,0 +1,41 @@
+Newfoundland and Labrador
+Arnold's Cove	2769	13	5	0
+Avondale	2417	802	4	0
+Bay Bulls	2317	1185	5	0
+Bay Roberts	2600	735	6	0
+Blaketown	2483	435	4	0
+Brigus	2535	791	4	0
+Carbonear	2739	773	6	0
+Clarke's Beach	2542	716	5	0
+Colliers	2453	769	4	0
+Conception Bay South	2500	1002	7	0
+Conception Harbour	2443	782	4	0
+Cupids	2550	785	4	0
+Dildo	2567	452	5	0
+Flatrock	2700	1285	5	0
+Goulds	2455	1224	6	0
+Green's Harbour	2633	502	4	0
+Harbour Grace	2686	767	5	0
+Harbour Main-Chapel's Cove-Lakeview	2417	835	5	0
+Heart's Delight-Islington	2767	519	4	0
+Holyrood	2383	869	5	0
+Logy Bay-Middle Cove-Outer Cove	2633	1319	5	0
+Mount Pearl	2517	1219	7	0
+Norman's Cove-Long Cove	2567	329	4	0
+North River	2544	690	4	0
+Paradise	2529	1119	7	0
+Petty Harbour-Maddox Cove	2469	1295	5	0
+Placentia	2233	35	5	0
+Portugal Cove-St. Phillip’s	2629	1152	6	0
+Pouch Cove	2767	1235	5	0
+Salmon Cove	2783	835	5	0
+South River	2523	721	4	0
+Spaniard's Bay	2617	719	5	0
+Torbay	2667	1269	6	0
+Upper Island Cove	2650	785	5	0
+Victoria	2767	769	5	0
+Wabana	2633	1052	5	0
+Whitbourne	2417	469	5	0
+Witless Bay	2283	1169	5	0
+St. John's	2565	1291	8	0
+Port de Grave	2587	788	5	0

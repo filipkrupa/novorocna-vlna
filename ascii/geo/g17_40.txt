@@ -1,0 +1,14 @@
+Amur Oblast	Heilongjiang	Inner Mongolia	Zabaykalskiy (Transbaikal) Kray
+Mohe	1971	2526	0	1
+Tuqiang	1900	2767	7	1
+Qiqian	1184	763	0	2
+Niu’erhe	557	1746	0	2
+Mo’er Daoga	259	771	0	2
+Mangui	1041	2066	0	2
+Jinhe	338	1489	0	2
+Gulian	1952	2341	5	1
+Aoluguya Ewenke Minzu	1176	2079	0	2
+Alongshan	698	1866	0	2
+Enhe Hada	2319	1434	0	2
+Yerofey Pavlovich	2961	1958	6	0
+Amazar	2856	872	5	3

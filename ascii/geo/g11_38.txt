@@ -1,0 +1,128 @@
+Anhui	Henan	Jiangsu	Shandong
+Heqiao	1453	2900	7	2
+Fanlou	1481	2852	7	2
+Hekou	1578	2814	7	2
+Songlou	1572	2602	7	2
+Sunlou	1667	2583	7	2
+Zhuzhai	1761	2814	7	2
+Zhaozhuang	1739	2456	7	2
+Anguo	1831	2819	7	2
+Shizhai	1806	2639	7	2
+Zoucheng	2401	2966	9	3
+Zhoukou	615	650	8	1
+Zhecheng Chengguanzhen	1105	1318	0	1
+Zhaoge	2608	194	0	1
+Zhangzhai	1617	2950	7	2
+Yuncheng	2598	1935	0	3
+Yucheng	1929	2465	7	3
+Yigou	2811	317	7	1
+Yanzhou	2553	2829	8	3
+Yanling	1099	186	0	1
+Yanjin	2147	194	0	1
+Yangtun	1883	2883	7	2
+Yancheng	598	9	0	1
+Xun Xian	2676	543	0	1
+Xiping	381	14	0	1
+Wacheng Neighborhood	783	517	7	1
+Chezhan	1403	2024	0	1
+Xiayi Chengguanzhen	1237	2116	0	1
+Wenshang	2727	2496	7	3
+Weishi	1415	182	0	1
+Tongxu	1487	463	0	1
+Tangzhai	1433	2591	7	0
+Tangyin	2921	358	0	1
+Taikang	1065	846	0	1
+Taihe Chengguanzhen	166	1649	0	0
+Suzhou	636	2979	9	0
+Sui Xian Chengguanzhen	1448	1044	0	1
+Suixi	891	2775	7	0
+Suiping	147	4	0	1
+Shunhe	1842	2557	7	2
+Shouxian	1846	2459	7	2
+Shenqiu	402	1078	0	1
+Shancheng	1795	2082	7	3
+Shangshui	550	601	0	1
+Shangqiu	1414	1656	9	1
+Shangcai	268	269	0	1
+Runan	0	346	7	1
+Qufu	2597	2991	7	3
+Qi Xian	1555	770	0	1
+Qishan	1633	2800	7	2
+Qingfeng	2904	1105	0	1
+Puyang Chengguanzhen	2706	1028	8	1
+Peicheng	1736	2925	8	2
+Ningyang	2764	2791	7	3
+Ningling Chengguanzhen	1450	1317	0	1
+Neihuang	2953	897	0	1
+Duji	998	2828	0	0
+Minquan Chengguanzhen	1664	1133	0	1
+Mengcheng Chengguanzhen	266	2566	7	0
+Xiguan	867	1467	0	1
+Luohe	574	33	9	1
+Lulou	1717	2767	7	2
+Longgu	1903	2807	7	2
+Longcheng	1184	2951	0	0
+Lixin Chengguanzhen	143	2227	0	0
+Linquan Chengguanzhen	85	1290	0	0
+Liangzhai	1500	2750	7	2
+Lankao	1827	816	0	1
+Kaifeng	1799	307	9	1
+Juye	2387	2072	7	3
+Juancheng	2562	1501	0	3
+Weihui	2407	59	0	1
+Xiangcheng	447	896	0	1
+Jishui	733	1400	7	1
+Jining	2405	2581	9	3
+Jieshou	263	1361	8	0
+Jiaxiang	2408	2352	0	3
+Huashan	1630	2736	7	2
+Huankou	1870	2670	7	2
+Huangji	1433	2983	7	2
+Huaiyang	750	879	0	1
+Huaidian	433	1033	7	1
+Huaibei	974	2792	9	0
+Liangshan	2803	2097	0	3
+Heze	2239	1474	9	3
+Hebi	2732	286	9	1
+Yutai	2003	2645	0	3
+Guoyang Chengguanzhen	505	2231	0	0
+Fugou	1060	395	0	1
+Fengcheng	1704	2587	8	2
+Fengqiu	2040	416	0	1
+Dongping	2935	2444	0	3
+Dongming Chengguanzhen	2291	1090	0	3
+Dingtao	2074	1566	7	3
+Datun	1809	2902	8	2
+Daokou	2569	516	7	1
+Dangcheng	1428	2377	0	0
+Dancheng	644	1182	7	1
+Chengwu	1954	1884	0	3
+Changyuan	2200	676	0	1
+Changdian	1776	2583	7	2
+Bozhou	877	1770	9	0
+Zhongyuanlu	2780	1071	0	1
+Yangying	2818	1948	0	3
+Lingcheng	2534	2918	0	3
+Zhoucheng	2912	2312	7	3
+Ganhechen	558	20	0	1
+Dizhuang	565	70	0	1
+Mudan	2246	1433	0	3
+Puyang	2756	1044	9	1
+Fan Xian	2857	1502	0	1
+Chengguan	2309	1119	0	3
+Yanji	965	2451	0	1
+Changyuan County	2212	735	0	1
+Dashahe	1538	2625	7	2
+Wanggou	1671	2492	7	2
+Rencheng	2415	2583	0	3
+Jing'an	1496	2922	7	2
+Qibin	2739	286	0	1
+Shancheng	2897	181	0	1
+Heshan	2974	150	0	1
+Zhaoling	570	54	0	1
+Yuanhui	566	28	0	1
+Yuwangtai	1774	343	0	1
+Longting	1813	324	0	1
+Shunhe	1801	366	0	1
+Gulou	1793	341	0	1
+Chuanhui	626	649	0	1

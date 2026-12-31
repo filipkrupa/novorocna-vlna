@@ -1,0 +1,10 @@
+Roraima
+Caracaraí	1816	1872	7	0
+Boa Vista	2820	2327	8	0
+Alto Alegre	2896	1502	7	0
+Cantá	2610	2403	6	0
+Iracema	2182	1959	6	0
+Mucajaí	2440	2089	6	0
+Rorainópolis	946	2582	7	0
+São Luiz	1010	2957	6	0
+Alto Alegre	2989	1691	0	0

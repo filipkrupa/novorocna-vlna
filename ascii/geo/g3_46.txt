@@ -1,0 +1,4 @@
+Yap State
+Rumung	622	154	0	0
+Fais	766	2520	4	0
+Colonia	516	122	6	0

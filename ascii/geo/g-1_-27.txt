@@ -1,0 +1,292 @@
+Azuay	Bolívar	Canar	Chimborazo Province	Cotopaxi	Guayas	Los Ríos	Manabí	Morona-Santiago Province	Napo	Pastaza Province	Pichincha	Santa Elena	Santo Domingo de los Tsáchilas	Tungurahua Province
+Zuña	812	2641	0	8
+Zumbahua	2039	2102	0	4
+Yaruquíes	1311	2324	0	3
+Yaruquí	2835	2684	0	11
+Yanayacu	1566	2335	0	14
+Yaguachi Nuevo	902	1307	7	5
+Vinces	1444	1248	7	6
+Ventanas	1557	1537	7	6
+El Empalme	1955	1362	7	5
+Valencia	2047	1645	6	6
+Tumbaco	2785	2599	0	11
+Tosagua	2214	765	6	7
+Toacaso	2243	2313	0	4
+Tixán	848	2197	0	3
+Tisaleo	1651	2331	0	14
+Tenguel	5	1208	0	5
+Tayuza	302	2761	0	8
+Tanicuchí	2219	2362	0	4
+Tababela	2814	2656	0	11
+Suscal	563	1948	0	2
+Sucúa	543	2829	6	8
+Sucre	1720	582	6	7
+Sucre	1736	2505	0	14
+Sinincay	149	1985	0	0
+Simón Bolívar	815	641	0	5
+Simón Bolívar	998	1515	0	5
+Simiatug	1708	2039	0	1
+Sigchos	2295	2111	0	4
+Villa La Unión	1298	2227	0	3
+Sibambe	774	2109	0	3
+Shell	1495	2937	0	10
+Sevilla Don Bosco	684	2899	0	8
+Saquisilí	2160	2333	6	4
+San Vicente	2410	593	0	7
+Santo Domingo de los Colorados	2746	1824	8	13
+Santiago	1300	2000	0	1
+Santa Rosa de Flandes	363	1353	0	5
+Santa Rosa	1718	2336	0	14
+Santa Lucía	817	1000	6	5
+Santa Lucía	1284	1014	0	5
+Santa Fé	1386	1988	0	1
+Santa Elena	773	142	7	12
+Santa Ana de Vuelta Larga	1792	629	6	7
+San Simón	1359	2010	0	1
+San Miguelito	1796	2462	0	14
+San Miguel	1954	2410	6	4
+San Miguel de Bolívar	1291	1958	6	1
+San Mateo	2040	189	0	7
+San Luis	1291	2355	0	3
+San Lorenzo	1324	2003	0	1
+San Juan de Pastocalle	2273	2365	0	4
+San Juan	1333	1233	6	6
+San Juan	1373	1440	0	6
+San Juan	1366	2217	0	3
+San José del Tambo	1044	1764	0	1
+San José de Ancón	1240	231	0	12
+San Isidro de Patulú	1414	2310	0	3
+San Isidro	2621	814	0	7
+Sangolquí	2666	2548	6	11
+San Carlos	1884	1564	0	6
+San Antonio de Bayushig	1451	2480	0	3
+San Andrés	1408	2298	0	3
+Samborondón	1039	1274	7	5
+El Salitre	1170	1182	0	5
+Salinas	785	48	7	12
+Salango	1408	157	0	7
+Sabanilla	1157	778	0	5
+Rocafuerte	2076	550	6	7
+Ríochico	2005	583	0	7
+Riobamba	1335	2341	8	3
+Ricaurte	138	2036	0	0
+Ricaurte	1429	1532	0	6
+Ricaurte	2417	959	0	7
+Quisapincha	1765	2315	0	14
+Quito	2770	2475	9	11
+Quimiag	1342	2433	0	3
+Quevedo	1971	1537	8	6
+Quero	1619	2392	0	14
+Puyo	1508	2997	7	10
+Punín	1234	2343	0	3
+Pungalá	1183	2407	0	3
+Pujilí	2042	2304	6	4
+Puerto Pechiche	1574	1440	0	6
+Puerto López	1441	191	0	7
+Puerto Limón	2612	1627	0	13
+Puerto de Cayo	1651	261	0	7
+Puela	1485	2493	0	3
+Pueblo Viejo	1449	1466	0	6
+Pueblo Nuevo	1791	931	0	7
+Valle de La Virgen	1260	804	0	5
+Posorja	291	753	7	5
+Portoviejo	1942	549	8	7
+Pomasqui	2946	2546	7	11
+Playas	368	612	7	5
+Pimocha	1167	1392	0	6
+Píllaro	1826	2449	6	14
+San Bartolomé de Pinllo	1702	2273	0	14
+Picoazá	1964	507	0	7
+Penipe	1434	2468	0	3
+Pelileo	1669	2455	6	14
+Pedro Pablo Gómez	1373	439	0	7
+Pedro Carbo	1184	766	7	5
+Paute	220	2238	0	0
+San Gerardo de Pacaicaguán	1361	2384	0	3
+Papallacta	2623	2858	0	9
+Palmira	918	2269	0	3
+Pallatanga	1001	2034	0	3
+Palestina	1063	1286	6	5
+Palestina	1372	1021	0	5
+Palenque	1562	1243	6	6
+Paján	1447	572	6	7
+Paccha	101	2065	0	0
+Oyacachi	2787	2912	0	9
+Olmedo	1605	789	0	7
+Nulti	83	2150	6	0
+Nono	2933	2423	0	11
+Noboa	1589	606	0	7
+Nazón	298	2090	0	2
+Nayón	2842	2561	0	11
+Naranjito	829	1535	7	5
+Naranjal	324	1383	7	5
+Mulaló	2219	2425	0	4
+Moraspungo	1826	1777	0	4
+Montecristi	1954	341	6	7
+Montalvo	1210	1712	6	6
+Mocha	1581	2338	0	14
+Mocache	1811	1494	0	6
+Mindo	2948	2224	0	11
+Milagro	866	1407	8	5
+Mera	1539	2887	0	10
+Santiago de Méndez	281	2681	0	8
+Membrillal	1762	335	0	7
+Matus	1442	2497	0	3
+Mariano Moreno	144	2269	0	0
+Marcos Espinel	1826	2476	0	14
+Manuel J. Calle	644	1601	0	2
+Manta	2051	269	8	7
+Madre Tierra	1458	2965	0	10
+Machalilla	1526	236	0	7
+Machachi	2487	2429	7	11
+Macas	693	2880	7	8
+Lomas de Sargentillo	1119	916	6	5
+Llano Chico	2873	2556	0	11
+Llacao	133	2117	6	0
+Licto	1195	2396	0	3
+Lincán	1347	2294	0	3
+Laurel	1215	1091	0	5
+La Unión	150	2217	5	0
+La Unión	1292	1606	0	6
+La Troncal	575	1658	7	2
+Latacunga	2066	2385	8	4
+Las Naves	1714	1685	0	1
+Lascano	1469	770	0	7
+La Puntilla	864	1134	0	5
+La Providencia	1448	2457	0	3
+La Merced	2707	2600	0	11
+La Maná	2059	1773	6	4
+Magdalena	1336	1932	0	1
+La Libertad	767	90	7	5
+Junín	2072	794	6	7
+Julcuy	1523	374	0	7
+Juan Benigno Vela	1698	2306	0	14
+Padre Juan Bautista Aguirre	1123	1138	0	5
+Joséguango Bajo	2182	2405	0	4
+Jipijapa	1652	421	7	7
+Jesús María	432	1454	0	5
+Jama	2798	736	0	7
+Izamba	1773	2414	0	14
+Isla de Bejucal	1322	1355	0	6
+Isinliví	2241	2130	0	4
+Isidro Ayora	1120	855	0	5
+Ilapo	1458	2413	0	3
+Huambi	463	2837	0	8
+Guambaló	1612	2468	0	14
+Antonio José de Holguín	1902	2396	0	4
+San Rafael	2688	2541	0	11
+Guaytacama	2175	2358	0	4
+Guayaquil	804	1114	9	5
+Guasuntos	768	2187	0	3
+Guasaganda Centro	2197	1840	0	4
+Guaranda	1409	2001	7	1
+Guanujo	1440	1991	0	1
+Guano	1393	2363	6	3
+Guanando	1454	2456	0	3
+Guamote	1065	2290	0	3
+Guale	1370	761	0	7
+Gualaceo	106	2221	6	0
+Gonzol	738	2153	0	3
+General Vernaza	1237	1209	0	5
+General Proaño	733	2870	0	8
+General Morales	592	1977	0	2
+General Leonidas Plaza Gutiérrez	33	2568	0	8
+Flavio Alfaro	2595	1095	0	7
+Febres Cordero	1006	1645	0	6
+Facundo Vela	1794	1935	0	1
+Emilio María Terán	1777	2487	0	14
+El Triunfo	1067	1033	7	5
+El Triunfo	1695	2596	0	14
+Tambo	490	2073	0	2
+Eloy Alfaro	831	1160	8	5
+Eloy Alfaro	2599	920	0	7
+El Esfuerzo	2584	1724	0	13
+El Corazón	1863	1919	0	4
+El Carmen	2725	1538	0	7
+Eloy Alfaro	1529	466	0	7
+Echeandía	1568	1720	0	1
+Déleg	228	2081	0	2
+Daule	1140	1023	8	5
+Cumbayá	2801	2570	0	11
+Cumandá	795	1864	0	3
+Cuenca	105	2004	9	0
+Cubijíes	1355	2412	0	3
+Cotaló	1568	2487	0	14
+Coronel Marcelino Maridueña	790	1563	6	5
+Convento	2723	963	0	7
+Colón	1887	586	0	7
+Colimes	1454	988	6	5
+Chunchi	710	2080	0	3
+Chucchilán	2200	2079	0	4
+Chordeleg	77	2225	0	0
+Chongón	764	918	0	5
+Chone	2302	907	7	7
+Chiquintad	187	1998	0	0
+San Francisco de Chinimbimi	321	2785	0	8
+Chillanes	1057	1934	0	1
+El Chaupi	2398	2357	0	11
+Charapotó	2163	512	0	7
+Chambo	1269	2403	0	3
+Cevallos	1645	2384	0	14
+Cebadas	1088	2356	0	3
+Catarama	1429	1527	6	6
+Cascol	1336	541	0	7
+Canuto	2201	871	0	7
+Canoa	2536	546	0	7
+Cañar	441	2062	6	2
+Calpi	1354	2257	0	3
+Calderón	2895	2569	0	11
+Calceta	2154	836	6	7
+San Jacinto de Buena Fé	2106	1510	0	6
+Boyacá	2430	822	0	7
+Biblián	287	2110	0	2
+Bellavista	1651	715	0	7
+Baños	1603	2577	6	14
+Balzar	1634	1095	7	5
+Balao	89	1185	6	5
+Bahía de Caráquez	2400	576	7	7
+Babahoyo	1195	1475	7	6
+Baba	1216	1321	6	6
+Azogues	260	2154	7	2
+Atahualpa	1782	2389	0	14
+Asunción	1335	1961	0	1
+Ascázubi	2917	2707	0	11
+Antonio Sotomayor	1358	1198	0	6
+Ambato	1751	2383	8	14
+Ambatillo	1771	2342	0	14
+Alfredo Baquerizo Moreno	1083	1483	6	5
+Alausí	799	2152	6	3
+Achupallas	717	2231	0	3
+Abdón Calderón	1970	657	0	7
+Barraganete	2223	1303	0	7
+San Pedro de Suma	2782	1459	0	7
+Cuatro de Diciembre	2750	1512	0	7
+Valle Hermoso	2913	1721	0	13
+Chigüilpe	2962	1740	0	13
+Santa María del Toachi	2360	1770	0	13
+Luz de América	2594	1697	0	13
+Wilfrido Loor Moreira	2647	1340	0	7
+Tres Postes	1013	1395	6	5
+Oyambarillo	2805	2668	6	11
+Leonidas Plaza Gutiérrez	2372	575	0	7
+El Quinche	2889	2703	0	11
+Alangasí	2693	2584	0	11
+San Jacinto de Bua	2852	1606	0	13
+Cangahua	2937	2833	0	11
+Conocoto	2707	2524	0	11
+San Antonio	2711	2423	0	11
+Comité del Pueblo	2905	2472	0	11
+Puembo	2822	2641	0	11
+Cuyuja	2585	2974	0	9
+El Rosario	1948	1188	0	5
+Quinsaloma	1794	1686	0	6
+El Triunfo	667	1600	0	5
+San Luis de Pambil	1766	1760	0	1
+San José de Chazo	1470	2447	0	3
+Las Mercedes	1730	1678	0	1
+Sinaí	905	2947	0	8
+Pelileo Grande	1670	2472	0	14
+Caluma	1369	1743	0	1
+Ventura	752	1876	0	2
+Tarifa	1021	1245	0	5
+La Esperanza	2034	1577	0	6

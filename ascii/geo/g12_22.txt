@@ -1,0 +1,73 @@
+Baghlan	Balkh	Dasoguz	Dushanbe	Jowzjan	Khatlon Province	Kunduz	Lebap	Qashqadaryo	Republican Subordination	Samangan	Sar-e Pol Province	Surxondaryo Region
+Āq Kupruk	84	840	0	1
+Sōzmah Qal‘ah	99	208	0	11
+Aībak	265	2016	7	10
+Qarqīn	1419	44	6	4
+Qarchī Gak	1040	789	6	1
+Qarāwul	1220	2780	7	6
+Mingajik	1028	128	0	4
+Mazār-e Sharīf	709	1111	9	1
+Mardīān	993	297	0	4
+Kunduz	729	2857	8	6
+Khulm	697	1698	7	1
+Khānaqāh	863	167	0	4
+Faīẕābād	821	459	0	4
+Islām Chumgar	1301	462	6	1
+Imām Şāḩib	1189	2936	6	6
+Dowlatābād	988	821	0	1
+Dehdādī	663	993	0	1
+Chimtāl	678	803	0	1
+Dowr-e Rabāţ	691	2791	0	6
+Balkh	756	897	8	1
+Baghlān	131	2708	8	0
+Aqcha	905	183	0	4
+Qaranghū Tōghaī	1215	1640	0	1
+Lab-Sar	26	838	5	1
+‘Alīābād	521	2900	0	6
+Varzob	2774	2818	5	9
+Vakhsh	1715	2835	6	5
+Tartiki	1582	2133	5	5
+Tagob	2838	2898	5	9
+Shahrinav	2571	2335	6	9
+Shahritus	1262	2138	6	5
+Bokhtar	1837	2778	8	5
+Orzu	1558	2820	6	5
+Ismoili Somoní	1766	2801	0	5
+Obikiik	2160	2666	0	5
+Panji Poyon	1194	2577	6	5
+Somoniyon	2442	2775	0	9
+Bokhtariyon	1882	2730	6	5
+Abdurahmoni Jomí	1946	2809	6	5
+Kolkhozobod	1588	2659	6	5
+Kirov	1819	2859	6	5
+Khodzha-Maston	2745	2627	6	9
+Levakant	1871	2922	0	5
+Qubodiyon	1410	2186	0	5
+Hisor	2525	2551	7	9
+Gharavŭtí	1567	2447	6	5
+Jilikŭl	1492	2531	6	5
+Dŭstí	1348	2664	6	5
+Dushanbe	2536	2779	9	3
+Boshchorbogh	1520	2128	6	5
+Bŭstonqal’a	1848	2831	6	5
+Boshkengash	2466	2805	7	3
+Zarhalol	1465	2169	7	5
+Tursunzoda	2513	2232	7	9
+Bahorí	1402	1994	0	5
+Moskovskiy	1609	2581	7	5
+Shhriston	2556	2990	6	9
+20-solagii Istiḳlolijati Toçikiston	1547	2461	6	5
+Garlyk	1590	341	5	2
+Künjek	1563	422	5	7
+Hojeýpil	1947	643	5	7
+Magdanly	1807	57	7	7
+Köýtendag	1516	13	6	7
+Tirmiz	1224	1278	8	12
+Sho‘rchi	1999	1787	7	12
+G‘uzor	2621	252	7	8
+Denov	2267	1899	7	12
+Boysun	2208	1207	7	12
+Qorashina	2342	563	0	8
+G‘uzor Shahri	2626	245	0	8
+Qamashi Shahri	2820	464	0	8
+Yakkabog‘ Shahri	2977	689	0	8

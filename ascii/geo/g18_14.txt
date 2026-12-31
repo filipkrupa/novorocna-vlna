@@ -1,0 +1,126 @@
+Ivanovo Oblast	Mordoviya Republic	Nizhny Novgorod Oblast	Ryazan Oblast	Vladimir Oblast
+Zubova Polyana	78	836	6	1
+Zhelnino	2202	1365	5	2
+Zelyony Gorod	2178	2074	5	2
+Zavolzh’ye	2641	1394	7	2
+Yuzha	2584	12	6	0
+Yuganets	2251	1231	5	2
+Yermish’	768	267	6	3
+Yel’niki	621	1882	0	1
+Yavas	416	849	6	1
+Yambirno	123	91	5	3
+Vyyezdnoye	1382	1786	6	2
+Vyksa	1321	174	7	2
+Vyazniki	2242	149	7	4
+Voznesenskoye	890	757	6	2
+Vorsma	1991	1272	6	2
+Volodarsk	2225	1176	6	2
+Vilya	1246	209	5	2
+Verkhniy Landekh	2840	597	5	0
+Velet’ma	1335	421	5	2
+Vad	1530	2207	6	2
+Vacha	1800	775	6	2
+Umet	116	697	5	1
+Tumbotino	1999	1024	6	2
+Tsentral’nyy	2297	789	5	2
+Torbeyevo	77	1250	6	1
+Ten’gushevo	769	720	6	1
+Temnikov	631	1219	6	1
+Tatarskaya Pishlya	61	2900	5	1
+Taremskoye	1929	1044	5	2
+Talitsy	2528	332	6	0
+Surovatikha	1765	1898	6	2
+Staraya Terizmorga	260	2532	5	1
+Staroye Shaygovo	306	2473	0	1
+Sosnovskoye	1806	1172	6	2
+Sosnovka	712	1298	5	1
+Smolino	2275	1091	5	2
+Sitniki	2455	2067	5	2
+Shimorskoye	1328	26	6	2
+Shatki	1188	2121	6	2
+Semënov	2788	2496	7	2
+Savasleyka	1461	321	5	2
+Satis	1023	1815	5	2
+Satis	923	1230	5	2
+Sarov	948	1315	7	2
+Ruzayevka	60	2949	7	1
+Reshetikha	2216	1288	6	2
+Rabotki	2041	2603	5	2
+Pyra	2295	1353	5	2
+Purekh	2647	1068	5	2
+Puchezh	2976	1167	6	0
+Podnov’ye	2306	2092	5	2
+Pochinki	701	2858	6	2
+Pestyaki	2709	670	6	0
+Pervomayskiy	2615	1358	5	2
+Pervomaysk	869	1803	6	2
+Perevoz	1596	2545	6	2
+Pamyat’ Parizhskoy Kommuny	2105	2495	6	2
+Oktyabr’skiy	2219	41	5	4
+Novovyazniki	2197	171	6	4
+Novosmolinskiy	2284	1051	6	2
+Nizhniy Novgorod	2329	2002	9	2
+Neklyudovo	2414	1977	6	2
+Navashino	1543	193	6	2
+Murom	1569	24	8	4
+Mulino	2289	920	6	2
+Mukhtolovo	1468	1200	6	2
+Mugreyevskiy	2601	350	5	0
+Mosta	2530	163	4	0
+Maloye Kozino	2438	1675	5	2
+Lukoyanov	1031	2482	6	2
+Luknovo	2180	40	5	4
+Lukino	2442	1629	5	2
+Linda	2616	2095	6	2
+Lesogorsk	1098	1936	5	2
+Kulebaki	1413	532	7	2
+Kstovo	2148	2199	7	2
+Krasnoslobodsk	425	1786	6	1
+Kovylkino	37	1919	7	1
+Kerzhenets	2467	2423	4	2
+Katunki	2831	1220	5	2
+Kadoshkino	27	2417	6	1
+Kadom	559	468	6	3
+Imeni Stepana Razina	893	2296	5	2
+Ilyinogorsk	2228	954	6	2
+Gremyachevo	1392	1027	6	2
+Gorokhovets	2200	689	6	4
+Gorodets	2655	1473	7	2
+Gorbatovka	2257	1746	5	2
+Gorbatov	2131	1064	5	2
+Gidrotorf	2476	1538	6	2
+Gavrilovka	2232	1724	5	2
+Galitsy	2178	846	5	4
+Frolishchi	2422	652	5	2
+Dzerzhinsk	2244	1455	8	2
+Doschatoye	1389	103	6	2
+Diveyevo	1041	1248	6	2
+Dal’neye Konstantinovo	1808	2089	6	2
+Chkalovsk	2765	1247	6	2
+Chistoye	2538	1004	5	2
+Chernukha	1597	1756	5	2
+Buturlino	1567	2895	6	2
+Burevestnik	2144	1788	5	2
+Bor	2359	2073	7	2
+Bol’shoye Murashkino	1783	2775	6	2
+Bol’shoye Kozino	2404	1714	6	2
+Bogorodsk	2101	1510	7	2
+Blizhne-Pesochnoye	1346	102	5	2
+Barashevo	532	879	5	1
+Novaya Balakhna	2490	1601	7	2
+Babino	2211	1603	5	2
+Atyur’yevo	321	1337	0	1
+Arzamas	1396	1838	8	2
+Ardatov	1239	1096	6	2
+Afonino	2262	2095	5	2
+Bol’sheorlovskiy	2423	2603	5	2
+Partsa	365	862	5	1
+Udarnyy	341	861	5	1
+Lepley	309	860	5	1
+Pavlovo	1969	1091	7	2
+Pervoye Maya	2164	2720	5	2
+Kuznechikha	2275	2037	5	2
+Imeni M. I. Kalinina	2179	2331	5	2
+Berëzovaya Poyma	2338	1617	5	2
+Pervoye Maya	2416	1652	5	2
+Malaya Pitsa	1761	2189	4	2

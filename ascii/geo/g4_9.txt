@@ -1,0 +1,5 @@
+Southern Kordofan	West Kordofan
+Ghubaysh	150	350	7	1
+Dilling	50	2650	7	0
+An Nuhūd	700	1433	8	1
+Abū Zabad	350	2250	7	1

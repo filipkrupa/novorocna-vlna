@@ -1,0 +1,55 @@
+Abyan Governorate	Aden	Al Bayda	Laḩij	Ma’rib	Muhafazat Hadramaout	Shabwah
+Al Ghaylah	2596	583	0	2
+Zinjibār	1129	381	7	0
+Az Zāhir	1967	483	0	2
+As Suwaydā	1787	230	0	3
+Ash Sharyah	2357	22	0	2
+Salābah	2316	1725	5	6
+Ruḑūm	2085	2743	0	6
+Nişāb	2507	1493	0	6
+Mukayrās	1944	671	0	2
+Mūdīyah	1928	1083	0	0
+Mayfa‘ah	2275	2584	0	6
+Al Ma‘allā’	790	2	0	1
+Lawdar	1883	869	0	0
+Crater	775	39	0	1
+Khawr Maksar	812	33	0	1
+Khawrah	2432	1154	0	6
+Jawf al Maqbābah	1838	835	6	0
+Ja‘ār	1223	306	0	0
+Ḩarīb	2932	504	0	4
+Madīnat Lab‘ūs	1867	250	0	3
+Ḩabbān	2354	2076	0	6
+Dhī Nā‘im	2106	448	0	2
+Bayḩān	2801	719	0	6
+Banī Bakr	1933	267	0	3
+Al Ḩajab	2852	529	0	6
+Ataq	2538	1832	7	6
+Aş Şawma‘ah	2085	801	0	2
+As Sawādīyah	2301	221	0	2
+Aş Şa‘īd	2330	1873	0	6
+Marbāţ	2206	1388	0	6
+Ar Rawḑah	2467	2276	0	6
+Al Wuday‘	1772	1018	0	0
+Āl Ma‘ūdah	2211	387	0	2
+Al Maḩfid	2058	1913	0	0
+Al Jurbah	1791	159	0	3
+Al Bayda	1985	573	7	2
+Al ‘Āqir	2568	912	0	6
+Aḩwar	1520	1714	0	0
+Maswarah	2344	726	0	2
+Aden	780	39	9	1
+An Najd	2422	296	0	2
+Al ‘Amūd	2721	207	0	4
+Al Shirūj	2685	2769	0	5
+Jawl al Majma‘	2933	2028	0	6
+Sūq Sibāḩ	1814	392	0	0
+Al Ḩazm	2689	610	0	2
+Al Aqţa‘	2662	351	0	4
+Khimār	2320	1739	5	6
+Sirār	1638	314	0	0
+Jayshān	2252	1179	0	0
+Raşad	1712	303	0	0
+AL-khashā Lower	2347	1731	5	6
+AL-khashā upper	2340	1714	5	6
+Ahl Mohammed bin Ahmed	1277	390	5	0

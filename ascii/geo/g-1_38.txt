@@ -1,0 +1,74 @@
+Central Kalimantan	East Kalimantan	South Kalimantan
+Tanjung	829	1408	7	2
+Tana Paser	1095	2191	0	1
+Tamiang Layang	876	1196	0	0
+Sungairaya	143	1247	0	2
+Simpur	172	1267	0	2
+Sebulu	2726	2998	0	1
+Tanjungsamalantakan	418	2410	0	2
+Rantau	67	1162	0	2
+Puruk Cahu	2417	583	0	0
+Pulang Pisau	233	241	0	0
+Paringin	664	1475	0	2
+Pantaihambawang	353	1331	0	2
+Penajam	1751	2770	0	1
+Kuaro	1180	2080	0	1
+Pagat	376	1434	0	2
+Padangbatung	162	1291	0	2
+Muarauya	1112	1595	0	2
+Muara Teweh	2053	896	7	0
+Muarakomam	1322	1813	0	1
+Mengkalip	851	882	0	0
+Longkali	1478	2320	0	1
+Longikis	1417	2206	0	1
+Lampihung	619	1528	0	2
+Kelua	795	1399	0	2
+Kerang	767	2072	0	1
+Kasarangan	374	1297	0	2
+Kandangan	216	1277	0	2
+Hampang	82	1837	0	2
+Kahala	2985	2363	0	1
+Alung	484	1427	0	2
+Haruyan	308	1350	0	2
+Haruai	985	1507	0	2
+Gunungbatubesar	379	2293	0	2
+Buntok	1279	840	0	0
+Birayang	467	1455	0	2
+Belimbing	18	1350	0	2
+Batumandi	578	1441	0	2
+Barabai	417	1383	7	2
+Balikpapan	1732	2829	9	1
+Babirik	459	1159	0	2
+Amuntai	582	1249	7	2
+Alabio	546	1245	0	2
+Waru	1611	2615	0	1
+Batusopang	1176	1913	0	1
+Awayan	538	1654	0	2
+Matangai	418	373	0	0
+Jenamas	554	908	0	0
+Danaupanggang	592	1040	0	2
+Telagaselaba	617	1314	0	2
+Sungaiturak	647	1387	0	2
+Pasararba	741	1317	0	2
+Tanta	772	1452	0	2
+Tapintengah	44	1037	0	2
+Margasari	144	1037	0	2
+Margasarihilir	173	1007	0	2
+Angkimang	266	1310	0	2
+Pasingkan	314	1210	0	2
+Pendawanbaru	470	1242	0	2
+Sungaitatas	165	489	0	0
+Barimba	58	443	0	0
+Basarang	36	299	0	0
+Bakau	590	2239	0	2
+Pudi	112	2344	0	2
+Putatbasiun	579	1529	0	2
+Mungkuruyam	733	1576	0	2
+Halong	742	1651	0	2
+Manunggulama	486	2166	0	2
+Telagalangsat	209	1564	0	2
+Juai	696	1562	0	2
+Barikin	320	1325	0	2
+Loklaga	288	1373	0	2
+Sendawar	2764	1695	0	1
+Nusantara	2027	2709	8	1

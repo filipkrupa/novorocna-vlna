@@ -1,0 +1,36 @@
+Kirov Oblast	Udmurtiya Republic
+Zuyevka	1402	132	6	0
+Yukamenskoye	888	1245	6	1
+Yar	1246	1105	6	1
+Yakshur-Bod’ya	184	2161	0	1
+Votkinsk	49	2987	7	1
+Vostochnyy	1788	1245	6	0
+Uni	755	489	6	0
+Syumsi	111	615	6	1
+Sozimskiy	2742	1248	5	0
+Sharkan	299	2871	6	1
+Selty	313	1135	6	1
+Rudnichnyy	2617	1470	6	0
+Pudem	1305	1167	5	1
+Peskovka	2045	1361	6	0
+Omutninsk	1670	1193	7	0
+Lesnyye Polyany	2003	1418	5	0
+Lesnoy	2781	1128	6	0
+Krasnogorskoye	705	1500	6	1
+Kostino	1910	2269	5	0
+Kosino	1413	278	5	0
+Kirs	2338	1244	6	0
+Kez	896	2713	6	1
+Igra	555	2054	7	1
+Glazov	1140	1656	8	1
+Falyonki	1361	595	6	0
+Fakel	631	2025	5	1
+Dubrovka	2229	156	5	0
+Debësy	651	2809	6	1
+Chërnaya Kholunitsa	1851	715	5	0
+Bor	2191	2083	4	0
+Yunda	882	1896	4	1
+Belorechensk	1773	1294	5	0
+Balezino	979	2014	6	1
+Afanas’yevo	1865	2258	0	0
+Svetlopolyansk	2418	1360	5	0

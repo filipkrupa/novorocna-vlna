@@ -1,0 +1,11 @@
+Eastern Cape	Northern Cape	Western Cape
+Victoria West	1596	2115	6	1
+Van Wyksvlei	2649	825	5	1
+Rietbron	98	2151	5	0
+Nelspoort	907	2007	5	2
+Murraysburg	1040	2762	6	2
+Merweville	332	516	5	2
+Leeu-Gamka	226	979	5	2
+Fraserburg	1084	513	5	1
+Carnarvon	2032	1133	6	1
+Beaufort West	643	1583	7	2

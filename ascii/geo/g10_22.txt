@@ -1,0 +1,44 @@
+Balochistan	Ghazni	Kandahar	Oruzgan	Paktika	Zabul
+Zarghūn Shahr	2847	2446	6	4
+Zamtō Kêlay	2373	177	0	2
+Yaḩyá Khēl	2937	2646	0	4
+Spīn Bōldak	1006	400	0	2
+Shahr-e Şafā	1803	324	0	5
+‘Alāqahdārī Shāh Jōy	2522	1413	0	5
+Sāyagaz	2565	1033	0	5
+Sarfirāz Kalā	2983	1965	0	1
+Qalāt	2106	908	6	5
+Ōmnah	2900	2796	0	4
+Uruzgān	2928	633	6	3
+Nāyak	2572	774	0	5
+Muqêr	2820	1769	0	1
+Mīzān ‘Alāqahdārī	2176	513	0	5
+Khōshāmand	2686	2238	0	4
+Khūgyāṉī	1563	581	0	2
+Khākirān	2839	1074	0	5
+Jānī Khēl	2763	2397	0	4
+Ḩukūmat-e Shīnkaī	1983	1336	0	5
+Gōmal Kêlay	2510	2856	0	4
+‘Alāqahdārī Gēlān	2727	1637	0	1
+‘Alāqahdārī Aṯghar	1735	1357	0	5
+Arghestān	1560	489	5	2
+Amānzī	211	48	0	2
+Khayr Kōṯ	2854	2450	0	4
+Ziarat	382	1726	5	0
+Samungli	244	918	7	0
+Quetta	184	1001	9	0
+Qila Saifullah	701	2360	0	0
+Qila Abdullah	728	661	0	0
+Pishin	582	994	8	0
+Nohsar	241	891	7	0
+Malazai	318	922	6	0
+Loralai	371	2598	7	0
+Kuchlagh	352	940	8	0
+Katir	342	922	6	0
+Karak	335	901	5	0
+Harnai	101	1938	6	0
+Duki	153	2573	6	0
+Chaman	918	453	8	0
+Alik Ghund	490	1522	6	0
+Khadan Khak	752	1711	6	0
+Jalaugir	423	933	5	0

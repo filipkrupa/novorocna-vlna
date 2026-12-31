@@ -1,0 +1,10 @@
+Khanty-Mansia	Tomsk Oblast
+Strezhevoy	733	2589	7	1
+Novoagansk	1945	1662	6	0
+Nizhnevartovsk	934	1553	8	0
+Megion	1034	1107	7	0
+Aleksandrovskoye	429	2864	0	1
+Raduzhny	2096	2475	7	0
+Langepas	1254	212	7	0
+Pokachi	1720	368	6	0
+Izluchinsk	979	1924	6	0

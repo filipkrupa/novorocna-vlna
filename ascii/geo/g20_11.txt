@@ -1,0 +1,24 @@
+Karelia	Leningradskaya Oblast'
+Yaroslavichi	493	1508	4	1
+Yanishpole	2111	1270	5	0
+Voznesen’ye	1011	2478	5	1
+Vinnitsy	629	1773	5	1
+Vazhiny	964	1022	5	1
+Svir'stroy	800	716	5	1
+Shuya	1953	1233	5	0
+Shun’ga	2594	1946	5	0
+Kvartsitnyy	1493	2029	5	0
+Sheltozero	1367	2367	5	0
+Pryazha	1698	629	6	0
+Povenets	2849	1826	5	0
+Podporozh’ye	910	1162	7	1
+Pindushi	2915	1580	6	0
+Petrozavodsk	1785	1347	8	0
+Medvezh’yegorsk	2914	1459	6	0
+Matrosy	1780	813	5	0
+Lodeynoye Pole	726	561	7	1
+Kondopoga	2204	1269	7	0
+Girvas	2480	685	5	0
+Essoyla	1870	149	5	0
+Pasha	395	43	5	1
+Syapsya	1922	387	4	0

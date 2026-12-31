@@ -1,0 +1,27 @@
+Buenos Aires
+Tandil	1671	863	8	0
+Santa Clara del Mar	1166	2493	6	0
+San Cayetano	653	391	0	0
+Rauch	2226	912	6	0
+Pila	2996	1859	5	0
+Necochea	446	1260	7	0
+Miramar	728	2161	7	0
+Mar del Plata	1000	2444	9	0
+Maipú	2137	2117	0	0
+Lobería	837	1218	6	0
+Las Flores	2986	900	7	0
+General Juan Madariaga	1998	2864	7	0
+General Guido	2358	2208	5	0
+General Conesa	2479	2675	5	0
+Dolores	2685	2325	7	0
+Coronel Vidal	1553	2271	6	0
+Comandante Nicanor Otamendi	889	2159	6	0
+Chillar	1687	15	5	0
+Castelli	2909	2193	6	0
+Estación Camet	1111	2394	6	0
+Cacharí	2620	498	6	0
+Benito Juárez	1328	193	6	0
+Balcarce	1154	1745	7	0
+Azul	2222	142	7	0
+Ayacucho	1847	1512	6	0
+Mar de las Pampas	1675	2978	5	0

@@ -1,0 +1,671 @@
+Brest	Homyel’ Voblasc’	Minsk	Minsk City	Mogilev	Житомирська область	Закарпатська область	Київська область	Рівненська область
+Perebrody	283	1167	0	5
+Зубковичі	37	687	0	5
+Зольня	83	520	0	5
+Журжевичі	412	711	4	5
+Zhubrovychi	73	883	0	5
+Zhovtneve	249	1119	0	5
+Zhmiyivka	11	2523	0	7
+Zherevtsi	159	1113	0	5
+Dzherelo	64	444	0	5
+Zhelon’-Sitovka	467	2233	0	5
+Zenkov	433	250	0	8
+Zbran’kivtsi	358	2042	0	5
+Zbran‘ky	301	1639	0	5
+Zas’ky	332	1766	0	5
+Zarech’ye	150	567	0	5
+Zarech’ye	17	2800	0	7
+Zarichka	170	1137	0	5
+Zapillya	133	1090	0	5
+Zamyslovychi	259	938	0	5
+Zalyshany	42	2572	0	7
+Zalissya	266	2195	0	5
+Zalav”ya	388	332	0	8
+Zakusyly	171	1948	0	5
+Zakrushnichi	100	1133	0	5
+Zagreblya	267	1567	0	5
+Zadorozhok	350	1300	0	5
+Zaderev’ye	50	350	0	5
+Zabrodok	250	950	0	5
+Zabolot’	519	1612	0	5
+Yuzefin	550	383	0	8
+Yurove	361	833	5	5
+Yel’ne	453	134	0	8
+Yatskovychi	291	1835	0	5
+Yasenets’	484	1585	0	5
+Yablon’ka	200	2433	0	7
+Vystupovychi	567	2078	0	5
+Vysokaya Pech’	383	2167	0	5
+V”yazivka	152	1868	0	5
+Vperëd	217	1083	0	5
+Voznychi	513	1382	0	5
+Viys’kove	86	2474	0	7
+Voroshilovka	167	2833	0	7
+Володарка	75	2699	0	7
+Sloboda	523	1589	0	5
+Vovchkiv	114	2552	0	7
+Vobche	417	1683	0	5
+Vyla	59	2474	0	5
+Vezhytsya	568	95	0	8
+Verpa	377	1390	0	5
+Verkhniye Pobychi	400	1200	0	5
+Verkhniye Mal’tsy	550	2217	0	5
+Veresnya	72	2592	0	7
+Velikiy Les	133	1300	0	5
+Velykyy Lis	4	1420	0	5
+Velyki Moshky	265	1868	0	5
+Velykyy Dyvlyn	81	1107	0	5
+Velyka Chernihivka	286	1918	0	5
+Vas’kivtsi	115	2386	0	5
+Vas’kovychi	89	1707	0	5
+Vasil’kovskiye	550	917	0	5
+Vasilëvo	100	367	0	8
+Varvarivka	209	603	0	5
+Ustynivka	342	935	0	5
+Usove	328	1125	0	5
+Tyutyunchuki	172	1642	0	5
+Tupik	433	450	0	8
+Tribukhinets	83	617	0	5
+Topil’nya	196	1077	0	5
+Tomashhorod	370	68	5	8
+Tolochino	583	900	0	5
+Tovkachi	346	1834	0	5
+Tokovka	300	2350	0	5
+Tkhoryn	398	1324	0	5
+Tesnivka	23	1345	0	5
+Tesnovka	17	983	0	5
+Termakhivka	17	2700	0	7
+Tepenytsya	237	711	0	5
+Teklivka	445	1530	0	5
+Tayna	83	2950	0	7
+Tatynne	420	224	0	8
+Syrnytsya	434	1159	0	5
+Svinka	283	400	0	8
+Сущани	302	752	0	5
+Sukharivka	26	2251	0	5
+Stupishche	267	2250	0	5
+Stuhivshchyna	365	1492	0	5
+Stovpinka	33	2983	0	7
+Stovpynka	93	742	0	5
+Steshchyna	154	2741	0	7
+Stepanivka	121	1269	0	5
+Stari Velidnyky	305	1447	0	5
+Stari Sokoly	127	2933	0	7
+Staryye Omel’niki	383	2250	0	5
+Stare Selo	613	131	5	8
+Staryky	241	104	0	8
+Stara Radcha	381	2299	0	5
+Staryy Kuzhil’	35	2422	0	5
+Staryy Dorohyn’	273	2092	0	5
+Serednya Rudnya	555	1570	0	5
+Sotsperemoga	300	1467	0	5
+Sorokopen’	322	1484	0	5
+Solov”yi	74	1540	0	5
+Solotyne	566	2160	0	5
+Snovydovychi	291	399	0	8
+Snytyshche	263	2074	0	5
+Slovechne	379	1349	5	5
+Sloboda-V”yazivka	162	1893	0	5
+Sloboda Lopatichi	133	550	0	5
+Slavenshchyna	258	2149	0	5
+Slachëvka	117	2533	0	7
+Skrebelychi	354	1558	0	5
+Sytivka	468	2180	0	5
+Sydory	387	2041	0	5
+Shychevo	300	83	0	8
+Zarichchya	300	1767	0	5
+Sholomky	293	1699	0	5
+Shkneva	116	2492	0	7
+Shibina	217	1150	0	5
+Shevchenkove	126	2828	0	7
+Shevchenko	217	1883	0	5
+Serninki	250	1833	0	5
+Serdyuky	88	580	0	5
+Selezivka	536	1108	0	5
+Selishche	333	1900	0	5
+Selets’	188	2029	0	5
+Sarnovychi	84	1920	0	5
+Komsomol’s’ke	350	567	0	5
+Rusaky	20	2955	0	7
+Stashky	350	1800	0	5
+Verbivka	105	1065	0	5
+Rudnya-Zherevtsi	161	1167	0	5
+Rudnya-Zamyslovyts’ka	309	953	0	5
+Rudnya Vygranka	117	1467	0	5
+Rudnya Sushchanskaya	333	750	0	5
+Rudnya-Radovel’s’ka	176	900	0	5
+Rudnya-Perhans’ka	376	911	0	5
+Rudnya-Ozeryans’ka	279	1055	0	5
+Rudnya-Novo-Sushchanskaya	317	800	0	5
+Nova Rudnya	301	1226	0	5
+Rudnya-Mykolayivka	25	1047	0	5
+Moshchanytsya	250	1583	0	5
+Rudnya	511	1965	0	5
+Rudnya-Levkivs’ka	99	2762	0	7
+Rudnya-Leva	200	117	0	8
+Rudnya-Khochyns’ka	438	896	0	5
+Rudnya-Kam”yanka	80	1962	0	5
+Rudnya Frankovka	317	1350	0	5
+Duby	460	1285	0	5
+Chervonka	371	1119	0	5
+Rudnya-Bystra	217	586	0	5
+Rudnya Bobrovska	50	67	0	8
+Rudnya-Bazars’ka	73	2268	0	5
+Рудня	393	638	0	5
+Rubezhivka	18	2455	0	5
+Rovba	349	2357	0	5
+Rozsokhivs’ke	132	2007	0	5
+Рокитне	279	217	6	8
+Rogovka	517	1400	0	5
+Rodi Zemlya	467	1550	0	5
+Radchytsi	331	1831	0	5
+Rahivka	200	2408	0	7
+Radovel’	152	841	0	5
+Radynka	194	2717	0	7
+Putylovychi	87	1220	0	5
+Pugachuvka	264	104	0	8
+Pristoronne	167	2800	0	7
+Primykan’ye	367	650	0	5
+Pryluky	463	1866	0	5
+Prybytky	290	1446	0	5
+Poznan’	593	472	5	8
+Poyaski	167	933	0	5
+Potoky	130	2957	0	7
+Potapovychi	238	1764	0	5
+Poloskantsa	83	533	0	5
+Polidarivka	15	2622	0	7
+Polis’ke	355	1651	0	5
+Povch	150	1551	0	5
+Pokaliv	359	1590	0	5
+Mlynok	389	547	0	5
+Pidruddya	312	1831	0	5
+Podkazennyye	33	2800	0	7
+Pidchashshya	438	2247	0	5
+Pleshchivka	68	1626	0	5
+Petrashi	333	1367	0	5
+Pishchanytsya	358	1690	0	5
+Yazhberen’	252	2134	0	5
+Першотравневе	393	1871	5	5
+Perha	401	888	0	5
+Perestanets	442	49	0	8
+Perekhodychi	618	11	0	8
+Perebudovets	150	1283	0	5
+Pelchanka	133	1533	0	5
+Pechki	350	383	0	8
+Pavlovychi	340	1640	0	5
+Potaliyivka	68	2810	0	7
+Polonycheve	7	926	0	5
+Озеряни	240	1028	0	5
+Овруч	327	1802	6	5
+Ostriv	294	1799	0	5
+Ostky	264	374	0	8
+Osnyts’k	284	138	0	8
+Орджонікідзе	160	2819	0	7
+Omel’no	433	167	0	8
+Olevs’k	225	652	6	5
+Dubova	112	2605	0	7
+Olenychi	359	1523	0	5
+Okremyy Les	183	2833	0	7
+Okop	133	300	0	8
+Obykhody	19	1976	0	5
+Obsich	561	551	0	8
+Novi Velidnyky	315	1464	0	5
+Novi Sokoly	136	2874	0	7
+Нові Білокоровичі	115	1055	5	5
+Novaya Vyzhva	400	417	0	8
+Nova Radcha	359	2305	0	5
+Novaya Kuzhel’	24	2417	0	5
+Novyy Dorohyn’	273	2131	0	5
+Novi Novaky	79	1278	0	5
+Noryns’k	265	1590	0	5
+Nyzhnya Rudnya	557	1611	0	5
+Pobychi	424	1169	0	5
+Mykolayivka	22	984	0	5
+Zelena Polyana	217	2517	0	7
+Nevhody	221	1837	0	5
+Нетреба	114	316	0	8
+Народичі	203	2083	5	5
+Nahoryany	368	1537	0	5
+Nadiya	83	2983	0	7
+Mozhary	378	1416	0	5
+Musiyky	51	2771	0	7
+Motyli	438	2272	0	5
+Mostyshche	100	267	0	8
+Moshchanitsa	219	1486	0	5
+Monarkhi	467	1617	0	5
+Mochul’nya	367	1727	0	5
+Mlyny	138	1667	0	5
+Mlinishche	417	1733	0	5
+Mlachivka	192	2543	0	7
+Mikulisi	417	1783	0	5
+Mykhaylivka	75	1660	0	5
+Mezhyrichka	75	1773	0	5
+Mezhyliska	56	2368	0	5
+Maydan-Kopyshchens’kyy	531	858	0	5
+Майдан	80	402	4	5
+Masevychi	239	225	0	8
+Mar”yatyn	19	2347	0	5
+Mar”yanivka	329	2083	0	5
+Mar”yanivka	196	2484	0	7
+Martynovskiye Mlyny	250	2600	0	7
+Marki	430	2016	0	5
+Mariampol’	0	367	0	5
+Marakha	250	1317	0	5
+Mamech	302	1993	0	5
+Malyy Kobylyn	323	1544	0	5
+Mali Moshky	277	1875	0	5
+Malyy Dyvlyn	98	1118	0	5
+Mala Fosnya	267	1840	0	5
+Malakhivka	203	1365	0	5
+Maksymovychi	195	2613	0	7
+Makarivka	15	2859	0	7
+Mahdyn	464	2085	0	5
+Lyudvynivka	510	2054	0	5
+Lyubarka	81	2065	0	5
+Luhovyky	223	2467	0	7
+Лугини	79	1399	6	5
+Luhynky	82	1362	0	5
+Luchanky	551	1464	4	5
+Loznytsya	124	2084	0	5
+Lopatychi	147	564	0	5
+Lizi	367	1050	0	5
+Litky	51	1421	0	5
+Lystvyn	342	1350	0	5
+Lisovtsy	477	1402	0	5
+Lips’kiye	417	2017	0	5
+Lypnyky	173	1457	0	5
+Lyplyanshchyna	193	1847	0	5
+Lychmany	452	2029	0	5
+Levkovychi	364	1464	0	5
+Leonivka	39	1225	0	5
+Lenino	217	2450	0	7
+Latashi	273	2036	0	5
+Lasky	266	1960	0	5
+Lado	413	156	0	8
+Kupel’	441	566	0	8
+Kuliki	367	1233	0	5
+Krupchatka	91	1380	0	5
+Krugi	150	517	0	5
+Krinichki	400	2167	0	5
+Kremne	57	1228	0	5
+Красятичі	78	2637	4	7
+Красностав	35	1317	0	5
+Chervonosilka	580	1296	0	5
+Krasnosilka	269	1637	0	5
+Krasylivka	276	1489	0	5
+Krasylivka	118	2865	0	7
+Kozuli	466	1374	0	5
+Kozlishche	400	2100	0	5
+Кованка	389	1094	0	5
+Kovalivka	108	2977	0	7
+Kotets	483	517	0	8
+Kostyushki	267	1317	0	5
+Korpachi	483	1400	0	5
+Korostok	250	1100	0	5
+Koroshchyne	218	541	0	5
+Korniyev	67	1500	0	5
+Korchivka	353	1762	0	5
+Koptivshchyna	337	1598	0	5
+Kopyshche	596	860	0	5
+Kopan’	183	2900	0	7
+Kalynivka	33	1183	0	5
+Kolosivka	288	1860	0	5
+Koloniya Voronuvka	0	100	0	8
+Koloniya Voron	17	133	0	8
+Koloniya Bobrichi	183	1333	0	5
+Kochychyne	7	536	0	5
+Klochky	298	2035	0	5
+Klynets’	330	1682	0	5
+Kysorychi	198	259	0	8
+Kishinets	167	500	0	5
+Kyshyn	128	683	0	5
+Kyrdany	343	1785	0	5
+Khutor Zhubrovitskiy	83	883	0	5
+Khutor Zhernovka	583	1200	0	5
+Zbolotse	567	483	0	8
+Khutor Zavodnya	217	583	0	5
+Khutor Zaveshnya	317	567	0	5
+Khutor Yazvino	483	2200	0	5
+Khutor Yas’kov	417	1933	0	5
+Khutor Voykova	50	2933	0	7
+Khutor Vin’kov	383	1850	0	5
+Khutor Vas’kov	417	1917	0	5
+Khutor Ulik	450	383	0	8
+Khutor Tynchin	450	1950	0	5
+Khutor Radorobel’	267	717	0	5
+Pryvar	330	2167	0	5
+Khutor Pleshchevitsa	300	750	0	5
+Petrivske	113	2734	0	7
+Pikhots’ke	533	1944	0	5
+Ostrovy	442	1499	0	5
+Khutor Ostrov	233	967	0	5
+Dubovyy Hay	367	1806	0	5
+Khutor Nivki	350	2050	0	5
+Khutor Mudrich	183	567	0	5
+Khutor Machka	217	550	0	5
+Khutor Lenina	67	2917	0	7
+Khutor Latovki	317	767	0	5
+Khutor Krutoy Dub	183	533	0	5
+Khutor Krasnyy	567	2100	0	5
+Khutor Kostyukov Les	383	1867	0	5
+Khutor Korendyuka	333	1083	0	5
+Khmil’	479	353	0	8
+Hrezlya	332	2273	0	5
+Khutor Greki	531	1421	0	5
+Khutor Goshov	150	1650	0	5
+Gat	383	1467	0	5
+Khutor Dukuv	367	383	0	8
+Khutor Dolina	183	967	0	5
+Khutor Dnichev	567	1917	0	5
+Tychkiv	360	2222	0	5
+Khutora Radovel’skiye	167	900	0	5
+Dumyns’ke	532	1909	0	5
+Хлупляни	367	1514	0	5
+Khrystynivka	243	2203	0	5
+Khochyne	465	880	0	5
+Velyka Khaycha	301	1584	0	5
+Karpylivka	154	205	0	8
+Karandovka	45	1479	0	5
+Koraky	490	1613	0	5
+Kam”yanivka	408	1924	0	5
+Kam”yane	523	627	0	8
+Kamenka	417	1350	0	5
+Kam”yanka	167	501	0	5
+Kalynivka	22	2086	0	5
+Ivanivka	84	1153	0	5
+Ihnatpil’	145	1728	0	5
+Huta-Ksaverivs’ka	91	1957	0	5
+Hannivka	149	2045	0	5
+Gureyka	50	1317	0	5
+Hunychi	265	1915	0	5
+Gribovskiye	483	1133	0	5
+Hryazeve	470	2135	0	5
+Гошів	247	1730	0	5
+Horodets’	376	1243	0	5
+Horodeshchyna	109	2676	0	7
+Zhovtneve	25	448	0	5
+Holubiyevychi	89	2410	0	5
+Korenivka	312	1728	0	5
+Hlukhova	55	1392	0	5
+Hlynne	526	413	5	8
+Hladkovyts’ka Kam”yanka	379	1979	3	5
+Hladkovychi	335	1894	0	5
+Hayevychi	363	1633	0	5
+Gazovka	383	1450	0	5
+Rudnya-Povchans’ka	143	1616	0	5
+Fremelya	50	1883	0	5
+Fedorivka	220	2699	0	7
+Dzyuby	433	1483	0	5
+Dymarka	107	2777	0	7
+Dvorishche	83	383	0	5
+Dubrovitsa	183	2817	0	7
+Dubrova	217	1217	0	5
+Дубно	524	511	0	8
+Druzhba	188	974	4	5
+Drozdy	433	1983	0	5
+Drozdyn’	648	230	0	8
+Kalynivka	138	2797	0	7
+Dovhynychi	302	1667	0	5
+Kovalivka	100	545	0	5
+Domanivka	75	2979	0	7
+Dolgosel’ye	167	500	0	5
+Dolgan’	150	283	0	8
+Діброва	156	979	4	5
+Divoshyn	440	1611	0	5
+Derzhanivka	68	796	0	5
+Dert’	209	334	0	8
+Didkovychi	103	1834	0	5
+Davydky	322	2304	0	5
+Chista Luzha	200	683	0	5
+Червона Волока	137	1207	0	5
+Chernyavka	17	1750	0	5
+Cherna Niva	83	250	0	8
+Cherevky	318	1416	0	5
+Cherepyn	333	1732	0	5
+Cheremoshna	203	2833	0	7
+Chaban	261	1521	0	5
+Budky-Kam”yans’ki	600	700	0	8
+Budky	285	621	0	5
+Budky-Snovydovyts’ki	246	455	0	8
+Борове	117	300	5	8
+Buda-Vovchkivs’ka	136	2605	0	7
+Buda-Holubiyevychi	71	2457	0	5
+Buda	242	278	0	8
+Бучмани	69	1042	5	5
+Brodnyk	17	2272	0	5
+Boryshche	467	283	0	8
+Borutyne	615	2141	0	5
+Борове	101	223	0	8
+Borovina	233	300	0	8
+Bondari	276	1612	0	5
+Bondarivka	248	1661	0	5
+Bolyarka	160	742	0	5
+Bovsuny	80	1455	0	5
+Velyki Min’ky	88	2311	0	5
+Bolotnytsya	212	1938	0	5
+Bokiyëvshchina	372	1370	0	5
+Bohdanivka	287	1973	0	5
+Bobrik	200	2600	0	7
+Bobrychi	148	1246	0	5
+Mala Makarivka	31	2915	0	7
+Blazhove	429	345	0	8
+Birkivs’ke	492	2020	0	5
+Besyadka	317	83	0	8
+Berezove	583	347	5	8
+Berezina	67	2950	0	7
+Berestovets’	23	1874	0	5
+Bilovizh	385	471	0	8
+Bilokorovychi	107	1016	5	5
+Bilka	338	1417	0	5
+Begunskiye	667	1267	0	5
+Bihun’	400	1279	0	5
+Bekhy	20	1693	0	5
+Базар	43	2296	0	5
+Bardy	38	1744	0	5
+Artyns’k	255	743	0	5
+Antonovychi	363	1315	0	5
+Andriivka	309	701	0	5
+Omelusha	17	1106	0	5
+Oleksandrivka	203	231	0	8
+Bil’s’k	450	246	0	8
+Hrabun’	554	236	0	8
+Zabolottya	600	286	0	8
+Deleta	631	1245	0	5
+Mats’ky	489	1396	0	5
+Verkhnya Rudhya	564	1526	0	5
+Zholudivka	468	2238	0	5
+Berezhest’	474	1953	4	5
+Lisove	281	309	0	8
+Mushni	438	485	0	8
+Shebedykha	276	863	0	5
+Obyshche	269	792	0	5
+Andriyivka	308	696	0	5
+Khmelivka	260	686	0	5
+Mykhaylivka	331	584	0	5
+Poyasky	201	799	0	5
+Zaboroche	159	649	0	5
+Lisove	138	428	0	5
+Sarnivka	110	463	0	5
+Luhove	83	588	0	5
+Lisky	55	474	0	5
+Batseve	4	421	0	5
+Spas’ke	43	943	0	5
+Levkovyts’kyy Mlynok	413	1462	0	5
+Mala Khaycha	289	1605	0	5
+Velykyy Kobylyn	312	1543	0	5
+Illimka	316	1511	0	5
+Pidvelidnyky	278	1542	0	5
+Syrkivshchyna	347	1526	0	5
+Polokhachiv	369	1604	0	5
+Koshechky	322	1374	0	5
+Novoozeryanka	211	1007	0	5
+Chapayevka	186	1126	0	5
+Rokytne	211	1259	0	5
+Vozlyakove	210	1303	0	5
+Krasnosilka	173	1282	0	5
+Voloshyne	160	1233	0	5
+Osny	176	1360	0	5
+Buda	167	1592	0	5
+Nova Rudnya	103	1318	0	5
+Novosilka	83	1300	0	5
+Starosillya	102	1294	0	5
+Stari Novaky	104	1231	0	5
+Pidostapy	6	1203	0	5
+Dibrova	28	1514	0	5
+Klocheve	9	1521	0	5
+Myshkovychi	338	1651	0	5
+Barvinkove	328	1633	0	5
+Cherepynky	321	1703	0	5
+Sloboda-Sholomkivs’ka	288	1723	0	5
+Bazarivka	253	1724	0	5
+Smolyane	254	1689	0	5
+Bilokam”yanka	212	1743	0	5
+Semeny	171	1689	0	5
+Pavlyukivka	161	1652	0	5
+Rudnya	142	1711	0	5
+Sokoryky	23	1649	0	5
+Lukishky	313	1777	0	5
+Kamin’	277	1889	0	5
+Mala Chernihivka	284	1943	0	5
+Novosilky	238	1938	0	5
+Rakivshchyna	256	1887	0	5
+Velyka Fosnya	259	1797	0	5
+Veselivka	235	1840	0	5
+Sloboda-Novoselyts’ka	220	1944	0	5
+Chervone	216	1973	0	5
+Babynychi	172	1975	0	5
+Zherev	161	1927	0	5
+Bat’kivshchyna	69	1982	1	5
+Bulakhivka	56	1886	0	5
+Kolesnyky	401	2006	0	5
+Stovpychne	381	2005	0	5
+Husarivka	350	2012	0	5
+Malenivka	415	2110	0	5
+Savchenky	300	2012	0	5
+Noryntsi	272	1991	0	5
+Orzhiv	284	1993	0	5
+Motiyky	258	2237	0	5
+Odruby	261	2111	0	5
+Nozdryshche	242	2180	0	5
+Buliv	171	2043	0	5
+Zhuravlynka	57	2014	0	5
+Radcha	356	2278	0	5
+Vil’khova	359	2371	0	5
+Nivets’ke	239	2784	0	5
+Chervona Zirka	214	2431	3	7
+Buda-Radyns’ka	183	2681	0	7
+Omelyanivka	179	2756	0	7
+Mikhlivshchyna	95	2641	0	7
+Chapaieve	40	2644	0	7
+Stara Markivka	117	2460	0	7
+Stovpne	75	2517	0	7
+Zavodne	110	2433	0	5
+Lystvynivka	85	2290	0	5
+Osyka	81	2366	0	5
+Nedashkivka	51	2486	0	5
+Slavkovytsi	55	2425	0	5
+Synhayi	40	2450	0	5
+Kolosivka	57	2241	0	5
+Trudolyubivka	0	2328	0	5
+Verkholissya	18	2492	0	7
+Buda-Polidarivs’ka	17	2563	0	7
+Novi Makalevychi	75	2911	4	7
+Stantsiyne	36	1384	0	5
+Nyvky	344	2123	0	5
+Huto-Mar”yatyn	24	2417	0	5
+Staraya Zherevskaya Rudnya	133	1563	0	6
+Tomashhorod	306	69	0	8
+Snovydovychi	248	477	0	5
+Žytkavičy	1217	856	6	1
+Zhdanovichy	2943	425	6	2
+Zamostochye	2820	869	5	2
+Yel’sk	814	2154	6	1
+Yalizava	2399	2005	5	4
+Valyevachy	2753	1156	4	2
+Vishow	2980	2992	5	4
+Vasilyevichy	1251	2829	5	1
+Valer’yanovo	2970	669	5	2
+Uzda	2463	214	6	2
+Urechcha	1948	893	5	2
+Turaŭ	1068	735	5	1
+Tatarka	2253	1819	5	4
+Tarasovo	2925	381	5	2
+Svetlogorsk	1633	2739	7	1
+Stodolichi	731	1491	0	1
+Staryye Dorogi	2040	1267	6	2
+Starobin	1727	461	6	2
+Stan’kava	2629	229	5	2
+Sasnovy Bor	1519	2599	5	1
+Smilavičy	2750	1012	6	2
+Slutsk	2015	542	7	2
+Šack	2431	695	4	2
+Syenitsa	2831	534	6	2
+Sarachy	1787	1019	5	2
+Samakhvalavichy	2740	504	5	2
+Soligorsk	1790	536	7	2
+Rudzyensk	2598	862	5	2
+Rakaw	2967	56	6	2
+Puchavičy	2530	1247	5	2
+Prawdzinski	2525	830	5	2
+Paplavy	2807	1870	4	2
+Pahost	2848	2149	5	2
+Petrikov	1130	1496	6	1
+Parychy	1804	2418	5	1
+Azyartso	2840	392	5	2
+Ostrovy	2733	1386	5	2
+Osipovichi	2306	1629	7	4
+Aktsyabrski	1648	1880	6	1
+Novosel’ye	2916	201	5	2
+Nyehorelaye	2610	73	5	2
+Narovlya	797	2498	6	1
+Myshkavichy	2217	2512	5	4
+Minsk	2900	567	9	3
+Mikashevichy	1217	476	6	0
+Mazyr	1042	2216	8	1
+Mar’ina Gorka	2509	1147	7	2
+Machulishchy	2779	595	6	2
+Lyuban’	1798	1005	6	2
+Luhavaya Slabada	2782	843	5	2
+Lenin	1340	488	4	1
+Lel’chitsy	786	1328	0	1
+Chyrvonaya Slabada	1852	170	6	2
+Kazhan-Haradok	1207	9	5	0
+Korolëv Stan	2986	798	5	2
+Kopyl’	2152	91	6	2
+Kapatkyevichy	1319	1822	5	1
+Kalodzishchy	2944	782	6	2
+Kličaŭ	2492	2336	6	4
+Kirovsk	2270	2471	6	4
+Khoyniki	908	2983	6	1
+Kalinkovichi	1132	2326	7	1
+Hotsk	1522	139	5	2
+Glusk	1902	1683	6	4
+Hlusha	2087	1857	5	4
+Hatava	2783	641	6	2
+Dzyarzhynsk	2685	132	7	2
+Dukora	2679	940	5	2
+Davyd-Haradok	1057	216	6	0
+Červień	2706	1431	6	2
+Buynovichi	868	1542	0	1
+Vyaliki Trastsyanets	2851	714	5	2
+Bol’shoye Stiklevo	2869	701	5	2
+Vyalikaya Mashchanitsa	2954	2625	4	4
+Blon’	2527	1173	5	2
+Bierazino	2839	1988	6	2
+Belynichi	2995	2709	6	4
+Bobruysk	2147	2205	8	4
+Fanipol	2750	333	6	2
+Natal’yewsk	2727	1433	4	2
+Gorodishche	2983	838	5	2
+Yukhnovka	2975	859	5	2
+Khatsyezhyna	2909	307	5	2
+Schomyslitsa	2821	452	5	2
+Yubilyeyny	2819	521	5	2
+Charkasy	2766	335	4	2
+Atolina	2782	435	5	2
+Pryvol’ny	2797	797	5	2
+Enyerhyetykaw	2587	53	5	2
+Svislach	2640	920	6	2
+Druzhny	2624	898	6	2
+Michanovichi	2739	693	6	2
+Sonechny	2970	621	5	2

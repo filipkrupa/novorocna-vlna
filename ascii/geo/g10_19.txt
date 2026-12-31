@@ -1,0 +1,11 @@
+Kerman	South Khorasan Province
+Shahdād	417	707	6	0
+Sarbīsheh	2576	2798	6	1
+Mūd	2708	2523	5	1
+Moḩīābād	84	169	6	0
+Māhān	59	292	7	0
+Langar	75	261	5	0
+Khūsf	2781	1890	6	1
+Kerman	283	79	9	0
+Bīrjand	2866	2221	8	1
+Asadīyeh	2943	2720	0	1

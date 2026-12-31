@@ -1,0 +1,39 @@
+Kilifi County	Kwale County	Mombasa County	Pemba North	Pemba South	Tanga	Zanzibar North
+Watamu	2647	1021	7	0
+Vipingo	2185	813	6	0
+Ukunda	1707	564	7	1
+Takaungu	2316	857	6	0
+Shimoni	1352	382	5	1
+Sawa Sawa	1528	485	6	1
+Msambweni	1538	483	6	1
+Mombasa	1945	664	9	2
+Mazeras	2036	550	6	1
+Matuga	1832	571	8	1
+Mariakani	2137	475	7	0
+Malindi	2782	1117	8	0
+Mackinnon Road	2277	30	6	1
+Lunga-Lunga	1447	124	5	1
+Kwale	1826	452	6	1
+Kinango	1863	315	6	1
+Kilifi	2370	850	7	0
+Kaloleni	2186	631	6	0
+Jomvu	2014	608	8	2
+Gongoni	2963	1137	6	0
+Gazi	1576	506	6	1
+Funzi	1421	438	5	1
+Bamba	2459	523	5	0
+Mtwapa	2061	749	7	0
+Samburu	2205	264	6	1
+Wete	944	729	7	3
+Uwelini	600	683	5	4
+Tanga	931	99	8	5
+Mtambile	617	700	6	4
+Mkokotoni	125	255	5	6
+Mkoani	633	650	7	4
+Micheweni	1033	833	6	3
+Konde	1050	750	6	3
+Kiwengwa	10	377	5	6
+Kijini	150	317	5	6
+Gamba	100	300	5	6
+Chake Chake	754	767	7	4
+Nungwi	273	299	7	6

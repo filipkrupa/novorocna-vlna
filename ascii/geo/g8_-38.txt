@@ -1,0 +1,13 @@
+Baja California Sur
+Valle Santo Domingo	1490	2080	4	0
+Puerto San Carlos	789	1895	6	0
+Mulegé	2891	2017	6	0
+Loreto	2012	2651	6	0
+Puerto Adolfo López Mateos	1192	1890	5	0
+Ciudad Insurgentes	1263	2226	6	0
+Ciudad Constitución	1032	2337	7	0
+San Juanico	2256	1520	4	0
+Benito Juárez	1116	2173	5	0
+Ley Federal de Aguas Número Uno	1336	2361	4	0
+Villa Morelos	930	2372	5	0
+Punta Abreojos	2715	425	5	0

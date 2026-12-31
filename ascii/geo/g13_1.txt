@@ -1,0 +1,161 @@
+Cataluña	las Islas Baleares
+Vilafranca de Bonany	569	88	5	1
+Es Castell	878	1290	6	1
+Trebeluger	852	1281	0	1
+Son Servera	621	360	6	1
+Son Carrió	589	320	0	1
+Sineu	643	10	5	1
+Ses Salines	338	53	6	1
+Es Migjorn Gran	947	1051	0	1
+Santanyí	355	129	6	1
+Santa Margalida	701	102	6	1
+Sant Lluís	849	1258	6	1
+Sant Llorenç des Cardassar	610	284	0	1
+Sant Joan	596	39	0	1
+Sant Climent	872	1208	0	1
+Portopetro	362	208	5	1
+Porto Cristo	540	333	6	1
+Portocolom	416	257	6	1
+Porreres	514	22	6	1
+Pollença	877	16	6	1
+Petra	614	113	5	1
+Muro	737	56	6	1
+Mercadal	990	1094	6	1
+Maria de la Salut	663	73	5	1
+Manacor	570	210	7	1
+Maó	889	1266	7	1
+Llubí	699	7	5	1
+es Llombards	341	97	0	1
+sa Pobla	769	24	6	1
+Ferreries	983	1012	6	1
+Felanitx	470	148	6	1
+Colònia de Sant Pere	738	277	0	1
+Cas Concos	417	138	0	1
+Capdepera	702	435	6	1
+Can Picafort	766	155	6	1
+Campos	431	19	6	1
+Calonge	400	203	5	1
+Cala Rajada	712	463	6	1
+Cala Millor	605	387	6	1
+Cala Figuera	330	171	0	1
+Artà	693	350	6	1
+Ariany	650	111	5	1
+s'Alqueria Blanca	387	167	0	1
+Alcúdia	853	121	7	1
+Alaior	930	1140	6	1
+Vulpellac	2950	50	0	0
+Vall-Llobrega	2881	126	4	0
+ses Truqueries	1017	833	0	1
+Torrent	2952	127	4	0
+Santa Susanna de Peralta	2950	100	0	0
+Santa Margarida	2900	183	0	0
+Santa Cristina d'Aro	2817	0	6	0
+San Pol	2930	36	0	0
+Sant Pol	2789	48	0	0
+Sant Miquel de Cruïlles	2950	0	0	0
+Sant Julià de Boada	2985	122	0	0
+Sant Joan de Palamós	2867	133	0	0
+Sant Feliu de Guíxols	2783	33	7	0
+Sant Feliu de Boada	2967	133	0	0
+Sant Daniel	2862	100	0	0
+Sant Climent de Peralta	2950	100	0	0
+Sant Cebrià dels Alls	2883	17	0	0
+Sant Antoni de Calonge	2846	100	0	0
+Regencós	2953	170	4	0
+Platja d'Aro	2817	67	0	0
+Peratallada	2978	90	0	0
+Pals	2971	148	5	0
+Palau-sator	2989	110	4	0
+Palamós	2848	129	6	0
+Palafrugell	2917	163	7	0
+Mont-ras	2900	150	0	0
+Llofriu	2933	133	0	0
+Llafranc	2894	195	4	0
+la Bisbal d'Empordà	2950	50	6	0
+Fornells	1056	1132	0	1
+Fonteta	2950	57	0	0
+Fontclara	2994	122	0	0
+Fanals d'Aro	2815	33	0	0
+Esclanyà	2933	183	0	0
+Cruïlles	2950	17	5	0
+Corçà	2983	17	0	0
+Ciutadella	1001	841	7	1
+Castell-Platja d'Aro	2818	67	6	0
+Calonge	2859	79	6	0
+Calella de Palafrugell	2892	187	5	0
+Brugarol	2917	183	0	0
+Begur	2950	217	6	0
+Armadás	2896	163	0	0
+Cala Murada	452	276	0	1
+Cala d'Or	378	235	6	1
+Cala Mesquida	745	430	0	1
+Cala San Vicente	919	54	0	1
+Cala Bona	614	390	0	1
+Port de Pollença	907	81	6	1
+Tamariu	2918	207	4	0
+Canyamel	659	439	0	1
+Cales de Mallorca	465	275	0	1
+Port d'Alcúdia	842	133	6	1
+Platja de Muro	794	123	0	1
+Sa Coma	577	372	4	1
+Son Xoriguer	929	841	0	1
+Cala'n Porter	873	1133	3	1
+Punta Prima	815	1277	3	1
+Cala Galdana	937	961	0	1
+Aiguablava	2934	218	0	0
+Cala Ferrera	381	239	0	1
+S'Agaró	2794	54	5	0
+S'Algar	834	1298	0	1
+Pula	646	375	0	1
+es Mal Pas	863	140	0	1
+Costa de los Pinos	636	414	0	1
+Sa Mesquida	892	1259	0	1
+Es Canutells	852	1173	0	1
+Cala Blanca	973	834	0	1
+Formentor	927	145	0	1
+Cala Serena	379	243	0	1
+es Barcarès	861	114	0	1
+Son Serra de Marina	735	229	0	1
+s'Estanyol	733	260	0	1
+Cala'n Bosch	927	831	0	1
+Sant Tomàs	917	1037	3	1
+S'illot	570	372	0	1
+Son Parc	1023	1166	0	1
+Cala Morell	1053	885	0	1
+Cala'N Blanes	1002	806	0	1
+Cala Santandria	981	838	0	1
+s'Horta	407	208	0	1
+Cala Mondrago	353	201	0	1
+Binibèquer Vell	823	1235	0	1
+Cala Canutells	850	1172	0	1
+Son Bou	898	1079	4	1
+S'illot-Cala Morlanda	562	372	0	1
+Cala Romantica	519	310	0	1
+Fornells	2940	214	0	0
+Castell D'Emporda	2978	45	0	0
+Cala Santanyí	330	146	0	1
+Cala Tirant	1045	1103	0	1
+Playa de Muro	797	120	0	1
+Son Macia	514	217	0	1
+Colonia de San Pedro	733	267	0	1
+Cala Egos	361	224	0	1
+Font de sa Cala	679	454	0	1
+Canapost	2976	71	0	0
+Naya Fornells	1049	1109	0	1
+Urbanització Tamarinda	924	824	0	1
+Punta Grossa	1023	1188	0	1
+Arenal d'en Castell	1018	1189	0	1
+Les Bateries	2793	38	0	0
+Sant Amanç	2786	15	0	0
+El Mas Trempat	2799	12	0	0
+Les Teules	2821	12	0	0
+Puntabrava	2771	4	0	0
+Port d'Addaia	1008	1195	0	1
+Na Macaret	1017	1200	0	1
+Cala Mendia	522	313	0	1
+Cala Llonga	890	1299	0	1
+Binissafuller	826	1227	0	1
+Son Mesquida	482	87	0	1
+Torre Soli Nou	909	1077	0	1
+Cap d'Artrutx	928	824	0	1
+San Jaime Mediterráneo	906	1071	0	1

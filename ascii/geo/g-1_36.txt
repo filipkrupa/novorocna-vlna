@@ -1,0 +1,17 @@
+Bangka–Belitung Islands	West Kalimantan
+Telukpakedai	2735	1121	0	1
+Tayan	2966	2102	0	1
+Sungaikakap	2948	1207	0	1
+Sukadana	1750	1950	0	1
+Pontianak	2968	1325	9	1
+Padangtikar	2309	1263	0	1
+Meliau	2875	2290	0	1
+Manggar	117	267	7	0
+Kubu	2514	1355	0	1
+Ketapang	1161	1977	0	1
+Balaiberkuak	2474	2366	0	1
+Terentang	2618	1621	0	1
+Batuampar	2262	1525	0	1
+Kenyau	2105	2504	0	1
+Pontianak Barat	2981	1319	0	1
+Sungai Raya	2873	1404	0	1

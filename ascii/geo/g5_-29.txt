@@ -1,0 +1,72 @@
+Atlántida Department	Bay Islands	Colón Department	Gracias a Dios Department	Olancho Department	Yoro Department
+Zamora	633	933	5	2
+Yocón	17	300	6	4
+Wawina	417	2567	5	3
+Wasma	433	2600	5	3
+Trujillo	917	1047	6	2
+Trojas	350	300	5	5
+Tocoa	683	1000	8	2
+Tepusteca	417	683	5	5
+Teguajinal	367	400	5	5
+Taujica	700	1083	5	2
+Sonaguera	633	667	7	2
+Savannah Bight	1485	1155	5	1
+Sabá	467	750	7	2
+Santa Rosa de Aguán	950	1283	6	2
+San Esteban	212	1230	5	4
+Sandy Bay	1329	436	5	1
+Sambo Creek	817	317	5	0
+Salamá	750	1033	5	2
+Coxen Hole	1316	460	6	1
+Río Esteban	833	700	5	2
+Quebrada de Arena	767	1083	5	2
+Punta Piedra	900	1717	5	2
+Puerto Castilla	1017	1033	5	2
+Prieta	581	863	5	2
+Piedras Amarillas	683	433	5	0
+Paptalaya	500	2683	5	3
+Olanchito	481	426	8	5
+Nueva Armenia	796	502	5	0
+Nombre de Jesús	350	317	5	5
+Mangulile	67	200	5	4
+Mangrove Bight	1467	1117	5	1
+Limón	867	1500	6	2
+La Unión	717	0	5	0
+La Guata	83	617	6	4
+La Estancia	50	650	5	4
+La Esperanza	633	1233	5	2
+La Curva	800	1233	5	2
+La Colorada	617	183	5	0
+La Ceiba	760	218	8	0
+La Brea	800	1033	5	2
+Jutiapa	767	483	5	0
+Jocón	283	33	6	5
+Jericó	950	1033	5	2
+Iriona	968	1907	7	2
+Guanaja	1442	1113	6	1
+Gualaco	25	929	7	4
+French Harbor	1350	567	5	1
+Francia	850	1417	5	2
+Esquipulas del Norte	300	467	6	4
+El Porvenir	750	67	5	0
+El Pino	700	67	5	0
+El Ocote	417	433	5	5
+El Juncal	501	569	5	5
+Elíxir	483	700	5	2
+Dulce Nombre de Culmí	100	1467	7	4
+Cusuna	850	1767	5	2
+Coyoles Central	400	333	5	5
+Coyoles	467	317	5	5
+Corozal	800	283	5	0
+Corocito	750	1217	5	2
+Chirinos	400	417	5	5
+Carbajales	517	650	5	5
+Buenos Aires	467	600	5	5
+Brus Laguna	750	2517	6	3
+Bonito Oriental	748	1264	6	2
+Barra Patuca	800	2717	5	3
+Bálsamo Oriental	483	667	5	5
+Auas	483	2667	5	3
+Armenia	467	633	5	5
+Arenal	350	167	5	5
+La Ceiba	767	167	8	0

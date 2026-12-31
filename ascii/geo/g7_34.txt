@@ -1,0 +1,89 @@
+Lai Châu Province	Lao Cai	Phôngsali	Sơn La Province	Tuyen Quang	Yunnan	Điện Biên Province
+Yuping	1977	1711	0	5
+Yisa	2332	447	0	5
+Xisa	2450	2708	0	5
+Yilong	2691	487	0	5
+Nansha	2180	833	0	5
+Wenlan	2360	1437	0	5
+Mali	2126	2741	0	5
+Daxing	1969	406	0	5
+Lijiang	2571	4	0	5
+Kaiyuan	2698	1304	8	5
+Kaihua	2369	2277	7	5
+Jinhe	1767	1250	0	5
+Lin’an	2603	831	0	5
+Jiangna	2609	2373	0	5
+Hekou	1539	2011	7	5
+Gejiu	2361	1154	8	5
+Mabai	2013	2451	7	5
+Wenshan City	2363	2250	8	5
+Mengzi	2368	1382	9	5
+Phôngsali	681	100	6	2
+Ban Lixingxô	368	200	5	2
+Khoa	78	506	0	2
+Houay Nga Na Song	150	717	5	2
+Ban Acholaosa	319	161	5	2
+Ban Namnga	172	726	0	2
+Yên Châu	46	2301	0	3
+Thị Trấn Yên Bình	726	2963	6	1
+Yên Bái	723	2911	8	1
+Thị Trấn Vĩnh Tuy	1274	2891	6	4
+Tuần Giáo	583	1417	6	6
+Thị Trấn Trạm Tấu	467	2380	5	1
+Than Uyên	959	1880	6	0
+Sơn La	326	1919	8	3
+Sông Mã	51	1750	0	3
+Thị Trấn Sìn Hồ	1366	1234	6	0
+Si Ma Cai	1695	2279	6	1
+Sa Pa	1340	1844	6	1
+Mường Chiên	842	1566	0	3
+Phù Yên	263	2644	0	3
+Phong Thổ	1544	1298	0	0
+Thị Trấn Phố Lu	1319	2187	7	1
+Nghĩa Lộ	600	2517	7	1
+Nằm Vi	1217	517	6	6
+Mường Nhé	1192	458	6	6
+Mường Lay	1000	1133	7	6
+Thị Trấn Mường Khương	1761	2122	6	1
+Mường Pồn	541	1013	6	6
+Mù Cang Chải	851	2090	0	1
+Lao Chải	1314	1868	5	1
+Lào Cai	1486	1971	8	1
+Thị Trấn Khánh Yên	1089	2251	6	1
+Hà Giang	1823	2984	7	4
+Dien Bien Phu	386	1023	7	6
+Chiềng Cơi	300	1900	7	3
+Thị Trấn Phố Ràng	1234	2476	6	1
+Bản Sam Moun	267	1017	6	6
+Nà Tấu	506	1118	6	6
+Ít Ong	517	2027	6	3
+Thị Trấn Thuận Châu	438	1690	8	3
+Bắc Yên	246	2433	0	3
+Bắc Quang	1483	2867	8	4
+Bắc Hà	1539	2293	0	1
+Pú Hồng	70	1237	5	6
+Mường Chà	762	1098	6	6
+Thị Trấn Tủa Chùa	858	1343	0	6
+Điện Biên Đông	297	1220	0	6
+Thị Trấn Điện Biên	260	1034	0	6
+Tam Đường	1318	1626	0	0
+Lai Châu	1396	1458	7	0
+Thị Trấn Mường Tè	1381	820	0	0
+Thị Trấn Tam Sơn	2067	2989	0	4
+Thị Trấn Vị Xuyên	1668	2982	0	4
+Thị Trấn Việt Lâm	1625	2960	0	4
+Thị Trấn Việt Quang	1415	2807	6	4
+Thị Trấn Vinh Quang	1741	2680	0	4
+Yên Bình	1410	2579	0	4
+Sơn Thịnh	563	2595	0	1
+Nông Trường Trần Phú	482	2729	6	1
+Cổ Phúc	756	2828	0	1
+Thị Trấn Yên Thế	1111	2767	0	1
+Bát Xát	1543	1890	6	1
+Hát Lót	197	2106	0	3
+Thị Trấn Tuần Giáo	590	1422	0	6
+Mường Ảng	520	1223	0	6
+Cát Cát	1331	1825	5	1
+Lay Nưa	1018	1116	6	6
+Si Pa Phìn	801	963	6	6
+Phổng Lăng	465	1670	6	3

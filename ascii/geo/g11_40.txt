@@ -1,0 +1,23 @@
+Jiangsu	Shandong
+Hechen	6	237	0	0
+Xiaohai	30	476	0	0
+Guanyinsi	88	180	0	0
+Xindu	340	146	0	0
+Zhendong	1133	217	0	0
+Yuhua	204	542	0	0
+Yancheng	358	157	9	0
+Xituan	110	418	0	0
+Xinfeng	268	454	0	0
+Sanlong	418	511	0	0
+Liuzhuang	138	293	0	0
+Hede	772	262	7	0
+Fangqiang	380	426	0	0
+Dazhong	200	458	7	0
+Caomiao	49	668	0	0
+Batan	1142	67	0	0
+Baiju	67	308	0	0
+Anfeng	89	96	0	0
+Wanying	49	571	0	0
+Nanyang	127	586	0	0
+Changjianglu Jiedao	2966	173	0	1
+Yulong	383	131	0	0

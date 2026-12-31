@@ -1,0 +1,30 @@
+Wyoming
+Afton	725	68	5	0
+Arapahoe	962	2510	5	0
+Basin	2380	2961	5	0
+Big Piney	538	886	4	0
+Byron	2796	2493	4	0
+Cody	2526	1943	6	0
+Cokeville	82	45	4	0
+Cowley	2883	2530	5	0
+Dubois	1534	1370	5	0
+Ethete	1025	2227	5	0
+Fort Washakie	1006	2118	5	0
+Greybull	2489	2944	5	0
+Hoback	1282	216	5	0
+Jackson	1480	238	6	0
+La Barge	262	805	4	0
+Lander	833	2269	6	0
+Lovell	2837	2610	5	0
+Lucerne	1735	2824	4	0
+Marbleton	554	891	5	0
+Moose Wilson Road	1525	155	5	0
+Pinedale	867	1139	5	0
+Powell	2754	2243	6	0
+Rafter J Ranch	1433	209	5	0
+Riverton	1025	2620	6	0
+Shoshoni	1236	2890	4	0
+South Park	1422	207	5	0
+Thermopolis	1646	2788	5	0
+Wilson	1501	125	5	0
+Star Valley Ranch	971	44	5	0

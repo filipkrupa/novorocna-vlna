@@ -1,0 +1,7 @@
+Funafuti	Niutao	Nui	Nukufetau	Vaitupu
+Tanrake Village	1754	145	4	2
+Kulia Village	2892	334	4	1
+Funafuti	476	2194	6	0
+Asau Village	1510	1680	4	4
+Motufoua School	1510	1693	4	4
+Savave Village	973	1314	4	3

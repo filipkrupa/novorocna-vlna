@@ -1,0 +1,271 @@
+Minas Gerais	Rio de Janeiro
+Virgolândia	2524	2693	6	0
+Virginópolis	2177	2296	6	0
+Vieiras	134	2756	5	0
+Viçosa	246	2118	7	0
+Vespasiano	1308	1077	8	0
+Vermelho Novo	964	2733	6	0
+Vargem Alegre	1392	2702	6	0
+Urucânia	649	2261	6	0
+Nova União	1312	1417	6	0
+Ubaporanga	1365	2894	6	0
+Tombos	95	2977	6	0
+Timóteo	1419	2350	7	0
+Presidente Kubitschek	2385	1438	0	0
+Teixeiras	349	2143	6	0
+Tarumirim	1719	2993	6	0
+Taquaraçu de Minas	1330	1311	6	0
+Sobrália	1765	2902	6	0
+Simonésia	876	2999	7	0
+Sete Lagoas	1534	753	8	0
+Serro	2395	1621	7	0
+Sericita	526	2518	6	0
+Senhora do Porto	2108	1916	5	0
+Senhora de Oliveira	206	1656	6	0
+Senador Firmino	88	1903	6	0
+Sem-Peixe	891	2161	5	0
+Sarzedo	965	855	7	0
+Sardoá	2216	2635	6	0
+São Tiago	87	491	6	0
+São Sebastião do Rio Preto	1708	1826	5	0
+São Sebastião do Maranhão	2916	2429	6	0
+São Pedro do Suaçuí	2634	2398	6	0
+São Pedro dos Ferros	830	2476	6	0
+São Miguel do Anta	293	2281	6	0
+São José do Jacuri	2725	2330	6	0
+São José do Goiabal	1071	2295	6	0
+São José da Varginha	1290	443	6	0
+São José da Safira	2676	2857	6	0
+São Joaquim de Bicas	951	726	7	0
+São João Evangelista	2452	2237	6	0
+São João do Oriente	1661	2842	6	0
+São João do Manhuaçu	606	2849	6	0
+São Gonçalo do Rio Abaixo	1174	1638	6	0
+São Gonçalo do Pará	1017	141	6	0
+São Geraldo da Piedade	2164	2712	5	0
+São Geraldo	76	2165	6	0
+São Francisco do Glória	211	2733	6	0
+São Francisco de Paula	290	15	6	0
+São Domingos do Prata	1135	2032	6	0
+São Brás do Suaçuí	375	1051	6	0
+Santo Hipólito	2703	777	5	0
+Santo Antônio do Rio Abaixo	1772	1746	5	0
+Santo Antônio do Itambé	2534	1693	6	0
+Santo Antônio do Grama	686	2391	6	0
+Santo Antônio do Amparo	54	81	6	0
+Santa Rita de Minas	1126	2868	6	0
+Santana dos Montes	212	1308	5	0
+Santana do Paraíso	1636	2431	7	0
+Santana de Pirapama	1994	957	6	0
+Santa Maria do Suaçuí	2810	2586	6	0
+Santa Maria de Itabira	1551	1888	6	0
+Santa Margarida	616	2749	6	0
+Santa Luzia	1230	1149	8	0
+Santa Efigênia de Minas	2175	2562	6	0
+Santa Cruz do Escalvado	764	2186	6	0
+Santa Bárbara do Leste	1022	2857	6	0
+Santa Bárbara	1041	1585	7	0
+Engenheiro Caldas	1800	2953	6	0
+Sabinópolis	2334	1916	6	0
+Sabará	1114	1193	8	0
+Rosário da Limeira	21	2488	6	0
+Rio Vermelho	2706	1991	6	0
+Rio Piracicaba	1071	1826	6	0
+Rio Manso	735	692	6	0
+Rio Espera	145	1526	6	0
+Rio Doce	755	2104	5	0
+Rio Casca	774	2349	6	0
+Rio Acima	913	1211	6	0
+Ribeirão das Neves	1233	913	8	0
+Santana do Riacho	1831	1286	6	0
+Resende Costa	78	763	6	0
+Raul Soares	898	2547	7	0
+Raposos	1033	1196	6	0
+Queluzito	260	1116	5	0
+Prudente de Morais	1518	845	6	0
+Presidente Bernardes	231	1812	6	0
+Porto Firme	327	1916	6	0
+Porciúncula	37	2959	6	1
+Ponte Nova	584	2091	7	0
+Presidente Juscelino	2361	940	0	0
+Pompéu	1776	65	7	0
+Pompéu	1776	2	0	0
+Pitangui	1317	110	7	0
+Piranga	315	1700	6	0
+Piracema	492	517	6	0
+Piedade dos Gerais	529	773	6	0
+Piedade de Ponte Nova	755	2266	6	0
+Piedade de Caratinga	1239	2924	6	0
+Periquito	1845	2759	6	0
+Pequi	1367	341	6	0
+Pedro Leopoldo	1382	957	7	0
+Pedra Dourada	170	2846	5	0
+Pedra do Anta	403	2286	5	0
+Pedra Bonita	479	2670	6	0
+Peçanha	2451	2443	6	0
+Paulistas	2573	2132	6	0
+Paula Cândido	126	2020	6	0
+Passa Tempo	349	504	6	0
+Passabém	1647	1864	5	0
+Paraopeba	1726	596	7	0
+Pará de Minas	1140	392	7	0
+Papagaios	1551	252	6	0
+Ouro Preto	605	1495	7	0
+Ouro Branco	477	1305	7	0
+Orizânia	494	2790	6	0
+Oratórios	569	2194	6	0
+Onça	1271	195	0	0
+Oliveira	304	173	7	0
+Nova Serrana	1124	16	8	0
+Nova Lima	1014	1153	8	0
+Nova Era	1250	1962	6	0
+Naque	1770	2672	6	0
+Morro do Pilar	1784	1624	5	0
+Morro da Garça	2453	398	5	0
+Monjolos	2675	881	5	0
+Moeda	667	947	6	0
+Miradouro	109	2657	6	0
+Mesquita	1777	2393	6	0
+Matozinhos	1442	919	7	0
+Matipó	716	2659	6	0
+Mateus Leme	1014	572	7	0
+Marliéria	1288	2268	6	0
+Marilac	2492	2916	6	0
+Mariana	622	1584	7	0
+Maravilhas	1484	324	6	0
+Manhuaçu	742	2966	7	0
+Materlândia	2526	1940	6	0
+Luisburgo	560	2897	6	0
+Lamim	210	1526	5	0
+Lagoa Santa	1370	1099	7	0
+Lagoa Dourada	86	922	6	0
+Juatuba	1048	657	7	0
+José Raydan	2781	2501	6	0
+João Monlevade	1190	1826	7	0
+Joanésia	1828	2321	6	0
+Jequitibá	1764	972	6	0
+Jequeri	544	2334	6	0
+Jeceaba	466	1008	6	0
+Jaguaraçu	1351	2250	5	0
+Jaboticatubas	1486	1255	7	0
+Itaverava	322	1390	6	0
+Itaúna	925	424	7	0
+Itatiaiuçu	803	579	6	0
+Fernandes Tourinho	1847	2920	5	0
+Itambé do Mato Dentro	1586	1679	5	0
+Itaguara	608	513	6	0
+Itabirito	747	1199	7	0
+Itabira	1381	1773	8	0
+Ipatinga	1532	2463	8	0
+Ipaba	1586	2581	6	0
+Inimutaba	2271	639	6	0
+Inhaúma	1509	610	6	0
+Inhapim	1451	2880	7	0
+Igaratinga	1045	291	6	0
+Igarapé	930	698	7	0
+Ibirité	978	941	8	0
+Iapu	1563	2782	6	0
+Guaraciaba	429	1992	6	0
+Guanhães	2225	2068	7	0
+Gouveia	2546	1259	6	0
+Gonzaga	2178	2521	6	0
+Funilândia	1633	944	6	0
+Fortuna de Minas	1439	553	5	0
+Florestal	1111	568	6	0
+Fervedouro	274	2721	6	0
+Ferros	1768	1977	6	0
+Felixlândia	2242	101	6	0
+São Gonçalo do Rio Preto	2997	1620	5	0
+Felício dos Santos	2923	1753	6	0
+Faria Lemos	194	2988	5	0
+Esmeraldas	1238	686	7	0
+Ervália	160	2343	7	0
+Entre Rios de Minas	329	934	6	0
+Entre Folhas	1375	2769	6	0
+Dores do Turvo	24	1811	6	0
+Dores de Guanhães	1942	2071	6	0
+Dom Silvério	840	2032	6	0
+Dom Joaquim	2033	1744	6	0
+Dom Cavati	1626	2894	6	0
+Divinópolis	856	109	8	0
+Divinolândia de Minas	2198	2385	6	0
+Divinésia	10	1996	6	0
+Divino	386	2851	7	0
+Dionísio	1159	2222	6	0
+Diogo de Vasconcelos	512	1802	5	0
+Diamantina	2753	1397	7	0
+Desterro de Entre Rios	340	667	6	0
+Datas	2554	1344	6	0
+Curvelo	2244	569	7	0
+Crucilândia	616	663	6	0
+Cristiano Otoni	168	1194	6	0
+Couto de Magalhães de Minas	2926	1527	6	0
+Córrego Novo	1168	2604	5	0
+Coronel Fabriciano	1481	2371	8	0
+Coroaci	2378	2714	6	0
+Corinto	2619	544	7	0
+Cordisburgo	1875	679	6	0
+Contagem	1068	946	9	0
+Conselheiro Lafaiete	340	1214	8	0
+Congonhas do Norte	2193	1319	6	0
+Congonhas	495	1141	7	0
+Confins	1367	1017	6	0
+Conceição do Pará	1247	103	6	0
+Conceição do Mato Dentro	1963	1575	7	0
+Coluna	2766	2160	6	0
+Coimbra	143	2197	6	0
+Cláudio	557	234	7	0
+Cipotânea	95	1634	6	0
+Catas Altas da Noruega	310	1502	5	0
+Catas Altas	925	1593	6	0
+Casa Grande	207	1070	5	0
+Serra Azul de Minas	2637	1830	6	0
+Carmópolis de Minas	459	365	6	0
+Carmo do Cajuru	816	229	7	0
+Carmo da Mata	442	129	6	0
+Carmésia	1911	1858	5	0
+Caratinga	1210	2861	7	0
+Carangola	267	2971	7	0
+Carandaí	46	1194	7	0
+Caranaíba	124	1261	5	0
+Caputira	828	2729	6	0
+Capim Branco	1451	883	6	0
+Capela Nova	77	1382	6	0
+Cantagalo	2474	2373	6	0
+Canaã	314	2380	6	0
+Cajuri	209	2203	6	0
+Caeté	1120	1330	7	0
+Caetanópolis	1705	581	6	0
+Cachoeira da Prata	1476	547	5	0
+Bugre	1574	2756	6	0
+Brumadinho	857	800	7	0
+Braúnas	1944	2284	6	0
+Brás Pires	79	1758	6	0
+Bonfim	673	761	6	0
+Bom Jesus do Galho	1171	2684	6	0
+Bom Jesus do Amparo	1296	1526	6	0
+Betim	1032	802	8	0
+Belo Vale	592	976	6	0
+Belo Oriente	1780	2516	7	0
+Belo Horizonte	1079	1062	9	0
+Barra Longa	717	1959	6	0
+Barão de Cocais	1054	1513	7	0
+Nacip Raydan	2543	2751	5	0
+Augusto de Lima	2891	733	6	0
+Araponga	333	2479	6	0
+Araçaí	1801	752	5	0
+Antônio Dias	1347	2128	6	0
+Amparo do Serra	493	2197	6	0
+Alvinópolis	893	1951	6	0
+Açucena	1927	2454	6	0
+Acaiaca	637	1855	6	0
+Abre Campo	699	2523	6	0
+Alvorada de Minas	2264	1635	6	0
+Baldim	1712	1043	6	0
+Bela Vista de Minas	1170	1909	6	0
+Frei Lagonegro	2832	2234	5	0
+Mário Campos	944	812	6	0
+Onça de Pitangui	1270	193	5	0
+São Domingos das Dores	1473	2989	6	0
+Pingo-d’Água	1272	2589	6	0
+São José da Lapa	1300	1040	7	0

@@ -1,0 +1,3 @@
+Santa Cruz
+El Calafate	659	2723	7	0
+El Chaltén	1670	2114	5	0

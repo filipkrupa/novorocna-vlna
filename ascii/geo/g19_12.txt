@@ -1,0 +1,38 @@
+Tver Oblast	Vologda Oblast	Yaroslavl Oblast
+Volga	952	2388	5	2
+Ves’yegonsk	1668	1264	6	0
+Ustyuzhna	1839	432	6	1
+Uglich	523	2323	7	2
+Suda	2153	1558	6	1
+Sonkovo	782	1165	6	0
+Shestikhino	936	2239	4	2
+Sheksna	2210	2511	7	1
+Sandovo	1464	415	6	0
+Rybinsk	1046	2838	8	2
+Rameshki	344	44	6	0
+Novyy Nekouz	904	2067	5	2
+Nerl’	49	1991	5	0
+Nelazskoye	2189	1640	5	1
+Myshkin	790	2454	6	2
+Myaksa	1889	2194	5	1
+Molokovo	1169	766	5	0
+Kuzino	2777	2310	5	1
+Krasnyy Kholm	1062	1120	6	0
+Kirillov	2863	2381	6	1
+Khokhlovo	2149	1400	5	1
+Kesova Gora	584	1296	6	0
+Kashin	359	1608	6	0
+Kalyazin	240	1833	6	0
+Kaduy	2200	1150	6	1
+Imeni Zhelyabova	1954	596	5	1
+Goritsy	2869	2260	5	1
+Ferapontovo	2954	2567	6	1
+Cherepovets	2133	1900	8	1
+Chebsara	2200	2836	5	1
+Breytovo	1299	1862	5	2
+Borok	1065	2236	5	2
+Bol’shoye Selo	718	2933	6	2
+Bezhetsk	784	701	7	0
+Leont’yevskoye	249	2013	4	0
+Sudoverf’	1117	2642	5	2
+Tonshalovo	2195	1947	6	1

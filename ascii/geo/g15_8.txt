@@ -1,0 +1,2331 @@
+	Alba County	Arges	Bacău County	Bistrița-Năsăud County	Botoșani County	Brașov County	Buzău County	Cluj County	Covasna County	Dâmbovița County	Harghita County	Iași County	Maramureş	Mureș County	Neamț County	Prahova	Sibiu County	Suceava	Vrancea	Vâlcea County	Івано-Франківська область	Закарпатська область	Чернівецька область
+Нижній Яловець	2861	990	3	23
+Верхній Яловець	2824	1076	4	23
+Великий Бичків	2968	11	6	22
+Тесницька	2979	1168	4	23
+Сарата	2747	994	3	23
+Smerekovka	2650	817	0	0
+Shibeny	2983	700	0	21
+Шепіт	2802	1144	4	23
+Сергії	2988	1155	5	23
+Селятин	2867	1199	5	23
+Руська	2913	1255	4	23
+Rosishka	2988	69	5	22
+Рижа	2975	1049	4	23
+Рипень	2941	1101	4	23
+Путила	2993	1088	5	23
+Probiynivka	2972	824	0	21
+Плоска	2909	1130	5	23
+Perekhrestne	2950	883	0	21
+Kostylivka	2993	201	6	22
+Khmeliv	2915	139	4	22
+Gruni	2917	133	0	22
+Hrynyava	2984	876	0	21
+Голошина	2926	949	3	23
+Dilove	2936	171	5	22
+Butin	2967	200	0	22
+Burkut	2944	695	2	21
+Біла Криниця	2976	1886	4	23
+Паркулина	2990	1114	4	23
+Багринівка	2983	1946	5	23
+Луг	2959	56	5	22
+Круглий	2957	188	3	22
+Стовпні	2987	814	0	21
+Грамотне	2952	877	0	21
+Біла Річка	2969	891	0	21
+Плай	2986	931	4	23
+Foshky	2965	1190	4	23
+Лустун	2920	1188	4	23
+Галицівка	2896	1212	4	23
+Андреківське	2803	1115	3	23
+Фальків	2960	1422	3	23
+Новий Вовчинець	2992	2000	4	23
+Гробище	2999	1044	4	23
+Горбівці	2994	2098	5	23
+Перкалаба	2801	956	3	23
+Випчина	2902	1030	2	23
+Zvoriştea	2833	2283	6	18
+Zorești	182	2703	5	7
+Zizin	637	1779	5	6
+Zilișteanca	250	2870	5	7
+Zigoneni	92	680	5	2
+Zetea	1383	1367	6	11
+Zemeş	1583	2417	6	3
+Zau de Câmpie	1614	131	5	14
+Zărneștii de Slănic	277	2755	5	7
+Zărnești	561	1318	7	6
+Zărneşti	300	2867	6	7
+Zărnești	20	771	5	2
+Zăneşti	1817	2550	6	15
+Zamostea	2867	2200	5	18
+Zamfira	68	2008	4	16
+Zălan	960	1817	4	9
+Zăicești	2690	2725	4	5
+Zaharești	2591	2152	5	18
+Zagra	2333	283	5	4
+Zagon	767	2117	6	9
+Zagavia	2419	2898	5	12
+Zagăr	1350	617	5	14
+Zăbrătău	616	2131	4	9
+Zăbala	900	2183	6	9
+Vurpăr	900	350	5	17
+Vultureşti	2517	2450	6	18
+Vulturești	66	1083	5	2
+Vulcăneasa	774	2910	5	19
+Vulcana-Pandele	16	1393	5	10
+Vulcana de Sus	101	1358	5	10
+Vulcana Băi	80	1382	5	10
+Vulcan	633	1417	6	6
+Vrâncioaia	850	2733	5	19
+Voșlăbeni	1650	1633	5	11
+Voroveni	26	1065	4	2
+Vorona Teodoru	2550	2600	6	5
+Vorona Mare	2556	2616	4	5
+Vorona	2577	2631	5	5
+Vorniceni	2983	2667	6	5
+Volovăţ	2817	1900	6	18
+Voivodeni	1700	633	5	14
+Voivodeni	780	861	4	6
+Voievodeasa	2800	1749	5	18
+Voitinel	2884	1757	5	18
+Voinești	300	1072	5	2
+Voineşti	67	1250	6	10
+Voila	818	842	6	6
+Vlăsineşti	2933	2883	5	5
+Vlăhiţa	1345	1527	6	11
+Vlăduceni	137	251	4	20
+Vlădești	150	917	5	2
+Vlădeşti	117	300	5	20
+Vlădeni-Deal	2523	2873	5	5
+Vlădeni	2927	2611	4	5
+Vlădeni	2717	2517	6	5
+Vlădeni	767	1372	5	6
+Vizantea Răzășească	970	2814	5	19
+Vizantea-Mânăstirească	983	2783	6	19
+Vitioara de Sus	180	2066	4	16
+Visuia	1837	295	4	4
+Vistieru	223	1702	4	16
+Viștea de Sus	746	742	4	6
+Viștea de Jos	796	724	5	6
+Vişineşti	100	1550	5	10
+Vișinelu	1738	102	4	14
+Vişeu de Sus	2708	430	6	13
+Vişeu de Jos	2726	366	6	13
+Viscri	1055	1094	5	6
+Vârghiş	1133	1533	5	9
+Vârfuri	100	1517	5	10
+Vârfu Câmpului	2846	2331	5	5
+Vipereşti	233	2467	5	7
+Vintileasca	608	2706	5	19
+Vintilă Vodă	467	2717	5	7
+Vânători-Neamţ	2200	2317	6	15
+Vânători	2752	2870	4	5
+Vânători	2360	2764	5	12
+Vânători	1233	933	5	14
+Vâlcele	850	1683	5	9
+Vâlcele	87	2634	5	7
+Vâlcăneşti	117	1933	0	16
+Viişoara	1933	2233	6	15
+Viișoara	1283	2662	5	3
+Viişoara	1283	600	5	14
+Viișoara	1231	2885	4	3
+Viișoara	921	2824	5	19
+Viforoasa	1432	810	5	14
+Vidrasău	1476	415	5	14
+Vidra	917	2900	6	19
+Victoria	730	703	6	6
+Vicovu de Sus	2933	1683	6	18
+Vicovu de Jos	2900	1733	6	18
+Vicoleni	2880	2848	4	5
+Veţca	1350	783	5	14
+Veștem	718	240	5	17
+Veseuș	1275	143	5	1
+Verșești	1449	2702	5	3
+Verșeni	2113	2643	5	12
+Verneşti	217	2733	6	7
+Vernești	200	607	4	2
+Vermeș	2000	317	5	4
+Vereşti	2600	2433	6	18
+Verdea	1012	2894	5	19
+Veneția de Jos	875	1213	5	6
+Velț	1239	281	4	17
+Vatra Moldoviţei	2650	1567	6	18
+Vatra Dornei	2350	1367	6	18
+Vătava	1967	767	5	14
+Vășcăuți	2968	2023	4	18
+Vărşag	1517	1350	5	11
+Varnița	971	2964	4	19
+Varlaam	509	2445	5	7
+Vărgata	1567	800	5	14
+Vărbilău	183	1950	6	16
+Vărbila	47	2197	5	16
+Văratec	2640	2403	5	18
+Varatec	2144	2277	5	15
+Vama Buzăului	597	1994	5	6
+Vama	2567	1683	6	18
+Vălenii de Mureș	1893	798	5	14
+Vălenii de Munte	183	2033	6	16
+Văleni-Dâmbovița	167	1183	5	10
+Văleni	2786	16	5	13
+Văleni	2031	2688	5	15
+Văleni	263	537	4	2
+Valea Vișeului	2912	158	5	13
+Valea Viilor	1083	283	5	17
+Valea Viei	310	2349	4	7
+Valea Ugra	1525	1977	4	11
+Valea Strâmbă	1694	1600	5	11
+Valea Stâlpului	212	2015	5	16
+Valea Șoșii	1462	2550	5	3
+Valea Siliștii	190	907	5	2
+Valea Seacă	2292	2669	5	12
+Valea Seacă	2139	2300	5	15
+Valea Seacă	1465	2881	5	3
+Ştefan Cel Mare	1205	2855	0	3
+Valea Seacă	1084	2120	4	9
+Valea Sării	877	2799	4	19
+Valea Sălciilor	198	2611	4	7
+Valea Salciei	496	2824	4	7
+Valea Rece	1621	1958	5	11
+Valea Popii	93	1022	5	2
+Valea Plopului	296	2168	4	16
+Valea Pechii	191	1013	4	2
+Valea Părului	364	2777	5	7
+Valea Nucului	258	2730	5	7
+Valea Nandrii	18	882	5	2
+Valea Moldovei	2473	2024	6	18
+Valea Mică	1391	2945	4	3
+Valea Mare Pravăț	292	1093	5	2
+Valea Mare-Bratia	73	951	4	2
+Valea Mare	763	2012	5	9
+Valea Mare	59	1609	4	10
+Valea Mănăstirii	26	1012	5	2
+Valea Lupului	351	2345	4	7
+Valea Lungă Ogrea	60	1590	5	10
+Valea Lungă Gorgota	65	1560	5	10
+Valea Lungă-Cricov	65	1588	4	10
+Valea Lungă Alba Romania	1126	45	5	1
+Valea lui Ion	1703	2625	5	3
+Valea lui Enache	83	645	4	2
+Valea Leurzii	162	1485	5	10
+Valea Largă	1623	78	5	14
+Valea Izvoarelor	1439	376	5	14
+Valea Iaşului	183	717	5	2
+Valea Glodului	2510	2449	5	18
+Valea Dulce	114	2208	5	16
+Valea Danului	183	650	5	2
+Valea Cucului	65	2228	5	16
+Valea Crişului	917	1767	5	9
+Valea Cheii	156	249	5	20
+Valea Cetățuia	217	1205	4	2
+Valea Cătinei	292	2236	4	7
+Valea Brazilor	53	682	4	2
+Valea Bourei	2425	2506	5	18
+Valea Borului	306	2038	4	16
+Valea Borcutului	2375	653	5	4
+Valea Bădenilor	263	1194	4	2
+Valea Arinilor	1498	2509	5	3
+Valea Arini	2127	2294	5	15
+Valea Anei	307	2196	4	16
+Valea	1563	797	4	14
+Valea	108	1261	5	10
+Valchid	1170	583	4	17
+Vadu Sorești	315	2877	5	7
+Vadu Săpat	40	2387	5	16
+Vaduri	1928	2261	5	15
+Vădurele	1933	2251	5	15
+Vădurele	1730	2572	5	15
+Vadu Paşii	167	2900	6	7
+Vadu Negrilesei	2385	1841	4	18
+Vadu Moldovei	2383	2367	6	18
+Vad	2026	2552	4	15
+Vad	793	1151	4	6
+Văculeşti	2883	2417	5	5
+Văcărești	1466	1798	4	11
+Văcarea	113	1049	4	2
+Urseiu	128	1563	5	10
+Urmeniş	1767	367	5	4
+Urleta	87	1794	5	16
+Uriu	2200	50	5	4
+Urisiu de Sus	1706	911	4	14
+Urechești	259	616	4	2
+Urecheni	2167	2517	6	15
+Unţeni	2800	2783	5	5
+Unguriu	279	2632	5	7
+Ungureni	35	2386	5	16
+Unguraş	2117	50	5	8
+Ungra	983	1267	5	6
+Ungheni	2265	2459	4	15
+Ungheni	1483	467	6	14
+Uncești	2528	2323	4	18
+Ulmeni	67	2650	5	7
+Ulma	2883	1300	5	18
+Ulieș	1733	334	4	14
+Uila	1931	619	4	14
+Udeşti	2567	2417	6	18
+Uda	2336	2572	5	12
+Ucea de Sus	752	681	5	6
+Ucea de Jos	784	671	5	6
+Tutana	43	651	5	2
+Tuta	1256	2691	5	3
+Tușnadu Nou	1194	1888	5	11
+Tuşnad	1200	1900	5	11
+Tușinu	1733	228	4	14
+Turnu Roşu	633	300	5	17
+Turluianu	1453	2646	5	3
+Turia	1033	2050	6	9
+Tureac	2230	806	5	4
+Tupilaţi	2067	2633	5	15
+Tunelu-Teliu	700	1850	5	6
+Tulnici	917	2667	6	19
+Tulgheş	1950	1767	5	11
+Tudor Vladimirescu	2986	2998	5	5
+Tudor Vladimirescu	2133	2786	5	12
+Tudora	2517	2633	6	5
+Tronari	219	2438	5	7
+Troița	1484	770	5	14
+Tritenii de Jos	1583	0	6	8
+Trifeşti	1917	2817	6	15
+Trestioara	142	1946	4	16
+Trenu	185	2270	4	16
+Trei Sate	1476	899	5	14
+Trăisteni	339	1728	5	16
+Traian	1991	2904	5	15
+Traian	1833	2577	5	15
+Toropălești	493	2919	4	7
+Topolița	2168	2383	5	15
+Topliţa	1924	1352	6	11
+Toplița	90	732	5	2
+Topile	2263	2669	5	12
+Topești	906	2753	4	19
+Tonciu	1780	552	5	14
+Tomşani	117	50	6	20
+Tomești	1556	1779	5	11
+Țolici	2118	2448	5	15
+Tohanu Nou	552	1386	5	6
+Todireşti	2700	2033	6	18
+Todireşti	2317	2833	6	12
+Toculești	30	1396	5	10
+Tocileni	2711	2787	5	5
+Titești	420	393	4	20
+Titeşti	17	1000	6	2
+Tișăuți	2625	2312	5	18
+Tisău	167	2517	4	7
+Tisa	134	2328	5	16
+Târzia	2313	2360	4	15
+Târnăveni	1332	297	7	14
+Târnava	1140	289	5	17
+Târlişua	2383	183	0	4
+Târlești	250	2217	4	16
+Tirimia	1449	492	5	14
+Târgu Trotuş	1267	2667	6	3
+Târgu Secuiesc	1000	2133	7	9
+Târgu Ocna	1279	2613	6	3
+Târgu Neamţ	2200	2367	7	15
+Târgu Mureş	1542	557	8	14
+Țipărești	85	1956	4	16
+Ţinteşti	67	2867	6	7
+Țintea	34	1905	5	16
+Timişeşti	2233	2550	6	15
+Tiha Bârgăului	2233	767	6	4
+Tigveni	133	583	5	2
+Țigmandru	1355	718	5	14
+Ticuşu Vechi	933	1100	5	6
+Ticușu Nou	919	1181	4	6
+Tichiriș	901	2878	4	19
+Ţibucani	2100	2533	6	15
+Țibeni	2816	2024	5	18
+Tețcani	2035	2842	5	15
+Teșila	304	1723	6	16
+Tescani	1512	2656	5	3
+Terca	525	2538	4	7
+Teliu	699	1856	5	6
+Telega	133	1783	6	16
+Telechia	860	2046	4	9
+Telciu	2433	400	6	4
+Telcișor	2460	452	5	4
+Teişani	233	1983	6	16
+Teaca	1917	517	6	4
+Tazlău	1717	2467	5	15
+Tăureni	1580	81	5	14
+Tăureni	1269	1260	5	11
+Tăure	2206	322	4	4
+Tătârlaua	1203	167	5	1
+Tătăruşi	2350	2600	6	12
+Tătaru	100	2333	5	16
+Tătărani	0	1267	6	10
+Taşca	1900	2017	5	15
+Tărpiu	2193	405	5	4
+Țarna Mare	2473	2328	4	18
+Tărlungeni	633	1750	6	6
+Tărhăuși	1591	2088	5	3
+Tarcău	1867	2133	5	15
+Țapu	1071	89	5	17
+Tamaşi	1483	2983	6	3
+Tamașfalău	884	2116	4	9
+Tămăşeni	1983	2933	6	15
+Talpa	2902	2236	4	5
+Tălmaciu	667	265	6	17
+Tălmăcel	647	243	5	17
+Tălișoara	1105	1589	5	9
+Talea	226	1564	5	16
+Țagu	1820	235	5	4
+Ţaga	1950	50	5	8
+Tăbărăști	79	2919	5	7
+Suslănești	239	1120	4	2
+Susenii Bârgăului	2223	707	5	4
+Suseni	1814	732	5	14
+Suseni	1667	1550	6	11
+Surcea	882	2083	4	9
+Surani	200	2167	5	16
+Şura Mică	833	67	5	17
+Şura Mare	850	167	5	17
+Suplai	2437	260	5	4
+Suplac	1396	517	5	14
+Șupitca	2609	2784	5	5
+Sulța	1469	2239	5	3
+Sulița	2650	2917	5	5
+Şuici	250	533	5	2
+Suduleni	51	1282	5	10
+Sudiți	269	2872	5	7
+Sudiți	23	2810	4	7
+Suciu de Sus	2433	33	6	13
+Suceviţa	2783	1717	5	18
+Suceava	2633	2250	7	18
+Subcetate	1850	1450	5	11
+Sub Cetate	1445	1389	5	11
+Stupărei	17	280	4	20
+Stulpicani	2467	1767	6	18
+Strunga	2167	2983	6	12
+Strugari	1533	2717	5	3
+Stroiești	2610	2966	5	5
+Stroiești	2617	2133	5	18
+Stroești	130	794	5	2
+Strâmtura	2783	133	6	13
+Strâmtura	2581	1681	5	18
+Străteni	2937	2297	5	5
+Strezeni	150	2483	4	7
+Straja	2917	1550	6	18
+Straja	1903	2171	4	15
+Straja	1440	2363	5	3
+Storeşti	2550	2867	6	5
+Stolniceni-Prăjescu	2199	2748	6	12
+Stolniceni	39	306	5	20
+Stoeneşti	250	1167	6	2
+Stoeneşti	117	167	6	20
+Ştiubieni	2967	2783	5	5
+Ștubeiu	221	2018	4	16
+Știrbăț	2555	2493	4	18
+Stâncești	2750	2600	5	5
+Stânceni	1983	1233	4	14
+Stânca	2821	2271	4	18
+Stânca	2231	2131	5	15
+Stâlpu	83	2717	5	7
+Stâlpeni	50	967	6	2
+Sticlăria	2401	2838	5	12
+Stejaru	2159	1824	5	15
+Stejaru	1919	2180	5	15
+Ştefeşti	231	1904	5	16
+Ştefan cel Mare	1985	2511	5	15
+Stăuceni	2717	2750	5	5
+Starchiojd	317	2183	6	16
+Stănești	1527	2534	5	3
+Stănești	229	836	5	2
+Stăncești	127	2923	5	7
+Stamate	2606	2517	5	18
+Spulber	752	2761	4	19
+Spinu	391	404	4	20
+Spinești	892	2706	4	19
+Spermezeu	2300	150	5	4
+Spătaru	85	2779	5	7
+Sovata	1583	1067	6	14
+Şotrile	217	1717	5	16
+Soroștin	1029	61	4	17
+Șopteriu	1798	348	4	4
+Soporu de Câmpie	1696	7	5	8
+Şona	1217	17	6	1
+Somușca	1401	2912	5	3
+Solovăstru	1767	767	5	14
+Solonţ	1550	2517	6	3
+Solonețu Nou	2656	1851	4	18
+Soloneț	2687	2032	5	18
+Șoldănești	2735	2925	4	5
+Solca	2700	1850	6	18
+Șoimușu Mic	1336	962	4	11
+Șoimești	50	2301	5	16
+Șoimeni	1394	1856	4	11
+Şoimari	183	2200	5	16
+Sohodol	528	1402	5	6
+Socrujeni	2783	2912	5	5
+Soci	2186	2644	5	12
+Soci	2170	1792	5	15
+Socea	1739	2565	5	15
+Şoarş	929	929	5	6
+Șoard	1263	926	4	14
+Șmig	1225	445	5	17
+Slon	355	2042	5	16
+Slobozia Sucevei	2764	2047	4	18
+Slobozia	2794	2322	4	18
+Slobozia	2477	2890	5	12
+Slobozia	2400	2743	4	12
+Slobozia	1849	2533	5	15
+Slobozia	1278	2789	5	3
+Slobozia	275	1180	4	2
+Slimnic	917	167	5	17
+Slătioara	2755	93	4	13
+Slătioara	2461	1662	4	18
+Slătioara	2379	2117	5	18
+Slătinița	2204	527	4	4
+Slatina	2450	2017	6	18
+Slatina	357	802	4	2
+Slănic-Moldova	1223	2474	6	3
+Slănic	250	1933	6	16
+Slănic	231	894	5	2
+Sita Buzăului	650	2067	6	9
+Șirnea	474	1257	4	6
+Siretu	1672	2932	4	3
+Sireţel	2400	2733	6	12
+Siret	2950	2067	6	18
+Sârbi	2943	2918	5	5
+Șipotu	41	2017	5	16
+Sânzieni	1050	2133	6	9
+Sântionlunca	825	1875	5	9
+Sântioana	1970	12	4	8
+Sântioana	1284	551	4	14
+Sântimbru	1281	1854	5	11
+Şintereag	2183	300	6	4
+Sântana de Mureş	1581	560	0	14
+Sânsimion	1250	1883	5	11
+Sânpetru de Câmpie	1716	262	5	14
+Sânpetru	711	1637	6	6
+Sânpaul	1450	350	6	14
+Sânmihaiu de Câmpie	1893	336	5	4
+Sânmărtin	2010	78	4	8
+Sânmartin	1267	1933	6	11
+Sângeru	133	2350	6	16
+Sânger	1558	138	5	14
+Sângeorz-Băi	2368	672	6	4
+Sângeorzu Nou	1967	367	5	4
+Sângeorgiu de Pădure	1431	843	6	14
+Sângeorgiu de Mureş	1570	595	6	14
+Șindrilari	791	2879	5	19
+Sândominic	1584	1780	6	11
+Sâncraiu de Mureş	1551	527	6	14
+Sâncrai	1367	1317	5	11
+Sâncrăieni	1314	1839	6	11
+Şinca Veche	767	1167	5	6
+Șinca Nouă	695	1243	5	6
+Şincai	1650	383	5	14
+Sinaia	350	1550	6	16
+Simoneşti	1333	1100	5	11
+Șimon	485	1357	5	6
+Simionești	1971	2867	5	15
+Siminicea	2700	2400	5	18
+Sânbotin	183	383	5	20
+Sâmboleni	1807	109	5	8
+Sâmbăta de Sus	762	821	5	6
+Sâmbăta de Jos	811	821	4	6
+Silivașu de Câmpie	1783	300	5	4
+Siliștea Nouă	2450	2636	5	18
+Siliștea	2522	2479	5	18
+Siliștea	1778	2693	5	15
+Siliștea	191	1388	5	10
+Șilea Nirajului	1599	923	4	14
+Şieuţ	1983	650	5	4
+Şieu-Odorhei	2152	292	5	4
+Şieu-Măgheruş	2083	383	6	4
+Șieu	2725	224	5	13
+Şieu	2017	600	5	4
+Siculeni	1417	1750	6	11
+Sibiu	800	150	8	17
+Sibiciu de Sus	337	2363	5	7
+Sibiciu de Jos	318	2377	4	7
+Sfântu Gheorghe	867	1783	7	9
+Șeulia de Mureș	1416	247	4	14
+Șercăița	746	1122	5	6
+Şercaia	833	1133	5	6
+Șerbești	923	2971	4	19
+Șerbăuți	2827	2140	5	18
+Ștefan Vodă	1317	2512	5	3
+Șerbănești	2810	2319	5	18
+Șerbănești	274	366	5	20
+Senereuș	1334	651	4	14
+Şendriceni	2952	2328	6	5
+Șendreni	2538	2874	5	5
+Şelimbăr	767	200	6	17
+Seleuș	1243	694	5	14
+Şeica Mică	1050	133	5	17
+Şeíca Mare	1017	150	6	17
+Secuieni	1850	2833	5	15
+Secuieni	1262	975	4	11
+Seciu	33	2065	5	16
+Secăria	283	1683	5	16
+Sebiș	2007	717	5	4
+Sebeșu de Sus	653	355	5	17
+Sebeșu de Jos	650	336	5	17
+Sebeș	726	1031	4	6
+Scurtești	238	1903	5	16
+Scurtești	138	2904	5	7
+Scorţoasa	364	2661	5	7
+Scorţeni	1550	2650	5	3
+Scorţeni	100	1850	6	16
+Scoreiu	759	532	5	17
+Scobinţi	2402	2912	6	12
+Schiulești	285	1954	5	16
+Schitu-Goleşti	200	1000	6	2
+Schitu Frumoasa	1635	2488	5	3
+Schit-Orășeni	2639	2690	4	5
+Schineni	1642	2949	4	3
+Schela	42	1848	5	16
+Schela	30	1476	4	10
+Scheia	2650	2233	6	18
+Scheia	2117	2882	5	12
+Scăueni	264	445	4	20
+Scărișoara	221	2392	5	7
+Sboghițești	331	808	4	2
+Săvineşti	1850	2467	6	15
+Săveni	2950	2867	6	5
+Şăulia	1633	217	5	14
+Săucești	1619	2941	5	3
+Saucenița	2894	2397	5	5
+Satu Nou	2110	627	4	4
+Satu Nou	1457	512	5	14
+Satu Nou	1244	2653	5	3
+Satu Mare	2833	2017	6	18
+Satu Mare	1341	1384	5	11
+Sătuc	279	2672	4	7
+Saschiz	1183	967	5	14
+Sasca Mică	2439	2179	5	18
+Sasca Mare	2433	2142	4	18
+Săsarm	2212	219	5	4
+Săruleşti	500	2750	5	7
+Şaru Dornei	2283	1350	6	18
+Șaroș pe Târnave	1200	550	5	17
+Sărmaşu	1750	167	6	14
+Sărmășel-Gară	1785	206	5	14
+Sărmășel	1761	179	5	14
+Sărmaş	1880	1455	6	11
+Sărămaș	706	2041	4	9
+Sărișoru Mare	2270	1333	4	18
+Sările	533	2751	4	7
+Sărățeni	1562	1013	5	14
+Sărata-Monteoru	149	2642	5	7
+Sărata	2073	436	5	4
+Sărata	1567	2552	5	3
+Sărata	1502	2869	5	3
+Sarafinești	2617	2607	5	5
+Săpoca	250	2750	5	7
+Șanț	2450	900	5	4
+Sănduleni	1450	2733	6	3
+Salva	2300	350	6	4
+Săliştea de Sus	2650	350	6	13
+Sălcud	1408	171	5	14
+Salcia	183	2333	5	16
+Salcea	2650	2367	6	18
+Sălătrucu	333	517	5	2
+Sălătrucel	250	383	5	20
+Sălăgeni	2676	2392	4	18
+Săhăteni	33	2517	5	7
+Săgeata	100	2983	6	7
+Șaeș	1156	769	5	14
+Sadu	667	183	5	17
+Sadova	2533	1500	5	18
+Săcuța	2318	2293	4	18
+Săcele	617	1711	7	6
+Săcel	2633	433	5	13
+Săcel	1300	933	5	11
+Săcălușești	2170	2340	4	15
+Săcădate	760	390	5	17
+Săbed	1664	446	4	14
+Sabasa	2202	1818	5	15
+Săbăoani	2011	2865	6	15
+Rusu Bârgăului	2198	639	5	4
+Ruștior	1993	671	4	4
+Ruşii Munţi	1917	850	5	14
+Ruși	959	167	5	17
+Ruseni	1798	2539	5	15
+Ruscova	2793	285	6	13
+Rusciori	814	31	4	17
+Rupea	1033	1217	6	6
+Runcu Salvei	2344	325	5	4
+Runcu	183	1383	6	10
+Runcu	167	450	5	20
+Runc	1890	1441	4	11
+Ruginoasa	2250	2850	6	12
+Ruginoasa	1986	2706	5	15
+Rugănești	1305	1073	4	11
+Rudeni	229	553	5	2
+Rudeni	123	1006	4	2
+Ruda	31	333	4	20
+Rucăreni	994	2655	5	19
+Rucăr	400	1167	6	2
+Roznov	1833	2517	6	15
+Rozavlea	2733	217	6	13
+Rotunda	2487	2525	5	18
+Rotunda	2022	2963	5	15
+Rotunda	289	656	4	2
+Rotbav	839	1558	5	6
+Rotari	55	2295	5	16
+Roșiori	2761	2722	5	5
+Roșiori	1514	95	5	14
+Roşia	817	317	6	17
+Roșcani	2533	2549	5	18
+Rona de Sus	2900	50	6	13
+Rona de Jos	2917	17	5	13
+Romuli	2533	433	5	4
+Români	1783	2683	6	15
+Românești	2783	2083	4	18
+Roman	1921	2926	7	15
+Roma	2833	2600	5	5
+Rogojești	2939	2162	5	5
+Rodna	2417	817	6	4
+Robaia	216	780	5	2
+Râu Sadului	617	67	4	17
+Râureni	55	331	4	20
+Râu Alb de Sus	160	1327	5	10
+Râu Alb de Jos	137	1347	5	10
+Râșnov	583	1450	6	6
+Râşca	2367	2233	0	18
+Râpa de Jos	1939	769	4	14
+Râmnicu Vâlcea	100	367	7	20
+Râciu	1683	400	5	14
+Richiș	1098	482	4	17
+Retiș	1043	851	4	17
+Retevoiești	140	838	5	2
+Reteag	2196	19	5	4
+Repedea	2833	400	6	13
+Remetea	1783	1450	6	11
+Remetea	1574	514	6	14
+Reghiu	783	2833	5	19
+Reghin	1774	702	0	14
+Rediu	2240	2864	5	12
+Rediu	1756	2563	6	15
+Reci	850	1933	5	9
+Recea	1850	2955	4	15
+Recea	713	932	5	6
+Rebrişoara	2283	450	6	4
+Rebra	2317	500	5	4
+Răzoare	1692	194	4	14
+Războienii de Jos	2069	2564	4	15
+Războieni	2083	2533	4	15
+Răuceşti	2250	2417	6	15
+Rătești	296	2646	4	7
+Răstoliţa	1973	993	5	14
+Răşinari	700	67	6	17
+Rașca	2746	1512	5	18
+Răpănaşu	2383	183	5	4
+Rădoaia	1309	2928	5	3
+Rădești	72	1002	5	2
+Rădeni	2512	2892	5	5
+Rădeni	2143	2537	5	15
+Rădeana	1220	2839	4	3
+Rădăuți	2850	1917	7	18
+Rădăşeni	2467	2250	6	18
+Rădăcinești	279	443	5	20
+Racu	1452	1761	5	11
+Racoviţeni	367	2900	5	7
+Racoviţa	683	350	5	17
+Racoviţa	417	317	5	20
+Racovița	79	398	5	20
+Racova	1700	2750	5	3
+Racoșul de Sus	1083	1533	5	9
+Răcoasa	1000	2883	5	19
+Gârlenii de Sus	1654	2795	5	3
+Răchiţi	2767	2683	6	5
+Răchiteni	2053	2917	5	12
+Răchitașu	731	2810	5	19
+Răcăuți	1225	2787	5	3
+Răcăciuni	1333	2983	6	3
+Putna	2867	1617	6	18
+Pustiana	1590	2631	5	3
+Purcăreni	645	1791	5	6
+Pucioasa	78	1432	6	10
+Pucheni	227	1434	4	10
+Pucheni	183	1283	5	10
+Pruneni	334	2844	4	7
+Prundu Bârgăului	2220	741	6	4
+Proviţa de Sus	133	1633	5	16
+Proviţa de Jos	117	1650	5	16
+Prohozești	1482	2552	5	3
+Probota	2376	2624	5	18
+Liviu Rebreanu	2267	433	4	4
+Prisăcani	2558	2949	4	5
+Prisaca Dornei	2542	1658	5	18
+Prisaca	1465	2717	4	3
+Priporu	125	275	5	20
+Priboiu	27	1423	5	10
+Priboiu	30	1258	5	10
+Preuteşti	2450	2417	6	18
+Preutești	2256	2515	4	15
+Preluci	1456	2276	5	3
+Prelipca	2611	2354	5	18
+Prejmer	717	1767	6	6
+Predeal	500	1567	6	6
+Predeal	187	2103	4	16
+Pralea	1109	2866	5	3
+Prajoaia	1406	2719	5	3
+Prajila	83	169	5	20
+Prăjești	1655	2976	5	3
+Prăjești	1506	2526	4	3
+Praid	1550	1133	6	11
+Prahuda	785	2757	4	19
+Potoceni	197	2776	5	7
+Poşta Câlnău	233	2850	6	7
+Posmuș	1983	583	4	4
+Poseștii-Pământeni	267	2150	4	16
+Posada	287	1619	5	16
+Porumbenii Mari	1275	1136	5	11
+Porumbacu de Sus	715	473	5	17
+Porumbacu de Jos	750	450	5	17
+Popoiu	1542	2117	5	3
+Poplaca	717	50	5	17
+Popești	2151	1870	4	15
+Popești	107	2234	4	16
+Popești	95	476	4	20
+Popeşti	6	77	5	20
+Popeni	1172	2935	4	3
+Poloboc	1761	2550	5	15
+Policiori	338	2657	4	7
+Pojorâta	2517	1450	5	18
+Poienile Zagrei	2387	257	5	4
+Poienile Izei	2700	117	5	13
+Poienile de sub Munte	2817	433	6	13
+Poiana Teiului	2100	1967	6	15
+Poiana Stampei	2317	1133	5	18
+Poiana Negrii	2322	1221	5	18
+Poiana Micului	2658	1770	5	18
+Poiana Mărului	2412	2041	5	18
+Poiana Mărului	2380	2892	5	12
+Poiana Mărului	600	1300	5	6
+Poiana Largului	2095	1978	5	15
+Poiana Ilvei	2357	741	5	4
+Poiana Cristei	650	2983	5	19
+Poiana Crăcăoani	2067	2317	6	15
+Poiana Copăceni	164	2069	5	16
+Poiana Câmpina	127	1711	6	16
+Poiana	2845	2424	4	5
+Poiana	2796	2276	4	18
+Poiana	2601	2608	5	5
+Poiana	2564	2864	5	5
+Poiana	2493	2864	5	12
+Poiana	2298	2361	5	15
+Poiana	2029	1880	4	15
+Poiana	1380	2712	5	3
+Poiana	876	2759	5	19
+Poiana	245	1663	6	16
+Poian	1067	2150	5	9
+Pogonele	86	2865	5	7
+Pogăceaua	1683	300	5	14
+Poienița	112	928	5	2
+Poieni-Solca	2686	1894	5	18
+Poieni	1283	2567	5	3
+Poieni	1833	2350	5	15
+Poienari	317	650	4	2
+Poienari	217	1050	5	2
+Poduri	1617	67	5	14
+Poduri	1467	2533	6	3
+Podu Oltului	760	1723	4	6
+Podu Lung	235	1647	4	16
+Podu Lacului	643	2990	5	19
+Podoleni	1800	2617	6	15
+Podgoria	108	2310	4	16
+Podenii Vechi	89	2116	5	16
+Podenii Noi	117	2167	6	16
+Podei	1409	2443	4	3
+Pluton	2200	2013	5	15
+Ploștina	515	2517	4	7
+Plopu	1393	2503	5	3
+Plopu	17	2150	5	16
+Plopenii Mari	2890	2791	5	5
+Plopeni	2659	2339	5	18
+Plopeni	50	1952	6	16
+Pleși	579	2685	4	7
+Pleșești	2522	2382	4	18
+Pleșești	283	2704	5	7
+Pleșcoi	274	2718	5	7
+Pleașa	6	2072	6	16
+Plavia	32	2242	4	16
+Plăvălari	2568	2359	5	18
+Platonești	1906	1418	4	11
+Plaiu Nucului	482	2523	4	7
+Plaiu Câmpinei	183	1733	5	16
+Plaiu	220	1596	4	16
+Plăieșu	2233	2500	4	15
+Plăieșii de Sus	1235	2107	5	11
+Piscu Radului	962	2807	4	19
+Pârvulești	1150	2717	4	3
+Pârscov	283	2550	6	7
+Pârjol	1583	2600	6	3
+Pârâu Negru	2963	2176	5	5
+Pârâul Cârjei	2200	1767	4	15
+Pârâu	850	1183	0	6
+Pârâul Pântei	2167	1817	4	15
+Pârgăreşti	1250	2650	6	3
+Pârcovaci	2436	2851	5	12
+Pâraie	2463	2066	5	18
+Pipirig	2250	2067	6	15
+Pinticu	1940	542	5	4
+Pângăraţi	1933	2150	0	15
+Pângărăcior	1933	2217	5	15
+Pildești	1997	2826	6	15
+Pietrosu	2341	2608	5	12
+Pietrosu	59	2758	5	7
+Pietroşiţa	183	1433	5	10
+Pietroşani	183	850	6	2
+Pietroasele	100	2567	5	7
+Pietreni	187	65	5	20
+Pietrarii de Sus	117	93	5	20
+Pietrari	100	133	5	20
+Pietrari	94	1293	5	10
+Piatra Şoimului	1833	2433	6	15
+Piatra Neamţ	1917	2333	8	15
+Piatra	2249	266	4	4
+Piatra	277	1154	4	2
+Piatra	167	1396	4	10
+Petru Vodă	2119	2001	5	15
+Petrova	2830	215	5	13
+Petrișoru	331	2896	4	7
+Petriș	2103	623	5	4
+Petrilaca de Mureș	1690	753	4	14
+Petrilaca	1411	147	4	14
+Petriceni	1068	2087	5	9
+Pietriceaua	219	1809	5	16
+Petricani	2957	2843	5	5
+Petricani	2167	2467	6	15
+Petrești	44	890	5	2
+Petia	2510	2319	5	18
+Petelea	1729	707	5	14
+Peștera	508	1280	4	6
+Perșunari	57	2448	5	16
+Perșani	782	1213	5	6
+Perișor	2314	227	5	4
+Perişani	383	400	6	20
+Păuşeşti-Măglaşi	133	250	6	20
+Păuşeşti	74	135	0	20
+Păulești	892	2689	5	19
+Păuleşti	1	1960	6	16
+Păuleni-Ciuc	1400	1833	5	11
+Păuleasca	15	835	4	2
+Păuleasca	6	844	4	2
+Păucea	1218	359	4	17
+Pătrăuţi	2717	2200	6	18
+Pătârlagele	321	2361	5	7
+Păstrăveni	2167	2567	6	15
+Păsăreni	1483	700	5	14
+Parva	2400	550	5	4
+Părteştii de Jos	2633	1967	5	18
+Părhăuți	2711	2090	5	18
+Pardoşi	457	2878	4	7
+Papiu Ilarian	1560	199	5	14
+Păpăuți	783	2133	5	9
+Pănet	1555	470	6	14
+Pănătău	321	2394	5	7
+Panaci	2267	1383	5	18
+Păltinoasa	2550	1950	6	18
+Păltiniș-Ciuc	1544	1969	4	11
+Păltiniș	1543	2357	4	3
+Păltiniș	463	2373	5	7
+Păltineni	396	2323	5	7
+Păltinata	1284	2885	4	3
+Paltin	783	2717	5	19
+Pălici	248	2470	4	7
+Palanca	1533	2117	5	3
+Păiseni	2430	2110	5	18
+Păingeni	1680	562	4	14
+Pădureni	1593	27	5	8
+Pădureni	2974	2317	5	5
+Pădureni	2950	2106	4	18
+Pădureni	2616	2772	4	5
+Păcureţi	150	2133	5	16
+Păcioiu	82	865	5	2
+Ozun	800	1850	6	9
+Oteşani	67	33	5	20
+Ostrovu	204	1903	5	16
+Ostra	2400	1767	5	18
+Oșlobeni	2053	2402	5	15
+Osebiți	1538	2839	5	3
+Orșova	1750	914	5	14
+Orosfaia	1851	422	4	4
+Ormeniş	1017	1550	5	6
+Orheiu Bistriței	2096	595	4	4
+Orășeni-Vale	2665	2666	5	5
+Orășeni-Deal	2676	2677	5	5
+Orășa	1422	2744	5	3
+Oniceni	2324	2462	5	18
+Oneaga	2576	2732	5	5
+Oncești	109	1214	5	10
+Olteț	805	763	4	6
+Olteni	969	1849	4	9
+Olteni	226	2014	5	16
+Olteni	146	385	5	20
+Ojdula	983	2250	5	9
+Oituz	1200	2617	6	3
+Ogretin	265	2092	5	16
+Ogrăzile	117	2680	5	7
+Ogra	1433	317	5	14
+Oglinzi	2251	2350	5	15
+Oeștii Ungureni	253	649	5	2
+Oeștii Pământeni	252	657	5	2
+Odrihei	1405	568	4	14
+Odorheiu Secuiesc	1300	1300	7	11
+Odăile	383	2550	5	7
+Ocnița	1863	487	5	4
+Ocna Sibiului	883	50	6	17
+Ocna de Sus	1527	1151	5	11
+Ocna de Jos	1526	1129	5	11
+Ocland	1167	1417	5	11
+Ocina de Sus	201	1599	5	16
+Oboroceni	2177	2878	5	12
+Oanțu	1910	2199	5	15
+Nuşeni	2100	200	5	4
+Nucșoara de Sus	281	2114	5	16
+Nucșoara de Jos	291	2108	5	16
+Nucşoara	333	783	5	2
+Nucet	159	2288	4	16
+Novăcești	27	1779	5	16
+Nou	829	282	5	17
+Nocrich	900	450	5	17
+Nistoreşti	833	2733	5	19
+Nisiporești	2077	2738	5	15
+Nisipoasa	21	2164	5	16
+Nișcov	225	2686	5	7
+Nimigea de Sus	2283	317	6	4
+Nimigea de Jos	2254	301	5	4
+Nigotești	2383	2435	4	18
+Niculești	436	2743	4	7
+Nicşeni	2867	2633	5	5
+Nicorești	1235	2649	5	3
+Nicolești	1439	1844	5	11
+Nicolae Bălcescu	2567	2896	6	5
+Nicolae Bălcescu	1467	2917	6	3
+Nicani	2868	2228	4	18
+Nereju Mic	706	2696	5	19
+Nereju	717	2717	6	19
+Nepos	2278	533	5	4
+Nemțișor	2240	2272	5	15
+Nemșa	1086	445	4	17
+Nehoiu	417	2300	6	7
+Negulești	1811	2408	4	15
+Negrulești	131	89	4	20
+Negrilești	2271	49	5	4
+Negrilești	937	2706	5	19
+Negrileasa	2423	1816	5	18
+Negri	1700	2967	5	3
+Negrești	2029	2380	5	15
+Negreni	2999	2760	5	5
+Negostina	2923	2082	5	18
+Negoiești	1200	2889	5	3
+Neculele	627	2714	4	19
+Neaua	1483	833	5	14
+Neagra Șarului	2239	1329	5	18
+Neagra	2236	1699	4	18
+Neagra	1880	1984	4	15
+Nazna	1536	502	5	14
+Năsăud	2283	400	6	4
+Năsal	1944	112	4	8
+Năruja	833	2783	5	19
+Năoiu	1764	102	4	8
+Nănești	2838	11	5	13
+Nămăești	305	1113	5	2
+Năeni	100	2483	5	7
+Nadeş	1317	733	5	14
+Nădejdea	1496	1840	4	11
+Mustățești	193	680	4	2
+Mușătești	217	779	6	2
+Muşeniţa	2967	2000	5	18
+Mușcelușa	476	2272	4	7
+Murgeşti	400	2883	5	7
+Muncelu de Sus	2124	2735	5	12
+Mugeni	1250	1217	6	11
+Muereasca de Sus	203	295	4	20
+Muereasca	187	316	5	20
+Mucești-Dănulești	522	2929	4	7
+Moţca	2250	2617	6	12
+Moțăieni	100	1417	5	10
+Moşna	1083	400	5	17
+Moroeni	217	1433	6	10
+Morăreşti	17	567	5	2
+Morăreni	1359	1221	5	11
+Monor	1967	700	5	4
+Molid	2567	1735	4	18
+Moldoviţa	2683	1533	6	18
+Moldoveni	1833	2767	5	15
+Moldova Suliţa	2683	1250	5	18
+Moisei	2656	540	6	13
+Moișa	2333	2287	5	18
+Moineşti	1475	2489	7	3
+Mohu	744	225	5	17
+Mogoşeşti-Siret	2133	2783	6	12
+Moeciu de Jos	483	1317	6	6
+Mocod	2262	297	5	4
+Mociu	1800	33	5	8
+Moceşti	50	2250	6	16
+Moara Nica	2601	2223	5	18
+Moara Carp	2567	2233	6	18
+Moacşa	867	1967	5	9
+Mlăjet	377	2334	5	7
+Mlăceni	385	436	5	20
+Mizil	17	2450	6	16
+Mitocu Dragomirnei	2733	2250	6	18
+Mitocași	2732	2263	4	18
+Mititei	2284	317	5	4
+Mislea	97	1824	5	16
+Misentea	1327	1895	5	11
+Miroslovești	2150	2650	5	12
+Miron Costin	1920	2806	5	15
+Mironu	2488	2010	5	18
+Mireșu Mare	135	2377	5	16
+Mirceşti	2083	2833	6	12
+Mânzăleşti	500	2650	0	7
+Mândrești	2733	2483	5	5
+Mândra	817	1050	5	6
+Mânăstireni	2831	2764	5	5
+Mănăstirea Humorului	2600	1867	5	18
+Mânăstirea Caşin	1150	2683	0	3
+Milişăuţi	2783	2000	6	18
+Milcoiu	50	467	5	20
+Milaş	1817	433	5	4
+Mijlocenii Bârgăului	2216	689	5	4
+Mihoveni	2680	2182	5	18
+Miheşu de Câmpie	1683	150	0	14
+Mihai Viteazu	2928	2783	4	5
+Mihăileni	2967	2150	6	5
+Mihăileni	1467	1817	5	11
+Mihăileni	983	350	4	17
+Mihăiești	2516	2217	5	18
+Mihăeşti	117	1000	6	2
+Mihăeşti	33	250	6	20
+Miercurea Nirajului	1533	800	6	14
+Miercurea-Ciuc	1350	1800	7	11
+Micloșoara	1008	1582	4	9
+Miclăușeni	2097	2933	4	12
+Micfalău	1053	1837	5	9
+Miceştii de Câmpie	1867	317	5	4
+Micăsasa	1088	111	5	17
+Mica	1367	417	6	14
+Merghindeal	967	733	5	17
+Mereşti	1233	1450	5	11
+Mereni	1079	2236	5	9
+Merei	133	2683	6	7
+Mercheașa	1067	1336	4	6
+Mera	767	2950	6	19
+Melicești	162	1812	4	16
+Mediaş	1167	350	7	17
+Măzănăești	2528	2084	4	18
+Maxut	2440	2892	5	12
+Maxenu	52	2855	5	7
+Mătrici	1653	903	5	14
+Matița	142	2164	5	16
+Mătești	213	2756	5	7
+Matei	1983	267	5	4
+Mățău	236	1083	5	2
+Mătăcina	883	2800	5	19
+Mastacăn	1789	2487	5	15
+Mărunțișu	286	2354	5	7
+Mărtiniş	1233	1383	5	11
+Mărtineni	921	2096	4	9
+Mărtănuș	1020	2292	5	9
+Marpod	867	500	5	17
+Măriței	2753	2146	5	18
+Mărişelu	2017	517	5	4
+Mărgineni-Munteni	1600	2900	6	3
+Mărgineni	1900	2633	6	15
+Mărgineni	1588	2851	5	3
+Marginea	2817	1817	6	18
+Marginea	1216	2637	4	3
+Mărgăriteşti	433	2833	5	7
+Mărcușa	916	2057	4	9
+Mărăști	1013	2845	4	19
+Mărăcineni	200	2800	6	7
+Manolea	2401	2465	5	18
+Mănoaia	1764	2631	5	15
+Mănicești	22	715	4	2
+Manga	70	1277	5	10
+Măneciu-Ungureni	317	1983	5	16
+Mănăilești	25	125	5	20
+Malu Vânăt	256	2023	5	16
+Măluț	2173	105	4	4
+Mălureni	100	800	6	2
+Malu cu Flori	150	1200	5	10
+Malnaş	1017	1833	6	9
+Mălini	2467	2083	6	18
+Mălâncrav	1110	648	5	17
+Malin	2119	137	4	4
+Măldăreștii de Jos	107	17	4	20
+Măldăreşti	117	0	5	20
+Malaia	350	33	5	20
+Mălăeștii de Jos	105	1997	4	16
+Măieruş	900	1533	5	6
+Măieru	2400	750	6	4
+Măgureni	67	1733	6	16
+Măgurele	100	2033	6	16
+Măgura Ilvei	2383	800	6	4
+Măgura	1567	2850	6	3
+Măgura	523	1292	4	6
+Măgura	267	2583	6	7
+Măgura	127	1472	4	10
+Măgura	4	251	4	20
+Măgireşti	1517	2550	6	3
+Măgherani	1567	900	5	14
+Magazia	2103	2262	4	15
+Mădei	2205	1753	5	15
+Mădăraș	1605	434	5	14
+Mădăraș	1495	1747	5	11
+Lutoasa	1091	2233	4	9
+Lutița	1247	1189	5	11
+Lupcina	2833	1250	4	18
+Lupești	1167	2733	4	3
+Lupeni	1383	1217	6	11
+Lunga	1018	2212	5	9
+Luncușoara	2596	2359	4	18
+Luncile	560	2814	5	19
+Luncile	497	2544	5	7
+Luncași	2117	2806	5	12
+Lunca Priporului	439	2309	5	7
+Lunca Prahovei	47	1772	5	16
+Luncani	1609	2763	5	3
+Lunca Mureșului	1874	791	5	14
+Lunca Mare	199	1745	4	16
+Lunca Leșului	2309	776	5	4
+Lunca la Tisa	2952	52	5	13
+Lunca Jariștei	482	2255	5	7
+Lunca Ilvei	2367	983	5	4
+Lunca Frumoasă	307	2540	5	7
+Lunca de Sus	1533	1967	5	11
+Lunca de Jos	1567	1983	6	11
+Lunca Bradului	1956	1111	5	14
+Lunca Asău	1435	2412	5	3
+Lunca	2883	2272	5	5
+Lunca	2617	2983	6	5
+Lunca	2228	2300	5	15
+Lunca	1850	567	5	14
+Lunca	1105	71	4	1
+Lunca	200	1444	5	10
+Lunca	172	1126	4	2
+Luminiș	1813	2453	5	15
+Luizi-Călugăra	1533	2833	6	3
+Lueta	1267	1483	5	11
+Luieriu	1850	717	4	14
+Luduş	1483	100	6	14
+Ludași	1620	2579	5	3
+Lozna	2951	2277	5	5
+Lopătari	483	2583	6	7
+Lopatnița	186	2220	5	16
+Logig	1879	574	4	14
+Loamneş	933	100	5	17
+Livezile	2183	567	6	4
+Livezile	955	2837	5	19
+Livezi	1518	1851	4	11
+Livezi	1406	2736	5	3
+Livezeni	1550	633	5	14
+Livezeni	38	977	5	2
+Livadea	187	1928	5	16
+Livada	382	2948	4	7
+Liteni	2567	2200	6	18
+Liteni	2520	2528	6	18
+Lisaura	2638	2298	5	18
+Lisa	717	850	5	6
+Lipoveni	2724	2226	4	18
+Lipia	140	2735	5	7
+Lipăneşti	50	2017	6	16
+Izvoru	192	2592	4	7
+Linia	72	404	4	20
+Liliești	35	1886	5	16
+Lilieci	1629	2872	5	3
+Leucușești	2428	2373	5	18
+Letea Veche	1550	2950	6	3
+Leşu	2317	750	5	4
+Lespezi	2367	2700	6	12
+Lespezi	1665	2769	5	3
+Lereşti	333	1067	6	2
+Lera	334	2236	4	7
+Leordina	2783	250	5	13
+Leorda	2817	2450	5	5
+Leontinești	1517	2593	5	3
+Lemnia	1050	2267	5	9
+Leliceni	1347	1848	4	11
+Leicești	96	861	5	2
+Lechinţa	2017	350	6	4
+Lechința	1474	229	5	14
+Lăzărești	1192	1943	4	11
+Lăzărești	157	995	5	2
+Lăzarea	1750	1533	5	11
+Laslea	1217	650	5	17
+Larga	2452	105	4	13
+Larga	1351	2533	5	3
+Lăpuş	2500	17	6	13
+Lapoș	152	2419	5	16
+Lăpoș	1394	2462	5	3
+Lămășeni	2493	2228	5	18
+Lăicăi	168	1206	5	2
+Lădăuți	722	2063	5	9
+Lacurile	85	539	5	2
+Lăculețe	18	1431	5	10
+Jupânești	67	850	5	2
+Jugureni	100	2450	5	16
+Jugur	193	1085	5	2
+Josenii Bârgăului	2217	683	6	4
+Joseni	1700	1500	6	11
+Joseni	313	2656	5	7
+Jolotca	1864	1528	4	11
+Joldești	2560	2577	5	5
+Jitia	583	2717	5	19
+Jimbor	1926	209	4	4
+Jimbor	1110	1388	4	6
+Jidvei	1217	100	5	1
+Jibert	1000	1067	5	6
+Jgheaburi	281	805	4	2
+Jelna	2110	556	4	4
+Jabenița	1784	797	5	14
+Izvoru Mureșului	1627	1683	5	11
+Izvorul Trotușului	1483	1942	4	11
+Izvoru Dulce	342	2777	5	7
+Izvoru Dulce	112	2632	5	7
+Izvoru	76	1535	4	10
+Izvoarele Sucevei	2750	1183	5	18
+Izvoarele	2042	2902	5	12
+Izvoarele	33	1267	6	10
+Izvoare	1910	2470	5	15
+Izvoare	1747	2802	5	15
+Ivănețu	459	2492	4	7
+Ivaneș	1825	1901	5	15
+Ivăneasa	2339	909	4	4
+Iugani	2044	2829	5	12
+Viile Tecii	1933	483	5	4
+Iteşti	1653	2873	0	3
+Irești	930	2944	5	19
+Ipotești	2766	2558	4	5
+Ipoteşti	2617	2283	6	18
+Iordăcheanu	44	2239	4	16
+Iorcani	2353	2525	5	12
+Ionășeni	2813	2389	5	5
+Ionășeni	2730	2993	5	5
+Întorsura Buzăului	683	2033	6	9
+Ingărești	2178	2538	5	15
+Ineu	1545	1764	5	11
+Imper	1217	2100	5	11
+Ilva Mică	2317	667	5	4
+Ilva Mare	2367	900	5	4
+Ilișua	2219	91	5	4
+Ilișești	2609	2051	5	18
+Ilieni	800	1767	5	9
+Ileni	788	1001	5	6
+Ighișu Nou	1111	349	5	17
+Ieud	2678	234	6	13
+Iernut	1450	250	6	14
+Idrifaia	1388	464	5	14
+Ideciu de Jos	1800	750	5	14
+Icuseşti	1800	2933	6	15
+Icușeni	2593	2596	5	5
+Iclănzel	1533	283	5	14
+Iclandu Mare	1528	265	4	14
+Ibănești-Pădure	1759	987	4	14
+Ibăneşti	1767	933	6	14
+Iazu	81	2020	4	16
+Iaslovăț	2759	1977	5	18
+Iacobești	2766	2085	4	18
+Iacobeni	2861	2913	5	5
+Iacobeni	2433	1317	6	18
+Iacobeni	1670	29	5	8
+Iacobeni	1050	717	5	17
+Huțani	2710	2486	4	5
+Huși	2447	2388	4	18
+Hurjuieni	2917	1817	5	18
+Humoreni	2652	1992	5	18
+Humosu	2457	2734	5	12
+Hulub	2826	2965	4	5
+Huisurez	1745	1913	4	15
+Hosman	833	430	5	17
+Horodnic de Sus	2840	1824	6	18
+Horodnic de Jos	2865	1819	5	18
+Horodniceni	2533	2167	5	18
+Horezu	150	17	6	20
+Homorod	1050	1267	5	6
+Homorâciu	269	2016	5	16
+Homești	398	2959	5	7
+Holt	1579	2975	5	3
+Holdița	2255	1699	4	18
+Holda	2262	1679	5	18
+Holbav	659	1387	5	6
+Hoisești	1878	2663	5	15
+Hoghiz	983	1300	6	6
+Hoghilag	1233	617	5	17
+Hodoșa	1866	1446	5	11
+Hodoşa	1633	817	5	14
+Hodac	1780	937	6	14
+Hociungi	1813	2776	5	15
+Hlăpești	2038	2598	5	15
+Hârtop	2490	2372	5	18
+Hârtoape	2322	2725	5	12
+Hârtieşti	117	1100	6	2
+Hârşeni	750	1017	5	6
+Hârlești	1817	2883	5	3
+Hârlău	2433	2900	6	12
+Hetiur	1271	771	5	14
+Herla	2443	2013	5	18
+Herculian	1134	1710	5	9
+Hemeiuș	1626	2854	5	3
+Heleșteni	2203	2878	5	12
+Helegiu	1350	2750	6	3
+Heci	2343	2662	5	12
+Hăulișca	883	2685	5	19
+Hașag	978	83	4	17
+Hărmăneștii Vechi	2277	2814	5	12
+Hărmăneștii Noi	2253	2799	4	12
+Hărmăneasa	2200	2867	5	12
+Hărman	717	1683	6	6
+Hărănglab	1305	415	5	14
+Hănțești	2755	2374	5	18
+Hangu	2050	2033	6	15
+Hăneşti	2917	2983	5	5
+Hancea	2604	2454	5	18
+Hamba	863	197	4	17
+Hălmeag	866	1134	4	6
+Haleș	191	2561	4	7
+Hălchiu	767	1550	6	6
+Hălăuceşti	2100	2800	6	12
+Hăghig	833	1583	5	9
+Hăghiac	1312	2518	5	3
+Gutinaș	1205	2822	4	3
+Gurișoara	76	221	4	20
+Gurghiu	1767	850	6	14
+Gura Vulcanei	24	1396	5	10
+Gura Viţioarei	150	2033	6	16
+Gura Văii	1957	2450	4	15
+Gura Văii	1685	2796	4	3
+Gura Văii	1333	2733	6	3
+Gura Văii	1272	2826	0	3
+Gura Văii	180	366	5	20
+Gura Vadului	50	2467	5	16
+Gura Teghii	483	2417	6	7
+Gura Suhașului	88	299	5	20
+Gura Solcii	2741	2050	4	18
+Gura Putnei	2900	1595	5	18
+Gura Pravăț	325	1129	5	2
+Gura Humorului	2550	1900	6	18
+Gura Haitii	2197	1264	4	18
+Gura Dimienii	404	2759	5	7
+Gura Bărbulețului	121	1301	4	10
+Gura Bâdiliței	2300	2750	4	12
+Gulia	2412	2609	5	18
+Grunji	500	2650	5	7
+Grumăzeşti	2133	2367	6	15
+Groșii Țibleșului	2490	64	5	13
+Groșani	228	1034	5	2
+Grinţieş	2050	1867	5	15
+Grânari	1040	974	4	6
+Grigoreni	1597	2682	5	3
+Greceanca	79	2545	5	7
+Greblești	475	312	5	20
+Grebenişu de Câmpie	1600	300	5	14
+Grebănu	383	2967	5	7
+Grăniceşti	2817	2067	6	18
+Grămeşti	2917	2150	5	18
+Grăjdana	209	2631	5	7
+Gușoiu	17	1450	5	10
+Goșmani	1836	2715	5	15
+Goruna	87	1942	5	16
+Gornet-Cricov	83	2267	5	16
+Gornet	117	2067	5	16
+Gorneşti	1671	648	6	14
+Goreni	1855	656	5	14
+Gorbăneşti	2783	2850	5	5
+Goranu	105	384	5	20
+Goioasa	1447	2298	5	3
+Gogan	1305	517	5	14
+Godeni	233	983	5	2
+Goagiu	1365	1030	4	11
+Glodeni	1650	600	5	14
+Glodeni	17	1467	6	10
+Glod	242	1450	5	10
+Gledin	1960	709	5	4
+Giurgești	2504	2423	5	18
+Giurgești	2250	2909	4	12
+Giulești	2349	2380	4	18
+Girov	1950	2517	6	15
+Gârleni	1667	2800	5	3
+Gârcina	1977	2346	5	15
+Ghioșești	242	1627	5	16
+Ghindari	1500	917	6	14
+Ghindăoani	2110	2339	5	15
+Ghinda	2136	574	4	4
+Ghimeş-Făget	1583	2067	6	3
+Ghimeș	1568	2089	5	3
+Ghimbav	667	1500	6	6
+Ghigoiești	1983	2577	4	15
+Ghidfalău	900	1850	5	9
+Gheaba	309	2006	5	16
+Gherăseni	26	2791	5	7
+Gherăeşti	2017	2817	6	15
+Gheorgheni	1723	1601	7	11
+Onesti	1250	2750	0	3
+Gherăeștii Noi	2017	2817	4	15
+Gheorghe Doja	1467	500	5	14
+Gheorghe Doja	1378	2962	5	3
+Ghelinţa	950	2233	6	9
+Gheja	1447	65	5	14
+Gersa I	2336	461	5	4
+Gioseni	1429	2992	5	3
+Genuneni	31	112	4	20
+Gemenea Brătulești	108	1232	5	10
+Geaca	1867	100	5	8
+Găzărie	1489	2519	5	3
+Găujani	453	377	5	20
+Găneşti	1333	350	6	14
+Gănești	122	841	5	2
+Gămăcești	251	931	5	2
+Găloiești	552	2956	4	19
+Galeșu	272	764	4	2
+Găleşti	1517	750	5	14
+Gălbinaşi	83	2917	6	7
+Galbeni	1742	2843	5	3
+Galbeni	1457	2947	5	3
+Gălăuţaş	1912	1401	5	11
+Galaţii Bistriţei	1983	400	5	4
+Gălăneşti	2917	1800	6	18
+Găinești	2420	1918	5	18
+Găgeni	22	1946	5	16
+Furtunești	459	2398	5	7
+Furnicoși	143	1002	5	2
+Furnicari	1508	2998	4	3
+Fundu Răcăciuni	1359	2890	5	3
+Fundu Moldovei	2533	1400	6	18
+Fundoaia	1885	1466	4	11
+Fundeni	291	2880	5	7
+Fundeni	117	2024	5	16
+Fundata	450	1300	5	6
+Frunzi	1900	333	5	4
+Frunzeni	1814	568	4	14
+Frunzeni	1738	2626	4	15
+Frumuşica	2533	2900	6	5
+Frumosu	2617	1650	5	18
+Frumoasa	1663	2542	5	3
+Frumoasa	1450	1850	5	11
+Frătăuţii Vechi	2900	1883	6	18
+Frătăuţii Noi	2943	1845	6	18
+Frata	1700	50	6	8
+Frasin	2533	1800	6	18
+Forăşti	2350	2467	6	18
+Foleștii de Sus	95	60	5	20
+Foleştii de Jos	61	80	5	20
+Focșănei	179	2861	4	7
+Floroaia	695	2016	5	9
+Florești	1524	2667	4	3
+Floreşti	50	1783	6	16
+Flămânzi	2550	2867	0	5
+Fântânele	2575	2533	5	18
+Fântânele	2517	2317	6	18
+Fântânele	1941	274	4	4
+Fântânele	1417	750	6	14
+Fântânele	7	2377	5	16
+Fântâna Mare	2414	2300	5	18
+Fințești	88	2464	5	7
+Filpișu Mare	1754	590	5	14
+Filipeştii de Pădure	0	1750	6	16
+Filipeşti	1750	2883	6	3
+Filipești	1224	2717	4	3
+Filioara	2160	2279	5	15
+Filiaș	1271	1021	5	11
+Filia	1144	1621	5	9
+Filea	1942	885	5	14
+Fieni	133	1417	6	10
+Fetești	2708	2341	4	18
+Fetești	2409	2909	5	12
+Fetești	1040	2756	4	19
+Ferestre	182	1396	4	10
+Feredeni	2483	2881	5	12
+Ferestrău-Oituz	1202	2576	5	3
+Feliceni	1267	1267	5	11
+Feldru	2283	600	6	4
+Feldioara	1884	155	4	8
+Feldioara	817	1600	6	6
+Feisa	1226	145	5	1
+Făurei	1917	2683	5	15
+Fărcășeni	2160	2896	5	12
+Fărcaşa	2167	1833	5	15
+Fărău	1333	17	5	1
+Faraoaní	1433	2900	6	3
+Fărăgău	1767	517	5	14
+Fălticeni	2450	2300	7	18
+Falcău	2911	1469	5	18
+Făgetu	137	2020	5	16
+Făget	1589	2053	5	3
+Făgăraș	850	967	7	6
+Făcăieni	305	1996	5	16
+Iezer	2983	2333	4	5
+Estelnic	1104	2213	5	9
+Ernei	1605	641	6	14
+Eremitu	1667	933	6	14
+Enăchești	1489	2706	5	3
+Eliseni	1292	937	5	11
+Iedera de Sus	42	1631	5	10
+Iedera de Jos	33	1633	6	10
+Dumitrița	2071	626	4	4
+Dumitrești	552	2927	5	19
+Dumitreni	1401	759	4	14
+Dumitra	2217	483	6	4
+Dumbrăvița	2398	2346	5	18
+Dumbrăvița	2255	2842	5	12
+Dumbrăvița	2258	185	5	4
+Dumbrăviţa	767	1433	6	6
+Dumbrăveşti	83	2000	5	16
+Dumbrăveni	2650	2417	6	18
+Dumbrăveni	1233	567	6	17
+Dumbrava Roşie	1883	2433	6	15
+Dumbrava	2354	2716	4	12
+Dumbrava	2216	2463	5	15
+Dumbrava	1942	805	5	14
+Dumbrava	1310	2891	5	3
+Dulceşti	1967	2767	6	15
+Drislea	2771	2973	5	5
+Dreptu	2127	1865	4	15
+Drăușeni	1140	1309	4	6
+Drajna de Sus	257	2074	5	16
+Drajna de Jos	217	2050	6	16
+Drăguşeni	2283	2483	5	18
+Drăgușani	1298	2987	5	3
+Drăguș	761	779	5	6
+Drăgugești	1368	2774	5	3
+Dragosloveni	1000	2667	5	19
+Dragomireşti	2668	291	5	13
+Dragomireşti	2017	2533	5	15
+Dragomir	1414	2632	5	3
+Drăgoiești	2550	2083	5	18
+Dragodănești	56	1236	5	10
+Drăghici	129	1045	5	2
+Drăgănești	2309	2406	4	15
+Drăgăneasa	105	1681	5	16
+Draxini	2650	2817	5	5
+Dracșani	2629	2930	5	5
+Doroteia	2500	1798	5	18
+Dorolea	2173	638	4	4
+Dorohoi	2950	2400	7	5
+Dorobanți	2882	2647	5	5
+Dorneşti	2872	2004	6	18
+Dorna Cândrenilor	2350	1250	6	18
+Ortoaia	2350	1433	4	18
+Dopca	984	1385	4	6
+Domnești	2037	477	4	4
+Domneşti	200	833	5	2
+Doljeşti	2033	2983	6	15
+Dolina	2828	2459	4	5
+Dolheștii Mici	2436	2552	5	18
+Dolheștii-Mari	2450	2513	5	18
+Dolhești	2212	2067	5	15
+Dolhasca	2433	2600	6	18
+Dofteana	1317	2517	6	3
+Doftana	150	1800	6	16
+Dodeni	1926	2093	5	15
+Dochia	1907	2568	5	15
+Dobrotu	206	659	5	2
+Dobricel	2297	113	4	4
+Dobric	2247	128	5	4
+Dobreni	1983	2417	5	15
+Doboșeni	1124	1593	5	9
+Dobolii de Jos	782	1757	4	9
+Dobârlău	733	1883	5	9
+Dobeni	1288	1188	4	11
+Ditrău	1817	1517	6	11
+Dârlos	1183	400	5	17
+Dârjiu	1200	1200	5	11
+Dipșa	1962	439	5	4
+Dângeni	2850	2967	5	5
+Dâmbu	1743	269	4	14
+Dâmbu	45	1889	5	16
+Dâmbroca	123	2956	5	7
+Dâmbovicioara	450	1233	5	2
+Dâmbău	1320	234	5	14
+Dimăcheni	2911	2546	5	5
+Dezrobiți	27	187	4	20
+Dersca	2983	2200	6	5
+Demacușa	2697	1505	5	18
+Delnița	1413	1830	4	11
+Deleni	1263	341	5	14
+Deleni	2629	1975	5	18
+Deleni	2467	2883	6	12
+Deleni	1354	2776	5	3
+Deia	2595	1619	5	18
+Dedrad	1826	658	5	14
+Dedulești	470	2967	5	7
+Deda	1933	900	6	14
+Dealu Mare	161	1449	5	10
+Dealul Viei	113	2655	5	7
+Dealu Frumos	985	697	4	17
+Dealu Frumos	186	1413	5	10
+Dealu Floreni	2360	1228	4	18
+Dealu	2833	2273	5	18
+Dealu	1400	1300	6	11
+Deaj	1347	402	5	14
+Davideşti	17	1033	5	2
+Davideni	2126	2600	5	15
+Dărmăneşti	2733	2150	6	18
+Dărmăneşti	1367	2483	6	3
+Dărmăneşti	17	900	5	2
+Dănila	2752	2102	5	18
+Dăneşti	1517	1750	6	11
+Daneş	1217	700	6	14
+Dămuc	1800	1900	5	15
+Dămieneşti	1733	2983	5	3
+Dalnic	922	1987	5	9
+Dălghiu	571	1911	5	6
+Dăișoara	972	1168	5	6
+Daia	1147	903	4	14
+Daia	801	285	5	17
+Dăești	201	387	5	20
+Dacia	1009	1153	5	6
+Cutuș	826	1468	4	6
+Cutca	2032	79	4	8
+Cut	1883	2419	5	15
+Cuștelnic	1339	312	4	14
+Cușma	2130	705	4	4
+Curteşti	2717	2650	6	5
+Curteni	1594	575	5	14
+Curtea de Argeş	134	674	7	2
+Curița	1191	2712	5	3
+Curechiștea	2134	2414	5	15
+Curciu	1244	407	5	17
+Cuejdiu	1990	2295	5	15
+Cucuteni	2283	2933	5	12
+Cucuteni	116	1401	4	10
+Cucuieți	1590	2529	5	3
+Cucuieți	1327	2555	5	3
+Cucorăni	2783	2517	5	5
+Cuciulata	944	1275	5	6
+Cuci	1467	150	5	14
+Cucerdea	1400	267	5	14
+Crucea	2350	1617	5	18
+Crizbav	815	1467	5	6
+Crivina	583	1983	5	6
+Crivești	2324	2782	5	12
+Criț	1123	1020	4	6
+Cristuru Secuiesc	1283	1033	6	11
+Cristian	783	33	5	17
+Cristian	617	1467	6	6
+Cristeștii Ciceului	2193	96	5	4
+Cristeşti	2633	2733	6	5
+Cristeşti	2267	2567	6	12
+Cristeşti	1500	483	6	14
+Crișeni	1416	973	5	11
+Criș	1144	694	4	14
+Crâng	317	2350	4	7
+Crâmpotani	17	700	4	2
+Crihalma	926	1202	4	6
+Crasna Vișeului	2829	230	5	13
+Crasna	590	2144	4	9
+Crainimăt	2071	401	5	4
+Crăieşti	1297	192	5	14
+Crăiești	1758	425	5	14
+Crăciuneşti	1479	582	6	14
+Crăciunel	1182	1433	4	11
+Cracăul Negru	2094	2241	5	15
+Crăcăoani	2098	2311	5	15
+Cozmeni	1227	1942	5	11
+Cozma	1806	525	4	14
+Cozieni	333	2483	5	7
+Cozăneşti	2333	1450	5	18
+Coza	908	2669	5	19
+Coverca	2231	1395	5	18
+Covasna	850	2183	6	9
+Cotu Vameș	1906	2955	5	15
+Cotumba	1497	2191	5	3
+Cotu Băii	2419	2282	5	18
+Cotu	2598	2861	4	5
+Coţofăneşti	1150	2983	5	3
+Coțofenești	133	1993	5	16
+Cotnari	2350	2983	6	12
+Cotești	197	975	5	2
+Cotenești	235	1186	5	2
+Coșula	2626	2778	5	5
+Coștiui	2879	30	5	13
+Costişa	1750	2650	5	15
+Costâna	2693	2119	5	18
+Costești	2800	2676	5	5
+Costești	2234	2926	5	12
+Costești	145	1390	5	10
+Costeşti	150	67	5	20
+Costeşti	50	2767	6	7
+Coșnea	1432	2076	4	3
+Coșna	2371	1181	5	18
+Cosmina de Jos	150	1883	4	16
+Coşeşti	67	867	6	2
+Coșerele	87	2255	4	16
+Coşbuc	2365	391	5	4
+Coșani	8	192	5	20
+Corvinești	2017	260	5	4
+Corund	1467	1183	6	11
+Corunca	1521	618	0	14
+Coroisânmartin	1400	600	5	14
+Corocăiești	2633	2483	5	18
+Cornu Luncii	2467	2150	6	18
+Cornu de Sus	167	1700	6	16
+Cornu de Jos	157	1705	5	16
+Corni	2650	2583	6	5
+Corni	2474	2561	5	18
+Cornești	1455	584	5	14
+Cornești	1292	213	5	14
+Cormaia	2367	683	6	4
+Corlăteni	2933	2550	6	5
+Corlata	2542	2053	4	18
+Corhana	1980	2810	4	15
+Cordun	1950	2867	6	15
+Cordăreni	2983	2583	5	5
+Corbu	1983	1700	5	11
+Corbu	321	2249	5	7
+Corbșori	253	824	5	2
+Corbi	283	800	6	2
+Corbeni	300	650	6	2
+Copşa Mică	1117	250	6	17
+Copălău	2617	2833	6	5
+Copăcelu	68	312	5	20
+Copăcel	746	995	5	6
+Conțești	2310	2656	5	12
+Comarnic	250	1633	6	16
+Comănești	2669	1988	5	18
+Comăneşti	1421	2436	7	3
+Comandău	762	2277	5	9
+Comana de Sus	900	1267	5	6
+Comana de Jos	914	1231	5	6
+Coman	1474	2768	5	3
+Colțu Pietrii	468	2281	5	7
+Colţi	383	2383	5	7
+Colonia Reconstrucția	827	1571	4	6
+Colonia Târnava	1133	283	4	17
+Colonia 1 Mai	664	1409	5	6
+Colonia Bod	756	1600	5	6
+Colibița	2172	907	4	4
+Colibași	33	1624	4	10
+Coldău	2181	134	5	4
+Colacu	890	2829	5	19
+Codlea	700	1450	7	6
+Cocorăștii Mislii	85	1922	5	16
+Cocorăștii Caplii	67	1762	5	16
+Cociu	2199	232	5	4
+Coasta	135	240	4	20
+Coada Malului	123	2036	5	16
+Clondiru	54	2616	5	7
+Clit	2754	1857	5	18
+Cleja	1417	2900	6	3
+Ciuta	261	2523	5	7
+Ciumani	1683	1517	6	11
+Ciugheș	1522	2120	5	3
+Ciucsângeorgiu	1317	1950	6	11
+Ciucani	1257	1947	5	11
+Cisnădie	717	150	6	17
+Cislău	250	2367	6	7
+Cârţişoara	717	583	5	17
+Cârţa	1533	1750	6	11
+Cârţa	783	567	5	17
+Cârligi	1766	2851	5	3
+Cârlibaba	2583	1133	5	18
+Cârjoaia	2340	2909	5	12
+Cârjari	107	1950	5	16
+Cireșoaia	2143	62	5	4
+Cireșoaia	1248	2549	5	3
+Ciprian Porumbescu	2567	2067	6	18
+Cipău	1449	278	5	14
+Ciohorăni	2135	2690	5	12
+Ciofrângeni	83	533	5	2
+Ciucani	1367	2933	4	3
+Ciocănești	2481	1279	5	18
+Cicănești	246	605	4	2
+Ciobănuș	1445	2338	4	3
+Cândeşti Vale	83	1217	0	10
+Cândeşti	2933	2200	0	5
+Cândeşti	1717	2583	0	15
+Cincu	917	800	5	6
+Cincșor	837	833	4	6
+Câmpuri	1015	2788	5	19
+Câmpulung Moldovenesc	2533	1567	7	18
+Câmpulung	267	1050	0	2
+Câmpina	126	1735	7	16
+Câmpeni	2506	2995	4	5
+Câmpeni	1601	2627	4	3
+Calnic	933	1783	4	9
+Câinenii Mici	483	300	5	20
+Câinenii Mari	499	299	5	20
+Ciceu-Poieni	2300	89	5	4
+Ciceu-Giurgeşti	2250	17	6	4
+Ciceu	1413	1782	5	11
+Chiuza	2233	250	5	4
+Chițoveni	2567	2932	4	5
+Chișcăreni	2962	2831	4	5
+Chirpăr	900	600	5	17
+Chirileu	1477	383	4	14
+Chiraleș	2088	316	4	4
+Chiojdu	350	2200	6	7
+Chiojdeni	550	2867	5	19
+Chiojdeanca	167	2267	5	16
+Chiochiş	1983	183	5	4
+Chintinici	1828	2493	5	15
+Chintelnic	2101	337	4	4
+Chinari	1605	590	4	14
+Chilișeni	2562	2479	4	18
+Chiliile	450	2583	5	7
+Chilieni	837	1804	4	9
+Chileni	1681	1573	5	11
+Chiheru de Jos	1683	883	5	14
+Chichiş	783	1800	5	9
+Chibed	1533	962	5	14
+Chetriș	1466	2992	5	3
+Cheţani	1467	33	5	14
+Chendu	1392	729	5	14
+Cheia	480	1318	4	6
+Ceuaș	1343	443	5	14
+Cetățuia	1242	1898	5	11
+Cetățuia	161	1297	4	10
+Cetăţeni	200	1183	5	2
+Cetatea de Baltă	1248	172	5	1
+Cervicești	2799	2512	5	5
+Cernu	1470	2585	5	3
+Cernăteşti	267	2767	6	7
+Cernat	950	2033	6	9
+Cerghizel	1444	448	5	14
+Cerghid	1415	446	4	14
+Cerchejeni	2692	2883	5	5
+Cerbureni	207	695	4	2
+Cerbu	2617	2886	5	5
+Ceraşu	317	2033	6	16
+Ceptura de Sus	17	2317	6	16
+Ceptura de Jos	21	2327	5	16
+Ceparii Pământeni	217	567	4	2
+Cenade	1050	17	5	1
+Ceuașu de Câmpie	1633	517	5	14
+Ceahlău	2050	1967	5	15
+Căzănești	59	288	5	20
+Cazaci	1858	2143	4	15
+Cătina	1850	183	5	8
+Cătina	300	2250	5	7
+Cătina	10	1784	5	16
+Cătiașu	395	2229	4	7
+Cătămărești-Deal	2770	2599	5	5
+Cătămărești	2752	2572	4	5
+Catalina	967	2150	5	9
+Caţa	1083	1267	5	6
+Cașva	1785	885	4	14
+Cașolț	779	283	4	17
+Cașoca	489	2267	5	7
+Casinu Nou	1197	2049	5	11
+Caşin	1200	2750	5	3
+Cărpeniș	227	512	4	2
+Cărbuneşti	233	2200	5	16
+Carasa	2941	2520	4	5
+Caraclău	1307	2716	5	3
+Capu Piscului	180	977	5	2
+Capu Corbului	2000	1629	4	11
+Capu Codrului	2531	1987	5	18
+Capu Câmpului	2508	1980	5	18
+Capșa	1905	2111	5	15
+Căpâlniţa	1367	1517	5	11
+Căpâlna de Jos	1240	113	5	1
+Căpeni	1041	1579	5	9
+Căpățânești	183	2800	5	7
+Căpățânenii Ungureni	333	633	4	2
+Căpățânenii Pământeni	317	650	4	2
+Căneşti	400	2600	5	7
+Camenca	1517	2200	5	3
+Cămăraşu	1783	133	5	8
+Calvini	250	2300	6	7
+Călușeri	1606	737	4	14
+Călugăreni	2764	2289	4	18
+Călugăreni	1631	880	4	14
+Călugăreni	83	2383	5	16
+Călinești	2803	2153	5	18
+Călinești	2777	2137	4	18
+Călinești	2758	2469	4	5
+Călinești	369	293	4	20
+Călimănești	1413	733	5	14
+Călimăneşti	233	333	6	20
+Calafindeşti	2850	2117	6	18
+Cajvana	2700	1967	6	18
+Căiuți	1181	2926	5	3
+Căianu Mic	2233	150	6	4
+Căianu Mare	2233	164	4	4
+Căciulești	1964	2477	4	15
+Cacica	2633	1900	6	18
+Buzăiel	591	2031	4	6
+Buzd	1138	415	5	17
+Buzău	150	2833	8	7
+Buza	1900	150	5	8
+Butnărești	1873	2793	5	15
+Butea	2067	2917	6	12
+Buşteni	400	1533	6	16
+Buștenari	142	1834	5	16
+Buruienești	1996	2977	5	15
+Bursuceni	2651	2475	5	18
+Bursuc-Deal	2325	2676	5	12
+Burlești	2758	2828	4	5
+Burla	2790	1927	5	18
+Burca	912	2949	5	19
+Bunești	2525	2288	4	18
+Buneşti	1100	1050	5	6
+Buneşti	117	183	5	20
+Bunești	17	753	5	2
+Bumbuești	432	363	4	20
+Buleta	40	254	5	20
+Bulai	2616	2221	4	18
+Bujoreni	143	359	6	20
+Buia	973	276	4	17
+Buhuşi	1717	2700	6	3
+Buhonca	2048	2988	4	15
+Buhalnița	2379	2915	5	12
+Buhalnița	2019	2089	5	15
+Buhăceni	2813	3000	4	5
+Bughea de Sus	298	1033	5	2
+Bughea de Jos	267	1000	5	2
+Bughea de Jos	180	2020	5	16
+Buduș	2081	537	4	4
+Budișteni	44	2786	4	7
+Budila	667	1800	5	6
+Budești	1941	2712	5	15
+Budeşti	1883	250	5	4
+Budeşti	50	383	6	20
+Budeni	2414	2659	5	18
+Budeasa	17	850	0	2
+Budacu de Sus	2061	658	5	4
+Budacu de Jos	2083	517	5	4
+Buda Crăciunești	181	2384	5	7
+Buda	2845	2261	5	18
+Buda	2403	2678	5	12
+Buda	2369	2170	4	18
+Buda	1671	2720	5	3
+Buda	1423	2591	4	3
+Buda	500	2900	5	7
+Bucșoaia	2540	1811	5	18
+Bucșești	1484	2582	5	3
+Bucșenești-Lotași	13	968	5	2
+Bucșenești	301	658	5	2
+Bucovineni	2850	2333	6	5
+Buciumi	1202	2784	5	3
+Buciumeni	150	1450	6	10
+Buchila	1455	2878	5	3
+Bucecea	2767	2433	6	5
+Brusturoasa	1517	2200	5	3
+Brusturi	2283	2383	6	15
+Bruiu	867	700	5	17
+Broșteni	2305	2556	5	18
+Broşteni	2233	1700	6	18
+Broscăuţi	2950	2450	5	5
+Brodina	2883	1417	5	18
+Brodina	2781	1272	5	18
+Brâncoveneşti	1856	759	0	14
+Brezoi	338	249	6	20
+Breţcu	1050	2300	6	9
+Brehuiești	2702	2545	5	5
+Brebu Mânăstirei	183	1767	6	16
+Brebu Megieșesc	168	1775	5	16
+Brebu	190	1342	4	10
+Breaza	2615	1318	5	18
+Breaza	2351	62	5	4
+Breaza	1767	633	5	14
+Breaza	706	883	4	6
+Breaza	183	1667	6	16
+Breaza	100	2533	5	7
+Brătulești	2126	2969	4	12
+Brătilești	469	2483	4	7
+Brătila	1323	2774	5	3
+Brătești	2191	2686	5	12
+Brătești	1325	2643	5	3
+Brătești	225	709	4	2
+Brateş	833	2067	5	9
+Brateiu	1167	417	5	17
+Braşov	649	1606	8	6
+Brășăuți	1865	2437	4	15
+Braniştea	2167	67	5	4
+Brăneşti	33	1417	6	10
+Bran	516	1371	6	6
+Brăeşti	2867	2450	5	5
+Brăiești	2497	2072	5	18
+Brăeşti	433	2500	5	7
+Brăduţ	1133	1617	6	9
+Brăduleţ	283	767	5	2
+Bradu	2005	1854	5	15
+Bradu	722	332	5	17
+Brădetu	310	762	4	2
+Brădet	653	1993	5	9
+Brădeşti	1350	1350	5	11
+Brădeni	1083	833	5	17
+Brădățel	2500	2166	4	18
+Bozioru	383	2483	5	7
+Bozieș	2034	191	5	4
+Boureni	2265	2977	5	12
+Boureni	2213	2631	5	12
+Boura	2406	2480	4	18
+Botuș	2560	1342	5	18
+Botoşani	2750	2667	7	5
+Botoşana	2683	1950	6	18
+Botiza	2667	150	5	13
+Botești	2516	2134	4	18
+Botești	2052	2749	4	15
+Boțești	1936	2502	4	15
+Boţeşti	17	1133	5	2
+Boteni	183	1117	5	2
+Boscoteni	2508	2870	4	5
+Bosanci	2583	2317	6	18
+Borzont	1695	1452	5	11
+Borzești	2911	2755	4	5
+Borsec	1950	1567	5	11
+Borșani	1150	2979	5	3
+Borşa	2655	663	7	13
+Boroşneu Mare	817	2000	5	9
+Boroaia	2350	2333	6	18
+Borleşti	1767	2483	6	15
+Borleasa	2346	177	4	4
+Bordenii Mici	78	1867	4	16
+Bordenii Mari	90	1870	5	16
+Borca	2183	1767	6	15
+Bolovăniș	1616	2053	5	3
+Boldeşti-Scăeni	33	2033	6	16
+Bolătău	1633	2401	5	3
+Boiu	1266	873	5	14
+Boița	635	260	5	17
+Boiștea	2177	2429	5	15
+Boişoara	433	383	5	20
+Boian	1202	229	5	17
+Bogdan Vodă	2692	266	5	13
+Bogdăneşti	2367	2283	6	18
+Bogdăneşti	1217	2683	5	3
+Bogdănești	176	343	4	20
+Bogdănești	138	35	5	20
+Bogdana	1188	2844	4	3
+Bogata	2408	2187	5	18
+Bogata	1456	118	5	14
+Bogata	1300	2559	5	3
+Bodogaia	1275	997	5	11
+Bodoc	950	1850	5	9
+Bodeștii de Jos	2028	2445	5	15
+Bodeşti	2033	2417	6	15
+Bodești	142	115	5	20
+Bod	767	1650	6	6
+Bocicoiu Mare	2963	11	6	13
+Bocicoel	2697	319	5	13
+Bobolia	94	1743	5	16
+Bobohalma	1352	232	5	14
+Boboiești	2254	2037	5	15
+Boboc	196	2981	5	7
+Bobeica	2727	1134	4	18
+Boarta	1009	199	4	17
+Blândeşti	2700	2867	0	5
+Blidari	1161	2921	5	3
+Blejoi	0	2017	6	16
+Bălcaciu	1191	61	5	1
+Blăjel	1217	317	5	17
+Blăjani	317	2817	5	7
+Blăgeşti	1683	2650	6	3
+Bivolărie	2915	1655	5	18
+Bistriţa Bârgăului	2217	767	0	4
+Bistriţa	2133	500	7	4
+Bistrița	1949	2296	5	15
+Bistrița	186	40	5	20
+Bistricioara	2054	1928	5	15
+Bistra Mureșului	1961	906	5	14
+Bistra	2867	200	6	13
+Bisoca	533	2700	5	7
+Bisericani	1368	1243	4	11
+Bâscenii de Sus	267	2271	5	7
+Bâscenii de Jos	247	2321	5	7
+Bâsca Rozilei	454	2337	5	7
+Bâsca Chiojdului	371	2184	5	7
+Bârzești	50	1083	4	2
+Bârzava	1432	1820	4	11
+Bârza	1574	143	5	14
+Bârseștii de Jos	167	567	5	2
+Bârseşti	917	2733	0	19
+Bârsești	50	267	5	20
+Bârsești	33	350	4	20
+Bârsăneşti	1333	2700	0	3
+Bârsana	2817	67	6	13
+Bârghiş	983	533	0	17
+Bilca	2917	1750	5	18
+Bâlca	1136	2975	5	3
+Bilbor	2050	1517	5	11
+Biia	1231	5	5	1
+Biertan	1133	517	5	17
+Bixad	1100	1867	5	9
+Bichiş	1367	100	5	14
+Bichigiu	2425	339	5	4
+Biceștii de Sus	556	2937	4	19
+Biceștii de Jos	542	2931	4	19
+Bicazu Ardelean	1850	1933	6	15
+Bicaz-Chei	1817	1883	5	15
+Bicaz	1917	2067	6	15
+Biborțeni	1094	1655	5	9
+Bezid	1406	924	5	14
+Bezdead	150	1517	6	10
+Beudiu	2063	172	4	4
+Bețești	1742	2583	5	15
+Betești	1290	1082	4	11
+Berzunţi	1400	2633	6	3
+Bertea	233	1867	5	16
+Berivoi	733	983	4	6
+Berislăveşti	250	417	5	20
+Berevoeşti	233	917	5	2
+Berevoești	117	1423	4	10
+Bereşti-Tazlău	1467	2667	6	3
+Bereşti-Bistriţa	1717	2833	5	3
+Berești	2783	2335	4	18
+Bereni	1557	868	4	14
+Berchișești	2523	2032	5	18
+Berchieșu	1728	38	5	8
+Berca	283	2683	6	7
+Bentu	67	2974	5	7
+Benia	2665	1267	5	18
+Belin-Vale	932	1609	5	9
+Belin	933	1567	5	9
+Beica de Jos	1733	800	5	14
+Beclean	2183	183	6	4
+Beclean	831	922	5	6
+Beceni	383	2783	6	7
+Bazna	1200	283	6	17
+Bătrâni	314	2151	5	16
+Batoş	1883	667	6	14
+Batin	2073	61	5	8
+Bățanii Mici	1104	1695	4	9
+Băţanii Mari	1083	1683	6	9
+Bașta	1865	2913	4	15
+Băsăști	1625	2602	4	3
+Basarabi	2454	2440	5	18
+Barza	49	371	5	20
+Barticești	2063	2793	5	15
+Bârgăuani	1983	2633	5	15
+Barcani	700	2083	6	9
+Bărcăneşti	1717	2583	6	15
+Bărbuleţu	133	1300	6	10
+Bărbăteşti	183	117	6	20
+Barați	1576	2871	5	3
+Bărăști	2363	2354	5	18
+Bărăști	254	597	5	2
+Bărăști	227	2384	4	7
+Baraolt	1075	1600	6	9
+Bănești	2589	2523	5	18
+Băneşti	100	1767	6	16
+Band	1583	383	6	14
+Bancu	1303	1944	5	11
+Bălușești	1816	2999	5	15
+Băluşeni	2667	2800	6	5
+Bălțești	110	2129	5	16
+Bălţăteşti	2117	2300	6	15
+Băltățeni	85	68	4	20
+Băltăreți	61	2622	4	7
+Balș	2296	2979	5	12
+Bălinești	2900	2178	4	18
+Bălileşti	67	933	6	2
+Balda	1734	144	5	14
+Bălcăuţi	2891	2073	5	18
+Balcani	1633	2550	6	3
+Bălăuşeri	1400	683	6	14
+Bălănești	1948	2637	4	15
+Bălăneasa	1389	2733	5	3
+Bălan	1651	1808	6	11
+Bălăceana	2643	2048	5	18
+Băla	1717	500	5	14
+Băjești	26	940	5	2
+Băiuţ	2617	0	5	13
+Băița	1836	530	5	14
+Băișești	2480	2111	5	18
+Băile Tuşnad	1144	1857	5	11
+Băile Olănești	200	233	6	20
+Băile Govora	83	183	5	20
+Băile Borșa	2684	714	5	13
+Băiculeşti	67	700	6	2
+Băicoi	33	1850	7	16
+Băiceni	2693	2658	5	5
+Baia	2417	2217	6	18
+Bahnele	640	2722	4	19
+Bahnea	1367	483	6	14
+Băhnășeni	1573	2582	5	3
+Bahna	1783	2783	5	15
+Bahna	1226	2650	4	3
+Băgaciu	1267	367	5	14
+Badila	266	2511	5	7
+Bădeuți	2803	1984	5	18
+Bădești	172	861	5	2
+Bădeni	2406	2949	5	12
+Bădeni	244	1180	5	2
+Bădeni	153	1403	5	10
+Bacău	1567	2914	8	3
+Băbeni	446	2979	5	7
+Azuga	450	1550	6	16
+Axente Sever	1100	217	6	17
+Avrig	717	383	6	17
+Avrămeşti	1333	1017	5	11
+Augustin	1046	1553	5	6
+Măgura	150	2200	4	16
+Aţintiş	1433	100	5	14
+Atid	1450	1050	5	11
+Aţel	1150	467	5	17
+Asău	1443	2400	6	3
+Arșița	2359	835	4	4
+Arpașu de Sus	734	619	5	17
+Arpaşu de Jos	783	617	5	17
+Armășești	18	14	5	20
+Armășeni	1354	1960	5	11
+Arini	887	1566	5	6
+Ariceștii Zeletin	222	2180	5	16
+Arghira	2454	2472	5	18
+Argel	2761	1470	5	18
+Arefu	333	600	5	2
+Ardeoani	1533	2600	5	3
+Ardan	2030	672	5	4
+Arcuș	901	1777	5	9
+Archiud	1890	439	5	4
+Archita	1181	1087	5	14
+Arcalia	2081	366	4	4
+Arbore	2733	1933	6	18
+Araci	812	1655	5	9
+Apostolache	133	2267	5	16
+Apold	1117	817	5	14
+Apaţa	950	1517	5	6
+Apa Asău	1497	2374	5	3
+Aninoasa	183	933	5	2
+Anieș	2413	769	5	4
+Angheluș	879	1887	4	9
+Andreiaşu de Jos	750	2833	5	19
+Aluniş	1893	829	5	14
+Aluniş	200	1867	5	16
+Alțâna	933	467	5	17
+Almaș	2009	2344	4	15
+Alma	1214	480	5	17
+Aliceni	263	2864	4	7
+Alexandru Odobescu	516	2913	4	7
+Alexandru I. Cuza	2133	2850	5	12
+Aldeni	319	2757	4	7
+Albeștii Ungureni	225	673	5	2
+Albeştii Pământeni	207	668	6	2
+Albeşti	1233	850	6	14
+Albeşti	310	1008	6	2
+Albele	1365	2673	4	3
+Aita Seacă	1039	1695	5	9
+Aita Medie	976	1612	5	9
+Aita Mare	967	1550	5	9
+Agrișteu	1392	685	5	14
+Agrieș	2400	135	5	4
+Agnita	967	617	6	17
+Agârbiciu	1068	194	5	17
+Agăş	1483	2217	6	3
+Agapia	2167	2283	6	15
+Adunaţi	133	1617	5	16
+Adjudeni	2014	2949	6	15
+Adâncata	2733	2300	6	18
+Adămuş	1300	233	6	14
+Acriș	637	1992	5	6
+Acăţari	1480	633	6	14
+Moieciu de Jos	503	1337	5	6
+Mârșa	700	370	5	17
+Paşcani	2247	2723	7	12
+Dorna-Arini	2338	1407	5	18
+Albeştii de Argeş	217	667	0	2
+Dragoslavele	348	1169	5	2
+Sighișoara	1221	793	7	14
+Moieciu de Sus	443	1331	5	6
+Poienari	70	531	4	2
+Izvoarele	284	2001	5	16
+Ungureni	2882	2799	5	5
+Racoș	1025	1411	5	6
+Țărculești	72	2252	4	16
+Horodiștea	2353	2910	4	12
+Toaca	1800	964	5	14
+Ciritei	1931	2409	5	15
+Horia	1907	2919	5	15
+Ion Creangă	1870	2980	5	15
+Leghin	2225	2198	4	15
+Plopeni	66	1981	5	16
+Gemenea	2457	1712	5	18

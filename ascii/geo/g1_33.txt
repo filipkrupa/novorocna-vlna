@@ -1,0 +1,308 @@
+Kedah	Kelantan	Kuala Lumpur	Narathiwat	North Sumatra	Pahang	Penang	Perak	Selangor	Yala
+Teluk Nibung	1	816	7	4
+Tebingtinggi	328	162	8	4
+Sei Rampah	485	137	0	4
+Limapuluh	169	418	0	4
+Pekan Bahapal	113	174	7	4
+Ceruh	904	2813	5	5
+Kampung Dong	896	2895	5	5
+Raub	790	2857	7	5
+Teras	742	2811	6	5
+Bentung	532	2904	7	5
+Bukit Fraser	713	2741	5	5
+Tanjong Malim	681	2520	7	7
+Kerling	591	2602	5	8
+Kuala Kubu Baharu	564	2658	8	8
+Kuala Selangor	350	2250	7	8
+Batang Berjuntai	383	2417	7	8
+Batu Arang	317	2467	7	8
+Kapar	133	2383	8	8
+Meru	136	2439	6	8
+Shah Alam	85	2533	9	8
+Klang	37	2443	8	8
+Gedangsa	733	2400	6	8
+Cangkat Jong	985	2124	7	7
+Sungkai	1000	2317	7	7
+Slim River	833	2400	6	7
+Sekinchan	507	2104	6	8
+Val Dor	2252	1490	7	6
+Kampung Kuala Balah	2417	2917	6	1
+Gerik	2417	2133	7	7
+Lunas	2431	1530	6	0
+Kulim	2365	1562	8	0
+Mahang	2325	1749	5	0
+Selama	2224	1693	7	7
+Redang Panjang	2117	1783	5	7
+Bandar Baharu	2134	1495	7	0
+Alur Pongsu	2033	1583	5	7
+Bagan Serai	2011	1541	7	7
+Padang Serai	2513	1554	7	0
+Bedong	2727	1509	7	0
+Kampung Kupang	2636	1845	6	0
+Pulai	2655	1895	6	0
+Kampung Air Lanas	2776	2885	6	1
+Kampung Jeli	2700	2833	6	1
+Kampung Cangkat Jering	1783	1717	6	7
+Simpang Empat	1950	1633	7	7
+Kamunting	1883	1733	7	7
+Batu Kurau	1967	1800	7	7
+Kampung Enggor	1826	1970	5	7
+Taiping	1850	1733	8	7
+Padang Rengas	1767	1850	7	7
+Terung	1717	1733	5	7
+Kuala Kangsar	1767	1933	7	7
+Beruas	1500	1783	6	7
+Berincang	1491	2387	5	5
+Chemor	1721	2119	7	7
+Tanjung Rambutan	1671	2155	5	7
+Ipoh	1584	2083	9	7
+Lahat	1539	2037	7	7
+Menglembu	1559	2048	5	7
+Gua Musang	1884	2969	7	1
+Kampung Teluk Air Tawar	2483	1383	7	6
+Batu Feringgi	2471	1245	7	6
+Butterworth	2399	1364	8	6
+Perai	2383	1383	7	6
+Bukit Mertajam	2363	1467	8	6
+Simpang Empat	2282	1478	6	6
+Sungai Bakap	2222	1495	6	6
+Nibong Tebal	2166	1478	7	6
+Kampung Sungai Acheh	2152	1425	5	6
+Parit Buntar	2127	1493	7	7
+Bagan Tiang	2117	1417	6	7
+Tanjung Piandang	2072	1381	6	7
+Kuala Kurau	2018	1428	7	7
+Tasek Glugor	2480	1498	8	6
+Kampung Pantai Aceh	2416	1196	6	6
+Balik Pulau	2349	1239	7	6
+Bayan Lepas	2300	1261	8	6
+George Town	2411	1335	8	6
+Kampung Bukit Tinggi, Bentong	349	2826	6	5
+Rasa	495	2629	5	8
+Hulu Yam Lama	454	2641	7	8
+Serendah	365	2604	7	8
+Rawang	321	2577	8	8
+Sungai Buloh	210	2561	8	8
+Batu Tiga	78	2547	6	8
+Petaling Jaya	107	2607	9	8
+Kuala Lumpur	141	2687	9	2
+Setapak	207	2727	8	8
+Batu Caves	238	2682	8	8
+Ampang	150	2767	8	2
+Hulu Langat	114	2814	7	8
+Bagan Datuk	990	1782	6	7
+Hutan Melintang	877	1933	7	7
+Sabak Bernam	770	1988	6	8
+Sungai Besar	675	1987	7	8
+Mambang Di Awan	1267	2150	6	7
+Tanah Rata	1464	2376	6	5
+Ringlet	1415	2384	6	5
+Sungai Siput	1394	2195	7	7
+Gopeng	1471	2166	5	7
+Batu Gajah	1469	2041	7	7
+Malim Nawar	1351	2119	5	7
+Kampar	1300	2150	6	7
+Cenderiang	1267	2233	5	7
+Tapah Road	1167	2200	7	7
+Bidur	1117	2283	7	7
+Kampung Gula	1933	1467	5	7
+Parit	1483	1917	7	7
+Pusing	1494	2008	6	7
+Kampung Lambor Kanan	1266	1904	5	7
+Pangkor	1213	1575	6	7
+Lumut	1232	1630	7	7
+Sitiawan	1217	1700	8	7
+Teluk Intan	1022	2021	8	7
+Kampung Kuala Muda	2574	1340	6	6
+Taman Kota Sarang Semut	2979	1400	6	0
+Kampung Kobah	2967	1433	5	0
+Gurun	2817	1474	6	0
+Yan Besar	2799	1373	7	0
+Sungai Petani	2647	1488	9	0
+Kepala Batas	2517	1427	6	6
+Keruh	2717	2000	6	7
+Ulu Kinta	1667	2217	6	7
+Ulu Kelang	180	2773	7	8
+Teluk Bahang	2458	1215	5	6
+Telaga Batu	2467	1233	6	6
+Tanjung Tokong	2461	1307	6	6
+Sungai Lalang	2700	1514	7	0
+Sungai Kob	2430	1645	6	0
+Sungai Durian	1317	2050	5	7
+Sungai Dua	2443	1430	7	6
+Sungai Sumun	892	1853	6	7
+Simpang	1817	1700	6	7
+Seri Kembangan	33	2717	8	8
+Serdang	2204	1625	6	7
+Seputeh	117	2683	6	2
+Sentul	183	2683	8	2
+Relau	2331	1283	6	6
+Pudu	133	2717	6	2
+Puchong	0	2617	8	8
+Permatang Pasir	2416	1439	5	6
+Permatang Kuching	2463	1381	7	6
+Ladang Seri Kundang	286	2519	7	8
+Pantai Remis	1456	1629	6	7
+Lubok Buntar	2142	1590	5	0
+Kubang Semang	2404	1457	7	6
+Kuang	259	2554	7	8
+Kuala Pegang	2636	1809	5	0
+Kuala Ketil	2600	1650	6	0
+Kepong	214	2640	7	2
+Kampung Tawar Besar	2557	1812	6	0
+Kampung Tanjung Karang	424	2185	6	8
+Kampung Sungai Udang Besar	2161	1427	5	6
+Kampung Sungai Terap	2294	1628	6	0
+Kampong Sungai Rusa	2383	1217	5	6
+Kampung Sungai Penchala	162	2627	6	2
+Kampong Sungai Kechil Ulu	2110	1544	5	0
+Kampung Sungai Kajang	416	2173	7	8
+Kampung Sungai Glugur	2370	1314	8	6
+Kampong Sungai Batu	2318	1700	6	0
+Kampung Sungai Ara	2327	1273	8	6
+Kampung Siong	2789	1909	6	0
+Kampung Simpang Pulai	2711	1997	6	7
+Kampong Sidam	2533	1567	7	0
+Sala Kechik	2984	1349	6	0
+Kampung Relau	2231	1556	5	0
+Kampung Pulai	2658	1892	6	0
+Kampung Pondok Upih	2337	1232	6	6
+Kampung Permatang Pasir	2372	1211	5	6
+Pendang	2995	1479	7	0
+Kampung Parit Panjang	2706	1746	5	0
+Kampung Padang Cina	2438	1579	5	0
+Kampung Naga Lilit	2476	1551	6	0
+Kampong Merbok	2717	1417	6	0
+Lenggong	2106	1968	6	7
+Kampung Lalang	2792	1897	5	0
+Kampung Kuala Selama	2238	1683	5	0
+Kampong Datuk Keramat	167	2733	6	2
+Ijok	317	2400	8	8
+Kampong Gunong	2717	2750	6	1
+Kampong Dungun	217	2317	7	7
+Kampung Chui Chak	1045	2171	5	7
+Kampong Chenderong Balai	1133	2083	5	7
+Kampung Cangkat Keruing	1378	1689	5	7
+Bukit Pinang	2933	1450	6	0
+Kampung Bukit Jering	2477	2908	5	1
+Kampung Bukit Bunga	2834	2900	5	1
+Kampung Batu Feringgi	2469	1244	6	6
+Kampung Baru Subang	150	2533	9	8
+Kampong Bakai	2533	1733	6	0
+Kampung Baru Balakong	29	2747	7	8
+Kampung Ayer Puteh	2182	1602	6	0
+Juru	2312	1442	6	6
+Jinjang	209	2656	6	2
+Jelutong	2390	1319	7	6
+Jawi	2215	1492	7	6
+Guar Chempedak	2858	1459	6	0
+Glenmarie Estate	83	2583	6	8
+Cheras	108	2726	8	2
+Chenderong	1409	2049	5	7
+Bukit Tengah	2346	1439	7	6
+Bukit Tambun	2272	1460	7	6
+Bentong Town	522	2909	7	5
+Batu Kawan	2258	1429	6	6
+Batang Kali	468	2639	5	8
+Bagan Pulau Ketam	17	2267	5	8
+Bagan Datoh	983	1783	6	7
+Ayer Tawar	1306	1762	5	7
+Ayer Itam	2402	1278	6	6
+Au Long	1850	1717	6	7
+Penaga	2527	1384	6	6
+Kampung Teluk Kumbar	2289	1247	7	6
+Templer Bestari	291	2638	6	8
+Kampung Batu Lima	2793	1689	6	0
+Kampung Bongor	2704	1914	6	0
+Sik	2833	1750	7	0
+Kampung Sok	2774	1731	6	0
+Kampung Pasir Panjang	2298	1185	5	6
+Kampung Sungai Rusa	2382	1217	5	6
+Batu Hitam	2390	1233	5	6
+Tanjung Bungah	2465	1282	6	6
+Glugor	2372	1307	6	6
+Teloi Kanan	2717	1658	6	0
+Tikam Batu	2587	1440	6	0
+Kota Kuala Muda	2588	1371	9	0
+Selama Kedah	2232	1683	5	0
+Bagan Samak	2090	1562	6	0
+Bercham	1641	2139	8	7
+Kampung Manjoi	1619	2068	7	7
+Kampung Sri Jaya	830	2928	5	5
+Sri Petaling	69	2690	7	2
+Kampung Kuala Sepetang	1543	1660	5	7
+Seri Manjung	1199	1670	8	7
+Lurah Bilut	665	2889	6	5
+Selayang Baru Utara	255	2667	9	8
+Bukit Bintang	147	2710	8	2
+Seri Iskandar	1360	1985	6	7
+Bandar Puncak Alam	239	2428	7	8
+Kota Damansara	155	2580	8	8
+Damansara Damai	199	2592	7	8
+Kampung Haji Kudong	2583	1362	5	0
+Bandar Sri Damansara	190	2611	7	8
+Taman Petaling	199	2650	8	2
+Elmina	185	2525	7	8
+Denai Alam	160	2515	7	8
+Tropicana Indah	142	2591	7	8
+Laman Permai	174	2542	6	8
+Taman Greenwood	232	2705	7	8
+Taman Melati	221	2723	7	2
+Ara Damansara	119	2587	7	8
+Desa Parkcity	186	2629	6	2
+Kampung Setia	242	2533	7	8
+Assam Jawa	301	2288	5	8
+Kota Sarang Samut	2946	1365	6	0
+Mont Kiara	169	2651	7	2
+Taman OUG	73	2676	7	2
+Taman Ikan Emas	116	2720	6	2
+Taman Tun Dr Ismail	145	2626	7	2
+Bangsar	129	2670	7	2
+Bukit Damansara	150	2655	6	2
+Batu Itam	2395	1217	5	6
+Wangsa Maju	201	2740	8	2
+Kuchai Lama	85	2691	7	2
+Taman Naga Emas	78	2698	5	2
+Bukit Gemuroh	2298	1211	6	6
+Taman Melawati	211	2748	7	8
+Hendrop	1719	2552	5	1
+Bandar Mahkota Cheras	54	2798	8	8
+Paya Terubong	2373	1280	8	6
+Bukit Jambul	2334	1290	5	6
+Behrang Stesen	744	2451	5	7
+Bandar Tun Hussein Onn	55	2759	7	8
+Bandar Baru Ayer Itam	2389	1282	6	6
+Sungai Chenaam	2146	1409	5	6
+Gelung Pepuyu	1368	1820	5	7
+Bukit Beruntung	416	2557	7	8
+Setia Alam	102	2456	8	8
+Brinchang	1491	2388	5	5
+Blue Valley	1583	2414	5	5
+Taman Sri Sinar	187	2651	7	2
+Bandar Kinrara	49	2642	7	8
+Bandar Bukit Raja	87	2433	8	8
+Pandamaran	11	2421	7	8
+Bandar Country Homes	328	2531	7	8
+Proton City	743	2535	6	7
+FELDA Soeharto	680	2393	6	8
+Alam Damai	60	2741	7	2
+SS2	120	2622	7	2
+Sungai Koyan	1219	2802	6	5
+Padang Tengku	1232	2990	5	5
+Sungai Jawi	2198	1492	7	6
+Bandar Saujana Utama	207	2477	7	8
+Bukit Rahman Putra	217	2561	9	8
+Bandar Tasik Puteri	285	2474	8	8
+Desa Petaling	84	2709	7	2
+Bukit Kerinchi	106	2668	7	2
+Kampung Baru	165	2704	5	2
+Titiwangsa	178	2703	8	2
+Bandar Laguna Merbok	2689	1496	6	0
+Bandar Utama	148	2614	8	2
+Brickfields	130	2684	6	2
+Bukit Jalil	49	2680	8	2
+Mutiara Damansara	157	2608	6	2
+Taman Desa	106	2687	7	2
+Waeng	2928	2884	0	3
+Sukhirin	2939	2771	0	3
+Betong	2774	2072	7	9

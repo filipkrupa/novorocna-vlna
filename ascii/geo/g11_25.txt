@@ -1,0 +1,41 @@
+Gilgit-Baltistan	Jammu and Kashmir	Ladakh
+Thang	1927	1793	5	2
+Trāl	927	116	6	1
+Rāmban	243	235	6	1
+Qāzigund	638	143	6	1
+Pituk	1139	2536	6	2
+Pahalgam	1016	319	6	1
+Padam	467	1885	7	2
+Leh	1165	2584	7	2
+Kulgam	645	19	7	1
+Kūd	72	287	5	1
+Kishtwār	313	767	7	1
+Kargil	1558	1126	6	2
+Doda	149	547	7	1
+Chineni	36	284	5	1
+Bijbehara	794	107	7	1
+Batoti	118	309	6	1
+Banihāl	436	197	6	1
+Awantipur	920	15	6	1
+Anantnag	731	154	8	1
+Aish Maqām	865	284	6	1
+Achhībal	684	218	6	1
+Choglamsar	1112	2588	6	2
+Prisal	756	42	6	1
+Yāripur	722	18	6	1
+Patha Deōsar	634	72	6	1
+Bunjwah	146	948	6	1
+Kokernag	578	318	6	1
+Dooru Verinag	559	232	7	1
+Shangus	697	284	6	1
+Ashmuji Khalsa	671	73	6	1
+Seer Hamdan	789	243	6	1
+Mattan	763	209	6	1
+Arwani	782	67	6	1
+Quimoh	722	86	6	1
+Yougu	2184	1159	6	0
+Tolti	2028	1092	0	0
+Skardu	2298	634	8	0
+Shigar	2424	739	0	0
+Khaplu	2162	1334	0	0
+Dambudas	2598	225	0	0

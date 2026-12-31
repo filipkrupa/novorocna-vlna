@@ -1,0 +1,8 @@
+Sarawak
+Batu Niah	800	2750	5	0
+Niah	862	2715	7	0
+Bintulu	167	2033	8	0
+Sebauh	117	2267	7	0
+Bekenu	1054	2844	5	0
+Miri	1399	2992	8	0
+Kuala Baram	1585	2990	5	0

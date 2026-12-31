@@ -1,0 +1,15 @@
+Beni Department	Pando	Rondônia
+Nueva Manoa	2282	605	0	1
+Guayaramerín	1174	642	7	0
+Ariquemes	2087	2959	7	2
+Guajará Mirim	1216	664	7	2
+Alto Paraíso	2277	2690	6	2
+Buritis	1788	2171	7	2
+Campo Novo de Rondônia	1403	2388	6	2
+Monte Negro	1706	2675	6	2
+Nova Mamoré	1598	673	7	2
+Seringueiras	202	2969	6	2
+Itapuã do Oeste	2814	2815	6	2
+Monte Negro	1740	2702	0	2
+Seringueiras	230	2963	0	2
+Campo Novo de Rondônia	1429	2380	0	2

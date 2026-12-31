@@ -1,0 +1,6 @@
+Ménaka	Tahoua Region
+Andéranboukan	428	18	6	0
+Inékar	959	141	6	0
+Tillia	1123	1790	6	1
+Tchin Tabaradèn	897	2798	7	1
+Tassara	1805	2644	5	1

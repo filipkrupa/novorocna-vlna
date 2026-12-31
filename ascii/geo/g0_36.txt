@@ -1,0 +1,30 @@
+Riau Islands	Sarawak	West Kalimantan
+Toho	418	1220	0	2
+Sungai Raya	700	900	7	2
+Sungai Pinyuh	283	1079	0	2
+Sungaiduri	566	929	0	2
+Singkawang	909	985	8	2
+Serasan	2511	1031	0	0
+Sekadau	17	2900	0	2
+Sanggau	133	2600	0	2
+Sambas	1333	1250	0	2
+Pemangkat	1167	967	7	2
+Ngabang	383	1950	0	2
+Menjalin	469	1338	0	2
+Mempawah	371	970	0	2
+Mandor	322	1338	0	2
+Karangan	560	1376	0	2
+Bengkayang	832	1436	7	2
+Samalantan	793	1197	0	2
+Kota Sambas	1363	1301	7	2
+Siburan	1367	2400	7	1
+Tebedu	1027	2363	7	1
+Bau	1417	2150	7	1
+Sebuyau	1517	2933	6	1
+Kuching	1550	2333	8	1
+Simunjan	1383	2750	7	1
+Lundu	1674	1852	7	1
+Sematan	1800	1767	6	1
+Serian	1167	2567	7	1
+Kota Samarahan	1460	2488	6	1
+Metro City New Township	1568	2306	5	1

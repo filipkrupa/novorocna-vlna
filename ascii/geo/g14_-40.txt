@@ -1,0 +1,9 @@
+Oregon
+Baker City	2775	2166	6	0
+Burns	1586	946	5	0
+Canyon City	2390	1050	4	0
+Hines	1564	919	5	0
+John Day	2416	1047	5	0
+Mount Vernon	2418	886	4	0
+Prairie City	2463	1290	5	0
+Vale	1982	2762	5	0

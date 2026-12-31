@@ -1,0 +1,23 @@
+Krasnoyarsk Krai
+Zykovo	1955	161	6	0
+Zaozyornyy	1962	1707	6	0
+Uyar	1815	1327	6	0
+Zelenogorsk	2109	1587	7	0
+Ural	1905	1754	5	0
+Sukhobuzimskoye	2501	273	6	0
+Sosnovoborsk	2122	338	7	0
+Shalinskoye	1717	752	6	0
+Partizanskoye	1497	1396	6	0
+Krasnokamensk	334	259	6	0
+Koshurnikovo	167	300	6	0
+Kansk	2202	2718	8	0
+Irsha	1927	1800	5	0
+Irbeyskoye	1650	2462	6	0
+Filimonovo	2201	2461	5	0
+Dzerzhinskoye	2830	2227	6	0
+Borodino	1908	1912	7	0
+Bol’shaya Murta	2904	152	6	0
+Berëzovka	2037	127	7	0
+Artemovsk	348	436	5	0
+Aginskoye	1259	1912	6	0
+Zheleznogorsk	2251	531	7	0

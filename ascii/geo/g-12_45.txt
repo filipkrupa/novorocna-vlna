@@ -1,0 +1,23 @@
+South Australia
+Yorketown	982	2605	5	0
+Wudinna	2950	464	5	0
+Whyalla	2967	2565	7	0
+Wallaroo	2061	2634	5	0
+Tumby Bay	1623	1101	5	0
+Stansbury	1089	2799	4	0
+Moonta Bay	1950	2567	5	0
+Port Lincoln	1274	874	6	0
+Port Hughes	1917	2550	4	0
+Port Broughton	2399	2936	5	0
+Moonta	1932	2591	4	0
+Minlaton	1229	2596	5	0
+Maitland	1626	2673	5	0
+Kingscote	344	2639	5	0
+Kimba	2858	1419	4	0
+Kadina	2035	2716	5	0
+Cummins	1736	726	5	0
+Cowell	2318	1921	5	0
+Cleve	2300	1500	5	0
+Arno Bay	2100	1567	4	0
+Ardrossan	1578	2919	5	0
+Coffin Bay	1419	320	4	0

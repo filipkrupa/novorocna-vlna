@@ -1,0 +1,6 @@
+Haut-Uele	Western Equatoria
+Watsa	37	2536	7	0
+Bakwa	1126	395	8	0
+Yambio	1571	1394	7	1
+Tambura	2600	467	6	1
+Maridi	1917	2469	6	1

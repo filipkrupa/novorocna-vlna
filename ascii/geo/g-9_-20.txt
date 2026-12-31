@@ -1,0 +1,74 @@
+Asuncion	Central Department	Chaco	Cordillera Department	Formosa	Misiones Department	Paraguarí	Presidente Hayes	San Pedro Department	Ñeembucú Department
+Villa Escolar	377	1330	5	4
+San Francisco de Laishi	756	1370	6	4
+Riacho He-He	1639	1723	5	4
+Puerto Bermejo	73	1491	5	2
+Presidencia Roca	858	404	6	2
+Pirané	1267	890	6	4
+Pampa del Indio	950	63	6	2
+Pampa Almirón	300	877	5	2
+Palo Santo	1435	662	6	4
+Las Garcitas	382	199	6	2
+Laguna Naick-Neck	1778	1879	5	4
+Laguna Limpia	505	319	5	2
+La Eduvigis	164	938	6	2
+Ibarreta	1786	142	6	4
+Herradura	510	1688	5	4
+General Vedia	68	1341	5	2
+General José de San Martín	464	659	7	2
+Formosa	815	1827	8	4
+El Espinillo	2019	1447	0	4
+El Colorado	691	628	6	4
+Comandante Fontana	1665	318	6	4
+Colonias Unidas	302	370	6	2
+Colonia Elisa	68	481	6	2
+Clorinda	1714	2278	6	4
+Ciervo Petiso	420	370	5	2
+Capitán Solari	198	443	5	2
+Villa General Guemes	2245	511	6	4
+Ypacarai	1592	2711	6	1
+Ybycuí	979	2983	6	6
+Yaguarón	1438	2713	6	6
+Villeta	1493	2434	7	1
+Villa Oliva	984	2144	5	9
+Villa Hayes	1907	2473	7	7
+Villa Florida	589	2879	5	5
+Villa Elisa	1632	2407	7	1
+Tobatí	1739	2917	6	3
+San Pedro de Ycuamandyyú	2915	2913	6	8
+San Pablo de Ycuámandyyú	2850	2933	4	8
+San Miguel	464	2961	5	5
+San Lorenzo	1660	2491	8	1
+San Juan Bautista	330	2859	6	5
+San Bernardino	1689	2704	6	3
+San Antonio	1579	2453	7	1
+Quiindy	1024	2766	6	6
+Puerto Rosario	2559	2857	6	8
+Piribebuy	1535	2958	6	3
+Pirayú	1516	2764	6	6
+Pilar	141	1694	7	9
+Paraguarí	1379	2853	6	6
+Nueva Italia	1389	2534	5	1
+Nueva Colombia	1812	2695	4	3
+Nemby	1605	2464	7	1
+Nanawa	1721	2297	6	7
+Limpio	1834	2514	7	1
+Lambaré	1653	2394	8	1
+Itauguá	1607	2646	7	1
+Itá	1499	2633	6	1
+Guarambaré	1509	2544	6	1
+Fernando de la Mora	1661	2478	8	1
+Emboscada	1876	2652	6	3
+Mariano Roque Alonso	1792	2468	7	1
+Carapeguá	1237	2753	6	6
+Capiatá	1645	2555	8	1
+Caapucú	765	2818	5	6
+Caacupé	1614	2858	7	3
+Benjamín Aceval	2003	2448	6	7
+Atyrá	1721	2827	6	3
+Asunción	1714	2353	9	0
+Arroyos y Esteros	1945	2903	5	3
+Areguá	1688	2615	6	1
+Antequera	2915	2798	5	8
+Altos	1737	2746	6	3
+Acahay	1086	2887	5	6

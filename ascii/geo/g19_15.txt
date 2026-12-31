@@ -1,0 +1,33 @@
+Kirov Oblast	Kostroma Oblast	Nizhny Novgorod Oblast	Vologda Oblast
+Yaransk	305	2874	7	0
+Vokhma	1931	1759	6	1
+Vetluzhskiy	1390	465	6	1
+Vetluzhskiy	174	123	6	2
+Vetluga	855	778	6	2
+Varnavino	402	89	5	2
+Vakhtan	966	1689	6	2
+Uren’	461	786	6	2
+Tuzha	606	2935	6	0
+Tonshayevo	736	2012	6	2
+Tonkino	371	1458	6	2
+Syava	1015	1322	6	2
+Svecha	1278	2512	6	0
+Shaygino	768	1862	5	2
+Shar’ya	1368	516	7	1
+Sharanga	177	1538	6	2
+Shakhun’ya	676	1612	7	2
+Pyshchug	1887	717	5	1
+Prudy	574	1272	6	2
+Ponazyrevo	1358	1316	6	1
+Pizhma	864	2117	6	2
+Pavino	2115	1144	5	1
+Nikol’sk	2535	457	6	3
+Mirnyy	1493	2654	5	0
+Leninskoye	1316	2088	6	0
+Krasnye Baki	131	160	6	2
+Kiknur	304	2200	6	0
+Kichmengskiy Gorodok	2982	785	6	3
+Georgiyevskoye	1732	26	5	1
+Darovskoy	1770	2958	6	0
+Bogovarovo	1976	2021	5	1
+Ar’ya	491	967	6	2

@@ -1,0 +1,43 @@
+Mato Grosso	Pará	Tocantins
+Tocantínia	2436	2623	6	2
+Monte Santo do Tocantins	1994	2009	0	2
+Miracema do Tocantins	2433	2608	6	2
+Lajeado	2249	2642	5	2
+Dois Irmãos do Tocantins	2742	1936	6	2
+Abreulândia	2379	1849	5	2
+Barrolândia	2164	2275	6	2
+Caseara	2722	1044	6	2
+Divinópolis do Tocantins	2200	1786	6	2
+Fortaleza do Tabocão	2943	2481	5	2
+Marianópolis do Tocantins	2204	1346	6	2
+Rio dos Bois	2655	2465	5	2
+Miranorte	2471	2410	6	2
+Valério	367	2767	6	2
+Santa Terezinha	1529	486	6	0
+Santa Rosa do Tocantins	551	2879	6	2
+Porto Nacional	1292	2583	7	2
+Pium	1557	1818	6	2
+Monte do Carmo	1237	2891	6	2
+Luciara	778	333	0	0
+Ipueiras	761	2537	5	2
+Gurupi	271	1931	7	2
+Formoso do Araguaia	203	1471	6	2
+Dueré	656	1729	6	2
+Cristalândia	1400	1807	6	2
+Cariri do Tocantins	109	1839	6	2
+Brejinho de Nazaré	1000	2434	6	2
+Palmas	1833	2672	8	2
+Fátima	1241	2092	5	2
+Lagoa da Confusão	1206	1376	6	2
+Nova Rosalândia	1433	2086	5	2
+Pugmil	1575	2102	5	2
+Santa Rita do Tocantins	1135	2092	0	2
+Silvanópolis	853	2831	6	2
+Sucupira	7	2029	5	2
+Aliança do Tocantins	694	2064	6	2
+Crixás do Tocantins	896	2081	0	2
+Paraíso do Tocantins	1824	2133	7	2
+Oliveira de Fátima	1292	2093	5	2
+Santana do Araguaia	2665	650	7	1
+São Félix do Araguaia	383	331	6	0
+Chapada de Areia	1858	1820	5	2

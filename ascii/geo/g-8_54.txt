@@ -1,0 +1,3 @@
+North Province
+Pouembout	2867	2900	5	0
+Koné	2940	2866	6	0

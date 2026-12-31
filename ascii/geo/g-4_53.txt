@@ -1,0 +1,7 @@
+Central Province	Guadalcanal Province	Honiara	Makira-Ulawa Province
+Tulagi	2897	1151	5	0
+Malango	2305	717	6	1
+Honiara	2567	950	7	2
+Kirakira	1546	2920	5	3
+Malango	2575	1053	6	1
+Tandai	2553	945	7	1

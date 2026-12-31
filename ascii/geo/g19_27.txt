@@ -1,0 +1,8 @@
+Tomsk Oblast
+Togur	1363	1826	6	0
+Podgornoye	788	1652	6	0
+Parabel’	1696	493	6	0
+Molchanovo	581	2761	6	0
+Krivosheino	343	2924	6	0
+Kolpashevo	1320	1903	7	0
+Bakchar	21	1072	6	0

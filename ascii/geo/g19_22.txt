@@ -1,0 +1,12 @@
+Khanty-Mansia	Tyumen Oblast
+Yarkovo	403	1068	6	1
+Uvat	2142	2889	6	1
+Tobolsk	1198	2255	8	1
+Sumkino	1111	2324	6	1
+Nizhnyaya Tavda	669	178	6	1
+Mortka	2332	21	5	0
+Mendeleyevo	1167	2300	6	1
+Kuminskiy	1667	567	5	0
+Kondinskoye	2648	1410	6	0
+Irtyshskiy	1333	2133	6	1
+Abalak	1129	2594	6	1

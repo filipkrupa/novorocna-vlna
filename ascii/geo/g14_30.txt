@@ -1,0 +1,7 @@
+Heilongjiang	Xinjiang
+Shanshan	867	205	0	1
+Qoren	2064	58	0	1
+Queren	2133	135	0	0
+Sandaoling Lutiankuang Wuqi Nongchang	1015	2883	7	1
+Kokdala	1783	941	6	1
+Mori	1830	280	0	1

@@ -1,0 +1,62 @@
+Gandaki Pradesh	Karnali Pradesh	Lumbini Province	Sudurpashchim Pradesh	Uttar Pradesh
+Utraula	319	1419	7	4
+Tulsīpur	534	1417	7	4
+Siswā Bāzār	147	2758	7	4
+Rāmnagar	85	406	6	4
+Pachperwa	512	1643	6	4
+Nichlaul	312	2725	6	4
+Nautanwa	428	2418	7	4
+Nānpāra	865	500	7	4
+Mankāpur	52	1230	6	4
+Mahmudābād	292	118	7	4
+Mahārāganj	145	2562	7	4
+Khargupur	376	988	6	4
+Khada	183	2883	6	4
+Katra	509	1026	6	4
+Jarwal	163	542	6	4
+Ikauna	531	969	6	4
+Gondā City	132	953	8	4
+Fatehpur	173	211	7	4
+Dhaurahra	998	90	7	4
+Dewā	36	167	6	4
+Colonelganj	134	699	7	4
+Bhinga	703	934	7	4
+Bānsi	177	1934	7	4
+Balrāmpur	429	1185	7	4
+Bahraigh	574	595	8	4
+Anandnagar	101	2272	6	4
+Amethi	1017	50	6	4
+Dubai	84	751	5	4
+Dubai	84	1932	5	4
+Wāliṅ	984	2759	7	0
+Tulsi̇̄pur	1133	1298	7	2
+Ṭikāpur	1528	118	7	3
+Tānsen	867	2546	7	2
+Simikoṭ	2971	820	4	1
+Salyān	1379	1170	0	1
+Pyūthān	1089	1884	0	2
+Pokhara	1267	2969	9	0
+Mustāng	2183	2956	5	0
+Kusma	1223	2683	6	0
+Kalikot District	2102	680	0	1
+Jumla	2275	1184	6	1
+Gulariyā	1206	345	7	2
+Ghorahi	1043	1486	0	2
+Dailekh	1844	710	7	1
+Chhibro	2928	840	5	1
+Chainpur	2556	199	0	3
+Butwāl	691	2453	8	2
+Bhojpur	1035	1296	5	2
+Siddharthanagar	500	2450	7	2
+Bardiyā	1301	354	0	2
+Bāgluṅ	1267	2600	7	0
+Achhām	2050	300	0	3
+Birendranagar	1597	617	8	1
+Nepalgunj	1050	617	8	2
+Chitre	1427	2691	5	0
+Surkhet	1517	779	0	1
+Jomsom	1784	2735	0	0
+Bhattarai Danda	883	2933	6	0
+Dihi	876	2928	5	0
+Sundar Basti	883	2933	5	0
+Deukhurī	830	1729	0	2

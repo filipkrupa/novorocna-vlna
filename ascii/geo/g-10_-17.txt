@@ -1,0 +1,182 @@
+Rio Grande do Sul	Santa Catarina
+Vidal Ramos	2608	1644	6	1
+Vacaria	1488	66	7	0
+Urussanga	1482	1679	7	1
+Urupema	2047	1127	5	1
+Urubici	1985	1408	6	1
+Turvo	1074	1321	6	1
+Tubarão	1533	1993	8	1
+Trombudo Central	2701	1210	6	1
+Treze de Maio	1441	1852	6	1
+Treviso	1484	1542	6	1
+Três Coroas	483	222	7	0
+Três Cachoeiras	544	1076	6	0
+Tramandaí	15	866	7	0
+Torres	665	1273	7	0
+Timbé do Sul	1168	1154	6	1
+Tijucas	2759	2366	7	1
+Terra de Areia	415	929	6	0
+Taquara	349	219	7	0
+Taió	2884	1002	6	1
+Sombrio	886	1383	7	1
+Siderópolis	1402	1576	6	1
+Dom Pedro de Alcântara	631	1150	5	0
+São Pedro de Alcântara	2434	2195	6	1
+São José do Cerrito	2337	420	6	1
+São José	1787	1836	8	1
+São José	2385	2373	8	1
+São Joaquim	1706	1068	7	1
+São João Batista	2724	2151	7	1
+São Francisco de Paula	552	416	7	0
+São Bonifácio	2099	2071	5	1
+Santo Antônio da Patrulha	183	480	7	0
+Santo Amaro da Imperatriz	2312	2221	7	1
+Santa Maria do Herval	502	7	6	0
+Sangão	1362	1871	6	1
+Rolante	349	424	7	0
+Riozinho	359	547	6	0
+Rio Tavares	2355	2525	5	1
+Rio Rufino	2139	1221	5	1
+Rio Fortuna	1869	1895	6	1
+Rio do Sul	2786	1357	7	1
+Rio do Oeste	2808	1203	6	1
+Ribeirão da Ilha	2301	2468	7	1
+Rancho Queimado	2328	1978	5	1
+Presidente Getúlio	2949	1377	7	1
+São Martinho	1835	2021	5	1
+Praia Grande	803	1050	6	1
+Pouso Redondo	2742	1066	6	1
+Porto Belo	2842	2447	7	1
+Ponte Alta do Norte	2842	536	5	1
+Ponte Alta	2516	620	6	1
+Nova Hartz	416	97	7	0
+Pescaria Brava	1626	2117	6	1
+Pedras Grandes	1564	1815	6	1
+Paulo Lopes	2038	2316	6	1
+São João do Sul	777	1190	6	1
+Parobé	371	165	7	0
+Pantano do Sul	2220	2491	5	1
+Palmeira	2417	841	5	1
+Brunópolis	2689	161	5	1
+Palhoça	2355	2332	8	1
+Painel	2071	895	5	1
+Otacílio Costa	2517	878	6	1
+Osório	113	730	7	0
+Orleans	1641	1709	7	1
+Nova Veneza	1363	1502	6	1
+Nova Trento	2714	2070	6	1
+Morro da Fumaça	1349	1790	6	1
+Mirim Doce	2804	923	5	1
+Meleiro	1171	1364	6	1
+Maracajá	1154	1537	6	1
+Maquiné	325	793	6	0
+Major Gercino	2583	2048	5	1
+Lontras	2834	1458	6	1
+Lauro Müller	1607	1603	6	1
+Laurentino	2783	1267	6	1
+Lages	2184	674	8	1
+Laguna	1517	2219	7	1
+Lagoa	2395	2533	6	1
+Jaquirana	1115	642	5	0
+Jaguaruna	1379	1975	7	1
+Jacinto Machado	1003	1236	6	1
+Ituporanga	2586	1398	7	1
+Itati	510	899	5	0
+Itapema	2910	2389	7	1
+Imbituba	1760	2330	7	1
+Imaruí	1659	2180	6	1
+Igrejinha	426	210	7	0
+Içara	1287	1700	7	1
+Ibirama	2943	1482	7	1
+Gravatal	1669	1965	6	1
+Gravataí	58	7	8	0
+Grão-Pará	1815	1785	6	1
+Gramado	621	126	7	0
+Glorinha	119	217	6	0
+Garopaba	1977	2387	7	1
+Frei Rogério	2825	195	5	1
+Forquilhinha	1253	1528	7	1
+Florianópolis	2403	2451	8	1
+Estrela	1939	62	7	0
+Curitibanos	2717	416	7	1
+Criciúma	1323	1630	8	1
+Correia Pinto	2415	639	6	1
+Cocal do Sul	1401	1677	6	1
+Cerro Negro	2205	124	5	1
+Caraá	210	565	6	0
+Capão da Canoa	254	990	7	0
+Capão Alto	2063	488	5	1
+Canelinha	2735	2232	6	1
+Canela	644	186	7	0
+Campo Belo do Sul	2101	239	6	1
+Camboriú	2975	2346	8	1
+Cambará do Sul	952	857	6	0
+Brusque	2902	2087	8	1
+Braço do Trombudo	2642	1114	6	1
+Braço do Norte	1725	1834	7	1
+Botuverá	2801	1925	6	1
+Bom Retiro	2201	1511	6	1
+Bom Jesus	1332	583	6	0
+Bom Jardim da Serra	1663	1375	6	1
+Bocaina do Sul	2256	1056	5	1
+Biguaçu	2506	2344	7	1
+Balneário Rincão	1168	1763	6	1
+São José dos Ausentes	1252	936	6	0
+Balneário Arroio do Silva	1013	1583	6	1
+Armazém	1738	1983	6	1
+Armação	2250	2493	5	1
+Araricá	386	75	6	0
+Araranguá	1064	1505	7	1
+Apiúna	2964	1610	6	1
+Antônio Carlos	2483	2233	6	1
+Anitápolis	2098	1871	5	1
+Angelina	2431	2015	6	1
+Alfredo Wagner	2300	1666	6	1
+Bombinhas	2848	2511	7	1
+Agrolândia	2588	1174	6	1
+Agronômica	2735	1289	6	1
+Águas Mornas	2306	2176	6	1
+Arroio do Sal	449	1111	6	0
+Atalanta	2580	1219	5	1
+Aurora	2685	1362	6	1
+Balneário Gaivota	843	1421	6	1
+Campinas	2406	2393	7	1
+Capivari de Baixo	1555	2042	7	1
+Chapadão do Lageado	2409	1446	5	1
+Ermo	1017	1356	5	1
+Fraiburgo	2974	79	7	1
+Governador Celso Ramos	2685	2441	6	1
+Guabiruba	2914	2032	7	1
+Imbé	25	872	7	0
+Imbuia	2507	1576	6	1
+Leoberto Leal	2493	1713	5	1
+Mampituba	789	1065	5	0
+Monte Alegre dos Campos	1317	217	5	0
+Monte-Carlo	2777	20	6	1
+Morrinhos do Sul	635	1065	5	0
+Morro Grande	1199	1279	5	1
+Passo de Torres	679	1276	6	1
+Petrolândia	2465	1302	6	1
+Presidente Nereu	2723	1610	5	1
+Santa Rosa de Lima	1961	1872	5	1
+Santa Rosa do Sul	864	1300	6	1
+São Cristovão do Sul	2733	559	6	1
+São Ludgero	1674	1823	6	1
+Três Forquilhas	463	936	5	0
+Vargem	2511	25	5	1
+Xangri-lá	199	956	6	0
+Itacorubi	2417	2505	6	1
+Corrego Grande	2399	2494	6	1
+Santa Monica	2409	2492	6	1
+Carvoeira	2401	2474	5	1
+Trindade	2414	2477	6	1
+Morro da Cruz	2415	2464	6	1
+Saco dos Limoes	2391	2464	6	1
+Pantanal	2390	2484	6	1
+Costeira do Pirajubae	2364	2479	6	1
+Carianos	2339	2457	5	1
+Tapera	2315	2449	5	1
+Acores	2219	2473	5	1
+Caiacanga da Barra do Sul	2237	2428	5	1
+Freguesia do Ribeirao da Ilha	2282	2437	7	1
+Imbé	67	894	0	0

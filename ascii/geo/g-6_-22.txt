@@ -1,0 +1,28 @@
+Cochabamba	Santa Cruz Department
+Warnes	484	2832	7	1
+Villa Yapacaní	600	2167	6	1
+Totora	273	807	5	0
+Santa Rosa del Sara	892	2400	6	1
+Santa Rita	20	2629	5	1
+Santa Cruz de la Sierra	214	2819	9	1
+San Juan del Surutú	517	2300	5	1
+San Carlos	596	2268	6	1
+Punata	458	165	6	0
+Puerto Villarroel	1157	1200	5	0
+Portachuelo	646	2604	6	1
+Montero	661	2749	7	1
+Mizque	59	660	7	0
+Mineros	881	2768	6	1
+Los Negros	267	2567	5	1
+La Bélgica	450	2783	6	1
+Cotoca	183	2950	6	1
+Comarapa	85	1468	6	1
+Colomi	650	133	6	0
+Cliza	412	67	6	0
+Chimoré	1006	847	6	0
+Buena Vista	542	2329	6	1
+Ascensión	2300	2917	6	1
+Arani	431	231	6	0
+Cañada Hornillos	314	861	4	0
+Ascención de Guarayos	2107	2811	6	1
+Santa Fe	92	2960	0	1

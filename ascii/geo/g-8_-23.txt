@@ -1,0 +1,7 @@
+Antofagasta	Jujuy	Potosí Department
+Susques	601	2632	5	1
+Santa Catalina	2054	2948	0	1
+Rinconada	1559	2833	0	1
+Porco	2947	2570	6	2
+San Pedro de Atacama	1089	799	6	0
+Calama	1543	76	8	0

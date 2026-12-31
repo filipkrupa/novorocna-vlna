@@ -1,0 +1,23 @@
+Harare	Lusaka Province	Mashonaland Central	Mashonaland East Province	Mashonaland West	Tete
+Songo	2404	2765	7	5
+Luangwa	2383	417	6	1
+Shamva	688	1576	6	2
+Ruwa	110	1245	7	3
+Raffingora	967	433	5	4
+Norton	117	700	7	4
+Mvurwi	967	850	6	2
+Mutoko	603	2227	6	3
+Murewa	357	1784	6	3
+Mount Darwin	1227	1584	6	2
+Mhangura	1106	168	6	4
+Mazowe	496	974	6	2
+Madziwa	1083	1533	4	2
+Harare	172	1053	9	0
+Glendale	645	1067	6	2
+Concession	617	950	6	2
+Chinhoyi	633	200	7	4
+Centenary	1277	1115	5	2
+Bindura	698	1331	7	2
+Banket	617	400	6	4
+Harare Western Suburbs	159	877	6	4
+Mhangura Mine	1108	159	5	4

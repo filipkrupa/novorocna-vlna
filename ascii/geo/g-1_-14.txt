@@ -1,0 +1,11 @@
+Ceará	Maranhão	Piauí
+Parnaíba	95	223	8	2
+Luís Correia	121	333	7	2
+Itarema	80	2085	7	0
+Cruz	79	1824	6	0
+Camocim	98	1159	7	0
+Cajueiro da Praia	69	664	6	2
+Araioses	110	97	7	1
+Acaraú	114	1880	7	0
+Ilha Grande	148	183	6	2
+Jijoca de Jericoacoara	105	1551	7	0

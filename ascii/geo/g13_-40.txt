@@ -1,0 +1,26 @@
+Nevada
+Carson City	164	233	7	0
+Cold Springs	680	23	6	0
+Dayton	237	407	6	0
+Fallon	474	1223	6	0
+Fernley	608	748	7	0
+Genoa	4	153	5	0
+Golden Valley	615	173	5	0
+Incline Village	251	27	6	0
+Johnson Lane	48	278	6	0
+Lemmon Valley	636	157	6	0
+Mogul	514	74	5	0
+Reno	530	186	8	0
+Silver Springs	415	775	6	0
+Spanish Springs	649	293	6	0
+Sparks	535	247	7	0
+Stagecoach	374	626	5	0
+Sun Valley	596	224	6	0
+Verdi	518	11	5	0
+Virginia City	310	350	5	0
+Wadsworth	634	715	5	0
+Zephyr Cove	2	44	4	0
+Indian Hills	86	216	6	0
+Lovelock	1179	1527	5	0
+Winnemucca	1973	2264	6	0
+Fallon Station	416	1283	4	0

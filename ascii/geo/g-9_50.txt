@@ -1,0 +1,77 @@
+Queensland
+Yarraman	158	1981	5	0
+Woodgate	1892	2563	5	0
+Wondai	682	1872	5	0
+Westcourt	200	150	5	0
+Urraween	1705	2822	6	0
+Torbanlea	1655	2594	5	0
+Toogoom	1744	2690	5	0
+Tiaro	1274	2583	5	0
+Theodore	2054	74	4	0
+Thangool	2514	574	5	0
+Thabeban	2100	2350	5	0
+Takura	1682	2696	4	0
+Taabinga	417	1833	4	0
+South Nanango	250	1967	5	0
+Sharon	2124	2270	5	0
+Scarness	1716	2856	6	0
+Point Vernon	1743	2817	6	0
+Oakhurst	1487	2636	5	0
+Nikenbah	1681	2804	4	0
+Nanango	328	2002	5	0
+Murgon	758	1940	5	0
+Mundubbera	1407	1302	5	0
+Mount Perry	1821	1647	4	0
+Monto	2135	1122	5	0
+Miriam Vale	2668	1563	4	0
+Miles	342	188	5	0
+Maryborough	1459	2705	7	0
+Maleny	240	2849	5	0
+Kingaroy	460	1837	6	0
+Kilkivan	913	2234	5	0
+Kilcoy	57	2565	5	0
+Kandanga	607	2677	4	0
+Jandowae	216	1112	5	0
+Imbil	540	2678	5	0
+Howard	1681	2560	5	0
+Gympie	810	2665	7	0
+Goomeri	816	2069	4	0
+Gooburrum	2177	2332	5	0
+Gin Gin	2006	1958	5	0
+Gayndah	1375	1611	5	0
+Elliott Heads	2084	2490	5	0
+Eidsvold	1628	1121	4	0
+Curra	933	2583	5	0
+Chinchilla	262	630	6	0
+Childers	1763	2279	5	0
+Calliope	2993	1200	6	0
+Burnett Heads	2235	2413	5	0
+Bundaberg	2134	2348	7	0
+Bucca	2133	2100	5	0
+Blackbutt	114	2102	5	0
+Biloela	2604	515	6	0
+Biggenden	1491	2045	5	0
+Benaraby	2996	1334	5	0
+Bauple	1188	2621	4	0
+Bargara	2185	2463	6	0
+Avondale	2262	2158	4	0
+Apple Tree Creek	1783	2233	4	0
+Amamoor	651	2679	4	0
+Aldershot	1537	2663	5	0
+Hervey Bay	1712	2769	7	0
+Agnes Water	2788	1904	5	0
+Booral	1640	2908	5	0
+Burrum Heads	1815	2613	5	0
+Cooloola Cove	1014	2994	5	0
+Craignish	1717	2724	5	0
+Dundowran	1705	2774	5	0
+Dundowran Beach	1731	2762	5	0
+Innes Park	2132	2480	5	0
+River Heads	1584	2913	5	0
+The Palms	795	2586	5	0
+Cherbourg	708	1952	5	0
+Svensson Heights	2114	2332	5	0
+Moore Park Beach	2289	2209	5	0
+Pie Creek	770	2608	5	0
+Qunaba	2166	2421	5	0
+Woongarra	2101	2422	4	0

@@ -1,0 +1,56 @@
+Connacht	Munster
+Westport	2800	2483	6	0
+Tralee	1270	2297	7	1
+Toormakeady	2650	2633	5	0
+Tarmon	1538	2621	4	1
+Tarbert	1573	2625	4	1
+Schull	525	2452	4	1
+Skibbereen	550	2733	5	1
+Ross Carbery	578	2968	4	1
+Rathmore	1083	2783	5	1
+Oughterard	2417	2667	5	0
+Newport	2885	2455	4	0
+Newcastle West	1449	2939	6	1
+Moycullen	2338	2820	5	0
+Miltown Malbay	1855	2602	5	1
+Baile an Mhuilinn	1150	2283	5	1
+Millstreet	1059	2940	5	1
+Lixnaw	1406	2383	4	1
+Listowel	1446	2515	6	1
+Lisdoonvarna	2033	2712	5	1
+Lehinch	1933	2663	4	1
+Kilrush	1640	2515	5	1
+Killorglin	1100	2217	5	1
+Killinaboy	1972	2919	4	1
+Killarney	1060	2491	6	1
+Kilkee	1680	2357	5	1
+Kenmare	883	2417	5	1
+Headford	2467	2900	5	0
+Glin	1570	2717	4	1
+Galway	2272	2949	7	0
+Foynes	1611	2890	4	1
+Foxford	2981	2884	5	0
+Fieries	1171	2404	4	1
+Fenit	1281	2133	4	1
+Ennistimon	1945	2708	5	1
+Dunmanway	717	2883	5	1
+Dooagh	2975	1874	4	0
+Dingle	1141	1731	5	1
+Corofin	1948	2937	5	1
+Clifden	2489	1981	5	0
+Castletownbere	651	2090	5	1
+Castleisland	1233	2533	5	1
+Castlebar	2850	2700	6	0
+Carraroe	2264	2401	5	0
+Cahersiveen	949	1778	5	1
+Blennerville	1250	2267	5	1
+Bearna	2252	2850	5	0
+Bantry	680	2547	5	1
+Ballyheige	1383	2166	5	1
+Ballyduff	1456	2336	4	1
+Ballybunnion	1511	2329	5	1
+Ballinrobe	2633	2767	5	0
+Balla	2803	2871	5	0
+Ardfert	1323	2222	5	1
+Abbeyfeale	1381	2698	5	1
+Scarriff	858	1832	5	1

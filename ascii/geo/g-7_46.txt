@@ -1,0 +1,5 @@
+Queensland
+Mount Isa	275	1497	6	0
+Camooweal	1078	120	4	0
+Cloncurry	293	2513	5	0
+Healy	254	1500	5	0

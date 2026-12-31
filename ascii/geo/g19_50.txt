@@ -1,0 +1,6 @@
+Magadan Oblast
+Uptar	2900	873	5	0
+Sokol	2922	744	6	0
+Ola	2580	1299	6	0
+Magadan	2563	802	7	0
+Arman’	2671	131	5	0

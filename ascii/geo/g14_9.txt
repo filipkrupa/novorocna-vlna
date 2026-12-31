@@ -1,0 +1,350 @@
+Brăila County	Burgas	Buzău County	Constanța County	Călărași County	Dobrich	Ialomița County	Shumen	Silistra	Tulcea County	Varna
+Beloslav	1187	704	6	10
+Valchidol	1400	550	5	10
+Sveti Vlas	714	759	6	1
+Vetrino	1317	433	5	10
+Varna	1219	910	8	10
+Dobrich	1565	831	7	5
+Tervel	1748	409	6	5
+Suvorovo	1331	599	6	10
+Spasovo	1702	1304	0	5
+Sozopol	418	696	6	1
+Smyadovo	1067	17	6	7
+Sitovo	2027	20	5	8
+Silistra	2117	261	7	8
+Shabla	1540	1534	6	5
+Sarafovo	561	522	5	1
+Ruen	800	283	5	1
+Ravda	642	677	5	1
+Provadia	1179	442	6	10
+Primorsko	268	756	5	1
+Pomorie	563	630	6	1
+Pliska	1367	117	5	7
+Obzor	820	880	5	1
+Novi Pazar	1350	200	6	7
+Nikola-Kozlevo	1567	233	5	7
+Nesebar	659	736	6	1
+Tsarevo	170	845	6	1
+Madara	1283	100	5	7
+Lozenets	209	806	4	1
+Krushari	1817	756	5	5
+Kranevo	1342	1058	5	5
+Kiten	1083	317	5	10
+Kiten	234	775	5	1
+Kaynardzha	1993	507	5	8
+Kavarna	1436	1340	6	5
+Kaspichan	1317	167	5	7
+Kaolinovo	1617	117	5	7
+Kameno	571	299	6	1
+Sredets	347	179	6	1
+Dolni Chiflik	993	716	6	10
+General Toshevo	1701	1038	6	5
+Dulovo	1817	150	6	8
+Dalgopol	1050	350	6	10
+Devnya	1222	569	6	10
+Chernomorets	444	639	5	1
+Byala	874	889	5	10
+Burgas	507	469	8	1
+Bliznatsi	1062	868	5	10
+Bata	738	497	5	1
+Balchik	1422	1158	6	5
+Aytos	703	255	7	1
+Avren	1117	667	5	10
+Alfatar	1947	286	5	8
+Aksakovo	1259	818	6	10
+Ahtopol	100	944	5	1
+Zlatni Pyasatsi	1285	1042	6	10
+Aheloy	650	648	5	1
+Balgarevo	1403	1412	5	10
+Zorile	2075	935	4	3
+Zebil	2946	1769	5	9
+Zăvoaia	2950	483	5	0
+Vulturu	2650	1267	5	3
+Vultureni	2940	365	4	0
+Vlahii	2203	867	4	3
+Vlad Ţepeş	2350	83	5	4
+Vlădeni	2617	883	5	6
+Visterna	2860	1771	4	9
+Vișinii	2297	186	4	4
+Vișina	2758	1843	5	9
+Viroaga	1872	1089	4	3
+Vâlcelele	2388	150	5	4
+Viișoara	2078	1194	5	3
+Viile	2162	758	5	3
+Victoria	2817	617	6	0
+Vasile Alecsandri	2796	1507	4	9
+Valu lui Traian	2167	1467	6	3
+Valea Ciorii	2717	567	5	6
+Vadu	2451	1736	4	3
+Unirea	2267	633	5	4
+Ulmu	2950	317	6	0
+Tuzla	2000	1633	6	3
+Turda	2975	1624	5	9
+Tudor Vladimirescu	2436	464	5	4
+Traian	2764	343	5	6
+Tortoman	2350	1217	5	3
+Topraisar	2017	1450	6	3
+Topolog	2883	1367	6	9
+Topalu	2544	1046	5	3
+Titcov	2997	1125	4	0
+Târguşor	2450	1417	5	3
+Tepeș Vodă	2446	1239	5	3
+Techirghiol	2050	1600	6	3
+Tătaru	2845	434	5	0
+Tătaru	1881	1361	4	3
+Tariverde	2563	1602	5	3
+Ţăndărei	2641	656	6	6
+Țăcău	2928	947	5	0
+Sudiţi	2583	600	5	6
+Stupina	2564	1182	5	3
+Stelnica	2417	883	5	6
+Stejaru	2767	1550	5	9
+Ştefan Vodă	2329	326	5	4
+Ștefan cel Mare	2426	646	5	4
+Ştefan cel Mare	2301	1077	4	3
+Stăncuţa	2900	833	6	0
+Spiru Haret	2867	745	5	0
+Smirna	2724	355	5	6
+Slava Rusă	2850	1606	5	9
+Slava Cercheză	2901	1548	5	9
+Șipotele	2045	960	4	3
+Siminoc	2169	1353	5	3
+Sâmbăta Nouă	2839	1402	4	9
+Siliştea	2400	1167	5	3
+Sfântu Gheorghe	2896	2593	5	9
+Seimenii Mici	2371	1070	5	3
+Seimeni	2383	1067	5	3
+Scânteia	2734	466	5	6
+Schitu	1943	1628	5	3
+Scărlătești	2948	393	5	0
+Săveni	2600	650	6	6
+Satu Nou	2956	1684	5	9
+Satu Nou	2269	1226	5	3
+Satnoeni	2233	551	4	4
+Sălcioara	2767	1883	5	9
+Sarighiol de Deal	2700	1514	4	9
+Sarichioi	2950	1850	6	9
+Saraiu	2717	1150	5	3
+Saligny	2281	1091	5	3
+Săcele	2483	1650	5	3
+Sabangia	2976	1883	5	9
+Ruşeţu	2950	217	6	2
+Rovine	2695	94	5	6
+Roşiori	2800	383	5	0
+Roseţi	2215	448	6	4
+Râmnicu de Jos	2629	1455	4	3
+Reviga	2717	100	5	6
+Răzoarele	2102	680	4	3
+Războieni	2765	1420	5	9
+Rasova	2246	935	6	3
+Rasa	2214	147	5	4
+Progresu	2580	869	4	6
+Potcoava	2263	132	5	4
+Poiana	2549	258	5	6
+Poiana	2222	1500	4	3
+Pogoanele	2917	0	6	2
+Poarta Albă	2217	1400	6	3
+Plopeni	1951	1195	5	3
+Platonești	2607	697	5	6
+Pietreni	2096	1068	5	3
+Piatra	2405	1561	5	3
+Petroșani	2015	1052	4	3
+Peştera	2183	1133	5	3
+Perişoru	2450	550	6	4
+Perieţi	2550	217	5	6
+Pecineaga	1900	1500	5	3
+Pantelimon de Jos	2573	1386	5	3
+Pantelimon	2546	1331	4	3
+Păltinișu	2566	301	4	6
+Padina	2833	117	6	2
+Ovidiu	2258	1561	6	3
+Ostrov	2933	1150	5	9
+Ostrov	2117	367	6	3
+Osmancea	2014	1324	4	3
+Oltina	2167	667	5	3
+Oituz	2330	1523	4	3
+Ograda	2615	570	5	6
+Nuntași	2538	1649	5	3
+Nisipari	2260	1398	5	3
+Nicolești	2759	212	4	6
+Nicolae Bălcescu	2997	1588	5	9
+Nicolae Bălcescu	2383	1383	6	3
+Nicolae Bălcescu	2286	79	5	4
+Negureni	2095	754	5	3
+Negru Vodă	1817	1200	6	3
+Negrești	2000	1133	4	3
+Neatârnarea	2746	1507	4	9
+Nazarcea	2228	1438	5	3
+Năvodari	2317	1600	7	3
+Murfatlar	2183	1417	6	3
+Movilița	2045	1511	5	3
+Movila Verde	1964	1140	4	3
+Movila	2550	700	5	6
+Moșneni	1935	1531	5	3
+Modelu	2196	387	6	4
+Misleanu	2574	214	5	6
+Călăraşi	2205	314	6	4
+Mircea Vodă	2283	1167	6	3
+Miloşeşti	2733	233	5	6
+Mihai Viteazu	2633	1683	5	3
+Mihai Viteazu	2349	74	5	4
+Mihail Kogălniceanu	2683	733	6	6
+Mihail Kogălniceanu	2368	1460	6	3
+Mihai Bravu	2950	1650	5	9
+Mihai Bravu	2785	721	5	0
+Mereni	2031	1381	6	3
+Medgidia	2250	1283	7	3
+Marsilieni	2540	92	4	6
+Mărculești	2567	516	5	6
+Măraşu	2850	967	5	0
+Mangalia	1816	1577	7	3
+Mamaia-Sat	2312	1625	5	3
+Măgureni	2783	926	4	0
+Lunca	2733	1775	5	9
+Lumina	2283	1567	6	3
+Luciu	2967	83	5	2
+Luciu	2747	728	5	6
+Lipniţa	2100	600	5	3
+Limanu	1800	1533	6	3
+Lazu	2115	1607	4	3
+Largu	2967	150	5	2
+Lanurile	2069	1378	5	3
+Lăcusteni	2607	676	5	6
+Jurilovca	2767	1867	6	9
+Jugureanu	2943	279	5	0
+Jegălia	2300	633	6	4
+Ivrinezu Mare	2230	1066	4	3
+Istria	2567	1717	5	3
+Ion Corvin	2117	800	5	3
+Însurăţei	2917	600	6	0
+Independenţa	2283	150	6	4
+Independenţa	1967	1083	5	3
+Iezeru	2286	624	5	4
+Iazu	2731	421	5	6
+Horia	2633	1117	5	3
+Hârşova	2686	950	6	3
+Gura Ialomiței	2716	753	5	6
+Griviţa	2733	283	6	6
+Grădiştea	2233	217	6	4
+Grădina	2555	1432	5	3
+Giurgeni	2744	855	5	6
+Gârliciu	2767	1083	5	3
+Gâldău	2305	670	5	4
+Ghindăreşti	2650	1033	5	3
+Gheorghe Lazăr	2633	450	5	6
+General Scărișoreanu	1955	1301	5	3
+Dâlga-Gară	2433	50	5	4
+Galița	2100	491	4	3
+Frecăţei	2900	1117	5	0
+Frățilești	2615	604	4	6
+Floroaica	2361	183	4	4
+Fântânele	2613	1577	5	3
+Feteşti	2383	833	7	6
+Făurei	2041	698	5	3
+Făgărașu Nou	2858	1281	5	9
+Făclia	2280	1106	5	3
+Făcăeni	2567	900	6	6
+Enisala	2880	1819	5	9
+Eforie Sud	2023	1649	5	3
+Eforie Nord	2065	1632	6	3
+Eforie	2040	1647	6	3
+Dunavățu de Jos	2991	2220	4	9
+Dunăreni	2205	791	5	3
+Dunărea	2438	1118	5	3
+Dumbrăveni	1933	983	4	3
+Dulcești	1905	1548	5	3
+Dudeşti	2887	435	6	0
+Dudescu	2951	433	5	0
+Drajna Nouă	2423	380	5	4
+Dragoș Vodă	2433	150	5	4
+Dragalina	2433	317	6	4
+23 August	1917	1583	5	3
+2 Mai	1785	1576	5	3
+Dorobanţu	2950	1267	5	9
+Dorobanțu	2410	1327	5	3
+Dobromir	2017	783	5	3
+Dâlga	2442	73	4	4
+Dichiseni	2233	533	5	4
+Deleni	2100	1017	5	3
+Darabani	1787	1297	4	3
+Dăeni	2833	1117	5	9
+Cuza Vodă	2925	733	5	0
+Cuza Vodă	2288	1310	5	3
+Cuza Vodă	2267	267	6	4
+Cunești	2222	177	5	4
+Cumpăna	2117	1567	6	3
+Crunți	2661	111	5	6
+Crucea	2533	1233	5	3
+Crişan	2967	2467	5	9
+Cotu Văii	1823	1346	5	3
+Costinești	1950	1633	5	3
+Coslugea	2119	579	5	3
+Cosâmbeşti	2559	434	0	6
+Corbu	2383	1650	6	3
+Constanţa	2181	1634	8	3
+Comana	1900	1317	5	3
+Colțea	2846	333	4	0
+Colelia	2761	7	5	6
+Cogealac	2550	1567	6	3
+Cocora	2733	50	5	6
+Cobadin	2083	1217	6	3
+Ciulniţa	2533	350	5	6
+Ciucurova	2933	1483	5	9
+Cârjelari	2963	1341	4	9
+Cireşu	2950	350	5	0
+Ciocârlia de Sus	2117	1334	5	3
+Ciocârlia	2100	1283	5	3
+Ciocile	2817	233	5	0
+Ciochina	2583	67	5	6
+Ciocăneşti	2200	67	6	4
+Ciobanu	2718	987	5	3
+Chirnogeni	1900	1233	5	3
+Cernavodă	2340	1033	6	3
+Cerchezu	1817	1100	5	3
+Cegani	2463	902	5	6
+Ceamurlia de Sus	2764	1609	5	9
+Ceamurlia de Jos	2733	1717	5	9
+Ceacu	2265	252	5	4
+Căzăneşti	2617	17	5	6
+Castelu	2259	1337	6	3
+Casimcea	2719	1378	5	9
+Carvăn	2037	569	4	3
+Caragele	2979	34	5	2
+Canlia	2126	529	4	3
+Camena	2810	1608	4	9
+Căldărăști	2894	34	5	2
+Călărașii Vechi	2271	291	5	4
+Buești	2545	187	5	6
+Bucu	2605	493	6	6
+Bordușelu	2556	43	5	6
+Borduşani	2483	900	6	6
+Borcea	2333	750	6	4
+Bogata	2207	114	5	4
+Biruința	1995	1507	4	3
+Berteştii de Jos	2833	750	5	0
+Beidaud	2717	1567	5	9
+Batogu	2997	430	5	0
+Bărăganul	2800	517	5	0
+Bărăganu	2089	1420	5	3
+Băneasa	2067	700	6	3
+Băndoiu	2867	941	4	0
+Băltăgești	2483	1194	4	3
+Baia	2717	1667	6	9
+Babadag	2900	1717	6	9
+Arsa	1839	1465	4	3
+Andrăşeşti	2567	133	5	6
+Amzacea	1950	1400	5	3
+Amara	2617	317	6	6
+Almălău	2085	343	5	3
+Aliman	2183	850	5	3
+Alexandru Odobescu	2267	83	5	4
+Albeşti	2533	133	5	6
+Albeşti	1800	1417	5	3
+Agigea	2093	1611	6	3
+Agaua	2834	1076	4	0
+Adamclisi	2083	950	5	3
+Neptun	1871	1602	5	3
+Slobozia	2565	363	7	6
+Constantin Brâncoveanu	2478	413	5	4
+Culmea	2258	1466	5	3
+Gheorghe Doja	2616	187	5	6

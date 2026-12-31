@@ -1,0 +1,39 @@
+Casablanca-Settat	Marrakesh-Safi	Souss-Massa
+Talmest	1812	2662	6	1
+Timezgadiouine	884	2955	0	1
+Taouloukoult	1222	2921	0	1
+Tamanar	1001	2322	6	1
+Tadrart	775	2540	0	2
+Tafetachte	1583	2744	5	1
+Sidi Lmokhtar	1577	2984	6	1
+Sidi Bibi	238	2471	6	2
+Sebt Gzoula	2108	2916	7	1
+Safi	2299	2763	8	1
+Ounagha	1532	2451	5	1
+Oulad Teïma	395	2791	7	2
+Oualidia	2734	2969	6	0
+Inezgane	355	2464	8	2
+Tlet El Hanchane	1522	2564	6	1
+Essaouira	1512	2230	7	1
+Had Hrara	2441	2867	5	1
+El Akarta	2674	2905	6	1
+Bouabout	1266	2821	0	1
+Bigoudine	724	2789	0	2
+Ben Jerrar	262	2496	7	2
+Argana	782	2880	0	2
+Aourir	492	2364	7	2
+Agadir	420	2402	9	2
+Taghazout	544	2293	6	2
+Tamri	696	2170	0	2
+Smimou	1210	2291	5	1
+Ait Melloul	342	2496	8	2
+Tine Biougra	209	2621	7	2
+Lqoliaa	298	2534	7	2
+Oadar Temsia	365	2590	7	2
+My Drarga	377	2527	7	2
+Bellaa	51	2438	6	2
+Souk El Arba Des Aït Baha	70	2845	6	2
+Aït Lous	1108	2656	5	1
+Ait Khallouf	1262	2727	5	1
+El Guerdane	378	2980	6	2
+Idmine	611	2650	6	2

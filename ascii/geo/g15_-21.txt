@@ -1,0 +1,51 @@
+Nova Scotia	Prince Edward Island	Quebec
+Albert Bridge	1017	2940	5	0
+Antigonish	617	1001	6	0
+Baddeck	1100	2252	5	0
+Balls Creek	1150	2689	5	0
+Belfast	1083	118	5	1
+Cap-aux-Meules	2382	1140	6	2
+Chéticamp	1633	1985	5	0
+Coxheath	1117	2768	5	0
+Dingwall	1900	2535	4	0
+Dominion	1217	2985	5	0
+Eastern Kings	1433	901	4	1
+Florence	1260	2734	5	0
+Gardiner Mines	1208	2953	4	0
+Georges River	1213	2685	4	0
+Georgetown	1183	468	4	1
+Howie Centre	1075	2732	5	0
+Ingonish	1700	2635	5	0
+Inverness	1233	1701	5	0
+Judique	876	1509	4	0
+Louisdale	607	1934	5	0
+Lyons Brook	668	213	5	0
+Mabou	1067	1618	5	0
+Marion Bridge	981	2788	5	0
+Montague	1167	351	5	1
+Mulgrave	612	1609	4	0
+New Glasgow	583	351	6	0
+New Victoria	1254	2872	5	0
+New Waterford	1250	2918	6	0
+North Sydney	1208	2745	6	0
+Pictou	679	291	5	0
+Pictou Landing	672	322	4	0
+Port Hawkesbury	617	1644	5	0
+Port Hood	1017	1468	5	0
+Princeville	767	1701	6	0
+Reserve Mines	1180	2980	5	0
+Scotchtown	1239	2900	5	0
+Souris	1350	751	5	1
+South Bar	1202	2799	4	0
+Stellarton	559	339	6	0
+St. Peter's	657	2126	5	0
+Sydney Forks	1060	2696	5	0
+Trenton	615	363	5	0
+Westmount	1135	2781	5	0
+Westville	567	285	5	0
+Whitney Pier	1159	2813	6	0
+Whycocomagh	983	1885	5	0
+Sydney	1135	2817	8	0
+Sydney Mines	1237	2782	6	0
+Eskasoni 3	945	2384	5	0
+Three Rivers	1184	432	6	1

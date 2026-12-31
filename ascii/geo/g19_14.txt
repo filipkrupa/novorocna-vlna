@@ -1,0 +1,24 @@
+Ivanovo Oblast	Kostroma Oblast	Nizhny Novgorod Oblast	Vologda Oblast
+Zavrazh’ye	410	1163	4	1
+Zavolzhsk	482	138	6	0
+Zarechnyy	469	284	5	0
+Yur’yevets	312	1104	6	0
+Tot’ma	2974	765	6	3
+Sukhobezvodnoye	49	2889	6	2
+Soligalich	2078	287	6	1
+Sokol’skoye	139	1163	6	2
+Parfen’yevo	1483	1406	5	1
+Ostrovskoye	806	243	6	1
+Neya	1297	1868	6	1
+Manturovo	1326	2759	6	1
+Makar’yev	885	1806	6	1
+Lukh	10	259	5	0
+Kuznechikha	216	335	5	0
+Kovernino	128	1815	6	2
+Kologriv	1827	2318	5	1
+Kineshma	437	128	7	0
+Kadyy	786	1191	6	1
+Imeni Babushkina	2757	1128	6	3
+Galich	1379	346	6	1
+Chukhloma	1753	686	6	1
+Antropovo	1400	1008	6	1

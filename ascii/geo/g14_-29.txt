@@ -1,0 +1,245 @@
+Michigan
+Albion	243	2247	6	0
+Allegan	529	1145	6	0
+Allendale	972	1046	6	0
+Alma	1379	2340	6	0
+Ashley	1187	2526	4	0
+Athens	89	1765	5	0
+Auburn	1603	2930	5	0
+Augusta	336	1648	5	0
+Baldwin	1901	1148	5	0
+Bancroft	879	2936	4	0
+Bangor	313	887	5	0
+Bath	819	2551	5	0
+Battle Creek	317	1822	7	0
+Beaverton	1882	2515	5	0
+Beechwood	797	874	5	0
+Belding	1098	1771	6	0
+Bellaire	2980	1789	5	0
+Bellevue	443	1982	5	0
+Belmont	1076	1391	6	0
+Benton Harbor	117	546	6	0
+Benton Heights	131	593	6	0
+Beulah	2632	909	4	0
+Big Rapids	1698	1516	6	0
+Breckenridge	1408	2525	5	0
+Brooklyn	106	2752	5	0
+Brownlee Park	319	1858	5	0
+Buckley	2504	1323	4	0
+Byron Center	812	1277	6	0
+Cadillac	2252	1599	6	0
+Caledonia	789	1483	5	0
+Canadian Lakes	1579	1698	5	0
+Carson City	1177	2154	5	0
+Cedar Springs	1223	1449	5	0
+Charlotte	564	2164	6	0
+Chelsea	318	2978	6	0
+Chesaning	1185	2885	5	0
+Chums Corner	2672	1344	5	0
+Clare	1819	2231	5	0
+Climax	238	1665	5	0
+Coleman	1757	2414	5	0
+Coloma	186	692	5	0
+Comstock Park	1039	1330	6	0
+Concord	178	2357	5	0
+Coopersville	1064	1065	6	0
+Corunna	982	2882	5	0
+Cutlerville	841	1336	6	0
+Dansville	556	2697	4	0
+DeWitt	842	2431	6	0
+Decatur	108	1026	5	0
+Delton	500	1592	5	0
+Dimondale	646	2351	5	0
+Douglas	643	799	5	0
+East Grand Rapids	941	1390	6	0
+East Lansing	737	2516	7	0
+Eastwood	303	1450	6	0
+Eaton Rapids	509	2344	6	0
+Edgemont Park	747	2406	5	0
+Edmore	1408	1961	5	0
+Elk Rapids	2896	1584	5	0
+Elsie	1089	2613	5	0
+Evart	1901	1742	5	0
+Fair Plain	87	544	6	0
+Farwell	1835	2133	5	0
+Fennville	594	898	5	0
+Ferrysburg	1084	780	5	0
+Forest Hills	959	1510	7	0
+Fowler	1002	2260	5	0
+Fowlerville	661	2927	5	0
+Frankfort	2634	765	5	0
+Freeland	1525	2877	6	0
+Fremont	1468	1058	6	0
+Fruitport	1132	845	5	0
+Galesburg	289	1582	5	0
+Gladwin	1981	2514	5	0
+Gobles	361	1121	5	0
+Grand Haven	1063	772	6	0
+Grand Ledge	753	2254	6	0
+Grand Rapids	963	1332	8	0
+Grandville	910	1237	6	0
+Grant	1336	1189	5	0
+Grass Lake	251	2787	5	0
+Grawn	2663	1306	5	0
+Grayling	2661	2285	5	0
+Greenville	1178	1747	6	0
+Greilickville	2783	1361	5	0
+Harrison	2019	2201	5	0
+Hart	1698	636	5	0
+Hartford	207	833	5	0
+Haslett	747	2599	6	0
+Hastings	646	1709	6	0
+Hemlock	1415	2769	5	0
+Hesperia	1569	960	5	0
+Holland	788	891	7	0
+Holt	641	2485	7	0
+Homer	146	2191	5	0
+Hopkins	624	1240	4	0
+Houghton Lake	2315	2235	5	0
+Howard City	1396	1532	5	0
+Hudsonville	871	1135	6	0
+Interlochen	2645	1233	4	0
+Ionia	987	1929	6	0
+Ithaca	1292	2392	5	0
+Jackson	246	2599	7	0
+Jenison	907	1208	6	0
+Kalamazoo	292	1413	7	0
+Kalkaska	2734	1824	5	0
+Kent City	1220	1249	5	0
+Kentwood	869	1355	7	0
+Kingsley	2585	1464	5	0
+Laingsburg	890	2649	5	0
+Lake City	2335	1785	5	0
+Lake Michigan Beach	221	631	5	0
+Lake Odessa	785	1862	5	0
+Lakeview	298	1789	5	0
+Lakeview	1446	1726	5	0
+Lakewood Club	1371	740	5	0
+Lansing	733	2444	8	0
+Lawrence	219	949	5	0
+Lawton	167	1153	5	0
+Leslie	451	2568	5	0
+Lewiston	2884	2694	5	0
+Litchfield	44	2243	5	0
+Lowell	934	1658	6	0
+Ludington	1955	547	6	0
+Lyons	982	2053	5	0
+Manchester	150	2962	5	0
+Manistee	2244	676	6	0
+Mancelona	2902	1939	5	0
+Manton	2411	1601	5	0
+Maple Rapids	1105	2308	4	0
+Marcellus	26	1184	5	0
+Marion	2103	1853	5	0
+Marshall	272	2037	6	0
+Mason	579	2556	6	0
+Mattawan	209	1216	5	0
+McBain	2194	1787	4	0
+Mendon	6	1550	5	0
+Merrill	1410	2671	5	0
+Michigan Center	233	2673	6	0
+Middletown	986	2855	5	0
+Middleville	713	1538	5	0
+Midland	1616	2753	7	0
+Mio	2652	2870	5	0
+Montague	1417	643	5	0
+Morrice	839	2822	5	0
+Mount Pleasant	1598	2232	7	0
+Muir	996	2058	4	0
+Mulliken	762	2104	4	0
+Muskegon	1234	752	7	0
+Muskegon Heights	1201	761	6	0
+Napoleon	161	2754	5	0
+Nashville	603	1907	5	0
+New Haven	1094	2847	6	0
+Newaygo	1420	1200	5	0
+North Muskegon	1256	732	6	0
+Northview	1046	1399	6	0
+Norton Shores	1169	736	7	0
+Oak Hill	2224	696	4	0
+Okemos	722	2573	7	0
+Olivet	441	2076	5	0
+Onsted	6	2810	5	0
+Otsego	461	1304	6	0
+Ovid	1006	2628	5	0
+Owosso	998	2823	6	0
+Parchment	328	1430	5	0
+Parkdale	2267	697	4	0
+Parma	258	2400	5	0
+Paw Paw	218	1109	5	0
+Paw Paw Lake	212	728	5	0
+Pentwater	1782	567	5	0
+Perry	826	2781	5	0
+Plainwell	440	1351	6	0
+Portage	201	1420	7	0
+Portland	869	2097	6	0
+Potterville	629	2261	5	0
+Prudenville	2298	2348	5	0
+Rapid City	2834	1717	5	0
+Ravenna	1189	1063	5	0
+Reed City	1875	1490	5	0
+Richland	376	1545	5	0
+Rockford	1120	1440	6	0
+Roosevelt Park	1196	728	6	0
+Roscommon	2498	2408	5	0
+Rose City	2421	2883	4	0
+Saint Charles	1297	2859	5	0
+Saint Helen	2364	2590	5	0
+Saint Johns	1001	2441	6	0
+Saint Joseph	110	520	6	0
+Saint Louis	1408	2393	6	0
+Sand Lake	1292	1482	4	0
+Sanford	1673	2619	5	0
+Saranac	929	1787	5	0
+Saugatuck	655	798	5	0
+Schoolcraft	114	1362	5	0
+Scottville	1955	720	5	0
+Shelby	1609	636	5	0
+Shepherd	1524	2305	5	0
+Sheridan	1212	1926	4	0
+Shields	1415	2944	6	0
+Shoreham	59	484	5	0
+Skidway Lake	2183	2965	5	0
+South Boardman	2641	1720	4	0
+South Gull Lake	388	1603	5	0
+South Haven	403	726	6	0
+Sparta	1161	1290	6	0
+Spring Arbor	205	2447	5	0
+Spring Lake	1077	803	5	0
+Springport	378	2301	5	0
+Springfield	326	1761	6	0
+Stanton	1293	1919	5	0
+Sterling	2033	2977	4	0
+Stevensville	14	481	5	0
+Stockbridge	451	2819	5	0
+Stony Point	497	1573	5	0
+Sunfield	762	2007	4	0
+Suttons Bay	2977	1349	4	0
+Tekonsha	93	2014	4	0
+Traverse City	2763	1379	6	0
+Twin Lake	1363	835	5	0
+Union City	67	1864	5	0
+Vandercook Lake	193	2609	6	0
+Vermontville	629	1976	5	0
+Vernon	939	2971	5	0
+Vicksburg	120	1467	5	0
+Lake Isabella	1644	2003	5	0
+Wacousta	828	2299	5	0
+Walker	1001	1232	7	0
+Watervliet	187	739	5	0
+Waverly	739	2379	7	0
+Wayland	674	1355	6	0
+Webberville	667	2826	5	0
+Weidman	1688	2031	5	0
+West Branch	2276	2761	5	0
+Westphalia	929	2201	5	0
+Westwood	303	1366	6	0
+White Cloud	1550	1228	5	0
+Whitehall	1410	651	5	0
+Williamston	689	2717	6	0
+Wolf Lake	1255	890	6	0
+Wyoming	913	1295	7	0
+Zeeland	813	981	6	0
+Level Park-Oak Park	364	1734	5	0
+Saginaw Township North	1460	2993	7	0
+Comstock Northwest	322	1482	6	0

@@ -1,0 +1,273 @@
+Iowa	Minnesota
+Ackley	554	2947	5	0
+Albert City	782	1051	4	0
+Alden	520	2624	5	0
+Algona	1070	1767	6	0
+Alta	674	709	5	0
+Ames	35	2380	7	0
+Anthon	388	133	4	0
+Armstrong	1396	1522	5	0
+Arnolds Park	1373	876	5	0
+Aurelia	713	563	5	0
+Badger	614	1854	4	0
+Bancroft	1293	1782	4	0
+Battle Creek	316	401	4	0
+Belmond	846	2386	5	0
+Boone	60	2120	6	0
+Britt	1098	2198	5	0
+Buffalo Center	1386	2053	5	0
+Burt	1197	1780	4	0
+Carroll	66	1133	6	0
+Centerville	93	2064	6	0
+Cherokee	749	448	6	0
+Clarion	732	2267	5	0
+Clear Lake	1138	2621	6	0
+Coalville	445	1874	4	0
+Colo	18	2685	5	0
+Correctionville	475	214	5	0
+Dakota City	722	1803	5	0
+Dayton	261	1931	5	0
+Denison	18	645	6	0
+Dows	657	2499	4	0
+Eagle Grove	664	2096	5	0
+Early	461	848	4	0
+Eldora	361	2900	5	0
+Ellsworth	313	2421	4	0
+Emmetsburg	1113	1317	6	0
+Estherville	1402	1167	6	0
+Everly	1160	672	4	0
+Fonda	581	1154	4	0
+Forest City	1262	2363	6	0
+Fort Dodge	497	1832	7	0
+Garner	1102	2398	5	0
+Gilbert	107	2350	5	0
+Glidden	57	1271	5	0
+Goldfield	736	2079	4	0
+Gowrie	281	1709	5	0
+Graettinger	1238	1249	5	0
+Grand Junction	32	1759	5	0
+Hampton	742	2798	6	0
+Hartley	1180	523	5	0
+Holstein	489	455	5	0
+Hospers	1072	96	4	0
+Hubbard	306	2700	5	0
+Humboldt	721	1785	6	0
+Ida Grove	345	528	5	0
+Iowa Falls	522	2749	6	0
+Jefferson	15	1623	6	0
+Jewell	307	2360	5	0
+Kanawha	938	2207	4	0
+Kingsley	588	32	5	0
+Lake City	267	1266	5	0
+Lake Mills	1419	2467	5	0
+Lake Park	1456	679	5	0
+Lake View	312	947	5	0
+Lakeside	621	827	4	0
+Laurens	847	1148	5	0
+Manly	1287	2798	5	0
+Manson	529	1466	5	0
+Mapleton	166	207	5	0
+Marcus	826	192	5	0
+Mason City	1154	2799	7	0
+Milford	1325	850	5	0
+Nevada	23	2548	6	0
+Newell	606	997	5	0
+Nora Springs	1143	2996	5	0
+Northwood	1444	2779	5	0
+Oakland	581	2557	5	0
+Odebolt	312	749	5	0
+Ogden	39	1972	5	0
+Okoboji	1386	852	5	0
+Orleans	1447	908	4	0
+Otho	425	1850	4	0
+Paullina	979	312	5	0
+Pocahontas	736	1331	5	0
+Pomeroy	551	1316	4	0
+Primghar	1087	373	5	0
+Radcliffe	315	2566	4	0
+Remsen	815	27	5	0
+Rockwell	985	2808	5	0
+Rockwell City	395	1366	5	0
+Roland	166	2498	5	0
+Rolfe	813	1473	4	0
+Ruthven	1129	1101	4	0
+Sac City	422	1010	5	0
+Sanborn	1182	344	5	0
+Schaller	500	707	5	0
+Schleswig	165	563	5	0
+Scranton	22	1455	4	0
+Sheffield	893	2785	5	0
+Sheldon	1181	144	6	0
+Sibley	1399	248	5	0
+Sioux Rapids	893	849	5	0
+Spencer	1141	856	6	0
+Spirit Lake	1422	898	6	0
+State Center	17	2836	5	0
+Storm Lake	641	790	6	0
+Story City	187	2404	5	0
+Stratford	271	2073	5	0
+Sutherland	974	502	4	0
+Swea City	1384	1685	4	0
+Ventura	1126	2522	4	0
+Wall Lake	271	907	5	0
+Webster City	469	2184	6	0
+West Bend	957	1559	5	0
+Zearing	161	2703	4	0
+Adrian	1635	67	5	1
+Albert Lea	1648	2632	6	1
+Alden	1670	2424	4	1
+Amboy	1888	1843	4	1
+Apple Valley	2732	2782	7	1
+Arlington	2608	1919	5	1
+Balaton	2233	128	4	1
+Belle Plaine	2623	2231	6	1
+Bird Island	2767	1104	5	1
+Blooming Prairie	1867	2949	5	1
+Bloomington	2841	2702	7	1
+Blue Earth	1637	1898	5	1
+Brownton	2732	1650	5	1
+Buffalo Lake	2737	1383	4	1
+Burnsville	2768	2722	7	1
+Butterfield	1958	1205	4	1
+Carver	2764	2374	6	1
+Chanhassen	2862	2469	7	1
+Chaska	2789	2398	7	1
+Clara City	2955	634	5	1
+Clarkfield	2789	196	5	1
+Clarks Grove	1764	2671	4	1
+Cleveland	2326	2162	4	1
+Cologne	2772	2219	5	1
+Cottonwood	2609	326	5	1
+Courtland	2268	1660	4	1
+Deephaven	2930	2478	6	1
+Dundas	2429	2798	5	1
+Eagan	2804	2833	7	1
+Eagle Lake	2165	2119	5	1
+Eden Prairie	2855	2529	7	1
+Edina	2890	2650	7	1
+Elko	2565	2673	4	1
+Ellendale	1873	2699	4	1
+Elmore	1505	1912	4	1
+Elysian	2199	2326	4	1
+Excelsior	2903	2434	5	1
+Fairfax	2529	1279	5	1
+Fairmont	1652	1539	6	1
+Falcon Heights	2992	2834	6	1
+Faribault	2295	2731	7	1
+Farmington	2640	2856	7	1
+Fulda	1871	400	5	1
+Gaylord	2553	1779	5	1
+Geneva	1823	2732	4	1
+Gibbon	2534	1474	5	1
+Glencoe	2769	1848	6	1
+Glenville	1572	2719	4	1
+Good Thunder	2005	1934	4	1
+Granite Falls	2810	454	5	1
+Green Isle	2679	1992	4	1
+Greenwood	2915	2447	4	1
+Hamburg	2733	2033	4	1
+Hampton	2610	2998	4	1
+Hector	2744	1284	5	1
+Henderson	2528	2092	5	1
+Heron Lake	1795	680	4	1
+Hopkins	2925	2537	6	1
+Hutchinson	2888	1630	6	1
+Inver Grove Heights	2848	2957	7	1
+Jackson	1621	1011	5	1
+Janesville	2116	2292	5	1
+Jordan	2667	2373	6	1
+Kasota	2292	2035	4	1
+Lake Crystal	2106	1781	5	1
+Lakefield	1677	828	5	1
+Lakeville	2650	2757	7	1
+Lamberton	2231	736	5	1
+Lauderdale	2999	2794	5	1
+Le Center	2389	2270	5	1
+Le Sueur	2461	2085	6	1
+Lester Prairie	2884	1958	5	1
+Lilydale	2916	2874	5	1
+Long Lake	2987	2428	5	1
+Lonsdale	2480	2571	6	1
+Madelia	2051	1582	5	1
+Madison Lake	2204	2184	5	1
+Mankato	2159	1991	7	1
+Mapleton	1929	2044	5	1
+Marshall	2447	212	6	1
+Mayer	2885	2112	5	1
+Medford	2174	2754	5	1
+Mendota Heights	2884	2862	6	1
+Minneapolis	2980	2736	8	1
+Minneota	2559	14	5	1
+Minnesota Lake	1842	2168	4	1
+Minnetonka	2913	2497	7	1
+Minnetonka Beach	2940	2423	4	1
+Minnetonka Mills	2941	2558	7	1
+Minnetrista	2938	2282	6	1
+Montevideo	2948	283	6	1
+Montgomery	2439	2419	5	1
+Morgan	2417	1074	5	1
+Morristown	2227	2555	5	1
+Mound	2937	2334	6	1
+Mountain Lake	1939	1070	5	1
+New Market	2573	2646	4	1
+New Prague	2543	2424	6	1
+New Richland	1894	2506	5	1
+New Ulm	2312	1539	6	1
+Newport	2866	3000	5	1
+Nicollet	2276	1813	5	1
+North Mankato	2173	1966	6	1
+Northfield	2458	2838	7	1
+Norwood Young America	2774	2078	5	1
+Olivia	2776	1010	5	1
+Orono	2971	2396	6	1
+Owatonna	2084	2774	7	1
+Prior Lake	2713	2577	7	1
+Redwood Falls	2539	883	6	1
+Renville	2789	788	5	1
+Richfield	2883	2717	7	1
+Rosemount	2739	2874	7	1
+Sacred Heart	2787	648	4	1
+Saint Bonifacius	2906	2253	5	1
+Saint Clair	2082	2142	5	1
+Saint James	1982	1373	6	1
+Saint Louis Park	2948	2652	7	1
+Saint Paul	2944	2907	8	1
+Saint Peter	2324	2042	6	1
+Savage	2779	2664	7	1
+Shakopee	2798	2473	7	1
+Sherburn	1652	1273	5	1
+Shorewood	2901	2411	6	1
+Silver Lake	2903	1804	5	1
+Slayton	1988	244	5	1
+Sleepy Eye	2297	1276	5	1
+South Saint Paul	2893	2965	7	1
+Spring Park	2935	2368	5	1
+Springfield	2239	1024	5	1
+Stewart	2725	1514	4	1
+Sunfish Lake	2871	2901	4	1
+The Lakes	2138	335	4	1
+Tonka Bay	2909	2407	5	1
+Tracy	2233	381	5	1
+Trimont	1762	1293	4	1
+Truman	1828	1563	5	1
+Victoria	2859	2338	6	1
+Wabasso	2402	744	4	1
+Waconia	2851	2213	6	1
+Walnut Grove	2223	531	5	1
+Warsaw	2249	2606	4	1
+Waseca	2078	2493	6	1
+Watertown	2964	2153	6	1
+Waterville	2219	2432	5	1
+Wayzata	2974	2493	6	1
+Welcome	1667	1381	4	1
+Wells	1746	2271	5	1
+West Saint Paul	2916	2898	7	1
+Westbrook	2042	564	5	1
+Windom	1866	883	6	1
+Winnebago	1768	1834	5	1
+Winsted	2964	1953	5	1
+Winthrop	2543	1634	5	1
+Worthington	1620	404	6	1
+Elko New Market	2565	2673	6	1
+Luella Anderson Subdivision	2931	2796	4	1
+Longfellow Community	2943	2774	7	1

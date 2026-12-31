@@ -1,0 +1,5 @@
+Kwajalein Atoll	Lae Atoll	Lib Island	Ujae Atoll
+Ebaye	2775	2739	6	0
+Lae	2922	1263	4	1
+Ujae	2932	764	4	3
+Lib	2312	2377	3	2

@@ -1,0 +1,12 @@
+Bayelsa State	Delta
+Warri	2517	2750	9	1
+Sapele	2894	2677	8	1
+Otu-Jeremi	2438	2878	0	1
+Otor-Udu	2453	2869	0	1
+Orerokpe	2637	2890	6	1
+Ichemidiara Commuity	2665	2766	6	1
+Ekeremor	2058	2780	0	0
+Effurun	2556	2785	0	1
+Burutu	2353	2508	6	1
+Bomadi	2161	2924	6	1
+Oghara	2936	2666	0	1

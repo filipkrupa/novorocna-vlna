@@ -1,0 +1,39 @@
+Balochistan	Sistan and Baluchestan
+Gosht	787	1955	6	1
+Moḩammadī	317	2380	6	1
+Baghdānī	180	709	4	1
+Zangīyān	335	2378	6	1
+Zahedan	2496	863	9	1
+Mehrestān	131	1674	6	1
+Ţūrdān	188	433	5	1
+Sūrān	285	1996	0	1
+Shamsābād	186	365	5	1
+Shahr Derāz	183	726	6	1
+Sarzeh	210	720	5	1
+Sar Kahūrān	163	767	5	1
+Sarchūb	428	823	4	1
+Sarāvān	371	2331	7	1
+Nūkābād	1540	760	6	1
+Mohammadān	200	560	6	1
+Mīrjāveh	2015	1450	6	1
+Malekābād	167	438	5	1
+Gīmān	849	169	5	1
+Khāsh	1221	1216	7	1
+Jālq	603	2710	6	1
+Iranshahr	202	685	8	1
+Hīdūj	0	2118	5	1
+Hīdūch-e Pā’īn	9	2124	5	1
+Ḩoseynābād	174	460	5	1
+Āzmanābād	252	939	5	1
+Āspīch	316	2397	5	1
+Deh Mīr	194	424	5	1
+Chāh-e Jamāl	240	694	6	1
+Bazmān	856	181	6	1
+Bampūr	194	456	6	1
+Aḩmadābād	250	871	5	1
+Abtar	233	882	5	1
+Ābādān	328	750	5	1
+‘Alīābād	200	722	5	1
+Hūshak	403	2301	5	1
+Nok Kundi	1827	2750	7	0
+Taftan	1947	1587	6	0

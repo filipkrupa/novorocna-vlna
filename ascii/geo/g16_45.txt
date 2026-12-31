@@ -1,0 +1,18 @@
+Khabarovsk
+Troitskoye	1441	1548	0	0
+Topolevo	507	176	6	0
+Solnechnyy	2725	1636	6	0
+Solnechnyy	2583	2033	6	0
+Sinda	960	1307	5	0
+Selikhino	2368	2504	6	0
+Nekrasovka	351	239	6	0
+Mukhen	198	1124	6	0
+Litovko	1236	178	5	0
+Korfovskiy	222	71	6	0
+Komsomolsk-on-Amur	2550	2010	8	0
+Knyaze-Volkonskoye	465	455	6	0
+Khurba	2407	1883	6	0
+Khabarovsk	462	97	9	0
+Gornyy	2763	1450	5	0
+El’ban	2095	1501	6	0
+Amursk	2232	1897	7	0

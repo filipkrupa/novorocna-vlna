@@ -1,0 +1,18 @@
+Barima-Waini	Cuyuni-Mazaruni	Demerara-Mahaica	East Berbice-Corentyne	Essequibo Islands-West Demerara	Mahaica-Berbice	Pomeroon-Supenaam	Upper Demerara-Berbice
+Windsor Forest	846	1765	5	4
+Vreed-en-Hoop	811	1806	5	4
+Tuschen	877	1657	6	4
+Rosignol	271	2463	6	5
+Rose Hall	256	2645	6	3
+Rose Hall	238	2641	6	3
+Parika	837	1571	6	4
+New Amsterdam	249	2484	7	3
+Mahaicony Village	572	2194	5	5
+Mahaica Village	682	2078	6	2
+Mabaruma	2204	219	6	0
+Linden	8	1693	7	7
+Helena Number One	673	2075	5	2
+Georgetown	804	1845	8	2
+Bartica	405	1377	6	1
+Anna Regina	1266	1517	6	6
+Fort Wellington	392	2404	3	5

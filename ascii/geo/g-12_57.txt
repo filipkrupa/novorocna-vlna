@@ -1,0 +1,12 @@
+Northland
+Waimate North	683	2883	5	0
+Taipa	1004	2467	5	0
+Rawene	598	2503	5	0
+Ohaeawai	650	2883	5	0
+Kerikeri	773	2947	6	0
+Kaeo	900	2783	4	0
+Dargaville	67	2883	6	0
+Ahipara	834	2156	5	0
+Kaitaia	885	2264	0	0
+Kaikohe	602	2800	6	0
+Cable Bay	1006	2493	5	0

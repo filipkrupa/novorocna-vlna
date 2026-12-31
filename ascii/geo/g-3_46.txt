@@ -1,0 +1,10 @@
+South Papua
+Okaba	946	1657	5	0
+Kimaam	1015	847	0	0
+Kepi	2475	1322	6	0
+Bade	1833	1583	0	0
+Tanah Merah	2902	2306	0	0
+Merauke	500	2406	8	0
+Eci	2876	1154	0	0
+Getentiri	2411	2346	0	0
+Muting	1692	2558	0	0

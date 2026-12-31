@@ -1,0 +1,25 @@
+Marlborough	Nelson Region	Taranaki Region	Tasman District	West Coast
+Wakefield	600	2050	5	3
+Wairau Valley	433	2533	5	0
+Takaka	1150	1800	5	3
+Tahunanui	713	2246	5	1
+Stoke	683	2233	7	1
+Riwaka	917	2000	5	3
+Richmond	667	2183	7	3
+Renwick	500	2833	5	0
+Rapaura	533	2900	5	0
+Rahotu	2667	2800	5	2
+Puniho	2800	2833	4	2
+Motueka	867	2017	6	3
+Okato	2800	2883	4	2
+Oakura	2883	2950	5	2
+Nelson	729	2284	7	1
+Murchison	200	1333	4	3
+Mapua	750	2100	5	3
+Hope	633	2150	5	3
+Havelock	717	2767	4	0
+Brightwater	617	2117	5	3
+Atawhai	767	2317	5	1
+Opunake	2544	2858	5	2
+Westport	247	604	6	4
+Blenheim	484	2953	7	0

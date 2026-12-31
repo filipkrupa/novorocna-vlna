@@ -1,0 +1,5 @@
+Alaska
+Sitka	53	2669	6	0
+Skagway	2458	2686	5	0
+Haines	2236	2555	5	0
+Hoonah	1110	2556	5	0

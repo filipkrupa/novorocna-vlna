@@ -1,0 +1,15 @@
+Baa Atholhu	Faadhippolhu Atoll	Faafu Atholhu	Kaafu Atoll	Noonu Atoll	Raa Atoll	Southern Ari Atoll	Vaavu Atholhu
+Male	1175	1509	8	3
+Mahibadhoo	757	969	5	6
+Eydhafushi	2103	1071	5	0
+Naifaru	2444	1366	6	1
+Manadhoo	2767	1414	5	4
+Un’goofaaru	2668	1030	5	5
+Felidhoo	472	1547	4	7
+Hulhumale	1212	1540	6	3
+Open Stage	2105	1071	5	0
+Guraidhoo	900	1466	5	3
+Thulusdhoo	1374	1653	5	3
+Maafushi	942	1491	5	3
+Maafaru	2831	1479	4	4
+Nilandhoo	57	890	0	2

@@ -1,0 +1,4 @@
+Balochistan
+Washuk	727	1810	7	0
+Kharan	1585	2415	7	0
+Dalbandin	1888	1406	6	0

@@ -1,0 +1,115 @@
+Crete	South Aegean
+Zonianá	2295	829	5	0
+Zarós	2130	904	5	0
+Gérgeri	2133	950	5	0
+Geráni	2354	400	5	0
+Xirókambos	2206	1701	4	0
+Vrýses	2376	201	5	0
+Vrýses	2204	636	5	0
+Vóroi	2068	810	5	0
+Veneráton	2197	1040	5	0
+Vassilies	2271	1138	5	0
+Vámos	2407	201	4	0
+Vaïniá	2025	1772	4	0
+Tzermiádon	2199	1489	4	0
+Tsikalariá	2476	63	5	0
+Tympáki	2073	769	6	0
+Tílisos	2296	1016	5	0
+Thrapsanón	2188	1281	5	0
+Stérnes	2511	146	5	0
+Stavroménos Rethýmnis	2383	591	4	0
+Stavrochóri	2078	1942	5	0
+Stalís	2293	1433	5	0
+Spílion	2220	534	4	0
+Soúda	2487	73	6	0
+Schísma Eloúndas	2258	1728	5	0
+Skalánion	2283	1187	5	0
+Sitia	2208	2105	6	0
+Sísion	2308	1520	5	0
+Roussospíti	2334	495	4	0
+Rodiá	2365	1020	5	0
+Rethymno	2366	482	7	0
+Profítis Ilías	2206	1100	5	0
+Prinés	2346	425	5	0
+Pómpia	2009	867	5	0
+Pigí	2360	572	5	0
+Pitsídia	2016	781	4	0
+Pithári	2517	87	5	0
+Pýrgos	2006	1152	5	0
+Pérama	2370	703	5	0
+Pánormos	2418	691	5	0
+Palekastro	2198	2254	5	0
+Pacheía Ámmos	2109	1809	5	0
+Nerokoúros	2476	40	6	0
+Néo Chorío	2422	142	4	0
+Neápoli	2256	1604	6	0
+Néa Alikarnassós	2339	1160	6	0
+Mouzourás	2539	156	5	0
+Mourniés	2482	13	6	0
+Mokhós	2263	1423	5	0
+Moíres	2051	873	6	0
+Mírtos	2004	1584	4	0
+Maroulás	2347	551	4	0
+Mália	2284	1463	6	0
+Limín Khersonísou	2323	1393	5	0
+Krousón	2231	983	5	0
+Kritsá	2158	1645	5	0
+Koutsourás	2033	1947	5	0
+Koutsounári	2015	1829	4	0
+Kokkíni Cháni	2328	1258	5	0
+Chóra Sfakíon	2202	137	4	0
+Khersónisos	2308	1372	5	0
+Chaniá	2511	29	7	0
+Kentrí	2033	1753	5	0
+Kavrochóri	2308	1047	4	0
+Kavoúsi	2123	1858	4	0
+Káto Chorió	2049	1791	5	0
+Káto Kalésia	2286	1056	5	0
+Káto Asítai	2203	998	5	0
+Kastrí	1835	86	3	0
+Kastélli	2209	1338	5	0
+Kamilári	2034	790	5	0
+Kaló Chorió	2045	2157	5	0
+Kalýves	2450	175	5	0
+Irákleion	2328	1143	8	0
+Ierápetra	2012	1742	6	0
+Gra Liyiá	2015	1691	5	0
+Goúves	2310	1313	4	0
+Goúrnes	2326	1277	5	0
+Goniá	2323	418	4	0
+Gázi	2325	1067	6	0
+Gállos	2347	452	5	0
+Galiá	2078	870	5	0
+Fry	2416	2923	4	1
+Episkopí	2328	335	4	0
+Episkopí	2257	1238	5	0
+Ano Arhanes	2233	1167	6	0
+Eloúnda	2265	1721	5	0
+Eliá	2303	1232	5	0
+Ágios Nikólaos	2191	1715	6	0
+Ágioi Déka	2067	967	0	0
+Agía Varvára	2137	1001	6	0
+Áyiai Paraskiaí	2209	1205	5	0
+Agía Galíni	2097	688	4	0
+Atsipópoulo	2353	434	6	0
+Asímion	2043	1093	5	0
+Arménoi	2429	158	5	0
+Arkalochóri	2146	1265	6	0
+Anógeia	2291	884	5	0
+Áno Kalésia	2284	1059	4	0
+Achláda	2395	992	5	0
+Férma	2019	1854	4	0
+Georgioupolis	2362	260	5	0
+Ístro	2125	1739	4	0
+Arvi	1992	1455	4	0
+Káto Goúves	2329	1314	5	0
+Karterós	2330	1206	5	0
+Makry-Gialos	2037	1972	5	0
+Ágioi Theódoroi	2319	1093	5	0
+Adelianós Kámpos	2372	541	4	0
+Agía Foteiní	2255	635	0	0
+Violí Charáki	2359	439	5	0
+Sfakáki	2381	583	5	0
+Vatheianós Kámpos	2321	1244	5	0
+Néa Anatolí	2009	1662	5	0
+Análipsi	2040	1981	4	0

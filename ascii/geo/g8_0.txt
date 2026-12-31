@@ -1,0 +1,6 @@
+Adrar
+Tit	2936	1492	6	0
+Reggane	2716	171	7	0
+Aoulef	2967	1083	7	0
+Akabli	2708	1375	6	0
+Zaouia	2702	1389	5	0

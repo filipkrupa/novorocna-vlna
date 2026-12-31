@@ -1,0 +1,9 @@
+British Columbia
+Chetwynd	1700	1364	5	0
+Dawson Creek	1760	2760	6	0
+Fort St. John	2250	2147	7	0
+Grand Haven	2233	2100	5	0
+Hudson's Hope	2032	1090	5	0
+Pouce Coupe	1717	2864	5	0
+Taylor	2153	2319	5	0
+Tumbler Ridge	1130	2006	5	0

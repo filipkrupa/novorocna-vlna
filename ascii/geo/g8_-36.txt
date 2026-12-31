@@ -1,0 +1,185 @@
+Chihuahua	Durango	Sinaloa
+Polanco (Ranchería Mineral Polanco)	2834	364	4	0
+Mariano Matamoros	2762	2415	5	0
+José Esteban Coronado	2737	2842	5	0
+El Bolillo	19	1180	4	2
+Boscoso	28	1010	4	2
+Tanques	62	985	5	2
+Emiliano Zapata	63	1076	5	2
+Península de Villamoros	167	777	5	2
+San Francisco de Tacuichamona	361	923	5	2
+Las Piedritas	412	633	4	2
+El Sinaloense	280	747	4	2
+Guadalupe Victoria	299	729	5	2
+Portaceli	347	693	5	2
+Eldorado	324	633	6	2
+Ejido Tierra y Libertad Número Dos	495	687	5	2
+Valle Escondido	520	744	4	2
+Pueblo Nuevo	594	647	5	2
+Las Aguamitas	576	199	5	2
+Lo de Jesús (Campo Romero)	680	454	5	2
+El Limón de los Ramos	914	477	5	2
+Dautillos	722	25	5	2
+Licenciado Alfredo Valdez Montoya	703	178	5	2
+Bachoco	794	197	4	2
+Melchor Ocampo	1047	106	5	2
+Nuevo San Diego (El Caballo)	954	2026	4	1
+Revolución	2206	2916	5	1
+Canutillo	2381	2627	4	1
+Zapotillo	1091	160	4	2
+Villa Ocampo	2441	2494	5	1
+Villamoros	665	328	5	2
+Villa Hermosa	848	2878	4	1
+Valle de Ignacio Allende	2935	2606	6	0
+Torreón de Cañas	2374	2727	5	1
+Topia	1211	1428	5	1
+Toboloto	750	274	4	2
+El Tepuche	943	651	5	2
+Tejamen	805	2862	4	1
+Tayoltita	103	2069	6	1
+Tameapa	1637	623	4	2
+Tamazula de Victoria	969	1034	5	1
+Talamantes	2912	2563	4	0
+Tabalá	442	904	5	2
+Surutato	1805	439	5	2
+Sataya	629	345	4	2
+Santiago Papasquiaro	1044	2581	7	1
+Otaéz	700	2004	0	1
+Santa María del Oro	1949	2636	6	1
+Santa Catarina de Tepehuanes	1338	2277	6	1
+Santa Bárbara	2803	2180	6	0
+Mariano Balleza	2953	1653	0	0
+San Miguel de Cruces	412	2163	5	1
+San José del Llano	1787	662	5	2
+San Francisco del Oro	2863	2152	6	0
+San Diego	382	669	5	2
+San Bernardo	2000	2476	4	1
+San Benito	1542	236	4	2
+Sanalona	802	860	5	2
+Rosa Morada	672	309	4	2
+El Robalar	367	469	4	2
+Recoveco	995	272	5	2
+Morelos	2672	323	5	0
+Rancho Viejo	1122	243	5	2
+Quilá	423	779	6	2
+Ejido el Quemadito	698	585	5	2
+Pueblito de Allende	2989	2673	5	0
+Potrerillo del Norote	21	1026	5	2
+Pericos	1081	300	6	2
+Otatillos	1388	664	4	2
+Otameto	729	260	4	2
+Obispo	307	898	5	2
+Nuevo Ideal	888	2925	6	1
+Navolato	767	302	7	2
+Mocorito	1482	79	6	2
+Ejido Mezquitillo (La Curva)	475	614	5	2
+Lo de Reyes	760	228	5	2
+La Bebelama de San Pedro	793	427	5	2
+Lo de Sauceda	799	383	4	2
+La Vuelta	715	294	4	2
+Las Trancas	715	258	5	2
+La Sinaloa	768	376	5	2
+Los Herrera	1162	2497	4	1
+Las Arenitas	373	464	5	2
+La Loma (La Loma de Quila)	381	774	5	2
+La Higuera	591	818	4	2
+Laguna Colorada	682	690	5	2
+La Cruz de Eldorado (Cruz de Navito)	349	672	4	2
+Ciénega de Nuestra Señora de Guadalupe	1063	1671	5	1
+La Campana	999	428	5	2
+Jesús María	1089	548	5	2
+Jacola	189	847	5	2
+Iraguato	625	335	4	2
+Indé	1913	2777	4	1
+Higueras de Abuya	260	929	5	2
+El Higueral	310	652	5	2
+Hidalgo del Parral	2930	2334	8	0
+Guanaceví	1932	2045	5	1
+Guadalupe y Calvo	2094	1036	6	0
+Guachochi	2820	929	6	0
+General Escobedo	1514	2758	5	1
+Estación Rosales	837	420	5	2
+Ejido el Vergel	2476	1612	5	0
+El Vergel	717	201	5	2
+El Salado	508	840	5	2
+El Rosario	256	817	6	2
+El Pozo	911	746	5	2
+El Potrero de Sataya	690	291	5	2
+El Molino	571	335	5	2
+El Mezquite	1611	128	4	2
+El Espinal	121	1107	5	2
+El Conchal	242	670	4	2
+Ejido la Ventana	14	1148	6	2
+El Camalote	378	698	5	2
+Vencedores	428	2289	5	1
+El Durazno	1469	1071	5	1
+Dolores	1982	830	4	0
+Culiacancito	825	466	6	2
+Culiacán	802	606	9	2
+Costa Rica	591	610	7	2
+Cospita	105	871	5	2
+Cosalá	411	1308	6	2
+Cofradía de San Pedro	797	397	5	2
+Cofradía de Navolato (Cofradía de los Rocha)	768	352	5	2
+Chiqueritos	180	961	4	2
+José María Morelos	1013	2791	5	1
+Cerro Agudo	1597	37	5	2
+Casas Viejas	38	1190	4	2
+Carboneras	775	753	4	2
+Canelas	1125	1454	5	1
+Colonia Michoacana	725	367	5	2
+Campo Balbuena	746	451	5	2
+Caitime	1335	47	4	2
+Caimanero	954	252	5	2
+El Huinacaxtle	384	708	4	2
+Bledal	823	189	5	2
+Bellavista	814	539	5	2
+El Batallón	765	410	4	2
+Bariometo	767	337	5	2
+La Bandera	701	136	5	2
+Badiraguato	1363	449	5	2
+Bacurimí	811	552	5	2
+Bacubirito	1809	85	5	2
+Bachimeto	742	256	5	2
+Bachigualatito	713	530	5	2
+Baborigame	2430	732	5	0
+Altata	632	70	5	2
+Aguapepito	594	326	4	2
+Agua Caliente de los Monzón	933	614	5	2
+Licenciado Benito Juárez	657	455	7	2
+General Ángel Flores (La Palma)	819	343	6	2
+El Diez	724	548	6	2
+Adolfo López Mateos (El Tamarindo)	896	367	6	2
+Juan Aldama (El Tigre)	940	179	5	2
+Colonia Agrícola México (Palmitas)	1110	55	5	2
+Pueblos Unidos	293	849	5	2
+Estación Obispo	293	841	5	2
+Miguel Valdez Quintero (El Corazón)	494	682	5	2
+Higuera de los Vega	1655	42	5	2
+Potrero de los Sánchez (Estación Techa)	1110	99	5	2
+La Palmita y Anexos (La Presita)	909	548	5	2
+Las Yerbitas [Aserradero]	2080	1220	5	0
+Ejido la Arrocera	464	616	5	2
+Ejido Convención de Aguascalientes	758	367	5	2
+Las Puentes (Guadalupe Victoria)	532	459	5	2
+Colonia Emancipación	270	795	5	2
+Campo Lo de Beltrán	816	387	5	2
+San José de Conitaca (Nuevo Conitaca)	121	1117	5	2
+Nuevo Centro de Población Ejidal el 30	610	611	5	2
+Las Tres Gotas de Agua	421	671	5	2
+Ejido Culiacán (Culiacancito)	3	971	4	2
+La Curva (La Curva de San Pedro)	726	404	4	2
+Colonia Michoacana (Luis Vélez)	666	390	4	2
+Juan Escutia	941	266	4	2
+La Limita de Itaje	819	643	4	2
+Abuya y Ceuta Segunda (Ejido Echeverría)	246	856	4	2
+Ejido Mezquitillo Número Dos	510	613	4	2
+Argentina Dos	717	571	4	2
+Ejido Mezquitillo (Chapeteado)	482	560	4	2
+Campo Cinco Hermanos (Emiliano Zapata)	809	141	4	2
+San Pedro de Chinatú (Ranchería San Pedro)	2186	1379	4	0
+Ezequiel Leyva (Tacuache)	714	204	4	2
+Los Arredondo (Los Arredondo de San Pedro)	784	409	4	2
+Arroyo de Lajas	1942	1702	5	1
+Ejido la Paloma	841	345	4	2
+El Castillo	544	297	5	2

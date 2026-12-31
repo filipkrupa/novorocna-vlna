@@ -1,0 +1,18 @@
+Araucania	Neuquen	Rio Negro
+Villa La Angostura	1238	354	6	1
+San Martín de los Andes	1842	647	7	1
+Pilcaniyeu	877	1278	5	2
+Pilcaniyeu Viejo	978	1385	4	2
+Piedra del Águila	1952	1925	5	1
+Picún Leufú	2484	2712	5	1
+Ñorquincó	150	1098	4	2
+Las Coloradas	2444	1406	0	1
+Junín de los Andes	2051	925	6	1
+Ingeniero Jacobacci	671	2450	6	2
+El Bolsón	39	467	7	2
+Comallo	970	1731	5	2
+Aluminé	2763	1080	5	1
+San Carlos de Bariloche	854	692	7	2
+Dina Huapi	927	835	6	2
+Pucón	2718	46	7	0
+Curarrehue	2640	413	6	0

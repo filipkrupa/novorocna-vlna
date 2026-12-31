@@ -1,0 +1,9 @@
+Finnmark	Troms
+Storslett	768	25	5	1
+Øksfjord	1239	1351	4	0
+Kautokeino	12	2041	5	0
+Hammerfest	1663	2681	6	0
+Burfjord	938	1052	4	1
+Alta	969	2272	6	0
+Rypefjord	1641	2672	5	0
+Breivikbotn	1589	1287	0	0

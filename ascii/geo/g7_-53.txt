@@ -1,0 +1,109 @@
+Hawaii
+Kahalu‘u	458	1156	6	0
+Kahuku	680	1048	5	0
+Kailua	402	1259	7	0
+Kamehameha Heights	334	1137	5	0
+Kaneohe	400	1201	7	0
+Diamond Head / Kapahulu / Saint Louis Heights	277	1189	7	0
+Kaunakakai	89	1977	5	0
+Kawailoa	623	920	6	0
+Keolu Hills	376	1275	6	0
+Kualapu‘u	153	1963	5	0
+Kuli‘ou‘ou	288	1261	6	0
+Lā‘ie	645	1077	6	0
+Lanikai	389	1285	5	0
+Mā‘ili	416	825	6	0
+Mākaha	466	790	6	0
+Mākaha Valley	476	801	5	0
+Makakilo City	347	914	6	0
+Maunawili	373	1229	5	0
+Mililani Town	450	985	7	0
+Mokulēia	580	847	5	0
+Nānākuli	394	846	6	0
+Niu Valley	284	1263	6	0
+Pacific Palisades	426	1047	6	0
+Palolo	313	1220	6	0
+Pearl City	397	1025	7	0
+Pōhākupu	381	1248	5	0
+Portlock	271	1293	5	0
+Punahou	300	1173	6	0
+Punalu‘u	570	1124	5	0
+Pū‘ōhala Village	408	1204	6	0
+Pupukea	655	939	6	0
+St. Louis Heights	298	1196	6	0
+Village Park	398	970	6	0
+Wahiawā	503	975	6	0
+Waialua	577	868	6	0
+Waialua	100	2239	6	0
+Waianae	438	814	6	0
+Waikane	496	1148	5	0
+Waikīkī	285	1164	7	0
+Wailupe	276	1243	5	0
+Waimalu	390	1061	6	0
+Waimanalo	346	1276	6	0
+Waimānalo Beach	334	1300	6	0
+Waipahu	387	991	7	0
+Waipio	418	1001	6	0
+Waipi‘o Acres	465	987	6	0
+West Loch Estates	372	976	6	0
+Wheeler Army Airfield	475	966	5	0
+Whitmore Village	514	975	6	0
+‘Ewa Beach	316	993	6	0
+‘Ewa Gentry	340	970	7	0
+‘Ewa Villages	341	960	6	0
+Hālawa	379	1078	6	0
+Hālawa Heights	378	1086	6	0
+Hale‘iwa	593	897	6	0
+Hau‘ula	608	1091	6	0
+He‘eia	431	1184	6	0
+Honolulu	307	1142	8	0
+Aina Haina	282	1248	5	0
+Ho‘olehua	168	1930	5	0
+‘Aiea	382	1066	6	0
+‘Āhuimanu	445	1162	6	0
+Iroquois Point	328	1017	6	0
+Ka‘a‘awa	554	1149	5	0
+‘Aiea Heights	391	1079	6	0
+Chinatown	312	1138	5	0
+‘Ālewa Heights	341	1152	5	0
+Kapolei	336	942	6	0
+Barbers Point Housing	321	919	5	0
+Hickam Field	340	1040	6	0
+Marine Corps Base Hawaii - MCBH	443	1250	6	0
+Makakilo	352	913	6	0
+Schofield Barracks	498	935	6	0
+Royal Kunia	394	973	6	0
+Dowsett Highlands	337	1166	6	0
+East Honolulu	289	1283	7	0
+Ocean Pointe	311	964	6	0
+Moanalua	368	1109	6	0
+Ko Olina	340	874	5	0
+Pauoa	321	1162	6	0
+Kuliouou - Kalani Iki	297	1255	6	0
+Manoa	316	1196	7	0
+Makiki / Lower Punchbowl / Tantalus	318	1169	7	0
+Kalihi Valley	364	1157	7	0
+Joint Base Pearl Harbor Hickam	349	1053	7	0
+Aliamanu / Salt Lakes / Foster Village	360	1082	7	0
+Mililani Mauka / Launani Valley	479	1012	6	0
+Koolauloa	606	1073	6	0
+Makakilo / Kapolei / Honokai Hale	337	903	7	0
+Aina Haina-Hawaii Loa Ridge	291	1244	5	0
+Kalama Valley	297	1328	6	0
+Kailua Town	393	1265	5	0
+Helemano	536	981	5	0
+ʻEwa Gentry-West Loch	353	972	7	0
+ʻEwa Beach-Iroquois Point	315	1009	7	0
+Kalaeloa-Campbell Industrial Park	314	912	5	0
+Ko ʻOlina-Honokai Hale	337	883	5	0
+Kapolei Villages	336	933	6	0
+East Kapolei	359	949	6	0
+Makakilo-Makaīwa Hills-Kunia	367	927	7	0
+Mililani Mauka	478	1005	7	0
+Wahiawā-Whitmore	506	966	7	0
+Schofield-Wheeler	484	953	7	0
+Waiʻalae Nui-Country Club	273	1220	5	0
+Kahuku-Kawela	694	1025	5	0
+Hauʻula-Punaluʻu	598	1103	5	0
+Sunset Beach-Pūpūkea	662	946	6	0
+Mākaha-Kaʻena	484	770	6	0

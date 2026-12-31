@@ -1,0 +1,42 @@
+Taiwan	Takao
+Douliu	2709	543	8	0
+Yongkang	2024	256	8	0
+Yongjing	2921	546	7	0
+Yujing	2125	461	6	0
+Yuanlin	2957	576	8	0
+Citong	2758	500	7	0
+Dongshi	2457	150	6	0
+Donggang	1465	449	7	0
+Caotun	2977	688	7	0
+Tianwei	2893	524	7	0
+Tianzhong	2858	586	7	0
+Taitung	1760	1145	8	0
+Taibao	2459	332	7	0
+Xinying	2307	311	7	0
+Tainan	1993	205	9	0
+Shetou	2898	588	7	0
+Budai	2378	162	6	0
+Puli	2966	970	7	0
+Pitou	2895	479	7	0
+Pingtung	1671	488	0	0
+Beidou	2873	524	7	0
+Beigang	2570	302	7	0
+Nantou	2916	664	8	0
+Lugu	2746	752	6	0
+Linnei	2762	619	6	0
+Guanshan	2048	1163	6	0
+Fengshan	1627	361	8	1
+Kaohsiung	1616	313	9	1
+Hualien City	2977	1604	7	0
+Xingang	2557	346	7	0
+Xiluo	2799	463	7	0
+Xihu	2957	479	7	0
+Hengchun	1004	744	7	0
+Ershui	2810	617	6	0
+Erlun	2770	413	7	0
+Erlin	2901	369	7	0
+Zhushan	2756	682	7	0
+Chishang	2125	1217	6	0
+Chiayi City	2479	449	8	0
+Chaozhou	1550	541	7	0
+Zhongxing New Village	2959	685	7	0

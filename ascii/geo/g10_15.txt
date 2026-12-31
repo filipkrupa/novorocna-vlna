@@ -1,0 +1,38 @@
+Al Jahra Governorate	Al-Qadisiyah	Basra	Dhi Qar	Ilam Province	Khuzestan	Maysan	Muthanna	Wasit
+Umm Qaşr	36	2920	8	2
+Sūq ash Shuyūkh	891	1454	0	3
+Şafwān	116	2716	7	2
+Qal‘at Sukkar	1863	1073	8	3
+Qal‘at Şāliḩ	1528	2294	7	6
+Al Jabāyish	966	2002	0	3
+Az Zubayr	392	2702	8	2
+As Samawah	1332	294	8	7
+Ash Shaţrah	1409	1173	8	3
+Ar Rumaythah	1528	204	7	7
+Ar Rifā‘ī	1721	1108	0	3
+An Nu‘mānīyah	2556	413	8	8
+Nasiriyah	1058	1257	9	3
+Al Qurnah	1015	2434	8	2
+Al Maymūnah	1678	1969	0	6
+Al Madīnah	963	2270	8	2
+Al-Kut	2513	818	8	8
+Al Kaḩlā’	1668	2294	0	6
+‘Alī al Gharbī	2462	1688	7	6
+Al Ḩayy	2174	1043	7	8
+Nāḩiyat al Fuhūd	970	1723	7	3
+Basrah	509	2780	9	2
+Al ‘Azīzīyah	2909	64	7	8
+Al ‘Amārah	1836	2145	8	6
+‘Afak	2064	247	7	1
+Abī al Khaşīb	446	2978	0	2
+Nāḩiyat Alī ash Sharqī	2123	1749	0	6
+Abū al-Kahṣīb	443	2878	8	2
+Haft Cheshmeh	2967	2450	5	4
+Jāber-e Ansār	2958	2435	5	4
+Māzhīn	2955	2789	5	4
+Sarāb Bāgh	2898	2574	5	4
+Mūrmūrī	2726	2678	6	4
+Dehlorān	2694	2268	7	4
+Bostān	1719	2991	6	5
+Ābdānān	2993	2420	7	4
+Mazāri‘ al ‘Abdalī	42	2722	6	0

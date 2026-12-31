@@ -1,0 +1,23 @@
+Oromiya	Āfar
+Wenjī	2450	283	6	0
+Welench’ītī	2667	433	7	0
+Sīrē	2317	483	7	0
+Sagurē	1750	150	7	0
+Bale Robe	1123	1004	7	0
+Nazrēt	2550	267	8	0
+Mojo	2587	121	7	0
+Metahāra	2900	917	7	0
+Mena	417	850	7	0
+Īteya	2133	233	7	0
+Huruta	2150	350	7	0
+Gobēsa	1617	500	7	0
+Goba	1017	983	7	0
+Ghinnir	1140	1711	7	0
+Gelemso	2817	1517	7	0
+Dodola	983	183	7	0
+Bek’ojī	1533	250	7	0
+Bedēsa	2900	1783	7	0
+Āwash	2994	1166	7	1
+Āsela	1950	133	8	0
+Āsasa	1100	200	7	0
+Wonji	2454	218	7	0

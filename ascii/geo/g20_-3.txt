@@ -1,0 +1,36 @@
+Eysturoy	Norðoyar	Sandoy	Streymoy	Suðuroy	Vágar
+Ytri Skáli	2159	2217	4	3
+Við Sjógv	2120	2250	5	0
+Viðareiði	2360	2469	0	1
+Vestmanna	2154	1827	5	3
+Vágur	1473	2188	5	4
+Tvøroyri	1556	2189	5	4
+Trongisvágur	1563	2152	4	4
+Tórshavn	2010	2228	6	3
+Toftir	2093	2265	5	0
+Strendur	2107	2243	5	0
+Sørvágur	2072	1693	5	5
+Skúvoy	1771	2195	3	2
+Skopun	1903	2118	4	2
+Skáli	2155	2221	5	0
+Skálavík	1831	2338	4	2
+Sandur	1843	2192	4	2
+Sandavágur	2054	1850	5	5
+Saltangará	2116	2282	5	0
+Runavík	2109	2279	4	0
+Porkeri	1481	2255	4	4
+Norðragøta	2201	2258	4	0
+Miðvágur	2051	1806	5	5
+Leirvík	2210	2307	5	0
+Kvívík	2117	1925	4	3
+Kunoy	2304	2352	3	1
+Kollafjørður	2112	2089	5	3
+Klaksvík	2227	2411	6	1
+Kirkja	2319	2684	3	1
+Hvalba	1602	2039	4	4
+Hoyvík	2034	2219	6	3
+Hov	1507	2240	4	4
+Fuglafjørður	2244	2186	5	0
+Eiði	2299	1908	4	0
+Argir	1996	2228	5	3
+Eystur	2209	2248	0	0

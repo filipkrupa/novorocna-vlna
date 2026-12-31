@@ -1,0 +1,129 @@
+Alexandria	Beheira	Cairo	Dakahlia	Damietta	Gharbia	Giza	Ismailia	Kafr el-Sheikh	Monufia	Port Said	Qalyubia	Sharqia
+Zefta	714	1244	8	5
+Ţūkh	355	1201	7	11
+Timayy al Imdīd	944	1529	7	3
+Tanta	788	1002	9	5
+Ţalkhā	1054	1378	8	3
+Talā	680	944	7	9
+Sirs al Layyānah	443	970	7	9
+Sīdī Sālim	1271	786	7	8
+Sīdī Ghāzī	1211	1051	7	8
+Shubrākhīt	1028	715	7	1
+Shubrā al Khaymah	125	1251	9	11
+Shirbīn	1197	1524	7	3
+Shibīn al Qanāţir	313	1320	7	11
+Shibīn al Kawm	553	1009	8	9
+Şān al Ḩajar al Qiblīyah	975	1872	7	12
+Samannūd	962	1241	7	5
+Rosetta	1400	417	8	1
+Râs el-Barr	1510	1829	6	3
+Quwaysinā	565	1158	7	9
+Quţūr	972	956	7	5
+Qalyub	179	1206	8	11
+Qillīn	1047	855	7	8
+Qahā	280	1205	7	11
+Nabarūh	1098	1303	7	3
+Muţūbas	1294	522	7	8
+Mīt Salsīl	1168	1801	7	3
+Mīt Ghamr	715	1259	8	3
+Mīt Abū Ghālib	1288	1677	7	4
+Minyat an Naşr	1126	1643	7	3
+Minyā al Qamḩ	516	1346	7	12
+Munūf	466	932	8	9
+Munsha‘at Abū ‘Umar	907	2023	7	12
+Mashtūl as Sūq	361	1378	7	12
+Manshīyat al Qanāţir	185	1106	6	6
+Maḩallat Damanah	1073	1495	7	3
+Madīnat as Sādāt	367	509	7	1
+Al ‘Āshir min Ramaḑān	296	1746	8	12
+Kirdāsah	31	1111	8	6
+Kawm Ḩamādah	761	700	7	1
+Kafr Shukr	550	1244	7	9
+Kafr Şaqr	793	1626	7	12
+Kafr Sa‘d	1356	1685	6	4
+Kafr az Zayyāt	825	818	7	5
+Aş Şalāḩāt	1002	1626	7	3
+Kafr ash Shaykh	1112	940	8	8
+Kafr al Kurdī	1168	1765	7	3
+Kafr al Baţţīkh	1404	1738	7	4
+Kafr ad Dawwār	1134	130	8	1
+‘Izbat al Burj	1508	1841	7	3
+Ītāy al Bārūd	887	667	7	1
+Idkū	1307	298	8	1
+Hihyā	671	1588	7	12
+Ḩawsh ‘Īsá	913	290	7	1
+Fuwwah	1204	549	7	8
+Fāraskūr	1330	1715	7	4
+Fāqūs	728	1797	8	12
+Fāyīd	313	2309	7	7
+Damietta	1416	1813	8	4
+Diyarb Najm	754	1440	7	12
+Disūq	1133	648	8	8
+Dikirnis	1089	1595	8	3
+Damanhur	1034	468	8	1
+Port Said	1265	2302	9	10
+Biyalā	1174	1222	7	8
+Birkat as Sab‘	629	1082	7	9
+Bilqās	1215	1358	8	3
+Bilbeis	420	1562	8	12
+Basyūn	940	813	7	5
+Banhā	460	1184	8	11
+Balţīm	1556	1089	7	8
+Zagazig	588	1502	8	12
+Awsīm	123	1136	7	6
+At Tall al Kabīr	543	1785	7	12
+As Sinbillāwayn	883	1463	8	3
+As Sarw	1239	1654	7	4
+As Sanţah	746	1130	7	5
+Ash Shuhadā’	597	899	7	9
+Ashmūn	297	976	8	9
+Ar Raḩmānīyah	1105	641	7	1
+Al Yāsīnīyah	950	67	6	1
+Al Qurayn	616	1735	7	12
+Al Qaşşāşīn	564	1934	7	12
+Al Qanţarah	857	2312	7	7
+Al Qanāyāt	619	1462	7	12
+Al Qanāţir al Khayrīyah	193	1137	7	11
+Cairo	63	1250	9	2
+Al Maţarīyah	1183	2031	8	3
+Al Manzalah	1158	1936	8	3
+Al Mansurah	1036	1381	9	3
+Al Maḩmūdīyah	1184	524	7	1
+Al Maḩallah al Kubrá	971	1167	9	5
+Al Khuşūş	153	1315	8	11
+Al Khānkah	210	1368	7	11
+Giza	9	1209	9	6
+Al Jammālīyah	1181	1865	7	3
+Ismailia	604	2272	8	7
+Al Ibrāhīmīyah	719	1563	7	12
+‘Izbat ‘Alī as Sayyid	1157	148	7	1
+Al Ḩusaynīyah	862	1918	7	12
+Al Ḩāmūl	1311	1148	7	8
+Al Burj	1582	981	7	8
+Al Bājūr	430	1037	7	9
+Aga	942	1290	7	3
+Ad Dilinjāt	828	536	7	1
+Abu Suweir-el-Mahatta	570	2115	7	12
+Abū Qīr	1311	61	7	0
+Abū Kabīr	725	1671	8	12
+Abū Ḩummuş	1093	314	7	1
+Abū Ḩammād	538	1679	7	12
+Abū al Maţāmīr	910	174	7	1
+An Nūbārīyah	669	74	7	1
+Awlād Şaqr	931	1699	7	12
+Badr	136	1715	7	2
+Ar Riyāḑ	1242	945	7	8
+Az Zarqā	1209	1635	7	4
+Dumyāţ al Jadīdah	1435	1675	7	4
+Badr	575	711	7	1
+Aş Şāliḩīyah al Jadīdah	631	1939	7	12
+Madīnat Wādī an Naţrūn	377	350	7	1
+New Cairo	30	1470	8	2
+El Shorouk	138	1616	7	2
+Būr Fu’ād	1244	2320	7	10
+Munshāt ‘Alī Āghā	1158	702	6	8
+Al-'Ubūr	229	1481	8	11
+Ar-Rawḍah	1323	1761	7	4
+Ash-Shaykh Zāyid	20	1000	7	6
+Aḍ-Ḍawāḥy	1244	2277	8	10
+Az-Zuhūr	1265	2264	8	10

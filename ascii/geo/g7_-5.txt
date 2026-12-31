@@ -1,0 +1,9 @@
+	Adrar	Dakhla-Oued Ed-Dahab	Tiris Zemmour
+Zug	565	896	5	0
+Tichla	584	28	6	0
+Bir Anzarane	2890	464	5	0
+Mijek	2449	2175	4	0
+Aousserd	1554	670	6	2
+Zouérat	1735	2529	7	3
+Fderîck	1678	2289	6	3
+Choum	300	1933	5	1

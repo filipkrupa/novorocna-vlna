@@ -1,0 +1,149 @@
+Ahal	Ashgabat	Balkan	North Khorasan	Razavi Khorasan
+Kalāteh-ye Andādeh	754	230	4	4
+Esmā‘īlābād	674	475	5	4
+Bahrāmīyeh	662	515	5	4
+Korūzhadeh	697	450	4	4
+‘Abbāsābād-e ‘Arab	673	486	5	4
+Fīrūzeh	1598	1791	6	4
+Fīrūzeh	286	1586	0	4
+Deheshk	501	2476	5	4
+Kharābeh Amīn	505	2352	5	4
+Bahābād	552	2260	5	4
+Shotorak	319	2725	5	4
+Kashaf	370	2578	6	4
+Kūshk-e Mehdī	390	2565	6	4
+Chehel Ḩojreh	414	2512	6	4
+Gonbad-e Vāz	456	2589	5	4
+Bāgh-e Farāgerd	416	2627	4	4
+Shahīd Kāmjū	385	2644	5	4
+Kāz̧emābād	373	2639	5	4
+Gorjī-ye 'Olyā	365	2645	5	4
+Zarkī	357	2646	5	4
+Borzeshābād	372	2768	5	4
+Kalāt-e Nāderī	995	2765	0	4
+Sīāsak	366	2669	6	4
+Dehrūd	350	2657	6	4
+Chahār Borj	462	2482	6	4
+Pā’īn Deh	523	2364	5	4
+Amīnābād	425	2489	5	4
+Hemmatābād	353	2667	5	4
+Now Bahār	589	2218	5	4
+Nāz̧erīyeh	475	2390	5	4
+Gajvān	579	2516	5	4
+Faraḩābād	445	2414	5	4
+Zarkesh	408	2504	6	4
+Tūs-e Soflá	484	2519	5	4
+Ţorqabeh	310	2374	7	4
+Tabādakān	479	2908	5	4
+Shelū Gerd	573	2235	5	4
+Solţānābād	404	1039	0	4
+Shīrvān	1397	930	7	3
+Seyyedābād	748	1956	6	4
+Sāghravan	525	2324	6	4
+Sabzevar	213	682	8	4
+Reẕvān	553	2646	5	4
+Razmegān	1315	909	5	3
+Qūchān	1106	1510	8	4
+Qezel Kand	759	1930	5	4
+Kāz̧emābād	430	2475	5	4
+Neyshābūr	213	1796	8	4
+Neqāb	708	421	6	4
+Mollā Bāqer	1267	924	4	3
+Mashhad	298	2606	9	4
+Loţfābād	1518	2341	5	4
+Komāyestān	684	338	4	4
+Khvosh Havā	507	2623	5	4
+Khorramābād	652	564	5	4
+Khān Laq	1427	939	6	3
+Kenevīst	293	2823	5	4
+Kalāteh-ye ‘Arab	617	620	5	4
+Kolā Kūb	433	2627	5	4
+Joghtāy	636	73	6	4
+Īraj	1124	406	5	3
+Ḩoseynābād	1402	827	5	3
+Ḩokmābād	631	601	6	4
+Hemmatābād	298	1463	5	4
+Golmakān	481	2159	6	4
+Golīān	1236	899	4	3
+Garū	1031	2687	5	4
+Govāreshk	572	2504	5	4
+Fārūj	1231	1219	6	3
+Farkhad	431	2648	6	4
+Esfarāyen	1076	510	7	3
+Dargaz	1444	2108	7	4
+Dāghīān	1141	1224	5	4
+Cheshām	164	40	5	4
+Chenārān	645	2121	7	4
+Chāpeshlū	1352	2077	5	4
+Borj	1442	353	4	3
+Bojnūrd	1475	329	8	3
+Bīdak	1472	220	5	3
+Bām	905	937	5	3
+Nānvā	666	500	5	4
+Bahār	406	2608	5	4
+Āq Kahrīzak	1147	1587	5	4
+Āqdāsh	919	2970	4	4
+‘Alīābād	367	2668	5	4
+Kholqābād	393	2635	5	4
+Jalīlābād	964	2750	4	4
+Golbahār	570	2190	7	4
+Chaqar	1467	2153	4	4
+Ḩoseynābād-e Qorqī	400	2677	6	4
+Qorqī-ye Soflá	393	2673	6	4
+Zūrābād	735	342	5	4
+Gorjī-ye Soflá	356	2660	6	4
+Kāl Zarkesh	400	2504	6	4
+Ýaşlyk	1780	1889	6	0
+Ýaňgala	2123	947	6	0
+Şorgala	2108	1031	6	0
+Nowata	2083	969	5	0
+Nohur	2482	33	6	0
+Mehinli	1466	2416	6	0
+Türkmenistan	2199	950	6	0
+Hurmantgökje	2073	1017	6	0
+Kelejar	2099	1050	6	0
+Kaka	1348	2614	7	0
+Yzgant	2182	1113	6	0
+Gämi	1907	1470	6	0
+Gökdepe	2159	961	7	0
+Gäwers	1794	1727	5	0
+Gökdepe obasy	2235	970	6	0
+Daýna	2192	7	5	2
+Büzmeýin	2054	1197	7	1
+Bokurdak	2763	1493	6	0
+Ahal	2220	1016	6	0
+Bäherden	2436	432	7	0
+Babaarap	2097	1108	6	0
+Berkarar	1649	2148	5	0
+Ashgabat	1950	1383	9	1
+Arçman	2543	157	6	0
+Arapgala	1346	2530	6	0
+Änew	1888	1516	7	0
+Akdepe	2308	598	6	0
+Parahat	1834	2038	6	0
+Ýaşyldepe	1803	1844	6	0
+Gulangyrlan	1932	1909	5	0
+Balykçy	1699	2109	5	0
+Bereket	1836	1908	6	0
+Öňaldy	1998	1605	5	0
+Täzedurmuş	1933	1585	6	0
+Magtymguly	1883	1516	6	0
+Bowga	2124	999	6	0
+Bükri	2106	979	5	0
+Tozanly	2053	1453	5	0
+Talhanly	2108	1202	5	0
+Orazow	2119	1349	6	0
+Arkadag	2070	1068	4	0
+Bereketli zaman	1799	1710	5	0
+Gäwers bekedi	1829	1751	5	0
+Täze eýýam	2172	1047	6	0
+Bugdaýly	1851	1748	5	0
+Saryk	1973	1796	5	0
+Derýa	1885	1753	5	0
+Akýaýla	1785	1975	5	0
+Garagum	1849	2103	5	0
+Sähra	1887	1836	5	0
+Täzeoba	1982	1863	5	0
+Toraňňyly	2140	1398	4	0
+Nazarly	2161	1386	5	0
+Akgoňur	2091	1061	6	0

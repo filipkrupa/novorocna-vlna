@@ -1,0 +1,6 @@
+East New Britain Province	New Ireland	West New Britain Province
+Rabaul	1800	2163	6	0
+Namatanai	2336	2441	5	1
+Londolovit	2932	2637	5	1
+Kokopo	1657	2269	7	0
+Kimbe	449	138	6	2

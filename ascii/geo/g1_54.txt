@@ -1,0 +1,6 @@
+Kosrae
+Tofol	2325	1008	6	0
+Lelu	2334	1022	5	0
+Tafunsak	2367	985	0	0
+Malem	2286	1026	5	0
+Utwe	2275	977	5	0

@@ -1,0 +1,3 @@
+Sakha
+Verkhoyansk	1554	1390	5	0
+Batagay	1655	2638	6	0

@@ -1,0 +1,11 @@
+East Aimak	Hentiy	Zabaykalskiy (Transbaikal) Kray
+Uldz	690	995	0	1
+Öndörhoshuu	0	2933	0	0
+Naranbulag	1244	2374	0	0
+Javarthushuu	1150	1733	0	0
+Tsagaan-Owoo	400	2433	0	0
+Bayan-Ovoo	1017	633	0	1
+Bayan	550	83	0	1
+Kyra	1580	977	6	2
+Dul’durga	2674	2589	6	2
+Aksha	2281	2287	6	2

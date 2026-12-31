@@ -1,0 +1,5 @@
+Loyalty Islands	North Province
+Wé	83	2265	6	0
+Touho	209	250	5	1
+Poindimié	63	331	6	1
+Ouvéa	347	1536	5	0

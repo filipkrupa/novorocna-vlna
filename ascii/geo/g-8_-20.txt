@@ -1,0 +1,14 @@
+Alto Paraguay	Boquerón Department	Concepción	Mato Grosso do Sul
+Porto Murtinho	2301	2117	6	3
+Caracol	1986	2976	6	3
+San Lázaro	1893	2038	4	2
+San Carlos del Apa	1754	2711	4	2
+Puerto Guaraní	2717	2075	4	0
+Loma Plata	1617	165	6	1
+Fuerte Olimpo	2958	2126	5	0
+Concepción	600	2568	7	2
+Colonia Menno	1633	183	6	1
+Carmelo Peralta	2320	2093	6	0
+Belén	530	2738	5	2
+Horqueta	657	2948	6	2
+Puerto Vallemí	1842	2049	6	2

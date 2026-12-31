@@ -1,0 +1,4 @@
+Sakha
+Vilyuysk	751	1633	6	0
+Verkhnevilyuysk	446	308	6	0
+Kysyl-Syr	895	2765	5	0

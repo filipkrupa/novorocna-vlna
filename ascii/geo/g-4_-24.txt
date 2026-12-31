@@ -1,0 +1,10 @@
+Acre	Madre de Dios
+Santa Rosa do Purus	2562	1509	0	0
+Assis Brasil	1059	2433	6	0
+Jordão	2566	116	6	0
+Jordão	2808	51	0	0
+San Lorenzo	546	2678	4	1
+Mavila	66	2881	5	1
+Iñapari	1045	2418	5	1
+Iberia	594	2507	6	1
+Alerta	342	2765	5	1

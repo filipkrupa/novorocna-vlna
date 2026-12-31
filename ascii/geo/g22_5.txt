@@ -1,0 +1,27 @@
+Nordland	Norrbotten	Troms
+Straumen	1348	605	5	0
+Strand	2697	449	4	0
+Sortland	2696	405	6	0
+Sjøvegan	2874	2847	5	2
+Sigerfjord	2644	512	5	0
+Rognan	1100	391	5	0
+Narvik	2438	2427	6	0
+Lødingen	2414	996	5	0
+Kjøpsvik	2097	1374	5	0
+Harstad	2798	1542	7	2
+Hamnvik	2779	2172	4	2
+Ginnasluokta	2405	2308	4	0
+Gratangen	2650	2683	0	2
+Fauske	1259	392	6	0
+Evenskjer	2583	1572	4	2
+Borkenes	2773	1171	5	2
+Bogen	2526	1993	4	0
+Bjerkvik	2549	2557	5	0
+Beisfjord	2376	2596	4	0
+Ballangen	2343	1831	5	0
+Oppeid	2085	609	4	0
+Myre	2914	78	5	0
+Leinesfjorden	1775	15	0	0
+Tennevoll	2747	2806	0	2
+Östansjö	92	2523	5	1
+Arjeplog	52	2886	5	1

@@ -1,0 +1,99 @@
+Idaho	Oregon	Washington
+Wallowa	570	2472	5	1
+Hauser	2773	2972	4	0
+Lewiston	1417	2982	7	0
+Moscow	1732	3000	7	0
+Athena	812	1509	5	1
+Boardman	840	299	5	1
+Cove	297	2192	4	1
+Echo	742	804	4	1
+Elgin	565	2083	5	1
+Enterprise	426	2721	5	1
+Heppner	353	442	5	1
+Hermiston	840	711	6	1
+Irrigon	896	509	5	1
+Island City	341	1955	5	1
+Joseph	354	2770	5	1
+La Grande	325	1912	6	1
+Milton-Freewater	933	1612	6	1
+Mission	670	1316	5	1
+Pendleton	672	1211	6	1
+Pilot Rock	483	1170	5	1
+Stanfield	780	783	5	1
+Umatilla	917	657	6	1
+Union	208	2135	5	1
+Weston	814	1575	4	1
+Airway Heights	2645	2407	6	2
+Albion	1791	2750	4	2
+Asotin	1339	2952	5	2
+Basin City	1594	848	5	2
+Benton City	1263	512	5	2
+Burbank	1200	987	5	2
+Cascade Valley	2135	672	5	2
+Cheney	2487	2424	6	2
+Clarkston	1416	2954	6	2
+Colfax	1880	2636	5	2
+College Place	1049	1612	6	2
+Connell	1663	1139	6	2
+Coulee City	2611	708	4	2
+Coulee Dam	2965	1024	5	2
+Country Homes	2748	2596	6	2
+Davenport	2654	1850	5	2
+Dayton	1324	2028	5	2
+Deer Park	2954	2523	6	2
+Desert Aire	1679	83	5	2
+Electric City	2932	962	5	2
+Ephrata	2318	446	6	2
+Fairfield	2385	2828	4	2
+Fairwood	2767	2583	6	2
+Finley	1154	966	6	2
+Four Lakes	2561	2406	4	2
+Garfield	2008	2859	4	2
+Garrett	1052	1597	5	2
+George	2079	144	4	2
+Grand Coulee	2942	997	5	2
+Grandview	1251	98	6	2
+Green Bluff	2827	2728	5	2
+Highland	1132	886	5	2
+Kennewick	1211	863	7	2
+Lakeview	2374	498	5	2
+Liberty Lake	2676	2882	6	2
+Lind	1972	1385	4	2
+Mabton	1215	3	5	2
+Mattawa	1738	97	6	2
+Mead	2767	2645	6	2
+Medical Lake	2573	2318	6	2
+Millwood	2681	2717	5	2
+Moses Lake	2130	722	7	2
+Odessa	2333	1309	5	2
+Othello	1826	825	6	2
+Pasco	1240	899	7	2
+Pomeroy	1475	2397	5	2
+Prosser	1207	231	6	2
+Pullman	1731	2820	7	2
+Quincy	2234	147	6	2
+Reardan	2670	2122	4	2
+Richland	1286	716	7	2
+Ritzville	2128	1620	5	2
+Rosalia	2236	2630	4	2
+Royal City	1901	369	5	2
+Saint John	2092	2418	4	2
+Soap Lake	2389	509	5	2
+Spokane	2660	2571	8	2
+Spokane Valley	2673	2761	7	2
+Tekoa	2223	2928	5	2
+Town and Country	2727	2578	6	2
+Waitsburg	1270	1847	5	2
+Walla Walla	1065	1657	7	2
+Warden	1968	960	5	2
+West Pasco	1245	817	6	2
+West Richland	1304	639	6	2
+Wilbur	2759	1294	5	2
+Palouse	1910	2924	5	2
+Clarkston Heights-Vineland	1387	2917	6	2
+Fairchild Air Force Base	2619	2352	5	2
+Moses Lake North	2194	683	6	2
+Otis Orchards-East Farms	2710	2920	6	2
+Walla Walla East	1052	1696	5	2
+West Clarkston-Highland	1403	2936	6	2
+Tri-Cities	1245	804	8	2

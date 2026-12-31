@@ -1,0 +1,28 @@
+Araucania	Biobio	Maule Region	Neuquen	Ñuble
+Zapala	99	1933	7	3
+Plaza Huincul	70	2792	6	3
+Mariano Moreno	237	1963	5	3
+Loncopué	927	1386	6	3
+Las Ovejas	2011	1250	5	3
+Las Lajas	476	1635	6	3
+El Huecú	1355	1419	5	3
+Cutral-Có	66	2769	7	3
+Chos Malal	1622	1729	6	3
+Buta Ranquil	1948	2123	5	3
+Barrancas	2177	2084	5	3
+Andacollo	1820	1330	5	3
+Tucapel	1709	51	6	1
+San Fabián de Alico	2480	414	0	4
+San Carlos	2575	42	7	4
+Retiro	2948	242	6	2
+Quilleco	1530	18	5	1
+Quilaco	1316	1	6	1
+Pinto	2296	108	6	4
+Parral	2857	174	7	2
+Melipeuco	148	307	5	0
+Lonquimay	546	630	5	0
+Huepil	1761	58	6	1
+Curacautín	559	111	6	0
+Coihueco	2372	169	7	4
+Antuco	1670	325	6	1
+Villa Mercedes	1596	21	8	1

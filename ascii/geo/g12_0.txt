@@ -1,0 +1,145 @@
+Algiers	Aïn Defla	Blida	Chlef	Comunidad Valenciana	Medea	Relizane	Tipaza	las Islas Baleares
+Vergel	2847	10	6	4
+Tosals	2817	33	0	4
+Torrecarrals	2850	50	0	4
+Teulada	2729	104	6	4
+Setla	2851	17	0	4
+Serrallonga	2700	50	0	4
+Senija	2728	42	4	4
+Santa Lucía	2817	150	0	4
+Santa Gertrudis	2998	1430	0	8
+Santa Eulària des Riu	2985	1534	7	8
+Sant Josep de sa Talaia	2922	1294	5	8
+Sant Francesc de Formentera	2706	1429	5	8
+Sant Antoni de Portmany	2981	1304	7	8
+San Antonio	2700	33	0	4
+Les Rotes	2833	150	0	4
+Real	2833	133	0	4
+Rada de Moraira	2689	142	0	4
+Pedreguer	2793	34	6	4
+Pedramala	2685	73	0	4
+Paratella	2699	81	0	4
+Pamis	2818	9	0	4
+Ondara	2828	17	6	4
+Moraira	2689	135	5	4
+Mirarrosa	2849	20	0	4
+Miraflor	2849	21	0	4
+Lliber	2743	6	0	4
+Lleus	2683	183	0	4
+La Virgen del Pilar	2668	1556	0	8
+Las Salinas	2736	1444	0	8
+Las Bovetes	2850	67	0	4
+La Savina	2731	1418	5	8
+La Xara	2833	67	0	4
+la Canuta	2637	33	0	4
+Javea	2783	167	7	4
+Ifac	2637	74	0	4
+Ibiza	2909	1433	7	8
+Huerta Parri	2833	17	0	4
+Gata de Gorgos	2774	85	6	4
+Fanadix	2683	100	0	4
+Denia	2841	106	7	4
+Casas Pontet	2800	17	0	4
+Casas Playas	2683	133	0	4
+Casas Jara	2800	1	0	4
+Casas de Torrat	2667	67	0	4
+Casas Alfás	2800	33	0	4
+Casas Albardanera	2817	33	0	4
+Casas Abiar	2733	117	0	4
+Canor	2717	67	0	4
+Calp	2645	44	7	4
+Boterías	2767	67	0	4
+Berdica	2717	67	0	4
+Benitachell	2733	144	5	4
+Benissa	2715	48	6	4
+Benimallunt	2707	29	0	4
+Alfatares	2833	33	0	4
+Aduanas	2796	182	0	4
+Sant Rafel de Forca	2962	1400	0	8
+Es Pujols	2722	1457	5	8
+Platja den Bossa	2888	1406	2	8
+Migjorn	2674	1491	0	8
+Es Canar	2999	1579	0	8
+Marines	2852	85	0	4
+Cala Llonga	2953	1521	0	8
+Sa Roqueta	2732	1445	0	8
+Cala Tarida	2939	1238	0	8
+Cala Sahona	2693	1391	0	8
+Jesús Pobre	2799	85	0	4
+Cala d'en Bou	2967	1296	0	8
+Es Cap de Barbaria	2664	1400	0	8
+S'Argamasa	2992	1570	0	8
+Figueretes	2901	1416	0	8
+Cala Vadella	2913	1222	0	8
+La Fustera	2662	88	0	4
+Playa de Talamanca	2920	1458	0	8
+Es Caló	2677	1516	0	8
+Ibiza Nueva	2918	1444	0	8
+Port d'es Torrent	2966	1260	0	8
+Puig d'en Valls	2930	1432	0	8
+Cala Gració	2993	1291	0	8
+Sant Ferran de ses Roques	2708	1455	0	8
+Es Caló des Moro	2984	1296	0	8
+Cala Bassa	2962	1235	0	8
+Port des Torrent	2965	1259	0	8
+Playa Migjorn	2686	1468	0	8
+San Agustin des Vedra	2942	1291	0	8
+Urbanització Montemar	2691	95	0	4
+els Poblets	2854	21	5	4
+Ses Paisses	2975	1322	0	8
+Sant Jordi	2891	1397	0	8
+Sant Rafel	2960	1399	0	8
+Roca Llisa	2932	1497	0	8
+Santa Gertrudis de Fruitera	2999	1428	0	8
+Montecristo	2943	1421	0	8
+Lleus	2679	13	0	4
+Muntanya la Sella	2808	56	0	4
+Urbanización La Naranja	2859	64	0	4
+Es Viver	2899	1413	0	8
+Can Furnet	2948	1461	0	8
+Es Cubells	2881	1272	5	8
+Jesús	2932	1448	0	8
+Nuestra Señora de Jesús	2928	1452	0	8
+Cap Martinet	2919	1460	0	8
+Zeralda	712	2842	6	0
+Tipasa	590	2449	6	7
+Ténès	511	1308	7	3
+Souma	518	2905	7	2
+Sidi Akkacha	465	1303	7	3
+Ouzera	254	2847	6	5
+Oued Sly	101	1199	7	3
+Oued Fodda	185	1533	7	3
+Oued el Alleug	555	2790	7	2
+Mouzaïa	467	2690	7	2
+Miliana	306	2225	7	1
+Médéa	264	2754	8	5
+Mazouna	122	899	7	6
+Kolea	639	2768	7	7
+Khemis Miliana	261	2220	7	1
+Hammam Righa	380	2399	6	1
+Hadjout	513	2414	7	7
+El Attaf	224	1672	7	1
+Chlef	165	1335	8	3
+El Affroun	470	2625	7	2
+El Abadia	270	1686	7	1
+Ech Chettia	196	1255	7	3
+Draâ Esmar	274	2717	6	5
+Douéra	670	2944	7	0
+Chiffa	463	2739	7	2
+Cherchell	605	2191	7	7
+Cheraga	768	2959	7	0
+Boukadir	66	1126	7	3
+Bou Ismaïl	643	2690	7	7
+Bouinan	532	2992	7	2
+Boufarik	574	2912	7	2
+Boû Arfa	463	2815	7	2
+Blida	470	2828	8	2
+Berrouaghia	135	2911	7	5
+Beni Tamou	538	2822	7	2
+Barbouche	106	2482	6	1
+Beni Mered	524	2861	7	2
+’Aïn Merane	163	970	7	3
+Aïn Lechiakh	158	2405	6	1
+Aïn Defla	264	1968	7	1
+’Aïn Benian	803	2922	7	0
+Abou el Hassan	417	1196	7	3

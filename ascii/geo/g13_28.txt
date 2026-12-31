@@ -1,0 +1,6 @@
+Xinjiang
+Yuli	2337	2257	7	0
+Luntai	2780	270	7	0
+Korla	2761	2152	9	0
+Bohu	2979	2632	7	0
+Sishilichengzi	2962	2477	6	0

@@ -1,0 +1,21 @@
+Central Papua
+Uta	1446	1034	0	0
+Timika	1386	1677	8	0
+Tigi	2033	1267	0	0
+Obano	2074	1226	0	0
+Nabire	2640	501	7	0
+Mulia	2285	2985	7	0
+Enarotali	2070	1377	0	0
+Waghete	1961	1275	0	0
+Bomomani	1934	818	0	0
+Topo	2460	537	0	0
+Homeyo	2337	1469	0	0
+Kumopa	2178	1509	0	0
+Moanemani	2032	1112	0	0
+Bilogai	2282	1668	0	0
+Beoga	2160	2167	0	0
+Mapurujaya	1325	1830	0	0
+Kigamani	2039	944	0	0
+Sugapa	2257	2050	0	0
+Ilaga	2050	2400	0	0
+Bugalaga	2375	1597	5	0

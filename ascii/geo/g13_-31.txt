@@ -1,0 +1,266 @@
+Illinois	Iowa	Missouri
+Ashland	888	2992	5	0
+Barry	694	1961	5	0
+Bluffs	752	2465	4	0
+Brighton	40	2859	5	0
+Carrollton	302	2593	5	0
+Franklin	620	2956	4	0
+Greenfield	344	2787	5	0
+Griggsville	709	2275	5	0
+Hardin	157	2382	5	0
+Jacksonville	734	2771	6	0
+Jerseyville	120	2672	6	0
+Liberty	879	1892	4	0
+Meredosia	831	2440	5	0
+Mount Sterling	987	2237	5	0
+Murrayville	586	2748	4	0
+Payson	817	1758	5	0
+Pittsfield	608	2195	6	0
+Pleasant Hill	443	2128	5	0
+Quincy	936	1590	7	0
+Roodhouse	484	2628	5	0
+Shipman	118	2956	4	0
+South Jacksonville	709	2772	5	0
+Virginia	951	2788	5	0
+White Hall	437	2597	5	0
+Winchester	630	2544	5	0
+Woodson	629	2781	4	0
+Auxvasse	18	1103	5	2
+Bevier	747	436	4	2
+Bowling Green	342	1805	6	2
+Center	508	1471	4	2
+Centralia	210	862	6	2
+Clarence	742	741	5	2
+Elsberry	167	2219	5	2
+Eolia	236	1992	4	2
+Fayette	146	316	5	2
+Glasgow	227	153	5	2
+Hallsville	117	779	5	2
+Hannibal	708	1642	6	2
+Higbee	305	487	4	2
+Huntsville	441	455	5	2
+Keytesville	434	62	4	2
+Laddonia	243	1355	4	2
+Louisiana	449	1948	5	2
+Macon	742	527	6	2
+Madison	474	790	4	2
+Marceline	712	52	5	2
+Mexico	170	1117	6	2
+Moberly	418	562	6	2
+Monroe City	654	1265	5	2
+New Franklin	17	263	5	2
+New London	585	1599	5	2
+Palmyra	794	1477	5	2
+Paris	481	999	5	2
+Perry	431	1325	4	2
+Salisbury	424	198	5	2
+Shelbina	694	957	5	2
+Shelbyville	806	958	4	2
+Sturgeon	234	719	5	2
+Vandalia	311	1512	6	2
+Wellsville	72	1430	5	2
+Victor	2732	702	5	1
+Andover	2294	2708	4	0
+Canton	1558	2965	6	0
+Edina	1168	827	5	2
+Agency	1995	693	4	1
+Ainsworth	2289	1448	4	1
+Albia	2027	194	6	1
+Atkins	2997	1138	5	1
+Batavia	1994	833	4	1
+Beaverdale	1847	1792	5	1
+Belle Plaine	2897	722	5	1
+Bettendorf	2524	2484	7	1
+Blairstown	2909	916	4	1
+Bloomfield	1752	585	5	1
+Blue Grass	2509	2234	5	1
+Brighton	2175	1180	4	1
+Brooklyn	2734	555	5	1
+Buffalo	2456	2277	5	1
+Burlington	1808	1887	7	1
+Camanche	2788	2744	6	1
+Centerville	1734	126	6	1
+Clarence	2889	1943	5	1
+Clinton	2844	2811	7	1
+Columbus Junction	2280	1639	5	1
+Coralville	2676	1420	7	1
+Danville	1864	1685	5	1
+Davenport	2524	2422	8	1
+De Witt	2823	2462	6	1
+Donnellson	1643	1435	5	1
+Durant	2600	2089	5	1
+Eddyville	2157	363	5	1
+Eldon	1919	777	5	1
+Eldridge	2658	2415	6	1
+Ely	2874	1415	5	1
+Fairfax	2919	1219	5	1
+Fairfield	2009	1037	6	1
+Farmington	1640	1257	4	1
+Fort Madison	1630	1685	6	1
+Fremont	2213	565	5	1
+Fruitland	2356	1871	5	1
+Gilman	2879	211	4	1
+Grand Mound	2824	2352	4	1
+Grandview	2276	1812	4	1
+Grinnell	2743	278	6	1
+Hedrick	2173	691	5	1
+Hills	2554	1465	5	1
+Iowa City	2661	1470	7	1
+Kalona	2483	1294	5	1
+Kellogg	2718	93	4	1
+Keokuk	1397	1615	6	1
+Keosauqua	1730	1038	5	1
+Keota	2364	1046	5	1
+Keystone	2998	803	4	1
+Le Claire	2599	2657	6	1
+Lisbon	2921	1615	5	1
+Lone Tree	2488	1574	5	1
+Long Grove	2698	2417	5	1
+Lovilia	2136	96	4	1
+Lowden	2858	2072	5	1
+Maharishi Vedic City	2053	1005	5	1
+Marengo	2798	929	5	1
+Mechanicsville	2904	1745	5	1
+Mediapolis	2008	1836	5	1
+Middle Amana	2796	1100	4	1
+Montezuma	2586	473	5	1
+Montrose	1532	1585	5	1
+Moravia	1891	185	4	1
+Morning Sun	2096	1742	5	1
+Moulton	1686	323	4	1
+Mount Pleasant	1964	1442	6	1
+Mount Vernon	2922	1583	6	1
+Muscatine	2424	1957	7	1
+New London	1927	1600	5	1
+New Sharon	2470	349	5	1
+Newhall	2996	1032	5	1
+North English	2514	924	5	1
+North Liberty	2749	1402	6	1
+Norway	2903	1078	4	1
+Olin	2998	1858	4	1
+Oskaloosa	2296	356	6	1
+Ottumwa	2020	589	7	1
+Oxford	2723	1210	5	1
+Park View	2694	2454	5	1
+Pella	2408	84	6	1
+Princeton	2675	2660	5	1
+Richland	2186	1007	4	1
+Riverside	2480	1419	5	1
+Shueyville	2851	1353	4	1
+Sigourney	2333	795	5	1
+Solon	2807	1506	5	1
+Stanwood	2893	1849	4	1
+Sully	2578	155	5	1
+Swisher	2846	1307	5	1
+Tama	2967	423	5	1
+Tiffin	2706	1337	5	1
+Tipton	2770	1872	5	1
+Toledo	2996	423	5	1
+University Heights	2655	1443	5	1
+Walcott	2585	2228	5	1
+Walford	2878	1165	5	1
+Wapello	2181	1815	5	1
+Washington	2299	1307	6	1
+Wayland	2147	1339	5	1
+Wellman	2464	1162	5	1
+West Branch	2671	1653	5	1
+West Burlington	1825	1843	5	1
+West Liberty	2570	1736	6	1
+West Point	1717	1550	5	1
+Wheatland	2832	2162	5	1
+What Cheer	2401	645	4	1
+Williamsburg	2661	991	5	1
+Wilton	2589	1983	5	1
+Winfield	2123	1559	5	1
+Abingdon	1804	2598	5	0
+Albany	2789	2781	5	0
+Aledo	2200	2251	5	0
+Alexis	2063	2444	5	0
+Alpha	2192	2620	4	0
+Altona	2115	2835	4	0
+Andalusia	2439	2282	5	0
+Astoria	1228	2640	5	0
+Atkinson	2421	2985	5	0
+Augusta	1230	2050	4	0
+Avon	1664	2565	5	0
+Beardstown	1018	2576	6	0
+Blandinsville	1556	2134	4	0
+Bushnell	1553	2494	5	0
+Cambridge	2304	2807	5	0
+Camp Point	1039	1931	5	0
+Carbon Cliff	2495	2609	5	0
+Carthage	1416	1864	5	0
+Chandlerville	1048	2845	4	0
+Clayton	1031	2039	5	0
+Coal Valley	2429	2539	6	0
+Colchester	1426	2207	5	0
+Colona	2484	2647	6	0
+Cordova	2680	2681	4	0
+Coyne Center	2405	2441	5	0
+Cuba	1493	2809	5	0
+Dallas City	1636	1833	5	0
+East Galesburg	1948	2690	5	0
+East Moline	2501	2556	7	0
+Erie	2656	2921	5	0
+Farmington	1698	2994	5	0
+Fulton	2867	2840	5	0
+Galesburg	1948	2629	7	0
+Galva	2168	2957	5	0
+Geneseo	2448	2846	6	0
+Golden	1109	1982	4	0
+Green Rock	2473	2642	5	0
+Hamilton	1396	1661	5	0
+Hampton	2556	2591	5	0
+Havana	1300	2939	5	0
+Hillsdale	2614	2827	4	0
+Keithsburg	2099	2057	4	0
+Kirkwood	1866	2252	4	0
+Knoxville	1908	2715	5	0
+La Harpe	1583	2031	5	0
+Lewistown	1393	2845	5	0
+Macomb	1459	2328	6	0
+Matherville	2260	2392	4	0
+Mendon	1088	1716	5	0
+Milan	2453	2428	6	0
+Moline	2507	2485	7	0
+Monmouth	1911	2353	6	0
+Nauvoo	1550	1615	5	0
+New Boston	2170	2003	4	0
+New Windsor	2202	2558	5	0
+Oak Grove	2411	2429	4	0
+Oak Run	1963	2855	4	0
+Oneida	2072	2775	4	0
+Oquawka	1932	2053	5	0
+Orion	2355	2618	5	0
+Port Byron	2606	2665	5	0
+Rapids City	2582	2657	5	0
+Reynolds	2330	2330	4	0
+Rock Island	2509	2421	7	0
+Roseville	1732	2335	5	0
+Rushville	1121	2437	5	0
+Saint David	1493	2951	4	0
+Sherrard	2319	2494	4	0
+Silvis	2512	2585	6	0
+Stronghurst	1747	2096	5	0
+Thomson	2959	2901	4	0
+Ursa	1075	1633	4	0
+Vermont	1294	2572	4	0
+Viola	2203	2413	5	0
+Warsaw	1359	1565	5	0
+Wataga	2025	2720	5	0
+Williamsfield	1923	2985	4	0
+Woodhull	2179	2684	5	0
+Yates City	1779	2985	4	0
+Canton	1130	1481	5	2
+Green City	1269	47	4	2
+Kahoka	1420	1280	5	2
+Kirksville	1195	417	6	2
+La Belle	1117	1087	4	2
+La Grange	1043	1502	5	2
+La Plata	1023	508	5	2
+Lancaster	1521	472	5	2
+Lewistown	1086	1187	4	2
+Memphis	1458	829	5	2
+Monticello	1118	1288	3	2
+Queen City	1409	432	4	2
+Wayland	1394	1417	4	2

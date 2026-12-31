@@ -1,0 +1,10 @@
+Nampula	Zambezia Province
+Mocuba	1163	986	8	1
+Maganja	688	1508	6	1
+Quelimane	121	888	8	1
+Pebane	736	2135	6	1
+Namacurra	508	1029	7	1
+Murrupula	2543	2677	7	0
+Gurúè	2533	978	8	1
+Alto Molocue	2364	1688	7	1
+Iapala	2975	2042	7	0

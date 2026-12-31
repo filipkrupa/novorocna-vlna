@@ -1,0 +1,12 @@
+Kanchanaburi	Tanintharyi Region
+To	867	2660	6	1
+Taw Pyar	216	2454	6	1
+Dawei	2082	2192	8	1
+Pu Law Kone	1014	2680	5	1
+Myeik	440	2600	8	1
+Kye	798	2723	6	1
+Ka Zi Ta Dar U	1897	2272	5	1
+Hta Min Ma Sar	1117	2637	5	1
+Thong Pha Phum	2743	2631	0	0
+Ban Lin Thin	2568	2805	5	0
+Ban Hin Laem	2639	2682	5	0

@@ -1,0 +1,223 @@
+Alabama	Arkansas	Mississippi	Tennessee
+Bear Creek	1275	2299	5	0
+Berry	660	2400	5	0
+Cordova	2156	224	7	3
+Brilliant	1025	2242	5	0
+Brookwood	256	2679	5	0
+Carbon Hill	892	2474	5	0
+Carrollton	262	1905	5	0
+Cherokee	1757	2027	5	0
+Coaling	159	2659	5	0
+Coker	246	2312	5	0
+Concord	468	2969	5	0
+Cordova	760	2817	5	0
+Courtland	1669	2691	4	0
+Danville	1415	2912	6	0
+Dora	729	2910	5	0
+Double Springs	1146	2598	5	0
+East Florence	1810	2351	7	0
+Fayette	685	2169	6	0
+Florence	1800	2323	7	0
+Gordo	320	2097	5	0
+Guin	966	2085	5	0
+Hackleburg	1277	2171	5	0
+Haleyville	1226	2379	6	0
+Hamilton	1142	2011	6	0
+Hillsboro	1639	2808	4	0
+Holt	234	2516	5	0
+Jasper	831	2722	6	0
+Killen	1863	2462	5	0
+Lake View	281	2862	5	0
+Leighton	1701	2471	4	0
+Lexington	1969	2629	5	0
+Littleville	1591	2323	5	0
+Littleville	1251	2425	5	0
+Lynn	1047	2450	4	0
+Millport	563	1919	5	0
+Moulton	1481	2707	5	0
+Muscle Shoals	1745	2332	6	0
+North Bibb	204	2847	5	0
+North Courtland	1672	2670	4	0
+Northport	229	2423	7	0
+Oakman	713	2611	5	0
+Parrish	731	2716	5	0
+Phil Campbell	1351	2294	5	0
+Pickensville	227	1734	4	0
+Red Bay	1440	1859	5	0
+Reform	378	1985	5	0
+Rock Creek	477	2920	5	0
+Rogersville	1826	2703	5	0
+Russellville	1508	2271	6	0
+Sheffield	1765	2301	6	0
+Sulligent	902	1866	5	0
+Sumiton	756	2950	5	0
+Sylvan Springs	516	2985	5	0
+Town Creek	1681	2594	5	0
+Trinity	1607	2912	5	0
+Tuscaloosa	210	2431	8	0
+Tuscumbia	1731	2297	6	0
+Vance	174	2766	5	0
+Vernon	757	1891	5	0
+West Blocton	118	2875	5	0
+Winfield	929	2183	6	0
+Woodstock	207	2850	5	0
+Blytheville	2927	81	6	1
+Gosnell	2960	28	5	1
+Luxora	2756	72	5	1
+Osceola	2705	30	6	1
+Aberdeen	825	1456	6	2
+Ackerman	310	827	5	2
+Algoma	1176	969	4	2
+Amory	984	1512	6	2
+Ashland	1833	824	4	2
+Baldwyn	1510	1365	5	2
+Batesville	1312	56	6	2
+Belmont	1510	1791	5	2
+Blue Mountain	1671	974	5	2
+Booneville	1658	1433	6	2
+Brooksville	235	1418	5	2
+Bruce	992	651	5	2
+Burnsville	1841	1685	5	2
+Byhalia	1872	309	5	2
+Caledonia	683	1676	5	2
+Calhoun City	855	689	5	2
+Carrollton	508	80	4	2
+Coffeeville	977	324	5	2
+Coldwater	1692	23	5	2
+Columbus	496	1573	7	2
+Como	1511	60	5	2
+Corinth	1934	1478	6	2
+Courtland	1241	57	4	2
+Crawford	302	1385	4	2
+Derma	856	715	5	2
+Duck Hill	633	289	5	2
+Durant	75	145	5	2
+Ecru	1353	977	5	2
+Elliott	683	251	5	2
+Eupora	541	733	5	2
+Falkner	1842	1066	4	2
+Farmington	1930	1548	5	2
+Fulton	1274	1591	6	2
+Grenada	769	192	6	2
+Guntown	1443	1340	5	2
+Hernando	1824	6	6	2
+Hickory Flat	1616	812	4	2
+Holcomb	761	24	4	2
+Holly Springs	1768	551	6	2
+Houlka	1038	978	4	2
+Houston	898	1001	5	2
+Iuka	1812	1810	5	2
+Kilmichael	443	428	4	2
+Kosciusko	58	410	6	2
+Louisville	124	945	6	2
+Maben	555	915	5	2
+Macon	105	1439	5	2
+Mantachie	1324	1509	5	2
+Mathiston	540	876	4	2
+Mooreville	1268	1423	4	2
+Myrtle	1558	881	4	2
+Nettleton	1089	1378	5	2
+New Albany	1494	992	6	2
+New Hamilton	738	1555	4	2
+New Hope	468	1673	5	2
+Oakland	1056	84	4	2
+Okolona	1002	1245	5	2
+Olive Branch	1962	170	7	2
+Oxford	1367	481	7	2
+Pittsboro	940	662	4	2
+Plantersville	1213	1335	5	2
+Pontotoc	1248	1001	6	2
+Ripley	1730	1049	6	2
+Saltillo	1376	1318	6	2
+Sardis	1437	84	5	2
+Senatobia	1618	31	6	2
+Shannon	1116	1288	5	2
+Sherman	1359	1159	4	2
+Smithville	1070	1609	5	2
+Starkville	450	1180	7	2
+Thaxton	1308	822	4	2
+Tupelo	1258	1295	7	2
+Vaiden	332	259	5	2
+Vardaman	876	823	5	2
+Verona	1194	1280	5	2
+Walnut	1946	1100	5	2
+Walthall	607	723	4	2
+Water Valley	1151	369	5	2
+West Point	608	1350	6	2
+Winona	482	272	6	2
+Adamsville	2236	1609	5	3
+Alamo	2785	883	5	3
+Arlington	2296	339	6	3
+Atwood	2973	1322	5	3
+Atoka	2441	222	6	3
+Bartlett	2205	126	7	3
+Bells	2711	912	5	3
+Bethel Springs	2234	1394	4	3
+Bolivar	2256	1012	6	3
+Bon Aqua Junction	2928	2689	5	3
+Brighton	2484	275	5	3
+Brownsville	2594	738	6	3
+Centerville	2779	2533	5	3
+Central	2804	463	5	3
+Clifton	2387	2005	5	3
+Collierville	2042	335	7	3
+Collinwood	2174	2262	5	3
+Columbia	2615	2965	7	3
+Covington	2564	354	6	3
+Crump	2222	1682	5	3
+Decaturville	2584	1881	5	3
+Eastview	2076	1455	4	3
+Ellendale	2231	174	7	3
+Fairview	2982	2879	6	3
+Friendship	2909	755	4	3
+Gallaway	2326	384	4	3
+Gates	2838	594	4	3
+Germantown	2087	190	7	3
+Halls	2876	604	5	3
+Henderson	2439	1359	6	3
+Henning	2673	427	5	3
+Hickory Withe	2244	411	5	3
+Hohenwald	2548	2448	5	3
+Humboldt	2820	1084	6	3
+Jackson	2615	1186	7	3
+Lakeland	2231	260	6	3
+Lawrenceburg	2242	2665	6	3
+Lexington	2651	1607	6	3
+Linden	2617	2161	5	3
+Lobelville	2772	2216	5	3
+Loretto	2078	2560	5	3
+Lyles	2920	2655	5	3
+Mason	2412	467	5	3
+Maury City	2815	774	4	3
+Medina	2803	1225	6	3
+Michie	2056	1565	4	3
+Middleton	2065	1109	4	3
+Milan	2920	1241	6	3
+Millington	2341	103	6	3
+Minor Hill	2055	2842	4	3
+Moscow	2062	596	4	3
+Mount Carmel	2498	1992	6	3
+Mount Pleasant	2534	2793	6	3
+Munford	2449	185	6	3
+Oakland	2229	485	6	3
+Olivet	2214	1800	5	3
+Parsons	2650	1873	5	3
+Piperton	2045	378	5	3
+Pulaski	2200	2969	6	3
+Ripley	2745	470	6	3
+Rossville	2048	457	5	3
+Saint Joseph	2036	2493	5	3
+Saltillo	2378	1791	4	3
+Savannah	2225	1751	6	3
+Scotts Hill	2515	1755	5	3
+Selmer	2170	1408	6	3
+Somerville	2244	650	5	3
+Summertown	2435	2687	5	3
+Three Way	2776	1141	5	3
+Trenton	2981	1059	6	3
+Waynesboro	2320	2238	5	3
+Whiteville	2326	850	6	3
+Addison	1202	2819	5	0
+Aliceville	130	1849	5	0
+Columbus Air Force Base	632	1548	5	2
+Underwood-Petersville	1877	2303	5	0

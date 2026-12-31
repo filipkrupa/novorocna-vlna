@@ -1,0 +1,6 @@
+Aqmola	Karaganda	Ulytau Region
+Qarazhal	11	1801	6	2
+Qorghalzhyn	2584	1019	0	0
+Koshi	2971	2353	0	0
+Nura	2262	2548	6	1
+Zhangaarqa	687	2645	6	2

@@ -1,0 +1,13 @@
+Moxico	North-Western	Western Province
+Ninda	193	384	0	0
+Mussuma Mitete	799	911	0	0
+Macondo	2417	2758	0	0
+Luvuei	1927	166	0	0
+Lutembo	1513	375	0	0
+Lumbala Caquengue	2359	1587	0	0
+Calunda	2878	2479	0	0
+Lumbala Nguimbo	867	383	0	0
+Zambezi	1457	2105	7	1
+Lukulu	629	2242	7	2
+Kalabo	7	1679	6	2
+Chavuma	1933	1683	6	1

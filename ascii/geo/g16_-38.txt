@@ -1,0 +1,31 @@
+Alberta	Montana
+Barnwell	1767	1748	5	0
+Bassano	2790	1532	5	0
+Bow Island	1867	2632	5	0
+Brooks	2583	2115	6	0
+Cardston	1200	698	5	0
+Carseland	2850	531	4	0
+Claresholm	2033	415	6	0
+Coaldale	1717	1381	6	0
+Coalhurst	1746	1068	5	0
+Fort Macleod	1717	581	5	0
+Grassy Lake	1817	2282	5	0
+High River	2583	131	6	0
+Lethbridge	1700	1181	8	0
+Magrath	1417	1131	5	0
+Nanton	2350	231	5	0
+Okotoks	2729	17	7	0
+Picture Butte	1883	1215	5	0
+Pincher Creek	1483	48	6	0
+Raymond	1464	1340	5	0
+Taber	1787	1854	6	0
+Vauxhall	2067	1881	5	0
+Vulcan	2400	748	5	0
+Browning	557	987	5	1
+Conrad	170	2054	5	1
+Cut Bank	633	1674	5	1
+Heart Butte	283	1163	4	1
+North Browning	570	990	5	1
+Shelby	505	2143	5	1
+South Browning	546	986	5	1
+Valier	308	1750	4	1

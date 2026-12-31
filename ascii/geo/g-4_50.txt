@@ -1,0 +1,4 @@
+Milne Bay Province
+Kulumadau	2915	2719	5	0
+Samarai	1390	662	5	0
+Alotau	1685	457	6	0

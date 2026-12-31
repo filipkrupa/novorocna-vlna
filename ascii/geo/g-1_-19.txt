@@ -1,0 +1,16 @@
+Amazonas	Pará
+Terra Santa	896	513	6	1
+Santarém	557	2292	8	1
+Parintins	372	264	8	0
+Oriximiná	1234	1134	7	1
+Óbidos	1082	1482	7	1
+Nhamundá	814	287	7	0
+Monte Alegre	999	2919	7	1
+Juruti	848	908	7	1
+Faro	829	255	6	1
+Curuá	1112	1883	6	1
+Belterra	364	2063	6	1
+Alter do Chão	496	2047	6	1
+Alenquer	1058	2262	7	1
+Mojuí dos Campos	317	2357	7	1
+Vila Santa Maria	620	10	0	0

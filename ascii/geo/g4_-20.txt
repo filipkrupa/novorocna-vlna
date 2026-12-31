@@ -1,0 +1,17 @@
+Christ Church	Saint Andrew	Saint James	Saint John	Saint Joseph	Saint Lucy	Saint Michael	Saint Peter	Saint Philip	Saint Thomas
+White Hill	1214	419	6	1
+Welchman Hall	1187	423	0	9
+Crane	1105	551	5	8
+Speightstown	1251	356	5	7
+Six Cross Roads	1118	523	5	0
+Oistins	1071	454	5	0
+Mile and a Quarter	1266	378	5	7
+Holetown	1187	362	5	2
+Hastings	1075	403	5	0
+Greenland	1258	422	4	1
+Four Cross Roads	1170	478	0	3
+Crab Hill	1320	362	5	5
+Checker Hall	1284	358	0	5
+Bridgetown	1107	380	7	6
+Blackmans	1185	455	4	4
+Bathsheba	1211	474	5	4

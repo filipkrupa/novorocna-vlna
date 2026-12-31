@@ -1,0 +1,130 @@
+Attapu	Champasak Province	Dak Lak	Dong Nai	Gia Lai	Kampong Cham	Kampong Thom	Kratie	Lam Dong	Mondolkiri	Preah Vihear	Quang Ngai	Ratanakiri	Stung Treng	Tboung Khmum	Ubon Ratchathani
+Veun Sai	1976	1811	4	12
+Tăng Krâsăng	567	46	6	6
+Stung Treng	1526	968	7	13
+Snuol	72	1421	6	7
+Siem Pang	2117	1388	0	13
+Sen Monorom	456	2188	6	9
+Rovieng Tboung	1347	115	4	10
+Phumĭ Yoŭl Toŭng	883	861	5	7
+Yaem	1660	2227	4	12
+Phumĭ Tnaôt Chŭm	523	63	6	6
+Phumĭ Ta Vêng	2053	2112	4	12
+Tang Se	1876	2353	4	12
+Srae Pok Touch	1474	1871	4	12
+Sangkae	1778	360	5	10
+Rumchek	92	511	5	5
+Phumĭ Rônteăh	944	424	4	6
+Roka Kandal	461	1028	6	7
+Preaek Saman	284	1027	6	7
+Preaek Prasab	354	1036	7	7
+Pongro	257	922	6	7
+Phum Pakhlé	957	1350	4	7
+Pa Kalan	1949	1759	4	12
+Mlu Prey Muoy	1810	276	5	10
+Lung Khung	1672	2146	5	12
+Phum Krâkôr	495	1022	6	7
+Kou Loab	541	1062	6	7
+Kong Thum	1676	2323	4	12
+Kien Chrey	69	496	5	5
+Phumĭ Katê Vat	1806	2246	5	12
+Phum Kaôh Trŭng	496	992	5	7
+Kaoh Samraong	58	524	5	14
+Kaoh Peak	2029	1908	5	12
+Kanhchor	307	1041	6	7
+Roka Khnaor	246	761	6	14
+Sakmut Kraom	1533	2214	4	12
+Ka Lan	1955	1793	5	12
+Han Chey	258	948	6	7
+Han Chey	143	527	6	5
+Lam	1680	2493	4	12
+Damrei Phong	169	1080	6	7
+Dang Phlet	1903	456	5	10
+Chhloung	256	970	6	7
+Saom Trak	1709	2406	4	12
+Ban Hvang	1976	1818	5	12
+Ban Pong	1970	1840	5	12
+Phum Băh Kê	1986	1654	4	13
+Phumĭ Âu Lœ̆k	1520	73	5	6
+Phumĭ Arâng Khnay	957	489	4	6
+Areaks Tnaot	367	638	6	5
+Anlong Phe	1536	609	6	13
+Andoung Pou	283	122	6	6
+Phumĭ Âmpĭl Leu	9	434	6	5
+Phumĭ Achén	877	938	5	7
+Ou Reang	333	2170	5	9
+Lumphat	1491	1980	6	12
+Kratié	488	1019	7	7
+Sesan	1553	1092	0	13
+Hat Pak	1847	1695	4	12
+Banlung	1739	1987	6	12
+Baray	394	75	0	6
+Bar Kaev	1686	2214	0	12
+Lvea Leu	345	285	6	5
+Chamkar Leu	309	282	0	5
+Cheung Prey	57	75	0	5
+Prey Chhor	58	257	0	5
+Sandan	1105	254	0	6
+Mlu Prey Pir	1777	269	5	10
+Sangkae Pir	1758	299	5	10
+Stueng Trang	256	535	0	5
+Kampong Damrei	114	1077	6	7
+Kaev Seima	187	1881	0	9
+Ou Chum	1798	1994	5	12
+Tharang Chong	1793	1994	4	12
+Thmei	1459	2013	4	12
+Nang Khi Lik	1304	2154	5	9
+Andoung Meas	1867	2297	0	12
+Un	1675	2337	4	12
+Ou Ya Dav	1671	2347	0	12
+Ten Ngol	1672	2421	4	12
+Pak Thum	1743	2436	5	12
+Saom Klueng	1705	2376	5	12
+La Pou	1741	2007	4	12
+Pa Chon Thum	1746	2066	5	12
+Trom	1691	2181	4	12
+Sakmut Leu	1518	2190	4	12
+Aekapheap	1748	2096	5	12
+Khsach Andaet	252	867	5	7
+Ou Ruessei	498	1038	6	7
+Ou Svay	1880	1002	5	13
+Phum Muoy	1572	1735	5	12
+Ou Plong	1585	1777	4	12
+Koun Mom	1578	1773	0	12
+Phum Bei	1737	1961	4	12
+Phum Buon	1726	1969	5	12
+Pa Tang	1535	1977	5	12
+Phum Pir	1714	1989	5	12
+Phaknam	2007	1911	5	12
+Pechreada	553	2424	0	9
+Dak Dam	421	2309	5	9
+Muang Không	2118	855	6	1
+Champasak	2892	878	6	1
+Ban Inthi	2750	1687	4	0
+Ban Hatgnao	2680	1582	0	0
+Ban Fangdèng	2813	1934	0	0
+Attapeu	2811	1832	6	0
+Xaysetha	2814	1934	0	0
+Ban Inthi-Gnai	2742	1671	5	0
+Ban Ôpphagnôpxouakhao	2823	1834	5	0
+Ban Antoum	2746	2271	5	0
+Na Chaluai	2520	245	0	15
+Det Udom	2906	78	7	15
+Buntharik	2756	411	0	15
+Plei Kần	2705	2686	0	11
+Phước Hòa	100	2117	6	3
+Gia Nghĩa	4	2691	7	8
+Đắk Mil	450	2622	0	8
+Đắk Song	255	2609	0	8
+Đắk Tô	2661	2839	0	11
+Ea Pô	700	2883	6	8
+Ea Na	543	2990	6	2
+Sa Thầy	2414	2793	0	11
+Đắk Hà	2513	2921	0	11
+Chư Prông	1757	2886	0	4
+Chư Ty	1805	2696	0	4
+Ia Kha	1962	2845	0	4
+Phú Hòa	2100	2969	0	4
+Ea Súp	1066	2885	6	2
+Ea T’ling	589	2896	6	8
+Đắk Mâm	458	2862	0	8

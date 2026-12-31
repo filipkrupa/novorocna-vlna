@@ -1,0 +1,33 @@
+Badghis	Daykundi	Farah	Faryab	Ghowr	Herat	Jowzjan	Sar-e Pol Province
+Lāsh	2378	1775	0	3
+Tūlak	975	729	0	4
+Tītān	690	864	0	4
+Taywarah	521	1421	0	4
+Shahrak	1107	1305	6	4
+Sar-e Tayghān	510	2676	0	1
+Sar Chakān	2702	2231	0	3
+Sang Atesh	2248	4	0	0
+Qaīşār	2687	1293	0	3
+Qala i Naw	1987	129	6	0
+Qal‘ah-ye Shahr	2547	2568	6	7
+Qādis	1809	430	0	0
+Pasnay	2767	2765	0	7
+Pasāband	690	1853	0	4
+Ōbêh	1370	176	0	5
+Bala Murghab	2584	329	0	0
+Maymana	2921	1784	7	3
+Kajrān	204	2473	0	1
+Jawand	2064	1149	0	0
+Ghormach	2731	783	7	0
+Qal‘ah-ye Fārsī	785	247	0	5
+Dowlatyār	1551	2793	0	4
+Dasht-e Qal‘ah	30	840	0	2
+Darzāb	2977	2378	6	6
+Chīras	2417	2982	6	7
+Chisht-e Sharīf	1347	740	0	5
+Fayrōz Kōh	1520	2251	6	4
+Bal Chirāgh	2840	2231	0	3
+‘Alāqahdārī-ye Almār	2846	1531	0	3
+Āb-e Kamarī	2088	68	0	0
+Khadīr	922	2934	0	1
+Dū Laīnah	1156	1786	0	4

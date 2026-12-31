@@ -1,0 +1,409 @@
+Oaxaca	Tabasco	Veracruz
+Zapoapan de Cabañas	333	903	5	2
+Zapoapan de Amapan	238	816	5	2
+Zacate Colorado Primero (El Moral)	669	7	5	2
+Tesechoacan	137	342	6	2
+Tuxtilla	239	105	5	2
+Tulapam	314	774	5	2
+Tres Zapotes	467	562	5	2
+Tonalá	207	1857	5	2
+Tlacotalpan	613	341	6	2
+Tlacojalpan	231	53	6	2
+Tilapa	313	239	4	2
+Tierra Nueva	210	979	5	2
+Tibernal	323	596	4	2
+Tecolutilla	283	2666	6	1
+Tecolapan	571	661	5	2
+Nuevo Teapa	75	1679	5	2
+Tatahuicapan	246	1239	6	2
+Tapotzingo	204	2984	5	1
+Tebanca	398	987	4	2
+Soyataco	210	2926	6	1
+Soteapan	234	1127	6	2
+Sontecomapan	503	964	5	2
+Sehualaca	426	677	5	2
+Santiago Tuxtla	466	699	6	2
+Santa Rosalía	89	2642	6	1
+Santa Catalina	164	792	5	2
+San Simón	237	2966	5	1
+San Juan de los Reyes (Luis Valenzuela)	518	551	5	2
+Occidente (San Francisco)	331	2748	5	1
+San Andrés Tuxtla	449	787	7	2
+Saltabarranca	591	468	5	2
+Salinas	890	57	5	2
+Río de Tuxtla	282	683	4	2
+Quiamoloapan	59	1005	5	2
+San Juan Volador	263	1349	5	2
+Paraiso	401	2786	7	1
+Pajapan	263	1308	6	2
+Oteapan	2	1334	6	2
+Ojo de Agua	375	631	4	2
+Ohuilapam	402	737	5	2
+Ocozotepec	258	1092	5	2
+Ocotal Chico	257	1140	5	2
+Paraiso Novillero	253	64	5	2
+Nopaltepec	277	1	5	2
+Nopalapan	112	669	5	2
+Nanchital de Lázaro Cárdenas del Río	71	1592	7	2
+Nacajuca	170	2982	6	1
+Mozapa	401	153	4	2
+Minzapan	137	1274	5	2
+Minatitlán	0	1443	8	2
+Mecayapan	220	1162	6	2
+Maxacapan	390	877	5	2
+Mazumiapam	307	670	5	2
+Mapachapa	28	1433	5	2
+Los Lirios	500	611	5	2
+Los Cerritos	79	1384	5	2
+Santa Rosa Loma Larga	230	912	5	2
+Loma de Sogotegoyo	219	1026	5	2
+Lerdo de Tejada	629	480	6	2
+La Victoria	374	879	5	2
+Las Barrillas	185	1405	5	2
+Sabaneta	223	920	5	2
+Laguna de Majahual	659	701	4	2
+La Candelaria	329	870	5	2
+Juan García	273	358	4	2
+Jalpa de Méndez	177	2936	6	1
+Santiago	449	170	5	2
+Ixhuapán	176	1201	5	2
+Ignacio de la Llave	726	13	6	2
+Hueyapan de Ocampo	145	851	5	2
+Huazuntlán	157	1207	5	2
+Guaytalpa	215	2968	5	1
+El Zapote	1004	9	5	2
+El Zapote	736	39	5	2
+El Maguey	72	299	4	2
+El Laurel	275	671	5	2
+El Corte	457	265	5	2
+El Chapo	46	1649	5	2
+El Blanco	74	719	5	2
+Vicente Guerrero (El Aguacate)	227	313	5	2
+Dos Bocas	411	292	5	2
+Curazao	102	314	5	2
+Cupilco	238	2873	5	1
+Cunduacán	66	2827	7	1
+Cosamaloapan	368	201	7	2
+Corral Nuevo	115	885	5	2
+Comoapan	407	825	6	2
+Comalcalco	265	2776	7	1
+Coatzacoalcos	149	1555	8	2
+Chinameca	22	1321	6	2
+Chiltepec	431	2915	5	1
+Chalcomulco	18	1218	5	2
+Chacaltianguis	305	158	6	2
+Chacalapa	78	1297	5	2
+Catemaco	421	886	7	2
+Carlos A. Carrillo	375	246	6	2
+Cárdenas	1	2624	7	1
+Buenavista	228	1067	6	2
+Boca del Monte	386	624	4	2
+Blasillo 1ra. Sección (Nicolás Bravo)	79	2082	5	1
+Barrancas	69	1414	5	2
+El Bayo	985	29	4	2
+Ayapa	223	2888	6	1
+Axochío	372	700	5	2
+Arbolillo	817	163	5	2
+Antón Lizardo	1060	7	6	2
+Ángel R. Cabada	596	554	6	2
+Amatitlán	432	267	5	2
+Alvarado	771	238	7	2
+Allende	154	1606	7	2
+Aldama	241	2649	6	1
+Agua Dulce	139	1855	7	2
+El Aguacate	198	1030	5	2
+Acula	506	226	5	2
+Arroyo Metate	6	70	5	0
+El Golpe	330	2466	4	1
+Cocohital	397	2655	5	1
+Transito Tular	338	2597	5	1
+Occidente 4ta. Sección	303	2766	5	1
+Potreritos	310	2718	5	1
+Miguel Hidalgo	255	2694	6	1
+Nuevo Torno Largo	432	2836	5	1
+Aquiles Serdán	413	2987	5	1
+Puerto Ceiba	411	2821	5	1
+Quintín Arauz	367	2786	6	1
+Oriente 1ra. Sección	339	2799	5	1
+Francisco I. Madero	334	2795	5	1
+Nicolás Bravo	292	2869	5	1
+El Recreo	281	2907	5	1
+Chichicapa	261	2818	6	1
+Tecoluta 2da. Sección	244	2980	5	1
+Cuauhtemoczín	205	1873	5	1
+El Yucateco	211	1981	5	1
+La Venta	98	1955	6	1
+El Porvenir	116	2233	4	1
+Palo Mulato	21	2224	5	1
+Poblado C-11 José María Morelos y Pavón	174	2376	5	1
+Ignacio Gutiérrez Gómez	247	2602	5	1
+Reforma	214	2658	5	1
+Arena 5ta. Sección	174	2581	4	1
+Libertad	181	2631	6	1
+La Lucha	181	2677	5	1
+El Tular	150	2665	5	1
+Amado Gómez	148	2644	5	1
+Río Seco 2da. Sección C	84	2624	5	1
+Mecoacán	237	2918	5	1
+Pueblo Viejo	201	2914	5	1
+Nicolás Bravo	161	2918	5	1
+Cúlico 2da. Sección	141	2868	5	1
+Tierras Peleadas (Tierras Amigas)	146	2963	4	1
+Jalupa	137	2953	6	1
+Rancho Nuevo	73	2929	5	1
+Huacapa y Amestoy	53	2802	5	1
+Gregorio Méndez	47	2917	5	1
+Dos Ceibas	41	2964	5	1
+Mazateupa	203	2990	5	1
+Loma de la Palma	245	1012	4	2
+San Fernando	270	1116	5	2
+Encino Amarillo	289	1207	4	2
+Morelos	179	1050	5	2
+Cuilonia Nuevo	155	1086	4	2
+Las Palomas (Bajo Paloma)	147	1099	4	2
+La Estribera	118	1112	5	2
+Pitalillo	84	1082	4	2
+San Miguel	71	1045	4	2
+Ixtagapa	55	1060	5	2
+Ixhuapan	13	1123	5	2
+Monte Grande	49	1106	4	2
+Comején	61	1115	5	2
+San Andrés Chamilpa	92	1146	4	2
+Amamaloya	149	1191	4	2
+Saltillo	159	1147	5	2
+Tonalapa	149	1207	4	2
+El Naranjo	137	1229	4	2
+Agua Fría	54	1259	4	2
+Jicacal	213	1387	5	2
+José F. Gutiérrez	23	1388	5	2
+Calzadas	101	1545	5	2
+El Veinticinco	22	1662	5	2
+Mundo Nuevo	88	1611	6	2
+Colorado	157	1677	5	2
+Guillermo Prieto	160	1723	5	2
+Tecuanapa	4	1085	5	2
+General Hilario C. Salas	273	1009	5	2
+El Tulín	246	1046	5	2
+Progreso del Majahual	682	676	4	2
+Costa de Oro	689	824	4	2
+La Palma	558	936	4	2
+Balzapote	618	928	4	2
+Paso del Ingenio	603	637	4	2
+Tapalapan	532	694	5	2
+Chonegal	575	607	5	2
+Tula	587	623	5	2
+El Escobillal	581	576	5	2
+Panatlán	659	636	4	2
+Zamora	581	516	5	2
+El Mirador	369	105	4	2
+Mata de Caña	213	162	4	2
+Loma Bonita	108	119	7	0
+Las Sabanetas	126	177	5	2
+Lindavista	89	224	5	2
+Isla	28	471	7	2
+La Unión	105	534	5	2
+Rincón de Zapatero	366	637	5	2
+San Antonio de la Huerta	379	568	5	2
+Tlapacoyan	457	599	5	2
+Buenos Aires	465	751	5	2
+Santa Rosa Abata	462	832	5	2
+Sihuapan	437	822	6	2
+Calería	429	823	6	2
+Xoteapan	434	734	5	2
+Ocelota	398	716	5	2
+San Leopoldo	382	685	4	2
+Chuniapan de Abajo	357	778	5	2
+Juan Jacobo Torres [Bodega de Totontepec]	336	740	5	2
+El Zapotal	281	610	4	2
+Tilapan	349	672	5	2
+Galeras	244	573	4	2
+El Tesoro	209	570	4	2
+Esperanza Malota	16	951	5	2
+San Ángel	115	877	5	2
+Colonia Hermosa	125	951	4	2
+Nacaxtle	155	941	5	2
+Juan Díaz Covarrubias	160	813	6	2
+El Popotal	246	696	5	2
+El Salto de Eyipantla	390	797	6	2
+Chuniapan de Arriba	348	819	5	2
+San Juan Seco de Valencia	309	845	5	2
+Laguneta	341	847	5	2
+El Sauzal	182	778	5	2
+Ursulo Galván	393	1220	4	2
+Salinas Roca Partida	703	759	5	2
+La Nueva Victoria	656	742	5	2
+Sinapan	535	707	5	2
+Popoctepetl	513	684	4	2
+Mario Sauza	521	926	4	2
+Fraccionamiento Ciudad Olmeca	151	1448	6	2
+Lomas de Barrillas	148	1474	6	2
+Puerto Esmeralda	148	1482	6	2
+Melchor Ocampo	37	2638	6	1
+Arena 1ra. Sección	201	2633	5	1
+Iquinuapa	196	2879	5	1
+Los Mangos	244	878	5	2
+Hermenegildo J. Aldana	6	1388	5	2
+Poblado C-21 Licenciado Benito Juárez García	68	2439	5	1
+Texcaltitán Xoteapan (Texcaltitán)	447	747	5	2
+Texalpan de Arriba	429	756	5	2
+Morelos Piedra 3ra. Sección	144	2780	5	1
+Taxco	139	2995	5	1
+Ceiba 1ra. Sección (Jahuactal)	62	2887	5	1
+Paso Nacional	766	251	5	2
+Hermenegildo Galeana 2da. Sección	171	2865	5	1
+Francisco I. Madero	327	638	5	2
+Cerro las Iguanas	411	800	5	2
+Pejelagartero 1ra. Sección (Plataforma)	55	2175	5	1
+Mecoacán 2da. Sección (San Lorenzo)	278	2909	5	1
+Huapacal 2da. Sección (Punta Brava)	197	2828	5	1
+Santana 2da. Sección B (La Palma)	175	2568	5	1
+Centro de Readaptación Social	137	1481	5	2
+Pénjamo	434	2907	5	1
+Gobernadores	247	2815	5	1
+Encrucijada 3ra. Sección (Las Calzadas)	255	2444	5	1
+Norte 1ra. Sección (San Julián)	301	2791	5	1
+Abrevadero	282	786	5	2
+Oriente 6ta. Sección (Los Mulatos)	167	2764	5	1
+Residencial las Olas	119	1434	5	2
+Miguel Hidalgo 2da. Sección B (La Natividad)	79	2649	5	1
+Potrerillo	255	2865	5	1
+Nicolás Bravo 5ta. Sección (Punta Brava)	278	2871	5	1
+Estación Dobladero	115	234	5	2
+Los Pinos	444	757	5	2
+Tonalapan	468	780	5	2
+San Isidro Xoteapan (San Isidro Texcaltitán)	468	762	5	2
+Oriente 1ra. Sección (Santo Domingo)	264	2797	5	1
+Oriente 2da. Sección (Palma Huaca)	329	2815	5	1
+Oriente 2da. Sección (San Cayetano)	187	2771	5	1
+Cuesta de Laja	293	779	5	2
+Pechucalco 2da. Sección (Las Cruces)	127	2809	5	1
+Cuesta Amarilla	347	766	5	2
+Soyata	369	718	5	2
+El Escribano	410	2778	5	1
+Matacapan	435	834	5	2
+Arena 6ta. Sección (La Bolsa)	162	2605	5	1
+Boquiapa	161	2862	5	1
+Río Seco 2da. Sección (Santiaguito)	137	2724	5	1
+Pechucalco	94	2834	5	1
+Los Naranjos	331	758	5	2
+Betania	280	2679	5	1
+El Bellote (Miguel de la Madrid)	425	2849	5	1
+Gregorio Méndez	196	2898	5	1
+Zacate Colorado Segundo (Fraternidad)	683	29	5	2
+Sargento López 2da. Sección (El Chuzo)	200	2708	5	1
+Ignacio Zaragoza 1ra. Sección	332	2665	5	1
+Campo de Águila	67	1014	5	2
+Arroyo San Isidro	487	587	5	2
+El Huidero	387	821	5	2
+La Redonda	327	703	5	2
+Santa Lucía	105	2892	5	1
+Mazoco	66	387	5	2
+Felipe Carrillo Puerto	127	2754	5	1
+El Novillero	250	2908	5	1
+Oriente 5ta. Sección (La Candelaria)	219	2783	5	1
+Blasillo 2da. Sección (Otates)	65	2058	5	1
+Benito Juárez	413	729	5	2
+José María Morelos y Pavón	413	776	5	2
+Zapotal 5ta. Sección	18	2249	5	1
+Norma	201	696	5	2
+La Guadalupana	134	1479	5	2
+El Porvenir	666	648	5	2
+Río Seco 1ra. Sección	109	2687	5	1
+Sur 2da. Sección (La Trinidad)	170	2743	5	1
+Carlos Alberto Wilson Gómez	15	2670	5	1
+Vista Hermosa	427	680	5	2
+Sur 5ta. Sección	186	2765	5	1
+Fernando López Arias	347	61	5	2
+La Gloria	171	794	5	2
+La Candelaria [Unidad Habitacional]	44	1601	5	2
+Cujuliapan	202	346	5	2
+Arroyo del Soldado (Arroyo del Obispo)	316	221	5	2
+Santa Teresa	618	508	5	2
+Jesús Carranza	240	2830	5	1
+Anta	109	2865	5	1
+La Trinidad	237	2927	5	1
+San Hipólito	119	2878	5	1
+Santa Lucía Chichicapa	248	2804	5	1
+Los Mérida	380	724	5	2
+Santana 5ta. Sección (El Espino)	121	2562	5	1
+Cerro Amarillo de Arriba	424	757	5	2
+La Florida	627	628	5	2
+El Salitral	657	7	5	2
+San Francisco (Oyozontle)	329	154	5	2
+Loma de los Ingleses	141	825	5	2
+Sur 3ra. Sección (El Zapote)	186	2744	5	1
+La Cruz	134	2970	5	1
+Lázaro Cárdenas 2da. Sección (El Retiro)	323	2526	5	1
+La Esperanza	25	1395	5	2
+Colonia la Magdalena	332	1008	5	2
+Maxyapán	398	682	5	2
+Azucena 3ra. Sección (El Triunfo)	282	2314	4	1
+Francisco Trujillo Gurría	214	2809	4	1
+Cerro de la Palma	164	1164	4	2
+Pozolapan (Cartagena)	362	906	4	2
+Chicalpextle	390	169	4	2
+Uspí	250	2876	4	1
+La Vencedora	50	2160	4	1
+Los Arrecifes	534	1144	4	2
+Benito Juárez	280	106	4	2
+La Unión 1ra. Sección (Amatillo)	435	2686	4	1
+Tetax Sesecapan	444	710	4	2
+Texcochapan de Abajo	417	695	4	2
+Coxcoapan	488	1008	4	2
+Dos Amates	492	940	4	2
+El Paraíso	30	486	4	2
+Sargento López 3ra. Sección (San Jorge)	212	2741	4	1
+San Isidro	258	14	4	2
+La Cañada	89	687	4	2
+Pachuca	413	151	4	2
+Las Coloradas 2da. Sección (Ampliación las Aldea	329	2450	4	1
+Benito Juárez 1ra. Sección	81	2121	4	1
+Los Manantiales	66	1891	4	2
+Bezuapan	409	843	4	2
+Cerro Colorado	290	150	4	2
+Río Seco 3ra. Sección (La Playita)	164	2741	4	1
+El Palmar	104	2806	4	1
+Huimango 3ra. Sección (Los Cerros)	139	2810	4	1
+Huimango 1ra. Sección (El Dren)	118	2847	4	1
+Luis Donaldo Colosio Murrieta	78	2658	4	1
+Apixita	316	707	4	2
+El Remolino	296	737	4	2
+Rubén Jaramillo Lazo	91	2629	4	1
+Celia González de Rovirosa	59	2633	4	1
+Arroyo Largo	414	585	4	2
+Medellín	416	634	4	2
+Carlos Greene 1ra. Sección Tres (Colonia el Limó	220	2544	4	1
+El Barí 1ra. Sección	211	1919	4	1
+El Platanar	328	660	4	2
+Las Mesas	197	278	4	2
+Villanueva	692	11	4	2
+Yoloxóchitl 2da. Sección (San Severo)	69	2746	4	1
+Nuevo Potrero	105	392	4	2
+De los Santos	61	2629	4	1
+Azucenita 1ra. Sección B	257	2368	4	1
+Sesecapan	411	701	4	2
+Venustiano Carranza	388	280	4	2
+La Ensenada	227	2911	4	1
+Encrucijada 4ta. Sección B (La Lucha)	211	2457	4	1
+Los Bálsamos	345	94	4	2
+Las Águilas	36	1610	4	2
+La Pera	164	2879	4	1
+Cebadilla Chica	369	823	4	2
+El Parnaso	5	2531	4	1
+El Carmen	215	2848	4	1
+Pejelagartero 1ra. Sección (El Arroyito)	27	2216	4	1
+Loma de Hujuapan	12	787	4	2
+Guayo 3ra. Sección	317	2544	4	1
+La Providencia	512	526	4	2
+Novillero 4ta. Sección	245	2885	4	1
+Las Jacarandas	3	1390	4	2
+El Polvorín	439	736	4	2
+Piedra Labrada	401	1227	4	2
+Brazo de la Palma (El Rincón Caliente)	624	604	4	2
+Adolfo Ruiz Cortines (Morelitos)	39	2827	4	1
+Texalpan de Abajo	424	743	5	2
+Cerro Amarillo de Abajo	418	748	4	2
+Villa Azueta	74	288	6	2
+Cuatotolapan Viejo	146	733	4	2
+El Naranjito	2	1392	6	2
+Ixhuatlán del Sureste	21	1611	6	2

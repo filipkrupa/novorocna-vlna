@@ -1,0 +1,11 @@
+Austral Islands	Leeward Islands
+Vaitoare	1324	1543	6	0
+Vaitape	1493	1251	6	1
+Uturoa	1270	1557	5	1
+Tevaitoa	1209	1511	5	1
+Haapu	1208	1989	4	1
+Fitii	1265	1967	5	1
+Fare	1288	1965	5	1
+Faanui	1513	1259	5	1
+Anau	1499	1279	5	1
+Vaiaau	1140	1520	5	1

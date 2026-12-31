@@ -1,0 +1,11 @@
+Ontario	Quebec
+Amos	567	2884	6	1
+Iroquois Falls	767	317	6	0
+Kirkland Lake	145	962	6	0
+La Sarre	800	1800	6	1
+Macamic	750	2000	5	1
+Malartic	136	2875	5	1
+Normétal	1000	1634	5	1
+Preissac	400	2634	5	1
+Rouyn-Noranda	237	1977	7	1
+Trécesson	652	2699	5	1

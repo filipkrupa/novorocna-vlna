@@ -1,0 +1,15 @@
+	Marsabit County	Oromiya	South Ethiopia Regional State
+Yabēlo	1883	2083	7	2
+Turmi	1967	483	5	3
+Shakiso	2765	2910	7	2
+Mēga	1050	2300	6	2
+Lobuni	1833	100	5	3
+Konso	2250	1483	6	3
+Kibre Mengist	2883	2983	7	2
+Jinka	2650	650	7	3
+Gīdolē	2650	1367	7	3
+Bako	2783	567	7	3
+Hagere Maryam	2634	2236	7	2
+Kercha	2780	2409	7	2
+Sololo	564	2643	6	0
+North Horr	322	1070	6	1

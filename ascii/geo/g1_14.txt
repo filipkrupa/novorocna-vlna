@@ -1,0 +1,9 @@
+Bakool	Bay	Gedo	Somali
+Gode	2951	1552	7	3
+Yeed	1550	1033	6	0
+Xuddur	1121	1889	6	0
+Waajid	810	1246	6	0
+Tayeeglow	1019	2511	5	0
+Luuq	803	544	7	2
+Garbahaarrey	329	221	6	2
+Baidoa	114	1650	8	1

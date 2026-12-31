@@ -1,0 +1,14 @@
+Saskatchewan
+Canora	633	2566	5	0
+Carrot River	2283	1416	5	0
+Foam Lake	650	1466	5	0
+Hudson Bay	1850	2616	5	0
+Kelvington	1167	1466	5	0
+Melfort	1867	382	6	0
+Nipawin	2367	999	6	0
+Preeceville	950	2332	5	0
+Raymore	410	473	4	0
+Tisdale	1850	949	5	0
+Wadena	950	1199	5	0
+Wynyard	767	816	5	0
+Yorkton	217	2532	6	0

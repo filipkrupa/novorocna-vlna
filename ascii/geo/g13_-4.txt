@@ -1,0 +1,49 @@
+Leiria	Lisbon
+Vimeiro	178	2683	5	1
+Vila Verde dos Francos	155	2885	5	1
+Vidais	369	2951	5	0
+Ventosa	127	2916	6	1
+Valado de Frades	584	2977	5	0
+Torres Vedras	91	2741	7	1
+Sobral de Monte Agraço	20	2849	5	1
+Silveira	111	2636	6	1
+Serra do Bouro	455	2822	4	0
+Serra de El-Rei	333	2732	5	0
+São Pedro da Cadeira	70	2628	6	1
+São Martinho do Porto	514	2869	5	0
+São Bartolomeu	275	2721	5	1
+Salir de Matos	432	2905	5	0
+Pereiro da Palhacana	43	2889	4	1
+Peniche	356	2619	6	0
+Olho Marinho	328	2768	5	0
+Olhalvo	99	2935	5	1
+Óbidos	361	2843	6	0
+Nazaré	603	2932	6	0
+Nadrupe	238	2718	5	1
+Nadadouro	419	2809	5	0
+Moita dos Ferreiros	248	2776	5	1
+Meca	82	2965	5	1
+Lourinhã	242	2687	6	1
+Gaeiras	374	2871	5	0
+Foz do Arelho	437	2786	5	0
+Ferrel	364	2685	5	0
+Famalicão	536	2917	5	0
+Cova da Moura	56	2652	6	1
+Cela	541	2966	5	0
+Campelos	197	2765	5	1
+Caldas da Rainha	403	2862	7	0
+Cadaval	243	2897	6	1
+Cadafais	5	2996	5	1
+Cabanas de Torres	156	2934	5	1
+Bombarral	267	2842	6	0
+Azueira	7	2711	6	1
+Azinhaga	50	2650	6	1
+Atouguia da Baleia	338	2674	6	0
+Alvorninha	382	2963	5	0
+Alguber	277	2978	5	1
+Alfeizerão	500	2897	6	0
+Alenquer	53	2991	6	1
+A dos Francos	323	2953	5	0
+A dos Cunhados	152	2703	6	1
+Abrigada	144	2981	5	1
+Salir do Porto	495	2844	5	0

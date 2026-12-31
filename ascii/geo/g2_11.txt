@@ -1,0 +1,9 @@
+Gambela	Oromiya	South West Ethiopia Peoples' Region
+Tēpī	1200	2450	7	2
+Mīzan Teferī	999	2589	7	2
+Metu	2300	2583	7	1
+Komtikas	958	2557	7	2
+Gorē	2150	2533	6	1
+Gambēla	2250	1583	7	0
+Dembī Dolo	2533	1800	7	1
+Wacha	1151	2817	7	2

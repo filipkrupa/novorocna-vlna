@@ -1,0 +1,4 @@
+Gilbert Islands
+Kuma Village	173	1960	4	0
+Makin Village	364	1984	5	0
+Kiebu Village	323	1975	4	0

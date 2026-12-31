@@ -1,0 +1,3 @@
+Alaska
+Point Hope	2349	1265	4	0
+Shishmaref	256	1928	4	0

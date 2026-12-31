@@ -1,0 +1,130 @@
+South Australia
+Yankalilla	543	350	5	0
+Woodside	1046	879	5	0
+Willunga	729	554	5	0
+Williamstown	1328	891	5	0
+Willaston	1414	741	5	0
+Welland	1096	558	5	0
+Wasleys	1530	686	5	0
+Waikerie	1818	1986	5	0
+Victor Harbor	450	622	6	0
+Uraidla	1044	744	4	0
+Two Wells	1407	514	5	0
+Truro	1591	1127	4	0
+Thebarton	1085	572	5	0
+Tea Tree Gully	1183	733	5	0
+Tanunda	1477	960	6	0
+Tailem Bend	748	1455	5	0
+Summertown	1041	731	4	0
+Strathalbyn	740	892	6	0
+Stirling	998	720	5	0
+Springton	1293	1089	4	0
+Solomontown	2815	24	5	0
+Salisbury	1233	633	6	0
+Roseworthy	1466	750	5	0
+Riverton	1845	748	5	0
+Reynella	906	531	6	0
+Prospect	1118	593	6	0
+Port Wakefield	1815	145	4	0
+Port Pirie	2808	17	6	0
+Port Elliot	470	679	5	0
+Penfield	1305	640	5	0
+Oakbank	1017	845	5	0
+Nuriootpa	1532	998	6	0
+Norton Summit	1077	725	4	0
+Normanville	554	321	5	0
+Napperby	2843	116	4	0
+Nairne	965	912	6	0
+Myponga	596	471	4	0
+Mylor	957	759	5	0
+Murray Bridge	880	1273	6	0
+Mount Torrens	1125	959	4	0
+Mount Pleasant	1225	1049	5	0
+Mount Compass	653	620	5	0
+Mount Barker	933	867	7	0
+Mitcham	1021	622	5	0
+Milang	592	971	5	0
+Middleton	490	704	5	0
+Meningie	314	1340	5	0
+Meadows	820	762	5	0
+Marion	996	553	6	0
+Mannum	1085	1303	5	0
+Mallala	1563	510	5	0
+Macclesfield	828	836	5	0
+Lyndoch	1399	891	5	0
+Lobethal	1095	875	5	0
+Littlehampton	958	864	5	0
+Lewiston	1396	591	5	0
+Lenswood	1082	833	4	0
+Laura	2815	302	4	0
+Kingston Park	962	516	4	0
+Kersbrook	1217	851	5	0
+Karoonda	906	1893	4	0
+Kapunda	1661	916	5	0
+Kanmantoo	930	1013	4	0
+Jamestown	2795	605	5	0
+Ironbank	950	683	4	0
+Houghton	1171	762	4	0
+Hindmarsh Island	490	868	5	0
+Heathfield	972	717	5	0
+Happy Valley	917	533	6	0
+Hamley Bridge	1642	681	4	0
+Hahndorf	971	808	5	0
+Gumeracha	1176	885	5	0
+Greenock	1543	927	5	0
+Grange	1098	490	6	0
+Goolwa	498	782	5	0
+Gladstone	2733	357	5	0
+Gawler	1397	749	7	0
+Freeling	1546	809	5	0
+Eudunda	1823	1084	5	0
+Encounter Bay	426	601	6	0
+Elizabeth	1280	670	5	0
+Echunga	896	796	5	0
+Darlington	968	555	5	0
+Crystal Brook	2647	210	5	0
+Craigburn Farm	960	605	5	0
+Crafers	1011	716	5	0
+Cockatoo Valley	1375	837	4	0
+Clare	2167	611	5	0
+Charleston	1083	900	4	0
+Campbelltown	1117	667	6	0
+Callington	880	1041	4	0
+Cadell	1961	1764	4	0
+Burra	2328	928	5	0
+Brighton	982	524	5	0
+Bridgewater	986	766	5	0
+Birdwood	1182	965	5	0
+Bedford Park	978	568	5	0
+Beaumont	1051	662	5	0
+Balhannah	1009	826	5	0
+Balaklava	1855	411	5	0
+Auburn	1973	685	4	0
+Angaston	1499	1046	5	0
+Aldgate	983	733	5	0
+Adelaide	1071	599	9	0
+Seacliff	965	523	5	0
+Tintinara	113	2056	4	0
+Renmark West	1835	2710	5	0
+Renmark North	1874	2713	4	0
+Renmark	1823	2747	6	0
+Pinnaroo	738	2912	5	0
+Monash	1762	2561	5	0
+Loxton	1550	2569	6	0
+Loveday	1717	2433	4	0
+Lameroo	671	2517	5	0
+Kingston	1767	2350	5	0
+Berri	1719	2600	6	0
+Barmera	1744	2461	5	0
+Klemzig	1121	636	6	0
+Blair Athol	1141	597	6	0
+Athelstone	1130	700	6	0
+Medindie	1104	605	5	0
+Goolwa Beach	483	767	5	0
+Goolwa South	485	781	5	0
+Parkside	1055	613	6	0
+Adelaide Hills	1089	707	7	0
+Joslin	1100	627	5	0
+Goolwa North	509	813	5	0
+Riverglades	901	1302	5	0
+Gawler Belt	1422	728	5	0

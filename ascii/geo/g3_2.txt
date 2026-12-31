@@ -1,0 +1,93 @@
+FCT	Kaduna State	Kano State	Katsina State	Nasarawa State	Niger State	Plateau State	Zamfara State
+Zungeru	807	152	7	5
+Zonkwa	785	2291	0	1
+Zaria	2111	1723	9	1
+Wushishi	730	73	0	5
+Wudil	2809	2844	7	2
+Vom	729	2791	6	6
+Tudun Wada	2248	2401	0	2
+Tegina	1071	191	7	5
+Sumaila	2530	2956	0	2
+Suleja	181	1179	8	5
+Soba	1981	2057	6	1
+Sauri	2727	784	6	7
+Sarkin Pawa	1021	1112	0	5
+Sabuwa	2174	1121	0	3
+Rogo	2552	1823	0	2
+Riyom	637	2757	0	6
+Ririwai	1740	2741	0	2
+Rimin Gado	2967	2248	0	2
+Rano	2557	2581	6	2
+Saminaka	1412	2687	0	1
+Paiko	437	634	0	5
+Minna	615	548	8	5
+Mando	1717	567	6	1
+Malumfashi	2789	1621	7	3
+Makera	1471	1410	0	1
+Makarfi	2377	1881	0	1
+Maikunkele	684	479	0	5
+Maigana	2027	1938	0	1
+Madobi	2777	2288	0	2
+Madala	104	1213	6	0
+Lere	1386	2573	7	1
+Lemu	396	28	0	5
+Lapai	44	571	6	5
+Kwoi	457	2007	0	1
+Kuta	869	710	6	5
+Kusheriki	1537	437	6	5
+Kura	2772	2426	6	2
+Kumbotso	2890	2503	0	2
+Kujama	1458	1638	6	1
+Kiru	2702	2135	0	2
+Kibiya	2528	2661	6	2
+Kauru	1576	2151	0	1
+Karaye	2784	2015	0	2
+Kankara	2931	1411	6	3
+Kajuru	1323	1685	6	1
+Kagoro	608	2390	7	1
+Kagarko	491	1698	0	1
+Kagara	1187	255	0	5
+Kafur	2646	1691	0	3
+Kafanchan	581	2293	7	1
+Kaduna	1526	1439	9	1
+Kachia	873	1954	7	1
+Kabo	2856	2170	0	2
+Jos	928	2892	9	6
+Ikara	2175	2225	0	1
+Igabi	1806	1714	6	1
+Hunkuyi	2267	1649	6	1
+Gwarzo	2916	1934	6	2
+Gwantu	229	2458	0	1
+Gora	2913	1665	6	3
+Giwa	2316	1450	0	1
+Garun Malam	2686	2370	0	2
+Garko	2650	2803	0	2
+Funtua	2524	1312	8	3
+Faskari	2721	1030	0	3
+Dutsen Wai	1850	2199	7	1
+Dawakin Kudu	2837	2597	0	2
+Dan Sadau	2296	495	6	7
+Danja	2377	1561	6	3
+Dan Gora	2535	2152	6	2
+Dandume	2459	1126	0	3
+Tsafe	2958	921	6	7
+Bwari	280	1380	0	0
+Burumburum	2391	2723	6	1
+Bunkure	2699	2541	0	2
+Bukuru	794	2864	6	6
+Bokkos	299	2995	6	6
+Sofo-Birnin-Gwari	2015	780	7	1
+Birnin Gwari	1664	540	0	1
+Bida	80	10	8	5
+Bebeji	2668	2262	6	2
+Bassa	942	2740	0	6
+Barkin Ladi	538	2893	0	6
+Bakori	2556	1424	6	3
+Badeggi	56	143	6	5
+Anchau	1962	2392	6	1
+Agaie	8	318	6	5
+Abuja	58	1495	9	0
+Gawu Babangida	278	993	0	5
+Sabon Wuse	334	1261	0	5
+Kaura	668	2458	0	1
+Karu	9	1661	0	4

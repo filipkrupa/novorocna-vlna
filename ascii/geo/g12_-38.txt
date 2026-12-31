@@ -1,0 +1,50 @@
+Arizona	Utah
+Colorado City	990	1024	6	0
+Fredonia	946	1473	5	0
+Grand Canyon	54	1861	5	0
+Grand Canyon Village	46	1846	5	0
+Kaibito	597	2926	5	0
+Moenkopi	111	2778	5	0
+Page	915	2544	6	0
+Tuba City	135	2760	6	0
+Annabella	2709	1940	5	1
+Apple Valley	1090	876	4	1
+Aurora	2922	2066	5	1
+Beaver	2277	1359	5	1
+Cedar City	1677	938	7	1
+Central	1417	376	4	1
+Central Valley	2704	1901	4	1
+Circleville	2172	1730	4	1
+Elsinore	2683	1852	5	1
+Enoch	1773	976	6	1
+Enterprise	1574	281	5	1
+Escalante	1770	2398	5	1
+Fillmore	2969	1676	5	1
+Hildale	1004	1033	5	1
+Hurricane	1175	710	6	1
+Ivins	1169	321	6	1
+Junction	2237	1780	4	1
+Kanab	1047	1474	6	1
+LaVerkin	1201	730	6	1
+Leeds	1239	641	5	1
+Loa	2403	2357	4	1
+Milford	2397	989	5	1
+Minersville	2214	1076	5	1
+Monroe	2630	1879	5	1
+Orderville	1276	1362	4	1
+Panguitch	1823	1564	5	1
+Paragonah	1886	1225	4	1
+Parowan	1842	1172	5	1
+Richfield	2772	1916	6	1
+Saint George	1104	416	7	1
+Salina	2958	2140	5	1
+Santa Clara	1133	346	6	1
+Springdale	1189	1001	4	1
+Toquerville	1253	715	5	1
+Tropic	1625	1918	4	1
+Virgin	1208	812	4	1
+Washington	1131	492	7	1
+Beaver Dam	899	67	5	0
+Dammeron Valley	1305	329	5	1
+LeChee	862	2559	5	0
+Centennial Park	954	1019	5	0

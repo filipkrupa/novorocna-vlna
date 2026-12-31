@@ -1,0 +1,98 @@
+Ceará	Rio Grande do Norte
+Viçosa	6	1056	5	1
+Upanema	358	1742	6	1
+Umarizal	9	1186	6	1
+Tibau	1163	1748	6	1
+Taboleiro Grande	70	955	5	1
+Tabuleiro do Norte	753	869	7	0
+Severiano Melo	223	1042	6	1
+São Tomé	27	2925	6	1
+São Rafael	198	2113	6	1
+São João do Jaguaribe	729	726	6	0
+São Gonçalo do Amarante	2393	32	7	0
+São Bento do Norte	934	2962	5	1
+Santana do Matos	43	2344	6	1
+Russas	1060	1024	7	0
+Rodolfo Fernandes	212	940	6	1
+Riacho da Cruz	64	1054	5	1
+Redenção	1774	269	7	0
+Quixeré	926	1011	7	0
+Potiretama	276	844	6	0
+Pindoretama	1973	695	7	0
+Pendências	740	2278	6	1
+Pedro Avelino	478	2612	6	1
+Pedra Preta	418	2895	5	1
+Paraú	226	1899	6	1
+Palmácia	1850	154	6	0
+Palhano	1255	1041	6	0
+Pacoti	1775	77	6	0
+Pacatuba	2016	380	7	0
+Pacajus	1827	539	7	0
+Olho d'Água do Borges	44	1294	6	1
+Ocara	1509	403	7	0
+Mulungu	1694	4	6	0
+Morada Nova	893	627	7	0
+Monte Alegre	110	2699	6	1
+Mossoró	812	1656	8	1
+Maranguape	2109	314	8	0
+Maracanaú	2123	374	8	0
+Macau	885	2366	7	1
+Limoeiro do Norte	854	902	7	0
+Lajes	300	2755	6	1
+Jandaíra	644	2872	6	1
+Jaguaruana	1166	1219	7	0
+Jaguaribe	109	378	7	0
+Jaguaribara	540	537	6	0
+Jaguaretama	387	233	6	0
+Itaú	160	1007	6	1
+Itapiúna	1436	78	7	0
+Itaitinga	2031	472	7	0
+Itaiçaba	1326	1178	6	0
+Iracema	188	694	6	0
+Ipanguaçu	492	2141	6	1
+Icapuí	1287	1645	7	0
+Ibicuitinga	1026	361	6	0
+Ibaretama	1179	177	6	0
+Horizonte	1902	514	7	0
+Guaramiranga	1737	67	6	0
+Guamaré	893	2680	6	1
+Guaiúba	1960	363	7	0
+Grossos	1020	1845	6	1
+Governador Dix-Sept Rosado	541	1479	6	1
+Galinhos	909	2725	5	1
+Fortim	1548	1203	6	0
+Fortaleza	2283	457	9	0
+Fernando Pedroza	303	2469	5	1
+Felipe Guerra	403	1302	6	1
+Eusébio	2110	549	7	0
+Chorozinho	1700	502	7	0
+Caucaia	2264	347	8	0
+Cascavel	1867	758	7	0
+Carnaubais	662	2166	6	1
+Caraúbas	207	1443	7	1
+Capistrano	1530	99	6	0
+Porto do Mangue	932	2218	6	1
+Caiçara do Norte	937	2950	6	1
+Bodó	12	2587	5	1
+Beberibe	1820	869	7	0
+Baturité	1671	115	7	0
+Barreira	1713	357	7	0
+Baraúna	920	1383	7	1
+Campo Grande	136	1690	6	1
+Areia Branca	1044	1863	7	1
+Aracoiaba	1629	186	7	0
+Aracati	1438	1230	7	0
+Aquiraz	2099	609	7	0
+Apodi	336	1201	7	1
+Angicos	334	2399	6	1
+Alto Santo	479	728	6	0
+Alto do Rodrigues	712	2238	6	1
+Afonso Bezerra	502	2494	6	1
+Açu	423	2091	7	1
+Acarape	1776	292	6	0
+Banabuiú	690	79	6	0
+Itajá	356	2129	6	1
+São Francisco do Oeste	25	848	6	1
+Serra do Mel	830	1971	6	1
+Triunfo Potiguar	133	1811	5	1
+São Francisco do Oeste	1	829	0	1

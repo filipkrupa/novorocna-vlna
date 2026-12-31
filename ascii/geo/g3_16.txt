@@ -1,0 +1,7 @@
+Bari	Sanaag
+Qandala	2472	1873	6	0
+Las Khorey	2159	197	6	1
+Iskushuban	1284	2230	6	0
+Caluula	2966	2757	6	0
+Bosaso	2284	1182	7	0
+Bandarbeyla	494	2812	6	0

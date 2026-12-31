@@ -1,0 +1,56 @@
+Hormozgan	Kerman	Sistan and Baluchestan
+Mīāndeh	1563	825	5	1
+Sahlāvar	863	655	5	1
+Nowdezh	527	457	6	1
+Gabrānī	1	83	5	0
+Zīārat ‘Alī	743	226	5	0
+Zehkalūt	792	1588	6	1
+Tombānū	140	36	5	0
+Seh Gel	370	173	5	0
+Sarjū’īyeh	437	240	6	0
+Narmāshīr	1952	1698	6	1
+Rāyen	2598	439	6	1
+Raḩmatābād	1645	2060	6	1
+Qal‘eh Ganj	524	881	0	1
+Rūdān	442	192	7	0
+Noşratābād	2859	2981	6	2
+Noşratābād	2900	2983	6	2
+Moḩammadābād	1669	2073	0	1
+Mīnāb	131	87	7	0
+Manūjān	399	497	6	1
+Mand-e Bālā	120	2561	5	2
+Sardang-e Komīz	388	228	5	0
+Kharājī	403	237	6	0
+Kork-e ‘Olyā	2156	1489	4	1
+Kardar	79	40	5	0
+Hanzā	2301	190	5	1
+Ḩājjī Khādemī	231	45	5	0
+Gūrzang	96	26	5	0
+Fāryāb	1099	232	6	1
+Fahraj	1950	1885	6	1
+Dowlatābād-e Anşārī	1931	1458	5	1
+Dowlatābād-e Esfandaqeh	1716	142	6	1
+Dom Shahr	270	13	5	0
+Do Boneh	1574	792	5	1
+Arjomand	1912	1732	4	1
+Darb-e Behesht	2236	332	6	1
+Bī Kāh	355	178	6	0
+Berenţīn	283	224	6	0
+Baravāt	2066	1405	7	1
+Bam	2106	1357	7	1
+‘Anbarābād	1476	848	6	1
+‘Abbāsābād-e Sardār	1683	2079	6	1
+Zehūkī	77	64	6	0
+Sūleqān	134	65	5	0
+Pūlād-e Qāsemī	131	57	5	0
+Dowlatābād	1601	808	6	1
+Deh Pīsh-e Soflá	1558	764	5	1
+Golbāf	2885	730	6	1
+Now Band	263	32	5	0
+Eslāmābād	384	162	6	0
+Jīroft	1678	741	8	1
+Rūdbār	1029	996	0	1
+Shamsābād	439	903	5	1
+Sarrās	489	518	5	1
+Kahnūj	940	700	7	1
+Galmūrtī	482	2447	6	2

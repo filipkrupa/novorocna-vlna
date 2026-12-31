@@ -1,0 +1,20 @@
+Gansu	Qinghai
+Zongjia	252	949	0	1
+Xuji	1349	1833	0	1
+Yangkang	1683	2750	0	1
+Yanchiwan	2982	114	0	0
+Xireg	919	2445	0	1
+Xarag	400	2183	0	1
+Serh	949	2375	0	1
+Reshui	220	2169	0	1
+Qagan Us	397	2012	0	1
+Nomhon	371	408	0	1
+Karmar	1362	2836	0	1
+Tongpu	983	2500	0	1
+Zongwulong	1385	1350	0	1
+Hoit Taria	1352	750	0	1
+Gahe	2800	1633	0	1
+Delingha	1376	1375	0	1
+Keluke	1321	1135	0	1
+Longmen	1878	2923	0	1
+Yanglong	2808	2434	5	1

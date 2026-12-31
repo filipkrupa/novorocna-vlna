@@ -1,0 +1,24 @@
+Abu Dhabi	Al Daayen	Al Khor	Al Wakrah	Al-Shahaniya	Baladiyat ad Dawhah	Baladiyat ar Rayyan	Hormozgan	Madinat ash Shamal	Umm Salal
+Ar Ruways	110	1731	7	0
+Rostāq	2887	2863	4	7
+Gerzeh	2740	2960	5	7
+Bandar-e Chīrū’īyeh	2715	2734	4	7
+Umm Şalāl Muḩammad	1415	406	7	9
+Umm Şalāl ‘Alī	1470	398	0	9
+Musay‘īd	992	551	6	3
+Umm Ghuwaylīnah	1587	150	7	4
+Nu‘ayjah	1246	532	7	5
+Mu‘aydhir Rawḑat Rāshid	1262	397	7	6
+Madīnat ash Shamāl	2129	201	6	8
+Az̧ Z̧a‘āyin	1577	483	7	1
+Ash Shīḩānīyah	1371	223	6	4
+Ar Ruways	2140	215	5	8
+Ar Rayyān	1292	424	8	6
+Al Wukayr	1151	537	6	3
+Al Wakrah	1172	603	7	3
+Al Khawr	1684	506	6	2
+Al Jumaylīyah	1611	91	5	4
+Al Ghuwayrīyah	1829	246	5	2
+Doha	1285	531	8	5
+Fuwayriţ	2026	370	5	8
+Lusail	1418	508	8	1

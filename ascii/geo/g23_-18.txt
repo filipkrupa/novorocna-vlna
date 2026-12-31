@@ -1,0 +1,4 @@
+Avannaata	Qeqertalik
+Qeqertarsuaq	247	463	5	1
+Ilulissat	220	2901	6	0
+Uummannaq	1674	1875	5	0

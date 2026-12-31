@@ -1,0 +1,9 @@
+Central Province	Central Region	Eastern Province
+Mchinji	1202	2880	7	1
+Sinda	790	1763	6	2
+Serenje	1767	235	7	0
+Petauke	759	1320	7	2
+Nyimba	443	815	6	2
+Katete	950	2083	7	2
+Chipata	1367	2650	8	2
+Chadiza	932	2439	6	2

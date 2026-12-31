@@ -1,0 +1,7 @@
+Kamchatka
+Vilyuchinsk	1932	2406	7	0
+Yelizovo	2189	2383	7	0
+Ust’-Bol’sheretsk	1826	283	0	0
+Petropavlovsk-Kamchatsky	2064	2628	8	0
+Paratunka	1962	2257	5	0
+Ozernovskiy	496	501	5	0

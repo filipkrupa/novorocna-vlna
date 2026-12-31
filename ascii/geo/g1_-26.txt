@@ -1,0 +1,193 @@
+Antioquia	Caldas Department	Cauca Department	Chocó	Huila Department	Quindío Department	Risaralda Department	Tolima Department	Valle del Cauca Department
+Zarzal	1396	1929	7	8
+Yuto	2531	1364	0	3
+Yumbo	582	1509	7	8
+Yotoco	860	1617	6	8
+Viterbo	2063	2128	6	1
+Villavieja	221	2781	5	4
+Villa Rica	175	1538	0	2
+Villamaría	2045	2488	7	1
+Villahermosa	2031	2884	6	7
+Vijes	699	1558	6	8
+Versalles	1575	1801	5	8
+Venecia	2963	2262	6	0
+Valparaíso	2615	2376	5	0
+Valle de San Juan	1199	2883	5	7
+Ulloa	1703	2262	5	8
+Tuluá	1085	1805	8	8
+Trujillo	1213	1681	6	8
+Toro	1610	1922	6	8
+Tello	67	2862	6	4
+Tarso	2865	2178	5	0
+Támesis	2665	2287	6	0
+Tadó	2264	1438	6	3
+Supía	2452	2349	7	1
+Sonsón	2711	2689	7	0
+Sipí	1653	1357	4	3
+Sevilla	1265	2068	7	8
+Santuario	2073	2037	6	6
+Santa Rosa de Cabal	1869	2378	7	6
+Santa Rita	2186	1528	0	3
+Santander de Quilichao	10	1515	7	2
+Santa Isabel	1714	2902	0	7
+Santa Bárbara	2875	2433	6	0
+San Pedro	994	1771	6	8
+San Luis	1133	2905	6	7
+San José del Palmar	1896	1766	5	3
+San José	2081	2208	5	1
+San Francisco	2964	2898	0	0
+San Antonio	914	2520	6	7
+Salgar	2965	2035	6	0
+Salento	1638	2430	6	5
+Saldaña	929	2985	6	7
+Salamina	2407	2513	6	1
+Rovira	1239	2760	7	7
+Roncesvalles	1011	2395	6	7
+Roldanillo	1414	1847	7	8
+Risaralda	2164	2233	6	1
+Riosucio	2421	2297	6	1
+Riofrío	1158	1712	6	8
+Rioblanco	530	2355	6	7
+Restrepo	822	1477	6	8
+Quinchía	2339	2270	7	6
+Quimbaya	1624	2237	7	5
+Quibdó	2692	1342	8	3
+Puerto Tejada	232	1582	7	2
+Puerto Meluk	2193	1050	0	3
+Pueblorrico	2792	2159	6	0
+Pueblo Rico	2222	1970	6	6
+Pradera	420	1758	7	8
+Playarrica	1057	2590	6	7
+Planadas	197	2355	7	7
+Pizarro	1955	636	6	3
+Pijao	1334	2296	6	5
+Pie de Pató	2516	1026	5	3
+Pereira	1814	2305	8	6
+Pensilvania	2383	2839	6	1
+Payandé	1298	2903	7	7
+Palocabildo	2117	2983	6	7
+Palmira	535	1702	8	8
+Palestina	2021	2378	6	1
+Paimandó	2483	1260	0	3
+Padua	2134	2860	7	7
+Padilla	224	1687	6	2
+Pácora	2527	2541	6	1
+Ortega	934	2780	6	7
+Obando	1575	2026	6	8
+Nuquí	2713	729	5	3
+Nóvita	1955	1393	5	3
+Neira	2166	2480	7	1
+Natagaima	621	2906	7	7
+Nariño	2609	2823	5	0
+Murillo	1874	2828	5	7
+Montenegro	1566	2250	7	5
+Montebello	2948	2472	5	0
+Mistrató	2296	2116	6	6
+Miranda	250	1772	7	2
+Marulanda	2284	2740	5	1
+Marsella	1937	2262	6	6
+Marquetalia	2297	2945	6	1
+Marmato	2475	2400	5	1
+Manzanares	2254	2846	6	1
+Manizales	2067	2493	8	1
+Managrú	2335	1273	0	3
+Lloró	2498	1452	5	3
+Líbano	1922	2938	7	7
+La Virginia	1900	2117	7	6
+La Victoria	1525	1961	6	8
+La Unión	2974	2638	7	0
+La Unión	1533	1897	7	8
+La Tebaida	1452	2213	7	5
+Ánimas	2281	1370	0	3
+La Pintada	2749	2394	6	0
+La Merced	2402	2115	6	6
+La Cumbre	651	1430	0	8
+La Celia	2004	1997	6	6
+Junín	1783	2983	6	7
+Jericó	2792	2214	6	0
+Jardín	2599	2180	6	0
+Jamundí	262	1460	7	8
+Istmina	2160	1314	6	3
+Ibagué	1436	2797	9	7
+Hispania	2799	2093	5	0
+Herveo	2080	2824	6	7
+Guática	2316	2202	6	6
+Guachené	133	1607	0	2
+Guacarí	764	1668	7	8
+Ginebra	725	1733	6	8
+Génova	1317	2233	6	5
+Gaitania	150	2183	6	7
+Frías	2030	2991	5	7
+Fresno	2153	2964	6	7
+Florida	324	1766	7	8
+Filandia	1674	2342	6	5
+Filadelfia	2297	2438	6	1
+El Dovio	1508	1764	6	8
+El Cerrito	685	1688	7	8
+El Carmen	2888	2836	5	3
+El Cairo	1763	1779	5	8
+El Águila	1908	1958	6	8
+Dosquebradas	1837	2331	8	6
+Darien	931	1515	6	8
+Dagua	657	1311	6	8
+Coyaima	799	2805	6	7
+Corinto	173	1737	7	2
+Córdoba	1391	2313	6	5
+Condoto	2092	1350	6	3
+Coello	1403	2706	6	7
+Circasia	1619	2364	7	5
+Chinchiná	1983	2395	7	1
+Chaparral	724	2516	7	7
+Cértegui	2371	1396	5	3
+Casabianca	2080	2879	6	7
+Cartago	1745	2088	8	8
+Caramanta	2548	2356	5	0
+Candelaria	408	1652	7	8
+Caloto	36	1592	6	2
+Calimita	917	1500	0	8
+Cali	431	1480	9	8
+Calarcá	1529	2360	7	5
+Cajamarca	1442	2571	6	7
+Caicedonia	1333	2174	7	8
+Bugalagrande	1211	1843	6	8
+Guadalajara de Buga	901	1702	8	8
+Buenos Aires	14	1354	5	2
+Buenavista	1360	2262	5	5
+Buenaventura	880	969	8	8
+Buenaventura	583	1000	8	8
+Bolívar	1338	1816	6	8
+Beté	2995	1219	0	3
+Betania	2746	2022	6	0
+Belén de Umbría	2202	2132	7	6
+Belalcázar	1995	2188	6	1
+Baraya	153	2947	6	4
+Balboa	1949	2043	5	6
+Bagadó	2411	1585	6	3
+Ataco	591	2618	6	7
+Armenia	1537	2327	8	5
+Argelia	2731	2857	5	0
+Argelia	1727	1879	5	8
+Aranzazu	2271	2510	6	1
+Apía	2107	2058	6	6
+Anzoátegui	1631	2905	5	7
+Ansermanuevo	1797	2005	6	8
+Anserma	2333	2209	7	6
+Andes	2656	2120	6	0
+Andalucía	1170	1833	6	8
+Anaime	1396	2555	7	7
+Alcalá	1675	2218	6	8
+Aipe	222	2763	6	4
+Aguadas	2612	2544	7	1
+Abejorral	2789	2573	6	0
+Laureles	1259	2677	5	7
+Campo Alegre	189	2296	5	7
+Santiago Pérez	398	2395	5	7
+Génova	1208	2211	0	5
+La Cumbre	723	1979	5	8
+Fredonia	2926	2329	6	0
+Ciudad Bolívar	2854	1975	7	0
+El Cantón de San Pablo	2339	1269	5	3
+Santa Genoveva de Docordó	1258	635	5	3
+Anserma	2234	2215	0	1
+La Merced	2399	2453	0	1
+El Carmen de Atrato	2899	1858	0	3

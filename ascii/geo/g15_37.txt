@@ -1,0 +1,18 @@
+East Aimak	East Gobi Aymag	Hentiy	Sühbaatar
+Ulaandel	1364	2577	0	3
+Shireet	727	1356	0	3
+Sergelen	1200	817	0	3
+Ovoot	304	2850	0	3
+Hongor	800	200	5	1
+Hongor	135	2684	0	3
+Haylaastay	1771	2882	0	3
+Havirga	667	2083	0	3
+Hatavch	1167	1950	0	3
+Hanhöhiy	2617	1133	0	3
+Dzüünbulag	1383	1183	0	3
+Dundbürd	2946	498	0	2
+Berh	2783	167	6	2
+Bayasgalant	1983	1050	0	3
+Javhlant	2783	1117	0	2
+Bayan	2917	1950	0	0
+Baruun-Urt	1681	2279	6	3

@@ -1,0 +1,75 @@
+Bengkulu	Jambi	Riau	West Sumatra
+Tiku	2604	923	0	3
+Muara Siberut	1402	211	0	3
+Tanjungpati	2840	1680	0	3
+Tanjunggadang	2222	2198	0	3
+Tanjunggadang	2699	1738	0	3
+Tanjungampalu	2378	1825	0	3
+Teluk Kuantan	2472	2581	0	2
+Talawi	2403	1740	0	3
+Tabing	2128	1343	0	3
+Surian	1744	1881	0	3
+Sungai Penuh	944	2391	8	1
+Sungailimau	2484	1062	0	3
+Semurup	1008	2369	0	1
+Sumpur Kudus	2558	1909	0	3
+Sulitair	2387	1648	0	3
+Solok	2199	1657	7	3
+Singkarak	2309	1603	0	3
+Sijunjung	2300	1977	7	3
+Saruaso	2517	1638	0	3
+Sarilamak	2850	1664	0	3
+Peranap	2455	2984	0	2
+Payakumbuh	2784	1633	8	3
+Pasarkuok	1559	1622	0	3
+Pasarbaru	1695	1510	0	3
+Parit Malintang	2380	1279	0	3
+Pariaman	2381	1120	7	3
+Palembaian	2817	1233	0	3
+Painan	1648	1574	0	3
+Padangpanjang	2544	1405	7	3
+Padang	2051	1354	9	3
+Mukomuko	431	2112	0	0
+Muara Lembu	2619	2340	0	2
+Muaralabuh	1538	2023	0	3
+Muaro	2336	1958	0	3
+Matur	2721	1288	0	3
+Maninjau	2699	1227	0	3
+Lubuk Jambi	2348	2468	0	2
+Lubukgadang	1475	2273	0	3
+Lubuk Basung	2675	1065	0	3
+Lubukbergalung	2039	1400	0	3
+Lubukalung	2317	1319	0	3
+Kotabaru	1898	2760	0	3
+Kambang	1310	1721	0	3
+Cerenti	2491	2869	0	2
+Bukittinggi	2691	1371	8	3
+Bonjol	2982	1227	0	3
+Batusangkar	2539	1611	0	3
+Baso	2719	1454	0	3
+Baserah	2554	2744	0	2
+Alahanpanjang	1925	1794	0	3
+Pauhambar	2345	1213	0	3
+Lubukalung	2314	1286	0	3
+Sungaisarik	2426	1225	0	3
+Kampungladang	2458	1170	0	3
+Kotatua	2655	1362	0	3
+Guguk	2861	1553	0	3
+Salimpaung	2648	1549	0	3
+Sungayang	2592	1597	0	3
+Simabur	2536	1528	0	3
+Rambatan	2508	1545	0	3
+Gunung Talang	2094	1627	0	3
+Kumanis	2450	1831	0	3
+Tanjungampalu	2361	1828	0	3
+Kototujuh	2364	1889	0	3
+Sirukam	2113	1760	0	3
+Tanjung Mas	2503	1773	0	3
+Mandarahan	1204	1829	0	3
+Rantau Ambacang	1602	2919	0	1
+Siulak Deras Mudik	1105	2300	0	1
+Pulau Punjung	2041	2500	0	3
+Siulak	1053	2334	0	1
+Tuapejat	972	589	6	3
+Arosuka	2048	1621	0	3
+Padang Aro	1473	2264	0	3

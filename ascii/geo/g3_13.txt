@@ -1,0 +1,36 @@
+Amhara	Dikhil	Dire Dawa	Oromiya	Āfar
+Gâlâfi	2716	2836	5	1
+Koûta Boûyya	2016	2962	5	1
+Were Īlu	1590	438	7	0
+Weldiya	2828	592	8	0
+Sheno	329	293	7	3
+Sendafa	152	23	7	3
+Robit	995	897	7	0
+Mīlē	2422	1763	7	4
+Mī’ēso	235	1756	7	3
+Mersa	2667	650	7	0
+Mehal Mēda	1312	659	7	0
+Logīya	2726	1980	7	4
+Kemisē	1717	870	7	0
+Kombolcha	2082	743	8	0
+Kara K’orē	1422	935	6	0
+Hīrna	217	2100	7	3
+Hāyk’	2300	683	7	0
+Harbu	1920	787	7	0
+Gawanē	1167	1647	6	4
+Dubti	2733	2082	7	4
+Dire Dawa	593	2866	8	2
+Dessie	2133	633	8	0
+Deder	312	2443	7	3
+Debre Sīna	848	760	6	0
+Debre Birhan	680	533	8	0
+Sifra	2605	1017	7	4
+Chelenko	397	2561	7	3
+Batī	2192	1017	7	0
+Āt’aye	1350	936	7	0
+Āsbe Teferī	86	1867	7	3
+Asaita	2568	2439	7	4
+‘Alem Ketema	1083	33	7	0
+Abomsa	983	983	7	0
+Samara	2793	2006	7	4
+Kobo	1028	853	7	0

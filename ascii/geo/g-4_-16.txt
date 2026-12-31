@@ -1,0 +1,28 @@
+Bahia	Maranhão	Piauí	Tocantins
+Santa Filomena	2888	2078	6	2
+Morros	2553	1700	6	1
+Monte Alegre do Piauí	2246	2696	6	2
+Barreiras do Piauí	2077	2523	5	2
+Lizarda	2406	1327	5	3
+Gilbués	2168	2656	6	2
+Alto Parnaíba	2889	2070	6	1
+Aparecida do Rio Negro	2048	28	6	3
+Rio Sono	2656	98	6	3
+Ponte Alta do Tocantins	1256	464	6	3
+Pindorama do Tocantins	861	421	6	3
+Natividade	291	272	0	3
+Novo Jardim	180	1374	5	3
+Formosa do Rio Preto	952	2807	7	0
+Dianópolis	372	1179	7	3
+Corrente	1557	2838	7	2
+Rio da Conceição	600	1117	5	3
+Chapada da Natividade	387	250	5	3
+Cristalândia do Piauí	1349	2814	6	2
+Almas	426	830	6	3
+Lagoa do Tocantins	1622	449	5	3
+Porto Alegre do Tocantins	391	951	5	3
+Santa Tereza do Tocantins	1718	192	5	3
+São Félix do Tocantins	1832	1341	5	3
+Mateiros	1453	1579	5	3
+Novo Acordo	2037	323	6	3
+São Gonçalo do Gurguéia	1970	2697	5	2

@@ -1,0 +1,51 @@
+Cochabamba	La Paz Department	Oruro	Puno
+Vinto	609	2683	7	0
+Viloco	1050	1450	5	1
+Viacha	1350	700	7	1
+Eucaliptus	417	1483	5	1
+Tiquipaya	662	2784	7	0
+Tiahuanaco	1448	320	5	1
+Tarata	391	2979	6	0
+Sorata	2227	350	5	1
+Sipe Sipe	546	2643	7	0
+Santiváñez	454	2754	5	0
+San Pedro	1763	149	6	1
+San Pablo de Tiquina	1782	157	5	1
+Sacaba	602	2962	8	0
+Quime	1017	1783	5	1
+Quillacollo	608	2722	8	0
+Pucarani	1600	522	6	1
+Patacamaya	764	1086	6	1
+Oruro	28	1907	8	2
+Morochata	765	2468	4	0
+Mocomoco	2544	2	6	1
+Mecapaca	1332	982	6	1
+Mapiri	2750	833	5	1
+La Paz	1500	850	9	1
+Laja	1467	617	6	1
+Lahuachaca	623	1325	5	1
+Irpa Irpa	283	2733	5	0
+Independencia	916	2182	0	0
+Huatajata	1791	300	5	1
+Huarina	1809	399	5	1
+Guanay	2502	1117	0	1
+Curahuara de Carangas	157	591	5	2
+Coroico	1806	1270	5	1
+Coripata	1700	1400	5	1
+Campamento Colquiri	608	1875	6	1
+Calchani	677	2309	5	0
+Colcapirhua	614	2762	7	0
+Cochabamba	618	2840	9	0
+Chulumani	1591	1471	5	1
+Caranavi	2166	1434	7	1
+Capinota	289	2739	6	0
+Belen	633	1450	4	1
+Batallas	1700	467	5	1
+Amarete	2763	15	5	1
+Achocalla	1426	849	7	1
+Achacachi	1953	315	6	1
+El Alto	1496	839	9	1
+Tinicachi	1801	38	0	3
+Marcaja	1774	30	0	3
+San Miguel de Ollaraya	1780	9	0	3
+Anapia	1686	147	0	3

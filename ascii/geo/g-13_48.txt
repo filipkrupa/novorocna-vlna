@@ -1,0 +1,203 @@
+New South Wales	Victoria
+Yinnar South	617	2383	4	1
+Yinnar	677	2329	5	1
+Yea	1789	1428	5	1
+Yarrawonga	2981	2000	6	1
+Yarram	435	2676	5	1
+Yarragon	795	2061	5	1
+Yackandandah	2686	2840	5	1
+Woodend	1645	529	6	1
+Wonthaggi	394	1594	6	1
+Wodonga	2878	2888	7	1
+Willow Grove	917	2200	4	1
+Warragul	841	1931	7	1
+Wangaratta	2642	2321	7	1
+Wandong	1628	1032	5	1
+Wallington	774	512	5	1
+Wallan	1584	979	6	1
+Wahgunyah	2988	2397	5	1
+Violet Town	2364	1715	5	1
+Ventnor	532	1174	5	1
+Tylden	1674	406	4	1
+Tyers	851	2480	5	1
+Trentham	1611	322	5	1
+Traralgon South	710	2546	4	1
+Traralgon	805	2542	7	1
+Trafalgar	791	2153	6	1
+Torquay	669	326	6	1
+Toora	337	2328	4	1
+Toongabbie	950	2617	5	1
+Toolamba	2500	1350	5	1
+Tongala	2745	956	5	1
+Teesdale	967	50	5	1
+Tatura	2560	1230	6	1
+Tanjil South	883	2250	4	1
+Tallygaroopna	2750	1433	4	1
+Tallarook	1906	1100	4	1
+Stanhope	2553	983	5	1
+Shepparton	2620	1399	7	1
+Seymour	1973	1139	6	1
+Sedgwick	2117	317	4	1
+San Remo	475	1376	5	1
+Saint Leonards	829	718	5	1
+Rutherglen	2946	2462	5	1
+Rushworth	2413	1018	5	1
+Rosedale	845	2789	5	1
+Romsey	1649	743	6	1
+Rochester	2636	701	5	1
+Rhyll	536	1299	4	1
+Queenscliff	732	662	5	1
+Pyramid Hill	2944	115	4	1
+Pyalong	1887	852	4	1
+Puckapunyal	2005	1040	5	1
+Portarlington	885	656	5	1
+Porepunkah	2304	2910	5	1
+Poowong	657	1764	4	1
+Point Lonsdale	718	611	5	1
+Oxley	2550	2367	4	1
+Lancefield	1723	736	5	1
+Barwon Heads	726	489	5	1
+Numurkah	2912	1442	6	1
+North Wonthaggi	422	1593	5	1
+Newstead	1894	65	5	1
+Neerim South	983	1954	5	1
+Nagambie	2215	1154	5	1
+Myrtleford	2439	2724	5	1
+Murchison	2381	1217	5	1
+Mount Macedon	1600	584	5	1
+Mount Egerton	1367	100	4	1
+Morwell	765	2395	6	1
+Moriac	759	175	5	1
+Mooroopna	2600	1350	6	1
+Moolap	817	433	5	1
+Moe	822	2261	6	1
+Moama	2896	761	6	0
+Mirboo North	599	2161	5	1
+Milawa	2567	2433	4	1
+Merrijig	1900	2250	5	1
+Merrigum	2628	1132	4	1
+Meredith	1155	77	5	1
+Melbourne	1186	963	9	1
+Meeniyan	423	2019	5	1
+Marong	2267	133	5	1
+Mansfield	1948	2088	6	1
+Mandurang	2183	300	4	1
+Malmsbury	1811	385	5	1
+Maldon	2004	68	5	1
+Maffra	1029	2984	6	1
+Maddingley	1315	432	5	1
+Macedon	1580	562	5	1
+Lockwood	2189	158	5	1
+Lockington	2729	537	5	1
+Loch	631	1708	4	1
+Lethbridge	1034	136	5	1
+Leongatha	524	1947	6	1
+Leneva	2783	2900	5	1
+Kyneton	1756	451	6	1
+Kyabram	2687	1050	6	1
+Korumburra	568	1824	6	1
+Kinglake	1467	1340	5	1
+Kilmore	1704	953	6	1
+Katunga	2987	1469	5	1
+Jeeralang Junction	652	2413	4	1
+Inverloch	373	1723	6	1
+Inverleigh	898	51	5	1
+Invergordon	2833	1583	4	1
+Huntly	2335	334	5	1
+Hepburn	1683	133	4	1
+Heathcote	2078	708	5	1
+Healesville	1346	1517	6	1
+Harcourt	2000	260	5	1
+Greendale	1440	297	4	1
+Grantville	593	1530	5	1
+Gordon	1418	109	5	1
+Goornong	2384	507	4	1
+Glenrowan	2537	2224	5	1
+Glengarry	883	2567	5	1
+Gisborne	1511	594	6	1
+Geelong	853	361	8	1
+Garfield	910	1675	5	1
+Fulham	900	2983	5	1
+Frankston East	867	1133	7	1
+Foster	347	2201	5	1
+Flowerdale	1667	1333	4	1
+Flinders	526	1022	5	1
+Fish Creek	317	2083	5	1
+Fawkner	1283	967	6	1
+Euroa	2244	1571	5	1
+Eppalock	2148	461	4	1
+Elsternwick	1114	1002	6	1
+Elphinstone	1900	333	4	1
+Elmore	2505	611	5	1
+Eildon	1768	1913	5	1
+Echuca Village	2867	817	4	1
+Echuca	2859	752	6	1
+Drysdale	828	570	6	1
+Drouin	863	1858	6	1
+Daylesford	1659	143	5	1
+Darnum	812	2005	5	1
+Darley	1342	443	6	1
+Dalyston	433	1550	4	1
+Cowes	548	1239	6	1
+Corinella	586	1428	5	1
+Connewarre	733	400	5	1
+Congupna	2700	1433	4	1
+Clifton Springs	843	555	6	1
+Chiltern	2850	2608	5	1
+Chewton	1919	257	5	1
+Caulfield	1117	1023	6	1
+Castlemaine	1933	217	6	1
+Campbells Creek	1913	202	5	1
+Buln Buln	900	1933	4	1
+Bullengarook	1483	483	4	1
+Broadford	1797	1048	6	1
+Bright	2270	2960	5	1
+Boolarra	621	2275	5	1
+Bonnie Doon	1983	1867	4	1
+Bendigo	2242	280	8	1
+Benalla	2449	1984	6	1
+Bellbrae	667	267	5	1
+Beechworth	2642	2686	6	1
+Batesford	912	279	5	1
+Barnawartha	2896	2676	5	1
+Baranduda	2809	2954	5	1
+Bannockburn	951	169	6	1
+Bandiana	2852	2926	5	1
+Ballan	1400	229	5	1
+Bacchus Marsh	1327	438	7	1
+Axedale	2200	517	5	1
+Avenel	2099	1234	5	1
+Ascot	2300	333	5	1
+Anglesea	593	186	5	1
+Anakie	1083	250	4	1
+Alexandra	1809	1711	5	1
+Albury	2925	2924	6	0
+Aireys Inlet	536	104	5	1
+Laverton	1138	770	6	1
+Heyfield	1019	2786	5	1
+Mount Buller	1854	2437	5	1
+Jolimont	1183	985	5	1
+Phillip Island	517	1231	6	1
+Hopetoun Park	1307	501	5	1
+Burwood	1150	1119	6	1
+Balwyn North	1209	1094	7	1
+Caulfield South	1104	1026	6	1
+St Albans	1255	800	7	1
+Churchill	692	2414	6	1
+Killara	2860	2951	4	1
+Venus Bay	300	1822	5	1
+Cape Paterson	329	1621	5	1
+Coronet Bay	561	1446	5	1
+Indented Head	857	713	5	1
+Nathalia	2942	1204	5	1
+Yallourn North	839	2364	5	1
+Lockwood South	2156	158	5	1
+West Wodonga	2877	2852	6	1
+New Gisborne	1539	599	5	1
+St Helena	1310	1123	5	1
+Kooyong	1157	1036	5	1
+Moe South	787	2252	4	1
+Ocean Grove	742	519	6	1
+Aintree	1277	668	6	1
+Weir Views	1269	576	6	1
+Cobblebank	1294	602	5	1

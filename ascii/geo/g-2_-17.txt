@@ -1,0 +1,26 @@
+Maranhão	Pará	Tocantins
+Tucuruí	2234	1321	8	1
+São Sebastião do Tocantins	743	2800	6	2
+São João do Araguaia	642	2209	6	1
+Marabá	619	1868	8	1
+Jacundá	1553	1884	7	1
+Itupiranga	865	1673	7	1
+Araguatins	349	2889	7	2
+Buriti do Tocantins	685	2770	6	2
+Esperantina	657	2489	6	2
+Abel Figueiredo	1046	2607	6	1
+Bom Jesus do Tocantins	949	2391	6	1
+Brejo Grande do Araguaia	301	2587	6	1
+Breu Branco	1999	1493	7	1
+Carrasco Bonito	678	2965	5	2
+Goianésia do Pará	2158	1903	7	1
+Nova Ipixuna	1079	1923	6	1
+Novo Repartimento	1669	1204	7	1
+Pacajá	2162	362	7	1
+Palestina do Pará	258	2683	6	1
+Rondon do Pará	1224	2933	7	1
+São Domingos do Araguaia	462	2267	7	1
+São Pedro da Água Branca	915	2571	6	0
+Vila Nova dos Martírios	816	2860	6	0
+Novo Repartimento	1750	1054	0	1
+Breu Branco	2225	1431	0	1

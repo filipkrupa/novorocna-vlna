@@ -1,0 +1,5 @@
+Ha'il Region	Medina Region
+Sulţānah	493	586	9	1
+Khaybar	1713	280	0	1
+Madinah	469	614	9	1
+Ash Shamli	2858	1329	6	0

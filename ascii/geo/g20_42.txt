@@ -1,0 +1,8 @@
+Sakha
+Ulakhan-An	1301	2261	5	0
+Sinsk	1132	839	5	0
+Mokhsogollokh	1396	2938	6	0
+Kachikattsy	1321	2945	5	0
+Bulgunnyakhtakh	1300	2651	5	0
+Bestyakh	1371	2880	5	0
+Berdigestyakh	2098	702	6	0

@@ -1,0 +1,255 @@
+Azad Kashmir	Jammu and Kashmir	Punjab	Rajasthan
+Tarn Taran	1452	2928	7	2
+Talwandi Bhai	856	2930	6	2
+Rāmgarh	2508	2964	6	1
+Rām Dās	1967	2909	6	2
+Rāja Sānsi	1720	2801	6	2
+Patti	1281	2858	7	2
+Nawānshahr	2765	2528	6	1
+Nagrota	2801	2913	6	1
+Muktsar	474	2517	8	2
+Mudki	780	2881	6	2
+Malout	211	2482	7	2
+Makhu	1103	2996	6	2
+Majītha	1757	2959	6	2
+Kot Kapūra	581	2826	7	2
+Khem Karan	1144	2559	6	2
+Khaur	2603	2809	6	1
+Katra	2992	2932	6	1
+Kālu Chak	2657	2902	6	1
+Jammu	2735	2862	9	1
+Jalālābād	606	2257	7	2
+Jaito	451	2892	7	2
+Guru Har Sahāi	709	2404	6	2
+Giddarbāha	200	2666	7	2
+Firozpur	926	2613	8	2
+Fazilka	402	2028	7	2
+Fatehgarh Chūriān	1864	2957	6	2
+Farīdkot	674	2756	7	2
+Chugānwān	1706	2663	6	2
+Bishnāh	2611	2856	6	1
+Bhikkiwind Uttār	1349	2703	7	2
+Bathinda	207	2939	8	2
+Norīa	2521	2798	6	1
+Amritsar	1622	2875	9	2
+Akhnūr	2895	2735	7	1
+Ajnāla	1845	2763	7	2
+Abohar	145	2196	8	2
+Jauriān	2833	2576	6	1
+Kun Daroriān	2981	2942	4	1
+Bhulwāl	2837	2819	6	1
+Gho Brāhmanān de	2556	2954	6	1
+Marālīa	2639	2821	6	1
+Dhīnde	2627	2783	6	1
+Nihālpur Simba	2624	2782	6	1
+Brāhmanān di Bāri	2644	2911	6	1
+Ratnu Chak	2667	2927	6	1
+Bīrpur	2662	2952	6	1
+Mullānwāla	1062	2823	6	2
+Kotkapura	582	2833	7	2
+Zira	969	2991	7	2
+Kaurānwāli	384	2064	6	2
+Baruwāli	538	2654	6	2
+Sangat Kalān	83	2841	5	2
+Mahna	228	2994	7	2
+Goniāna Mandi	317	2913	6	2
+Bhisiyāna	281	2772	6	2
+Satiāwāla	927	2646	6	2
+Nāg	1730	2942	6	2
+Nangli	1686	2887	7	2
+Muhdal	1686	2951	6	2
+Kathāniān	1637	2757	6	2
+Ghomanhasan	2722	2735	6	1
+Chhatha	2681	2828	6	1
+Bhore	2667	2829	6	1
+Khore	2823	2511	6	1
+Rakh Gadi Garh	2669	2839	6	1
+R.S. Pora	2606	2733	6	1
+Raipur Domana	2798	2783	7	1
+Jammu Cantonment	2704	2861	7	1
+1A	188	1968	5	3
+3 B	132	1968	4	3
+Dug	1786	2574	5	2
+Zafarwal	2345	2900	7	2
+Wazirabad	2443	2120	8	2
+Chak Five Hundred Seventy-five	1545	1829	7	2
+Vihari	44	356	8	2
+Toba Tek Singh	971	483	8	2
+Tandlianwala	1034	1133	7	2
+Talamba	527	241	7	2
+Talagang	2928	416	7	2
+Surkhpur	2718	2448	7	2
+Sukheke Mandi	1865	1509	7	2
+Sodhri	2462	2182	6	2
+Sillanwali	1825	541	7	2
+Sialkot	2493	2531	9	2
+Shekhupura	1713	1986	9	2
+Sharqpur Sharif	1461	2101	7	2
+Shahpur	2268	469	6	2
+Shahkot	1571	1485	8	2
+Sargodha	2086	674	9	2
+Sarai Alamgir	2905	1755	7	2
+Sangla Hill	1717	1383	8	2
+Sambrial	2478	2353	8	2
+Sahiwal	1974	331	8	2
+Sahiwal	666	1102	9	2
+Chak One Hundred Forty-one Nine Left	516	964	6	2
+Renala Khurd	879	1599	8	2
+Rasulnagar	2328	1780	6	2
+Raja Jang	1221	2255	8	2
+Raiwind	1249	2215	7	2
+Rabwah	1755	914	7	2
+Qabula	178	1065	7	2
+Chak One Hundred Eighty-six Nine Left	587	953	6	2
+Pir Mahal	767	435	7	2
+Pindi Bhattian	1898	1273	8	2
+Pind Dadan Khan	2587	1045	7	2
+Phalia	2431	1579	7	2
+Pattoki	1020	1853	8	2
+Pasrur	2263	2663	8	2
+Pakpattan	343	1389	8	2
+Bhagowal	2438	2669	6	2
+Okara	810	1452	9	2
+Chak Eighty-eight -Six Right	717	1082	6	2
+Naushahra Virkan	1963	1971	7	2
+Narwanwala	1392	1579	6	2
+Narowal	2102	2873	8	2
+Narang Mandi	1904	2516	7	2
+Nankana Sahib	1450	1707	8	2
+Chak One Hundred Forty-three Nine Left	530	940	6	2
+Mustafabad	892	1499	7	2
+Muridke	1803	2258	8	2
+Model Town	1481	2326	8	2
+Mitha Tiwana	2245	106	7	2
+Mirdad Muafi	677	929	6	2
+Minchinabad	164	1569	7	2
+Mian Channun	441	357	8	2
+Manhala	1533	2550	7	2
+Mangla	1893	382	6	2
+Mandi Bahauddin	2587	1491	8	2
+Mananwala	1588	1689	7	2
+Mamu Kanjan	830	799	7	2
+Malakwal	2554	1213	7	2
+Lollianwala	2665	1558	5	2
+Liliani	2204	951	6	2
+Chak One Hundred Eighty-eight Nine A Left	622	960	6	2
+Lalian	1825	801	7	2
+Lala Musa	2701	1957	7	2
+Lahore	1558	2351	9	2
+Kunjah	2530	1975	7	2
+Kot Rajkour	2412	2629	5	2
+Kot Radha Kishan	1171	2101	8	2
+Kot Mumin	2188	1030	7	2
+Kotli Loharan	2589	2495	7	2
+Kot Khaira	1188	248	6	2
+Kot Ghulam Muhammad	2333	2547	7	2
+Khushāb	2297	353	8	2
+Khurarianwala	1499	1268	7	2
+Khewra	2649	1011	7	2
+Kharian	2816	1887	8	2
+Khangah Dogran	1833	1622	7	2
+Khandowa	2743	735	5	2
+Keshupur	2260	500	5	2
+Kaure Shah Zerin	842	1108	6	2
+Kasur	1119	2450	8	2
+Kanganpur	765	2123	7	2
+Kamoke	1975	2223	8	2
+Chak One Hundred Twenty Nine Left	429	1045	7	2
+Kamalia	727	646	8	2
+Kallar Kahar	2780	698	6	2
+Kaleke Mandi	1976	1600	6	2
+Kalaswala	2201	2649	6	2
+Kahna Nau	1367	2369	7	2
+Chak Jhumra	1568	1183	8	2
+Jhelum	2934	1731	8	2
+Jhawarian	2362	623	7	2
+Jhang Sadr	1270	317	9	2
+Jauharabad	2290	282	8	2
+Jaranwala	1333	1419	8	2
+Jandiala Sher Khan	1821	1918	6	2
+Jalalpur Jattan	2641	2206	8	2
+Jahanian Shah	1805	277	7	2
+Chak One Hundred Fifty-three -Nine Left	445	992	6	2
+Hujra Shah Muqim	742	1823	7	2
+Haveli Lakha	451	1694	8	2
+Chak Thirty-one -Eleven Left	424	697	7	2
+Chak One Hundred Forty Nine Left	498	985	6	2
+Harappa	633	870	7	2
+Chak One Hundred Twelve -Nine Left	536	1139	6	2
+Hafizabad	2071	1688	8	2
+Hadali	2640	2569	7	2
+Chak Sixty-eight-Four Right	752	1203	6	2
+Chak One Hundred Thirty-nine Nine Left	530	989	6	2
+Gujrat	2574	2075	9	2
+Gujranwala	2156	2187	9	2
+Gojra	1149	683	8	2
+Faruka	1886	414	7	2
+Faisalabad	1416	1090	9	2
+Eminabad	2042	2260	8	2
+Dittewal	2597	1990	5	2
+Dipalpur	670	1653	7	2
+Chak Three Ten Left	582	881	6	2
+Dinga	2641	1720	7	2
+Dijkot	1217	996	7	2
+Dhaunkal	2406	2137	7	2
+Chak One Hundred Eighty-seven Nine Left	606	957	6	2
+Daska	2324	2350	8	2
+Chunian	966	1979	9	2
+Chuhar Kana	1750	1800	7	2
+Choa Saidan Shah	2720	986	7	2
+Chiniot	1721	978	8	2
+Chichawatni	530	692	8	2
+Chawinda	2344	2705	7	2
+Chakwal	2933	854	8	2
+Chak Azam Sahu	752	1028	7	2
+Burewala	167	650	8	2
+Bhopalwala	2430	2364	6	2
+Bhimber	2975	2078	7	0
+Bhera	2482	909	7	2
+Bhawana	1569	649	8	2
+Bhaun	2860	757	7	2
+Bhalwal	2266	898	7	2
+Phool Nagar	1202	1949	8	2
+Begowala	2438	2268	6	2
+Basra	2366	698	5	2
+Basirpur	578	1839	7	2
+Banian	2618	1992	5	2
+Chak One Hundred Three Seven Right	617	845	6	2
+Bagh	1189	347	6	2
+Baddomalhi	1990	2664	7	2
+Arifwala	291	1066	9	2
+Jhang City	1306	326	0	2
+Bahawalnagar	551	1391	8	2
+Chak Seventy-five - Five Right	726	1250	5	2
+Dandot RS	2642	975	5	2
+Chak Pindi	2597	1973	6	2
+Chak Hundred One	644	926	6	2
+Chak One Hundred Thirty-eight Nine Left	560	967	6	2
+Chak One Hundred Forty-two Nine Left	552	948	6	2
+Sook Kalan	2597	2147	7	2
+Malakwal City	2555	1212	7	2
+Mehmand Chak	2785	1823	6	2
+Dhok Awan	2845	524	4	2
+Chak Eighty Three Twelve L	281	502	5	2
+Alahabad	877	2055	7	2
+Chak Sixty-five A Gugera Distributary	819	1227	6	2
+Chak One Hundred Thirty-two -Nine Left	623	1013	6	2
+Chak One Hundred Four -Nine Left	595	1030	6	2
+Chak One Hundred Six -Nine Left	569	1051	6	2
+Chak One Hundred Twenty-nine -Nine Left	568	1013	6	2
+Chak One Hundred Eight -Nine Left	560	1093	6	2
+Chak Ninety-eight -Nine Left	595	1113	6	2
+Chak Ninety-nine -Nine Left	617	1122	6	2
+Chak One Hundred -Nine Left	594	1090	6	2
+Chak Fifty-six -Four Right	740	1093	6	2
+Chak One Hundred Ten -Nine Left	564	1139	6	2
+Chak Ninety-nine -Six Right	636	1002	6	2
+Chak One Hundred Eighteen Nine Left	478	1056	6	2
+Chak One Hundred Twenty-one Nine Left	429	1008	6	2
+Chak One Hundred Seventeen Nine Left	498	1080	6	2
+Chak One Hundred Twenty -Fifteen Left	370	404	6	2
+Chak One Hundred Four Seven Right	619	824	6	2
+Chak One Hundred Eighty-five A Nine Left	564	929	6	2
+Chak One Hundred Ninety Nine A Left	626	925	6	2
+Muhammad Pur	710	1018	6	2
+Tibbi Jay Singh	877	1216	6	2

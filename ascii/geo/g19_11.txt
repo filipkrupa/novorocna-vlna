@@ -1,0 +1,46 @@
+Leningradskaya Oblast'	Novgorod Oblast	Tver Oblast	Vologda Oblast
+Udomlya	876	2007	7	2
+Zimogor’ye	959	278	5	1
+Zarubino	1735	476	5	1
+Yefimovskiy	2496	1672	5	0
+Yedrovo	913	620	5	1
+Vyshniy Volochëk	589	1569	7	2
+Vypolzovo	877	699	5	2
+Vydropuzhsk	365	1843	5	2
+Velikooktyabr’skiy	433	816	5	2
+Vasil’yevskiy Mokh	13	2919	5	2
+Valday	977	252	6	1
+Uglovka	1239	511	5	1
+Trud	610	964	4	2
+Torzhok	44	1962	7	2
+Tikhvin	2639	526	7	0
+Spirovo	420	1981	6	2
+Sazonovo	2092	2227	5	3
+Pikalëvo	2518	1166	7	0
+Pestovo	1594	2802	6	1
+Ostashkov	147	107	7	2
+Opechenskiy Posad	1275	1117	5	1
+Okulovka	1408	289	6	1
+Nebolchi	2124	345	5	1
+Moshenskoye	1513	1581	5	1
+Maksatikha	797	2883	6	2
+Lyubytino	1814	392	5	1
+Lykoshino	1105	713	4	2
+Likhoslavl’	127	2464	6	2
+Lesnoye	1286	2524	5	2
+Kuzhenkino	761	951	5	2
+Kuvshinovo	29	1179	6	2
+Kulotino	1450	383	5	1
+Krasnomayskiy	619	1410	6	2
+Konchanskoye-Suvorovskoye	1656	1069	4	1
+Khvoynaya	1897	1512	6	1
+Kalashnikovo	284	2229	6	2
+Firovo	481	702	5	2
+Chagoda	2164	2328	6	3
+Borovichi	1394	919	7	1
+Bologoye	886	1053	7	2
+Boksitogorsk	2478	850	6	0
+Berezayka	988	904	5	2
+Babayevo	2394	2937	6	3
+Bologoye-4	900	650	6	2
+Ozerniy	867	664	6	2

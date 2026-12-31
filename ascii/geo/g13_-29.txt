@@ -1,0 +1,608 @@
+Indiana	Kentucky	Michigan	Ohio
+Aurora	57	2099	5	0
+Delhi Hills	93	2387	6	3
+Turpin Hills	110	2620	6	3
+Advance	996	380	4	0
+Avon	763	600	6	0
+Bainbridge	761	188	5	0
+Bargersville	521	832	6	0
+Batesville	300	1778	6	0
+Beech Grove	722	910	6	0
+Bloomfield	27	62	5	0
+Bloomington	165	474	7	0
+Bright	218	2144	6	0
+Broad Ripple	867	858	6	0
+Brooklyn	539	631	5	0
+Brookville	423	1987	5	0
+Brownsburg	843	602	7	0
+Cambridge City	813	1828	5	0
+Carmel	978	882	7	0
+Carthage	738	1428	5	0
+Centerville	818	2004	5	0
+Clayton	689	478	5	0
+Clermont	810	678	5	0
+Cloverdale	515	206	5	0
+Coatesville	688	330	4	0
+Columbus	201	1079	7	0
+Connersville	641	1859	6	0
+Country Squire Lakes	35	1301	5	0
+Cumberland	776	1043	6	0
+Danville	761	474	6	0
+Dillsboro	18	1941	5	0
+Dublin	812	1791	5	0
+Edinburgh	354	1033	6	0
+Elizabethtown	135	1187	4	0
+Ellettsville	234	375	6	0
+Fairland	586	1136	4	0
+Fillmore	668	247	4	0
+Fishers	956	986	7	0
+Fortville	932	1152	6	0
+Fountain City	956	2083	5	0
+Geneva	392	1280	5	0
+Gosport	351	333	5	0
+Greencastle	644	135	6	0
+Greendale	113	2136	6	0
+Greenfield	785	1231	7	0
+Greensburg	337	1516	6	0
+Greenwood	614	893	7	0
+Hagerstown	911	1838	5	0
+Harrodsburg	13	455	4	0
+Hidden Valley	162	2157	6	0
+Homecroft	670	869	5	0
+Hope	304	1229	5	0
+Indianapolis	768	842	9	0
+Ingalls	957	1195	5	0
+Jamestown	927	371	5	0
+Knightstown	796	1474	5	0
+Ladoga	914	199	5	0
+Laurel	501	1814	4	0
+Lawrence	839	975	7	0
+Lawrenceburg	91	2150	6	0
+Liberty	636	2069	5	0
+Markleville	978	1385	4	0
+Martinsville	428	572	6	0
+McCordsville	908	1077	6	0
+Meridian Hills	890	843	5	0
+Milan	121	1869	5	0
+Milroy	497	1530	4	0
+Monrovia	579	518	5	0
+Mooresville	613	626	6	0
+Moores Hill	113	1912	4	0
+Morgantown	371	739	5	0
+Morristown	673	1301	5	0
+Nashville	207	749	5	0
+New Castle	929	1630	6	0
+New Market	953	79	4	0
+New Palestine	722	1111	5	0
+New Whiteland	558	905	6	0
+North Salem	860	358	4	0
+North Vernon	6	1376	6	0
+Oldenburg	340	1796	4	0
+Osgood	129	1708	5	0
+Paragon	395	438	4	0
+Pendleton	998	1253	6	0
+Pittsboro	864	533	5	0
+Plainfield	704	601	7	0
+Princes Lakes	354	902	5	0
+Richmond	829	2110	7	0
+Roachdale	849	198	5	0
+Rocky Ripple	848	828	4	0
+Rushville	609	1554	6	0
+Saint Leon	292	2042	4	0
+Saint Paul	428	1372	5	0
+Shelbyville	521	1223	6	0
+Shirley	892	1423	5	0
+Southport	665	872	5	0
+Speedway	802	733	6	0
+Spencer	287	237	5	0
+Spiceland	838	1561	5	0
+Sunman	237	1905	5	0
+Taylorsville	296	1049	5	0
+Trafalgar	416	849	5	0
+Versailles	72	1748	5	0
+Waldron	454	1333	5	0
+Warren Park	782	950	5	0
+Waterloo	563	803	5	0
+West College Corner	568	2184	4	0
+Westport	176	1427	5	0
+Whiteland	550	920	6	0
+Whitestown	997	654	6	0
+Worthington	125	21	5	0
+Zionsville	951	738	7	0
+Bellevue	106	2521	6	1
+Bromley	82	2440	5	1
+Burlington	28	2276	6	1
+Cold Spring	22	2560	6	1
+Covington	84	2491	7	1
+Crescent Springs	51	2418	6	1
+Crestview Hills	27	2415	5	1
+Dayton	113	2527	6	1
+Edgewood	19	2418	6	1
+Elsmere	13	2395	6	1
+Erlanger	17	2399	6	1
+Fort Mitchell	59	2453	6	1
+Fort Thomas	75	2553	6	1
+Fort Wright	52	2466	6	1
+Francisville	105	2276	6	1
+Hebron	66	2299	6	1
+Highland Heights	33	2548	6	1
+Lakeside Park	36	2431	5	1
+Ludlow	93	2453	6	1
+Newport	91	2504	6	1
+Park Hills	71	2468	5	1
+Petersburg	69	2132	4	1
+Silver Grove	35	2610	5	1
+Southgate	72	2527	6	1
+Villa Hills	63	2407	6	1
+Wilder	56	2513	5	1
+Addyston	137	2291	5	3
+Amberley	205	2572	5	3
+Amelia	28	2782	6	3
+Arcanum	990	2447	5	3
+Arlington Heights	215	2544	5	3
+Batavia	77	2823	5	3
+Beavercreek	709	2937	7	3
+Beckett Ridge	347	2565	6	3
+Bellbrook	636	2929	6	3
+Belmont	730	2860	4	3
+Blue Ash	232	2622	6	3
+Blue Jay	227	2263	5	3
+Bridgetown	153	2363	6	3
+Brookville	837	2589	6	3
+Camden	629	2351	5	3
+Carlisle	582	2680	6	3
+Centerville	628	2841	7	3
+Cherry Grove	73	2678	6	3
+Cheviot	157	2387	6	3
+Cincinnati	127	2486	8	3
+Clayton	863	2639	6	3
+Cleves	162	2251	5	3
+Covedale	122	2389	6	3
+Crystal Lakes	889	2973	5	3
+Darrtown	496	2339	4	3
+Day Heights	174	2774	5	3
+Dayton	759	2808	8	3
+Deer Park	205	2605	6	3
+Dent	186	2349	6	3
+Dillonvale	218	2598	5	3
+Drexel	746	2713	5	3
+Dry Ridge	259	2381	5	3
+Dry Run	104	2670	6	3
+Dunlap	292	2382	5	3
+Eaton	744	2363	6	3
+Elmwood Place	187	2512	5	3
+Englewood	878	2698	6	3
+Evendale	256	2582	5	3
+Fairborn	821	2981	7	3
+Fairfax	145	2607	5	3
+Fairfield	346	2439	7	3
+Farmersville	679	2571	5	3
+Finneytown	218	2483	6	3
+Five Points	569	2807	5	3
+Forest Park	290	2496	6	3
+Forestville	75	2655	6	3
+Fort McKinley	798	2746	6	3
+Franklin	559	2696	6	3
+Fruit Hill	76	2636	6	3
+Germantown	626	2631	6	3
+Glendale	271	2541	5	3
+Golf Manor	187	2554	5	3
+Goshen	233	2839	6	3
+Grandview	194	2276	5	3
+Gratis	648	2473	5	3
+Greenhills	268	2477	5	3
+Groesbeck	223	2413	6	3
+Hamilton	400	2439	7	3
+Harrison	261	2185	6	3
+Harveysburg	504	2990	4	3
+Highpoint	288	2650	5	3
+Hooven	178	2241	4	3
+Huber Heights	844	2875	7	3
+Hunter	493	2710	5	3
+Kenwood	211	2633	6	3
+Kettering	690	2831	7	3
+Kings Mills	356	2751	5	3
+Landen	312	2717	6	3
+Lebanon	435	2797	7	3
+Lewisburg	846	2460	5	3
+Lincoln Heights	239	2544	5	3
+Lockland	229	2542	5	3
+Loveland	269	2736	6	3
+Loveland Park	300	2737	5	3
+Mack	158	2350	6	3
+Madeira	191	2636	6	3
+Maineville	315	2779	5	3
+Mariemont	145	2626	5	3
+Mason	360	2690	7	3
+Mayfield	495	2627	5	3
+Miami Heights	165	2279	6	3
+Miamisburg	643	2713	7	3
+Miamitown	216	2296	5	3
+Middletown	515	2602	7	3
+Milford	175	2706	6	3
+Millville	389	2346	5	3
+Monroe	440	2638	6	3
+Monfort Heights	188	2405	6	3
+Montgomery	228	2646	6	3
+Moraine	706	2781	6	3
+Morrow	355	2873	5	3
+Mount Carmel	106	2696	6	3
+Mount Healthy	234	2454	6	3
+Mount Healthy Heights	270	2432	5	3
+Mount Repose	201	2776	6	3
+Mulberry	193	2758	5	3
+New Baltimore	265	2333	4	3
+New Burlington	260	2443	6	3
+New Carlisle	936	2975	6	3
+New Haven	276	2259	4	3
+New Lebanon	745	2615	6	3
+New Madison	968	2291	5	3
+New Miami	435	2463	5	3
+New Paris	857	2207	5	3
+Newtown	124	2638	5	3
+North Bend	153	2252	5	3
+North College Hill	218	2449	6	3
+Northbrook	246	2416	6	3
+Northgate	253	2408	6	3
+Northridge	808	2803	6	3
+Norwood	156	2540	7	3
+Oakwood	725	2826	6	3
+Owensville	123	2864	5	3
+Oxford	507	2255	7	3
+Park Layne	886	2960	6	3
+Phillipsburg	904	2598	4	3
+Pleasant Hills	236	2475	4	3
+Pleasant Run	300	2436	6	3
+Pleasant Run Farm	303	2452	6	3
+Reading	224	2558	6	3
+Riverside	780	2876	7	3
+Ross	312	2350	5	3
+Rossmoyne	214	2613	5	3
+Saint Bernard	167	2501	6	3
+Salem Heights	72	2622	6	3
+Seven Mile	480	2448	5	3
+Sharonville	268	2587	6	3
+Sherwood	85	2639	5	3
+Shiloh	819	2771	6	3
+Silverton	193	2600	6	3
+Sixteen Mile Stand	273	2673	5	3
+Skyline Acres	229	2433	5	3
+South Lebanon	371	2787	6	3
+Springboro	552	2767	6	3
+Springdale	287	2515	6	3
+Summerside	119	2711	6	3
+Terrace Park	159	2693	5	3
+The Village of Indian Hill	179	2665	6	3
+Tipp City	958	2828	6	3
+Trenton	481	2542	6	3
+Trotwood	797	2689	7	3
+Union	898	2694	6	3
+Vandalia	891	2801	6	3
+Walnut Hills	127	2516	6	3
+Waynesville	530	2913	5	3
+West Alexandria	745	2468	5	3
+West Carrollton City	672	2748	6	3
+West Milton	963	2672	6	3
+Wetherington	364	2623	5	3
+White Oak	213	2401	6	3
+Williamsburg	54	2947	5	3
+Williamsdale	441	2470	4	3
+Withamsville	62	2712	6	3
+Woodlawn	252	2530	5	3
+Wyoming	231	2534	6	3
+Franklin	481	945	7	0
+Akron	2038	972	5	0
+Albany	1301	1758	5	0
+Albion	2396	1576	5	0
+Alexandria	1263	1324	6	0
+Anderson	1105	1320	7	0
+Andrews	1863	1398	5	0
+Angola	2635	2001	6	0
+Arcadia	1176	978	5	0
+Argos	2238	785	5	0
+Atlanta	1215	974	5	0
+Auburn	2367	1941	6	0
+Avilla	2366	1761	5	0
+Ashley	2526	1933	5	0
+Bass Lake	2207	398	5	0
+Battle Ground	1508	158	5	0
+Berne	1658	2048	6	0
+Beverly Shores	2693	22	4	0
+Bluffton	1739	1828	6	0
+Bourbon	2296	884	5	0
+Bremen	2446	852	6	0
+Bristol	2721	1183	5	0
+Brookston	1603	133	5	0
+Buffalo	1883	255	4	0
+Bunker Hill	1660	897	5	0
+Burlington	1480	605	4	0
+Butler	2430	2129	5	0
+Camden	1609	460	4	0
+Chalmers	1663	131	4	0
+Chesterfield	1113	1403	5	0
+Churubusco	2231	1681	5	0
+Cicero	1124	987	6	0
+Clarks Hill	1247	275	4	0
+Colfax	1195	333	4	0
+Columbia City	2157	1512	6	0
+Converse	1578	1127	5	0
+Crawfordsville	1041	126	6	0
+Cromwell	2401	1384	4	0
+Culver	2219	577	5	0
+Dale	1017	600	5	0
+Daleville	1121	1442	5	0
+Darlington	1110	228	5	0
+Dayton	1374	231	5	0
+Decatur	1831	2071	6	0
+Delphi	1588	325	5	0
+Dunkirk	1756	606	5	0
+Dunkirk	1375	1791	5	0
+Dunlap	2638	1078	6	0
+Eaton	1340	1649	5	0
+Edgewood	1103	1266	5	0
+Elkhart	2682	1023	7	0
+Elwood	1277	1158	6	0
+Etna Green	2279	954	4	0
+Fairmount	1415	1349	5	0
+Farmland	1188	1873	5	0
+Fish Lake	2567	448	5	0
+Flora	1547	476	5	0
+Fort Wayne	2131	1871	8	0
+Francesville	1985	121	5	0
+Frankfort	1279	489	6	0
+Fremont	2731	2067	5	0
+Frankton	1223	1221	5	0
+Galveston	1579	810	5	0
+Garrett	2349	1864	6	0
+Gas City	1487	1387	6	0
+Gaston	1314	1499	5	0
+Geneva	1592	2043	5	0
+Georgetown	1741	495	6	0
+Georgetown	2729	772	6	0
+Goshen	2582	1166	7	0
+Grabill	2211	2033	5	0
+Granger	2753	889	7	0
+Greentown	1478	1033	5	0
+Gulivoire Park	2613	755	5	0
+Hamilton	2534	2087	5	0
+Hamlet	2548	418	5	0
+Harlan	2196	2080	5	0
+Hartford City	1451	1630	6	0
+Hoagland	1948	2008	5	0
+Howe	2721	1579	5	0
+Hudson	2533	1919	4	0
+Hudson Lake	2710	466	5	0
+Huntertown	2228	1828	6	0
+Huntington	1883	1503	6	0
+Indian Heights	1427	874	5	0
+Jonesboro	1480	1372	5	0
+Kendallville	2441	1735	6	0
+Kewanna	2019	587	4	0
+Kingsford Heights	2481	308	5	0
+Kirklin	1193	639	5	0
+Kokomo	1486	866	7	0
+Koontz Lake	2418	514	5	0
+Knox	2296	375	5	0
+La Crosse	2318	109	4	0
+La Fontaine	1674	1279	5	0
+La Paz	2460	692	4	0
+Lafayette	1417	125	7	0
+Lagrange	2642	1583	5	0
+Laketon	1974	1164	4	0
+Lakeville	2524	727	5	0
+Lapel	1068	1152	5	0
+Lebanon	1048	531	6	0
+Leesburg	2332	1150	4	0
+Leo-Cedarville	2213	1983	6	0
+Ligonier	2466	1413	6	0
+Linden	1188	96	5	0
+Logansport	1754	643	6	0
+Long Beach	2739	143	5	0
+Lynn	1050	2060	5	0
+Marion	1558	1341	7	0
+Markle	1825	1661	5	0
+Matthews	1389	1501	4	0
+Medaryville	2081	108	4	0
+Mentone	2173	965	5	0
+Mexico	1822	884	5	0
+Michigan City	2708	105	7	0
+Middlebury	2675	1294	5	0
+Middletown	1057	1463	5	0
+Milford	2410	1154	5	0
+Millersburg	2528	1306	5	0
+Mishawaka	2662	841	7	0
+Monon	1868	121	5	0
+Monroe	1745	2063	5	0
+Monroe	1286	265	5	0
+Monroeville	1975	2132	5	0
+Monticello	1745	235	6	0
+Montpelier	1554	1723	5	0
+Mount Vernon	1669	1176	6	0
+Mulberry	1344	335	5	0
+Muncie	1193	1614	7	0
+Nappanee	2443	999	6	0
+New Carlisle	2700	491	5	0
+New Haven	2071	1986	6	0
+New Paris	2500	1172	5	0
+Noblesville	1046	991	7	0
+North Judson	2215	224	5	0
+North Liberty	2534	573	5	0
+North Manchester	2001	1231	6	0
+North Webster	2326	1302	5	0
+Osceola	2665	924	5	0
+Ossian	1881	1834	5	0
+Otis	2599	94	6	0
+Parker City	1189	1796	5	0
+Pennville	1494	1852	4	0
+Peru	1754	931	6	0
+Pierceton	2200	1294	5	0
+Plymouth	2344	690	6	0
+Portland	1434	2022	6	0
+Redkey	1349	1850	5	0
+Reynolds	1749	128	4	0
+Ridgeville	1289	1971	5	0
+Roanoke	1963	1627	5	0
+Rochester	2065	784	6	0
+Rolling Prairie	2671	384	4	0
+Rome City	2496	1623	5	0
+Roseland	2716	747	4	0
+Rossville	1417	405	5	0
+Royal Center	1864	500	5	0
+Russiaville	1418	729	5	0
+Selma	1192	1731	5	0
+Shadeland	1374	51	5	0
+Sharpsville	1379	911	4	0
+Sheridan	1135	779	5	0
+Shipshewana	2673	1420	4	0
+Silver Lake	2072	1108	5	0
+Simonton Lake	2754	1025	6	0
+South Bend	2683	750	8	0
+South Whitley	2085	1372	5	0
+Stockwell	1286	229	4	0
+Summitville	1339	1356	5	0
+Swayzee	1508	1174	5	0
+Sweetser	1572	1231	5	0
+Syracuse	2428	1248	5	0
+Thorntown	1129	393	5	0
+Tipton	1282	959	6	0
+Topeka	2539	1460	5	0
+Town of Pines	2682	40	4	0
+Trail Creek	2698	141	5	0
+Tri-Lakes	2246	1558	5	0
+Union City	1202	2191	5	0
+Upland	1476	1506	6	0
+Van Buren	1617	1495	5	0
+Wabash	1798	1179	6	0
+Wakarusa	2536	979	5	0
+Walkerton	2467	517	5	0
+Walton	1661	758	5	0
+Wanatah	2431	102	5	0
+Warren	1683	1573	5	0
+Warsaw	2238	1147	6	0
+Waterloo	2432	1980	5	0
+West Lafayette	1426	92	7	0
+Westfield	1043	873	7	0
+Westville	2541	99	6	0
+Winamac	2051	397	5	0
+Winchester	1172	2019	6	0
+Windfall	1363	1044	5	0
+Winona Lake	2227	1178	6	0
+Wolcottville	2526	1633	5	0
+Woodburn	2125	2147	5	0
+Yorktown	1174	1506	6	0
+Zanesville	1917	1719	4	0
+Addison	2986	2653	4	2
+Adrian	2898	2963	7	2
+Baroda	2958	514	5	2
+Berrien Springs	2946	661	5	2
+Bridgman	2943	443	5	2
+Bronson	2872	1805	5	2
+Buchanan	2827	639	6	2
+Burr Oak	2847	1681	5	2
+Camden	2752	2242	4	2
+Cassopolis	2912	990	5	2
+Centreville	2923	1472	5	2
+Coldwater	2940	1999	6	2
+Colon	2958	1675	5	2
+Constantine	2841	1331	5	2
+Dowagiac	2984	891	6	2
+Eau Claire	2985	700	4	2
+Edwardsburg	2796	919	5	2
+Galien	2798	501	4	2
+Hillsdale	2920	2369	6	2
+Hudson	2855	2646	5	2
+Jonesville	2984	2338	5	2
+Morenci	2719	2782	5	2
+New Buffalo	2794	256	5	2
+Niles	2830	746	6	2
+Quincy	2944	2116	5	2
+Reading	2839	2252	5	2
+Sturgis	2799	1581	6	2
+Three Rivers	2944	1368	6	2
+Three Oaks	2799	389	5	2
+Waldron	2728	2581	4	2
+White Pigeon	2798	1357	5	2
+Anna	1394	2827	5	3
+Ansonia	1214	2363	5	3
+Antwerp	2181	2259	5	3
+Archbold	2521	2693	6	3
+Botkins	1468	2820	5	3
+Bradford	1132	2569	5	3
+Bryan	2475	2448	6	3
+Burlington	2572	2692	5	3
+Cairo	1832	2914	4	3
+Celina	1549	2430	6	3
+Christiansburg	1055	2974	4	3
+Coldwater	1480	2372	6	3
+Columbus Grove	1919	2943	5	3
+Continental	2100	2734	5	3
+Convoy	1917	2297	5	3
+Covington	1117	2646	5	3
+Cridersville	1654	2849	5	3
+Defiance	2284	2644	6	3
+Delphos	1843	2658	6	3
+Delta	2574	2995	5	3
+Edgerton	2449	2252	5	3
+Edon	2556	2231	5	3
+Elida	1789	2796	5	3
+Fayette	2673	2673	5	3
+Fort Loramie	1351	2626	5	3
+Fort Recovery	1413	2224	5	3
+Fort Shawnee	1687	2862	5	3
+Gettysburg	1111	2505	4	3
+Glandorf	2029	2921	5	3
+Greenville	1103	2367	6	3
+Hamler	2229	2966	4	3
+Hicksville	2293	2238	5	3
+Holgate	2249	2867	5	3
+Jackson Center	1439	2960	5	3
+Kalida	1983	2801	5	3
+Liberty Center	2443	2991	5	3
+Lima	1743	2895	7	3
+Lyons	2700	2930	4	3
+Mendon	1673	2481	4	3
+Middle Point	1856	2553	4	3
+Minster	1393	2624	5	3
+Montpelier	2584	2394	6	3
+Napoleon	2392	2875	6	3
+New Bremen	1437	2620	5	3
+New Knoxville	1494	2685	5	3
+Oakwood	2096	2620	4	3
+Ohio City	1771	2384	4	3
+Ottawa	2019	2953	6	3
+Ottoville	1932	2661	5	3
+Paulding	2138	2419	5	3
+Payne	2078	2273	5	3
+Pioneer	2680	2447	5	3
+Piqua	1145	2758	7	3
+Pleasant Hill	1052	2656	5	3
+Rockford	1688	2353	5	3
+Russia	1234	2591	4	3
+Saint Henry	1418	2360	5	3
+Saint Marys	1542	2611	6	3
+Sherwood	2287	2446	5	3
+Sidney	1284	2844	7	3
+Spencerville	1709	2646	5	3
+Stryker	2504	2586	5	3
+Troy	1039	2797	7	3
+Van Wert	1869	2416	6	3
+Versailles	1223	2516	5	3
+Wapakoneta	1568	2806	6	3
+Wauseon	2549	2858	6	3
+Wayne Lakes Park	1023	2338	4	3
+West Unity	2586	2565	5	3
+Grissom Air Force Base	1658	852	6	0
+Manitou Beach-Devils Lake	2976	2714	5	2
+Shorewood-Tower Hills-Harbert	2882	386	5	2
+Wright-Patterson AFB	811	2943	5	3
+Smithville-Sanders	60	489	5	0
+Concorde Hills	211	2643	4	3
+Cordry Sweetwater Lakes	305	882	5	0
+Fairfield Heights	829	618	7	0
+La Porte	2608	286	7	0
+Notre Dame	2700	762	6	0
+Lake Holiday	967	33	5	0
+Heritage Lake	728	290	5	0
+Painted Hills	396	654	4	0
+Lake Lakengren	688	2307	5	3
+Union City	1199	2196	5	3

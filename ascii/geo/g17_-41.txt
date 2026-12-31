@@ -1,0 +1,11 @@
+British Columbia
+100 Mile House	650	1714	5	0
+Barrière	183	2881	5	0
+Clearwater	641	2972	5	0
+Clinton	83	1414	0	0
+McBride	2300	2831	4	0
+Prince George	2917	247	7	0
+Quesnel	1978	507	6	0
+Williams Lake	1142	855	6	0
+Fox Mountain	1144	888	4	0
+108 Mile Ranch	749	1631	5	0

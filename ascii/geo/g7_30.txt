@@ -1,0 +1,161 @@
+Barisal Division	Chittagong	Dhaka Division	Khulna Division	Mizoram	Tripura
+Tungi	2892	402	8	2
+Dohār	2593	143	7	2
+Narsingdi	2923	718	8	2
+Sandwīp	1514	1455	7	1
+Rāmganj	2101	850	7	1
+Patiya	1295	1979	7	1
+Narayanganj	2614	503	8	2
+Nālchiti	1637	272	7	0
+Mehendiganj	1823	529	7	0
+Lākshām	2240	1121	7	1
+Comilla	2462	1185	9	1
+Gaurnadi	1974	224	7	0
+Feni	2014	1397	7	1
+Rāipur	2039	768	7	1
+Dhaka	2710	407	9	2
+Chhāgalnāiya	2025	1511	7	1
+Lālmohan	1338	737	7	0
+Khagrachhari	2108	1970	7	1
+Bāndarban	1195	2219	7	1
+West Hetālia	1343	303	5	3
+Tājpur	2954	323	6	2
+South Galāibhānga	1949	408	4	0
+Sonārgaon	2650	617	8	2
+Singārbīl	2907	1217	6	1
+Raojān	1535	1919	7	1
+Rāmdāsdi	2198	649	6	1
+Rājāsan	2845	274	7	2
+Purba Narsinghapur	2942	309	7	2
+Phuljhuri	1200	67	6	0
+Pālang	2218	351	7	2
+Nawāb Char	2715	367	6	2
+Narayanpur	2650	1158	5	1
+Nalua	1493	412	6	3
+Nabīnagar	2888	968	7	1
+Ramnagar	2777	176	5	2
+Mātuail	2712	460	7	2
+Maijdi	1867	1100	8	1
+Lakshmipur	2176	653	6	1
+Lakshmīpur	1944	830	7	1
+Kutubpur	1930	381	5	0
+Kotrabad	2194	653	5	1
+Khalitākhāli	2831	256	4	2
+Kāsipur	2612	483	8	2
+Karnapāra	2827	255	6	2
+Kafrul	2788	374	8	2
+Jirāba	2911	322	6	2
+Gazipur	2998	422	9	2
+Jāmsing	2865	260	6	2
+Jaleshwar	2850	267	6	2
+Imandipur	2839	268	6	2
+Hājīganj	2252	855	7	1
+Gopālganj	2223	60	7	2
+Genda	2828	263	7	2
+Enayetnagar	2621	479	5	2
+Dukuria	2711	374	7	2
+Dohazāri	1164	2073	7	1
+Diakhāli	2945	324	5	2
+Dhanāid	2949	315	6	2
+Uttar Char Fasson	1226	713	7	3
+Chattogram	1338	1832	9	1
+Uttar Char Lakshmi	947	551	5	0
+Char Bhadrāsan	2309	227	7	2
+Charāmaddi	1642	426	6	0
+Chāndpur	2227	654	8	1
+Burirchar	1140	206	7	0
+Bhatara	2800	450	8	2
+Bhangarmona	1917	382	5	0
+Bara Pātār Char	1950	391	5	0
+Bāraibhog	2618	484	6	2
+Burhānuddin	1495	724	7	0
+Ayla Patakata	1217	210	7	0
+Ārāpāra	2855	250	5	2
+Ānandapur	2835	261	6	2
+Aich Noadda Shahibag	2850	267	6	2
+Sātkania	1076	2050	7	1
+Cox’s Bāzār	440	2010	8	1
+Bhola	1688	644	7	0
+Barishal	1705	370	8	0
+Rangamati	1643	2192	8	1
+Brāhmanbāria	2975	1112	8	1
+Madaripur	2171	209	7	2
+Mānikganj	2858	10	7	2
+Savar	2849	250	8	2
+Hāthazāri	1505	1813	8	1
+Manikchari	1840	1841	7	1
+Bhāndāria	1489	63	7	0
+Bibir Hat	1683	1791	7	1
+Lāma	774	2219	7	1
+Natona	1051	32	7	0
+East Hetālia	1342	312	5	3
+Patuakhali	1368	346	7	0
+Azimpur	2730	385	7	2
+Karnaphuli	1691	2235	8	1
+Green Model Town	2728	452	6	2
+Paltan	2736	414	8	2
+Singair	2788	165	6	2
+Khanbaniara	2782	184	6	2
+Sayani	2791	170	5	2
+Gulshan	2790	410	8	2
+Motijheel	2728	419	8	2
+Bank Colony	2844	253	7	2
+Bank Town	2821	260	6	2
+Char Lakkhipur	1901	379	6	0
+Udaipur	2533	1483	7	5
+Thenzawl	2317	2750	6	4
+Sonāmura	2475	1266	6	5
+Serchhīp	2293	2847	7	4
+Sāitlaw	2972	2575	6	4
+Sairang	2810	2652	6	4
+Saiha	1492	2981	7	4
+Sabroom	2002	1724	6	5
+Rānīr Bāzār	2835	1366	6	5
+Rādhākishorepur	2537	1492	6	5
+Manoharpur	2722	1213	6	5
+Mamit	2927	2490	6	4
+Lunglei	1892	2742	7	4
+Lawngtlai	1533	2899	7	4
+Bisālgarh	2676	1283	7	5
+Belonia	2252	1454	7	5
+Barjala	2618	1356	6	5
+Āmbāsa	2936	1854	6	5
+Amarpur	2526	1659	6	5
+Aizawl	2729	2718	8	4
+Agartala	2836	1279	8	5
+Lengpui	2832	2626	5	4
+Tlabung	1912	2498	6	4
+Bishramganj	2606	1344	0	5
+Hnahthial	1910	2760	0	4
+Santirbazar	2312	1561	6	5
+Teliamura	2842	1630	7	5
+Manu	2999	1989	6	5
+Hnahthial	1966	2930	6	4
+West Bunghmun	2180	2487	5	4
+Saitual	2683	2967	6	4
+Lebachhara	2396	1734	6	5
+Chandigarh	2502	1337	6	5
+Matarbari	2507	1497	6	5
+Briddhanagar	2845	1351	6	5
+Narsingarh	2910	1251	6	5
+Fulkumari	2523	1505	6	5
+Uttar Champamura	2831	1340	6	5
+Gakulnagar	2712	1257	6	5
+Bankimnagar	2819	1431	6	5
+Anandanagar	2809	1313	6	5
+Radhakishorenagar	2868	1343	6	5
+Gandhigram	2892	1282	6	5
+Taranagar	2969	1371	6	5
+Madhuban	2782	1286	6	5
+Dukli	2798	1296	6	5
+Charipara	2809	1248	7	5
+Bondukbangsora	1030	2630	4	4
+Kamtuli	1098	2606	4	4
+Parva I	1086	2647	5	4
+Tuisentlang	1119	2680	5	4
+Devasora South	1132	2642	5	4
+Tuichawngtlang	1152	2678	4	4
+Devasora	1165	2625	5	4
+Kawlchaw ?E?	1402	2952	5	4
+Mar?S?	2261	2401	5	4
+Marpara North	2270	2404	5	4

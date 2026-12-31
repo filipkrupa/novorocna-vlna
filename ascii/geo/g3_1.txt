@@ -1,0 +1,50 @@
+Alibori	Borgou	Dosso Region	Kebbi	Kwara State	Niger State	Oyo State
+Ségbana	1928	694	7	0
+Nikki	940	211	7	1
+Malanville	2868	383	7	0
+Kalalé	1293	384	7	1
+Angara-Débou	2325	59	0	0
+Gaya	2884	449	7	2
+Zuru	2435	2235	7	3
+Yelwa	1835	1742	0	3
+Yashikira	768	398	6	4
+Wawa	903	1408	6	5
+Wasagu	2376	2795	6	3
+Ukata	1831	2825	6	5
+Suya	469	183	6	4
+Shanga	2214	1579	6	3
+Sakaba	2065	2596	0	3
+Rijau	2104	2256	6	5
+Ribah	2396	2486	0	3
+Okuta	219	201	7	4
+Wara	1229	1624	0	3
+New Shagunnu	1340	1469	6	5
+New Bussa	886	1509	0	5
+Mokwa	295	2054	7	5
+Mahuta	2553	1981	6	3
+Kutigi	201	2595	0	5
+Kosubosu	551	228	0	4
+Kontagora	1403	2471	7	5
+Konkwesso	1847	1098	6	5
+Kisi	83	852	8	6
+Kende	2520	1260	6	3
+Kamba	2852	655	7	3
+Kaiama	605	941	7	4
+Jebba	120	1824	7	4
+Ibeto	1485	2145	6	5
+Gwasoro	487	508	6	4
+Enagi	127	2544	0	5
+Duku	2236	1907	6	5
+Dakingari	2648	1062	6	3
+Dabai	2477	2206	6	3
+Bokani	433	2200	6	5
+Bin Yauri	1782	1811	6	3
+Besse	2267	1431	0	3
+Bena	2284	2935	6	3
+Bagudo	2404	1226	6	3
+Babana	1429	815	6	5
+Auna	1188	1723	6	5
+Agwara	1706	1581	0	5
+Nasko	1495	1899	0	5
+Mashegu	972	2779	0	5
+Bangi	1834	2827	0	5

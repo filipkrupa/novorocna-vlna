@@ -1,0 +1,71 @@
+Maine	New Brunswick	Nova Scotia
+Grand Manan	2698	2179	5	1
+North Head	2764	2255	4	1
+Seal Cove	2653	2159	4	1
+Yarmouth	1833	2884	6	2
+Fundy Bay	2741	2240	5	1
+Campobello Island	2895	2075	5	1
+Addison	2618	1256	5	0
+Bangor	2799	227	7	0
+Bar Harbor	2388	796	5	0
+Beals	2520	1385	4	0
+Blue Hill	2414	413	5	0
+Bradley	2921	372	5	0
+Brewer	2797	239	6	0
+Brooklin	2266	431	5	0
+Brooksville	2347	316	5	0
+Bucksport	2574	204	5	0
+Castine	2388	200	5	0
+Cherryfield	2607	1074	5	0
+Clifton	2817	489	5	0
+Columbia Falls	2654	1272	4	0
+Cutler	2658	1796	4	0
+Dedham	2692	338	5	0
+Deer Isle	2224	322	5	0
+East Machias	2739	1610	5	0
+Eastport	2904	2016	5	0
+Eddington	2826	307	5	0
+Ellsworth	2543	581	6	0
+Frankfort	2610	123	5	0
+Franklin	2587	768	5	0
+Gouldsboro	2478	962	5	0
+Hampden	2745	162	6	0
+Hancock	2529	746	5	0
+Harrington	2619	1190	5	0
+Hermon	2810	87	6	0
+Holden	2753	321	5	0
+Islesboro	2308	97	4	0
+Jonesboro	2663	1428	4	0
+Jonesport	2533	1402	5	0
+Kenduskeag	2920	68	5	0
+Levant	2869	65	5	0
+Machias	2715	1539	5	0
+Machiasport	2699	1605	5	0
+Marshfield	2733	1523	4	0
+Milbridge	2535	1119	5	0
+Milford	2946	356	5	0
+Northport	2338	39	5	0
+Old Town	2934	355	6	0
+Orland	2570	264	5	0
+Orono	2883	328	6	0
+Orrington	2731	174	5	0
+Otis	2712	547	4	0
+Pembroke	2954	1838	5	0
+Penobscot	2465	289	5	0
+Perry	2975	1924	5	0
+Prospect	2553	135	4	0
+Searsport	2458	76	5	0
+Sedgwick	2304	384	5	0
+Southwest Harbor	2280	675	5	0
+Steuben	2511	1033	5	0
+Stockton Springs	2490	143	5	0
+Stonington	2156	333	5	0
+Sullivan	2520	803	5	0
+Surry	2496	498	5	0
+Swanville	2521	2	5	0
+Tremont	2254	649	5	0
+Trenton	2439	630	5	0
+Veazie	2839	295	5	0
+Verona	2565	210	4	0
+Vinalhaven	2048	168	5	0
+Winterport	2638	155	5	0

@@ -1,0 +1,17 @@
+Oruro	Potosí Department	Tarapacá
+Uyuni	540	2175	6	1
+Uncía	2533	2433	6	1
+Totoral	2504	2126	5	0
+Santa Bárbara	83	2950	5	1
+Poopó	2620	2031	5	0
+Machacamarca	2827	1979	5	0
+Llallagua	2575	2422	7	1
+Huanuni	2711	2164	6	0
+Huachacalla	2207	738	0	0
+Colquechaca	2300	2996	5	1
+Colchani	700	2067	6	1
+Challapata	2098	2230	6	0
+Atocha	65	2779	5	1
+Andamarca	2221	1492	0	0
+Cruz de Machacamarca	2116	580	0	0
+Colchane	1724	362	5	2

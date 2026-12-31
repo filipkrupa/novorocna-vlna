@@ -1,0 +1,81 @@
+Algiers	Blida	Bordj Bou Arréridj	Bouira	Boumerdes	Béjaïa	Jijel	Mila	Sétif	Tizi Ouzou
+Boumerdas	766	477	7	4
+Ziama Mansouria	673	2481	6	6
+Tizi Rached	672	1192	6	9
+Tizi Ouzou	712	1046	8	9
+Tizi-n-Tleta	546	1057	7	9
+Tizi Gheniff	588	774	7	9
+Tirmitine	654	981	7	9
+Timizart	800	1267	7	9
+el hed	650	1774	7	5
+Thenia	725	557	6	4
+Tadmaït	744	900	7	9
+Tadjenanet	121	2987	7	7
+Sour el Ghozlane	148	691	7	3
+Sidi Moussa	606	88	7	0
+Sétif	191	2414	8	8
+Seddouk	547	1686	7	5
+Saoula	705	25	6	0
+Rouiba	738	281	8	0
+Reghaïa	736	340	7	0
+Rais Hamidou	817	13	7	0
+Ouled Slama Fouaga	548	110	7	1
+Ouled Moussa	684	367	7	4
+Ouled Haddaj	715	342	7	4
+Naciria	746	832	6	4
+Mekla	682	1264	7	9
+Meftah	620	222	7	1
+Mansourah	87	1452	7	2
+Makouda	786	1063	7	9
+L’Arbaa Naït Irathen	631	1199	7	9
+Larbaâ	565	154	7	1
+Lakhdaria	565	593	7	3
+Khemis el Khechna	650	331	7	4
+Jijel	821	2764	8	6
+Ighram	463	1505	6	5
+Freha	752	1316	7	9
+Feraoun	560	1855	7	5
+Fedj M’Zala	409	2945	7	7
+El Kseur	679	1856	7	5
+El Eulma	153	2690	8	8
+El Achir	64	1627	8	2
+Draa el Mizan	536	833	7	9
+Draa Ben Khedda	734	962	7	9
+Dellys	917	913	7	4
+Dar el Beïda	713	212	7	0
+Chorfa	365	1326	7	3
+Chemini	600	1617	7	5
+Chebli	577	9	7	1
+Chabet el Ameur	637	695	7	4
+Bouïra	375	902	7	3
+Bougara	542	81	7	1
+Bougaa	333	2088	7	8
+Boudouaou	727	410	7	4
+Boudjima	802	1152	7	9
+Bordj Zemoura	275	1857	7	2
+Bordj Menaïel	743	717	7	4
+Bordj el Kiffan	749	192	8	0
+Bordj el Bahri	791	250	7	0
+Bordj Bou Arreridj	74	1761	8	2
+Boghni	542	953	7	9
+Birkhadem	715	50	7	0
+Beni Douala	620	1083	7	9
+Beni Amrane	668	591	6	4
+Béjaïa	756	2084	8	5
+Barbacha	567	1967	7	5
+Baraki	667	96	8	0
+Bab Ezzouar	726	183	8	0
+Azazga	745	1372	7	9
+Arhribs	794	1312	7	9
+Arbatache	638	371	6	4
+Amizour	640	1901	7	5
+Algiers	732	87	9	0
+Akbou	458	1535	7	5
+Aïn Taya	793	287	7	0
+’Aïn el Hammam	565	1306	7	9
+Aïn Bessem	293	673	7	3
+Aïn Arnat	187	2313	7	8
+Babor	490	2539	6	8
+Ait Yahia	589	1335	0	9
+District of Taher	772	2898	7	6
+Maâtkas	605	984	7	9

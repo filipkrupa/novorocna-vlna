@@ -1,0 +1,53 @@
+Chuquisaca Department	Cochabamba	Potosí Department	Santa Cruz Department
+Yamparáez	1811	877	0	0
+Villa Serrano	1875	1677	0	0
+Yotala	1841	736	0	0
+Villa Charcas	277	1115	0	0
+Vallegrande	2511	1892	6	3
+Tomina	1817	1467	0	0
+Tarabuco	1818	1085	5	0
+Sucre	1967	737	8	0
+Sotomayor	1660	1001	0	0
+Sapirangui	1067	2217	0	0
+El Torno	3000	2613	6	3
+Santa Elena	450	1217	0	0
+San Pedro	1383	1500	0	0
+San Francisco	283	1300	0	0
+Samaipata	2822	2124	5	3
+Salitre	117	1083	0	0
+Rosario del Ingre	417	2100	0	0
+Pulqui	1767	783	0	0
+Presto	2071	1061	0	0
+Potosí	1416	247	8	2
+Potolo	1994	471	0	0
+Pocpo	2167	633	0	0
+Piocera	2250	600	0	0
+Pilaya	50	1250	0	0
+Padilla	1691	1697	5	0
+Monteagudo	1200	2044	6	0
+Mojotoro	2083	933	0	0
+Mojocoya	2236	1380	0	0
+Maragua	1954	571	0	0
+Mairana	2880	2039	6	3
+Lintaca	233	667	0	0
+Limoncito	2972	2597	5	3
+La Cueva	67	1100	0	0
+Jorochito	2944	2572	6	3
+Huayllas	1830	674	0	0
+Huata	1983	750	0	0
+Huajlaya	400	1450	0	0
+Culpina	176	1055	0	0
+Santiago de Cotagaita	183	339	5	2
+Chuqui Chuqui	2183	933	0	0
+Chaunaca	1983	533	0	0
+Charagua	1210	2802	5	3
+Carandayti	250	2933	0	0
+Camiri	959	2476	7	3
+Camatindi	17	2567	0	0
+Camargo	359	791	6	0
+Boyuibe	567	2718	5	3
+Betanzos	1447	546	6	2
+Azurduy	894	1586	0	0
+Aiquile	2796	819	6	1
+Abapó Viejo	2114	2617	5	3
+Ckochas	1093	1135	6	2

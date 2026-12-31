@@ -1,0 +1,15 @@
+Alberta	Montana	Saskatchewan
+Dunmore	1967	398	5	0
+Eastend	1517	2182	4	2
+Gull Lake	2100	2515	5	2
+Maple Creek	1906	1519	5	2
+Medicine Hat	2039	323	7	0
+Redcliff	2083	215	6	0
+Shaunavon	1650	2582	5	2
+Big Sandy	179	888	4	1
+Chester	511	33	5	1
+Chinook	590	1769	5	1
+Fort Belknap Agency	483	2235	5	1
+Harlem	533	2216	5	1
+Havre	550	1316	6	1
+Havre North	563	1329	4	1

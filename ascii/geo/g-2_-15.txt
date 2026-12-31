@@ -1,0 +1,121 @@
+Maranhão	Piauí
+Vitória do Mearim	2538	129	7	0
+Vargem Grande	2457	1084	7	0
+Urbano Santos	2792	1596	7	0
+União	1414	2136	7	1
+Tuntum	742	351	7	0
+Timon	906	2163	8	0
+Timbiras	1745	1059	7	0
+Teresina	911	2198	9	1
+São Pedro do Piauí	71	2281	6	1
+São Mateus do Maranhão	1958	525	7	0
+São José dos Basílios	949	416	6	0
+São Gonçalo do Piauí	7	2297	6	1
+São Félix do Piauí	67	2886	5	1
+São Domingos do Maranhão	424	615	7	0
+São Bernardo	2639	2582	7	0
+São Benedito do Rio Preto	2666	1472	6	0
+Santo Antônio dos Lopes	1133	633	6	0
+Santa Rita	2136	1140	6	0
+Santa Quitéria do Maranhão	2504	2438	7	0
+Santa Rita	2861	675	7	0
+Santa Filomena do Maranhão	502	441	6	0
+Presidente Dutra	710	510	7	0
+Prata do Piauí	333	2793	5	1
+Porto	2107	2290	6	1
+Poção de Pedras	1248	56	6	0
+Pirapemas	2273	777	6	0
+Peritoró	1617	667	7	0
+Pedreiras	1431	408	7	0
+Parnarama	318	1907	7	0
+Palmeirais	22	1937	6	1
+Nossa Senhora dos Remédios	2021	2379	6	1
+Nazária	651	2180	6	1
+Nossa Senhora de Nazaré	1367	2828	6	1
+Morro do Chapéu do Piauí	2257	2689	0	1
+Monsenhor Gil	436	2392	6	1
+Miranda do Norte	2435	420	7	0
+Miguel Leão	319	2261	5	1
+Miguel Alves	1834	2105	7	1
+Matões	481	1801	7	0
+Matias Olímpio	2284	2444	6	1
+Magalhães de Almeida	2604	2796	6	0
+Luzilândia	2542	2630	7	1
+Lagoinha do Piauí	168	2366	5	1
+José de Freitas	1244	2424	7	1
+Itapecuru Mirim	2608	641	7	0
+Igarapé Grande	1337	144	6	0
+Governador Archer	978	729	6	0
+Gonçalves Dias	847	700	0	0
+Fortuna	267	842	6	0
+Estreito	217	1750	6	0
+Esperantinópolis	1123	118	6	0
+Esperantina	2098	2766	7	1
+Duque Bacelar	1844	2056	6	0
+Dom Pedro	962	563	7	0
+Demerval Lobão	642	2324	6	1
+Curralinhos	381	2172	6	1
+Coroatá	1870	876	7	0
+Coivaras	911	2797	6	1
+Coelho Neto	1743	1987	7	0
+Codó	1545	1114	8	0
+Chapadinha	2258	1640	7	0
+Caxias	1141	1644	8	0
+Cantanhede	2367	623	7	0
+Campo Maior	1172	2831	7	1
+Campo Largo do Piauí	2189	2371	6	1
+Cabeceiras do Piauí	1524	2691	6	1
+Buriti Bravo	163	1166	7	0
+Buriti	2058	2075	7	0
+Brejo	2316	2250	7	0
+Beneditinos	550	2633	6	1
+Batalha	1975	2925	7	1
+Barro Duro	183	2487	6	1
+Barras	1756	2706	7	1
+São Miguel da Baixa Grande	135	2813	5	1
+Bacabal	1768	218	8	0
+Arari	2546	220	7	0
+Anapurus	2328	1884	6	0
+Anajatuba	2736	380	7	0
+Altos	962	2540	7	1
+Alto Longá	749	2790	6	1
+Água Branca	108	2364	6	1
+Agricolândia	203	2338	6	1
+Madeiro	2517	2496	6	1
+Murici dos Portelas	2676	2910	0	1
+Mata Roma	2375	1889	6	0
+Joaquim Pires	2492	2802	6	1
+São João do Arraial	2185	2548	6	1
+Afonso Cunha	1867	1676	6	0
+Aldeias Altas	1372	1529	7	0
+Alto Alegre do Maranhão	1787	554	7	0
+Belágua	2845	1490	6	0
+Bernardo do Mearim	1371	239	6	0
+Boqueirão do Piauí	1513	2882	6	1
+Capinzal do Norte	1272	673	6	0
+Conceição do Lago-Açu	2166	107	6	0
+Governador Eugênio Barros	677	753	6	0
+Governador Luiz Rocha	531	926	6	0
+Hugo Napoleão	11	2444	5	1
+Jatobá	183	777	6	0
+Joca Marques	2502	2567	6	1
+Lago Verde	1958	67	6	0
+Lagoa Alegre	1484	2375	6	1
+Lagoa do Piauí	585	2357	6	1
+Lago dos Rodrigues	1387	20	0	0
+Lima Campos	1483	533	6	0
+Matões do Norte	2368	444	6	0
+Milagres do Maranhão	2419	2391	6	0
+Nina Rodrigues	2534	1095	6	0
+Olho d'Água do Piauí	159	2425	5	1
+Passagem Franca do Piauí	142	2560	6	1
+Presidente Vargas	2593	976	6	0
+Santana do Maranhão	2884	2588	6	0
+São João do Soter	886	1190	6	0
+São Luís Gonzaga do Maranhão	1621	329	6	0
+São Roberto	979	9	6	0
+Senador Alexandre Costa	744	944	6	0
+Trizidela do Vale	1428	379	7	0
+Boa Hora	1595	2877	6	1
+Pau d’Arco do Piauí	746	2612	6	1
+Joselândia	1012	305	6	0

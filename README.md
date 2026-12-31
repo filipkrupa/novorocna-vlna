@@ -23,3 +23,4 @@ Statická stránka, čisté ES moduly, WebGL 2, Web Audio, WebCodecs. Ohňostroj
 - ONNX Runtime Web (Microsoft), MIT
 - Mediabunny, MPL-2.0
 - Melódie Auld Lang Syne a Щедрик sú voľné diela vo vlastnej úprave
+- Názvy obcí a oblastí: GeoNames (geonames.org), CC BY 4.0, upravené do dlaždíc

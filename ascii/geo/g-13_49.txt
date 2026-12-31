@@ -1,0 +1,47 @@
+New South Wales	Victoria
+Wy Yung	1200	583	5	1
+Wurruk	883	33	5	1
+Wolumla	2169	2813	4	0
+Tawonga	2310	142	4	1
+Tathra	2269	2983	5	0
+Tangambalanga	2748	29	4	1
+Tallangatta	2782	177	5	1
+Swan Reach	1167	867	4	1
+Stratford	1037	83	5	1
+Sarsfield	1250	717	4	1
+Sale	889	68	6	1
+Paynesville	1081	719	5	1
+Pambula	2070	2875	5	0
+Orbost	1304	1457	5	1
+Nicholson	1183	733	5	1
+Mount Beauty	2264	175	5	1
+Moonbah	2518	1551	4	0
+Metung	1108	853	5	1
+Merimbula	2111	2910	6	0
+Marlo	1204	1532	4	1
+Mallacoota	1441	2754	5	1
+Lucknow	1183	650	5	1
+Longford	838	86	5	1
+Lakes Entrance	1133	1002	6	1
+Kalimna	1130	967	5	1
+Jindabyne	2583	1623	6	0
+Eden	1933	2900	5	0
+Eagle Point	1100	683	5	1
+Corryong	2803	903	5	1
+Cooma	2765	2124	6	0
+Cobargo	2612	2886	5	0
+Candelo	2232	2695	4	0
+Bruthen	1293	831	5	1
+Briagolong	1156	73	5	1
+Bonegilla	2860	6	5	1
+Bombala	2088	2237	5	0
+Berridale	2633	1828	5	0
+Bemboka	2371	2572	4	0
+Bega	2326	2842	6	0
+Bairnsdale	1177	610	6	1
+Kalaru	2269	2929	4	0
+Loch Sport	960	592	5	1
+Tura Beach	2136	2930	5	0
+Pambula Beach	2058	2903	4	0
+Falls Creek	2135	278	5	1
+Newlands Arm	1071	692	4	1

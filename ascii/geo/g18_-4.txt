@@ -1,0 +1,7 @@
+Connacht
+Killala	212	2780	4	0
+Inishcrone	216	2908	5	0
+Crossmolina	100	2683	5	0
+Belmullet	225	2009	5	0
+Ballina	117	2833	6	0
+Knocknalower	241	2178	4	0

@@ -1,0 +1,112 @@
+California
+Alta	207	2189	4	0
+Alta Sierra	142	1946	6	0
+Arbuckle	17	942	5	0
+Bangor	389	1595	4	0
+Berry Creek	645	1597	5	0
+Biggs	412	1287	5	0
+Carnelian Bay	227	2918	4	0
+Chico	728	1163	8	0
+Clearlake Oaks	26	328	5	0
+Cohasset	925	1269	5	0
+Colfax	101	2047	5	0
+Colusa	214	991	6	0
+Concow	730	1473	4	0
+Corning	928	821	6	0
+Delleker	809	2502	4	0
+Dobbins	372	1794	4	0
+Dollar Point	188	2900	5	0
+Downieville	559	2173	4	0
+Durham	646	1200	6	0
+East Quincy	934	2102	5	0
+Forest Ranch	882	1327	5	0
+Foresthill	20	2182	5	0
+Graeagle	766	2381	5	0
+Grass Valley	219	1939	6	0
+Gridley	364	1306	6	0
+Hamilton City	743	986	5	0
+Kings Beach	238	2973	6	0
+Lake Wildwood	233	1799	6	0
+Lake of the Pines	40	1943	6	0
+Lakeport	43	84	6	0
+Linda	128	1449	6	0
+Live Oak	276	1340	6	0
+Loma Rica	312	1582	5	0
+Loyalton	676	2759	4	0
+Lucerne	90	204	5	0
+Magalia	812	1422	6	0
+Marysville	146	1409	6	0
+Maxwell	276	809	5	0
+Meadow Vista	1	1978	5	0
+Nevada City	262	1982	5	0
+Nice	123	152	5	0
+Olivehurst	95	1448	6	0
+Orland	747	804	6	0
+Oroville	514	1442	6	0
+Palermo	435	1462	6	0
+Paradise	760	1378	7	0
+Penn Valley	196	1809	5	0
+Plumas Lake	21	1442	6	0
+Portola	810	2531	5	0
+Quincy	937	2054	5	0
+Rough and Ready	230	1864	5	0
+Soda Bay	1	211	5	0
+South Oroville	481	1464	6	0
+South Yuba City	117	1361	6	0
+Sutter	160	1247	5	0
+Tahoe Vista	240	2949	5	0
+Tahoma	67	2872	5	0
+Thermalito	511	1413	6	0
+Truckee	328	2817	6	0
+Upper Lake	165	89	5	0
+Wheatland	10	1577	5	0
+Williams	155	851	6	0
+Willows	524	806	6	0
+Yuba City	140	1383	7	0
+Alturas	2487	2457	5	0
+Anderson	1448	702	6	0
+Bella Vista	1641	767	5	0
+Bend	1255	791	4	0
+Burney	1882	1339	5	0
+California Pines	2410	2321	4	0
+Cedarville	2529	2827	4	0
+Chester	1306	1768	5	0
+Cottonwood	1386	719	5	0
+Dorris	2967	1082	5	0
+Douglas City	1652	55	4	0
+Doyle	1028	2896	4	0
+Dunsmuir	2208	728	5	0
+Etna	2457	105	4	0
+Fall River Mills	2005	1562	4	0
+Fort Jones	2608	160	4	0
+Gerber	1056	850	5	0
+Greenville	1140	2049	5	0
+Hamilton Branch	1275	1909	4	0
+Janesville	1297	2476	5	0
+Johnstonville	1384	2413	5	0
+Lewiston	1707	192	5	0
+Los Molinos	1021	900	5	0
+McCloud	2256	861	5	0
+Millville	1549	825	5	0
+Montague	2728	472	5	0
+Mount Shasta	2310	688	5	0
+Mountain Gate	1716	668	5	0
+Palo Cedro	1564	761	5	0
+Patton Village	1141	2845	4	0
+Red Bluff	1178	764	6	0
+Redding	1587	608	7	0
+Shasta	1599	508	5	0
+Shasta Lake	1680	629	6	0
+Shingletown	1492	1111	5	0
+Susanville	1416	2347	6	0
+Tulelake	2956	1523	5	0
+Weaverville	1731	58	5	0
+Weed	2423	614	5	0
+Westwood	1306	1994	5	0
+Yreka	2735	366	6	0
+Rancho Tehama Reserve	1016	599	5	0
+Beale Air Force Base	109	1646	5	0
+Challenge-Brownsville	464	1737	5	0
+North Lakeport	88	95	5	0
+Oroville East	511	1525	6	0
+Sunnyside-Tahoe City	150	2839	5	0

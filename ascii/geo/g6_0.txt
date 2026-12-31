@@ -1,0 +1,7 @@
+Bordj Badji Mokhtar	Kidal
+Timiaouine	2441	1806	6	0
+Tessalit	2201	1012	0	1
+Kidal	443	1409	7	1
+Aguelhok	1461	859	6	1
+Abeïbara	1117	1750	0	1
+Ti-n-Essako	451	2488	0	1

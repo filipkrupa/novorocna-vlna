@@ -1,0 +1,2075 @@
+Bavaria	Carinthia	Dol pri Ljubljani	Friuli Venezia Giulia	Gorje	Istria	Komenda	Ljubljana	Logatec	Log–Dragomer	Lower Austria	Lukovica	Municipality of Ajdovščina	Municipality of Ankaran	Municipality of Bled	Municipality of Bloke	Municipality of Bohinj	Municipality of Borovnica	Municipality of Bovec	Municipality of Brda	Municipality of Brezovica	Municipality of Cerklje na Gorenjskem	Municipality of Cerknica	Municipality of Cerkno	Municipality of Divača	Municipality of Dobrepolje	Municipality of Dobrova–Polhov Gradec	Municipality of Domžale	Municipality of Gorenja Vas–Poljane	Municipality of Gornji Grad	Municipality of Grosuplje	Municipality of Horjul	Municipality of Hrpelje–Kozina	Municipality of Idrija	Municipality of Ig	Municipality of Ilirska Bistrica	Municipality of Ivančna Gorica	Municipality of Izola	Municipality of Jesenice	Municipality of Jezersko	Municipality of Kamnik	Municipality of Kanal ob Soči	Municipality of Kobarid	Municipality of Komen	Municipality of Kostel	Municipality of Kočevje	Municipality of Kranjska Gora	Municipality of Litija	Municipality of Ljubno	Municipality of Loška Dolina	Municipality of Loški Potok	Municipality of Luče	Municipality of Medvode	Municipality of Mengeš	Municipality of Mežica	Municipality of Miren–Kostanjevica	Municipality of Moravče	Municipality of Mozirje	Municipality of Naklo	Municipality of Nazarje	Municipality of Osilnica	Municipality of Piran	Municipality of Postojna	Municipality of Preddvor	Municipality of Prevalje	Municipality of Ravne na Koroškem	Municipality of Renče–Vogrsko	Municipality of Rečica ob Savinji	Municipality of Ribnica	Municipality of Sežana	Municipality of Sodražica	Municipality of Solčava	Municipality of Tolmin	Municipality of Trzin	Municipality of Tržič	Municipality of Velike Lašče	Municipality of Vipava	Municipality of Vodice	Municipality of Vransko	Municipality of Vrhnika	Municipality of Zagorje ob Savi	Municipality of Črna na Koroškem	Municipality of Šempeter–Vrtojba	Municipality of Šenčur	Municipality of Škofljica	Municipality of Šmartno pri Litiji	Municipality of Železniki	Municipality of Žiri	Municipality of Žirovnica	Municipality of Žužemberk	Pivka	Primorje-Gorski Kotar	Radovljica	Salzburg	Styria	Trentino-Alto Adige	Tyrol	Upper Austria	Urban Municipality of Koper	Urban Municipality of Kranj	Urban Municipality of Nova Gorica	Veneto	Škofja Loka
+Boder	2527	2375	4	94
+Bruckmühl	2527	2346	4	94
+Kreutern	2721	1591	5	97
+Sulzbach	2698	1618	4	97
+Gschwandt	2632	1617	4	97
+Sonnberg	2417	1317	4	93
+Hofmarkt	2312	1303	5	93
+Kleinarl	2277	1320	5	93
+Millstatt	1804	1581	5	1
+Zilling	2850	1100	4	93
+Zeutschach	2067	2367	4	94
+Zeltweg	2183	2750	6	94
+Zell am See	2323	798	6	93
+Zell am Moos	2900	1317	4	97
+Zellach	1861	2855	4	1
+Zell	2583	150	5	96
+Zehetner	2959	2275	4	97
+Zederhaus	2156	1506	5	93
+Ybbsitz	2947	2892	5	10
+Wörschach	2550	2150	5	94
+Wörgl	2489	62	6	96
+Wolfsberg	1841	2844	5	1
+Wölfnitz	1666	2258	6	1
+Winklern bei Oberwölz	2200	2233	4	94
+Winklern	1874	875	4	1
+Windischgarsten	2722	2328	5	97
+Windhag	2979	2802	5	10
+Wildalpen	2650	2983	4	94
+Weyregg	2903	1572	5	97
+Weyer	2857	2664	5	97
+Westendorf	2432	214	6	96
+Wernberg	1617	1933	4	1
+Werfenweng	2462	1256	4	93
+Werfen	2476	1190	5	93
+Weng	2317	1083	4	93
+Weitensfeld	1847	2192	4	1
+Weißkirchen in Steiermark	2154	2739	5	94
+Weissenstein	1686	1730	4	1
+Weißenbach bei Liezen	2573	2205	5	94
+Weissbriach	1684	1253	4	1
+Weissach	2571	163	5	96
+Wasserhofen	1617	2617	4	1
+Wartberg an der Krems	2989	2119	5	97
+Wankham	2998	1728	4	97
+Wals	2783	967	6	93
+Waldprechting	2900	1117	5	93
+Waldneukirchen	2999	2259	5	97
+Wald im Pinzgau	2246	227	4	93
+Wald am Schoberpaß	2449	2676	4	94
+Walchsee	2652	319	5	96
+Walchen	2288	687	5	93
+Waiern	1730	2082	5	1
+Waidring	2583	567	5	96
+Waidhofen an der Ybbs	2960	2774	5	10
+Waidach	2689	1138	5	93
+Wagrain	2335	1299	4	93
+Murau	2111	2169	5	94
+Vorderthiersee	2583	100	5	96
+Vorderstoder	2713	2227	5	97
+Vordersee	2750	1250	5	93
+Vorderschroffenau	2799	1187	4	93
+Vordernberg	2488	2994	5	94
+Völkermarkt	1662	2634	6	1
+Virgen	2004	457	5	96
+Villach	1610	1856	7	1
+Viktring	1592	2269	6	1
+Bad Vigaun	2667	1133	5	93
+Viehhofen	2367	733	4	93
+Viehhausen	2783	983	5	93
+Viechtwang	2915	1963	5	97
+Velden am Wörther See	1613	2041	5	1
+Uttendorf	2283	567	5	93
+Unzmarkt	2200	2450	4	94
+Untertweng	1790	1736	4	1
+Untertauern	2304	1507	4	93
+Unterlangkampfen	2550	100	5	96
+Grünburg	2972	2265	5	97
+Unterdorf	2845	1228	5	93
+Unken	2650	729	4	93
+Tweng	2183	1600	3	93
+Tristach	1816	790	5	96
+Triebendorf	2117	2233	3	94
+Trieben	2486	2487	5	94
+Treibach	1867	2467	5	1
+Treglwang	2475	2591	4	94
+Treffen	1670	1859	5	1
+Trebesing	1886	1510	4	1
+Traunkirchen	2845	1789	5	97
+Traboch	2377	2986	4	94
+Torren	2600	1150	5	93
+Timmersdorf	2376	2961	4	94
+Tiefgraben	2874	1306	5	97
+Thumersbach	2330	817	5	93
+Thor	2422	843	4	93
+Thomatal	2067	1750	4	93
+Thalgau	2841	1253	5	93
+Teufenbach	2129	2359	5	94
+Ternberg	2945	2359	5	97
+Taxenbach	2291	962	5	93
+Taxach	2726	1072	6	93
+Tauplitz	2560	2013	4	94
+Tamsweg	2128	1811	5	93
+Tainach	1633	2533	4	1
+Sulzau	2500	1167	5	93
+Stuhlfelden	2288	528	5	93
+Strobl	2717	1483	5	93
+Strasswalchen	2979	1255	6	93
+Strassen	1754	484	5	96
+Straßburg-Stadt	1894	2329	5	1
+Stockenboi	1724	1492	4	1
+Steyrling	2806	2131	4	97
+Steuerberg	1788	2113	4	1
+Steinfeld	1758	1249	5	1
+Steindorf am Ossiacher See	1698	2009	4	1
+Steindorf	2963	1571	5	97
+Steindorf	2960	1240	5	93
+Steindorf	2287	644	4	93
+Steinbach an der Steyr	2971	2269	5	97
+Steinbach am Ziehberg	2893	2030	5	97
+Steinbach am Attersee	2831	1546	4	97
+Stall	1891	1037	4	1
+Stainach	2533	2109	5	94
+Stadl an der Mur	2083	1967	4	94
+Spittal an der Drau	1800	1500	6	1
+Spital am Pyhrn	2665	2340	5	97
+Spielberg bei Knittelfeld	2217	2783	6	94
+Sonntagberg	2996	2761	4	10
+Söll	2504	192	6	96
+Sittersdorf	1544	2606	4	1
+Sillian	1753	421	5	96
+Siezenheim	2815	990	5	93
+Selzthal	2550	2312	5	94
+Selpritsch	1600	2026	5	1
+Seewalchen	2952	1584	5	97
+Seewalchen	2903	1131	5	93
+Seekirchen am Wallersee	2900	1133	6	93
+Seeham	2967	1077	5	93
+Seeboden	1819	1514	5	1
+Seebach	1617	1867	6	1
+Seckau	2274	2786	4	94
+Schwoich	2546	140	5	96
+Schwendt	2632	393	5	96
+Schwemmberg	2398	1482	5	93
+Schwarzach im Pongau	2320	1152	5	93
+Schwaighof	2356	1326	4	93
+Schörfling	2945	1604	5	97
+Schöder	2183	2100	4	94
+Schmitten	2327	778	4	93
+Schlierbach	2936	2120	5	97
+Schleedorf	2950	1150	5	93
+Schladming	2393	1687	5	94
+Schiefling am See	1604	2098	5	1
+Scheifling	2150	2413	5	94
+Scheffau am Wilden Kaiser	2529	251	5	96
+Scheffau am Tennengebirge	2588	1220	5	93
+Scharnstein	2904	1961	5	97
+Schalkham	2933	1217	4	93
+Schalchham	2998	1672	5	97
+Sankt Wolfgang im Salzkammergut	2739	1447	5	97
+Sankt Veit in Defereggen	1927	430	0	96
+Sankt Veit im Pongau	2333	1150	6	93
+Sankt Veit an der Glan	1768	2360	6	1
+Sankt Ulrich am Pillersee	2527	572	5	96
+Sankt Ulrich	1750	2117	4	1
+Sankt Stefan ob Leoben	2317	2978	5	94
+Sankt Stefan	1807	2852	5	1
+Sankt Peter ob Judenburg	2184	2586	4	94
+Sankt Peter am Kammersberg	2187	2185	4	94
+Sankt Peter	1667	2183	4	1
+Sankt Paul im Lavanttal	1701	2876	5	1
+Sankt Nikolai im Sölktal	2317	2050	4	94
+Sankt Michael im Lungau	2100	1633	5	93
+Sankt Michael	1835	2801	4	1
+Sankt Michael ob Bleiburg	1579	2743	4	1
+Sankt Martin bei Lofer	2567	700	5	93
+Sankt Martin am Grimming	2489	1981	4	94
+Sankt Martin	2100	1650	4	93
+Sankt Margareten im Rosental	1544	2424	4	1
+Sankt Margarethen im Lungau	2079	1696	5	93
+Sankt Margarethen im Lavanttal	1855	2804	5	1
+Sankt Margarethen bei Knittelfeld	2217	2867	5	94
+Sankt Marein bei Neumarkt	2066	2429	4	94
+Sankt Marein bei Knittelfeld	2274	2861	4	94
+Sankt Lorenzen bei Scheifling	2146	2406	4	94
+Sankt Lorenzen bei Knittelfeld	2251	2895	4	94
+Sankt Lorenzen ob Murau	2097	2095	4	94
+Sankt Lorenz	2832	1348	5	97
+Sankt Leonhard	2726	1046	5	93
+Sankt Leonhard	1625	1859	5	1
+Sankt Lambrecht	2067	2300	5	94
+Sankt Konrad	2913	1888	4	97
+Sankt Johann in Tirol	2523	423	6	96
+Sankt Johann im Pongau	2350	1200	6	93
+Sankt Johann am Tauern	2350	2467	0	94
+Sankt Johann	1817	2867	5	1
+Sankt Jakob in Haus	2500	550	5	96
+Sankt Jakob am Thurn	2733	1100	4	93
+Sankt Jakob	1833	2833	5	1
+Sankt Jakob	1548	2057	4	1
+Sankt Gilgen	2767	1367	5	93
+Sankt Georgen ob Murau	2105	2101	4	94
+Sankt Georgen ob Judenburg	2207	2497	4	94
+Sankt Georgen in der Klaus	2983	2700	4	10
+Sankt Georgen im Attergau	2936	1483	5	97
+Sankt Georgen bei Neumarkt	2066	2443	4	94
+Sankt Georgen	1719	2916	4	1
+Sankt Gallen	2690	2618	5	94
+Sankt Blasen	2083	2300	4	94
+Sankt Andrä im Lungau	2150	1783	5	93
+Sankt Andrä	1768	2820	5	1
+Sankt Andrä	1644	1892	5	1
+Salzburg	2799	1044	8	93
+Salla	2100	2967	4	94
+Sachsenburg	1829	1355	5	1
+Saalfelden am Steinernen Meer	2427	848	6	93
+Saalbach	2391	636	5	93
+Rutzenmoos	2974	1708	5	97
+Ruden	1658	2776	4	1
+Rottenmann	2525	2357	5	94
+Rothenthurm	2175	2611	4	94
+Rosenthal	2250	250	4	93
+Rosenau am Hengstpass	2713	2393	4	97
+Rosegg	1588	2017	4	1
+Rindbach	2806	1792	4	97
+Riegersdorf	1550	1781	4	1
+Rettenstein	2350	1217	5	93
+Rettenschöss	2657	269	4	96
+Rennweg am Katschberg	2017	1617	4	1
+Reith bei Kitzbühel	2467	350	5	96
+Reiterndorf	2704	1629	5	97
+Reitdorf	2367	1383	4	93
+Reifnitz	1607	2182	5	1
+Reifling	2133	2667	3	94
+Reichraming	2883	2450	5	97
+Reichersdorf	1600	2367	4	1
+Reichenfels	2007	2744	5	1
+Reding	1817	2850	5	1
+Rauris	2227	995	5	93
+Ranten	2159	2083	4	94
+Rangersdorf	1860	949	4	1
+Ramseiden	2423	870	5	93
+Ramsau	2841	2262	4	97
+Ramsau am Dachstein	2422	1655	5	94
+Ramingstein	2075	1836	4	93
+Radstadt	2383	1450	5	93
+Radenthein	1801	1712	5	1
+Rachau	2217	2900	4	94
+Pusterwald	2306	2376	4	94
+Puchen	2635	1761	4	94
+Puch bei Hallein	2715	1093	6	93
+Puch	1667	1761	4	1
+Pubersdorf	1651	2429	4	1
+Pruggern	2425	1871	5	94
+Preitenegg	1940	2926	4	1
+Preising	2995	1707	5	97
+Prägraten	2017	383	0	96
+Pörtschach am Wörthersee	1636	2146	5	1
+Pöls	2217	2583	5	94
+Pöllach	2783	1350	4	93
+Poggersdorf	1650	2450	5	1
+Pöckau	1550	1744	5	1
+Plankenau	2327	1193	5	93
+Plainfeld	2833	1183	5	93
+Pischeldorf	1683	2450	4	1
+Pinsdorf	2930	1771	5	97
+Piesendorf	2291	718	5	93
+Pichl	2283	850	5	93
+Pettenbach	2960	2017	5	97
+Perchau am Sattel	2100	2450	4	94
+Paternion	1714	1636	4	1
+Panzendorf	1755	467	5	96
+Palfau	2700	2800	4	94
+Pack	1979	2984	4	94
+Ossiach	1674	1984	3	1
+Opponitz	2878	2823	0	10
+Oppenberg	2483	2267	4	94
+Ohlsdorf	2961	1791	5	97
+Öblarn	2459	1990	5	94
+Oberzeiring	2250	2483	4	94
+Oberwölz Stadt	2201	2283	4	94
+Oberweg	2150	2633	4	94
+Oberwang	2867	1433	4	97
+Obervellach	1937	1204	4	1
+Obertrum am See	2937	1077	6	93
+Obertraun	2557	1687	4	97
+Obertilliach	1711	614	4	96
+Oberndorf in Tirol	2500	383	5	96
+Oberndorf bei Salzburg	2939	951	6	93
+Oberndorf	2951	1854	4	97
+Oberndorf	2617	217	5	96
+Obermillstatt	1814	1602	4	1
+Oberlienz	1847	731	5	96
+Oberkurzheim	2233	2583	3	94
+Oberkrimml	2217	167	4	93
+Oberhofen am Irrsee	2950	1300	4	97
+Obergrünburg	2951	2255	5	97
+Obere Klaus	2392	1650	5	94
+Oberdrauburg	1743	970	4	1
+Aurach	2412	427	5	96
+Oberau	2443	49	5	96
+Oberalm	2700	1100	6	93
+Obdach	2069	2694	5	94
+Nußdorf am Haunsberg	2959	1009	5	93
+Nussdorf am Attersee	2883	1517	4	97
+Nussbach	2972	2164	5	97
+Nötsch bei Bleiberg	1624	1647	4	1
+Nötsch	1583	1617	5	1
+Nikolsdorf	1786	913	4	96
+Nikelsdorf	1706	1646	4	1
+Niederwölz	2151	2375	4	94
+Niederöblarn	2477	2019	4	94
+Niedernsill	2283	650	5	93
+Niederndorf	2650	217	5	96
+Niederland	2667	733	5	93
+Niederdorf	1617	2400	5	1
+Niederbreitenbach	2533	83	5	96
+Niederau	2450	83	5	96
+Niederalm	2729	1062	5	93
+Neumarkt in Steiermark	2074	2427	5	94
+Neumarkt am Wallersee	2950	1233	6	93
+Neukirchen am Großvenediger	2250	276	5	93
+Neuhofen	2550	1933	4	94
+Neuhaus	1633	2883	3	1
+Neuberg	2450	1483	5	93
+Muntigl	2853	1014	4	93
+Muhr	2099	1498	0	93
+Mühlgraben	2667	183	5	96
+Mühlen	2031	2508	4	94
+Mühldorf	2897	1950	5	97
+Mühldorf	1860	1354	5	1
+Mühlbach am Hochkönig	2377	1129	5	93
+Mühlbach	2917	1017	4	93
+Moosham	2941	1825	4	97
+Mörtschach	1924	918	4	1
+Mörtelsdorf	2129	1788	5	93
+Moosburg	1657	2175	5	1
+Mondsee	2856	1349	6	97
+Molln	2887	2258	5	97
+Möllbrücke	1836	1373	5	1
+Mölbling	1850	2433	4	1
+Möderbrugg	2281	2480	4	94
+Mittlern	1605	2722	4	1
+Mittersill	2283	483	5	93
+Mitterndorf im Steirischen Salzkammergut	2556	1932	5	94
+Mitterndorf	2954	1998	5	97
+Mitterhofen	2383	800	5	93
+Mitterberghütten	2400	1217	5	93
+Micheldorf in Oberösterreich	2878	2134	6	97
+Micheldorf	1914	2431	4	1
+Michaelerberg	2411	1893	4	94
+Metnitz	1981	2217	4	1
+Mauthen	1665	999	5	1
+Mautern in Steiermark	2400	2833	5	94
+Mauterndorf	2135	1679	5	93
+Matzing	2950	1067	4	93
+Mattsee	2967	1100	5	93
+Matrei in Osttirol	2000	533	5	96
+Maschl	2367	1200	5	93
+Maria Wörth	1616	2163	3	1
+Mariastein	2528	55	4	96
+Maria Saal	1681	2349	5	1
+Maria Rain	1554	2296	5	1
+Mariapfarr	2150	1750	5	93
+Maria Neustift	2933	2600	5	97
+Mariahof	2100	2400	5	94
+Maria Elend	1532	2086	4	1
+Maria Alm am Steinernen Meer	2406	901	5	93
+Mallnitz	1992	1168	4	1
+Maishofen	2367	800	5	93
+Lumplgraben	2867	2533	4	97
+Ludmannsdorf	1541	2134	4	1
+Losenstein	2924	2437	5	97
+Lofer	2585	693	5	93
+Löbenau	2383	1483	4	93
+Lind ob Velden	1602	2003	5	1
+Lindenthal	2567	1383	4	93
+Lind bei Scheifling	2158	2403	4	94
+Lind	1769	1360	4	1
+Liezen	2567	2233	6	94
+Lieserbrücke	1833	1483	5	1
+Lienz	1829	769	6	96
+Leonstein	2897	2231	5	97
+Leogang	2439	761	4	93
+Lenzing	2973	1608	5	97
+Lenzing	2447	816	4	93
+Lengfelden	2850	1050	5	93
+Lendorf	1835	1430	5	1
+Lend	2299	1052	4	93
+Leisach	1812	749	4	96
+Leibsdorf	1653	2475	4	1
+Ledenitzen	1566	1961	5	1
+Lavant	1799	838	4	96
+Lavamünd	1640	2947	4	1
+Laussa	2950	2450	5	97
+Launsdorf	1771	2452	5	1
+Latschach ober dem Faakersee	1556	1929	4	1
+Lassing	2534	2258	0	94
+Landschach	2200	2833	5	94
+Landl	2657	2732	0	94
+Landl	2583	33	4	96
+Lamprechtshausen	2991	955	5	93
+Laakirchen	2982	1822	6	97
+Kulm am Zirbitz	2058	2487	4	94
+Kühnsdorf	1622	2636	5	1
+Kufstein	2583	167	6	96
+Kuchl	2626	1145	5	93
+Krumpendorf	1625	2217	5	1
+Krössenbach	2283	817	5	93
+Krispl	2717	1183	3	93
+Kraubath an der Mur	2300	2933	5	94
+Krakauschatten	2183	1967	4	94
+Krakauhintermühlen	2183	1983	4	94
+Krakaudorf	2181	2021	4	94
+Kraig	1813	2369	4	1
+Köttmannsdorf	1561	2234	5	1
+Kötschach	1682	1007	5	1
+Köstendorf	2950	1200	5	93
+Kössen	2670	405	6	96
+Koppl	2808	1156	4	93
+Konradsheim	2950	2717	4	10
+Kobenz	2250	2850	5	94
+Knittelfeld	2217	2817	6	94
+Kliening	1950	2767	4	1
+Kleinsölk	2394	1939	4	94
+Klein Sankt Paul	1836	2541	5	1
+Kleinreifling	2817	2633	4	97
+Kleinlobming	2150	2849	4	94
+Klaus an der Pyhrnbahn	2831	2157	4	97
+Klagenfurt am Wörthersee	1625	2305	8	1
+Kitzbühel	2446	392	6	96
+Kirchham	2971	1898	5	97
+Kirchdorf in Tirol	2556	445	5	96
+Kirchdorf an der Krems	2906	2122	6	97
+Kirchberg in Tirol	2445	316	6	96
+Kirchbach	1642	1185	4	1
+Keutschach am See	1593	2189	4	1
+Keuschen	2833	1300	5	97
+Kelchsau	2383	133	5	96
+Kartitsch	1729	501	5	96
+Karnburg	1685	2315	4	1
+Kaprun	2272	760	5	93
+Kappel am Krappfeld	1839	2486	4	1
+Kammern im Liesingtal	2392	2904	5	94
+Kalwang	2427	2754	5	94
+Kaltschach	1617	1950	4	1
+Kaltenbach	2708	1610	5	97
+Käferheim	2783	950	4	93
+Judenburg	2167	2667	6	94
+Johnsbach	2533	2583	4	94
+Jochberg	2379	418	5	96
+Jakling	1761	2846	4	1
+Jainzen	2717	1617	5	97
+Jadorf	2638	1148	4	93
+Irschen	1757	1025	4	1
+Irrsdorf	2967	1283	5	93
+Irdning	2505	2102	5	94
+Inzersdorf im Kremstal	2928	2081	5	97
+Innervillgraten	1812	375	5	96
+Innerschwand	2833	1400	5	97
+Hüttschlag	2176	1232	4	93
+Hüttenberg	1941	2550	4	1
+Hüttau	2416	1308	4	93
+Hörtendorf	1633	2400	5	1
+Hopfgarten im Brixental	2450	157	6	96
+Hopfgarten in Defereggen	1919	536	4	96
+Hollersbach im Pinzgau	2277	423	4	93
+Hollenstein an der Ybbs	2803	2773	4	10
+Hohenthurn	1558	1660	4	1
+Hohentauern	2433	2483	4	94
+Hof bei Salzburg	2819	1215	5	93
+Hof	2867	1317	5	97
+Hof	2350	1317	5	93
+Hochfilzen	2467	617	5	96
+Höch	2367	1383	4	93
+Hirschegg	2021	2956	4	94
+Hirnreit	2433	783	4	93
+Hinterthiersee	2583	67	4	96
+Hintersee	2700	1283	4	93
+Himmelreich	2790	987	5	93
+Himmelberg	1757	2031	4	1
+Hieflau	2606	2745	4	94
+Hetzendorf	2183	2683	5	94
+Hermagor	1627	1367	5	1
+Henndorf am Wallersee	2900	1183	6	93
+Heiligenblut	2040	843	5	1
+Hausmanning	2913	2123	5	97
+Haus	2410	1767	5	94
+Bad Häring	2511	119	5	96
+Hallwang	2850	1083	5	93
+Hallein	2683	1100	6	93
+Haiden	2718	1569	5	97
+Habach	2818	1163	5	93
+Guttaring	1885	2511	5	1
+Gurk	1874	2292	5	1
+Guggenthal	2817	1100	4	93
+Guggenberg	2883	1333	4	97
+Gschwandt	2935	1846	5	97
+Gschwandt	2740	1402	5	93
+Grünau im Almtal	2855	1956	5	97
+Großsölk	2417	1967	4	94
+Grossraming	2883	2550	5	97
+Großlobming	2183	2800	5	94
+Grossgmain	2724	909	5	93
+Grossarl	2233	1200	6	93
+Grödig	2738	1037	5	93
+Gröbming	2443	1901	5	94
+Griffen	1704	2733	5	1
+Greifenburg	1750	1180	5	1
+Grafenweg	2450	107	5	96
+Grafenstein	1614	2467	5	1
+Grafendorf	1658	1114	4	1
+Göstling an der Ybbs	2807	2938	4	10
+Gössenberg	2417	1817	0	94
+Gösselsdorf	1573	2635	4	1
+Gosau	2584	1534	5	97
+Goritschach	1612	1809	4	1
+Golling an der Salzach	2600	1167	5	93
+Goldegg	2319	1099	0	93
+Gois	2774	970	4	93
+Going	2513	332	4	96
+Gnesau	1775	1963	4	1
+Gmunden	2918	1799	6	97
+Gmünd	1907	1529	5	1
+Glödnitz	1874	2119	4	1
+Globasnitz	1557	2703	4	1
+Glasenbach	2767	1083	5	93
+Glanegg	2750	1000	5	93
+Glanegg	1723	2199	4	1
+Georgenberg	2633	1150	5	93
+Gemmersdorf	1750	2917	4	1
+Gams bei Hieflau	2667	2783	4	94
+Gampern	2989	1554	5	97
+Gallizien	1550	2517	4	1
+Gaishorn	2491	2548	4	94
+Gailitz	1561	1704	5	1
+Gaflenz	2895	2725	5	97
+Gaal	2273	2670	3	94
+Fuschl am See	2800	1300	5	93
+Fürnitz	1562	1817	5	1
+Frojach	2131	2309	4	94
+Friesach	1955	2406	5	1
+Fresach	1716	1691	4	1
+Frauenburg	2200	2433	4	94
+Frankenmarkt	2983	1417	5	97
+Forstau	2378	1556	4	93
+Fohnsdorf	2208	2676	5	94
+Flattach	1939	1134	4	1
+Flatschach	2217	2750	4	94
+Flachau	2344	1391	5	93
+Finkenstein	1562	1871	5	1
+Filzmoos	2433	1517	5	93
+Fieberbrunn	2476	543	6	96
+Ferndorf	1737	1627	4	1
+Ferlach	1527	2302	6	1
+Feldkirchen in Kärnten	1724	2096	5	1
+Feld am See	1776	1748	4	1
+Felben	2283	483	5	93
+Feistritz ob Bleiburg	1561	2762	4	1
+Feistritz im Rosental	1523	2168	5	1
+Feistritz bei Knittelfeld	2268	2893	4	94
+Feistritz an der Gail	1578	1607	4	1
+Feistritz an der Drau	1702	1665	5	1
+Farrach	2183	2733	5	94
+St. Ruprecht-Falkendorf	2101	2018	0	94
+Falkenburg	2500	2083	5	94
+Faistenau	2778	1234	4	93
+Faak am See	1568	1910	5	1
+Eugendorf	2868	1126	6	93
+Eugenbach	2868	1133	5	93
+Erpfendorf	2583	467	5	96
+Erl	2683	183	4	96
+Enzersberg	2850	1200	5	93
+Endach	2568	156	5	96
+Elsbethen	2765	1081	5	93
+Ellmau	2514	299	5	96
+Elixhausen	2867	1067	5	93
+Eitweg	1767	2883	4	1
+Bad Eisenkappel	1488	2591	5	1
+Eisenerz	2543	2887	5	94
+Edlbach	2715	2345	4	97
+Eck	2916	1775	4	97
+Eberstein	1808	2560	4	1
+Ebersdorf	1583	2783	4	1
+Eberndorf	1591	2644	5	1
+Ebenthal	1608	2364	5	1
+Ebensee	2807	1779	6	97
+Eben im Pongau	2400	1400	5	93
+Ebenau	2791	1175	4	93
+Ebbs	2633	217	5	96
+Bad Dürrnberg	2665	1090	5	93
+Dürnstein in der Steiermark	1988	2392	4	94
+Pratsdorf	2955	2046	4	97
+Durchholzen	2633	283	4	96
+Dorfwerfen	2459	1206	5	93
+Dorfheim	2434	836	5	93
+Dorfgastein	2242	1102	5	93
+Dorf	2902	1945	4	97
+Donnersbach	2461	2130	4	94
+Dölsach	1828	845	5	96
+Döbriach	1780	1657	5	1
+Diex	1744	2617	4	1
+Dietersdorf	2208	2663	5	94
+Dienten am Hochkönig	2383	1004	4	93
+Deutsch Griffen	1856	2075	4	1
+Dellach im Drautal	1737	1078	4	1
+Dellach	1662	1080	4	1
+Debant	1833	817	5	96
+Bürmoos	2983	918	6	93
+Burk	2287	495	5	93
+Burgfried	2680	1112	5	93
+Brunn	2890	1135	5	93
+Brückl	1752	2537	5	1
+Bruckberg	2300	783	5	93
+Bruck an der Großglocknerstraße	2285	823	6	93
+Brixen im Thale	2450	250	5	96
+Bretstein	2333	2417	4	94
+Bramberg am Wildkogel	2270	338	6	93
+Böhlerwerk	2985	2748	5	10
+Bodensdorf	1691	1971	5	1
+Bleiburg/Pliberk	1590	2799	6	1
+Bleiberg-Kreuth	1632	1636	5	1
+Bischofshofen	2417	1217	6	93
+Berndorf bei Salzburg	2995	1061	5	93
+Bergheim	2847	1029	5	93
+Berg	1749	1131	5	1
+Baldramsdorf	1801	1453	4	1
+Bad Sankt Leonhard im Lavanttal	1963	2792	5	1
+Bad Ischl	2711	1619	5	97
+Bad Hofgastein	2173	1099	5	93
+Bad Goisern	2643	1616	5	97
+Bad Gastein	2115	1135	6	93
+Bad Aussee	2610	1782	5	94
+Außervillgraten	1788	431	4	96
+Aurach am Hongar	2952	1673	4	97
+Aufhausen	2297	762	4	93
+Auffach	2400	33	5	96
+Auen	1883	2817	5	1
+Au	2700	1067	5	93
+Attersee	2916	1540	4	97
+Arzberg	2894	2483	4	97
+Arriach	1729	1850	4	1
+Arnoldstein	1546	1710	5	1
+Ardning	2591	2364	5	94
+Apfelberg	2200	2833	4	94
+Anthering	2883	1017	5	93
+Anras	1774	561	4	96
+Annenheim	1659	1900	5	1
+Annaberg im Lammertal	2515	1432	5	93
+Anif	2750	1067	5	93
+Anger	2767	1233	4	93
+Angath	2508	65	5	96
+Amlach	1816	764	4	96
+Am Feuersang	2367	1400	5	93
+Altmünster	2902	1764	6	97
+Althofen	1873	2474	5	1
+Altenmarkt im Pongau	2383	1417	6	93
+Altenmarkt bei Sankt Gallen	2723	2648	5	94
+Altaussee	2638	1763	4	94
+Ainet	1866	690	5	96
+Aigen im Ennstal	2521	2142	4	94
+Bad Kleinkirchheim	1816	1781	0	1
+Aich	2423	1821	0	94
+Ahorn	2712	1603	4	97
+Adnet	2697	1131	5	93
+Admont	2575	2461	5	94
+Adlwang	2992	2217	5	97
+Abtenau	2564	1346	5	93
+Abfaltersbach	1757	528	4	96
+Schlaiten	1879	654	4	96
+Thurn	1851	769	4	96
+Untertilliach	1703	678	4	96
+Finkenstein am Faaker See	1561	1871	6	1
+Sankt Jakob in Defereggen	1920	331	0	96
+Walserberg	2774	957	5	93
+Walserfeld	2789	977	5	93
+Lehen	2871	1017	5	93
+Heinfels	1750	450	0	96
+Nußdorf	1833	800	5	96
+Kals am Großglockner	2002	646	0	96
+Gerlos	2225	30	5	96
+Krimml	2218	175	5	93
+Atzing	2357	800	4	93
+Hinterglemm	2377	596	5	93
+Sonnberg	2450	733	4	93
+Itter	2470	144	5	96
+Rain	1605	2386	5	1
+Kleinedling	1814	2828	5	1
+Liebenfels	1738	2287	5	1
+Frauenstein	1814	2294	2	1
+Sankt Ruprecht	1730	2104	5	1
+Lindl	1716	2095	5	1
+Katsch an der Mur	2147	2278	4	94
+Eppenstein	2128	2738	4	94
+Pfaffendorf	2180	2734	4	94
+Wildschönau	2406	38	0	96
+Rohrmoos	2384	1670	5	94
+Weißenbach	2423	1779	4	94
+Langkampfen	2549	101	0	96
+Berg im Drautal	1749	1135	0	1
+St. Georgen am Längsee	1781	2430	4	1
+St. Martin of Tennengebirge	2465	1378	5	93
+Großkirchheim	1973	896	0	1
+Pfarrwerfen	2457	1205	0	93
+Haid	2409	820	4	93
+Unternberg	2113	1743	5	93
+Kirchbichl	2517	96	6	96
+Haus im Ennstal	2411	1768	5	94
+Malta	1954	1507	4	1
+Unterach (Attersee)	2805	1487	5	97
+Hall bei Admont	2587	2464	5	94
+Ertl	2977	2631	5	10
+Lammertal	2497	1367	4	93
+Micheldorf in Kärnten	1915	2427	0	1
+Wimberg	2717	1151	5	93
+Markstein	1696	2114	4	1
+Seitenberg	1748	2088	3	1
+Sankt Andrä	2017	374	4	96
+Assling	1787	640	0	96
+Thiersee	2594	118	0	96
+Mitterland	2587	96	4	96
+Oberlangkampfen	2521	89	5	96
+Penningberg	2422	125	5	96
+Mauer	1741	2229	0	1
+Mautbrücken	1720	2194	3	1
+Fresen	1705	2045	2	1
+Draschen	1769	2068	2	1
+Vorstadt	2203	2282	4	94
+Taugl	2647	1203	5	93
+Oberlangenberg	2636	1189	4	93
+Wiesen	2948	1750	4	97
+Oberhehenfeld	2929	1625	5	97
+Weißenkirchen im Attergau	2950	1418	3	97
+Alt Lenzing	2969	1625	5	97
+Weng im Gesäuse	2602	2504	4	94
+Klausner	2576	2350	0	94
+Kleinreith	2940	1795	4	97
+Illitsch	1539	1867	0	1
+Gaisberg	2851	1337	4	97
+Regau	2991	1688	5	97
+Lixlau	2995	1662	4	97
+Bsuch	2401	838	5	93
+Ritzing	1848	2843	4	1
+Gries	1832	2851	5	1
+Priel	1828	2833	5	1
+Kehlhof	2574	1347	4	93
+Au	2557	1340	4	93
+Untergrünburg	2972	2265	5	97
+Zell-Arzberg	2952	2793	5	10
+Esch	2840	1092	5	93
+Vorderschneeberg	2144	1109	4	93
+Garnei	2648	1131	5	93
+Obergäu	2590	1176	5	93
+Eching	2973	888	5	93
+Dürnau	2997	1645	5	97
+Kellau	2608	1179	5	93
+Neualm	2693	1088	5	93
+Wörtherberg	2210	984	4	93
+Schwaighofen	2831	1137	4	93
+Strienzing	2979	2103	4	97
+Großkufhaus	2922	1737	4	97
+Neu-Feffernitz	1688	1679	5	1
+Jesdorf	2283	654	4	93
+Neu-Anif	2736	1053	5	93
+Schleben	1620	1933	3	1
+Wudmath	1596	1981	3	1
+Angerberg	2507	40	5	96
+Reitberg	2853	1157	5	93
+Föderlach I	1600	1961	5	1
+Neubach	2493	1405	4	93
+Steinfeld	2713	1633	5	97
+Gaißau	2711	1198	5	93
+Rien	2968	2748	4	10
+Markt	2739	1447	4	97
+Wirts	2933	2763	4	10
+Waging am See	2934	734	6	0
+Vogtareuth	2947	181	5	0
+Vachendorf	2843	606	5	0
+Unterwössen	2733	467	5	0
+Übersee	2817	483	6	0
+Tuntenhausen	2935	15	6	0
+Traunstein	2868	643	6	0
+Traunreut	2963	592	7	0
+Teisendorf	2849	819	6	0
+Taching am See	2959	729	5	0
+Surberg	2867	700	5	0
+Stephanskirchen	2854	186	6	0
+Staudach-Egerndach	2783	483	5	0
+Söchtenau	2931	230	5	0
+Siegsdorf	2823	643	6	0
+Schonstett	2983	250	5	0
+Schönau am Königssee	2601	987	6	0
+Schneizlreuth	2683	800	5	0
+Schleching	2721	395	5	0
+Schechen	2929	124	6	0
+Samerberg	2777	191	5	0
+Ruhpolding	2767	650	6	0
+Rott	2920	88	5	0
+Rosenheim	2856	122	7	0
+Rohrdorf	2797	170	6	0
+Rimsting	2881	337	5	0
+Riedering	2839	208	6	0
+Reit im Winkl	2677	471	5	0
+Raubling	2791	111	6	0
+Ramsau	2617	900	5	0
+Prutting	2893	202	5	0
+Prien am Chiemsee	2856	346	6	0
+Pittenhart	2977	390	5	0
+Piding	2767	917	6	0
+Petting	2912	815	5	0
+Oberaudorf	2648	172	6	0
+Nußdorf am Inn	2742	156	5	0
+Nußdorf	2906	596	5	0
+Aschau im Chiemgau	2777	323	6	0
+Neubeuern	2774	140	6	0
+Marquartstein	2759	462	5	0
+Marktschellenberg	2697	1043	5	0
+Laufen	2936	929	6	0
+Kolbermoor	2850	67	6	0
+Kirchanschöring	2953	834	5	0
+Kiefersfelden	2614	191	6	0
+Inzell	2763	751	6	0
+Höslwang	2954	329	5	0
+Halfing	2952	275	5	0
+Gstadt am Chiemsee	2885	418	5	0
+Großkarolinenfeld	2891	81	6	0
+Griesstätt	2994	177	5	0
+Grassau	2781	454	6	0
+Grabenstätt	2845	543	6	0
+Fridolfing	2998	826	6	0
+Freilassing	2841	981	6	0
+Frasdorf	2804	285	5	0
+Flintsbach	2726	124	5	0
+Bad Endorf	2909	298	6	0
+Emmering	2998	56	5	0
+Eggstätt	2927	379	5	0
+Chiemsee	2862	401	4	0
+Chieming	2893	540	6	0
+Brannenburg	2740	92	6	0
+Bischofswiesen	2631	983	6	0
+Bernau am Chiemsee	2812	376	6	0
+Bergen	2808	590	6	0
+Berchtesgaden	2632	1002	6	0
+Bayrischzell	2674	14	5	0
+Bayerisch Gmain	2717	900	5	0
+Bad Reichenhall	2729	878	6	0
+Bad Feilnbach	2773	10	6	0
+Bad Aibling	2864	11	6	0
+Aßling	2993	6	6	0
+Anger	2802	858	0	0
+Amerang	2991	308	5	0
+Altenmarkt	2780	136	6	0
+Ainring	2813	940	6	0
+Sankt Leonhard am Wonneberg	2915	719	5	0
+Seeon-Seebruck	2967	467	6	0
+Ramsau bei Berchtesgaden	2607	901	5	0
+Žminj	143	1909	5	5
+Žbandaj	208	1682	4	5
+Vrvari	224	1635	5	5
+Vrsar	149	1605	5	5
+Vrh	50	2530	5	91
+Vrbnik	76	2672	5	91
+Vižinada	329	1759	4	5
+Višnjan - Visignano	276	1721	4	5
+Vinež	98	2107	5	5
+Veprinac	336	2276	5	91
+Veli Brgud	422	2271	4	91
+Umag	431	1524	6	5
+Tribalj	221	2679	4	91
+Tinjan	218	1839	4	5
+Tar	301	1625	5	5
+Svetvinčenat	88	1884	4	5
+Sveti Petar u Šumi	184	1868	5	5
+Šmrika	250	2602	5	91
+Škrljevo	321	2533	5	91
+Skrad	432	2906	4	91
+Selce	156	2721	5	91
+Rukavac	362	2294	5	91
+Rubeši	367	2348	5	91
+Rovinjsko Selo	106	1716	5	5
+Rovinj	83	1635	6	5
+Rijeka	327	2442	8	91
+Ravna Gora	373	2935	5	91
+Raša	80	2079	5	5
+Rabac	79	2158	5	5
+Punat	15	2629	5	91
+Prezid	637	2578	4	91
+Praputnjak	299	2574	4	91
+Poreč	226	1595	6	5
+Poljane	317	2268	4	91
+Podhum	387	2479	5	91
+Pićan	206	2043	4	5
+Pazin	239	1939	6	5
+Oprtalj	382	1826	3	5
+Opatija	337	2308	6	91
+Omišalj	211	2555	5	91
+Novi Vinodolski	128	2789	5	91
+Novigrad	315	1558	5	5
+Nova Vas	263	1657	4	5
+Njivice	158	2539	5	91
+Nedeščina	140	2112	4	5
+Mrkopalj	316	2855	4	91
+Motovun	337	1829	4	5
+Mošćenička Draga	238	2252	4	91
+Matulji	362	2325	5	91
+Marinići	365	2394	6	91
+Marčelji	396	2389	5	91
+Malinska	124	2528	5	91
+Lupoglav	353	2108	4	5
+Sveti Lovreč	176	1742	4	5
+Lovran	292	2274	5	91
+Lokve	359	2749	4	91
+Lanišće	407	2116	3	5
+Labin	95	2120	6	5
+Kukuljanovo	330	2520	5	91
+Kršan	173	2139	4	5
+Krk	27	2575	6	91
+Krasica	310	2556	5	91
+Kraljevica	274	2568	5	91
+Kostrena	301	2506	6	91
+Klana	447	2377	5	91
+Kaštelir	303	1685	4	5
+Kaštel	433	1667	4	5
+Kastav	375	2349	6	91
+Karojba	301	1823	4	5
+Kanfanar	122	1839	4	5
+Jušići	377	2322	5	91
+Jurdani	381	2317	4	91
+Jelenje	386	2451	4	91
+Jadranovo	231	2618	5	91
+Ičići	307	2280	5	91
+Hreljin	282	2599	5	91
+Grožnjan	379	1724	4	5
+Grižane	201	2722	5	91
+Gračišće	219	2011	4	5
+Gorica	142	2015	5	5
+Gerovo	515	2642	4	91
+Fužine	305	2716	4	91
+Funtana	175	1605	5	5
+Dražice	391	2470	5	91
+Dobrinj	130	2604	3	91
+Delnice	401	2800	6	91
+Crikvenica	177	2693	6	91
+Cerovlje	278	2012	4	5
+Cernik	351	2494	5	91
+Čavle	352	2484	5	91
+Čabar	596	2646	4	91
+Bužinija	342	1588	5	5
+Buzet	409	1967	5	5
+Buje	410	1662	5	5
+Brtonigla	381	1629	4	5
+Brod Moravice	463	2971	4	91
+Bribir	161	2765	5	91
+Barban	64	2014	4	5
+Bale	41	1784	5	5
+Bakar	309	2530	5	91
+Buzdohanj	345	2488	5	91
+Murine	452	1543	5	5
+Dramalj	193	2669	5	91
+Viškovo	376	2384	5	91
+Mihotići	361	2306	5	91
+Opric	309	2273	5	91
+Kukci	261	1626	4	5
+Presika	80	2119	4	5
+Kapelica	80	2097	4	5
+Sroki	389	2381	5	91
+Saršoni	388	2410	5	91
+Mladenići	383	2396	5	91
+Mavrinci	348	2502	5	91
+Kosi	395	2375	5	91
+Bregi	349	2298	4	91
+Klepeće Selo	494	2950	1	91
+Naglići	512	2923	1	91
+Doluš	501	2914	2	91
+Veliko Selce	429	2914	3	91
+Pucak	447	2892	1	91
+Volpago del Montello	778	119	6	101
+Zuglio	1458	1026	4	3
+Zoppola	966	768	5	3
+Zolla	717	1810	3	3
+Ziracco	1112	1343	4	3
+Zero Branco	600	164	6	101
+Zerman	578	269	5	101
+Zenson di Piave	680	489	5	101
+Zelarino	515	208	6	101
+Voltago Agordino	1271	6	5	101
+Vodo	1419	246	4	101
+Vivaro	1077	779	4	3
+Vittorio Veneto	980	301	7	101
+Visome	1115	201	4	101
+Visnadello	759	247	5	101
+Visinale	896	614	4	3
+Villotta	863	754	5	3
+Lancenigo-Villorba	713	257	6	101
+Villesse	865	1444	5	3
+Villa Vicentina	814	1393	5	3
+Villa Santina	1414	924	5	3
+Villaorba	1010	1070	4	3
+Villanova Santa Margherita	767	895	5	101
+Villanova	1132	971	5	3
+Villa del Bosco	216	31	4	101
+Villabassa	1738	173	5	95
+Vigonovo-Fontanafredda	989	547	6	3
+Vigonovo	387	6	5	101
+Vigo di Cadore	1499	471	4	101
+Vidor	867	45	5	101
+Vetrego	457	102	5	101
+Venzone	1330	1138	5	3
+Venice	437	333	7	101
+Vendoglio-Carvacco	1179	1153	4	3
+Venas	1410	298	4	101
+Vedelago	687	19	6	101
+Vazzola	835	409	6	101
+Vascon	722	292	5	101
+Varmo	886	990	4	3
+Varago	737	311	5	101
+Valvasone	993	867	5	3
+Valeriano	1167	922	4	3
+Valdaora di Mezzo	1760	30	5	95
+Vajont	1145	696	5	3
+Vacil	710	309	5	101
+Udine	1069	1237	8	3
+Turriaco	821	1444	5	3
+Trivignano Udinese	946	1340	5	3
+Trieste	650	1777	8	3
+Tricesimo	1161	1216	6	3
+Treviso	667	242	7	101
+Trevignano	737	67	5	101
+Treppo Grande	1200	1153	5	3
+Trebiciano	672	1825	4	3
+Trebaseleghe	593	44	6	101
+Travesio	1197	867	5	3
+Trasaghis	1282	1075	4	3
+Tramonti di Sopra	1310	790	4	3
+Tovena	977	176	4	101
+Torviscosa	823	1280	5	3
+Torsa	874	1117	5	3
+Torre di Mosto	686	700	5	101
+Torreano	1128	1429	5	3
+Tolmezzo	1400	1021	6	3
+Tessera	502	326	5	101
+Tesido	1769	114	5	95
+Zugliano-Terenzano-Cargnacco	1008	1217	5	3
+Teor	854	1056	5	3
+Teglio Veneto	816	884	5	101
+Tavagnacco	1110	1223	6	3
+Tauriano	1107	866	5	3
+Tarzo	977	229	5	101
+Tarvisio	1506	1587	5	3
+Tarcento	1213	1215	6	3
+Tamai	924	572	5	3
+Talmassons	928	1122	6	3
+Taipana	1249	1342	4	3
+Taibon Agordino	1298	13	5	101
+Taglio di Po	2	214	6	101
+Taglio	22	211	6	101
+Susegana	856	257	5	101
+Stregna	1127	1578	3	3
+Stra	411	14	6	101
+Stiago	776	889	4	101
+Staranzano	802	1502	6	3
+Spresiano	779	256	6	101
+Spilimbergo	1113	892	6	3
+Soverzene	1203	303	4	101
+Sospirolo	1141	74	4	101
+Sistiana-Visogliano	772	1638	5	3
+Silea	654	297	6	101
+Sgonico	736	1747	4	3
+Sesto al Reghena	849	813	5	3
+Sesto	1702	350	5	95
+Sernaglia della Battaglia	871	133	6	101
+Sequals	1164	830	5	3
+Selva di Cadore	1450	57	4	101
+Sedrano	1053	665	4	3
+Sedico	1106	93	6	101
+Sedegliano	1014	977	5	3
+Scorzè	574	112	6	101
+Scomigo	943	320	5	101
+Sclaunicco	976	1137	4	3
+Scandolara	615	100	5	101
+Scaltenigo	471	81	5	101
+Savorgnano del Torre	1165	1272	5	3
+Savogna d'Isonzo	909	1579	5	3
+Sauris di Sotto	1466	709	4	3
+Sarmede	976	386	5	101
+Sappada	1567	684	5	3
+San Vito di Fagagna	1091	1066	5	3
+San Vito	1463	206	5	101
+San Vito al Tagliamento	917	859	6	3
+San Vendemiano	887	352	6	101
+San Valentino	790	1412	5	3
+San Stino di Livenza	726	690	6	101
+Santo Stefano di Cadore	1558	550	5	101
+Sant'Elena	626	335	5	101
+Sant'Angelo di Piove di Sacco	317	9	6	101
+Sant'Angelo	520	19	5	101
+Santandrà	748	201	5	101
+Sant'Ambrogio	606	79	5	101
+Santa Maria la Longa	934	1289	5	3
+Santa Maria	970	1160	5	3
+Santa Maria di Sala	507	36	5	101
+Santa Giustina	1081	38	6	101
+Santa Croce	735	1693	5	3
+Santa Cristina	644	139	5	101
+San Quirino	1034	678	5	3
+San Pietro di Feletto	914	251	6	101
+San Pietro di Cadore	1572	587	5	101
+San Pietro al Natisone	1114	1483	5	3
+San Pier d'Isonzo	845	1468	5	3
+San Michele al Tagliamento	764	995	6	101
+San Michele di Piave	797	346	5	101
+San Martino	1811	227	4	95
+San Martino Di Campagna	1072	652	4	3
+San Lorenzo	999	998	4	3
+San Leonardo	1119	1531	3	3
+San Leonardo	1098	682	5	3
+Moso	1690	367	4	95
+San Giovanni al Natisone	971	1402	6	3
+San Giovanni	1021	516	5	3
+San Giorgio di Nogaro	827	1211	6	3
+San Giorgio di Livenza	653	797	5	101
+San Giorgio della Richinvelda	1048	869	5	3
+San Floriano del Collio	981	1589	4	3
+Nove-San Floriano	1041	308	4	101
+San Fior di Sotto	903	375	5	101
+San Fior di Sopra	922	361	5	101
+Dolina	601	1859	5	3
+San Donà di Piave	630	568	7	101
+Sandon	364	43	5	101
+San Daniele del Friuli	1157	1007	6	3
+San Candido	1732	279	5	95
+San Biagio di Callalta	684	377	5	101
+Sammardenchia	985	1230	5	3
+Salzano	522	102	6	101
+La Salute di Livenza	654	801	5	101
+Salgareda	705	488	6	101
+Saletto-San Bartolomeo	726	396	5	101
+Sala	703	95	4	101
+Sagrado	874	1484	5	3
+Sacile	954	503	6	3
+Repen	723	1791	4	3
+Roveredo in Piano	1008	619	6	3
+Rottanova	144	18	5	101
+Rosolina	77	230	6	101
+Rosa	931	871	6	3
+Ronchis	808	995	5	3
+Ronchi dei Legionari	827	1504	6	3
+Villapiana-Ronchena	1033	0	5	101
+Roncade	622	376	6	101
+Romans d'Isonzo	888	1442	5	3
+Romans	899	1019	4	3
+Rodeano	1111	1011	5	3
+Rivignano	876	1042	5	3
+Rive d'Arcano	1127	1032	4	3
+Rivarotta	821	1081	4	3
+Rivamonte Agordino	1252	23	4	101
+Risano	974	1255	4	3
+Rigolato	1554	846	4	3
+Revine	999	256	5	101
+Resiutta	1394	1218	4	3
+Remanzacco	1085	1324	5	3
+Refrontolo	923	209	4	101
+Redipuglia	846	1486	5	3
+Raveo	1434	872	4	3
+Ravascletto	1525	921	4	3
+Rauscedo-Domanins	1041	825	5	3
+Rasun di Sopra	1790	57	4	95
+Quinto di Treviso	644	165	6	101
+Quarto d'Altino	579	373	6	101
+Qualso	1177	1243	4	3
+Puos d'Alpago	1142	362	5	101
+Pulfero	1174	1484	3	3
+Provesano	1067	885	4	3
+Prosecco-Contovello	708	1734	5	3
+Premariacco	1061	1395	5	3
+Preganziol	601	237	6	101
+Predoi	2040	107	4	95
+Precenicco	797	1076	5	3
+Pravisdomini	820	695	5	3
+Prato	1374	1307	4	3
+Prato Carnico	1520	809	5	3
+Prata di Pordenone	894	588	6	3
+Pradipozzo	780	759	5	101
+Pozzuolo del Friuli	985	1197	5	3
+Povoletto	1116	1292	5	3
+Postioma	718	152	5	101
+Portogruaro	781	841	6	101
+Portobuffolè	857	538	4	101
+Porpetto	857	1217	5	3
+Pordenone	957	661	7	3
+Porcia	963	616	6	3
+Porcellengo	706	142	5	101
+Ponte nelle Alpi	1181	283	6	101
+Pontelongo	246	26	5	101
+Ponte di Piave	719	462	5	101
+Pontebba	1505	1306	5	3
+Ponte nelle Alpi-Polpet	1188	278	6	101
+Polcenigo	1038	503	5	3
+Opicina	688	1789	6	3
+Pocenia	836	1101	5	3
+Plasencis	1068	1077	4	3
+Piove di Sacco-Piovega	297	37	6	101
+Pinzano al Tagliamento	1182	944	4	3
+Pieve di Soligo	898	171	6	101
+Pieve di Cadore	1425	364	5	101
+Pieve d'Alpago	1167	353	4	101
+Pieris	812	1449	5	3
+Pianiga	457	8	6	101
+Pezzan	698	292	5	101
+Percoto	975	1323	5	3
+Perarolo di Cadore	1394	356	3	101
+Pellestrina	277	302	5	101
+Pegolotte	192	38	5	101
+Paularo	1531	1119	5	3
+Passarella	594	605	5	101
+Pasiano	850	627	5	3
+Pasian di Prato	1047	1188	6	3
+Pantianicco	1023	1036	4	3
+Paluzza	1532	1016	5	3
+Paludea	1200	903	4	3
+Palmanova	905	1310	5	3
+Palazzolo dello Stella	798	1088	5	3
+Paese	674	164	6	101
+Padriciano	658	1839	5	3
+Padola	1603	479	5	101
+Ovaro	1484	867	5	3
+Ospitale di Cadore	1328	323	4	101
+Ospedaletto	662	79	5	101
+Osoppo	1255	1085	5	3
+Oslávia	971	1615	4	3
+Osigo	1012	350	4	101
+Orzano	1067	1345	4	3
+Orcenico Inferiore	950	765	5	3
+Oderzo	781	494	6	101
+Noventa di Piave	660	533	6	101
+Nogaredo di Prato	1076	1134	5	3
+Noale	546	64	6	101
+Nimis	1207	1268	5	3
+Nespoledo-Villacaccia	983	1091	5	3
+Nervesa della Battaglia	812	198	6	101
+Negrisia	734	436	5	101
+Muzzana del Turgnano	818	1128	5	3
+Musile di Piave	621	542	6	101
+Musano	726	118	5	101
+Murano	459	357	6	101
+Muggia	604	1768	6	3
+Motta di Livenza	776	604	6	101
+Mossa	937	1549	5	3
+Mosnigo	863	79	5	101
+Moruzzo	1120	1124	5	3
+Mortegliano	946	1173	5	3
+Morsano	860	928	5	3
+Moriago della Battaglia	866	101	5	101
+Montereale Valcellina	1151	648	5	3
+Montebelluna	775	49	7	101
+Montaner	998	379	5	101
+Monguelfo	1758	106	5	95
+Monfalcone	805	1533	7	3
+Monastier di Treviso	658	418	5	101
+Moimacco	1091	1373	5	3
+Mogliano Veneto	556	243	7	101
+Moggio Udinese	1411	1201	5	3
+Mirano	495	108	6	101
+Mira Taglio	435	129	7	101
+Miane	943	92	5	101
+Mestre	492	245	8	101
+Mereto di Tomba	1051	1044	4	3
+Meolo	620	452	6	101
+Mels	1176	1109	4	3
+Mel	1064	90	5	101
+Meduno	1215	799	5	3
+Mediis	1403	823	4	3
+Medeuzza	941	1396	4	3
+Mas	1152	130	5	101
+Martignacco	1093	1140	6	3
+Martellago	544	164	6	101
+Mariano del Friuli	915	1459	5	3
+Marghera	451	224	7	101
+Marcon-Gaggio-Colmello	564	299	6	101
+Marano Lagunare	764	1167	5	3
+Manzano	988	1377	6	3
+Mansuè	821	535	5	101
+Maniago	1166	706	6	3
+Malborghetto	1507	1439	4	3
+Magnano in Riviera	1224	1195	5	3
+Maerne	523	155	6	101
+Lusevera	1275	1269	4	3
+Lugugnana	733	960	5	101
+Lozzo di Cadore	1486	445	5	101
+Loreo	62	188	5	101
+Lorenzago di Cadore	1480	460	4	101
+Longarone	1266	300	5	101
+Rivolto-Lonca	946	1024	5	3
+Ligosullo	1540	1075	4	3
+Lignano Sabbiadoro	676	1117	6	3
+Lido di Jesolo	507	647	6	101
+Lido	410	366	6	101
+Libano	1152	155	4	101
+Levada	734	471	5	101
+Levada	624	57	5	101
+Lestizza	957	1142	5	3
+Lestans	1158	889	5	3
+Lentiai	1045	21	5	101
+Lavariano	956	1228	5	3
+La Valle Agordina	1282	68	5	101
+Lauzacco	981	1280	5	3
+Lauco	1424	932	4	3
+Latisana	769	1006	6	3
+Lago	986	215	4	101
+Giudecca	425	329	6	101
+Istrana	677	101	5	101
+Ipplis	1043	1410	4	3
+Iesolo	533	645	6	101
+Ialmicco	913	1346	5	3
+Gruaro	835	841	5	101
+Grado	678	1403	6	3
+Gradisca d'Isonzo	892	1502	6	3
+Gorizia	941	1622	7	3
+Gonars	897	1244	6	3
+Godega	929	397	5	101
+Giavera del Montello	794	167	5	101
+Giai	814	820	4	101
+Gemona	1274	1122	6	3
+Galleriano	963	1124	4	3
+Gaiarine	881	481	5	101
+Fusine	1376	125	4	101
+Frisanco	1212	726	4	3
+Fregona	1008	339	5	101
+San Vendemiano-Fossamerlo	892	330	6	101
+Fossalunga	692	53	5	101
+Fossalta di Portogruaro	793	910	5	101
+Fossalta di Piave	645	509	6	101
+Fossalta	576	3	4	101
+Fortogna	1230	290	4	101
+Forno di Zoldo	1350	179	5	101
+Forni di Sotto	1394	672	4	3
+Forni di Sopra	1420	583	5	3
+Forni Avoltri	1586	775	4	3
+Fornaci	652	437	5	101
+Fontanelle	833	466	5	101
+Fontanafredda	976	568	6	3
+Follina	954	120	5	101
+Fogliano	866	1482	5	3
+Flaibano	1058	984	5	3
+Fiume Veneto	929	738	6	3
+Feletto Umberto	1103	1222	0	3
+Felettis	916	1261	4	3
+Favaro Veneto	504	279	6	101
+Farra di Soligo	905	124	6	101
+Farra d'Alpago	1121	359	5	101
+Fanna	1185	752	5	3
+Falzè di Piave	868	179	5	101
+Fagarè	707	428	4	101
+Fagagna	1107	1094	6	3
+Faedis	1149	1345	5	3
+Faè	762	465	4	101
+Erto	1276	371	4	3
+Eraclea	578	673	6	101
+Enemonzo-Quinis	1408	879	5	3
+Duino	773	1604	5	3
+Dosson	636	254	6	101
+Domegge di Cadore	1457	407	5	101
+Dolo	425	84	6	101
+Dolegnano	983	1427	4	3
+Dogna	1448	1315	3	3
+Doberdò del Lago	844	1539	5	3
+Dobbiaco	1729	222	5	95
+Dignano	1084	940	5	3
+Danta	1567	521	4	101
+Crocetta del Montello	837	34	6	101
+Coseano	1096	1020	5	3
+Cortina d'Ampezzo	1537	139	6	101
+Corte	308	72	5	101
+Correzzola	235	67	4	101
+Cornuda	832	6	6	101
+Corno di Rosazzo	991	1444	5	3
+Cormons	955	1467	6	3
+Cordovado	844	885	5	3
+Cordignano	949	416	6	101
+Cordenons	984	700	6	3
+Corbola	3	86	5	101
+Corbanese	946	240	5	101
+Conscio	617	282	5	101
+Conegliano	888	302	7	101
+Concordia Sagittaria	761	824	6	101
+Comeglians	1516	866	4	3
+Colloredo di Prato	1051	1144	5	3
+Colle Santa Lucia	1449	14	4	101
+Codroipo	965	980	6	3
+Codognè	860	413	5	101
+Codevigo	266	100	5	101
+Clauzetto	1229	917	4	3
+Cividale del Friuli	1090	1429	6	3
+Cisterna	1086	988	4	3
+Cison di Valmarino	967	143	5	101
+Cinto Caomaggiore	828	781	5	101
+Cinque Strade-Cimpello	917	700	5	3
+Cimolais	1289	438	4	3
+Cimadolmo	785	365	5	101
+Cibiana	1389	287	4	101
+Chiusaforte	1407	1306	4	3
+Chions	845	712	5	3
+Chioggia	219	278	7	101
+Chiarano	730	572	5	101
+Cessalto	714	613	5	101
+Cesarolo	719	1016	5	101
+Cervignano del Friuli	821	1339	6	3
+Ceolini	991	602	4	3
+Ceggia	687	642	6	101
+Cecchini	866	622	5	3
+Cavolano-Schiavoi	933	500	5	3
+Cavazzo Carnico	1368	1041	4	3
+Cavasso Nuovo	1194	772	5	3
+Cavarzere	135	85	6	101
+Castions di Strada	912	1182	5	3
+Castions delle Mura	847	1300	5	3
+Castions	972	800	6	3
+Castello Lavazzo	1285	306	4	101
+Aviano-Castello	1068	583	6	3
+Castagnole	689	183	5	101
+Cassacco	1173	1192	5	3
+Casarsa della Delizia	951	842	6	3
+Casale sul Sile	596	327	6	101
+Carpesica	953	291	5	101
+Carpeneto	996	1177	4	3
+Carpacco	1119	959	5	3
+Carlino	803	1189	5	3
+Carbonera	692	283	6	101
+Cappella Maggiore	972	359	6	101
+Caporiacco	1146	1093	4	3
+Caorle	597	876	6	101
+Caneva	971	453	6	3
+Candide	1589	515	5	101
+Camporosso in Valcanale	1510	1539	5	3
+Camponogara	380	86	6	101
+Campolongo al Torre	864	1397	4	3
+Campoformido	1020	1158	5	3
+Campocroce	585	217	5	101
+Campalto	481	287	6	101
+Campagna Lupia	354	97	6	101
+Camalò	753	172	5	101
+Caltana	483	30	5	101
+Ca' Lino	161	299	4	101
+Calalzo di Cadore	1446	382	5	101
+Buttrio	1011	1334	6	3
+Busta	746	1	4	101
+Burano	485	417	5	101
+Buia	1212	1117	6	3
+Budoia	1045	534	5	3
+Brugnera	899	542	6	3
+Breda	722	331	5	101
+Brazzano	976	1454	4	3
+Brazzacco	1121	1159	5	3
+Bottrighe	26	82	5	101
+Borca	1435	222	4	101
+Bonisiolo	582	318	4	101
+Bocca Callalta	705	443	4	101
+Blessano	1040	1104	5	3
+Bigolino	867	17	5	101
+Bicinicco	932	1253	5	3
+Bibione	636	1036	5	101
+Bibano	908	433	5	101
+Bertiolo	945	1056	5	3
+Belluno	1143	216	7	101
+Begliano	820	1466	5	3
+Basovizza	642	1863	4	3
+Basiliano	1014	1070	6	3
+Barcis	1191	561	4	3
+Barbeano	1087	869	4	3
+Bagnolo	911	273	5	101
+Bagnarola	867	859	5	3
+Azzano Decimo	909	664	6	3
+Aviano	1071	595	6	3
+Auronzo	1559	425	5	101
+Aurisina	750	1673	5	3
+Attimis	1190	1311	5	3
+Arzergrande	273	48	5	101
+Arzene	1000	850	5	3
+Artegna	1239	1154	5	3
+Arta Terme	1480	1020	5	3
+Arcade	784	220	5	101
+Arba	1146	790	5	3
+Aquileia	768	1368	5	3
+Anterselva di Mezzo	1859	100	5	95
+Annone Veneto	790	686	5	101
+Anduins	1233	958	4	3
+Andreis	1201	614	4	3
+Ampezzo	1415	796	5	3
+Amaro	1374	1094	5	3
+Alleghe	1407	23	4	101
+Alesso	1316	1054	5	3
+Alberoni	348	318	5	101
+Albaredo	667	11	5	101
+Aiello del Friuli	873	1360	5	3
+Agordo	1282	36	6	101
+Adria	54	56	6	101
+Ca' Ballarin	468	514	5	101
+Panzano	796	1533	6	3
+Aurisina Cave	754	1659	0	3
+Capriva del Friuli	941	1514	5	3
+San Lorenzo Isontino	930	1525	5	3
+Villanova	955	1420	5	3
+Perteole	852	1383	4	3
+Strassoldo	857	1322	4	3
+Muscoli	838	1334	4	3
+Ruda	840	1402	5	3
+Visco	892	1349	5	3
+Sevegliano	887	1305	5	3
+San Vito al Torre	896	1376	5	3
+Medea	918	1424	5	3
+Chiopris	927	1404	4	3
+Terzo d'Aquileia	800	1342	5	3
+Papariano	806	1416	5	3
+San Canzian d'Isonzo	797	1466	5	3
+Pavia di Udine	995	1304	5	3
+Lumignacco	998	1246	5	3
+Bagnaria Arsa	884	1286	5	3
+Pertegada	722	1044	5	3
+Gorgo	747	1024	5	3
+Biauzzo	953	930	5	3
+Camino al Tagliamento	928	945	5	3
+Palse	947	606	4	3
+San Giovanni di Livenza	920	516	5	3
+Barco	819	672	5	3
+Fagnigola	854	684	4	3
+Puia-Villanova	862	571	5	3
+Pozzo	851	612	5	3
+Prata di Sotto	891	596	0	3
+Gleris	896	875	4	3
+Savorgnano	896	853	5	3
+Meduna di Livenza	817	628	5	101
+Gorgo al Monticano	791	550	6	101
+Piavon	764	527	5	101
+Corbolone	750	670	5	101
+Belfiore	784	727	4	101
+Pramaggiore Blessaglia	805	725	5	101
+Pramaggiore	815	739	6	101
+Gruaro-Bagnara	842	851	5	101
+Cintello	818	864	4	101
+Summaga	774	798	5	101
+San Giorgio al Tagliamento-Pozzi	796	964	5	101
+Torre di Fine	566	750	5	101
+Crepaldo	595	697	5	101
+Chiesanuova	598	580	4	101
+Rovarè	679	404	4	101
+Pero	706	349	5	101
+Cavrie	704	370	5	101
+Campo di Pietra	704	537	4	101
+Santa Maria di Campagna	702	599	4	101
+Candelù	735	372	5	101
+Ormelle	778	424	5	101
+San Polo di Piave	790	393	5	101
+Lutrano	814	473	5	101
+Maserada sul Piave	752	318	6	101
+Santa Maria	991	230	4	101
+Valmareno	967	130	5	101
+Guia	910	57	5	101
+Covolo-Levada	848	5	5	101
+Santa Maria	897	235	4	101
+Santa Lucia di Piave	862	294	6	101
+Mareno di Piave	846	337	6	101
+Francenigo	908	503	5	101
+Roverbasso	874	455	4	101
+Albina	883	514	4	101
+Ghirano	845	565	5	3
+Colle Umberto	942	342	5	101
+Cosniga-Zoppè	888	360	5	101
+Orsago	930	427	5	101
+Bidasio	812	241	5	101
+Ciano	824	54	5	101
+Selva del Montello	788	143	5	101
+Povegliano	759	209	5	101
+Falzè-Signoressa	750	107	5	101
+Falze	744	93	0	101
+Barcon	722	13	5	101
+Ponzano	715	204	6	101
+Pozzale	1436	365	4	101
+Mignagola	689	322	5	101
+Casacorba	659	39	5	101
+Padernello	682	127	5	101
+Fossò	386	46	6	101
+Brigo-Paluello	411	51	5	101
+Fiesso d'Artico	421	29	6	101
+Marano	463	117	5	101
+Dogaletto	415	191	4	101
+Dese	530	304	5	101
+San Liberale	548	341	5	101
+Trivignano	532	187	5	101
+Peseggia-Gardigiano	562	179	6	101
+Cappella	569	140	5	101
+Rio San Martino	592	112	5	101
+Cappelletta	570	62	4	101
+Torreselle	630	23	5	101
+Badoere	634	85	5	101
+Sant'Alberto	613	135	5	101
+Lughignano	625	325	5	101
+Casier	642	293	5	101
+Biancade	649	358	5	101
+Stigliano	524	44	5	101
+Veternigo	518	58	5	101
+Caselle	486	6	5	101
+Spinea-Orgnano	491	155	7	101
+Lughetto	387	130	5	101
+Sambruson	410	103	5	101
+Campolongo Maggiore Liettoli	339	24	5	101
+Cambroso	287	84	4	101
+Vallonga	272	79	5	101
+Arzerello	274	25	5	101
+Cercivento	1527	992	4	3
+Sutrio	1512	993	5	3
+Pieria-Prato Carnico	1520	803	4	3
+Valliera	61	16	5	101
+Granvilla	1568	689	5	3
+Civé	208	149	4	101
+Sant'Anna	166	274	5	101
+Conche	238	170	5	101
+Campolongo	1565	581	5	101
+Laggio di Cadore	1496	480	5	101
+Bortolot	1386	174	4	101
+Caleipo-Sossai	1124	254	4	101
+Castion	1121	235	5	101
+Trichiana	1081	141	5	101
+Limana	1100	186	5	101
+Roe Alte	1134	118	5	101
+Meano	1104	62	5	101
+Villa di Villa	1042	63	5	101
+Lamosano	1173	387	4	101
+Soccher-Paiane-Casan-Arsie	1181	310	5	101
+Levego	1157	265	5	101
+Mis	1154	87	4	101
+Bolzano Bellunese	1163	187	4	101
+Igne	1265	277	4	101
+Codissago	1276	311	4	101
+Valle di Cadore	1418	334	5	101
+Col San Martino	900	116	6	101
+Savogna	1158	1531	4	3
+Clodig	1156	1594	3	3
+Merso di Sopra	1124	1528	4	3
+Prepotto	1045	1479	3	3
+Dolegna del Collio	1031	1479	3	3
+Orsaria	1039	1382	5	3
+Cerneglons	1052	1310	4	3
+Pradamano	1034	1302	5	3
+Cargnacco	1004	1235	5	3
+Basaldella	1025	1217	6	3
+Campeglio	1130	1363	4	3
+Ravosa-Magredis	1152	1301	4	3
+Reana del Roiale	1137	1223	6	3
+Primulacco	1144	1276	4	3
+Variano	1027	1114	5	3
+Basiliano-Vissandone	1023	1093	5	3
+Bressa	1034	1147	5	3
+Passons	1069	1189	5	3
+Colugna	1091	1203	5	3
+Pagnacco	1115	1184	6	3
+Colloredo di Monte Albano	1165	1139	5	3
+Colloredo di Monte Albano-Lauzzana	1159	1123	4	3
+Silvella	1087	1049	4	3
+Montenars	1251	1169	4	3
+Isola	1256	1179	4	3
+Bordano	1315	1105	4	3
+Chiaulis	1389	992	4	3
+Caneva di Tolmezzo	1410	995	4	3
+Preone	1394	866	4	3
+Forgaria nel Friuli	1220	975	5	3
+Muris	1188	995	4	3
+San Giacomo	1173	983	5	3
+Tramonti di Sotto	1285	796	4	3
+Madrisio	1119	1060	5	3
+Usago	1184	877	4	3
+Marsure	1094	595	5	3
+Giais	1118	610	5	3
+Gradisca	1001	963	5	3
+San Martino al Tagliamento	1017	870	5	3
+San Foca	1059	695	4	3
+Ramuscello	881	885	5	3
+Fossalta Maggiore	734	549	5	101
+Roncadelle	758	410	5	101
+Claut	1269	514	5	3
+Polazzo	857	1487	4	3
+Poggio Terzarmata	888	1519	4	3
+Moraro	930	1496	5	3
+Campolongo al Torre-Cavenzano	863	1389	5	3
+Sottoselva	911	1324	5	3
+Pozzecco	958	1091	4	3
+Porto Viro	27	218	6	101
+Massanzago-Ca' Baglioni-San Dono	556	7	5	101
+Fiumicello	792	1410	6	3
+Reana del Rojale	1143	1247	6	3
+San Gregorio nelle Alpi	1104	27	4	101
+San Nicolò Comelico	1583	527	3	101
+Braies	1720	133	4	95
+Rasun Anterselva - Rasen-Antholz	1779	47	5	95
+Valle di Casies - Gsies	1768	179	5	95
+Tambre	1126	419	4	101
+Majano	1188	1062	6	3
+Treppo Carnico	1533	1043	4	3
+Farra d'Isonzo	908	1517	5	3
+Grado-Pineta	681	1430	4	3
+Punta Sabbioni	447	425	4	101
+Cazzago-Ex Polo	442	74	6	101
+Losson della Battaglia	633	482	5	101
+Musestre	589	372	5	101
+Nave	979	503	5	3
+Santo Stefano	1209	1126	0	3
+Cras	1174	1623	2	3
+Vico	1424	584	0	3
+Ca' Savio	454	457	6	101
+Priula-Colfosco	820	258	6	101
+Porto Santa Margherita	589	858	5	101
+Cavallino	475	549	5	101
+Fiesso	420	34	6	101
+Frescada	629	237	6	101
+Bojon-Lova	340	83	6	101
+San Floriano-Olmi	673	330	5	101
+Crocetta-Nogarè	827	30	5	101
+Robegano	543	119	5	101
+Talponada	704	491	5	101
+Galta	391	23	5	101
+Arino	439	54	5	101
+Fornase	476	163	5	101
+Barbisano	882	186	5	101
+Moniego	561	87	5	101
+Domio	610	1831	5	3
+Gorgo della Chiesa	787	563	5	101
+San Martino	908	341	5	101
+Venegazzù	779	91	5	101
+Ballò	456	71	5	101
+Sambughe	594	218	5	101
+Boscochiaro	137	122	5	101
+Valli	223	190	5	101
+Moggio di Sotto	1407	1195	5	3
+San Pietro in Volta	315	315	5	101
+Pezzan	693	96	5	101
+Cendon	638	325	5	101
+Stretti	637	688	5	101
+Musil	969	696	5	3
+Vigonovo di Sopra	716	472	5	101
+Mescolino-Minelle	955	362	5	101
+Calnova-Fiorentina	637	609	5	101
+Campagna	1146	742	5	3
+Villa di Villa	966	415	5	101
+Saccon	874	350	5	101
+Bagaron	485	289	5	101
+Villa D'Arco	1000	666	5	3
+Croce	632	523	5	101
+Frattina	807	678	5	3
+Zeminiana	533	24	4	101
+Sindacale	704	877	4	101
+Casale della Madonna	777	1168	4	3
+Cavasagra	662	55	4	101
+Cornei	1141	381	4	101
+Ronchi	594	0	4	101
+San Giacomo di Musestrelle	706	334	4	101
+Case Dosa	500	201	4	101
+Borgo Verde	600	260	4	101
+Cavin-Botti	499	63	4	101
+Casette	854	880	4	3
+Lova	328	127	4	101
+Fossa	494	136	4	101
+Moro	906	283	4	101
+Villaggio Busonera	147	96	4	101
+Ca' Sabbioni	457	184	4	101
+Campobernardo	690	538	4	101
+Ca' Corner	559	434	4	101
+Bueriis	1213	1179	4	3
+San Rocco	772	196	4	101
+Casanova	1076	1183	4	3
+Carpenedo	675	57	4	101
+Zoppè di Cadore	1386	174	4	101
+Voltago	1273	6	4	101
+Campolongo Maggiore	324	44	0	101
+San Martino	957	338	5	101
+Marocco	535	231	5	101
+Valdaora di Sotto	1768	18	5	95
+Zoldo Alto	1375	127	5	101
+Žužemberk	834	2928	5	89
+Žirovnica	1405	2140	4	88
+Žiri	1044	2107	5	87
+Zgornji Brnik	1239	2484	4	21
+Zgornje Pirniče	1143	2432	5	52
+Zgornje Jezersko	1394	2507	4	39
+Zgornje Gorje	1380	2069	4	4
+Zgornje Duplje	1307	2291	4	58
+Zgornje Bitnje	1220	2337	5	99
+Zgornja Besnica	1267	2283	5	99
+Željne	659	2886	4	45
+Železniki	1225	2172	5	86
+Zbilje	1167	2417	5	99
+Zagorje ob Savi	1132	2997	6	80
+Zabreznica	1400	2150	4	88
+Vrzdenec	1020	2271	4	31
+Vrtojba	913	1634	5	82
+Vrhpolje pri Kamniku	1233	2633	5	40
+Vrhpolje	864	1961	4	76
+Vrhnika	964	2295	6	79
+Vransko	1244	2951	5	78
+Volčja Draga	907	1678	5	66
+Volče	1175	1708	4	72
+Voklo	1216	2423	4	83
+Vogrsko	906	1701	5	66
+Voglje	1216	2439	4	83
+Vodice	1190	2495	5	77
+Vnanje Gorice	1007	2422	5	20
+Vitovlje	939	1766	4	100
+Visoko	1271	2418	5	83
+Višnja Gora	954	2745	5	36
+Virmaše	1183	2333	4	102
+Vipava	846	1962	5	76
+Videm	850	2694	4	25
+Verd	957	2306	5	79
+Veliko Mlačevo	937	2682	4	30
+Velike Lašče	834	2636	5	75
+Valburga	1167	2433	4	52
+Unec	816	2294	4	22
+Trzin	1136	2562	6	73
+Tržič	1364	2310	5	74
+Trboje	1200	2417	4	83
+Tolmin	1183	1733	5	72
+Sveti Duh	1183	2333	5	102
+Sveti Anton	526	1832	5	98
+Suhadole	1183	2550	5	6
+Strunjan	525	1606	4	61
+Strahinj	1283	2317	5	58
+Stična	961	2810	5	36
+Stari Trg pri Ložu	715	2471	5	49
+Stara Vrhnika	974	2281	5	79
+Stara Loka	1173	2300	5	102
+Stanežiče	1117	2433	4	7
+Srednje Jarše	1157	2596	4	27
+Srednje Bitnje	1217	2333	4	99
+Srednja Vas v Bohinju	1295	1924	4	92
+Spodnje Pirniče	1135	2439	5	52
+Spodnje Jarše	1150	2600	4	27
+Spodnje Gorje	1414	2035	5	4
+Spodnje Gameljne	1117	2500	4	7
+Spodnje Duplje	1300	2300	4	58
+Spodnja Slivnica	924	2658	4	30
+Spodnja Idrija	1032	2027	5	33
+Spodnja Besnica	1257	2306	5	58
+Solčava	1420	2694	4	71
+Sodražica	761	2636	5	70
+Smrjene	938	2592	5	84
+Šmartno pri Litiji	1044	2845	5	85
+Šmarje–Sap	976	2612	5	30
+Šmarje	501	1718	5	98
+Šmarca	1193	2597	5	40
+Škofljica	984	2575	5	84
+Škofja Loka	1166	2306	6	102
+Zgornje Škofije	566	1799	5	98
+Škocjan	534	1764	4	98
+Sinja Gorica	976	2318	4	79
+Sežana	709	1873	6	69
+Šentvid pri Stični	950	2843	5	36
+Senožeti	1091	2733	5	2
+Senožeče	721	2041	4	24
+Šenčur	1247	2420	5	83
+Šempeter pri Gorici	929	1641	5	82
+Šempas	930	1744	5	100
+Selca	1224	2206	4	86
+Sečovlje	477	1623	5	61
+Šalka Vas	653	2883	5	45
+Rovte	985	2178	5	8
+Ribno	1327	2110	4	14
+Ribnica	739	2727	5	68
+Renče	890	1669	5	66
+Rečica ob Savinji	1317	2917	4	67
+Ravne na Koroškem	1543	2971	6	65
+Rateče	1468	1714	4	46
+Rakitna	888	2444	4	20
+Rakek	813	2311	5	22
+Radovljica	1343	2175	6	92
+Radomlje	1174	2612	5	27
+Prvačina	890	1718	5	100
+Prevoje pri Šentvidu	1167	2667	5	11
+Prevalje	1547	2920	6	64
+Prestranek	730	2186	4	62
+Preserje pri Radomljah	1169	2597	5	53
+Predoslje	1266	2386	5	99
+Preddvor	1303	2422	5	63
+Bonini	529	1782	4	98
+Postojna	774	2215	6	62
+Portorož	514	1592	5	61
+Polica	982	2705	5	30
+Polhov Gradec	1067	2316	4	26
+Podreča	1173	2413	4	99
+Podpeč	970	2418	4	20
+Podljubelj	1412	2275	5	74
+Podgrad	522	2146	4	35
+Podgorje	1217	2583	5	40
+Podbrezje	1300	2283	5	58
+Podbrdo	1210	1964	4	72
+Planina	829	2250	5	62
+Pivka	683	2196	5	90
+Piran	528	1571	6	61
+Pijava Gorica	951	2572	5	84
+Ozeljan	944	1730	5	100
+Osilnica	529	2698	3	60
+Nova Vas	773	2507	4	15
+Nova Gorica	956	1648	6	100
+Notranje Gorice	987	2399	5	20
+Naklo	1273	2317	5	58
+Mozirje	1338	2965	5	57
+Moste	1417	2133	4	88
+Moste	1195	2551	5	6
+Moravče	1137	2745	5	56
+Mojstrana	1424	1875	5	46
+Mlaka pri Kranju	1283	2350	5	99
+Miren	895	1608	5	55
+Mežica	1520	2853	5	54
+Mengeš	1169	2574	6	53
+Mekinje	1233	2617	5	40
+Medvode	1142	2411	6	52
+Lukovica pri Domžalah	1170	2692	4	11
+Luče	1355	2748	4	51
+Lož	724	2469	4	49
+Lokev	661	1928	5	69
+Lokavec	902	1880	5	12
+Loka pri Mengšu	1150	2565	5	53
+Log pri Brezovici	1017	2367	5	9
+Ljubno ob Savinji	1344	2834	5	48
+Ljubljana	1051	2505	8	7
+Litija	1060	2822	6	47
+Lesce	1361	2158	5	92
+Krtina	1148	2652	5	11
+Kropa	1300	2200	5	92
+Kromberk	961	1666	5	100
+Križe	1343	2301	5	74
+Križ	745	1866	4	69
+Kresnice	1102	2786	5	56
+Kranjska Gora	1457	1778	5	46
+Kranj	1239	2356	7	99
+Kozina	610	1936	4	32
+Kovor	1350	2283	5	74
+Kotlje	1521	2987	5	65
+Koper	548	1730	7	98
+Komen	816	1748	4	43
+Kokrica	1270	2361	5	99
+Kočevje	643	2860	6	45
+Kobarid	1248	1579	5	42
+Kanal	1087	1635	5	41
+Kamnik pod Krimom	947	2406	5	20
+Kamnik	1226	2612	6	40
+Kamna Gorica	1317	2200	4	92
+Kalce	896	2194	4	8
+Jezero	970	2433	5	20
+Jesenice	1432	2062	6	38
+Izola	537	1660	6	37
+Izlake	1150	2950	5	80
+Ivančna Gorica	937	2805	5	36
+Ilirska Bistrica	568	2246	6	35
+Ihan	1121	2620	5	27
+Ig	959	2528	5	34
+Idrija	1003	2028	6	33
+Hrvatini	583	1757	5	98
+Hrušica	1445	2018	5	38
+Hrpelje	607	1943	5	32
+Hrib-Loški Potok	707	2617	4	50
+Hrastje	1217	2400	5	83
+Hotemaže	1281	2421	4	83
+Hotedršica	930	2142	4	8
+Horjul	1023	2297	5	31
+Homec	1183	2600	5	27
+Grosuplje	956	2659	6	30
+Grgar	999	1674	5	100
+Gozd–Martuljek	1475	1864	4	46
+Gornji Grad	1295	2808	5	29
+Goričane	1139	2394	4	52
+Gorenja Vas	1107	2148	5	28
+Golnik	1333	2333	5	99
+Godovič	958	2094	4	33
+Godič	1257	2610	4	40
+Godešič	1167	2354	4	102
+Gažon	519	1701	4	98
+Dutovlje	758	1832	4	69
+Drenov Grič	998	2333	5	79
+Dragomer	1016	2384	5	9
+Dragomelj	1110	2587	5	27
+Dovje	1469	1972	4	46
+Dornberk	890	1737	5	100
+Domžale	1138	2594	6	27
+Dolsko	1092	2677	4	2
+Dol pri Ljubljani	1089	2601	4	2
+Dolnji Zemon	548	2266	4	35
+Dolga Vas	617	2885	5	45
+Dolenja Vas	706	2754	5	68
+Dobrovo	997	1527	4	19
+Dobrova	1046	2392	5	26
+Dob	1152	2629	5	27
+Divača	685	1970	5	24
+Deskle	1053	1614	5	41
+Depala Vas	1133	2583	4	27
+Dekani	550	1814	5	98
+Črni Vrh	924	2044	4	33
+Črna Vas	997	2471	5	7
+Črna na Koroškem	1470	2850	5	81
+Čežarji	539	1805	4	98
+Cerknica	797	2363	6	22
+Cerklje na Gorenjskem	1250	2486	5	21
+Bukovica	901	1667	4	66
+Budanje	875	1948	5	12
+Buč	1219	2720	5	40
+Britof	1260	2390	5	99
+Brezovica pri Ljubljani	1023	2415	5	20
+Breznica	1394	2154	4	88
+Brezje pri Grosupljem	950	2642	5	30
+Brezje	1329	2232	4	92
+Breg	1400	2133	4	88
+Branik	857	1784	5	100
+Bovec	1338	1552	5	18
+Borovnica	918	2364	5	17
+Bohinjska Bistrica	1272	1954	5	16
+Bohinjska Bela	1349	2064	4	14
+Bočna	1289	2855	4	29
+Blejska Dobrava	1400	2100	5	14
+Bled	1369	2117	6	14
+Bistrica pri Tržiču	1355	2292	5	74
+Bilje	894	1632	5	55
+Bevke	984	2356	5	79
+Bertoki	546	1768	5	98
+Begunje pri Cerknici	818	2382	4	22
+Begunje na Gorenjskem	1383	2217	5	92
+Ajdovščina	886	1909	6	12
+Korte	491	1671	5	37
+Šared	511	1654	4	37
+Solkan	971	1649	5	100
+Gradišče nad Prvačino	889	1702	4	100
+Slovenski Javornik	1426	2087	5	38
+Koroška Bela	1449	2111	5	38
+Cerkno	1125	1983	5	23
+Ponova Vas	938	2633	4	30
+Leskova Dolina	621	2461	4	49
+Logatec	917	2227	6	8
+Ankaran	579	1736	5	13
+Lucija	505	1602	6	61
+Jagodje	528	1647	5	37
+Vanganel	517	1776	4	98
+Pobegi	539	1796	5	98
+Spodnje Škofije	572	1793	5	98
+Rožna Dolina	942	1668	5	82
+Kisovec	1139	2963	5	80
+Komenda	1205	2538	5	6
+Nazarje	1319	2950	5	59
+Kostel	508	2909	4	44
+Vir	1153	2607	5	27
+Lavrica	1000	2557	5	84
+Seča	496	1615	5	61
+Prade	540	1776	5	98
+Zasip	1393	2109	5	14
+Parecag	482	1613	5	61
+Pristava	1349	2300	5	74
+Rodica	1147	2592	5	27
+Zaboršt	1135	2613	5	27
+Gradišče	922	2587	5	84
+Videm	1083	2636	5	2
+Dobja Vas	1543	2943	4	65
+Kampel	514	1746	4	98
+Prelog	1127	2612	4	27
+Nova Štifta	1275	2749	4	29
+Puštal	1151	2312	4	102
+Reteče	1160	2367	4	102
+Stara Fužina	1288	1893	4	16
+Leše	1528	2894	4	64
+Nožice	1185	2595	4	27
+Šalara	518	1718	4	98
+Bošamarin	520	1736	4	98
+Cesta	888	1870	4	12
+Žlebe	1115	2396	4	52
+Vaše	1134	2395	4	52
+Ročevnica	1354	2285	4	74
+Smokuč	1386	2165	4	88
+Kolomban	590	1747	4	98
+Verje	1147	2419	4	52
+Srednje Gameljne	1130	2505	4	7
+Lukovica pri Brezovici	1015	2394	4	9

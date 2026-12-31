@@ -1,0 +1,28 @@
+Abai Region	East Kazakhstan	Heilongjiang	Xinjiang	Zhetysu Region
+Toli	933	2604	0	3
+Tacheng	1745	1958	8	3
+Miao’ergou	516	2864	0	3
+Kupu	827	2310	0	3
+Jelagax	1601	2920	0	3
+Erdaoqiao	1394	2557	0	3
+Emin	1526	2634	7	3
+Axili	1856	2123	0	3
+Karakabak	1768	2147	0	3
+Qaxa	1689	2405	0	3
+Emil	1647	2074	0	3
+Shanghu	1637	2824	0	3
+Altunemil	1119	2090	0	3
+Dolati	1011	2656	0	3
+Hujirti Mongolzuxiang	1370	2837	0	3
+Alashankou	170	1570	6	3
+Abudula	1846	2276	0	2
+Marelesu	1467	2703	0	2
+Jiaoqu	1535	2629	0	2
+Akebielidou	1217	2433	0	2
+Wuxuete	1091	2961	0	2
+Qarabura	1205	1985	0	3
+Urzhar	2093	629	6	1
+Maqanshy	1782	1023	6	0
+Dzerzhinskoye	818	80	5	4
+Druzhba	253	1480	5	4
+Aksuat	2761	1809	6	0

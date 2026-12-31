@@ -1,0 +1,21 @@
+Gilbert Islands
+Teaoraereke Village	1333	2012	6	0
+Taborio Village	1520	2003	5	0
+Tabiang Village	486	2829	4	0
+Rawannawi Village	2054	2264	5	0
+Buota Village	1391	2131	5	0
+Buariki Village	1609	1955	4	0
+Betio Village	1358	1921	6	0
+Banraeaba Village	1345	2035	5	0
+Tarawa	1328	1977	7	0
+Buariki Village	177	2637	4	0
+Bairiki Village	1329	1975	5	0
+Nanikai Village	1330	1998	5	0
+Ambo Village	1353	2043	5	0
+Taborio Village	1356	2054	5	0
+Bonriki Village	1381	2139	5	0
+Temaiku Village	1363	2162	5	0
+Nawerewere Village	1364	2139	5	0
+Bikenibeu Village	1367	2124	6	0
+Eita Village	1362	2081	5	0
+Abarao Village	1363	2110	5	0

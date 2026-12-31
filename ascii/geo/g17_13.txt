@@ -1,0 +1,102 @@
+Lipetsk Oblast	Ryazan Oblast	Tambov Oblast	Voronezh Oblast
+Krasnolesnyy	883	577	6	3
+Znamenka	1418	2432	6	2
+Zherdevka	854	2455	6	2
+Zavoronezhskoye	1880	1553	6	2
+Zarechnyy	2731	594	5	1
+Yelan’-Kolenovskiy	163	2151	6	3
+Yelan’-Koleno	152	2231	6	3
+Voronezh	668	192	9	3
+Volya	770	536	6	3
+Verkhnyaya Tishanka	325	1530	5	3
+Verkhnyaya Khava	842	938	6	3
+Usman’	1045	726	7	0
+Uryv-Pokrovka	116	164	6	3
+Ukholovo	2792	1487	6	1
+Uglyanets	821	596	5	3
+Tokaryovka	1000	2150	6	2
+Ternovka	678	2600	6	3
+Tambov	1736	2441	8	2
+Talovaya	120	1725	6	3
+Syrskoye	1571	531	5	0
+Staroyur’yevo	2319	1702	6	2
+Sredniy Ikorets	67	758	5	3
+Sosnovka	2231	2366	6	2
+Somovo	742	366	6	3
+Skopin	2825	553	7	1
+Semiluki	729	48	0	3
+Semiluki	682	30	7	3
+Selezni	1804	2240	6	2
+Satinka	1375	2672	5	2
+Sarayi	2729	2002	6	1
+Sapozhok	2943	1683	6	1
+Sadovoye	531	1502	6	3
+Ryazhsk	2706	1080	7	1
+Rasskazovo	1664	2889	7	2
+Ramon’	914	337	6	3
+Prigorodka	1064	708	5	0
+Pridonskoy	683	68	6	3
+Poplevinskiy	2685	544	4	1
+Pokrovo-Prigorodnoye	1683	2423	6	2
+Podkletnoye	587	460	5	3
+Podgornoye	736	148	6	3
+Plekhanovo	1638	847	5	0
+Platonovka	1711	2952	6	2
+Petrovskoye	1630	1248	0	2
+Pervomayskiy	2246	1289	6	2
+Perelëshinskiy	718	1196	5	3
+Perelëshino	738	1138	6	3
+Pavelets	2788	246	5	1
+Panino	654	1131	6	3
+Orlovo	759	588	6	3
+Novozhivotinnoye	885	175	5	3
+Novovoronezh	315	219	7	3
+Novopokrovka	1133	1878	5	2
+Novokhopërsk	97	2625	6	3
+Novaya Usman’	644	411	7	3
+Novaya Lyada	1713	2639	6	2
+Novaya Chigla	222	1480	5	3
+Morshansk	2443	2811	7	2
+Morozovy-Borki	2959	1919	4	1
+Mordovo	1087	1773	6	2
+Miloslavskoye	2581	448	6	1
+Michurinsk	1908	1482	7	2
+Maslovka	550	245	6	3
+Lipetsk	1588	552	8	0
+Lev Tolstoy	2210	454	6	0
+Lebedyan’	2015	145	7	0
+Kuz’minskiye Otverzhki	1696	470	5	0
+Krivets	1870	1051	5	0
+Kotovsk	1590	2503	7	2
+Kostenki	396	38	5	3
+Korablino	2927	1024	6	1
+Komsomolets	1769	2287	5	2
+Kolodeznyy	333	183	6	3
+Khrenovoye	118	1290	6	3
+Khlevnoye	1195	89	6	0
+Kazinka	1538	822	5	0
+Kashirskoye	409	588	6	3
+Kalikino	1949	827	5	0
+Gryazi	1495	940	7	0
+Gribanovskiy	450	2962	6	3
+Goreloye	1937	2504	6	2
+Ertil’	838	1802	6	3
+Drakino	139	402	5	3
+Donskoye	1775	2478	6	2
+Dobroye	1863	805	6	0
+Dobrinka	1165	1473	6	0
+Dmitriyevka	1881	1790	6	2
+Davydovka	158	429	6	3
+Dankov	2250	144	7	0
+Chaplygin	2244	965	6	0
+Borisovka	1844	967	5	0
+Borinskoye	1457	371	6	0
+Bol’shoy Khomutets	1783	872	5	0
+Bokino	1637	2460	6	2
+Bobrov	98	1030	7	3
+Anna	490	1422	6	3
+Aleksandro-Nevskiy	2475	1210	6	1
+Abramovka	189	2020	5	3
+Posëlok Zelënyy Gay	1955	1396	5	2
+Petrovskiy	1242	1650	5	0
+Tsentral'noe otdelenie sovkhoza imeni Lenina	1189	1850	5	2

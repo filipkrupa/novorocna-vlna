@@ -1,0 +1,7 @@
+Okinawa
+Yonakuni	467	0	5	0
+Shirahama	361	748	6	0
+Ishigaki	345	1157	7	0
+Hirara	804	2302	7	0
+Tarama	669	1703	5	0
+Miyakojima	790	2311	7	0

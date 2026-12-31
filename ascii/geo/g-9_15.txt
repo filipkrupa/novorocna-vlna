@@ -1,0 +1,11 @@
+Androy	Anosy
+Tsiombe	1700	483	7	0
+Tôlanaro	1968	1983	7	1
+Kopoky	1800	200	6	0
+Jafaro	2083	517	7	0
+Beteza	2550	117	6	0
+Beloha	1833	50	7	0
+Bekily	2783	317	7	0
+Ambovombe	1822	1087	7	0
+Amboasary	1967	1383	7	1
+Amboasary	2667	950	0	1

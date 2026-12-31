@@ -1,0 +1,8 @@
+Northern Territory
+Darwin	2539	1842	8	0
+Batchelor	1950	2031	4	0
+Palmerston	2514	1983	7	0
+Wadeye	762	522	5	0
+Marrakai	2249	2481	4	0
+Zuccoli	2493	2007	5	0
+Douglas-Daly	1200	2352	4	0

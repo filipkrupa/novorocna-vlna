@@ -1,0 +1,393 @@
+Florida
+Trinity	1181	1318	6	0
+Alachua	2752	1575	6	0
+Altamonte Springs	1661	2634	7	0
+Alturas	872	2285	6	0
+Andrews	2533	1118	5	0
+Anna Maria	531	1267	5	0
+Apollo Beach	773	1592	6	0
+Apopka	1676	2488	7	0
+Arcadia	216	2142	6	0
+Archer	2530	1481	5	0
+Astatula	1710	2267	5	0
+Astor	2162	2475	5	0
+Auburndale	1065	2211	6	0
+Avon Park	596	2494	6	0
+Azalea Park	1541	2699	6	0
+Babson Park	832	2478	5	0
+Balm	759	1739	5	0
+Bartow	896	2157	6	0
+Bay Hill	1468	2484	6	0
+Bay Pines	814	1222	5	0
+Bayonet Point	1327	1317	7	0
+Bayshore Gardens	425	1410	6	0
+Beacon Square	1209	1245	6	0
+Bee Ridge	284	1519	6	0
+Belle Isle	1458	2641	6	0
+Belleair	936	1194	6	0
+Belleair Beach	923	1157	5	0
+Belleair Bluffs	921	1183	5	0
+Belleview	2055	1938	6	0
+Beverly Hills	1917	1542	6	0
+Bithlo	1555	2894	6	0
+Black Diamond	1912	1514	5	0
+Bloomingdale	891	1746	7	0
+Bowling Green	638	2176	5	0
+Boyette	818	1777	6	0
+Bradenton	499	1425	7	0
+Bradenton Beach	468	1302	5	0
+Bradley Junction	795	2020	4	0
+Brandon	938	1714	8	0
+Branford	2959	1072	5	0
+Bronson	2448	1358	5	0
+Brookridge	1551	1508	6	0
+Brooksville	1556	1610	6	0
+Buenaventura Lakes	1336	2647	7	0
+Bunnell	2466	2742	5	0
+Bushnell	1665	1887	5	0
+Butler Beach	2798	2733	6	0
+Campbell	1259	2544	5	0
+Carrollwood	1050	1507	7	0
+Carrollwood Village	1068	1479	7	0
+Casselberry	1678	2672	7	0
+Cedar Key	2139	965	4	0
+Celebration	1325	2467	6	0
+Center Hill	1650	2007	5	0
+Cheval	1149	1485	6	0
+Chiefland	2475	1140	5	0
+Christmas	1536	2982	5	0
+Chuluota	1642	2877	5	0
+Citra	2412	1890	6	0
+Citrus Hills	1888	1567	6	0
+Citrus Park	1078	1430	7	0
+Citrus Ridge	1334	2358	6	0
+Citrus Springs	1997	1529	6	0
+Clarcona	1613	2501	5	0
+Clearwater	966	1200	8	0
+Clermont	1549	2227	7	0
+Coleman	1800	1930	5	0
+Combee Settlement	1058	2095	6	0
+Conway	1503	2669	6	0
+Cortez	469	1314	6	0
+Crescent Beach	2769	2746	5	0
+Crescent City	2430	2489	5	0
+Crooked Lake Park	829	2416	5	0
+Cross City	2635	873	5	0
+Crystal Lake	1036	2092	6	0
+Crystal River	1902	1407	5	0
+Crystal Springs	1181	1842	5	0
+Cypress Gardens	994	2310	6	0
+Dade City	1365	1804	6	0
+Davenport	1161	2398	5	0
+Daytona Beach	2211	2977	7	0
+DeLand	2028	2697	7	0
+De Leon Springs	2120	2647	5	0
+DeBary	1883	2691	7	0
+Deltona	1901	2736	7	0
+Desoto Lakes	371	1510	5	0
+Doctor Phillips	1449	2508	6	0
+Dover	994	1780	5	0
+Dundee	1023	2381	6	0
+Dunedin	1020	1227	7	0
+Dunnellon	2049	1539	5	0
+Eagle Lake	978	2244	5	0
+East Lake	1111	1305	7	0
+East Palatka	2658	2402	5	0
+Eatonville	1615	2619	5	0
+Edgewood	1486	2628	5	0
+Egypt Lake-Leto	1018	1494	7	0
+Elfers	1217	1278	6	0
+Ellenton	522	1472	6	0
+Eloise	995	2262	7	0
+Eustis	1853	2315	7	0
+Fairview Shores	1591	2606	6	0
+Fanning Springs	2591	1071	5	0
+Feather Sound	901	1327	5	0
+Fern Park	1649	2649	6	0
+Fish Hawk	851	1789	6	0
+Flagler Beach	2475	2873	6	0
+Floral City	1750	1703	6	0
+Forest City	1667	2557	6	0
+Fort Meade	752	2198	6	0
+Fort White	2923	1286	4	0
+Frostproof	746	2469	5	0
+Fruitland Park	1861	2094	6	0
+Fruitville	330	1542	6	0
+Fuller Heights	909	2002	6	0
+Fussels Corner	1054	2139	6	0
+Gainesville	2652	1675	8	0
+Gandy	869	1384	5	0
+Garden Grove	1480	1565	4	0
+Geneva	1740	2885	5	0
+Gibsonia	1115	2026	6	0
+Gibsonton	854	1617	6	0
+Goldenrod	1610	2711	6	0
+Gotha	1528	2477	5	0
+Green Cove Springs	2992	2322	6	0
+Groveland	1558	2149	6	0
+Gulf Gate Estates	252	1485	6	0
+Gulfport	748	1297	6	0
+Haines City	1114	2380	7	0
+Harbor Bluffs	909	1172	5	0
+Hastings	2718	2492	4	0
+Hawthorne	2592	1913	5	0
+Hawthorne	1761	2129	5	0
+Heathrow	1763	2628	6	0
+Hernando	1900	1625	6	0
+Hernando Beach	1469	1341	5	0
+High Springs	2827	1403	6	0
+Highland City	965	2122	6	0
+Hill 'n Dale	1520	1701	5	0
+Holden Heights	1497	2612	5	0
+Holiday	1188	1260	7	0
+Holly Hill	2244	2962	6	0
+Holmes Beach	495	1289	6	0
+Homosassa	1781	1385	5	0
+Homosassa Springs	1804	1424	6	0
+Howey-in-the-Hills	1717	2227	5	0
+Hudson	1364	1307	6	0
+Hunters Creek	1361	2578	6	0
+Indian Rocks Beach	875	1149	6	0
+Indian Shores	863	1152	5	0
+Inglis	2030	1331	5	0
+Interlachen	2624	2107	5	0
+Inverness	1836	1670	6	0
+Inwood	1037	2235	6	0
+Jan-Phyl Village	1018	2230	6	0
+Jasmine Estates	1293	1310	6	0
+Kathleen	1121	1977	6	0
+Kenneth City	816	1280	6	0
+Kensington Park	359	1504	6	0
+Keystone	1156	1379	7	0
+Keystone Heights	2786	1969	5	0
+Kissimmee	1305	2583	7	0
+Lacoochee	1466	1828	5	0
+Lady Lake	1917	2077	6	0
+Lake Alfred	1092	2277	6	0
+Lake Butler	1501	2432	6	0
+Lake Hamilton	1044	2372	5	0
+Lake Hart	1393	2759	4	0
+Lake Helen	1981	2767	5	0
+Lake Kathryn	2015	2509	5	0
+Lake Magdalene	1074	1528	7	0
+Lake Panasoffkee	1777	1880	5	0
+Lake Placid	298	2629	5	0
+Lake Sarasota	293	1562	6	0
+Lake Mary	1759	2682	6	0
+Lake Wales	901	2414	6	0
+Lakeland	1039	2050	8	0
+Lakeland Highlands	960	2050	6	0
+Land O' Lakes	1219	1542	7	0
+Largo	910	1212	7	0
+Laurel	144	1538	6	0
+Lealman	821	1321	7	0
+Lecanto	1852	1512	6	0
+Leesburg	1811	2122	7	0
+Lemon Grove	558	2322	4	0
+Lockhart	1619	2557	6	0
+Longboat Key	413	1341	6	0
+Longwood	1703	2662	6	0
+Loughman	1242	2433	5	0
+Lutz	1151	1539	7	0
+Madeira Beach	798	1203	6	0
+Maitland	1628	2637	6	0
+Manatee Road	2513	1086	5	0
+Mango	980	1694	6	0
+Marion Oaks	2009	1817	6	0
+Masaryktown	1442	1543	5	0
+Mascotte	1578	2113	6	0
+Meadow Woods	1386	2634	7	0
+Medulla	968	2027	6	0
+Memphis	536	1439	6	0
+Micanopy	2505	1720	4	0
+Midway	1790	2769	5	0
+Minneola	1574	2254	6	0
+Montverde	1600	2326	5	0
+Mount Dora	1802	2355	6	0
+Mount Plymouth	1808	2467	6	0
+Mulberry	895	2027	6	0
+New Port Richey	1244	1281	6	0
+Newberry	2646	1394	6	0
+Nocatee	160	2118	6	0
+Nokomis	119	1556	5	0
+North Brooksville	1573	1592	5	0
+North DeLand	2049	2702	5	0
+North Port	44	1764	7	0
+North Redington Beach	816	1179	5	0
+North Sarasota	374	1482	6	0
+Oak Ridge	1471	2575	7	0
+Oakland	1555	2367	5	0
+Ocala	2187	1860	7	0
+Ocoee	1569	2456	7	0
+Odessa	1194	1408	6	0
+Oldsmar	1034	1335	6	0
+Orange City	1949	2701	6	0
+Orlando	1538	2621	8	0
+Orlovista	1538	2540	6	0
+Ormond Beach	2286	2944	7	0
+Ormond-by-the-Sea	2349	2934	6	0
+Osprey	196	1510	6	0
+Oviedo	1670	2792	7	0
+Paisley	1984	2458	5	0
+Palatka	2649	2362	6	0
+Palm Coast	2585	2792	7	0
+Palm Harbor	1078	1236	7	0
+Palmetto	521	1428	6	0
+Paradise Heights	1624	2456	5	0
+Pebble Creek	1148	1654	6	0
+Penney Farms	2980	2190	5	0
+Pierson	2239	2534	5	0
+Pine Castle	1466	2631	6	0
+Pine Hills	1558	2547	7	0
+Pine Lakes	1941	2570	5	0
+Pine Ridge	1938	1527	6	0
+Pinellas Park	843	1300	7	0
+Placid Lakes	241	2593	5	0
+Plant City	1019	1885	7	0
+Plantation	68	1627	6	0
+Poinciana	1140	2542	7	0
+Polk City	1183	2176	5	0
+Pomona Park	2500	2409	5	0
+Port Richey	1272	1280	5	0
+Progress Village	900	1635	6	0
+Reddick	2367	1803	4	0
+Redington Beach	809	1189	5	0
+Redington Shores	826	1171	5	0
+Ridge Manor	1508	1830	6	0
+Ridge Wood Heights	287	1487	6	0
+Ridgecrest	898	1195	5	0
+Riverview	866	1674	7	0
+Ruskin	721	1567	6	0
+Safety Harbor	991	1307	6	0
+Saint Augustine	2895	2685	6	0
+Saint Augustine Beach	2851	2735	6	0
+Saint Augustine Shores	2811	2690	6	0
+Saint Cloud	1249	2719	7	0
+Saint George	1056	1272	5	0
+Saint Leo	1337	1742	5	0
+Saint Pete Beach	725	1259	6	0
+St. Petersburg	771	1321	8	0
+Samoset	469	1459	6	0
+San Antonio	1336	1725	5	0
+Sanford	1801	2727	7	0
+Sarasota	336	1469	7	0
+Sarasota Springs	309	1520	6	0
+Sebring	496	2559	6	0
+Seffner	984	1724	6	0
+Seminole	840	1209	6	0
+Seville	2317	2507	4	0
+Shady Hills	1410	1457	6	0
+Siesta Key	268	1455	6	0
+Silver Lake	1842	2202	5	0
+Silver Springs	2217	1942	6	0
+Silver Springs Shores	2104	1979	6	0
+Sky Lake	1457	2609	6	0
+Sorrento	1808	2436	5	0
+South Bradenton	463	1418	7	0
+South Apopka	1662	2490	6	0
+South Brooksville	1536	1616	6	0
+South Daytona	2166	2996	6	0
+South Gate Ridge	286	1503	6	0
+South Highpoint	912	1287	6	0
+South Pasadena	755	1262	6	0
+South Sarasota	286	1467	6	0
+South Venice	53	1576	6	0
+Southchase	1393	2617	6	0
+Southgate	308	1490	6	0
+Spring Hill	1477	1475	7	0
+Starke	2944	1890	6	0
+Steinhatchee	2671	612	5	0
+Sugarmill Woods	1732	1494	6	0
+Sun City Center	718	1648	6	0
+Taft	1430	2635	5	0
+Tampa	948	1542	8	0
+Tangelo Park	1456	2554	5	0
+Tangerine	1765	2369	5	0
+Tarpon Springs	1146	1243	7	0
+Tavares	1804	2274	6	0
+Temple Terrace	1035	1611	7	0
+The Meadows	362	1531	6	0
+The Villages	1934	2040	7	0
+Thonotosassa	1061	1698	6	0
+Tierra Verde	692	1277	5	0
+Tildenville	1542	2396	4	0
+Timber Pines	1470	1397	6	0
+Town 'n' Country	1011	1423	7	0
+Treasure Island	769	1231	6	0
+Trenton	2613	1182	5	0
+Umatilla	1929	2334	5	0
+Union Park	1568	2714	6	0
+Utopia	290	1640	5	0
+Valrico	938	1764	7	0
+Vamo	222	1502	6	0
+Venice	100	1546	7	0
+Venice Gardens	73	1592	6	0
+Villano Beach	2939	2698	5	0
+Wahneta	953	2273	6	0
+Waldo	2790	1833	5	0
+Warm Mineral Springs	60	1740	6	0
+Wauchula	547	2189	6	0
+Waverly	979	2386	5	0
+Webster	1610	1945	5	0
+Wedgefield	1488	2923	6	0
+Weeki Wachee Gardens	1534	1370	5	0
+Wekiwa Springs	1699	2574	7	0
+Welaka	2479	2329	4	0
+Wesley Chapel	1240	1672	7	0
+West Bradenton	503	1386	6	0
+Westchase	1055	1390	7	0
+West DeLand	2016	2667	5	0
+West Samoset	469	1443	6	0
+West and East Lealman	820	1311	7	0
+Whitfield	412	1434	5	0
+Wildwood	1865	1959	6	0
+Williamsburg	1414	2557	6	0
+Williston	2387	1553	5	0
+Williston Highlands	2341	1459	5	0
+Willow Oak	916	1982	6	0
+Wimauma	713	1701	6	0
+Windermere	1496	2465	5	0
+Winston	1032	1985	6	0
+Winter Garden	1565	2414	7	0
+Winter Haven	1022	2267	7	0
+Winter Park	1600	2661	7	0
+Winter Springs	1699	2692	7	0
+Wiscon	1540	1533	4	0
+Yalaha	1739	2191	5	0
+Yankeetown	2030	1284	4	0
+Zellwood	1731	2399	5	0
+Zephyrhills	1234	1819	6	0
+Zolfo Springs	493	2204	5	0
+Alafaya	1564	2789	7	0
+High Point	1547	1475	5	0
+Saint Augustine South	2842	2686	6	0
+Dade City North	1383	1806	5	0
+De Land Southwest	2008	2689	5	0
+East Bronson	2459	1410	5	0
+East Lake-Orient Park	983	1621	7	0
+East Williston	2389	1583	4	0
+Four Corners	1333	2353	7	0
+Greater Northdale	1105	1474	7	0
+Inverness Highlands North	1864	1623	5	0
+Inverness Highlands South	1801	1663	6	0
+Samsula-Spruce Creek	2049	2938	6	0
+Southeast Arcadia	186	2148	6	0
+University	1074	1561	7	0
+Zephyrhills North	1252	1834	5	0
+Zephyrhills South	1215	1811	6	0
+Zephyrhills West	1231	1794	6	0
+Lake Mack-Forest Hills	2001	2576	5	0
+New Port Richey East	1260	1307	6	0
+North Weeki Wachee	1550	1441	6	0
+Palm River-Clair Mel	924	1621	7	0
+Connerton	1314	1525	5	0
+Flagler Estates	2646	2543	5	0
+Greenbriar	1011	1247	5	0
+Heritage Pines	1425	1379	5	0
+Horizon West	1434	2377	6	0
+Key Vista	1195	1230	5	0
+Meadow Oaks	1346	1397	5	0
+Pasadena Hills	1280	1776	6	0
+Quail Ridge	1349	1445	5	0
+Northdale	1094	1494	7	0
+On Top of the World	2115	1709	6	0

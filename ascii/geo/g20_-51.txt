@@ -1,0 +1,14 @@
+Alaska
+Cohoe	369	1694	5	0
+Funny River	502	2238	5	0
+Kalifornsky	418	1710	6	0
+Kasilof	337	1726	4	0
+Kenai	554	1742	6	0
+Nikiski	690	1711	6	0
+Ninilchik	50	1332	5	0
+Ridgeway	532	1915	5	0
+Salamatof	615	1681	5	0
+Soldotna	488	1942	6	0
+Sterling	537	2235	6	0
+Talkeetna	2324	2891	5	0
+Willow	1747	2963	5	0

@@ -1,0 +1,138 @@
+Australian Capital Territory	New South Wales
+Yerrinbool	1631	538	5	1
+Yanderra	1680	575	4	1
+Worrigee	1100	633	6	1
+Woolamia	983	650	4	1
+Wingello	1305	158	4	1
+Windang	1467	867	5	1
+Wilton	1759	698	5	1
+Wilberforce	2437	838	5	1
+Werombi	2017	583	5	1
+Wedderburn	1867	817	4	1
+Warnervale	2753	1452	4	1
+Wallerawang	2589	65	5	1
+Ulladulla	641	472	6	1
+Turramurra	2267	1128	6	1
+Toongabbie West	2217	933	6	1
+Tomerong	948	587	5	1
+Tomakin	177	188	5	1
+Thirlmere	1795	568	6	1
+The Rocks	2141	1208	5	1
+Theresa Park	1993	635	4	1
+The Oaks	1920	570	5	1
+Tallong	1283	83	5	1
+Tahmoor	1778	595	6	1
+Sydney	2132	1207	9	1
+Shellharbour	1417	867	5	1
+Robertson	1413	591	5	1
+Richmond	2400	751	6	1
+Redfern	2107	1204	6	1
+Pymble	2256	1142	6	1
+Picton	1830	612	6	1
+Oakdale	1921	513	5	1
+Nowra	1116	600	6	1
+Newport	2344	1314	6	1
+Mount Hunter	1928	638	4	1
+Moss Vale	1446	371	6	1
+Moruya Heads	82	154	5	1
+Moruya	87	81	6	1
+Mona Vale	2322	1303	6	1
+Mittagong	1550	446	6	1
+Milton	684	436	5	1
+Menangle	1873	739	5	1
+Marulan	1292	10	5	1
+Liverpool	2081	926	7	1
+Lithgow	2516	149	6	1
+Leura	2283	333	6	1
+Lawson	2279	430	5	1
+Kurrajong Heights	2472	629	5	1
+Kincumber	2517	1417	4	1
+Kiama	1332	852	6	1
+Katoomba	2280	307	6	1
+Kangaroo Valley	1262	537	5	1
+Jervis Bay Village	872	704	4	0
+Huskisson	960	668	5	1
+Hornsby	2298	1099	7	1
+Hill Top	1652	495	5	1
+Hazelbrook	2276	458	6	1
+Greenwell Point	1092	731	5	1
+Glenbrook	2233	617	6	1
+Galston	2347	1047	5	1
+Faulconbridge	2300	533	6	1
+Falls Creek	1033	600	5	1
+Exeter	1387	321	5	1
+Ettalong	2487	1338	6	1
+Douglas Park	1815	714	5	1
+Colo Vale	1599	486	5	1
+Clareville	2364	1310	5	1
+Wollongong	1576	893	8	1
+Campbelltown	1933	817	6	1
+Cambewarra Village	1177	559	5	1
+Buxton	1740	533	5	1
+Burradoo	1497	409	5	1
+Bundanoon	1343	296	5	1
+Broulee	145	174	5	1
+Brooklyn	2451	1225	4	1
+Bowral	1523	420	6	1
+South Bowenfels	2483	117	5	1
+Bomaderry	1150	611	6	1
+Blaxland	2250	600	6	1
+Bilpin	2500	533	4	1
+Berry	1225	694	5	1
+Berrima	1512	339	4	1
+Batemans Bay	293	175	6	1
+Bargo	1707	578	6	1
+Appin	1797	786	5	1
+Vincentia	932	675	5	1
+Parramatta	2182	1003	7	1
+Mollymook Beach	670	472	5	1
+Shell Cove	1410	862	6	1
+Burrill Lake	613	450	5	1
+Sanctuary Point	896	627	6	1
+St. Georges Basin	910	598	5	1
+Shoalhaven Heads	1149	745	5	1
+The Entrance North	2664	1503	5	1
+Basin View	912	555	5	1
+Callala Bay	1003	723	5	1
+Mossy Point	160	180	4	1
+Kings Point	630	434	4	1
+Lake Tabourie	561	398	4	1
+Long Beach	299	215	5	1
+Old Erowal Bay	915	646	5	1
+Silverdale	2085	610	5	1
+Willow Vale	1565	470	4	1
+Central Coast	2570	1371	8	1
+Bawley Point	484	394	4	1
+Agnes Banks	2391	717	5	1
+Bowen Mountain	2428	626	5	1
+Kurmond	2447	695	5	1
+Malua Bay	206	228	5	1
+Orient Point	1091	750	4	1
+Sussex Inlet	843	585	5	1
+Tapitallee	1170	540	4	1
+Warragamba	2108	605	5	1
+Zetland	2093	1209	6	1
+Erowal Bay	900	650	4	1
+Manyana	743	519	4	1
+Callala Beach	994	696	5	1
+Yarramundi	2381	675	5	1
+Darlington	2109	1195	5	1
+Albion Park Rail	1434	792	6	1
+Barrack Heights	1435	857	6	1
+Barrack Point	1437	871	4	1
+Littleton	2504	140	5	1
+Bardia	2022	863	5	1
+Jordan Springs	2279	729	6	1
+Culburra Beach	1072	758	5	1
+North Gosford	2586	1352	5	1
+Mollymook	659	470	5	1
+Elizabeth Hills	2101	848	5	1
+Nowra Hill	1072	572	5	1
+Caddens	2226	729	5	1
+New Berrima	1496	335	4	1
+Kiama Heights	1297	838	5	1
+Kurrajong Hills	2467	652	4	1
+Murrays Beach	2883	1621	4	1
+Grose Wold	2402	685	4	1
+Renwick	1552	470	4	1
+Kurrajong	2445	670	5	1

@@ -1,0 +1,20 @@
+	Amapá	Guyane
+Oiapoque	843	2165	7	1
+Tonate	2012	1528	0	2
+Sinnamary	2377	1043	5	2
+Saint-Georges	889	2198	5	2
+Roura	1729	1675	5	2
+Rémire	1886	1721	0	2
+Régina	1313	1869	5	2
+Rémire-Montjoly	1917	1733	6	2
+Matoury	1849	1676	7	2
+Mana	2669	221	6	2
+Macouria	1912	1626	6	2
+Kourou	2163	1357	7	2
+Javouhey	2607	181	5	2
+Iracoubo	2480	795	5	2
+Charvein	2576	104	5	2
+Cayenne	1938	1665	7	2
+Bellevue	2477	739	4	2
+Awala-Yalimapo	2736	91	5	2
+Résidence Cogneau-Larivot	1894	1659	5	0

@@ -1,0 +1,10 @@
+Gilbert Islands
+Utiroa	1787	757	4	0
+Toboiaki Village	2262	454	4	0
+Matang Village	2329	450	4	0
+Tanaeang Village	1862	677	4	0
+Rungata	1658	2436	5	0
+Rotuma Village	2369	414	4	0
+Roreti Village	345	2833	5	0
+Eita Village	1822	728	5	0
+Bakaka Village	500	1980	4	0

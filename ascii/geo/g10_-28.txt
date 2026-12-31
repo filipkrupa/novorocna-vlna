@@ -1,0 +1,206 @@
+Florida	Georgia	South Carolina
+Lenox	1272	535	5	1
+Patterson	1387	1860	5	1
+Asbury Lake	49	2179	6	0
+Atlantic Beach	334	2601	6	0
+Baldwin	303	2025	5	0
+Callahan	562	2169	5	0
+Fernandina Beach	670	2537	6	0
+Five Points	209	1363	5	0
+Fleming Island	93	2281	7	0
+Fruit Cove	111	2358	7	0
+Greenville	469	370	5	0
+Hilliard	691	2083	5	0
+Jacksonville	332	2344	9	0
+Jacksonville Beach	295	2607	7	0
+Jasper	518	1052	6	0
+Jennings	604	902	5	0
+Lake Butler	23	1660	5	0
+Lake City	190	1361	6	0
+Lakeside	130	2232	7	0
+Lawtey	44	1928	5	0
+Live Oak	295	1016	6	0
+Macclenny	282	1878	6	0
+Madison	469	587	5	0
+Mayo	53	825	5	0
+Middleburg	69	2140	6	0
+Monticello	545	129	5	0
+Neptune Beach	312	2604	6	0
+Orange Park	166	2294	6	0
+Palm Valley	177	2612	7	0
+Perry	118	417	6	0
+Ponte Vedra Beach	240	2614	7	0
+Sawgrass	193	2629	6	0
+Watertown	192	1385	5	0
+Wellborn	231	1180	5	0
+White Springs	330	1241	5	0
+Yulee	632	2394	6	0
+Abbeville	1992	693	5	1
+Adel	1137	576	6	1
+Adrian	2531	1411	4	1
+Ailey	2187	1434	4	1
+Alamo	2147	1222	5	1
+Alapaha	1385	777	4	1
+Allenhurst	1784	2392	4	1
+Alma	1539	1538	5	1
+Arabi	1832	262	4	1
+Ashburn	1706	347	6	1
+Baxley	1778	1652	6	1
+Berlin	1068	376	4	1
+Blackshear	1306	1758	5	1
+Bloomingdale	2132	2701	5	1
+Boston	792	210	5	1
+Brooklet	2380	2337	5	1
+Broxton	1625	1113	5	1
+Brunswick	1150	2509	6	1
+Byromville	2202	91	4	1
+Byron	2654	240	6	1
+Cadwell	2340	958	4	1
+Centerville	2630	310	6	1
+Chester	2394	847	5	1
+Claxton	2162	2096	5	1
+Cochran	2387	645	6	1
+Collins	2181	1891	4	1
+Coolidge	1011	134	4	1
+Cordele	1964	218	6	1
+Country Club Estates	1213	2536	6	1
+Darien	1370	2566	5	1
+Dasher	747	779	5	1
+Davisboro	2979	1392	5	1
+Deenwood	1235	1625	5	1
+Dexter	2432	939	4	1
+Dock Junction	1202	2483	6	1
+Doerun	1320	83	5	1
+Douglas	1509	1150	6	1
+Dublin	2540	1096	6	1
+Dudley	2542	930	4	1
+East Dublin	2548	1128	5	1
+Eastman	2198	822	6	1
+Enigma	1413	671	5	1
+Fitzgerald	1715	747	6	1
+Flemington	1860	2436	4	1
+Folkston	831	1989	6	1
+Fort Valley	2554	113	6	1
+Garden City	2114	2846	6	1
+Georgetown	1983	2773	6	1
+Glennville	1937	2072	6	1
+Glenwood	2180	1330	5	1
+Gordon	2882	668	5	1
+Guyton	2336	2609	5	1
+Hagan	2156	2066	5	1
+Hahira	991	627	5	1
+Hawkinsville	2284	528	6	1
+Hazlehurst	1870	1406	6	1
+Helena	2074	1085	5	1
+Hinesville	1847	2404	7	1
+Hoboken	1181	1865	4	1
+Homeland	856	1977	5	1
+Homerville	1037	1253	5	1
+Irwinton	2811	827	4	1
+Isle of Hope	1982	2939	5	1
+Ivey	2907	709	5	1
+Jeffersonville	2688	653	5	1
+Jekyll Island	1070	2577	5	1
+Jesup	1608	2114	6	1
+Kingsland	800	2310	6	1
+Knoxville	2724	2	3	1
+Lake Park	682	820	5	1
+Lakeland	1041	925	5	1
+Ludowici	1708	2258	5	1
+Lumber City	1929	1320	5	1
+Lyons	2204	1678	6	1
+Macon	2841	368	7	1
+Marshallville	2456	60	5	1
+McIntyre	2846	809	4	1
+McRae	2068	1099	6	1
+Metter	2397	1940	6	1
+Midway	1806	2569	5	1
+Milan	2017	937	5	1
+Millen	2804	2051	5	1
+Montgomery	1940	2878	6	1
+Morven	942	501	4	1
+Moultrie	1180	211	6	1
+Mount Vernon	2179	1405	5	1
+Nahunta	1204	2019	5	1
+Nashville	1207	750	6	1
+Nicholls	1517	1365	5	1
+Norman Park	1269	313	5	1
+Ocilla	1594	749	5	1
+Odum	1666	1972	4	1
+Omega	1341	406	5	1
+Pavo	960	262	4	1
+Pearson	1298	1148	5	1
+Pembroke	2136	2377	5	1
+Perry	2458	268	6	1
+Phillipsburg	1440	481	4	1
+Pineview	2110	499	4	1
+Pooler	2115	2753	7	1
+Port Wentworth	2149	2837	6	1
+Portal	2538	2068	4	1
+Poulan	1513	212	5	1
+Quitman	785	440	6	1
+Ray City	1075	801	5	1
+Reidsville	2087	1882	5	1
+Remerton	844	690	5	1
+Riceboro	1735	2567	5	1
+Richmond Hill	1938	2697	6	1
+Rincon	2296	2765	6	1
+Rochelle	1951	544	5	1
+St. Marys	731	2454	6	1
+Saint Simon Mills	1171	2593	6	1
+Saint Simons Island	1151	2630	6	1
+Sandersville	2982	1190	6	1
+Sardis	2975	2242	5	1
+Savannah	2084	2900	8	1
+Screven	1486	1983	5	1
+Skidaway Island	1935	2953	6	1
+Soperton	2377	1408	5	1
+Sparks	1167	563	5	1
+Springfield	2372	2689	5	1
+Statenville	703	972	5	1
+Statesboro	2449	2217	7	1
+Sterling	1272	2439	5	1
+Stillmore	2442	1785	4	1
+Sunnyside	1239	1658	5	1
+Swainsboro	2597	1666	6	1
+Sycamore	1674	363	4	1
+Sylvania	2750	2363	5	1
+Sylvester	1531	163	6	1
+Talmo	1313	1431	4	1
+Tennille	2936	1188	5	1
+Thomasville	837	21	6	1
+Thunderbolt	2034	2950	5	1
+Tifton	1450	492	6	1
+Twin City	2583	1845	5	1
+Ty Ty	1472	353	5	1
+Unadilla	2262	263	5	1
+Unionville	1435	490	5	1
+Uvalda	2036	1492	4	1
+Valdosta	833	720	7	1
+Vidalia	2218	1587	6	1
+Vienna	2092	205	6	1
+Wadley	2867	1596	5	1
+Walthourville	1774	2367	6	1
+Warner Robins	2616	373	7	1
+Waycross	1214	1644	6	1
+West Point	2793	193	5	1
+Whitemarsh Island	2029	2983	6	1
+Willacoochee	1341	954	5	1
+Woodbine	964	2276	5	1
+Wrightsville	2729	1280	5	1
+Brunson	2925	2813	4	2
+Estill	2755	2758	5	2
+Fairfax	2959	2763	5	2
+Hampton	2878	2872	5	2
+Hardeeville	2287	2919	6	2
+Varnville	2850	2921	5	2
+Fort Stewart	1872	2390	6	1
+Bellair-Meadowbrook Terrace	179	2257	6	0
+Kings Bay Base	798	2434	5	1
+Moody A F B	978	784	5	1
+Nassau Village-Ratliff	511	2191	6	0
+Robins Air Force Base	2609	416	5	1
+Nocatee	83	2597	6	0
+Oakleaf Plantation	171	2165	7	0
+Henderson	2008	2741	5	1
+St Marys	757	2428	0	1

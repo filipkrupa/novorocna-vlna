@@ -1,0 +1,9 @@
+Cuando Province	Moxico	Western Province
+Rivungo	1666	1036	0	0
+Luiana	492	1729	0	0
+Jamba	500	1667	6	0
+Chiúme	2864	176	0	1
+Xipundo	1329	1221	0	0
+Senanga	1883	2267	7	2
+Mongu	2752	2127	8	2
+Limulunga	2903	2138	6	2

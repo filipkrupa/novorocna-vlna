@@ -1,0 +1,11 @@
+Lindi	Mtwara	Ruvuma
+Liwale	2233	1933	7	0
+Tunduru	933	1350	7	2
+Ruangwa	1933	2933	7	0
+Nangomba	1100	2500	7	1
+Nachingwea	1627	2763	7	0
+Mbekenyera	2000	2983	6	0
+Masuguru	633	2417	6	1
+Masasi	1283	2800	7	1
+Lukuledi	1433	2800	7	1
+Chiungutwa	1117	2983	6	1

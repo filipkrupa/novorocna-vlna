@@ -1,0 +1,41 @@
+Pará
+Vigia	2142	2858	7	0
+Tucumã	2845	938	6	0
+Tomé-Açu	581	2848	7	0
+Soure	2283	2477	7	0
+São Sebastião da Boa Vista	1285	1468	7	0
+São Caetano de Odivelas	2250	2980	6	0
+Santo Antônio do Tauá	1848	2871	7	0
+Santa Isabel do Pará	1701	2839	7	0
+Santa Cruz do Arari	2337	1825	6	0
+Salvaterra	2247	2483	7	0
+Portel	1064	179	7	0
+Ponta de Pedras	1610	2129	7	0
+Oeiras do Pará	997	1146	7	0
+Muaná	1472	1783	7	0
+Moju	1116	2231	7	0
+Mocajuba	416	1493	7	0
+Melgaço	1196	288	7	0
+Limoeiro do Ajuru	1105	1619	7	0
+Igarapé Miri	1025	2040	7	0
+Curralinho	1186	1205	7	0
+Colares	2063	2718	6	0
+Chaves	2840	1012	7	0
+Cametá	756	1504	8	0
+Cachoeira do Arari	1989	2037	7	0
+Bujaru	1485	2955	7	0
+Breves	1318	520	8	0
+Benevides	1639	2755	7	0
+Belém	1544	2496	9	0
+Barcarena	1494	2374	8	0
+Baião	209	1328	7	0
+Bagre	1100	792	7	0
+Ananindeua	1634	2628	9	0
+Anajás	2013	1060	7	0
+Afuá	2843	613	7	0
+Acará	1039	2803	7	0
+Abaetetuba	1282	2117	8	0
+Marituba	1645	2658	8	0
+Santa Bárbara do Pará	1776	2706	7	0
+Tailândia	53	2047	7	0
+Furo das Marinhas	1830	2665	4	0

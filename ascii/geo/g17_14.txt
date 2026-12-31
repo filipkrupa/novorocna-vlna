@@ -1,0 +1,54 @@
+Mordoviya Republic	Penza Oblast	Saratov Oblast	Tambov Oblast	Voronezh Oblast
+Zemetchino	2497	616	6	1
+Yekaterinovka	1049	2346	6	2
+Vysha	2848	378	5	0
+Vyazëmka	2605	676	4	1
+Verkhniy Lomov	2468	1551	6	1
+Vadinsk	2692	1057	6	1
+Uvarovo	982	262	7	3
+Umët	1563	972	0	3
+Turki	987	1275	6	2
+Tamala	1541	1251	6	1
+Shiringushi	2849	768	5	0
+Serdobsk	1459	2217	7	1
+Samoylovka	185	1709	6	2
+Rzhaksa	1139	28	6	3
+Rtishchevo	1260	1787	7	2
+Romanovka	743	753	6	2
+Repnoye	592	1186	5	2
+Rakhmanovka	2583	997	4	1
+Povorino	198	246	6	4
+Poim	2026	1187	5	1
+Pinerovka	562	1069	5	2
+Pichayevo	2234	203	5	3
+Pachelma	2244	1352	6	1
+Nizhniy Lomov	2530	1677	7	1
+Narovchat	2877	1695	6	1
+Muchkapskiy	851	476	6	3
+Mokshan	2437	2613	6	1
+Malaya Serdoba	1466	2951	6	1
+Lysyye Gory	551	2840	6	2
+Lermontovo	1993	1661	5	1
+Kolyshley	1700	2537	6	1
+Klyuchi	2598	897	4	1
+Kirsanov	1651	735	6	3
+Kamenka	2181	2049	7	1
+Kamenka	322	768	6	4
+Kalininsk	498	2477	6	2
+Issa	2870	2858	6	1
+Inzhavino	1320	492	6	3
+Insar	2867	2369	6	0
+Gavrilovka Vtoraya	1877	771	5	3
+Dubrovki	2827	1317	4	1
+Borisoglebsk	369	98	7	4
+Bondari	1950	60	0	3
+Bol’shoy Karay	605	690	5	2
+Bol’shaya Izhmora	2555	833	5	1
+Bogoslovka	2208	2801	6	1
+Belinskiy	1965	1416	6	1
+Bekovo	1466	1712	6	1
+Spassk	2926	1184	6	1
+Bashmakovo	2213	1034	6	1
+Balashov	551	1171	7	2
+Arkadak	938	1504	6	2
+Skanovo	2868	1760	5	1

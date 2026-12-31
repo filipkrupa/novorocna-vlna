@@ -1,0 +1,25 @@
+Alaska
+Butte	1542	967	5	0
+Eagle River	1321	432	7	0
+Gateway	1573	759	6	0
+Girdwood	943	834	5	0
+Houston	1630	182	5	0
+Lazy Mountain	1626	1054	5	0
+Meadow Lakes	1625	399	6	0
+Palmer	1599	885	6	0
+Point MacKenzie	1360	22	4	0
+Seward	104	556	5	0
+Tanaina	1627	572	6	0
+Wasilla	1581	559	6	0
+Anchorage	1218	100	8	0
+Bear Creek	164	605	5	0
+Big Lake	1521	46	5	0
+Farm Loop	1639	858	5	0
+Fishhook	1744	764	6	0
+Knik River	1460	1088	5	0
+Knik-Fairview	1513	400	6	0
+Lakes	1607	691	6	0
+Buffalo Soapstone	1716	900	5	0
+Sutton-Alpine	1710	1106	5	0
+Susitna North	2161	149	5	0
+Elmendorf Air Force Base	1257	369	6	0

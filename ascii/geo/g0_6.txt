@@ -1,0 +1,8 @@
+Likouala	Mongala	Équateur
+Binga	2374	2498	7	1
+Mbandaka	49	260	8	2
+Bolenge	0	217	7	2
+Basankusu	1221	1802	7	2
+Impfondo	1618	60	7	0
+Enyellé	2808	12	6	0
+Dongou	2048	55	6	0

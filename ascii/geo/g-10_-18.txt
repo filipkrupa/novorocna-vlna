@@ -1,0 +1,377 @@
+Rio Grande do Sul	Santa Catarina
+Xavantina	2931	1658	5	1
+Vista Gaúcha	2711	297	5	0
+Vista Alegre do Prata	1192	2213	5	0
+Vila Flores	1137	2467	5	0
+Videira	2992	2848	7	1
+Vicente Dutra	2838	595	6	0
+Viadutos	2431	1980	6	0
+Vespasiano Corrêa	933	2141	5	0
+Veranópolis	1064	2451	7	0
+Venâncio Aires	394	1808	7	0
+Tupandi	524	2579	6	0
+Tupanciretã	919	164	7	0
+Tunas	897	1044	5	0
+Vale do Sol	392	1318	6	0
+Triunfo	57	2282	7	0
+David Canabarro	1611	2153	6	0
+Trindade do Sul	2479	1105	0	0
+Treze Tílias	2998	2594	6	1
+Três Passos	2544	68	7	0
+Três Arroios	2502	1851	5	0
+Teutônia	552	2194	7	0
+Vera Cruz	283	1497	7	0
+Tenente Portela	2629	242	6	0
+Taquari	200	2136	7	0
+Taquaruçu do Sul	2600	533	5	0
+Tapera	1374	1130	6	0
+Tapejara	1932	1986	7	0
+Tangará	2895	2753	6	1
+Tabaí	357	2318	6	0
+Soledade	1182	1490	7	0
+Sobradinho	579	971	6	0
+Sinimbu	461	1478	6	0
+Silveira Martins	358	414	5	0
+Sertão	2020	1740	6	0
+Sério	617	1731	5	0
+Serafina Corrêa	1288	2065	6	0
+Selbach	1371	1047	6	0
+Sede Nova	2365	54	5	0
+Seberi	2522	597	6	0
+Seara	2851	1689	6	1
+Sarandi	2056	1077	7	0
+Sapucaia do Sul	182	2854	8	0
+Sapiranga	362	2993	7	0
+São Vendelino	631	2623	5	0
+São Valentim do Sul	949	2232	5	0
+São Valentim	2442	1476	5	0
+São Sebastião do Caí	413	2624	7	0
+São Martinho da Serra	466	146	5	0
+São Martinho	2293	31	6	0
+São Marcos	1029	2932	7	0
+São Leopoldo	240	2853	8	0
+São José do Ouro	2231	2406	6	0
+São José do Hortêncio	469	2752	6	0
+São José do Herval	956	1705	5	0
+São José das Missões	2223	883	5	0
+São Jorge	1499	2296	5	0
+São João da Urtiga	2180	2172	6	0
+São João do Oeste	2901	408	6	1
+São Jerônimo	41	2278	7	0
+São Domingos do Sul	1469	2112	5	0
+São Carlos	2922	996	6	1
+Santo Augusto	2149	223	6	0
+Santa Tereza	831	2265	5	0
+Nova Santa Rita	148	2723	7	0
+Santa Maria	316	193	8	0
+Santa Cruz do Sul	282	1574	8	0
+Santa Clara do Sul	531	1913	6	0
+Santa Cecília do Sul	1839	2069	5	0
+Santa Bárbara do Sul	1642	753	6	0
+Sananduva	2050	2193	6	0
+Saldanha Marinho	1607	905	5	0
+Rondinha	2172	1090	6	0
+Ronda Alta	2233	1198	6	0
+Rodeio Bonito	2529	831	6	0
+Roca Sales	716	2133	6	0
+Rio Pardo	10	1622	7	0
+Rio dos Índios	2700	1159	5	0
+Novo Cabrais	265	1050	5	0
+Restinga Sêca	187	625	6	0
+Relvado	889	1928	5	0
+Redentora	2336	362	6	0
+Nova Ramada	1934	303	5	0
+Quinze de Novembro	1252	906	6	0
+Quatro Irmãos	2172	1586	5	0
+Putinga	998	1846	6	0
+Protásio Alves	1243	2527	5	0
+Progresso	756	1688	6	0
+Pouso Novo	829	1792	5	0
+Portão	298	2758	7	0
+Poço das Antas	551	2329	5	0
+Planalto	2671	941	6	0
+Piratuba	2580	2228	6	1
+Pinto Bandeira	903	2549	5	0
+Pinheiro	208	1259	5	0
+Pinheiro Preto	2949	2769	5	1
+Pinhal Grande	654	693	6	0
+Pinhal da Serra	2125	2828	5	0
+Pejuçara	1577	344	6	0
+Paverama	448	2270	6	0
+Paulo Bento	2298	1578	5	0
+Passo Fundo	1737	1593	8	0
+Passo do Sobrado	252	1725	6	0
+Pareci Novo	362	2602	6	0
+Paraíso do Sul	331	851	6	0
+Paraí	1403	2209	6	0
+Panambi	1707	498	7	0
+Palmitos	2933	839	6	1
+Palmitinho	2645	445	6	0
+Palmeira das Missões	2101	686	7	0
+Paim Filho	2289	2239	5	0
+Ouro	2659	2382	6	1
+Novo Hamburgo	322	2869	8	0
+Nova Roma do Sul	1011	2591	5	0
+Nova Prata	1216	2390	7	0
+Nova Petrópolis	624	2886	7	0
+Nova Palma	528	531	6	0
+Nova Pádua	971	2693	5	0
+Severiano de Almeida	2567	1884	5	0
+Nova Bréscia	786	1972	5	0
+Nova Bassano	1276	2295	6	0
+Nova Araçá	1341	2255	6	0
+Nonoai	2638	1229	6	0
+Não-Me-Toque	1541	1179	6	0
+Muliterno	1671	2233	5	0
+Muitos Capões	1686	2818	5	0
+Muçum	835	2132	6	0
+Morro Reuter	462	2919	6	0
+Mormaço	1308	1308	5	0
+Montenegro	311	2539	7	0
+Monte Belo do Sul	837	2367	5	0
+Montauri	1348	1930	5	0
+Mondaí	2897	598	6	1
+Vale Verde	216	1816	5	0
+Maximiliano de Almeida	2368	2197	6	0
+Itapuca	1220	1828	5	0
+Mato Leitão	476	1871	6	0
+Marques de Souza	672	1907	6	0
+Vila Maria	1465	1846	6	0
+Marcelino Ramos	2538	2094	6	0
+Marau	1551	1800	7	0
+Maratá	451	2446	5	0
+Machadinho	2433	2332	6	0
+Luzerna	2867	2533	6	1
+Liberato Salzano	2400	927	6	0
+Lajeado	533	2039	7	0
+Lagoa Vermelha	1791	2474	7	0
+Lagoão	765	1204	6	0
+Lacerdópolis	2740	2444	5	1
+Júlio de Castilhos	773	318	6	0
+Picada Café	548	2867	6	0
+Joaçaba	2822	2495	7	1
+Jacutinga	2271	1465	5	0
+Jacuizinho	968	937	5	0
+Jaboticaba	2369	723	6	0
+Jaborá	2824	2266	6	1
+Ivoti	409	2839	7	0
+Ivorá	480	419	5	0
+Itatiba do Sul	2615	1544	5	0
+Itapiranga	2831	288	6	1
+Itaara	390	235	6	0
+Itá	2722	1673	6	1
+Miraguaí	2506	314	6	0
+Irani	2975	2098	6	1
+Iraí	2806	749	6	0
+Ipumirim	2923	1864	6	1
+Ipira	2596	2227	6	1
+Ipê	1180	2721	6	0
+Iomerê	2996	2758	5	1
+Ilópolis	1073	1876	6	0
+Ijuí	1612	85	7	0
+Ibirubá	1372	910	7	0
+Ibirapuitã	1375	1489	5	0
+Ibiraiaras	1630	2364	6	0
+Ibicaré	2908	2635	5	1
+Ibiam	2819	2763	5	1
+Ibiaçá	1943	2145	6	0
+Ibarama	581	865	6	0
+Humaitá	2437	26	6	0
+Harmonia	452	2574	6	0
+Guatambú	2868	1213	6	1
+Guaporé	1154	2110	7	0
+Guabiju	1459	2310	5	0
+Gramado Xavier	732	1421	5	0
+Getúlio Vargas	2110	1773	6	0
+General Câmara	95	2240	6	0
+Gaurama	2416	1906	6	0
+Garibaldi	744	2466	7	0
+Frederico Westphalen	2641	606	7	0
+Fortaleza dos Valos	1203	777	6	0
+Fontoura Xavier	1017	1654	6	0
+Floriano Peixoto	2139	1916	5	0
+Flores da Cunha	971	2818	7	0
+Feliz	549	2694	6	0
+Faxinal do Soturno	425	555	6	0
+Farroupilha	775	2652	7	0
+Fagundes Varela	1119	2303	5	0
+Estrela	498	2034	7	0
+Esteio	139	2821	7	0
+Estância Velha	352	2826	7	0
+Espumoso	1275	1150	6	0
+Esperança do Sul	2637	10	5	0
+Esmeralda	1946	2810	5	0
+Herveiras	593	1347	5	0
+Erval Velho	2724	2558	6	1
+Erval Seco	2451	496	6	0
+Erval Grande	2609	1429	6	0
+Herval d’Oeste	2825	2508	0	1
+Ernestina	1501	1427	5	0
+Erechim	2365	1725	7	0
+Erebango	2145	1698	5	0
+Encantado	764	2130	7	0
+Augusto Pestana	1485	7	6	0
+Dona Francisca	378	643	5	0
+Dois Lajeados	1017	2157	5	0
+Dois Irmãos	420	2915	7	0
+Derrubadas	2735	139	5	0
+Cruzeiro do Sul	487	2015	6	0
+Cruz Alta	1356	394	7	0
+Coxilha	1873	1704	5	0
+Cotiporã	1006	2304	6	0
+Colinas	611	2131	5	0
+Coronel Pilar	728	2314	5	0
+Coronel Bicaco	2284	299	6	0
+Coqueiros do Sul	1881	1218	5	0
+Constantina	2265	1008	6	0
+Condor	1792	513	6	0
+Concórdia	2766	1972	7	1
+Colorado	1476	1006	5	0
+Victor Graeff	1438	1253	5	0
+Ciríaco	1656	2124	6	0
+Chiapetta	2077	59	6	0
+Charrua	2048	1985	5	0
+Charqueadas	45	2375	7	0
+Chapecó	2904	1382	8	1
+Chapada	1945	932	6	0
+Cerro Branco	346	1066	6	0
+Centenário	2239	2001	5	0
+Celso Ramos	2366	2664	5	1
+Caxias do Sul	832	2821	8	0
+Caxambu do Sul	2840	1119	6	1
+Catanduvas	2929	2338	6	1
+Caseiros	1731	2310	5	0
+Casca	1439	2022	6	0
+Carlos Gomes	2282	2086	5	0
+Carlos Barbosa	703	2496	7	0
+Carazinho	1716	1214	7	0
+Capinzal	2656	2388	7	1
+Capela de Santana	300	2675	6	0
+Capão Bonito do Sul	1873	2606	5	0
+Canudos do Vale	677	1762	5	0
+Canoas	82	2816	8	0
+Candelária	331	1211	7	0
+Campos Novos	2598	2775	7	1
+Campos Borges	1114	1001	5	0
+Campo Novo	2325	197	6	0
+Campo Bom	321	2947	7	0
+Campinas do Sul	2284	1373	6	0
+Camargo	1413	1798	5	0
+Caiçara	2726	568	6	0
+Boa Vista do Cadeado	1423	186	5	0
+Cacique Doble	2230	2340	6	0
+Cachoeirinha	49	2906	8	0
+Brochier	455	2414	6	0
+Braga	2386	261	5	0
+Boqueirão do Leão	696	1571	6	0
+Bom Retiro do Sul	391	2057	6	0
+Bom Princípio	511	2647	6	0
+Bento Gonçalves	829	2481	8	0
+Barros Cassal	907	1417	6	0
+Barra do Rio Azul	2591	1590	5	0
+Barracão	2328	2539	6	0
+Barão de Cotegipe	2379	1620	6	0
+Barão	623	2504	6	0
+Novo Barreiro	2092	888	6	0
+Áurea	2303	1951	5	0
+Pontão	1941	1322	5	0
+Arvorezinha	1128	1825	6	0
+Arroio do Tigre	667	907	6	0
+Arroio do Meio	599	2055	7	0
+Imigrante	646	2222	5	0
+Aratiba	2606	1700	6	0
+Arabutã	2840	1858	6	1
+Antônio Prado	1142	2717	6	0
+Anta Gorda	1030	1995	6	0
+Anita Garibaldi	2311	2870	6	1
+André da Rocha	1369	2428	5	0
+Nova Alvorada	1323	1833	0	0
+Alto Bela Vista	2543	2121	5	1
+Alto Alegre	1226	1009	5	0
+Alpestre	2751	965	6	0
+Almirante Tamandaré do Sul	1886	1088	5	0
+Ajuricaba	1761	229	6	0
+Agudo	355	760	6	0
+Águas de Chapecó	2930	1013	6	1
+Água Santa	1823	1966	6	0
+Abdon Batista	2389	2977	5	1
+Boa Vista do Incra	1182	612	5	0
+Alto Feliz	608	2688	5	0
+Ametista do Sul	2639	818	6	0
+Arvoredo	2926	1544	5	1
+Barra do Guarita	2808	290	5	0
+Barra Funda	2077	961	5	0
+Benjamin Constant do Sul	2490	1402	5	0
+Boa Vista das Missões	2337	686	5	0
+Boa Vista do Sul	649	2324	5	0
+Bom Progresso	2456	134	5	0
+Caibi	2928	752	6	1
+Campestre da Serra	1205	2907	5	0
+Capitão	731	2011	5	0
+Cerro Grande	2394	833	5	0
+Coqueiro Baixo	821	1910	5	0
+Cristal do Sul	2546	754	5	0
+Cruzaltense	2332	1352	5	0
+Dois Irmãos das Missões	2341	469	5	0
+Doutor Ricardo	914	2008	5	0
+Engenho Velho	2292	1087	5	0
+Entre Rios do Sul	2472	1267	5	0
+Estação	2089	1740	6	0
+Estrela Velha	823	841	5	0
+Faxinalzinho	2576	1327	5	0
+Fazenda Vilanova	411	2175	6	0
+Forquetinha	619	1906	5	0
+Gentil	1570	1964	5	0
+Gramado dos Loureiros	2556	1083	5	0
+Herval dOeste	2806	2505	7	1
+Lagoa Bonita do Sul	510	987	5	0
+Lagoa dos Três Cantos	1429	1142	5	0
+Lajeado do Bugre	2311	818	5	0
+Lindóia do Sul	2947	1933	6	1
+Lindolfo Collor	403	2791	6	0
+Linha Nova	532	2799	5	0
+Mariano Moro	2646	1853	5	0
+Mato Castelhano	1722	1808	5	0
+Nicolau Vergueiro	1464	1536	5	0
+Nova Boa Vista	2006	1021	5	0
+Novo Tiradentes	2438	818	5	0
+Paial	2748	1502	5	1
+Passa Sete	547	1039	6	0
+Peritiba	2627	2096	5	1
+Pinhal	2489	785	5	0
+Pinheirinho do Vale	2790	388	6	0
+Planalto Alegre	2930	1134	5	1
+Ponte Preta	2346	1512	5	0
+Presidente Castelo Branco	2777	2193	5	1
+Presidente Lucena	481	2822	5	0
+Riqueza	2933	678	6	1
+Sagrada Família	2293	864	5	0
+Salto do Jacuí	912	788	6	0
+Santo Antônio do Palma	1503	1975	5	0
+Santo Antônio do Planalto	1604	1309	5	0
+Santo Expedito do Sul	2092	2355	5	0
+São João do Polêsine	386	554	5	0
+São Pedro das Missões	2228	745	5	0
+São Pedro da Serra	579	2487	5	0
+São Valério do Sul	2213	63	5	0
+Segredo	659	1021	6	0
+Tio Hugo	1420	1401	5	0
+Travesseiro	706	1945	5	0
+Três Palmeiras	2385	1156	6	0
+Tupanci do Sul	2075	2464	5	0
+União da Serra	1205	1963	5	0
+Vale Real	602	2746	6	0
+Vanini	1522	2155	5	0
+Vargem Bonita	2993	2260	6	1
+Vila Lângaro	1893	1856	5	0
+Vista Alegre	2633	510	5	0
+Novo Xingu	2253	943	5	0
+Zortéa	2549	2445	6	1
+Salvador do Sul	562	2489	6	0
+Ipiranga do Sul	2063	1574	5	0
+São José do Sul	461	2515	5	0
+Westfália	572	2234	5	0
+Eldorado do Sul	1	2692	0	0
+União da Serra	1247	1984	0	0
+Bozano	1634	228	5	0
+Travesseiro	680	1935	0	0

@@ -1,0 +1,4 @@
+Ontario
+Red Lake	17	2173	6	0
+Red Lake	67	2266	5	0
+Golden	59	2264	5	0

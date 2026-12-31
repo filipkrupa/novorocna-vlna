@@ -1,0 +1,48 @@
+	Ali Sabieh	Arta	Awdal	Dikhil	Djibouti	Harari	Obock	Oromiya	Somali	Tadjourah	Woqooyi Galbeed
+Yoboki	2511	106	5	4
+Ouê‘a	2503	855	6	5
+Tadjoura	2788	882	7	10
+Randa	2847	661	5	10
+Obock	2967	1288	6	7
+Médého	2973	1026	6	7
+Loyada	2461	1253	5	5
+Holhol	2310	929	6	1
+Djibouti	2589	1145	9	5
+Dikhil	2105	370	7	4
+‘As ‘Êla	2004	102	6	4
+Arta	2526	852	6	2
+Ali Sabih	2156	712	7	1
+‘Ali ‘Addé	2133	886	5	1
+Airolaf	2770	652	5	10
+Damêrdjôg	2486	1187	6	5
+Goubétto	2424	1000	5	1
+Balbala	2562	1107	9	5
+Gorabous	2304	217	5	4
+Chabelley	2489	1075	5	1
+Adailou	2952	905	5	10
+Ali Oune	2392	1142	4	1
+Assa Hougoud	2385	828	4	1
+Guelile	2095	648	5	0
+Dasbiyo	2253	799	5	1
+Jijiga	350	800	8	9
+Hartīshēk	157	1354	7	9
+Harar	314	118	8	6
+Gedeb	572	1181	7	9
+Funyan Bīra	402	318	7	8
+Felana	465	184	7	8
+Dewelē	2035	631	5	9
+Chinahsen	506	609	7	9
+Babīlē	226	332	7	8
+Ārabī	963	493	8	9
+‘Alemaya	393	10	7	8
+Tog Wajaale	600	1335	7	11
+Saylac	2354	1473	6	3
+Ruqi	973	1428	8	3
+Lughaye	1686	1944	0	3
+Hargeysa	560	2065	8	11
+Gorayacowl	869	1227	5	3
+Gebiley	700	1624	7	11
+Borama	936	1183	9	3
+Agabar	926	1917	6	11
+Baki	892	1385	7	3
+Baligubadle	0	2000	0	11

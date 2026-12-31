@@ -1,0 +1,5 @@
+Yamalo-Nenets
+Salekhard	534	610	7	0
+Labytnangi	657	418	7	0
+Laborovaya	1640	1552	4	0
+Aksarka	561	1797	5	0

@@ -1,0 +1,75 @@
+Florida
+Matlacha	2630	1929	4	0
+Villas	2550	2131	6	0
+Alva	2716	2390	5	0
+Ave Maria	2337	2562	6	0
+Big Coppitt Key	597	2340	5	0
+Big Pine Key	670	2646	6	0
+Bokeelia	2706	1841	5	0
+Bonita Springs	2340	2221	7	0
+Buckingham	2675	2268	6	0
+Burnt Store Marina	2765	1949	5	0
+Cape Coral	2563	2050	8	0
+Captiva	2522	1811	4	0
+Charlotte Harbor	2958	1933	5	0
+Charlotte Park	2910	1946	5	0
+Cleveland	2962	2016	5	0
+Cudjoe Key	672	2502	5	0
+Cypress Lake	2538	2101	6	0
+East Naples	2138	2234	7	0
+Englewood	2962	1647	6	0
+Estero	2438	2193	7	0
+Fort Myers	2622	2159	7	0
+Fort Myers Beach	2453	2050	6	0
+Fort Myers Shores	2709	2254	6	0
+Gateway	2578	2250	6	0
+Golden Gate	2188	2305	7	0
+Grove City	2914	1673	5	0
+Harbour Heights	2991	1998	5	0
+Harlem Heights	2516	2072	5	0
+Immokalee	2419	2583	7	0
+Iona	2520	2036	6	0
+Key Colony Beach	721	2981	5	0
+Key West	555	2218	7	0
+LaBelle	2762	2562	6	0
+Lehigh Acres	2625	2375	7	0
+Lely	2101	2272	5	0
+Lely Resort	2081	2302	6	0
+Lochmoor Waterway Estates	2644	2090	6	0
+Manasota Key	2925	1648	5	0
+Marathon	714	2910	6	0
+Marco	1973	2271	6	0
+Marco Island	1941	2282	6	0
+McGregor	2561	2085	6	0
+Moore Haven	2833	2907	5	0
+Naples	2142	2204	7	0
+Naples Manor	2089	2274	6	0
+Naples Park	2262	2191	6	0
+North Fort Myers	2667	2120	7	0
+Olga	2719	2288	5	0
+Orangetree	2293	2412	6	0
+Page Park	2579	2138	4	0
+Palmona Park	2686	2104	5	0
+Pelican Bay	2231	2194	6	0
+Pine Island Center	2614	1882	5	0
+Pine Manor	2573	2122	5	0
+Pine Ridge	2231	2204	5	0
+Port Charlotte	2976	1909	7	0
+Port LaBelle	2756	2595	5	0
+Punta Gorda	2930	1955	6	0
+Punta Gorda Isles	2918	1922	6	0
+Punta Rassa	2488	1988	5	0
+Rotonda West	2884	1710	6	0
+Saint James City	2498	1922	6	0
+San Carlos Park	2467	2199	6	0
+Sanibel	2449	1978	6	0
+Solana	2947	1974	5	0
+Stock Island	567	2262	6	0
+Suncoast Estates	2712	2131	6	0
+Three Oaks	2470	2206	5	0
+Tice	2675	2185	6	0
+Vineyards	2224	2272	5	0
+Whiskey Creek	2573	2110	6	0
+Island Walk	2251	2289	5	0
+Verona Walk	2084	2320	5	0
+Montura	2636	2900	5	0

@@ -1,0 +1,10 @@
+Sabha District	Wadi ash Shati'
+Tamzāwah	572	2202	6	1
+Samnū	275	2882	6	0
+Sabha	38	2428	8	0
+Qīrah	586	2354	6	1
+Brak	550	2271	6	1
+Barqin	548	1629	6	1
+Āqār	539	2163	6	1
+Al Jadīd	50	2400	8	0
+Idrī	447	1052	6	1

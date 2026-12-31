@@ -1,0 +1,86 @@
+Apure	Arauca Department	Barinas	Casanare Department	Mérida	Portuguesa	Táchira	Zulia
+Tame	461	264	7	1
+Saravena	963	118	0	1
+Puerto Rondón	280	900	5	1
+Municipio Hato Corozal	157	236	6	3
+Fortul	793	224	6	1
+Cravo Norte	302	1796	6	1
+Arauquita	1029	572	6	1
+Arauca	1085	1241	7	1
+Santa Cruz de Guacas	1443	699	0	2
+El Real	2435	2004	0	2
+Puerto Vivas	1500	156	0	2
+La Mula	2571	1625	0	2
+Los Guasimitos	2664	1768	0	2
+Alto Barinas	2593	1774	8	2
+Zea	2377	216	6	4
+Las Casitas del Vegon de Nutrias	2237	2582	0	2
+Tucaní	2970	727	7	4
+Tovar	2330	247	7	4
+Torunos	2500	1919	0	2
+Timotes	2982	1261	7	4
+Tabay	2632	922	7	4
+Socopó	2231	1178	7	2
+Santo Domingo	2861	1305	0	4
+Santa Rosa	2440	2299	0	2
+Santa María de Caparo	1714	535	0	4
+Santa Lucía	2102	2222	0	2
+Santa Inés	2262	2102	0	2
+Santa Elena de Arenales	2821	534	0	4
+Santa Cruz de Mora	2399	359	7	4
+Santa Bárbara	1813	822	7	2
+San Simón	2350	149	5	6
+San Silvestre	2276	1890	0	2
+San Rafael de Canaguá	2027	1991	0	2
+Sabaneta	2752	2066	7	2
+Quebrada Seca	2700	1681	0	2
+Punta de Piedra	1618	508	0	2
+Puerto de Nutrias	2073	2698	0	2
+Pueblo Nuevo El Chivo	2962	392	7	7
+Pueblo Llano	2915	1341	0	4
+Pregonero	2019	234	0	6
+Pedraza La Vieja	1917	941	0	2
+Papelón	2941	2540	0	5
+Obispos	2607	1895	6	2
+Mucuchíes	2749	1080	6	4
+Mérida	2579	831	8	4
+Maporal	1645	1580	0	2
+Libertad	2327	2369	6	2
+Canaguá	2125	540	0	4
+La Yuca	2731	1819	0	2
+Veguitas	2824	2004	0	2
+La Luz	2394	2176	0	2
+Lagunillas	2505	611	7	4
+Chameta	2100	1093	0	2
+Caramuca	2597	1679	0	2
+La Azulita	2714	556	6	4
+Guaraque	2154	264	0	4
+Guanarito	2696	2792	7	5
+El Vigía	2614	343	8	4
+El Regalo	2435	2823	0	2
+San Rafael del Piñal	1530	41	0	6
+Elorza	1061	2502	7	0
+El Corozo	2568	1642	0	2
+El Cantón	1478	703	0	2
+Ejido	2547	759	8	4
+Dolores	2286	2434	0	2
+Curbatí	2454	1446	0	2
+Ciudad De Nutrias	2095	2692	0	2
+Ciudad Bolivia	2353	1429	7	2
+Capitanejo	2012	995	0	2
+Calderas	2914	1553	0	2
+Bum Bum	2277	1233	0	2
+Bruzual	2051	2667	0	0
+Boconoito	2847	2020	6	5
+Barrancas	2770	1889	7	2
+Barinitas	2762	1588	7	2
+Barinas	2621	1769	8	2
+Bailadores	2253	172	7	4
+Aricagua	2224	863	0	4
+Arauquita	2708	2343	0	2
+Altamira	2824	1498	0	2
+Abejales	1623	490	0	6
+San José de Bolívar	1912	27	0	6
+La Grita	2133	16	7	6
+La Tendida	2507	168	0	6
+Guasdualito	1242	1268	7	0

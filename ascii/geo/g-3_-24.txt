@@ -1,0 +1,7 @@
+Acre	Amazonas
+Tarauacá	839	1234	7	0
+Manoel Urbano	161	2740	6	0
+Ipixuna	1949	305	7	1
+Feijó	835	1645	7	0
+Envira	1563	1977	6	1
+Eirunepé	2340	2126	7	1

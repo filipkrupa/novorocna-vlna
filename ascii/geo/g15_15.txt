@@ -1,0 +1,25 @@
+Astrakhan Oblast	Kalmykiya Republic
+Zenzeli	924	2047	5	0
+Yenotayevka	2243	2029	6	0
+Yashkul’	1171	342	6	1
+Yandyki	769	2126	5	0
+Volgo-Kaspiyskiy	1203	2919	5	0
+Utta	1365	1007	5	1
+Tsagan Aman	2563	1720	6	1
+Trudfront	935	2669	5	0
+Tambovka	2315	2378	5	0
+Starokucherganovka	1325	2956	6	0
+Sasykoli	2552	1997	6	0
+Poldnëvoye	856	2952	5	0
+Oranzherei	848	2566	6	0
+Narimanov	1693	2851	6	0
+Mumra	773	2654	5	0
+Liman	782	2224	6	0
+Krasnyye Barrikady	1205	2853	6	0
+Komsomol’skiy	329	1042	6	1
+Kharabali	2408	2254	6	0
+Lagan’	392	2365	6	1
+Il’inka	1238	2901	6	0
+Ikryanoye	1093	2730	6	0
+Bol’shoy Tsaryn	2850	427	0	1
+Mirnyy	1377	2918	4	0

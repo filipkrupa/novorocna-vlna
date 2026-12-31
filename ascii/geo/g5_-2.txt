@@ -1,0 +1,9 @@
+Hodh Ech Chargi	Mopti	Tombouctou
+Youwarou	368	1737	0	1
+Timbuktu	1773	2993	7	2
+Niafunké	932	2009	6	2
+Goundam	1415	2329	7	2
+Diré	1257	2599	7	2
+Vassala	557	484	6	0
+Basseknou	867	54	6	0
+Mbera	856	209	7	0

@@ -1,0 +1,216 @@
+Azua Province	Baoruco Province	Barahona Province	Centre	Dajabón	Duarte Province	El Seíbo	Elías Piña	Espaillat Province	Hato Mayor Province	Hermanas Mirabal	Independencia	La Vega	María Trinidad Sánchez	Monseñor Nouel	Monte Cristi Province	Monte Plata Province	Nacional	Nord-Est	Ouest	Pedernales Province	Peravia	Puerto Plata	Samaná	San Cristóbal	San José de Ocoa	San Juan Province	San Pedro de Macorís	Santiago Province	Santiago Rodríguez	Santo Domingo Province	Sud-Est	Sánchez Ramírez	Valverde Province
+Yayas de Viajama	607	1072	6	0
+Yamasá	773	1974	6	16
+Yaguate	335	1819	6	24
+Villa Vásquez	1741	554	6	15
+Villa Tapia	1301	1578	5	10
+Villarpando	659	961	5	0
+Villa Riva	1181	2087	6	5
+Villa Jaragua	491	516	6	1
+Villa Isabela	1816	939	6	22
+Villa González	1541	1211	6	28
+Villa Elisa	1686	730	5	15
+Villa Bisonó	1564	1124	7	28
+Villa Altagracia	673	1829	7	24
+Vicente Noble	384	820	6	2
+Veragua Arriba	1583	1667	6	8
+Vallejuelo	654	666	6	26
+Tireo Arriba	935	1311	6	12
+Tenares	1374	1649	6	10
+Tamboril	1485	1389	7	28
+Tamayo	395	797	6	1
+Tábara Arriba	570	1120	6	0
+Sosúa	1752	1480	6	22
+San Víctor Arriba	1477	1464	6	8
+Santo Domingo	472	2108	9	17
+Santiago de los Caballeros	1450	1309	9	28
+Santa Cruz de El Seibo	765	2960	7	6
+Santa Cruz de Barahona	209	899	7	2
+Samaná	1204	2666	6	23
+San Pedro de Macorís	454	2691	8	27
+San Juan de la Maguana	806	774	7	26
+San José de Ocoa	547	1493	7	25
+San José de Las Matas	1339	1062	6	28
+San Gregorio de Nigua	383	1948	6	24
+San Francisco de Macorís	1294	1747	8	5
+San Fernando de Monte Cristi	1848	354	6	15
+Puerto Plata	1793	1312	8	22
+Sánchez	1228	2386	6	23
+Salsipuedes	1406	1620	6	10
+Salcedo	1378	1583	7	10
+San Ignacio de Sabaneta	1478	661	6	29
+Sabana Yegua	717	983	6	0
+Sabana Iglesia	1321	1240	6	28
+Sabana Grande de Palenque	263	1852	6	24
+Sabana Grande de Boyá	945	2207	6	16
+Sabana del Puerto	1067	1583	5	14
+Sabana de la Mar	1059	2612	6	9
+Sabana Buey	274	1476	5	21
+Río Verde Arriba	1316	1434	5	12
+Río San Juan	1644	1924	6	13
+Río Limpio	1245	469	5	7
+Río Grande	1667	1233	7	22
+Rincón	1119	1594	6	12
+Restauración	1315	308	5	4
+Ramón Santana	542	2820	5	27
+Quisqueya	555	2592	6	27
+Pueblo Viejo	400	1232	6	0
+Postrer Río	544	364	5	11
+Polo	79	713	5	2
+Pizarrete	299	1774	5	21
+Pimentel	1184	1891	6	5
+Piedra Blanca	844	1683	6	14
+Pescadería	268	834	5	2
+Peralta	582	1230	6	0
+Pepillo Salcedo	1698	255	6	15
+Pedro Santana	1105	305	5	7
+Pedro Sánchez	864	2891	5	6
+Pedro García	1592	1347	5	28
+Pedro Corto	849	590	5	26
+Pedernales	36	253	6	20
+Paya	262	1704	6	21
+Partido	1484	453	5	4
+Palmar de Ocoa	297	1414	5	0
+Palmar Arriba	1540	1262	5	28
+Padre Las Casas	732	1061	6	0
+Nizao	247	1789	6	21
+Neiba	490	581	6	1
+Nagua	1383	2153	7	13
+Monte Plata	807	2216	6	16
+Monte Llano	1735	1401	6	22
+Monción	1411	847	6	29
+Moca	1393	1477	7	8
+Miches	984	2952	6	6
+Mella	359	583	5	11
+Matayaya	890	405	5	26
+Matanzas	243	1582	6	21
+Mao	1549	922	7	33
+Majagual	1041	2164	5	16
+Maizal	1637	973	5	33
+Luperón	1891	1038	6	22
+Los Ríos	521	409	6	1
+Los Llanos	620	2504	6	27
+Los Hidalgos	1733	967	5	22
+Los Botados	732	2005	6	16
+Loma de Cabrera	1433	400	6	4
+Licey al Medio	1433	1400	6	28
+La Uvilla	362	790	5	1
+Las Terrenas	1311	2457	6	23
+Las Salinas	275	684	6	2
+Las Matas de Santa Cruz	1671	495	6	15
+Las Matas de Farfán	873	483	7	26
+Las Guáranas	1193	1792	6	5
+Las Charcas	450	1383	6	0
+La Peña	1277	1828	5	5
+La Julia	467	2067	6	17
+Laguna Salada	1650	916	6	33
+La Entrada	1554	2092	5	13
+La Descubierta	571	270	6	11
+La Ciénaga	69	893	5	2
+La Caya	1700	879	5	33
+La Canela	1473	1184	6	28
+Juncalito Abajo	1220	1181	5	28
+Juan Santiago	703	410	5	7
+Juan López Abajo	1433	1500	5	8
+Juan de Herrera	874	762	6	26
+Juan Adrián	764	1663	5	14
+José Contreras	1470	1547	5	8
+Joba Arriba	1567	1733	5	8
+Jimaní	488	149	6	11
+Jima Abajo	1133	1624	6	12
+Jicomé	1650	1051	5	33
+Jarabacoa	1117	1364	7	12
+Jaquimeyes	312	839	5	2
+Jamao al Norte	1636	1553	5	8
+Jaibón	1612	852	6	33
+Imbert	1754	1171	6	22
+Hostos	1180	1980	5	5
+Hondo Valle	716	305	5	7
+Hato Mayor del Rey	766	2744	7	9
+Hatillo Palma	1663	806	5	15
+Guerra	559	2299	0	30
+Guayacanes	425	2542	7	27
+Guayabo Dulce	650	2717	6	9
+Guayabal	598	358	5	11
+Guatapanal	1507	1083	5	33
+Guananico	1727	1077	5	22
+Gonzalo	951	2249	5	16
+Gaspar Hernández	1627	1722	6	8
+Galván	502	657	6	1
+Fundación	287	819	5	2
+Fantino	1121	1700	6	32
+Estero Hondo	1827	826	5	22
+Estebanía	458	1356	6	0
+Esperanza	1585	1015	7	33
+Esperalvillo	815	1964	6	16
+El Valle	976	2622	6	9
+El Rubio	1370	930	5	28
+El Puerto	783	2533	5	27
+El Pino	1435	525	5	4
+El Peñón	296	816	6	2
+El Palmar	411	754	5	1
+El Llano	817	367	5	7
+El Guayabal	750	1163	5	0
+El Factor	1318	2112	6	13
+El Carril	449	1972	5	24
+El Cacao	527	1704	5	24
+Duvergé	378	475	6	11
+Don Juan	828	2054	5	16
+Dajabón	1548	292	6	4
+Cristóbal	294	707	5	11
+Cotuí	1054	1849	7	32
+Constanza	909	1255	7	12
+La Vega	1220	1469	8	12
+Comendador	878	297	6	7
+Cevicos	1004	2021	6	32
+Cercado Abajo	727	483	6	26
+Cenoví	1255	1632	4	5
+Cayetano Germosén	1344	1517	5	8
+Castillo	1208	1973	6	5
+Castañuelas	1714	501	6	15
+Canoa	355	841	5	2
+Cana Chapetón	1607	743	5	15
+Cambita Garabitos	455	1801	6	24
+Cachón	248	811	5	2
+Cabrera	1643	2095	6	13
+Cabral	250	783	6	2
+Cabarete	1750	1592	6	22
+Bonao	942	1589	7	14
+Bohechío	775	1011	5	26
+Boca Chica	450	2400	7	30
+San Cristóbal	417	1893	8	24
+Bayaguana	750	2365	7	16
+Bánica	1082	295	5	7
+Baní	280	1668	7	21
+Bajos de Haina	415	1967	7	24
+Baitoa	1325	1296	5	28
+Azua	453	1265	7	0
+Arroyo Salado	1500	2100	5	13
+Arenoso	1187	2141	5	5
+Amina	1548	1004	5	33
+Altamira	1677	1156	6	22
+Agua Santa del Yuna	1151	2199	5	5
+Zona Colonial	470	2114	6	17
+Santo Domingo Oeste	500	2000	9	30
+Santo Domingo Este	485	2152	9	30
+Villa La Mata	1017	1733	0	32
+Thomonde	1017	38	5	3
+Thomassique	1082	161	6	3
+Thiotte	244	158	5	31
+Terrier Rouge	1636	45	7	18
+Phaëton	1675	103	5	18
+Perches	1522	77	5	18
+Ouanaminthe	1549	275	6	18
+Montòrganize	1408	219	5	18
+Lascahobas	830	64	6	3
+Grand Gosier	185	82	6	31
+Fort Liberté	1663	165	6	18
+Fonds Verrettes	396	144	5	19
+Fond Parisien	505	19	6	19
+Ferrier	1615	222	6	18
+Dérac	1655	185	5	18
+Cornillon	675	47	6	19
+Cerca la Source	1167	210	5	3
+Carice	1378	170	5	18
+Anse-à-Pitre	50	250	5	31
+Acul Samedi	1519	118	5	18

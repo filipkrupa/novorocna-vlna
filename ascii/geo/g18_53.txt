@@ -1,0 +1,4 @@
+Kamchatka
+Kozyrevsk	2049	871	5	0
+Klyuchi	2320	1845	6	0
+Atlasovo	1606	643	6	0

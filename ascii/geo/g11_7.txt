@@ -1,0 +1,14 @@
+Crete
+Gialós	2239	2635	5	0
+Geráni	2517	2878	0	0
+Stalós	2508	2942	5	0
+Plátanos	2473	2602	5	0
+Perivólia	2485	2994	5	0
+Palaióchora	2231	2682	5	0
+Kolympári	2541	2780	6	0
+Kíssamos	2495	2654	6	0
+Galatás	2499	2963	5	0
+Darátsos	2500	2975	6	0
+Agía Marína	2518	2927	5	0
+Alikianós	2454	2912	5	0
+Tavronítis	2530	2820	5	0

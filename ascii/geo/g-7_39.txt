@@ -1,0 +1,4 @@
+Western Australia
+Roebourne	228	146	5	0
+Port Hedland	688	1611	6	0
+Wickham	325	138	5	0

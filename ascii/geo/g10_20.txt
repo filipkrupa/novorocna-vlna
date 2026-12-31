@@ -1,0 +1,22 @@
+Farah	Nimroz	Sistan and Baluchestan	South Khorasan Province
+Zaranj	960	1860	7	1
+Markaz-e Ḩukūmat-e Sulţān-e Bakwāh	2241	2949	0	0
+Rūdbār	150	2600	6	1
+Mīrābād	436	1838	6	1
+Lāsh-e Juwayn	1714	1623	0	0
+Rāẕay Balochi	1464	2700	5	1
+Khāsh	1529	2791	6	1
+Farah	2375	2116	7	0
+Dū Qal‘ah	2142	1447	0	0
+Anār Darah	2759	1654	6	0
+Kushkak	2290	1522	0	0
+Mazad	1546	2735	6	1
+Zābol	1031	1495	8	2
+Zehak	894	1680	6	2
+Qorqorī	1267	1715	5	2
+Nehbandān	1542	36	6	3
+Moḩammadābād	885	1463	0	2
+Kohak	827	1758	5	2
+Dūst Moḩammad Khān	1145	1792	6	2
+Bonjār	1043	1568	6	2
+Adīmī	1111	1412	0	2

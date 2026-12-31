@@ -1,0 +1,8 @@
+Pará
+Itaituba	1724	1016	8	0
+Fordlândia	2170	1503	5	0
+Aveiro	2394	1668	6	0
+Placas	2132	2780	7	0
+Rurópolis	1904	2090	7	0
+Trairão	1426	1056	6	0
+Trairão	1300	1005	0	0

@@ -1,0 +1,9 @@
+Primorye
+Rudnaya Pristan’	2358	811	5	0
+Plastun	2760	1284	6	0
+Ol’ga	1747	294	6	0
+Krasnorechenskiy	2627	353	6	0
+Kavalerovo	2272	51	6	0
+Kamenka	2457	1014	5	0
+Gornorechenskiy	2264	114	5	0
+Dalnegorsk	2557	621	7	0

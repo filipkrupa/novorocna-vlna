@@ -1,0 +1,963 @@
+	Berovo	Bitola	Blagoevgrad	Bogdanci	Bosilovo	Brvenica	Central Greece	Central Macedonia	Chashka	Delchevo	Demir Hisar	Demir Kapija	Dojran	Dolneni	East Macedonia and Thrace	Epirus	Gevgelija	Gostivar	Grad Skopje	Gradsko	Ilinden	Karbinci	Kavadarci	Kichevo	Kochani	Konche	Krivogashtani	Krushevo	Lozovo	Makedonski Brod	Mogila	Negotino	Novaci	Novo Selo	Pehchevo	Petrovec	Plasnica	Prilep	Probishtip	Radovish	Resen	Rosoman	Shtip	Sopište	Strumica	Studenichani	Sveti Nikole	Tetovo	Thessaly	Valandovo	Vasilevo	Veles	Vinica	West Greece	West Macedonia	Zelenikovo	Zhelino	Zrnovci	Češinovo-Obleševo
+Strumyani	2633	2200	5	3
+Stara Kresna	2800	2183	5	3
+Simitli	2883	2117	6	3
+Satovcha	2617	2983	5	3
+Sandanski	2567	2283	7	3
+Razlog	2886	2467	6	3
+Polenitsa	2567	2300	5	3
+Petrich	2398	2207	7	3
+Rupite	2442	2242	5	3
+Kresna	2733	2150	6	3
+Kolarovo	2364	2107	5	3
+Hadzhidimovo	2522	2869	5	3
+Garmen	2600	2817	5	3
+Gotse Delchev	2567	2733	7	3
+Dzhigurovo	2550	2317	4	3
+Belitsa	2951	2558	5	3
+Bansko	2836	2487	6	3
+Zileftí	587	819	4	49
+Zárkos	609	1123	5	49
+Zaḯmi	299	939	4	49
+Zagorá	450	2100	5	49
+Giánnouli	667	1396	6	49
+Georgikó	332	863	4	49
+Gelánthi	439	707	4	49
+Xinonéri	318	860	4	49
+Xiniás	42	1314	5	7
+Ázoros	1001	1079	5	49
+Volos	369	1948	7	49
+Vlachogiánni	742	1088	5	49
+Verdikoússa	782	977	5	49
+Velestíno	382	1746	5	49
+Vatsouniá	410	586	4	49
+Vasilikí	640	704	5	49
+Marathéa	530	994	5	49
+Vamvakoú	337	1420	5	49
+Valtinó	549	660	5	49
+Tsarítsani	881	1228	5	49
+Tsagkaráda	388	2174	4	49
+Tríkeri	101	2077	5	49
+Tríkala	555	768	7	49
+Týrnavos	738	1289	6	49
+Theópetra	674	684	4	49
+Theodóriana	435	210	5	16
+Terpsithéa	619	1351	5	49
+Stournaraíïka	453	490	4	49
+Stómio	868	1732	4	49
+Stefanovíkeio	464	1742	5	49
+Stavrós	362	972	5	49
+Soúrpi	103	1898	5	49
+Sofádes	333	1100	0	49
+Skópelos	121	2727	5	49
+Skiáthos	162	2491	6	49
+Skála Foúrkas	999	2383	4	8
+Sykoúrio	759	1580	5	49
+Servotá	505	907	4	49
+Selládes	109	78	4	16
+Roússo	312	904	4	49
+Rizovoúni	439	867	4	49
+Rizómylos	428	1747	5	49
+Rízoma	664	735	5	49
+Rizarió	539	801	5	49
+Rentína	63	979	5	49
+Ráxa	611	747	4	49
+Raptópoulo	149	480	4	7
+Rapsáni	902	1549	5	49
+Pteleós	53	1953	5	49
+Pródromos	565	589	4	49
+Pródromos	376	975	5	49
+Prínos	570	612	4	49
+Prámanta	523	101	5	16
+Pournári	776	1576	4	49
+Portariá	389	1999	5	49
+Platýkampos	617	1533	6	49
+Plátanos	661	769	5	49
+Pigí	511	701	5	49
+Pyrgetós	919	1593	5	49
+Pyrgetós	553	748	5	49
+Pýli	458	619	5	49
+Piáleia	506	595	5	49
+Petrotó	586	964	5	49
+Petróporo	562	928	4	49
+Pétra	166	113	4	16
+Péta	167	35	5	16
+Pedinó	518	952	5	49
+Patouliá	535	865	4	49
+Patitírion	147	2865	5	49
+Proástio	487	903	5	49
+Panagía	796	330	4	49
+Palioúri	942	2663	5	8
+Palioúri	220	982	4	49
+Palamás	467	1083	6	49
+Palaiópyrgos	608	817	5	49
+Palaiomonástiro	463	658	5	49
+Palaiokklísi	377	864	5	49
+Palaiochóri	470	825	4	49
+Pachykálamos	83	14	4	16
+Oxýneia	826	490	4	49
+Óssa	746	1578	4	49
+Omvriakí	101	1271	5	7
+Níkaia	567	1467	5	49
+Néos Plátanos	163	1794	4	49
+Néon Monastírion	240	1275	5	7
+Oichalía	608	980	5	49
+Neochóri	306	2220	4	49
+Neochóri	274	732	4	49
+Neochóri	70	19	5	16
+Néa Skióni	947	2532	5	8
+Néa Anchiálos	280	1818	6	49
+Nartháki	243	1487	5	49
+Mouzáki	430	664	5	49
+Mouriá	489	718	4	49
+Mouresi	401	2165	5	49
+Morfovoúni	352	750	4	49
+Mitrópoli	339	838	5	49
+Mýrina	408	963	5	49
+Miléai	327	2152	4	49
+Metsovo	769	182	5	16
+Agía Triáda	464	898	5	49
+Menídi	42	119	5	54
+Melívoia	750	1795	5	49
+Megárchis	611	643	5	49
+Megárchi	137	70	4	16
+Megalochóri	560	842	5	49
+Méga Kefalóvryso	589	728	5	49
+Megála Kalývia	497	788	5	49
+Mavrommáti	424	694	5	49
+Mándra	615	1260	4	49
+Malakási	782	284	4	49
+Makrinítsa	401	1987	4	49
+Makrychóri	800	1483	5	49
+Makrychóri	440	966	5	49
+Magoulítsa	439	760	5	49
+Loutró	967	934	5	49
+Lygariá	495	684	4	49
+Lazarína	462	738	4	49
+Lárisa	628	1421	8	49
+Taxiárches	576	892	5	49
+Kryonéri	332	688	4	49
+Kríni	615	1012	5	49
+Krýa Vrýsi	324	874	4	49
+Kraniá Elassónas	951	971	5	49
+Kraniá	897	281	4	55
+Kraniá	446	835	5	49
+Komméno	47	32	5	16
+Kompóti	103	84	5	16
+Koiláda	574	1304	5	49
+Chrysomiliá	607	501	5	49
+Chaniotis	999	2580	5	8
+Chálki	569	1540	5	49
+Kerasochóri	6	638	4	7
+Kefalóvryso	581	693	5	49
+Káto Lekhónia	331	2040	5	49
+Kastráki	717	619	5	49
+Karpochóri	336	1011	5	49
+Karperó	947	619	4	55
+Karditsomagoúla	391	923	5	49
+Kardítsa	365	922	7	49
+Pefkochóri	988	2612	5	8
+Kanália	499	1886	5	49
+Kanália	398	800	4	49
+Kalomoíra	750	411	4	49
+Kalogrianá	465	873	5	49
+Kallíthiro	281	905	5	49
+Kallifóni	277	961	5	49
+Kalá Nerá	306	2121	4	49
+Kalándra	971	2401	4	8
+Kalampáka	704	627	6	49
+Itéa	457	1166	5	49
+Grizáno	632	1053	5	49
+Gorgogýri	548	588	4	49
+Gónnoi	862	1476	5	49
+Gómfoi	464	693	6	49
+Glóssa	175	2616	5	49
+Glínos	512	865	4	49
+Frágko	356	843	4	49
+Fourná	60	875	5	7
+Foúrka	1006	2415	4	8
+Flamoúli	526	766	4	49
+Fýllo	431	1185	5	49
+Fíki	516	656	5	49
+Fársala	295	1385	6	49
+Farkadóna	600	1067	0	49
+Faneroméni	547	894	4	49
+Magoúla	454	804	5	49
+Fanári	416	799	5	49
+Fálanna	720	1397	6	49
+Evxinoúpolis	184	1738	5	49
+Epinianá	142	614	4	7
+Empesós	24	320	4	54
+Eleftherochóri	528	634	4	49
+Eláteia	811	1538	4	49
+Eláti	979	823	5	55
+Eláti	501	539	5	49
+Elassóna	895	1189	6	49
+Ekkára	154	1197	4	7
+Voulgaréli	372	183	4	16
+Droseró	510	742	4	49
+Drakótrypa	398	599	4	49
+Domokós	127	1300	5	7
+Diáva	693	581	5	49
+Dialektó	595	652	5	49
+Deskáti	924	810	6	55
+Dendrochóri	553	637	4	49
+Dasochóri	692	1418	4	49
+Ágios Geórgios Ferón	370	1777	4	49
+Ágios Geórgios	296	836	4	49
+Ágios Vissaríonas	471	619	5	49
+Agiófyllo	863	562	4	49
+Agiá	719	1759	5	49
+Ávra	711	691	4	49
+Asprokklisiá	850	663	4	49
+Argyropoúli	826	1307	5	49
+Artesianó	402	896	5	49
+Artemísio	10	2228	5	7
+Arméni	488	1698	5	49
+Argalastí	226	2219	5	49
+Ardáni	632	786	4	49
+Dímitra	947	662	4	55
+Anthiró	347	458	4	49
+Áno Vólos	379	1982	4	49
+Áno Lekhónia	328	2054	5	49
+Áno Kalentíni	250	185	4	16
+Anílio	760	189	4	16
+Anávra	190	1093	5	49
+Anávra	73	1551	4	49
+Ampelóna	745	1366	6	49
+Almyrós	182	1759	6	49
+Álli Meriá	370	1983	5	49
+Akropotamiá	94	20	4	16
+Akhíllio	5	1961	4	49
+Aigáni	953	1612	5	49
+Agriá	341	2013	6	49
+Ágrafa	137	649	5	7
+Agnantiá	868	465	4	49
+Agnanteró	486	848	5	49
+Ágnanta	474	81	4	16
+Néoi Póroi	977	1650	4	8
+Ágioi Anárgyroi	140	26	5	16
+Zagkliveri	1571	2289	5	8
+Akrolímni	1680	1265	5	8
+Giannitsá	1792	1407	7	8
+Gérmas	1455	429	4	55
+Gerakaroú	1627	2216	5	8
+Gefyroúdi	2159	2361	4	8
+Géfyra	1733	1694	5	8
+Xirochóri	1803	1779	4	8
+Xinó Neró	1690	623	5	55
+Xilópolis	1927	2179	4	8
+Xechasméni	1569	1339	5	8
+Vrontoú	1194	1432	5	8
+Vrysáki	1620	1404	4	8
+Vrástama	1372	2536	4	8
+Vrachiá	1663	1641	4	8
+Voreinó	2028	1079	5	8
+Krinída	1995	2984	4	8
+Vyróneia	2265	2252	5	8
+Vergína	1487	1317	5	8
+Vérgi	1954	2398	4	8
+Véroia	1524	1202	7	8
+Velventós	1255	1075	5	55
+Vathýlakkos	1769	1709	5	8
+Vasiloúdi	1632	2190	4	8
+Vasiliká	1480	2137	6	8
+Varvára	1570	2659	4	8
+Varikó	1540	503	4	55
+Vamvakófyto	2179	2396	5	8
+Vamvakiá	2084	2346	4	8
+Valtotópi	1994	2596	5	8
+Valteró	2179	2320	5	8
+Vafiochóri	2010	1663	4	8
+Tsotíli	1261	325	5	55
+Tsákoi	1955	1038	5	8
+Trílofos	1371	1459	4	8
+Trílofo	1572	1152	5	8
+Trílofos	1469	1972	6	8
+Tríkala	1598	1557	5	8
+Triantafylliá	1984	2348	4	8
+Triádhion	1547	2049	4	8
+Toúmpa	2024	2706	4	8
+Toúmpa	1935	1544	4	8
+Toichío	1583	305	4	55
+Tholós	2000	2782	5	8
+Thessaloníki	1641	1935	8	8
+Thérmi	1547	2020	6	8
+Theodorákeio	1950	1192	4	8
+Terpní	1916	2481	5	8
+Taxiárchis	1425	2522	5	8
+Tagarádes	1489	2022	5	8
+Svorónos	1268	1464	5	8
+Strymonikó	2041	2315	5	8
+Stratónion	1514	2825	5	8
+Stratoníki	1528	2763	4	8
+Stívos	1650	2303	4	8
+Stenímachos	1604	1126	5	8
+Stavroúpoli	1669	1938	7	8
+Stavrós	1665	2700	5	8
+Stavrós	1589	1309	5	8
+Stavrodrómi	1712	1217	4	8
+Stanós	1545	2590	5	8
+Sozópoli	1277	2147	4	8
+Sourotí	1473	2092	5	8
+Sosándra	1999	1033	5	8
+Sochós	1818	2355	6	8
+Skoútari	2019	2520	6	8
+Skotoússa	2128	2382	5	8
+Skotína	1015	1552	5	8
+Skopiá	1763	410	4	55
+Skýdra	1767	1152	6	8
+Leptokaryá	1060	1561	5	8
+Sitochóri	1882	2619	4	8
+Sitariá	1791	543	4	55
+Síndos	1670	1805	6	8
+Sykiá	1039	2940	5	8
+Sykiés	1649	1951	7	8
+Sidirókastro	2235	2389	6	8
+Siátista	1262	544	6	55
+Sfikiá	1386	1209	4	8
+Sfendámi	1413	1547	4	8
+Sevastianá	1769	1123	5	8
+Sevastí	1359	1545	5	8
+Sérvia	1180	994	5	55
+Sérres	2085	2548	7	8
+Sárti	1094	2979	5	8
+Sarantáporo	1068	1053	5	49
+Samarína	1105	19	5	55
+Rodópoli	2261	2000	5	8
+Rodolívos	1921	2975	5	8
+Rodochóri	1691	1018	4	8
+Rizó	1733	1137	5	8
+Rizómata	1351	1211	5	8
+Rizári	1784	1088	5	8
+Ritíni	1288	1284	5	8
+Ryákia	1401	1393	4	8
+Péfka	1658	1994	6	8
+Rentína	1661	2610	4	8
+Rachóna	1812	1539	4	8
+Ráchi	1485	1215	4	8
+Ptolemaḯda	1515	679	7	55
+Psychikó	2004	2630	5	8
+Provatás	2068	2390	5	8
+Prosotsáni	2183	2967	6	15
+Prómachoi	2025	1004	5	8
+Próchoma	1798	1667	5	8
+Profítis Ilías	1814	1162	5	8
+Profítis	1688	2277	5	8
+Pródromos	1551	1397	5	8
+Portariá	1284	2295	5	8
+Poreiá	1489	212	4	55
+Pontoirákleia	2104	1622	4	8
+Pontisméno	2209	2283	5	8
+Polýgyros	1377	2441	6	8
+Polyplátanos	1683	1191	5	8
+Polýmylos	1371	1067	4	55
+Políkhronon	1017	2528	5	8
+Políchni	1667	1949	7	8
+Polýkastro	1994	1569	6	8
+Polykárpi	1926	1016	5	8
+Polykárpi	1522	321	5	55
+Plagiári	1473	1958	6	8
+Plagiá	2104	1846	4	8
+Platý	1642	1535	6	8
+Plátanos	1565	1551	5	8
+Platanórevma	1201	1025	5	55
+Pýthio	1066	1231	5	49
+Chalástra	1626	1733	6	8
+Piperiés	1970	1017	4	8
+Pylaía	1599	1986	7	8
+Pefkodásos	2038	1576	4	8
+Petraía	1720	1144	5	8
+Perivolákion	1744	2036	5	8
+Peristerá	1549	2165	5	8
+Perístasi	1274	1542	5	8
+Perdíkkas	1560	698	5	55
+Pérasma	1753	468	5	55
+Peraía	1499	1926	6	8
+Pentávryso	1454	142	4	55
+Pentápoli	2050	2689	5	8
+Pentaplátano	1819	1419	5	8
+Pentálofos	1743	1853	5	8
+Pélla	1762	1526	5	8
+Pedinó	1910	1873	4	8
+Patrída	1561	1185	5	8
+Parthéni	1700	1607	4	8
+Paralímnio	1985	2670	4	8
+Paralía	1267	1596	6	8
+Panórama	1588	2032	6	8
+Palatítsia	1484	1343	5	8
+Palaiostáni	1419	1463	4	8
+Palaiós Mylótopos	1803	1326	5	8
+Palaió Skyllítsi	1606	1329	4	8
+Palaió Keramídi	1314	1464	5	8
+Palaió Eleftherochóri	1437	1575	4	8
+Palaió Agionéri	1815	1727	5	8
+Axós	1802	1362	5	8
+Palaiokómi	1871	2901	5	8
+Palaiochóri	1492	2649	5	8
+Palaiochóra	1501	2451	5	8
+Palaiókastro	2156	2413	5	8
+Palaífyto	1783	1274	5	8
+Ouranoupolis	1333	2983	5	8
+Ormýlia	1295	2543	6	8
+Órma	1951	926	4	8
+Oreiní	2195	2592	4	8
+Orfánio	1776	2951	4	15
+Oraiókastro	1731	1917	7	8
+Olympiáda	1592	2782	5	8
+Oinoússa	2102	2626	4	8
+Ofrínion	1797	2911	5	15
+Nisí	1636	1389	5	8
+Niséli	1594	1460	5	8
+Nymfópetra	1694	2331	4	8
+Nikomidinó	1637	2276	4	8
+Nikókleia	1933	2428	5	8
+Níkiti	1222	2668	5	8
+Nigríta	1905	2499	6	8
+Nestório	1413	62	5	55
+Néos Skopós	2024	2609	5	8
+Néos Mylótopos	1819	1355	5	8
+Néos Marmarás	1096	2783	5	8
+Néo Gynaikókastro	1921	1747	5	8
+Néo Soúli	2094	2644	5	8
+Néo Rýsi	1496	1988	5	8
+Néo Petrítsi	2275	2294	5	8
+Néo Kostarázi	1435	332	5	55
+Néo Agionéri	1808	1707	5	8
+Neochoroúda	1738	1876	5	8
+Neochóri	2052	2580	5	8
+Neochóri	1665	1446	5	8
+Kypséli	1556	1494	4	8
+Neochóri	1509	2679	4	8
+Neókastro	1505	1415	5	8
+Néoi Epivátes	1499	1912	6	8
+Néa Zíchni	2032	2829	5	8
+Néa Tríglia	1306	2207	5	8
+Néa Tirolóï	2114	2377	4	8
+Néa Sílata	1329	2134	5	8
+Néa Sánta	1841	1922	5	8
+Néa Róda	1381	2924	5	8
+Néa Raidestós	1524	2054	6	8
+Néa Poteídaia	1194	2328	5	8
+Neápoli	1313	388	5	55
+Néa Plágia	1265	2204	5	8
+Néa Pélla	1765	1492	5	8
+Ólynthos	1291	2342	5	8
+Néa Nikomídeia	1587	1250	5	8
+Néa Moudhaniá	1244	2285	6	8
+Néa Michanióna	1464	1862	6	8
+Néa Mesimvría	1752	1769	5	8
+Néa Málgara	1610	1682	5	8
+Néa Magnisía	1688	1846	6	8
+Néa Mádytos	1623	2561	5	8
+Néa Lykógianni	1573	1238	4	8
+Néa Kerdýlia	1794	2842	4	8
+Néa Kallikráteia	1313	2063	6	8
+Néa Irákleia	1348	2015	5	8
+Néa Fókaia	1133	2398	5	8
+Néa Éfesos	1229	1498	5	8
+Néa Apollonía	1626	2441	5	8
+Náousa	1629	1068	7	8
+Mouriés	2253	1796	5	8
+Monóvrysi	2060	2605	4	8
+Monóspita	1618	1176	5	8
+Myriófyto	2223	1827	4	8
+Milochóri	1504	537	4	55
+Miliá	1992	1145	5	8
+Mikrópolis	2194	2816	5	15
+Ágios Antónios	1437	2093	5	8
+Mikró Monastíri	1704	1541	5	8
+Mikrókampos	1841	1775	5	8
+Mikrí Vólvi	1678	2561	4	8
+Methóni	1447	1590	5	8
+Metagkítsi	1324	2655	5	8
+Metamórfosi	1230	2604	4	8
+Mesopotamía	1503	161	6	55
+Mesiméri	1793	1025	5	8
+Mesiméri	1413	2008	5	8
+Mesaío	1795	1865	4	8
+Meneméni	1658	1897	6	8
+Melíti	1834	584	5	55
+Melissochóri	1768	1929	5	8
+Melíki	1517	1396	6	8
+Melenikítsi	2148	2445	4	8
+Megalochóri	2247	2225	4	8
+Megáli Panagía	1445	2680	5	8
+Mavrovoúni	1782	1156	5	8
+Mavrothálassa	1894	2750	5	8
+Mavronéri	1887	1813	4	8
+Mavrólofos	1913	2871	4	8
+Mavrochóri	1512	320	5	55
+Mavrodéndri	1383	772	4	55
+Marína	1692	1101	5	8
+Maniákoi	1501	244	5	55
+Mandráki	2264	2140	5	8
+Mándalo	1857	1213	5	8
+Díon	1172	1485	6	8
+Makrochóri	1551	1250	6	8
+Makrýgialos	1416	1604	5	8
+Loutrós	1589	1400	5	8
+Loudías	1678	1543	4	8
+Lófos	1244	1380	5	8
+Livádi	1126	1158	5	49
+Livadiá	2252	2076	4	8
+Livaderó	1035	943	5	55
+Litóchoro	1101	1498	6	8
+Lití	1745	1980	5	8
+Lithótopos	2134	2222	4	8
+Liparó	1747	1247	4	8
+Limnochóri	2206	2205	4	8
+Lianovérgi	1635	1508	5	8
+Lefkónas	2100	2497	5	8
+Lefkádia	1653	1119	5	8
+Lagyná	1724	2004	5	8
+Lagkadikia	1636	2247	5	8
+Lagkadás	1750	2067	7	8
+Lákkoma	1391	2056	5	8
+Levaía	1645	703	4	55
+Lakhanás	1963	2205	4	8
+Laimós	1836	141	4	55
+Krókos	1263	818	5	55
+Krithiá	1842	1983	5	8
+Kristóni	1960	1859	5	8
+Kryopigí	1036	2474	5	8
+Kryonéri	1815	2281	5	8
+Krýa Vrýsi	1687	1305	6	8
+Kozáni	1299	790	7	55
+Kouloúra	1547	1318	5	8
+Koufália	1778	1572	6	8
+Korisós	1505	377	5	55
+Korinós	1317	1588	6	8
+Koryfí	1603	1507	5	8
+Analipsi	1721	2175	4	8
+Kopanós	1634	1129	5	8
+Konstantía	1999	1174	4	8
+Kontariótissa	1228	1461	5	8
+Komniná	1591	777	4	55
+Kolokynthoú	1505	211	5	55
+Kolchikón	1757	2134	5	8
+Kolindrós	1479	1483	5	8
+Kokkinopilós	1096	1253	4	49
+Koímisi	2213	2300	5	8
+Koíla	1331	791	5	55
+Kleidí	1566	1590	5	8
+Kítros	1374	1579	5	8
+Kýmina	1614	1693	5	8
+Kilkís	1993	1874	7	8
+Chrysó	2058	2651	5	8
+Chrysochórafa	2181	2236	5	8
+Chrysavgí	1765	2081	5	8
+Chortiátis	1610	2100	6	8
+Chorteró	2219	2369	4	8
+Chorýgio	1996	1726	4	8
+Cheímarros	2110	2258	5	8
+Chiliódendro	1487	191	4	55
+Chérso	2089	1781	5	8
+Charopó	2260	2373	5	8
+Charíessa	1651	1167	5	8
+Chalkidóna	1732	1600	7	8
+Kerkíni	2219	2085	5	8
+Kélli	1787	689	4	55
+Kefalochóri	1569	1366	5	8
+Kavásila	1591	1332	5	8
+Kavallári	1715	2046	5	8
+Káto Scholári	1429	2030	5	8
+Káto Nevrokópi	2350	2867	0	15
+Káto Mitroúsi	2058	2457	6	8
+Káto Miliá	1254	1343	5	8
+Loutráki	1971	947	5	8
+Káto Lipochóri	1758	1180	5	8
+Káto Kleinés	1849	397	5	55
+Káto Kamíla	2021	2483	5	8
+Kateríni	1270	1506	7	8
+Katachás	1467	1542	4	8
+Kastoria	1522	263	6	55
+Kastanoússa	2277	1894	4	8
+Kastaniá	1174	1024	4	55
+Kastanás	1819	1659	4	8
+Kassándreia	1048	2414	5	8
+Karperí	2132	2304	5	8
+Símantra	1346	2310	5	8
+Karítsa	1187	1482	5	8
+Karyótissa	1769	1313	5	8
+Karianí	1751	2983	4	15
+Kardía	1469	1994	5	8
+Kampochóri	1610	1370	5	8
+Kampánis	1890	1917	5	8
+Kalochóri	1642	1857	6	8
+Kallithéa	1274	1578	5	8
+Kallithéa	1074	2446	5	8
+Kallípoli	1790	1233	4	8
+Kalí Vrýsi	2147	2907	5	15
+Kalýves Polygýrou	1287	2390	5	8
+Ágios Spyrídon	1208	1443	5	8
+Kalývia	1755	1218	5	8
+Kalí	1819	1178	5	8
+Kalamotó	1556	2374	5	8
+Kalamariá	1583	1950	7	8
+Kalá Déndra	2099	2424	5	8
+Ívira	1895	2699	4	8
+Itéa	1836	514	4	55
+Léchovo	1584	492	5	55
+Iráklion	1757	2036	5	8
+Irákleia	2182	2282	6	8
+Ierissós	1397	2875	5	8
+Ída	2010	1177	4	8
+Gríva	1954	1410	5	8
+Grevená	1085	427	6	55
+Gouménissa	1946	1450	6	8
+Gorgópi	1961	1524	5	8
+Gomáti	1396	2795	4	8
+Gázoros	2026	2776	5	8
+Ganóchora	1309	1496	4	8
+Gallikós	1858	1876	5	8
+Galátista	1468	2280	5	8
+Galatiní	1320	551	5	55
+Galatádes	1756	1281	5	8
+Néa Flogitá	1261	2221	5	8
+Flórina	1782	410	6	55
+Flamouriá	1753	1017	4	8
+Flámpouro	1931	2567	5	8
+Anthí	1944	2506	4	8
+Fyteía	1563	1110	4	8
+Filóteia	2034	1152	4	8
+Filótas	1625	709	5	55
+Fíliro	1692	2005	6	8
+Néa Filadélfeia	1798	1840	5	8
+Exaplátanos	1976	1130	6	8
+Évzonoi	2104	1557	5	8
+Evropós	1897	1553	6	8
+Évosmos	1671	1908	7	8
+Efkarpía	2074	1908	4	8
+Efkarpía	1863	2772	4	8
+Efkarpía	1688	1953	6	8
+Esóvalta	1707	1264	5	8
+Erátyra	1343	513	5	55
+Eptámyloi	2101	2591	4	8
+Episkopí	1687	1136	5	8
+Episkopí	1591	1365	4	8
+Epanomí	1426	1928	6	8
+Néa Kerasiá	1475	1869	5	8
+Empório	1489	558	5	55
+Édessa	1803	1048	6	8
+Droseró	1823	1248	4	8
+Drosáto	2166	1803	4	8
+Drymós	1781	1959	5	8
+Dravískos	1924	2871	5	8
+Dorothéa	1995	1057	4	8
+Dispilió	1481	288	5	55
+Dimitrítsi	1985	2413	5	8
+Diavatós	1546	1267	5	8
+Diavatá	1687	1858	6	8
+Dasochóri	2163	2268	5	8
+Ágios Geórgios	1602	1194	5	8
+Ágios Vasíleios	1664	2114	5	8
+Ágios Pétros	1867	1583	5	8
+Ágios Panteleímonas	1724	748	5	55
+Ágios Nikólaos	1249	2696	5	8
+Ágios Mámas	1259	2336	5	8
+Ágios Loukás	1718	1295	5	8
+Ágios Ioánnis	2100	2580	5	8
+Ágios Dimítrios	1156	1230	5	8
+Ágios Athanásios	1716	1728	6	8
+Ágio Pnévma	2101	2680	5	8
+Agía Varvára	1496	1244	5	8
+Agía Triáda	1500	1874	5	8
+Agía Paraskeví	1949	2457	4	8
+Agía Paraskeví	1481	2049	5	8
+Agía Marína	1597	1215	5	8
+Axioúpoli	1986	1542	6	8
+Áthyra	1826	1593	5	8
+Asvestochóri	1641	2025	6	8
+Ássiros	1821	2031	5	8
+Asproválta	1730	2712	5	8
+Áspros	1901	1630	5	8
+Áspro	1736	1215	5	8
+Askós	1749	2388	5	8
+Arsénio	1714	1159	5	8
+Árnissa	1796	836	5	8
+Arnaía	1487	2595	5	8
+Armenokhórion	1803	461	5	55
+Archángelos	2082	1279	4	8
+Aridaía	1973	1056	6	8
+Argos Orestiko	1454	259	6	55
+Aréthousa	1744	2588	5	8
+Árdassa	1477	634	5	55
+Aravissós	1844	1302	5	8
+Ápsalos	1892	1057	5	8
+Áno Zervochóri	1656	1216	5	8
+Áno Stavrós	1655	2699	5	8
+Áno Poróïa	2286	2037	5	8
+Mitroúsi	2070	2461	5	8
+Áno Kómi	1227	828	5	55
+Áno Kamíla	2057	2424	4	8
+Áno Ágios Ioánnis	1320	1494	4	8
+Anchíalos	1715	1780	5	8
+Angelochóri	1679	1199	5	8
+Angelochóri	1497	1834	5	8
+Agkathiá	1555	1471	5	8
+Anayénnisis	2110	2333	5	8
+Anatolikó	1662	1712	5	8
+Anatolikó	1544	748	5	55
+Anaráchi	1492	573	5	55
+Ammoulianí	1333	2921	4	8
+Ammoudhiá	2143	2335	5	8
+Ammochóri	1782	485	5	55
+Amýntaio	1690	680	5	55
+Ampelókipoi	1466	310	4	55
+Ampeleíes	1834	1388	5	8
+Alónia	1394	1540	4	8
+Alistráti	2064	2958	5	8
+Alexándreia	1627	1444	6	8
+Akriní	1435	906	5	55
+Achladochóri	2320	2540	4	8
+Achladochóri	1837	1342	4	8
+Achinós	1921	2656	5	8
+Aigínio	1501	1540	6	8
+Aianí	1164	819	5	55
+Ágras	1806	1004	5	8
+Áfytos	1099	2437	5	8
+Aetós	1661	554	5	55
+Ádendro	1671	1605	5	8
+Doïráni	2178	1761	5	8
+Néa Trapezoúnta	1334	1524	4	8
+Eirinoúpoli	1678	1193	5	8
+Paralímni	1751	1454	5	8
+Xifianí	1930	1081	5	8
+Trifýlli	1791	1264	4	8
+Melíssi	1774	1353	5	8
+Andromáchi	1273	1481	5	8
+Moschopótamos	1326	1309	5	8
+Élafos	1374	1397	4	8
+Exochi	1630	2043	5	8
+Paralía Ofryníou	1767	2900	5	15
+Paralía Dionysíou	1250	2250	4	8
+Ampelókipoi	1653	1926	0	8
+Néa Potídhaia	1194	2329	5	8
+Chlói	1539	259	5	55
+Néa Vrasná	1706	2698	5	8
+Néa Ionía	379	1928	7	49
+Néa Léfki	1507	241	4	55
+Análipsi	1697	683	4	55
+Garéfeion	2028	1046	4	8
+Anakasiá	381	1975	5	49
+Mavrika	343	941	4	49
+Neapoli	1653	1942	7	8
+Nea Lava	1190	1013	0	55
+Stathmós Mourión	2264	1839	5	8
+Žvan	2290	119	4	11
+Žurče	2283	234	4	11
+Zrnovci	2855	1445	5	58
+Zletovo	2989	1236	5	39
+Žitoše	2420	291	5	14
+Zelino	2980	64	7	57
+Zelenikovo	2884	590	6	56
+Vraneštica	2445	27	5	24
+Vozarci	2430	925	5	23
+Voǵani	2283	340	4	27
+Vladimirovo	2710	1793	5	1
+Viničani	2601	898	4	20
+Vinica	2881	1511	6	53
+Veljusa	2476	1567	5	45
+Vataša	2417	1019	5	23
+Vasilevo	2474	1645	6	51
+Valandovo	2318	1563	6	50
+Usje	2959	458	5	19
+Tuin	2619	45	5	24
+Trnovci	2251	330	5	31
+Topolčani	2228	431	5	38
+Veles	2717	772	7	52
+Sveto Mitrani	2322	305	4	28
+Sveti Nikole	2870	953	6	47
+Sveta	2267	272	4	11
+Suvodol	2210	222	4	11
+Šutovo	2548	23	5	24
+Sušica	2440	1837	5	34
+Studeničani	2922	535	6	46
+Strumica	2438	1643	7	45
+Strugovo	2200	181	4	11
+Strelci	2540	6	5	24
+Strajane	2722	2	4	18
+Stojakovo	2156	1578	5	4
+Shtip	2746	1196	7	43
+Staro Konjarevo	2367	1956	5	34
+Star Dojran	2187	1719	5	13
+Dolno Srpci	2175	365	5	31
+Srpci	2086	211	4	2
+Sredno Konjari	2957	715	5	36
+Srbica	2587	30	5	24
+Sopotnica	2296	154	5	11
+Sopište	2956	429	6	44
+Smolari	2375	1904	5	34
+Smilevo	2154	111	4	11
+Sloeštica	2267	78	4	11
+Slepče	2233	175	5	11
+Skopje	2996	431	8	19
+Sirkovo	2505	890	5	42
+Sekirnik	2440	1795	5	5
+Sedlarevo	2883	128	5	57
+Samokov	2683	146	5	30
+’Ržaničino	2927	631	5	36
+Rusinovo	2687	1808	5	1
+Rotino	2057	210	4	2
+Rosoman	2517	946	6	42
+Ropotovo	2450	372	5	14
+Resen	2090	9	6	41
+Radovis	2638	1465	7	40
+Prilep	2346	554	7	38
+Presil	2296	314	4	28
+Preglovo	2465	119	5	37
+Podmočani	2024	51	5	41
+Podareš	2614	1542	6	40
+Plasnica	2468	123	6	37
+Pirava	2320	1530	5	50
+Петровец	2939	615	6	36
+Pehčevo	2763	1890	5	35
+Patiška Reka	2800	317	4	44
+Pašino Ruvci	2274	370	5	27
+Orizari	2923	1446	6	19
+Oreše	2619	419	4	9
+Oraovica	2626	1513	6	40
+Ognjaci	2922	583	5	0
+Obršani	2282	361	5	27
+Oblesevo	2883	1334	6	59
+Novo Selo	2964	159	4	57
+Novo Selo	2415	1883	6	34
+Novaci	2042	459	5	33
+Nošpal	2183	451	4	31
+Nižepole	2011	245	4	2
+Negotino	2485	1091	7	32
+Nakolec	1893	107	4	41
+Murtino	2415	1726	5	45
+Demir Hisar	2220	204	5	11
+Мралино	2957	602	4	0
+Morani	2910	550	5	46
+Mogila	2108	379	6	31
+Miravci	2309	1436	5	17
+Miletino	2908	16	5	6
+Miladinovci	2980	650	5	21
+Merovo	2938	175	5	57
+Melnica	2642	590	4	9
+Marino	2988	591	5	21
+Malo Konjari	2336	464	5	38
+Loznani	2208	404	4	31
+Lopatica	2160	254	4	2
+Logovardi	2031	410	5	2
+Ljubojno	1894	141	5	41
+Lisolaj	2148	303	4	2
+Lisičani	2461	54	5	37
+Lažani	2442	316	5	14
+Lavci	2015	302	4	2
+Laskarci	2975	211	5	19
+Larce	2933	126	5	57
+Kukurečani	2096	325	5	2
+Kuklis	2405	1665	6	45
+Krušopek	2997	344	5	19
+Krusevo	2369	249	6	28
+Krušeani	2312	349	5	27
+Krklino	2074	330	4	2
+Krivogashtani	2336	333	6	27
+Krani	1939	109	5	41
+Korito	2806	27	5	18
+Kopačin Dol	2959	139	4	57
+Konče	2495	1385	5	26
+Kochani	2916	1413	7	25
+Kavadarci	2433	1012	7	23
+Katlanovo	2892	681	5	36
+Karbinci	2818	1233	6	22
+Karatmanovo	2763	868	4	29
+Karamani	2065	394	4	2
+Kanatlarci	2210	503	5	38
+Kadino	2969	601	5	21
+Јурумлери	2967	557	5	19
+Jargulica	2588	1562	5	40
+Jankovec	2110	11	5	41
+Jakimovo	2900	1512	5	53
+Извор	2555	697	4	0
+Ivankovci	2849	820	5	52
+Ivanjevci	2206	359	5	31
+Ilovica	2472	1805	5	5
+Идризово	2961	576	5	19
+Gurgurnica	2845	105	5	6
+Grupčin	2967	131	5	57
+Grnčari	2017	53	5	41
+Grčec	2988	330	5	19
+Gradsko	2579	943	6	20
+Gradešnica	2084	763	4	33
+Gradec	2851	1511	5	53
+Gorobinci	2875	876	5	47
+Gorno Orizari	2686	735	5	52
+Gorno Količani	2880	472	4	46
+Горно Јаболчиште	2722	486	5	0
+Gorna Bela Crkva	2050	28	4	41
+Golemo Konjari	2343	440	5	38
+Gevgelija	2143	1501	7	17
+Erekovci	2213	483	4	38
+Edinakovci	2260	249	4	11
+Lozovo	2784	906	5	29
+Drenovo	2419	890	5	23
+Draževo	2374	1921	4	34
+Dračevo	2937	522	6	19
+Dračevica	2882	442	4	46
+Dorfulija	2765	893	5	29
+Dolno Sonje	2941	379	4	44
+Dolno Orizari	2050	379	5	2
+Dolno Konjari	2943	709	4	36
+Dolno Količani	2886	486	5	46
+Dolno Dupeni	1876	120	4	41
+Dolna Čarlija	2141	438	4	31
+Dolneni	2425	455	6	14
+Dolna Lešnica	2957	60	4	57
+Dobruševo	2169	483	5	31
+Dobromiri	2069	456	4	33
+Dihovo	2030	264	4	2
+Desovo	2463	491	5	14
+Demir Kapija	2406	1243	6	12
+Delcevo	2967	1769	6	10
+Ǵavato	2082	137	4	2
+Cvetovo	2858	410	4	46
+Crn Vrv	2812	378	5	46
+Crnovec	2156	224	4	2
+Crnobuki	2124	322	5	2
+Crnilište	2530	414	5	14
+Čiflik	2951	121	5	57
+Češinovo	2871	1290	5	59
+Čelopek	2932	13	6	6
+Čaška	2651	662	5	9
+Capari	2057	179	5	2
+Čajlane	2962	255	4	19
+Buzalkovo	2739	676	5	52
+Bukovik	2971	239	5	19
+Bučin	2274	317	5	28
+Brusnik	2023	285	5	2
+Makedonski Brod	2513	216	6	30
+Brajčino	1906	159	5	41
+Bosilovo	2441	1728	6	5
+Bogomila	2593	472	5	9
+Bogdanci	2204	1576	6	4
+Blatec	2837	1579	5	53
+Bitola	2032	336	7	2
+Bistrica	1979	366	6	2
+Berovo	2702	1857	6	1
+Beranci	2160	360	5	31
+Bela Crkva	2280	345	5	27
+Batinci	2919	480	5	46
+Bašino Selo	2748	760	4	52
+Bansko	2384	1744	5	45
+Bač	1932	558	4	33
+Arvati	1944	115	4	41
+Arnakija	2986	287	4	19
+Arangel	2595	23	4	24
+Amzabegovo	2812	994	4	47
+Star Karaorman	2782	1204	4	43
+Fališe	2981	6	4	48
+Strimnica	2967	36	5	57
+Dobarce	2955	89	5	57
+Monospitovo	2416	1753	5	5
+Sveta Petka	2941	334	4	44
+Saračino	2982	42	5	48
+Zelenikovo	2873	603	5	56
+Ilinden	2993	581	6	21
+Rakotinci	2941	414	4	44
+Kisela Voda	2949	503	7	19
+Prevalec	2698	755	4	52

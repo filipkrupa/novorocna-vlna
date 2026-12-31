@@ -1,0 +1,23 @@
+Baja California	Baja California Sur	Sonora
+San Carlos	957	2956	5	2
+Miguel Alemán (La Doce)	1840	2522	7	2
+Santa Rosalía	340	1733	6	1
+San Luis	1433	250	6	0
+San Ignacio	282	1104	4	1
+San Bruno	161	1841	4	1
+La Providencia	1723	2413	6	2
+La Libertad	2913	1308	5	2
+Bahía de Kino	1823	2059	6	2
+Bahía de los Ángeles	1947	440	4	0
+Los Mártires Uno	349	781	4	1
+Punta Chueca	2015	1840	4	2
+El Triunfo	1845	2570	4	2
+Díaz Ordaz	647	550	5	1
+Villa Alberto Andrés Alvarado Arámburo	644	615	6	1
+San Francisco	645	581	5	1
+Las Margaritas	618	546	5	1
+El Silencio	468	700	5	1
+El Pañuelito	2207	2207	5	2
+Santa Inés Uno (El Capitán)	2076	2490	5	2
+Alejandro Carrillo Marcor	1914	2666	4	2
+Ejido San Lucas	222	1776	4	1

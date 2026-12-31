@@ -1,0 +1,499 @@
+Hidalgo	San Luis Potosí	Tamaulipas	Veracruz
+Benito Juárez	1490	973	5	2
+Maclovio Herrera	1501	914	5	2
+Tres de Mayo	1407	978	4	2
+La Colonia	1438	983	5	2
+El Fuerte	1425	913	4	2
+Esteros	1520	874	5	2
+Cuauhtémoc	1545	849	6	2
+Higinio Tanguma	1854	746	4	2
+Francisco I. Madero	1831	898	4	2
+López Rayón	1497	540	5	2
+Adolfo Ruiz Cortines	1615	538	4	2
+Santa Fe	1786	567	5	2
+González	1828	573	6	2
+Graciano Sánchez	1654	445	6	2
+Tantoyuquita	1542	445	5	2
+Camotero Número Dos	1561	330	5	2
+Nueva Apolonia	1498	369	5	2
+Los Aztecas	1500	387	5	2
+Nuevo Tantoán	1427	429	5	2
+Santa Martha	1343	294	5	1
+Triunfo Número Dos	1533	115	5	2
+Celaya	1559	69	5	2
+Venustiano Carranza Dos	1850	268	4	2
+Primero de Mayo	1962	46	5	2
+Emiliano Zapata	1720	84	4	2
+Xicoténcatl	1998	59	6	2
+Tezapotla	174	188	5	1
+Pemucho	197	170	5	1
+Mecatlán	219	207	5	1
+Papatlaco Santiago	226	157	5	1
+El Piñal	251	251	5	1
+Vega Larga	256	161	4	1
+La Cichilla	286	276	4	1
+San Francisco	280	109	5	1
+Escoatitla	334	297	5	1
+Sabino	319	31	4	1
+Matlapa	336	172	6	1
+Picholco	388	147	5	1
+Jalpilla	396	128	5	1
+La Purísima	463	105	4	1
+El Huayal	482	401	5	1
+Tonatico	491	187	5	1
+Tampochocho	489	130	5	1
+El Carrizal	603	255	4	1
+Las Lomas	635	303	5	1
+Sagrada Familia	658	337	5	1
+Santa Martha	652	247	5	1
+San José Pequetzén	629	41	5	1
+Santa Elena	688	318	4	1
+Las Armas	697	32	5	1
+San Francisco Cuayalab	733	282	5	1
+El Carrizo	784	218	4	1
+Nueva Primavera	913	142	5	1
+Nuevo Ahuacatitla	926	350	5	1
+La Fortaleza	968	203	5	1
+El Abra (San Felipe)	975	78	5	1
+Antiguo Tamuín	991	234	5	1
+Ejido la Reforma	1017	535	5	1
+Plan de Iguala	1036	535	5	1
+Nuevo Tampaón	1062	435	5	1
+Las Palmas	1033	126	5	1
+Laguna del Mante	1220	12	5	1
+Zohuala	232	515	4	0
+Zacamixtle	248	1278	5	3
+Xuchitlán	64	256	5	0
+Xilitla	387	10	6	1
+Xilitla	71	193	5	0
+Ciudad Cuauhtémoc	1184	1165	6	3
+Tlacolula	91	1040	5	3
+Tierra Blanca	160	1080	5	3
+Teyahuala	50	156	4	0
+Texcapa	93	146	5	0
+Tepetzintla	164	1148	6	3
+El Tepetate	293	252	4	1
+Tepehuacán de Guerrero	14	159	5	0
+Tepatlán	304	726	4	3
+Tenexco II	65	649	4	0
+Tempoal de Sánchez	520	612	6	3
+Temapache	65	1358	5	3
+Temango	132	309	5	0
+Tehuetlán	53	491	5	0
+Tantoyuca	351	774	7	3
+Tantima	332	1167	5	3
+Tanquián de Escobedo	606	337	6	1
+Tanlajás	665	114	5	1
+Tancoco	286	1209	5	3
+Tancazahuela	183	565	5	3
+Tamuín	1006	220	6	1
+Tampiquito	2834	805	5	2
+Tampico Alto	1112	1198	5	3
+Tampico	1285	1122	8	2
+Tampamolón Corona	559	181	5	1
+Tampacán	402	272	5	1
+Tamos	1220	1003	6	3
+Tamiahua	279	1554	6	3
+Tametate	318	767	4	3
+Tamazunchale	260	211	7	1
+Tamoyón I	24	753	5	0
+Tamán	232	121	5	1
+Tamalín	339	1188	6	3
+Talol	116	376	5	0
+Soto la Marina	2769	795	6	2
+San Vicente Tancuayalab	719	412	6	1
+Santa Lucía	163	293	5	0
+Santa Cruz	198	507	5	0
+Santa Ana de Allende	125	14	5	0
+San Sebastián	217	868	5	3
+San Nicolás	677	222	5	1
+San Martín Chalchicuautla	370	343	5	1
+San Felipe	979	67	5	1
+San Diego	147	808	4	3
+San Antonio Rayón	1420	584	5	2
+San Antonio	621	97	4	1
+Saladero	424	1455	5	3
+Ricardo Flores Magón	1453	1093	5	2
+Reventadero	1117	799	5	3
+Rancho Nuevo	362	1099	4	3
+Primero de Mayo	1228	1180	6	3
+Potrero del Llano	73	1267	6	3
+Platón Sánchez	272	625	6	3
+Piedra Labrada	192	1207	4	3
+Santa María Picula	202	256	5	1
+Peyula	39	428	4	0
+Pastoría	88	860	4	3
+Pánuco	1054	818	7	3
+Pahuatlán	70	524	5	0
+Ozuluama de Mascareñas	660	1150	6	3
+Oviedo	1045	599	5	3
+San Felipe Orizatlán	171	392	6	0
+Nuevo Progreso	2176	1050	4	2
+Neblinas	116	77	4	0
+Naranjos	351	1313	7	3
+Motoltepec	167	634	4	3
+Moralillo	1226	1087	6	3
+Miramar	1361	1100	8	2
+Manuel Ávila Camacho	2672	3	4	2
+Estación Manuel	1729	678	6	2
+Mamey la Mar	519	1353	4	3
+Magozal	568	1019	4	3
+Los Altos	513	1245	6	3
+Lomas del Real	1521	1100	5	2
+Las Piedras	359	499	5	0
+Las Compuertas	2282	140	4	2
+Las Badeas	740	589	4	3
+Las Puentes	49	1000	4	3
+Placetas	451	751	4	3
+La Pesca	2787	1223	5	2
+La Pedrera	1393	1119	5	2
+La Ameca	248	70	5	0
+La Guásima	113	1162	4	3
+Galeana	291	1309	4	3
+Casa del Campesino	2264	155	4	2
+La Capilla	152	475	4	0
+Juan Felipe	155	1232	5	3
+Jaltocán	134	461	6	0
+Jalpa	110	287	5	0
+Ixcatlán	82	466	5	0
+Ixcatepec	237	994	6	3
+Ignacio Zaragoza	2189	214	5	2
+Huitepec	55	277	5	0
+Huichihuayan	484	32	5	1
+Hueyapa	85	311	5	0
+El Huexco	341	246	5	1
+Huejutla de Reyes	140	581	7	0
+Huehuetlán	546	32	4	1
+Huautla	31	713	6	0
+Horcones	70	1255	5	3
+Gutiérrez Zamora	368	1201	5	3
+Magiscatzin	1802	301	5	2
+General Pedro José Méndez	2322	57	4	2
+Tancanhuitz	598	32	5	1
+Francisco Medrano	1438	1101	5	2
+Emiliano Zapata	2281	74	5	2
+Emiliano Zapata	2025	116	5	2
+El Sasub	740	461	4	1
+Los Sabinos Número Dos	1100	24	4	1
+El Pintor	159	587	5	0
+Moralillo	291	789	5	3
+El Molino	916	701	5	3
+El Mirador	12	1056	5	3
+Ciudad Mante	1743	28	7	2
+El Humo	175	1059	5	3
+Hulero	440	197	5	1
+El Higo	767	548	6	3
+El Porvenir Chopopo	369	827	5	3
+Palmar Aquiche Primero	398	710	4	3
+El Anono	255	1344	5	3
+Ébano	1218	623	7	1
+Cuatolol	120	174	5	0
+Coxcatlán	541	93	5	1
+Corozal	547	445	5	3
+Copaltitla	184	1126	4	3
+Coacuilco	103	414	5	0
+Ciudad Madero	1247	1163	8	2
+Citlaltépec	329	1121	6	3
+Chontla	296	1076	5	3
+Chinampa de Gorostiza	360	1265	6	3
+Chiconamel	230	540	5	3
+Chapulhuacanito	209	330	5	1
+Chapulhuacán	156	96	6	0
+Chapopote Chico	137	752	5	3
+Chalma	209	602	5	3
+Chalingo	100	779	4	0
+Chalahuite	65	1454	4	3
+Cervantes	332	1293	4	3
+Cerro Azul	192	1259	7	3
+Casas	2727	263	4	2
+Cahuazas	141	146	4	0
+Buenavista	1088	850	4	3
+Barra del Tordo	2050	1226	5	2
+Atlapexco	20	654	5	0
+La Arena	273	51	4	0
+Aquiles Serdán	1565	1095	5	2
+Aquilastec	18	241	4	0
+Anahuac	1203	1145	6	3
+Amatlán	334	1243	5	3
+Altamira	1393	1061	7	2
+Axtla de Terrazas	439	125	6	1
+Aldama	1921	925	6	2
+Ahuatitla	165	335	5	0
+Ahuateno	2	850	5	3
+El Aguacate Terrero	418	573	5	3
+Acuimantla	36	203	4	0
+Acoyotla	125	223	5	0
+Las Moras	284	54	4	0
+Chalahuite	240	56	5	0
+Iglesia Vieja	108	33	5	0
+Xuchiatipa	20	48	4	0
+Amola de Ocampo	71	104	4	0
+Chahuatitla	118	158	4	0
+La Reforma	74	130	5	0
+San Juan Ahuehueco	42	93	5	0
+Cuazáhuatl	16	114	5	0
+Chilijapa	11	130	5	0
+Zacualtipanito	154	201	5	0
+Ixtlapala	19	278	4	0
+Pahuayo	174	294	4	0
+Huitzitzilingo	173	344	6	0
+Pueblo Hidalgo	114	322	5	0
+Cuatlimax	97	338	4	0
+Toctitlán	11	419	5	0
+Chiatipán	21	473	5	0
+Acatipa	50	425	4	0
+Axcaco	70	459	5	0
+Totonicapa	156	405	4	0
+Cuapaxtitla	133	448	5	0
+Cruztitla	242	484	4	0
+Potejámel	258	404	4	0
+Piedra Hincada	273	443	5	0
+Ámaxac	216	522	4	0
+Sitlán	165	517	4	0
+Panacaxtlán	149	545	5	0
+Tepexititla	133	552	5	0
+Acuapa	121	513	5	0
+Macuxtepetla	122	520	5	0
+Aguacatitla	113	552	4	0
+La Candelaria	85	596	5	0
+Xiquila	79	557	5	0
+Acuatempa	71	529	5	0
+Pilchiatipa	34	530	4	0
+San Francisco	19	514	5	0
+Santa Catarina	100	619	5	0
+Chalahuiyapa	150	636	5	0
+Rancho Viejo	163	683	5	0
+Los Otates	150	653	5	0
+Huitzotlaco	41	623	4	0
+Tecolotitla	7	637	5	0
+Los Puentes	40	688	4	0
+Congreso Permanente Agrario	135	702	4	0
+Tzacuala	108	771	4	0
+Chijol Diecisiete	1252	725	4	3
+Lázaro Cárdenas	1249	825	4	3
+Emiliano Zapata	1179	987	4	3
+Antonio J Bermúdez	1150	841	5	3
+Miravegas	1127	947	4	3
+Benito Juárez	1203	1160	6	3
+Bellavista	697	528	4	3
+El Pueblito	800	543	5	3
+El Chote	813	532	4	3
+Ejido Rancho Alegre	718	648	4	3
+Aquiles Serdán	871	849	5	3
+Cucharas	617	1338	5	3
+San Pedro Coyutla	223	570	5	3
+Xiloxúchitl	346	729	4	3
+Palma Alta	433	779	4	3
+Ixcanelco	139	805	5	3
+Mata de Otate	347	1015	4	3
+San Francisco	287	1047	5	3
+Carmona y Valle	360	1205	4	3
+Zapotitlán	113	1185	4	3
+La Reforma	420	1461	5	3
+Estero de Milpas	254	1550	5	3
+Palo Blanco	302	1564	5	3
+Corralillo	254	783	4	3
+Miguel de la Madrid	2784	1246	4	2
+Segunda Unidad Xicoténcatl	2015	126	5	2
+José María Luis Mora	1606	958	4	2
+Aurelio Manrique	1288	349	5	1
+Ponciano Arriaga	1262	410	6	1
+Guayalejo	1383	517	5	3
+Colonia Piloto	1339	636	5	3
+Paso Real	1061	826	5	3
+Tampuche	1071	848	4	3
+Confederación Nacional Campesina	1162	847	5	3
+Calentadores	1175	908	4	3
+Vega de Otates	1087	899	5	3
+Plan de Ayala	1540	233	5	2
+Estación Tamuín	1078	189	5	1
+El Centinela	1073	346	5	1
+Pujal-Coy	1176	495	5	1
+Estación Velazco	1192	437	4	1
+San José	69	406	5	0
+Machetla	59	506	5	0
+Ixcatépec	101	481	4	0
+Aquixcuatitla	109	528	4	0
+Xocotitla	127	511	5	0
+Contépec	134	507	4	0
+Las Chacas	211	475	5	0
+Las Pilas	158	596	4	3
+Chililico	134	564	5	0
+Atalco	91	558	4	0
+La Mesa de Limantitla	74	579	4	0
+San Isidro	19	568	4	0
+El Álamo	735	446	4	1
+El Hoxton	716	489	5	3
+Cuve de Badeas	732	593	4	3
+Alto del Moralito	706	1179	5	3
+El Naranjal	333	1109	4	3
+Cruz Manantial	325	1026	4	3
+La Garita	315	1081	4	3
+Las Cruces	259	1050	4	3
+Las Sabinas	318	1119	5	3
+El Zapotal	482	1213	5	3
+Rancho Nuevo	336	1328	5	3
+Francia Nueva	117	1047	4	3
+Tecomate	149	1140	5	3
+La Pimienta	359	1385	4	3
+El Cafetal	198	1345	4	3
+Potrero Horcón	606	711	5	3
+Cruz de Palma	525	717	5	3
+El Rincón	440	698	4	3
+Terrero	457	721	4	3
+La Peña	422	691	4	3
+Ciruelar Aquiche	405	687	5	3
+El Jobo Aquiche	390	699	4	3
+Cuchilla Chica	425	702	4	3
+Trapiche	369	720	4	3
+La Estanzuela	411	715	4	3
+Rancho Nuevo	418	724	4	3
+Potrero Segundo	354	731	4	3
+Cerro Botica	411	734	4	3
+Mezquite Mata del Tigre	405	771	4	3
+El Lindero	313	780	5	3
+Callejón Santa Clara	276	870	4	3
+El Rincón	318	945	4	3
+El Hule Nuevo	636	444	4	3
+Ahuehuetl	47	716	4	0
+Tlacuapan	45	692	4	0
+Los Ajos	193	855	5	3
+El Mirador	232	797	4	3
+Las Placetas	34	986	4	3
+El Gavilán	211	992	4	3
+Chalchocoyo	314	208	5	1
+Colonia las Flores	362	1307	5	3
+Tlalnepantla	180	154	5	1
+Carrillo Puerto	1431	1036	5	2
+Parque de Poblamiento Solidaridad	152	614	5	0
+Temalacaco	414	153	5	1
+Ejido los Huastecos	959	350	5	1
+Tandzumadz	565	20	5	1
+Ejido San José Xilatzén	675	73	5	1
+Iztacapa	370	58	5	1
+Zapuyo	355	79	5	1
+La Herradura	442	51	5	1
+Chiconamel	368	281	5	1
+Tenexio	377	121	5	1
+Nuevo Cereso Regional de Altamira	1461	992	5	2
+Tazaquil	491	60	5	1
+Santiago Centro	205	136	5	1
+Ahuehueyo Primero Centro	345	163	5	1
+Tocoy	639	129	5	1
+Ocuiltzapoyo	324	271	5	1
+Tlacuilola	238	132	5	1
+Unidos Avanzamos	1434	1028	5	2
+Axhumol	204	220	5	1
+Barrio de Guadalupe	233	117	5	1
+Zacayo	318	87	5	1
+Pemoxco	362	61	5	1
+Coatzontitla	442	100	5	1
+Tantocoy Uno	531	9	5	1
+Ixteamel	283	203	5	1
+Tianguispicula	191	294	5	1
+Ahuatempa	99	617	5	0
+El Palmito	249	291	5	1
+Atlamaxátl	311	175	5	1
+División del Norte	1393	129	5	2
+Tampuchón	510	49	5	1
+Tepetzintla	305	179	5	1
+Ixtlapalaco	268	232	5	1
+Temamatla	235	238	5	1
+Tenango	57	69	5	0
+Rancho Nuevo	455	65	5	1
+Gargantilla	265	42	5	0
+San Rafael	115	62	5	0
+Xochicuatla	359	265	5	1
+Paso Real	803	895	5	3
+La Ribera	1106	1218	5	3
+Amaxac	498	102	5	1
+Cojolapa	223	295	5	1
+Tetitla	211	168	5	1
+Coaxocotitla	210	227	5	1
+Xalcuatla	184	237	5	0
+Texquitote Primero	298	199	5	1
+Las Cuevas	364	125	5	1
+Nuevo Chicayán	763	829	5	3
+Poblado Tierra y Libertad (Paso Piedra)	855	939	5	3
+Manchoc	344	307	5	1
+El Carrizal	187	164	5	1
+Peña Blanca	429	19	5	1
+Chantasco	170	251	5	0
+Tacial	256	190	5	1
+Chimalaco	461	60	4	1
+Barrio de En Medio	337	164	4	1
+Emiliano Zapata	1172	171	4	1
+Cuixcuatitla	299	232	4	1
+Atlajque	214	196	4	1
+Tantóbal	784	59	4	1
+Comunidad Calmecayo	523	126	4	1
+Jilim Tantocoy Tres	518	10	4	1
+Nuevo Aquismón	1326	181	4	1
+Tepotzuapa Primera Sección	480	75	4	1
+Nuevo Cueytzén	696	127	4	1
+Xaltipa	248	141	4	1
+Tamacol	235	175	4	1
+El Crucero (Estación Pedernales)	1178	1052	4	3
+Xoloco	469	104	4	1
+Barrio de Arriba	332	171	4	1
+San Antonio Huitzquilico (Barrio Centro)	477	1	4	1
+Tezontla	240	303	4	1
+Lejem	609	134	4	1
+Coamila	109	502	4	0
+Copalo (Chalco)	374	188	4	1
+Ahuacatitla	422	141	4	1
+Tzinejá Uno	567	33	4	1
+Las Mesas San Gabriel (Las Mesas)	392	630	4	3
+Zapotitla	132	555	4	0
+Ahuatetla	43	86	4	0
+Las Mesas	527	146	4	1
+Pánuco (La Pitahaya) [Nuevo Centro de Población]	946	863	4	3
+Cuixcoatitla (Chalco)	364	191	4	1
+Cahuazaz de Morelos (Rancho Alegre)	153	161	4	0
+Enramaditas	202	193	4	1
+Tanleab Uno	543	43	4	1
+Nexcuayo II	326	204	4	1
+Tixcuayuca	184	188	4	1
+Ejido el Barrancón	672	140	4	1
+Rancho Nuevo	200	273	4	1
+La Soledad	392	276	4	1
+Pilateno	332	31	4	1
+Tlacohuaque	336	92	4	1
+Uxtuapan	363	25	4	1
+Chililillo	397	247	4	1
+Huazalingo	245	153	4	1
+Ensenada (Chalco)	389	199	4	1
+Xochititla	312	190	4	1
+Coaquentla	311	105	4	1
+Nuevo Ayotoxco	456	160	4	1
+San Pedro Xochicuaco	223	8	4	0
+Coyol (Vega Larga)	267	147	4	1
+Coromohom (Tocoymohom)	678	110	4	1
+Tlacuapa (Temascal)	420	55	4	1
+Tan Jajnec	635	106	4	1
+Ixtla (Ixtla Santiago)	202	145	4	1
+La Loma	183	79	4	0
+Barrio Progreso	210	130	4	1
+El Remanso	302	648	4	3
+Coaxinquila	558	138	4	1
+Corral Blanco (Todos por Hidalgo)	153	612	4	0
+La Calera	893	50	4	1
+Tlachiquilillacapa	173	160	4	1
+Ajuatitla Primera Sección	516	93	4	1
+Ahuehueyo	286	189	4	1
+El Fortín May	701	161	4	1
+San Antonio	341	191	4	1
+Papatlas	367	201	4	1
+Pahuayo Primero	320	105	4	1
+Tenextitla Dos	371	293	4	1
+Magdaleno Aguilar	1430	295	4	2
+Hueynali	148	544	4	0
+Guaxcuaco	204	121	4	1
+Cuartillo Nuevo	354	58	4	1
+Santa María de Álamos	136	30	4	0
+La Curva Tlaltzintla	129	547	4	0
+Totomoxtla (La Ceiba)	377	236	4	1
+Cochiscuatitla	206	449	4	0
+Macuilocatl	386	264	4	1
+Amatitla Santiago	220	141	4	1
+Amatitla Tamán	226	142	5	1

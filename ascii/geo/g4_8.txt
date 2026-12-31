@@ -1,0 +1,9 @@
+Eastern Darfur	Northern Darfur	Southern Darfur
+Umm Kaddadah	1602	2688	6	1
+Nyala	49	881	9	2
+Mellit	2133	1550	7	1
+Kutum	2200	667	7	1
+Kas	510	285	7	2
+Kabkābīyah	1650	83	7	1
+El Fasher	1628	1349	8	1
+Sh'īarīah	439	1581	7	0

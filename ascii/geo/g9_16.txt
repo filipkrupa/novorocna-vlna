@@ -1,0 +1,33 @@
+Al Asimah	Al Aḩmadī	Basra	Bushehr	Eastern Province	Hawalli	Khuzestan	Mubārak al Kabīr
+Al Fāw	2974	473	8	2
+Shabānkāreh	2472	2995	6	3
+Moḩammad Şāleḩī	2645	2611	5	3
+Māl-e Khalīfeh	2598	2497	5	3
+Khārk	2261	2331	6	3
+Ḩeşār	2863	2263	5	3
+Bandar-e Genāveh	2579	2517	7	3
+Emām Ḩasan	2843	2263	5	3
+Chahār Rūstā’ī	2548	2782	5	3
+Bushehr	1969	2837	8	3
+Bandar-e Rīg	2488	2627	6	3
+Arvand Kenār	2978	518	6	6
+Jazīreh-ye Shīf	2071	2876	6	3
+Ḩawallī	2333	29	8	5
+Az Zawr	2442	275	6	0
+Ar Riqqah	2146	95	7	1
+Al Manqaf	2096	133	7	1
+Al Mahbūlah	2145	130	6	1
+Al Funayţīs	2225	102	5	7
+Al Faḩāḩīl	2082	130	7	1
+Al Finţās	2174	121	7	1
+Al Aḩmadī	2077	84	9	1
+Ad Dasmah	2365	1	6	0
+Şabāḩ as Sālim	2257	57	8	7
+Mubārak al Kabīr	2190	87	0	7
+Al-Masayel	2239	89	5	7
+Abu Fatira	2197	103	5	7
+Abu Al Hasaniya	2191	114	5	7
+Mulayjah	271	424	6	4
+As Saffānīyah	971	730	6	4
+Al Khafjī	1439	491	7	4
+Al Jubayl	17	1623	8	4

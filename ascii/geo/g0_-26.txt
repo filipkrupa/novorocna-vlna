@@ -1,0 +1,178 @@
+Caquetá	Carchi	Cauca Department	Huila Department	Imbabura	Nariño	Putumayo Department	Sucumbíos
+Yaguará	2664	2482	6	3
+Yacuanquer	1116	598	6	5
+Villagarzón	1038	1373	6	6
+Valparaíso	1194	2293	6	0
+Túquerres	1086	381	7	5
+Totoró	2511	1598	5	2
+Toribío	2955	1732	6	2
+Timbiquí	2772	335	7	2
+Timbío	2350	1317	0	2
+Timaná	1971	2069	6	3
+Tesalia	2486	2271	6	3
+Teruel	2742	2433	6	3
+Tarqui	2112	2176	6	3
+Tangua	1095	605	5	5
+Taminango	1570	720	5	5
+Sucre	2038	1076	5	2
+Suaza	1976	2205	5	3
+Suárez	2954	1304	7	2
+Sotomayor	1495	479	6	5
+Solano	699	2746	6	0
+Silvia	2616	1617	6	2
+Sibundoy	1203	1077	6	6
+Sapuyes	1037	379	5	5
+Santiago	1148	996	6	6
+Santa Rosa	1703	1426	0	2
+Santa María	2950	2350	5	3
+San Sebastián	1839	1228	5	2
+San Pablo	1672	986	6	5
+La Dorada	343	1089	6	6
+San Lorenzo	1503	785	6	5
+Isnos	1929	1789	0	3
+San José	1474	919	0	5
+San Francisco	1176	1122	6	6
+Sandoná	1286	531	6	5
+San Bernardo	1515	953	5	5
+San Agustín	1879	1733	6	3
+Samaniego	1338	404	7	5
+Saladoblanco	1992	1957	6	3
+Rosas	2261	1260	6	2
+Rivera	2777	2744	7	3
+Ricaurte	1215	2	5	5
+Pupiales	871	360	6	5
+Puerto Rico	1910	2841	7	0
+Puerto Asís	505	1504	7	6
+Puerres	1194	733	6	5
+Puerres	884	497	0	5
+Providencia	1570	536	5	5
+Potosí	807	428	6	5
+Popayán	2438	1387	8	2
+Policarpa	1628	540	6	5
+Pitalito	1854	1949	8	3
+Pital	2266	2196	6	3
+Piedrancha	1141	135	5	5
+Patía	2069	947	7	2
+Pasto	1215	722	8	5
+Palestina	1724	1866	6	3
+Palermo	2889	2565	6	3
+Paispamba	2255	1389	5	2
+Paicol	2450	2225	5	3
+Belalcázar	2646	2027	7	2
+Ospina	1060	434	5	5
+Oporapa	2024	2004	6	3
+Olaya Herrera	1248	509	6	5
+Neiva	2930	2720	8	3
+Nátaga	2544	2191	5	3
+Nariño	1290	643	5	5
+Morelia	1487	2274	5	0
+Mocoa	1153	1348	7	6
+Milán	1290	2492	6	0
+Mercaderes	1802	830	6	2
+López	2845	752	0	2
+López	2433	1200	5	2
+Linares	1351	477	6	5
+Leiva	1935	694	6	5
+La Vega	2002	1221	5	2
+La Unión	1604	868	6	5
+La Sierra	2178	1237	6	2
+La Plata	2393	2108	6	3
+La Montañita	1480	2563	5	0
+La Llanada	1473	420	5	5
+La Florida	1299	594	5	5
+La Cruz	1602	1029	6	5
+La Argentina	2198	2020	6	3
+Jambaló	2778	1676	5	2
+Iscuandé	2451	20	6	5
+Íquira	2649	2365	6	3
+Ipiales	825	360	7	5
+Inzá	2555	1933	5	2
+Imués	1055	503	5	5
+Iles	970	479	5	5
+Hobo	2583	2550	6	3
+Guapí	2571	115	6	2
+Gualmatán	920	433	5	5
+Guaitarilla	1131	452	6	5
+Guadalupe	2025	2244	6	3
+Guachucal	961	268	6	5
+Guachavés	1222	322	0	5
+Gigante	2387	2453	7	3
+Génova	1644	981	5	5
+Garzón	2196	2372	7	3
+Funes	1001	551	5	5
+Florencia	1683	927	5	2
+Florencia	1615	2396	8	0
+El Tambo	2452	1190	6	2
+El Tambo	1408	608	6	5
+El Tablón	1427	903	5	5
+El Rosario	1744	665	6	5
+El Peñol	1454	560	5	5
+El Paujíl	1570	2671	6	0
+Elías	2012	2060	5	3
+El Doncello	1678	2715	6	0
+El Bordo	2117	1018	6	2
+Cumbitara	1648	422	6	5
+Cumbal	909	209	6	5
+Córdoba	854	482	6	5
+Contadero	908	452	5	5
+Consacá	1208	535	5	5
+Colón	1190	1026	5	6
+Coconuco	2342	1504	0	2
+Chachagüí	1359	716	6	5
+Cartago	1552	881	5	5
+Carlosama	863	273	5	5
+Campoalegre	2685	2677	7	3
+Caldono	2797	1517	5	2
+Cajibío	2623	1430	5	2
+Buesaco	1384	844	7	5
+Providencia	1239	403	0	5
+Bolívar	1840	1031	0	2
+Arboleda	1498	864	5	5
+Belén de los Andaquíes	1418	2122	6	0
+Belén	1595	946	5	5
+Balboa	2042	784	6	2
+Argelia	2256	751	6	2
+Ancuya	1263	486	6	5
+Altamira	2063	2213	5	3
+Almaguer	1915	1145	5	2
+Algeciras	2524	2683	6	3
+Aldana	883	299	6	5
+Albania	1329	2122	6	0
+Agrado	2257	2229	6	3
+Acevedo	1805	2110	6	3
+Curillo	1033	2081	6	0
+Santacruz	1521	738	5	5
+La Hormiga	426	1094	0	6
+Morales	2754	1372	7	2
+Villa Rica	2514	1151	6	2
+Santa María	2939	2414	0	3
+Isnos	1936	1759	7	3
+Puerto Guzmán	970	1414	6	6
+Valle del Guamuez	452	1081	6	6
+San José del Fragua	1332	2026	0	0
+Orito	667	1127	7	6
+Puerto Caicedo	684	1396	0	6
+Solita	875	2381	0	0
+Puerto Guzmán	965	1592	0	6
+Piamonte	1120	1679	0	2
+Piendamo	2639	1469	7	2
+Tulcán	812	283	7	1
+Puerto Libre	191	512	0	7
+San Isidro	602	13	0	1
+San Gabriel	594	169	6	1
+Pimampiro	391	59	6	4
+Mariano Acosta	297	17	0	4
+Los Andes	498	62	0	1
+La Paz	510	134	0	1
+La Libertad	653	56	0	1
+Nueva Loja	86	1105	7	7
+García Moreno	560	52	0	1
+Fernández Salvador	600	248	0	1
+El Ángel	620	59	6	1
+Cristóbal Colón	606	188	0	1
+Chuga	375	95	0	4
+Bolívar	502	95	0	1
+Gonzalo Pizarro	17	621	0	7
+Sevilla	85	874	0	7
+Jambelí	85	924	0	7
+Piartal	566	228	0	1

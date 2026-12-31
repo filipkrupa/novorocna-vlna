@@ -1,0 +1,46 @@
+Gorontalo	North Sulawesi
+Wori	1597	1852	0	1
+Ulu	2704	2394	0	1
+Tondano	1305	1913	7	1
+Tomohon	1317	1804	7	1
+Tombatu	1042	1684	0	1
+Tenga	1161	1439	0	1
+Tatelu	1531	1948	0	1
+Tanahwangko	1394	1682	0	1
+Talise	1833	2069	0	1
+Sonder	1255	1779	0	1
+Ratahan	1055	1801	0	1
+Poigar	1021	1309	0	1
+Pineleng	1424	1839	0	1
+Pimpi	882	550	0	1
+Passi	766	1298	0	1
+Ondong Siau	2747	2361	0	1
+Molibagu	390	983	0	1
+Manado	1482	1849	8	1
+Lolak	876	1010	0	1
+Likupang	1672	2061	0	1
+Laikit, Laikit II (Dimembe)	1488	1974	6	1
+Kotamobagu	742	1312	8	1
+Kotabunan	812	1655	0	1
+Kema	1366	2075	0	1
+Kawangkoan	1205	1782	0	1
+Gorontalo	538	62	8	0
+Dumoga	610	1083	0	1
+Boroko	908	268	0	1
+Bolaang	941	1156	0	1
+Bolangitang	907	307	0	1
+Bitung	1441	2128	8	1
+Bilungala	382	213	0	0
+Airmadidi	1428	1978	7	1
+Kauditan	1391	2034	0	1
+Tompasobaru	920	1469	0	1
+Bilalang	773	1301	0	1
+Modayag	710	1384	0	1
+Bahoi	2362	2373	0	1
+Tutuyan	765	1614	0	1
+Lolayan	646	1307	0	1
+Poigar	996	1283	0	1
+Tungoo	747	1261	0	1
+Suwawa	532	147	0	0
+Modisi	452	1437	4	1
+Ulu Siau	2731	2408	0	1

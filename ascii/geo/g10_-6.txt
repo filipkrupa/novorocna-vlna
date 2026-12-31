@@ -1,0 +1,41 @@
+Madeira
+Seixal	2823	891	4	0
+São Vicente	2797	957	6	0
+São Roque	2667	1083	6	0
+São Martinho	2645	1062	7	0
+São Jorge	2817	1100	5	0
+São Gonçalo	2658	1129	6	0
+Santo da Serra	2722	1180	5	0
+Santo António	2661	1065	7	0
+Santana	2800	1117	6	0
+Santa Maria Maior	2648	1109	6	0
+Santa Luzia	2657	1095	6	0
+Santa Cruz	2688	1206	6	0
+Ribeira Brava	2675	937	6	0
+Prazeres	2751	796	4	0
+Porto Moniz	2867	833	5	0
+Porto da Cruz	2767	1167	5	0
+Ponta do Sol	2680	900	6	0
+Ponta do Pargo	2811	751	5	0
+Paul do Mar	2759	770	5	0
+Nossa Senhora do Monte	2667	1100	6	0
+Madalena do Mar	2701	865	4	0
+Machico	2716	1232	6	0
+Lugar de Baixo	2680	913	5	0
+Funchal	2666	1075	8	0
+Fajã da Ovelha	2775	766	5	0
+Faial	2783	1150	5	0
+Estreito de Câmara de Lobos	2661	1000	6	0
+Estreito da Calheta	2737	813	5	0
+Curral das Freiras	2720	1030	5	0
+Corujeira de Dentro	2667	1083	6	0
+Caniço	2651	1163	7	0
+Caniçal	2738	1262	6	0
+Canhas	2695	887	6	0
+Campanário	2666	964	6	0
+Câmara de Lobos	2650	1023	7	0
+Camacha	2679	1155	6	0
+Calheta	2728	821	5	0
+Boaventura	2818	1027	5	0
+Arco da Calheta	2715	850	5	0
+Água de Pena	2701	1221	5	0

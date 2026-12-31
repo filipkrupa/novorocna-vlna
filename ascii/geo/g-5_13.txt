@@ -1,0 +1,11 @@
+Cabo Delgado Province	Nampula
+Ibo	2657	1586	6	0
+Pemba	2026	1518	8	0
+Namialo	79	984	7	1
+Nacala	437	1685	8	1
+Mossuril	32	1664	7	1
+Monapo	83	1302	7	1
+Macomia	2753	1121	7	0
+Chiúre	1617	782	7	0
+Meconta	8	847	6	1
+Namapa-erati	1287	832	7	1

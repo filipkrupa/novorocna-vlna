@@ -1,0 +1,136 @@
+Alajuela Province	Carazo Department	Cartago Province	Chontales Department	Granada Department	Guanacaste Province	Heredia Province	Managua Department	Masaya Department	Puntarenas Province	Rivas Department	Río San Juan Department	San José	South Caribbean Coast
+Zarcero	1185	2608	5	0
+Zapotal	1000	1700	0	5
+Upala	1899	1986	6	0
+Tilarán	1467	2032	6	5
+Tejar	743	2768	7	12
+Sardinal	1517	1353	5	5
+Sarchí	1090	2652	0	0
+San Vicente	962	2951	7	12
+Santo Domingo	1064	2845	6	6
+Santiago	1023	2556	5	0
+Santiago	846	2686	6	12
+Santa Cruz	1261	1415	6	5
+Santa Ana	933	2817	6	12
+San Ramón	1088	2530	6	0
+San Rafael Arriba	876	2925	6	12
+San Rafael Abajo	831	2710	7	12
+San Rafael	1064	2526	5	0
+San Rafael	1018	2905	6	6
+San Rafael	928	2865	7	12
+San Pedro	928	2949	7	12
+San Pablo	996	2903	7	6
+San Pablo	683	2960	0	12
+San Miguel	871	2939	7	12
+San Marcos	660	2980	6	12
+San Juan de Dios	878	2916	6	12
+San Juan	1102	2683	6	0
+San Juan	962	2921	7	12
+San Josecito	1013	2892	6	6
+San José	1952	1864	7	0
+San José	934	2915	8	12
+San Ignacio	799	2838	5	12
+San Felipe	904	2894	7	12
+San Diego	900	2998	6	2
+San Antonio	982	2814	6	6
+Sámara	881	1472	5	5
+Salitral	912	2822	5	12
+Sabanilla	1074	2784	5	0
+Sabanilla	947	2966	6	12
+Río Segundo	1240	2683	6	0
+Quesada	1327	2568	7	0
+Quepos	431	2838	6	9
+Purral	957	2968	7	12
+Puntarenas	977	2162	7	9
+Poco Sol	1355	2347	5	0
+Pital	1451	2726	5	0
+Patarrá	881	2964	7	12
+Parrita	522	2677	6	9
+Paquera	820	2065	5	9
+Palmichal	838	2796	5	12
+Pacayas	807	2952	5	2
+Orotina	912	2477	6	0
+Nicoya	1150	1549	6	5
+Naranjo	1099	2622	6	0
+Nandayure	1033	1800	5	5
+Monterrey	757	2890	0	12
+Miramar	1092	2270	6	9
+Macacona	1003	2360	5	9
+Los Chiles	2033	2285	5	0
+Liberia	1635	1562	7	5
+La Virgen	1402	2867	0	6
+Laguna	1210	2599	4	0
+La Cruz	2074	1367	6	5
+Juntas	1281	2041	6	5
+Jacó	615	2370	6	9
+Hojancha	1058	1582	5	5
+Heredia	999	2884	7	6
+Guadalupe	948	2943	7	12
+La Fortuna	1674	1800	5	5
+La Fortuna	1471	2355	5	0
+Florencia	1361	2525	5	0
+Esquipulas	1057	2577	5	0
+Esparza	992	2334	6	9
+Escazú	919	2860	6	12
+Desamparados	947	2494	6	0
+Curridabat	914	2964	7	12
+Concepción	927	2999	6	2
+Colón	915	2758	6	12
+Chacarita	984	2221	7	9
+Carrillos	1029	2726	6	0
+Cañas	1431	1902	7	5
+Bijagua	1732	1943	5	0
+Belén	1408	1412	5	5
+Bejuco	850	1671	0	5
+Barrio Jesús	974	2578	0	0
+Bagaces	1525	1745	6	5
+Atenas	975	2621	6	0
+Aserrí	861	2907	7	12
+Ángeles	989	2941	5	6
+Alajuelita	903	2900	6	12
+Alajuela	1017	2787	7	0
+San Vicente de Moravia	962	2951	7	12
+Tamarindo	1299	1159	6	5
+Tola	2439	1061	5	10
+Santa Teresa	2803	837	0	1
+San Rafael del Sur	2849	562	7	7
+San Miguelito	2403	2100	6	11
+San Marcos	2909	796	7	1
+San Juan de Oriente	2906	927	5	8
+San Juan del Sur	2253	1130	6	10
+San Jorge	2456	1197	6	10
+San Carlos	2127	2222	6	11
+Rivas	2440	1173	7	10
+Potosí	2494	1143	6	10
+Nueva Guinea	2688	2544	7	13
+Niquinohomo	2905	906	6	8
+Nandasmo	2924	879	6	8
+Nandaime	2757	947	7	4
+Moyogalpa	2540	1302	6	10
+Morrito	2621	1919	5	11
+Masaya	2973	904	8	8
+Masatepe	2914	855	7	8
+Masachapa	2787	486	6	7
+La Paz de Carazo	2823	872	5	1
+La Conquista	2734	807	5	1
+La Concepción	2937	810	6	8
+Jinotepe	2848	801	7	1
+Granada	2931	1046	7	4
+El Rosario	2833	835	0	1
+El Rosario	2778	626	5	1
+El Crucero	2990	690	6	7
+El Castillo de La Concepción	2019	2603	5	11
+El Almendro	2679	2297	5	11
+Dolores	2856	784	6	1
+Diriomo	2876	948	6	4
+Diriamba	2858	761	7	1
+Diriá	2884	945	6	4
+Catarina	2912	926	5	8
+Villa El Carmen	2980	494	6	7
+Cárdenas	2196	1491	5	10
+Buenos Aires	2469	1183	5	10
+Boca de Sábalos	2050	2533	0	11
+Belén	2503	1111	6	10
+Altagracia	2566	1422	5	10
+Acoyapa	2970	1829	6	3
+El Coral	2918	2352	0	3

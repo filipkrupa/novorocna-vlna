@@ -1,0 +1,5 @@
+Kyzylorda
+Novokazalinsk	848	2153	7	0
+Saksaul’skiy	2082	1152	6	0
+Kazalinsk	763	2103	6	0
+Aral	1802	1663	7	0

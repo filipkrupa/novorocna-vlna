@@ -1,0 +1,15 @@
+Arkhangelskaya	Vologda Oblast
+Verkhovazh’ye	747	47	6	1
+Vel’sk	1069	99	7	0
+Tarnogskiy Gorodok	500	1576	6	1
+Shenkursk	2109	901	6	0
+Shangaly	1128	1334	5	0
+Rochegda	2668	1413	5	0
+Oktyabr’skiy	1089	1172	6	0
+Nyuksenitsa	412	2233	6	1
+Loyga	1078	2608	5	0
+Kuloy	1030	493	6	0
+Kizema	1113	2830	5	0
+Berëznik	2858	702	6	0
+Berëznik	1236	1623	4	0
+Ileza	1053	1900	5	0

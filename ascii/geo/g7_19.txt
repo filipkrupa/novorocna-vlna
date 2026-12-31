@@ -1,0 +1,19 @@
+Ad Dakhiliyah	Al Batinah North	Al Batinah South	Muscat	Northeastern Governorate	Southeastern Governorate
+Sur	1567	2529	7	5
+Sufālat Samā’il	2317	1017	7	0
+Samā’il	2298	953	7	0
+Qurayyāt	2263	1920	7	3
+Nizwá	1933	533	7	0
+Muscat	2584	1408	9	3
+Izkī	1933	767	7	0
+Ibrā’	1691	1533	7	4
+Bidbid	2408	1128	7	0
+Bawshar	2578	1400	8	3
+Bahlā’	1979	305	7	0
+Badīyah	1450	1800	6	4
+As Suwayq	2849	439	8	1
+Seeb	2670	1189	8	3
+Rustaq	2391	424	8	2
+Al Qābil	1571	1695	6	4
+Al Khābūrah	2971	93	7	1
+Adam	1379	527	6	0

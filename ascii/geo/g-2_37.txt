@@ -1,0 +1,14 @@
+Central Kalimantan	East Java
+Tambak	268	1650	0	1
+Sangkapura	155	1652	7	1
+Pagatan	2830	2288	0	0
+Kuala Pembuang	2608	1550	0	0
+Halimaung Jaya (F-3)	2750	1544	0	0
+Suwari Timur	185	1598	0	1
+Telukjati	225	1609	0	1
+Rujing	244	1633	0	1
+Eler	243	1643	0	1
+Bengkosobung	154	1657	0	1
+Sungaitinta	155	1669	0	1
+Sudimara	167	1695	0	1
+Grejeg Selatan	246	1667	0	1

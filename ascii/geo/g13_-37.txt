@@ -1,0 +1,41 @@
+Colorado	Utah	Wyoming
+Battlement Mesa	441	2975	6	0
+Clifton	92	2551	7	0
+Fruita	159	2271	6	0
+Fruitvale	82	2506	6	0
+Grand Junction	64	2449	7	0
+Loma	196	2187	5	0
+Orchard Mesa	48	2471	6	0
+Palisade	110	2649	5	0
+Parachute	452	2947	5	0
+Redlands	79	2364	6	0
+Carbonville	620	166	5	1
+East Carbon City	548	585	5	1
+Helper	684	145	5	1
+Huntington	327	35	5	1
+Price	599	189	6	1
+Spring Glen	659	147	5	1
+Wellington	542	265	5	1
+Rangely	1087	2195	5	0
+Ballard	1289	1057	5	1
+Duchesne	1163	597	5	1
+Fort Duchesne	1288	1145	4	1
+Maeser	1477	1413	5	1
+Manila	1988	1277	4	1
+Myton	1194	938	4	1
+Naples	1427	1501	5	1
+Roosevelt	1299	1011	6	1
+Vernal	1456	1471	6	1
+Clearview Acres	2581	1723	5	2
+Diamondville	2779	462	5	2
+Evanston	2268	37	6	2
+Green River	2529	1534	6	2
+James Town	2555	1483	4	2
+Kemmerer	2792	462	5	2
+Lyman	2327	707	5	2
+Mountain View	2269	660	5	2
+North Rock Springs	2644	1734	5	2
+Purple Sage	2551	1676	4	2
+Reliance	2669	1803	4	2
+Rock Springs	2587	1797	7	2
+West Wood	605	158	5	1

@@ -1,0 +1,122 @@
+Arusha	Embu County	Kajiado County	Kiambu County	Kirinyaga County	Kitui County	Laikipia	Machakos County	Makueni County	Meru County	Murang'A	Nairobi County	Nakuru County	Narok County	Nyandarua County	Nyeri County	Tharaka - Nithi
+Wote	1219	1629	7	8
+Wanguru	2316	1357	7	4
+Wamunyu	1590	1564	5	7
+Tinganga	1870	814	6	3
+Thika	1967	1069	8	11
+Tetu	2566	917	7	15
+Tala	1732	1322	6	7
+Sultan Hamud	980	1372	6	8
+Subukia	2984	209	6	12
+South Kinangop	2274	653	6	14
+Simba	842	1592	5	2
+Siakago	2423	1640	6	1
+Sagana	2332	1209	6	4
+Saba Saba	2124	1143	5	10
+Runyenjes	2577	1570	6	1
+Ruiru	1853	961	8	3
+Rironi	1849	636	6	3
+Othaya	2453	932	6	15
+Oloitokitok	73	1510	6	2
+Ol Joro Orok	2925	363	5	14
+Nyeri	2580	948	7	15
+Nunguni	1207	1363	5	8
+Nkubu	2931	1666	6	9
+Ngong	1647	670	8	2
+Ngewa	1908	866	5	3
+Ntulelei	1904	86	5	13
+Naro Moru	2836	1018	6	15
+Nakuru	2693	72	9	12
+Naivasha	2286	433	8	12
+Nairobi	1717	817	9	11
+Nairagi Enkare	1956	163	6	13
+Mwingi	2064	2060	6	5
+Mweiga	2680	902	5	15
+Mwala	1647	1455	8	7
+Murang’a	2279	1153	7	10
+Mtito Andei	310	2167	6	8
+Mitunguu	2891	1783	5	9
+Mau Narok	2393	8	6	12
+Matuu	1855	1547	6	7
+Masii	1539	1438	5	7
+Maragua	2204	1133	6	10
+Makutano	1588	1471	6	7
+Makueni Boma	1196	1624	7	8
+Makindu	722	1819	6	8
+Magadi	1099	287	6	2
+Machakos	1478	1265	7	7
+Limuru	1886	642	8	3
+Ongata Rongai	1605	764	8	2
+Kutus	2425	1327	6	4
+Konza	1261	1132	5	7
+Kitui	1633	2011	7	5
+Kithimani	1815	1447	5	7
+Kithii	1601	1314	6	7
+Kiserian	1572	687	7	2
+Kiriaini	2121	887	6	10
+Kinoi	1344	1375	7	7
+Kimende	2017	631	6	3
+Kimbimbi	2378	1365	6	4
+Kimana	201	1537	6	2
+Kikuyu	1754	663	8	3
+Kikima	1338	1447	5	8
+Kijabe	2052	598	6	12
+Kiganjo	2604	1000	6	15
+Kibwezi	591	1966	6	8
+Kianyaga	2505	1350	5	4
+Kiambu	1829	836	8	3
+Kerugoya	2501	1280	7	4
+Karuri	1824	756	8	3
+Karuri	2300	1183	8	10
+Karatina	2516	1127	7	15
+Kangundo	1697	1348	6	7
+Kangema	2314	965	6	10
+Kangare	2204	881	6	10
+Kandara	2103	1003	5	10
+Kajiado	1148	777	7	2
+Kagumo	2527	1237	5	4
+Kagio	2375	1256	6	4
+Kavati	1766	1916	5	5
+Isinya	1321	851	6	2
+Ikinu	1892	792	5	3
+Githunguri	1942	776	7	3
+Githiga A	1913	734	6	3
+Gilgil	2496	318	7	12
+Upper Gilgil	2788	272	7	14
+Gatundu	1950	900	6	3
+Embu	2460	1457	7	1
+Emali	920	1472	6	8
+Dundori	2748	236	6	12
+Chuka	2667	1646	7	16
+Chogoria	2770	1627	6	16
+Bahati	2846	146	5	12
+Athi River	1544	978	7	7
+Mukurwe-ini	2439	1048	6	15
+Ol Kalou	2729	379	7	14
+Kitengela	1524	961	8	2
+Juja	1899	1013	8	3
+Imara Daima Estate	1677	880	7	11
+Endarasha	2694	796	5	15
+Ndunyu Njeru	2454	562	6	14
+Mlolongo	1604	940	8	7
+Marimanti	2845	1976	5	16
+Kawaida	1854	760	6	3
+Kathwana	2669	1869	0	16
+Ol Kalau South Settlement	2726	340	6	14
+Maai Mahiu	2011	585	7	12
+Kiboko	789	1720	5	8
+Kasuku	2869	379	5	14
+Engineer	2395	576	6	14
+Chaka	2640	1000	6	15
+Kenol	2063	1123	7	10
+Ol Donyo	1916	1253	5	7
+Githunguri	1700	990	7	7
+Ewuaso	1851	497	5	2
+Wiyumiririe	2923	580	5	6
+Kinungi	2196	531	5	12
+Isineti	264	1507	6	2
+Illasit	41	1571	6	2
+Il	902	792	6	2
+Mai	2018	586	7	12
+Namanga	449	784	6	0
+Longido	267	698	6	0

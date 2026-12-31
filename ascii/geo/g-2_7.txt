@@ -1,0 +1,10 @@
+East Kasai	Kasai	Kasai-Central	Sankuru
+Mweka	1148	559	7	1
+Lusambo	1025	2444	7	3
+Lukula	2131	2883	7	3
+Luebo	648	422	7	1
+Lodja	2479	2601	7	3
+Kananga	104	1417	9	2
+Kabeya-Kamwanga	1	2254	7	0
+Isamba	1967	983	6	1
+Demba	504	1270	7	2

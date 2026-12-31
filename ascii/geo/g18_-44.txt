@@ -1,0 +1,5 @@
+Alaska	British Columbia
+Prince Rupert	315	1679	6	1
+Stewart	1936	2013	4	1
+Ketchikan	1342	352	6	0
+Metlakatla	1129	423	5	0

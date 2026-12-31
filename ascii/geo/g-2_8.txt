@@ -1,0 +1,4 @@
+Lomami	Maniema
+Lubao	612	1749	7	0
+Kasongo	1573	2667	7	1
+Kampene	2403	2667	7	1

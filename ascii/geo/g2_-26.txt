@@ -1,0 +1,143 @@
+Antioquia	Chocó	Córdoba	Darién	Embera	Guna Yala	Sucre Department
+Yolombó	598	2989	6	0
+Yarumal	963	2583	7	0
+Vigía del Fuerte	589	1104	6	0
+Valencia	2258	1851	6	2
+Valdivia	1294	2608	6	0
+Urrao	317	1866	6	0
+San José de Uré	1786	2466	0	2
+Uramita	899	1826	5	0
+Unguía	2044	909	6	1
+Turbo	2093	1272	7	0
+Toledo	1013	2305	0	0
+Titiribí	63	2206	6	0
+Tierralta	2174	1941	7	2
+Tarazá	1584	2599	0	0
+San Vicente	285	2666	6	0
+Santuario	138	2736	6	0
+Santo Domingo	473	2835	6	0
+Santa Rosa de Osos	647	2540	7	0
+San Roque	485	2980	6	0
+San Rafael	294	2974	6	0
+San Pelayo	2958	2164	6	2
+San Pedro de Urabá	2275	1624	7	0
+San Pedro	461	2442	6	0
+San Marcos	2660	2872	7	6
+San Juan de Urabá	2759	1470	7	0
+San José de la Montaña	850	2317	5	0
+San Jerónimo	443	2272	6	0
+San Francisco	117	2017	5	0
+San Carlos	2796	2301	7	2
+San Benito Abad	2929	2973	6	6
+Sahagún	2946	2557	7	2
+Sabanalarga	849	2183	5	0
+Riosucio	1443	880	6	1
+Rionegro	155	2626	8	0
+Retiro	59	2497	7	0
+Pueblo Nuevo	2501	2492	0	2
+Planeta Rica	2412	2415	7	2
+Peque	1021	2091	6	0
+Olaya	628	2187	4	0
+Necoclí	2426	1211	6	0
+Mutatá	1244	1564	6	0
+Murindó	981	1179	5	0
+Montería	2751	2122	8	2
+Montelíbano	1979	2580	7	2
+Moñitos	2250	1950	6	2
+Medellín	245	2428	9	0
+Marinilla	174	2664	7	0
+Los Córdobas	2894	1645	5	2
+Liborina	678	2188	6	0
+La Unión	2850	2721	6	6
+La Estrella	158	2357	7	0
+La Ceja	31	2567	7	0
+Juradó	1104	238	5	1
+Ituango	1171	2236	7	0
+Itagüí	185	2401	8	0
+Heliconia	208	2264	5	0
+Guatapé	234	2837	6	0
+Guarne	280	2556	6	0
+Guadalupe	814	2759	5	0
+Granada	144	2815	6	0
+Gómez Plata	682	2781	6	0
+Girardota	377	2551	0	0
+Giraldo	680	2047	5	0
+Frontino	771	1867	7	0
+Envigado	176	2408	8	0
+Entrerríos	565	2483	6	0
+Ebéjico	326	2232	6	0
+Donmatías	486	2605	6	0
+Dabeiba	1000	1731	7	0
+Cruces de Anorí	1183	2933	6	0
+Copacabana	346	2491	7	0
+Concordia	46	2093	6	0
+Concepción	394	2742	5	0
+Cocorná	57	2815	6	0
+Cisneros	538	2911	6	0
+Ciénaga de Oro	2874	2380	6	2
+Chigorodó	1666	1319	7	0
+Cereté	2885	2209	7	2
+Caucasia	1987	2807	7	0
+Carolina	724	2718	5	0
+Carmen de Viboral	82	2665	7	0
+Capurganá	2638	654	5	1
+Cañasgordas	750	1975	6	0
+Canalete	2786	1759	0	2
+Campamento	979	2703	5	0
+Caldas	91	2364	7	0
+Caimito	2790	2883	5	6
+Caicedo	405	2017	5	0
+Cáceres	1581	2652	6	0
+Buenavista	2222	2518	0	2
+Briceño	1111	2448	5	0
+Curbaradó	1158	1029	0	1
+Betulia	113	2016	6	0
+Belmira	605	2334	5	0
+Bello	337	2442	8	0
+Barbosa	438	2669	7	0
+Bahía Solano	226	596	6	1
+Ayapel	2314	2860	7	2
+Armenia	156	2213	5	0
+Arboletes	2851	1573	6	0
+Apartadó	1883	1374	7	0
+Anzá	303	2146	0	0
+Santa Fe de Antioquia	557	2172	7	0
+Anorí	1073	2852	0	0
+Angostura	885	2665	5	0
+Angelópolis	111	2291	5	0
+Amalfi	910	2922	6	0
+Amagá	40	2297	6	0
+Alejandría	377	2859	0	0
+Acandí	2512	723	6	1
+Abriaquí	631	1936	5	0
+Bellavista	556	1116	5	1
+Canalete	2676	1796	6	2
+San Carlos	2744	2287	5	2
+San Andrés	903	2317	5	0
+Buriticá	719	2093	5	0
+Carepa	1758	1347	7	0
+Sopetrán	502	2257	0	0
+Valdivia	1164	2561	0	0
+Puerto Libertador	1889	2330	0	2
+La Apartada	2049	2663	0	2
+Yaviza	2158	307	5	3
+Yape	2098	402	4	4
+Tucutí	1960	68	0	3
+Tubualá	2921	276	5	5
+Puerto Obaldía	2666	581	4	5
+Púcuro	1979	512	4	3
+Pinogana	2117	317	0	3
+Paya	1906	596	0	3
+Mulatupo	2947	249	5	5
+Mortí	2842	25	4	3
+Mortí	2853	83	4	3
+Metetí	2499	21	5	3
+El Real de Santa María	2108	266	5	3
+Gannirdup	2903	304	5	5
+Boca de Cupe	2035	414	5	3
+Armila	2663	549	4	5
+Lajas Blancas	2415	191	0	4
+Unión Chocó	2084	465	6	4
+Pueblo Nuevo	2152	308	5	3
+Camogantí	2042	113	4	3
+Corozal	2201	404	4	4

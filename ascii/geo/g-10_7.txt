@@ -1,0 +1,17 @@
+Northern Cape
+Upington	1552	256	7	0
+Prieska	332	1743	6	0
+Postmasburg	1666	2065	7	0
+Kuruman	2536	2436	6	0
+Kenhardt	654	158	6	0
+Kathu	2304	2049	6	0
+Groblershoop	1105	984	0	0
+Douglas	945	2774	0	0
+Daniëlskuil	1811	2540	6	0
+Leerkrans	1594	523	5	0
+Gannaput	1247	848	5	0
+Swartkop	1481	204	5	0
+Wegdraai	1159	875	5	0
+Grootdrink	1436	747	5	0
+Raaswater	1407	191	5	0
+Nuwerus NC	1526	270	6	0

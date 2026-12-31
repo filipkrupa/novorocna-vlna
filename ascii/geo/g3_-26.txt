@@ -1,0 +1,58 @@
+Atlántico	Bolívar	Córdoba	Guna Yala	Sucre Department
+Villanueva	1444	2727	6	1
+Turbaná	1272	2558	6	1
+Turbaco	1329	2589	7	1
+Tuchín	187	2445	0	2
+Tolú Viejo	451	2561	7	4
+Santiago de Tolú	524	2419	7	4
+Soplaviento	1393	2859	6	1
+Sincelejo	305	2609	8	4
+San Luis de Sincé	244	2853	7	4
+Santa Rosa	1445	2630	6	1
+Santa Catalina	1604	2712	6	1
+San Pedro	396	2935	6	4
+San Pablo	1052	2732	7	1
+San Onofre	736	2474	7	4
+San Juan Nepomuceno	952	2918	7	1
+San Juan de Betulia	273	2759	6	4
+San Jacinto	828	2878	7	1
+San Estanislao	1398	2849	6	1
+San Cristóbal	1395	2934	0	1
+San Cristóbal	878	2748	6	1
+San Bernardo del Viento	353	2048	6	2
+San Antero	374	2241	7	2
+San Andrés de Sotavento	145	2491	0	2
+Sampués	184	2618	7	4
+Repelón	1495	2876	7	0
+Purísima de la Concepción	237	2278	6	2
+Puerto Escondido	18	1736	5	2
+Piojó	1748	2892	5	0
+Palmito	332	2458	6	4
+Ovejas	527	2771	6	4
+Morroa	333	2695	6	4
+Moñitos	245	1870	0	2
+Momil	238	2325	6	2
+María la Baja	983	2698	7	1
+Mahates	1233	2810	7	1
+Luruaco	1617	2849	7	0
+Los Palmitos	379	2732	6	4
+Lorica	236	2186	7	2
+Juan de Acosta	1829	2967	6	0
+Galeras	161	2952	7	4
+El Roble	102	2805	5	4
+El Carmen de Bolívar	717	2880	7	1
+Coveñas	403	2320	0	4
+Cotorra	39	2210	6	2
+Corozal	318	2707	7	4
+Colosó	495	2647	6	4
+Clemencia	1566	2675	6	1
+Chinú	106	2602	7	2
+Chimá	149	2372	6	2
+Chalán	548	2689	5	4
+Cartagena	1398	2507	9	1
+Buenavista	50	1997	6	2
+Arroyohondo	1252	2980	5	1
+Arjona	1254	2656	7	1
+Santa Cruz del Islote	786	2141	5	1
+Ustupo	131	74	5	3
+Achutupo	198	13	5	3

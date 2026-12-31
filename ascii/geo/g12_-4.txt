@@ -1,0 +1,126 @@
+Lisbon	Setúbal
+Vialonga	2872	2922	6	0
+Venda do Pinheiro	2924	2768	6	0
+Unhos	2820	2880	6	0
+Trafaria	2672	2767	6	1
+Terrugem	2706	2713	6	0
+Sobreda	2650	2810	6	1
+Sobralinho	2917	2973	6	0
+Sintra	2476	2612	7	0
+Sesimbra	2445	2899	7	1
+Sete Rios	2741	2839	7	0
+Seixal	2640	2899	5	1
+São Julião do Tojal	2860	2872	6	0
+São João dos Montes	2939	2981	6	0
+São João da Talha	2824	2903	6	0
+São João das Lampas	2874	2602	6	0
+São Domingos de Rana	2702	2659	7	0
+Santo António da Charneca	2626	2970	6	1
+Santo Antão do Tojal	2852	2860	6	0
+Santa Iria da Azóia	2841	2901	6	0
+Samouco	2720	2995	5	1
+Sacavém	2792	2892	6	0
+Rosairinho	2677	2992	5	1
+Rio de Mouro	2766	2672	7	0
+Ramada	2804	2812	6	0
+Quinta de Santo António	2653	2765	6	1
+Queluz	2757	2745	8	0
+Queijas	2719	2737	6	0
+Pragal	2675	2830	6	1
+Póvoa de Santo Adrião	2800	2833	6	0
+Póvoa de Santa Iria	2861	2935	7	0
+Porto Salvo	2723	2695	6	0
+Pontinha	2768	2801	7	0
+Piedade	2670	2841	7	1
+Pero Pinheiro	2858	2676	6	0
+Parede	2693	2646	6	0
+Paço de Arcos	2696	2709	7	0
+Olival Basto	2791	2834	6	0
+Olival	2771	2750	7	0
+Olivais	2770	2893	7	0
+Ulgueira	2786	2524	5	0
+Oeiras	2691	2689	7	0
+Odivelas	2793	2816	7	0
+Moscavide e Portela	2779	2898	7	0
+Monte Estoril	2706	2594	7	0
+Milharado	2947	2801	6	0
+Mem Martins	2794	2657	6	0
+Massamá	2753	2719	7	0
+Marvila	2740	2898	7	0
+Malveira	2932	2742	6	0
+Mafra	2938	2672	6	0
+Lumiar	2775	2844	7	0
+Loures	2831	2832	7	0
+Lisbon	2725	2850	8	0
+Linhó	2766	2617	5	0
+Linda-a-Velha	2714	2758	7	0
+Lavradio	2668	2948	7	1
+Laranjeiro	2656	2846	7	1
+Fontanelas	2848	2561	6	0
+Fanhões	2882	2847	5	0
+Famões	2788	2790	6	0
+Falagueira	2764	2772	7	0
+Estoril	2706	2602	7	0
+Ericeira	2963	2584	6	0
+Damaia	2751	2788	7	0
+Costa de Caparica	2645	2764	6	1
+Corroios	2640	2849	7	1
+Colares	2799	2553	6	0
+Cobre	2713	2565	5	0
+Chelas	2741	2880	6	0
+Charneca	2784	2857	6	0
+Charneca de Caparica	2620	2806	7	1
+Caxias	2703	2723	6	0
+Cascais	2697	2579	7	0
+Carnide	2767	2817	6	0
+Carnaxide	2727	2753	7	0
+Carcavelos	2691	2678	7	0
+Caparica	2662	2800	7	1
+Caneças	2813	2773	6	0
+Campolide	2729	2835	6	0
+Campo Grande	2755	2833	6	0
+Camarate	2804	2872	7	0
+Cacilhas	2686	2851	6	1
+Cacém	2767	2702	7	0
+Cabo Ruivo	2756	2903	6	0
+Buraca	2733	2800	6	0
+Bucelas	2902	2881	6	0
+Bobadela	2808	2901	6	0
+Benfica	2751	2797	7	0
+Belém	2699	2807	6	0
+Belas	2777	2736	7	0
+Beato António	2733	2897	6	0
+Barreiro	2663	2928	7	1
+Barcarena	2732	2720	6	0
+Azoia	2776	2523	5	0
+Azenhas do Mar	2841	2542	5	0
+Arruda dos Vinhos	2984	2923	6	0
+Arrentela	2625	2898	7	1
+Arranhó	2954	2865	5	0
+Areeiro	2741	2862	7	0
+Apelação	2814	2868	6	0
+Amora	2630	2884	7	1
+Amadora	2754	2769	8	0
+Alvide	2715	2576	6	0
+Almargem	2845	2727	6	0
+Almada	2679	2843	7	1
+Alhos Vedros	2655	2976	6	1
+Alhandra	2927	2991	6	0
+Algueirão	2798	2656	7	0
+Algés	2702	2771	7	0
+Alfornelos	2761	2795	7	0
+Aldeia de Paio Pires	2617	2917	6	1
+Alcoitão	2734	2608	5	0
+Alcabideche	2734	2591	7	0
+Quinta Do Conde	2565	2957	7	1
+Campo Pequeno	2743	2856	6	0
+Prior Velho	2792	2879	6	0
+Bairro Alto	2712	2856	6	0
+Alfragide	2732	2781	6	0
+Alvalade	2753	2856	7	0
+Graça	2718	2871	6	0
+Costa da Caparica	2641	2768	6	1
+Santo Isidoro	2996	2601	6	0
+Azeitão	2519	2986	6	1
+Baixa	2711	2863	6	0
+Parque das Nações	2769	2904	7	0

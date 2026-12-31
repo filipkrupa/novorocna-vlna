@@ -1,0 +1,94 @@
+Western Cape
+Arniston	1333	2231	5	0
+Touwsrivier	2662	2031	6	0
+Swellendam	1977	2442	7	0
+Suurbraak	1996	2654	5	0
+Struisbaai	1196	2055	6	0
+Montagu	2213	2121	6	0
+Laingsburg	2805	2859	6	0
+Heidelberg	1909	2957	6	0
+Buffeljagsrivier	1954	2527	5	0
+Bredasdorp	1468	2040	6	0
+Bonnievale	2068	2099	6	0
+Barrydale	2095	2724	6	0
+Ashton	2169	2056	6	0
+Yzerfontein	2656	162	5	0
+Worcester	2353	1449	8	0
+Wolseley	2586	1201	6	0
+Wellington	2360	1011	7	0
+Villiersdorp	2009	1292	6	0
+Tulbagh	2714	1141	6	0
+Tesselaarsdal	1667	1533	5	0
+Stellenbosch	2065	867	7	0
+Stanford	1561	1456	6	0
+Simon's Town	1807	436	6	0
+Saron	2819	1009	6	0
+Rosebank	2044	474	6	0
+Robertson	2197	1885	7	0
+Riviersonderend	1850	1914	6	0
+Riebeek West	2650	870	6	0
+Riebeek-Kasteel	2616	900	6	0
+Rawsonville	2314	1314	5	0
+Prince Alfred Hamlet	2696	1325	6	0
+Porterville	2982	993	6	0
+Pniel	2107	959	5	0
+Pinelands	2058	507	6	0
+Philadelphia	2334	581	4	0
+Pearly Beach	1337	1496	5	0
+Paarl	2266	975	8	0
+Op-die-Berg	2983	1311	5	0
+Napier	1525	1898	6	0
+Muizenberg	1903	480	7	0
+Moorreesburg	2846	660	6	0
+Melkbosstrand	2274	443	6	0
+McGregor	2053	1829	6	0
+Mamre	2487	474	6	0
+Malmesbury	2539	727	7	0
+Langebaan	2902	32	6	0
+Kylemore	2085	950	6	0
+Kuils River	2058	707	7	0
+Kraaifontein	2152	717	7	0
+Koringberg	2982	678	5	0
+Klipheuwel	2299	699	5	0
+Kleinmond	1661	1034	6	0
+Kalbaskraal	2427	649	5	0
+Hopefield	2937	349	6	0
+Hermanus	1581	1234	7	0
+Greyton	1950	1609	5	0
+Grabouw	1848	1015	7	0
+Gouda	2700	1040	6	0
+Genadendal	1962	1562	6	0
+Gansbaai	1417	1350	6	0
+Franschhoek	2089	1120	7	0
+eNduli	2644	1341	6	0
+Elim	1410	1758	5	0
+Durbanville	2169	649	7	0
+De Doorns	2523	1666	6	0
+Darling	2622	379	6	0
+Constantia	1969	418	6	0
+Claremont	2019	465	6	0
+Chatsworth	2452	582	6	0
+Ceres	2631	1311	7	0
+Cape Town	2074	423	9	0
+Caledon	1770	1427	6	0
+Brandvlei	2267	1400	5	0
+Botrivier	1774	1203	6	0
+Betty’s Bay	1647	913	5	0
+Atlantis	2433	483	7	0
+Century City	2109	513	6	0
+Somerset West	1916	821	8	0
+Rondebosch	2037	476	6	0
+Newlands	2022	448	6	0
+Vierlanden	2188	657	5	0
+Klapmuts	2189	864	6	0
+Retreat	1945	476	7	0
+Wemmershoek	2127	1043	5	0
+Hugenote	2093	1118	5	0
+Pella WC	2460	521	5	0
+Wiesiesdraai	2105	1075	5	0
+Victor Verster	2159	999	5	0
+Slangrivier	1863	2862	5	0
+Abbotsdale	2513	676	6	0
+Languedoc	2103	967	6	0
+Fisantekraal	2215	714	6	0
+Le Roux	2109	1103	6	0

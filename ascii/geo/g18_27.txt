@@ -1,0 +1,36 @@
+Novosibirsk Oblast	Tomsk Oblast
+Yarkovo	806	1599	6	0
+Verkh-Tula	884	1776	6	0
+Tolmachëvo	982	1736	6	0
+Tashara	1520	2509	5	0
+Stantsionno-Oyashinskiy	1466	2825	6	0
+Sokur	1209	2319	6	0
+Prokudskoye	1009	1457	6	0
+Ordynskoye	362	887	6	0
+Ob’	989	1713	7	0
+Novosibirsk	1023	1932	9	0
+Novolugovoye	979	2114	5	0
+Moshkovo	1305	2613	6	0
+Mochishche	1159	2123	5	0
+Listvyanskiy	440	2498	5	0
+Linëvo	459	2376	7	0
+Kudryashovskiy	1097	1774	6	0
+Krivodanovka	1088	1655	6	0
+Krasnoobsk	920	1991	6	0
+Kozhevnikovo	2262	2968	6	1
+Kolyvan’	1309	1742	6	0
+Kol’tsovo	942	2192	6	0
+Kochenëvo	1014	1208	6	0
+Katkovo	1122	1545	4	0
+Iskitim	643	2304	7	0
+Gornyy	1115	2906	6	0
+Dubrovino	1472	2291	5	0
+Dorogino	360	2320	6	0
+Chik	993	1431	6	0
+Cherepanovo	224	2381	7	0
+Bol’shoy Oyësh	1286	1707	4	0
+Berdsk	754	2096	7	0
+Bazoy	1745	2364	4	1
+Baryshevo	956	2182	6	0
+Sadovyy	1136	1966	5	0
+Elitnyy	912	1954	5	0

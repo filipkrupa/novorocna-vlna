@@ -1,0 +1,4 @@
+Khabarovsk
+Imeni Poliny Osipenko	1424	1487	5	0
+Gorin	199	1662	5	0
+Berëzovyy	671	675	6	0

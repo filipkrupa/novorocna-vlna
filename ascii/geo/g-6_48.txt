@@ -1,0 +1,46 @@
+Queensland
+Yungaburra	729	1583	5	0
+Wondecla	583	1400	4	0
+White Rock	1026	1763	6	0
+Tully	67	1923	5	0
+Tolga	814	1477	5	0
+Redlynch	1075	1696	6	0
+Ravenshoe	391	1484	5	0
+Port Douglas	1516	1467	5	0
+Peeramon	690	1611	4	0
+Mourilyan	417	2043	4	0
+Mossman	1537	1371	5	0
+Millaa Millaa	486	1613	4	0
+Mareeba	1009	1423	6	0
+Malanda	648	1595	5	0
+Laura	2478	199	4	0
+Kuranda	1180	1638	5	0
+Koah	1114	1552	4	0
+Julatten	1393	1341	5	0
+Innisfail	478	2031	5	0
+Herberton	626	1385	5	0
+Edge Hill	1100	1750	6	0
+Dimbulah	852	1110	5	0
+Cooktown	2534	1250	5	0
+Cairns	1076	1766	8	0
+Biboohra	1135	1434	4	0
+Babinda	656	1923	5	0
+Atherton	731	1475	6	0
+Aloomba	890	1833	4	0
+South Mission Beach	50	2083	5	0
+Clifton Beach	1237	1672	5	0
+Kurrimine Beach	225	2106	5	0
+Caravonica	1129	1681	5	0
+Craiglie	1462	1470	5	0
+Hope Vale	2704	1111	5	0
+Wangan	423	2007	4	0
+Wongaling Beach	87	2096	5	0
+Goldsborough	845	1737	5	0
+Mission Beach	131	2104	5	0
+East Innisfail	467	2035	5	0
+Mowbray	1440	1479	4	0
+Cullinane	489	2024	4	0
+Innisfail Estate	482	2045	5	0
+Goondi Bend	483	2011	4	0
+Goondi Hill	472	2017	4	0
+Trinity Park	1193	1705	5	0

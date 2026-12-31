@@ -1,0 +1,66 @@
+Camagüey	Ciego de Ávila Province	Cienfuegos Province	Matanzas Province	Sancti Spíritus Province	Villa Clara Province
+Zaza del Medio	997	1633	6	4
+Yaguajay	1327	1763	7	4
+Vertientes	259	2851	7	0
+Venezuela	738	2207	6	1
+Vega Alta	1550	1181	5	5
+Trinidad	800	1017	7	4
+Topes de Collantes	914	985	6	4
+Taguasco	1003	1736	0	4
+Santo Domingo	1587	757	7	5
+Santa Clara	1407	1034	8	5
+Sancti Spíritus	934	1560	8	4
+Sagua la Grande	1806	926	7	5
+Rodas	1342	444	6	2
+Remedios	1495	1455	7	5
+Ranchuelo	1373	850	7	5
+Rancho Veloz	1881	609	6	5
+Quemado de Güines	1788	747	6	5
+Primero de Enero	945	2571	6	1
+Placetas	1314	1346	7	5
+Palmira	1242	608	7	2
+Morón	1109	2373	7	1
+Martí	1947	81	6	3
+Manicaragua	1150	1021	7	5
+Manguito	1587	86	5	3
+Majagua	917	1997	0	1
+Los Arabos	1730	279	6	3
+La Sierpe	772	1732	6	4
+La Luz	1525	1202	5	5
+Lajas	1414	706	7	2
+Jatibonico	943	1833	7	4
+Isabela de Sagua	1939	988	5	5
+Guayos	1049	1539	6	4
+Gaspar	740	2456	0	1
+Fomento	1103	1280	7	4
+Florida	526	2774	7	0
+Florencia	1146	2028	7	1
+Esperanza	1446	904	6	5
+Esmeralda	852	2883	7	0
+Encrucijada	1618	1135	7	5
+El Caney	300	2517	6	0
+Cumanayagua	1152	796	7	2
+Cruces	1343	729	7	2
+Corralillo	1982	415	7	5
+Condado	876	1160	7	4
+Colón	1721	96	7	3
+Ciro Redondo	1019	2296	7	1
+Cifuentes	1649	951	7	5
+Cienfuegos	1147	552	8	2
+Ciego de Ávila	842	2240	8	1
+Chambas	1193	2086	7	1
+Luis Arcos Bergnes	1504	1185	5	5
+Carlos Manuel de Céspedes	576	2717	0	0
+Camajuaní	1483	1250	7	5
+Camajuaní	1465	1277	0	5
+Calimete	1534	89	7	3
+Calabazar de Sagua	1646	1104	6	5
+Caibarién	1520	1534	7	5
+Cabaiguán	1078	1504	7	4
+Bolivia	1084	2659	0	1
+Baraguá	682	2374	6	1
+Aguada de Pasajeros	1385	152	7	2
+Aguada de Moya	1547	1280	5	5
+Abreus	1278	431	6	2
+Crucero Carmita	1455	1208	4	5
+Chorrerón	1536	1287	4	5

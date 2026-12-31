@@ -1,0 +1,4 @@
+South Australia
+Roxby Downs	2437	1895	6	0
+Port Augusta West	514	2758	6	0
+Port Augusta	504	2773	6	0

@@ -1,0 +1,4 @@
+Northern Territory	South Australia
+Santa Teresa	2869	2373	4	0
+Pukatja	722	133	4	1
+Hugh	2706	1561	5	0

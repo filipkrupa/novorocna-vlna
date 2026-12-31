@@ -1,0 +1,4 @@
+Western Australia
+Wyndham	2513	2124	5	0
+Kununurra	2222	2742	6	0
+Lake Argyle	1885	2737	4	0

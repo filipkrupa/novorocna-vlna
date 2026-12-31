@@ -1,0 +1,29 @@
+Astrakhan Oblast	Saratov Oblast	Volgograd Oblast	West Kazakhstan
+Saykhin	856	1834	6	3
+Saykhin	814	1769	0	3
+Zhanibek	1423	1846	6	3
+Zaplavnoye	705	23	5	2
+Verkhniy Baskunchak	226	1722	6	0
+Staraya Poltavka	2477	1483	6	2
+Savinka	2078	2099	5	2
+Rovnoye	2776	1049	6	1
+Rekord	2962	1662	4	1
+Primorsk	1265	29	5	2
+Piterka	2679	2444	6	1
+Petrov Val	2143	210	6	2
+Pallasovka	2049	1886	6	2
+Nizhniy Baskunchak	220	1831	5	0
+Nikolayevsk	2028	461	6	2
+Leninsk	703	196	6	2
+Krasnyy Kut	2950	1969	6	1
+Kapustin Yar	582	745	6	0
+Kamyshin	2089	413	8	2
+Kamenskiy	2885	488	5	1
+Gornyy Balykley	1550	68	5	2
+El’ton	1127	1847	5	2
+Chyorny Yar	62	1109	6	0
+Bykovo	1765	387	6	2
+Antipovka	1830	312	5	2
+Akhtubinsk	283	1165	7	0
+Znamensk	584	734	7	0
+Vladimirskiy	2647	1266	4	1

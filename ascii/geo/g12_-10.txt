@@ -1,0 +1,31 @@
+Azores
+Velas	2682	1791	5	0
+Urzelina	2650	1867	5	0
+São Sebastião	2666	2910	5	0
+São Roque do Pico	2516	1692	5	0
+São Mateus	2656	2731	6	0
+São Bartolomeu	2675	2707	5	0
+Santo Antão	2550	2200	5	0
+Santa Bárbara	2696	2661	5	0
+Rosais	2717	1750	5	0
+Ribeirinha	2662	2819	5	0
+Ribeira Seca	2600	2017	5	0
+Ribeira Grande	2517	1300	6	0
+Praia da Vitória	2733	2933	6	0
+Porto Martins	2681	2942	5	0
+Porto Judeu	2648	2881	5	0
+Madalena	2536	1473	6	0
+Lajes	2764	2897	6	0
+Lajes	2395	1748	6	0
+Horta	2537	1374	6	0
+Fonte Bastardo	2692	2921	5	0
+Feteira	2654	2850	5	0
+Cedros	2636	1306	5	0
+Castelo Branco	2522	1286	5	0
+Calheta	2602	1982	6	0
+Cais do Pico	2525	1679	5	0
+Cabo da Praia	2707	2943	4	0
+Biscoitos	2783	2750	5	0
+Bandeiras	2539	1537	4	0
+Angústias	2525	1369	5	0
+Angra do Heroísmo	2654	2782	6	0

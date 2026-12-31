@@ -1,0 +1,155 @@
+Free State	Gauteng	Limpopo	Mpumalanga	North West
+Roodepoort	837	872	8	1
+Emalahleni	1129	2233	8	3
+Westonaria	681	649	8	1
+Western Areas	650	700	5	1
+Welverdiend	612	278	5	1
+Bela Bela	2117	1283	7	2
+Walkerville	579	953	6	1
+Verena	1517	2028	7	1
+Vereeniging	327	926	8	1
+Vanderbijlpark	288	838	8	1
+Vaalwater	2704	1114	7	2
+Tutuka	223	2353	5	3
+Trichardt	508	2229	7	3
+Tokoza	640	1129	8	1
+Thabazimbi	2408	412	7	2
+Thembisa	1004	1227	8	1
+Swartklip	2064	158	6	2
+Standerton	66	2242	8	3
+Springs	742	1472	5	1
+Soweto	732	858	9	1
+Soshanguve	1527	1099	9	1
+Siyabuswa	1887	2045	7	3
+Secunda	450	2167	7	3
+Sasolburg	186	817	8	0
+Rustenburg	1332	242	8	4
+Roossenekal	1807	2925	5	3
+Rooiberg	2222	733	5	2
+Rietkuil	1066	2812	6	3
+Rayton	1261	1533	6	1
+Randfontein	816	702	8	1
+Randburg	906	1001	8	1
+Pretoria	1255	1188	9	1
+Mokopane	2806	2010	8	2
+Potchefstroom	283	100	8	4
+Pienaarsrivier	1796	1301	5	2
+Parys	97	457	7	0
+Oranjeville	6	1210	6	0
+Ogies	951	2064	6	3
+Modimolle	2300	1400	7	2
+Northam	2042	265	6	2
+Nigel	569	1477	8	1
+Mookgophong	2483	1717	7	2
+Muldersdriseloop	963	838	5	1
+Motetema	1905	2462	6	3
+Morgenzon	263	2618	6	3
+Mooinooi	1251	556	6	4
+Monnakato	1649	274	6	4
+Moloto South	1537	1650	7	3
+Mogwase	1723	216	0	4
+Mogwase	1815	267	6	4
+Modderfontein	911	1165	5	1
+Mmametlhake	1888	1553	6	3
+Middelburg	1225	2465	8	3
+Meyerton	440	1020	0	1
+Marble Hall	2034	2291	5	3
+Makapanstad	1756	1126	0	4
+Maile	1558	282	6	4
+Magaliesburg	1006	556	6	1
+Mabopane	1491	1064	8	1
+Leslie	633	1919	7	3
+Leeupoort	2083	732	5	2
+Thuli	629	1915	5	3
+Kwaggafontein	1673	1942	7	3
+Krugersdorp	914	775	8	1
+Kriel	750	2260	6	3
+Kragbron	92	887	5	0
+Komati	905	2461	5	3
+Kinross	583	2087	6	3
+Johannesburg	798	1044	9	1
+Jane Furse	2240	2870	0	2
+Hillshaven	636	658	5	1
+Hendrina	841	2715	7	3
+Heidelberg	495	1359	7	1
+Hartbeespoort	1271	870	7	4
+Hammanskraal	1591	1287	8	4
+Grootvlei	238	1484	6	3
+Groenpunt	174	1038	6	1
+Groblersdal	1832	2394	6	3
+Nthrowane	252	1750	6	3
+Glenharvie	610	616	6	1
+Germiston	785	1164	8	1
+Ga-Rankuwa	1383	995	7	4
+Fochville	511	494	7	4
+Evaton	467	850	9	1
+Evander	529	2110	6	3
+Ermelo	467	2983	8	3
+eMbalenhle	467	2067	8	3
+Eloff	834	1607	6	3
+Edenvale	859	1152	7	1
+Devon	644	1778	6	1
+Derby	1091	42	6	4
+Deneysville	109	1097	7	0
+Delmas	853	1683	7	3
+Davel	555	2665	5	3
+Cullinan	1329	1524	7	1
+Charl Cilliers	339	2186	5	3
+Carletonville	639	398	8	1
+Bronkhorstspruit	1190	1742	7	1
+Brits	1365	780	8	4
+Breyten	698	2987	6	3
+Brakpan	763	1369	8	1
+Boksburg	788	1260	8	1
+Blinkpan	917	2433	5	3
+Bethal	542	2466	7	3
+Bertha Shaft Village	245	939	5	0
+Bergnek	2813	2335	5	2
+Benoni	812	1321	9	1
+Balfour	337	1590	7	3
+Apel	2586	2750	0	2
+Amandelbult	2182	297	7	2
+Alberton	732	1122	8	1
+Ekangala	1332	1730	7	1
+Kwamhlanga	1570	1712	6	1
+Somaroboro	1654	1834	8	3
+Allemansdrif	1886	1909	6	3
+Midrand	1024	1118	7	1
+Centurion	1141	1186	8	1
+Bela-Bela	2115	1294	0	2
+Midstream	1082	1199	7	1
+Hartbeestfontein-A	1559	511	7	4
+Etwatwa	875	1455	8	1
+Marikana	1301	475	7	4
+Poortje	540	767	6	1
+Lebohang	621	1921	7	3
+Mathibela	2688	2312	6	2
+Mamello	128	1253	5	1
+Kameelkraal	1099	1533	5	1
+Onverwacht	1398	1599	5	1
+Orient Hills	969	603	5	1
+Leeudoorn Mine	558	573	5	1
+Randvaal	566	1093	5	1
+Seberuberung	586	699	5	1
+Elsburg Gold Mine	590	681	5	1
+Thembisile	1396	1888	5	1
+Rethabiseng	1277	1717	6	1
+Bagale	934	648	6	1
+Thusang	2379	2041	5	2
+Laersdrift	1635	2857	5	2
+Elandskraal	2279	2408	6	2
+Lebowakgomo	2685	2501	7	2
+Sizanane	886	2409	5	3
+Kriel Power Station	725	2172	5	3
+Wolfenkop	1479	1992	5	3
+Pullens Hope	980	2595	6	3
+KwaDela	536	2666	6	3
+Masakhane	1046	2331	6	3
+Doornkop	1392	2431	6	3
+Gemsbokspruit	1597	1879	6	3
+Thubelihle	784	2292	6	3
+Vaalbank	1848	1856	7	3
+Sun City	1660	97	5	4
+Sun Village	1641	103	5	4
+Carousel View	1677	1290	6	4
+Letlhabile	1518	839	7	4

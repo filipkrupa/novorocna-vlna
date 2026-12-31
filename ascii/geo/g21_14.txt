@@ -1,0 +1,6 @@
+Arkhangelskaya
+Pinega	1700	1390	5	0
+Mezen’	2844	2246	5	0
+Karpogory	1002	2446	6	0
+Kamenka	2883	2127	5	0
+Belogorskiy	1188	337	4	0

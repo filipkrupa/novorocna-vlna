@@ -1,0 +1,19 @@
+Arkhangelskaya	Vologda Oblast
+Yertsevo	797	1086	6	0
+Vozhega	472	1221	6	1
+Voloshka	1331	1086	5	0
+Ust’-Shonosha	1153	2343	5	0
+Syamzha	16	2061	6	1
+Solginskiy	1050	2343	5	0
+Shelokhovskaya	1910	103	4	0
+Shalakusha	2225	1254	5	0
+Savinskiy	2932	1141	6	0
+Puksoozero	2590	1607	5	0
+Podyuga	1095	1865	5	0
+Plesetsk	2712	1291	6	0
+Oksovskiy	2606	898	5	0
+Nyandoma	1672	1212	7	0
+Konosha	973	1263	6	0
+Konëvo	2117	331	5	0
+Arkhangelo-Shelokhovskaya	1917	100	4	0
+Mirnyy	2764	1339	7	0

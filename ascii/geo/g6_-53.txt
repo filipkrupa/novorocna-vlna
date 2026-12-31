@@ -1,0 +1,27 @@
+Hawaii
+Kahului	2889	2527	7	0
+Kēōkea	2707	2646	5	0
+Kīhei	2765	2554	7	0
+Lahaina	2875	2320	6	0
+Lanai City	2828	2076	5	0
+Launiupoko	2850	2362	4	0
+Makawao	2857	2687	6	0
+Paia	2903	2631	5	0
+Pukalani	2837	2663	6	0
+Spreckelsville	2897	2585	6	0
+Waikapū	2858	2493	5	0
+Wailea	2690	2558	6	0
+Wailua	2849	2864	5	0
+Wailuku	2891	2494	6	0
+Haʻikū	2915	2678	6	0
+Haliimaile	2871	2654	5	0
+Huelo	2905	2775	5	0
+Kā‘anapali	2929	2306	5	0
+Kaanapali Landing	2931	2312	5	0
+Haiku-Pauwela	2922	2695	6	0
+Napili-Honokowai	2975	2322	6	0
+Waihee-Waiehu	2930	2495	6	0
+Wailea-Makena	2663	2573	6	0
+Olinda, CDP	2824	2708	5	0
+Kula	2791	2673	6	0
+Māhinahina	2962	2326	5	0

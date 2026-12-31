@@ -1,0 +1,24 @@
+Baja California Sur
+Todos Santos	2447	777	6	0
+Santiago	2479	1285	5	0
+Santa Catarina	2135	1310	4	0
+Santa Anita	2180	1298	4	0
+San Pedro	2926	737	4	0
+Cabo San Lucas	1891	1088	8	0
+San José del Cabo	2054	1296	8	0
+Miraflores	2370	1226	5	0
+Los Barriles	2683	1300	5	0
+La Ribera	2596	1414	5	0
+El Carrizal	2784	688	4	0
+Buena Vista	2646	1316	4	0
+El Pescadero	2364	832	5	0
+General Juan Domínguez Cota	2973	1049	5	0
+Las Palmas	1937	1058	6	0
+Las Veredas	2150	1294	6	0
+Melitón Albáñez Domínguez	2661	579	5	0
+La Playa	2064	1332	5	0
+El Tezal	1904	1108	5	0
+El Cachanilla	2718	718	4	0
+Fraccionamiento la Ballena Segunda Etapa	2134	1272	4	0
+El Campamento	2543	1322	4	0
+Colonia del Sol	1913	1073	7	0

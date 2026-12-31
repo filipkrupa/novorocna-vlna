@@ -1,0 +1,193 @@
+Arkansas	Louisiana	Oklahoma	Texas
+Alma	2478	1778	6	0
+Altus	2446	2238	5	0
+Amity	1265	2539	4	0
+Arkadelphia	1121	2946	6	0
+Ashdown	674	1869	6	0
+Barling	2326	1698	6	0
+Bonanza	2239	1574	4	0
+Booneville	2140	2078	6	0
+Bradley	98	2345	4	0
+Caddo Valley	1182	2929	4	0
+Cedarville	2570	1633	5	0
+Charleston	2297	1964	5	0
+Clarksville	2471	2533	6	0
+Coal Hill	2437	2327	5	0
+Danville	2054	2606	5	0
+Dardanelle	2223	2842	6	0
+De Queen	1038	1659	6	0
+Dierks	1119	1983	5	0
+Dover	2401	2886	5	0
+Dyer	2492	1862	5	0
+Foreman	722	1603	5	0
+Fort Smith	2386	1601	7	0
+Fouke	261	2115	5	0
+Glenwood	1327	2449	5	0
+Grannis	1241	1665	4	0
+Greenland	2994	1825	5	0
+Greenwood	2216	1744	6	0
+Gurdon	921	2846	5	0
+Hackett	2190	1589	5	0
+Hartford	2023	1619	4	0
+Hartman	2433	2385	4	0
+Hope	667	2408	6	0
+Horatio	938	1643	5	0
+Hot Springs	1504	2945	7	0
+Huntington	2082	1737	4	0
+Kibler	2430	1768	5	0
+Kirby	1250	2359	5	0
+Knoxville	2382	2636	5	0
+Lake Hamilton	1425	2905	5	0
+Lamar	2441	2612	5	0
+Lavaca	2336	1827	5	0
+Lewisville	358	2422	5	0
+Lincoln	2950	1576	5	0
+Lockesburg	967	1831	5	0
+London	2329	2747	5	0
+Magazine	2151	2193	5	0
+Magnolia	267	2761	6	0
+Mansfield	2060	1747	5	0
+Mena	1586	1760	6	0
+Mineral Springs	875	2086	5	0
+Mount Ida	1557	2366	5	0
+Mountain Pine	1572	2827	5	0
+Mountainburg	2636	1833	4	0
+Mulberry	2501	1948	5	0
+Murfreesboro	1062	2310	5	0
+Nashville	946	2153	6	0
+Ola	2032	2777	5	0
+Ozark	2487	2172	5	0
+Paris	2292	2270	5	0
+Piney	1503	2874	6	0
+Plainview	1990	2703	4	0
+Pottsville	2248	2951	5	0
+Prairie Grove	2976	1682	6	0
+Prescott	803	2619	5	0
+Rockwell	1464	2866	6	0
+Russellville	2278	2866	7	0
+Stamps	365	2505	5	0
+Stephens	411	2930	5	0
+Subiaco	2293	2365	4	0
+Taylor	100	2539	4	0
+Texarkana	442	1962	7	0
+Van Buren	2437	1652	7	0
+Waldo	352	2704	5	0
+Waldron	1898	1909	5	0
+West Fork	2924	1811	5	0
+Wickes	1303	1662	5	0
+Springhill	6	2533	6	1
+Antlers	1231	380	5	2
+Arkoma	2355	1566	5	2
+Bell	2718	1424	4	2
+Bixby	2942	117	7	2
+Boswell	1027	131	4	2
+Brent	2368	1206	4	2
+Broken Bow	1029	1261	6	2
+Brushy	2557	1275	5	2
+Carlisle	2501	974	4	2
+Checotah	2470	477	5	2
+Cherry Tree	2741	1357	5	2
+Clayton	1590	647	5	2
+Coweta	2952	349	6	2
+Dewar	2458	59	5	2
+Eagletown	1034	1425	4	2
+Eufaula	2287	418	5	2
+Fairfield	2847	1388	4	2
+Fort Gibson	2798	749	6	2
+Gore	2529	883	5	2
+Haileyville	1855	418	5	2
+Hartshorne	1845	443	5	2
+Haskell	2820	326	5	2
+Heavener	1889	1399	5	2
+Henryetta	2440	18	6	2
+Howe	1951	1363	5	2
+Hugo	1011	490	6	2
+Hulbert	2933	859	4	2
+Idabel	896	1174	6	2
+Keota	2256	1078	4	2
+Keys	2798	1032	4	2
+Kiowa	1721	101	4	2
+Krebs	1928	284	5	2
+Longtown	2245	487	5	2
+Lost City	2988	864	5	2
+McAlester	1933	230	6	2
+McCurtain	2150	1029	4	2
+Morris	2608	140	5	2
+Muldrow	2406	1401	5	2
+Muskogee	2748	630	7	2
+Okay	2851	682	4	2
+Okmulgee	2623	39	6	2
+Panama	2167	1328	5	2
+Park Hill	2861	1041	6	2
+Pettit	2765	1034	5	2
+Pocola	2231	1522	6	2
+Porter	2871	478	4	2
+Porum	2356	734	4	2
+Poteau	2054	1376	6	2
+Quinton	2123	629	5	2
+Red Oak	1951	920	4	2
+Remy	2462	1492	4	2
+Rock Island	2182	1526	4	2
+Roland	2421	1485	5	2
+Sallisaw	2460	1213	6	2
+Savanna	1829	156	4	2
+Schulter	2515	43	4	2
+Shady Grove	2944	905	4	2
+Shady Point	2130	1341	5	2
+Spiro	2241	1380	5	2
+Stigler	2254	877	5	2
+Stilwell	2815	1371	6	2
+Tahlequah	2915	1030	6	2
+Talihina	1751	952	5	2
+Texanna	2347	563	5	2
+Valliant	1002	906	5	2
+Vian	2498	1030	5	2
+Wagoner	2960	631	6	2
+Warner	2494	694	5	2
+Webbers Falls	2511	870	4	2
+Welling	2878	1099	5	2
+Westville	2993	1432	5	2
+Wilburton	1919	691	5	2
+Winchester	2786	8	4	2
+Wister	1967	1275	5	2
+Woodall	2835	932	5	2
+Wright City	1060	997	5	2
+Atlanta	114	1836	6	3
+Blossom	661	614	5	3
+Bogata	471	786	5	3
+Campbell	148	49	4	3
+Clarksville	611	947	5	3
+Commerce	247	100	6	3
+Como	61	528	4	3
+Cooper	373	312	5	3
+Cumby	137	161	5	3
+Daingerfield	32	1278	5	3
+De Kalb	509	1384	5	3
+Deport	526	684	4	3
+Detroit	661	733	4	3
+Honey Grove	583	90	5	3
+Hooks	466	1711	5	3
+Ladonia	425	54	4	3
+Linden	12	1635	5	3
+Lone Star	786	612	5	3
+Maud	333	1657	5	3
+Mount Pleasant	157	1032	6	3
+Mount Vernon	189	779	5	3
+Naples	203	1320	5	3
+Nash	442	1869	5	3
+New Boston	460	1585	6	3
+Omaha	181	1256	5	3
+Paris	661	444	7	3
+Pine Forest	113	615	4	3
+Powderly	811	476	5	3
+Queen City	149	1850	5	3
+Red Lick	465	1829	5	3
+Redwater	358	1746	5	3
+Reno	663	538	5	3
+Roxton	546	274	4	3
+Sulphur Springs	138	399	6	3
+Talco	363	895	4	3
+Texarkana	425	1952	7	3
+Wake Village	427	1894	6	3
+Winfield	167	888	4	3
+Pelsor	2794	2958	4	0

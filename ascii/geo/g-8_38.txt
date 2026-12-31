@@ -1,0 +1,5 @@
+Western Australia
+Onslow	2362	1112	5	0
+Exmouth	2069	121	5	0
+Pannawonica	2361	2322	5	0
+North West Cape	2074	29	4	0

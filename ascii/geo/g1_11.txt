@@ -1,0 +1,7 @@
+Eastern Equatoria	Northern Region	Turkana County
+Lokichokio	1208	1354	6	2
+Lodwar	120	2596	7	2
+Kakuma	714	1857	7	2
+Kapoeta	1772	591	6	0
+Kaabong	484	1149	0	1
+Pader	50	217	6	1

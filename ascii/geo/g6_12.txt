@@ -1,0 +1,6 @@
+Red Sea
+Tokār	425	1729	7	0
+Sinkat	840	835	7	0
+Suakin	1106	1332	7	0
+Jubayt	953	834	7	0
+Port Sudan	1617	1216	8	0

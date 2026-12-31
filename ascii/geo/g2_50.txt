@@ -1,0 +1,15 @@
+Chuuk
+Weno	1446	1841	6	0
+Pisaras	2569	419	0	0
+Onou	2799	292	0	0
+Unanu	2750	341	0	0
+Makur	2985	127	0	0
+Nomwin	2430	1748	0	0
+Nomwin Village	2433	1746	4	0
+Fananu	2558	1909	0	0
+Murilo	2692	2339	4	0
+Ruo	2609	2245	0	0
+Nema	989	2574	5	0
+Losap	894	2740	0	0
+Piis	834	2701	0	0
+Tonoas Municipal Building	1376	1884	0	0

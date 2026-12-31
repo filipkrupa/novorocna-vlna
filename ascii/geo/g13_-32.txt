@@ -1,0 +1,234 @@
+Iowa	Kansas	Missouri	Nebraska
+Atchison	563	878	6	1
+Basehor	142	1061	6	1
+Bonner Springs	60	1116	6	1
+Edwardsville	61	1180	6	1
+Effingham	522	599	4	1
+Elwood	756	1128	5	1
+Fairway	22	1368	6	1
+Hiawatha	852	464	5	1
+Highland	860	730	5	1
+Highland	214	1169	5	1
+Holton	465	264	5	1
+Horton	661	474	5	1
+Hoyt	248	294	4	1
+Kansas City	114	1373	8	1
+Lake Quivira	40	1223	5	1
+Lansing	249	1100	6	1
+Leavenworth	311	1078	7	1
+Lecompton	44	605	4	1
+McLouth	196	792	5	1
+Meriden	189	430	5	1
+Merriam	24	1306	6	1
+Mission	28	1344	6	1
+Mission Hills	18	1383	5	1
+Nortonville	417	666	4	1
+Oskaloosa	215	687	5	1
+Ozawkie	233	533	4	1
+Perry	76	607	5	1
+Roeland Park	38	1368	6	1
+Rossville	136	48	5	1
+Sabetha	902	199	5	1
+Shawnee	42	1280	7	1
+Silver Lake	104	141	5	1
+Tonganoxie	110	912	6	1
+Topeka	48	322	8	1
+Troy	783	910	5	1
+Valley Falls	343	540	5	1
+Wathena	759	1050	5	1
+Westwood	41	1383	5	1
+Winchester	322	733	4	1
+Agency	645	1260	4	2
+Albany	223	1887	5	2
+Blue Springs	17	1718	7	2
+Braymer	587	2204	5	2
+Brookfield	784	2926	6	2
+Buckner	133	1801	5	2
+Camden Point	453	1258	4	2
+Cameron	740	1759	6	2
+Carrollton	358	2504	5	2
+Chillicothe	795	2448	6	2
+Claycomo	203	1508	5	2
+Country Club Village	832	1178	5	2
+Dearborn	522	1230	4	2
+Edgerton	505	1367	4	2
+Excelsior Springs	339	1774	6	2
+Gallatin	914	2038	5	2
+Gladstone	204	1445	7	2
+Glenaire	221	1549	4	2
+Gower	611	1401	5	2
+Grain Valley	15	1801	6	2
+Hamilton	744	2002	5	2
+Hardin	271	2166	4	2
+Higginsville	73	2283	6	2
+Independence	91	1584	8	2
+Jamesport	975	2199	4	2
+Kansas City	100	1421	8	2
+Kearney	368	1638	6	2
+Kingston	644	1961	4	2
+Lake Tapawingo	21	1688	5	2
+Lake Waukomis	232	1362	5	2
+Lathrop	548	1670	5	2
+Lawson	438	1796	5	2
+Lexington	185	2120	6	2
+Liberty	246	1581	7	2
+Linneus	879	2811	4	2
+Marshall	123	2803	6	2
+Maysville	889	1638	5	2
+Norborne	303	2323	4	2
+North Kansas City	130	1438	6	2
+Oak Grove	5	1871	6	2
+Oregon	987	855	5	2
+Orrick	213	1877	5	2
+Parkville	195	1318	6	2
+Platte City	370	1218	6	2
+Plattsburg	566	1552	5	2
+Pleasant Valley	216	1516	5	2
+Polo	552	1959	4	2
+Raytown	9	1536	7	2
+Richmond	279	2023	6	2
+Riverside	178	1387	5	2
+Saint Joseph	769	1153	7	2
+Savannah	942	1170	6	2
+Slater	218	2931	5	2
+Smithville	387	1419	6	2
+Stewartsville	751	1503	5	2
+Sugar Creek	110	1555	5	2
+Trimble	471	1435	4	2
+Waverly	209	2482	5	2
+Weatherby Lake	238	1304	5	2
+Wellington	134	2017	5	2
+Weston	411	1098	5	2
+Wood Heights	339	1837	4	2
+Brunswick	423	2870	5	2
+Adair	2501	1356	5	0
+Adel	2614	1983	6	0
+Afton	2027	1802	5	0
+Altoona	2644	2535	6	0
+Anita	2445	1235	5	0
+Ankeny	2730	2394	7	0
+Atlantic	2404	986	6	0
+Audubon	2718	1068	5	0
+Avoca	2477	662	5	0
+Baxter	2826	2848	5	0
+Bedford	1667	1279	5	0
+Bondurant	2701	2538	6	0
+Cambridge	2898	2471	5	0
+Carlisle	2501	2509	6	0
+Carson	2237	582	5	0
+Carter Lake	2291	82	6	0
+Chariton	2014	2693	6	0
+Clarinda	1740	962	6	0
+Clive	2603	2276	6	0
+Colfax	2678	2755	5	0
+Coon Rapids	2871	1323	5	0
+Corning	1990	1259	5	0
+Corydon	1757	2681	5	0
+Council Bluffs	2262	139	7	0
+Crescent	2365	142	4	0
+Creston	2059	1639	6	0
+Dallas Center	2684	2039	5	0
+De Soto	2532	1990	5	0
+Des Moines	2601	2391	8	0
+Dexter	2518	1774	4	0
+Dunlap	2854	399	5	0
+Earlham	2492	1876	5	0
+Elk Horn	2592	940	4	0
+Elkhart	2792	2478	5	0
+Essex	1834	692	5	0
+Exira	2591	1124	5	0
+Fontanelle	2290	1438	4	0
+Glenwood	2047	257	6	0
+Granger	2761	2176	5	0
+Greenfield	2305	1539	5	0
+Grimes	2688	2209	6	0
+Griswold	2235	863	5	0
+Guthrie Center	2677	1497	5	0
+Hamburg	1604	342	5	0
+Harlan	2653	674	6	0
+Hartford	2459	2595	5	0
+Huxley	2895	2399	5	0
+Indianola	2358	2443	6	0
+Johnston	2673	2302	7	0
+Knoxville	2321	2891	6	0
+Lamoni	1623	2066	5	0
+Lenox	1882	1438	5	0
+Leon	1740	2252	5	0
+Logan	2643	211	5	0
+Madrid	2877	2177	5	0
+Malvern	2003	415	5	0
+Manilla	2890	768	5	0
+Manning	2909	935	5	0
+Maxwell	2892	2600	5	0
+Melbourne	2941	2897	5	0
+Melcher-Dallas	2225	2759	5	0
+Milo	2292	2558	5	0
+Minden	2467	457	4	0
+Missouri Valley	2556	112	5	0
+Mitchellville	2669	2642	5	0
+Monroe	2522	2898	5	0
+Mount Ayr	1715	1765	5	0
+Murray	2042	2051	5	0
+Neola	2449	384	5	0
+Newton	2700	2952	6	0
+Norwalk	2476	2321	6	0
+Oakland	2309	603	5	0
+Osceola	2034	2234	6	0
+Panora	2692	1637	5	0
+Perry	2839	1893	6	0
+Pleasant Hill	2584	2480	6	0
+Pleasantville	2386	2731	5	0
+Polk City	2771	2287	6	0
+Prairie City	2599	2765	5	0
+Red Oak	2010	774	6	0
+Redfield	2589	1804	5	0
+Runnells	2511	2643	4	0
+Russell	1982	2801	4	0
+Saint Charles	2288	2191	4	0
+Saylorville	2679	2370	5	0
+Seymour	1683	2879	4	0
+Shelby	2516	550	4	0
+Shenandoah	1766	628	6	0
+Sidney	1748	353	5	0
+Slater	2878	2321	5	0
+Stanton	1982	896	4	0
+Stuart	2503	1681	5	0
+Tabor	1898	329	5	0
+Treynor	2233	387	5	0
+Underwood	2387	323	5	0
+Urbandale	2627	2288	7	0
+Van Meter	2532	2046	5	0
+Villisca	1930	1024	5	0
+Walnut	2477	778	5	0
+Waukee	2612	2115	6	0
+West Des Moines	2577	2289	7	0
+Windsor Heights	2598	2292	6	0
+Winterset	2331	1986	6	0
+Woodbine	2738	297	5	0
+Woodward	2857	2078	5	0
+Albany	1249	1669	5	2
+Bethany	1268	1972	5	2
+Burlington Junction	1446	934	4	2
+Fairfax	1339	607	4	2
+Grant City	1487	1589	5	2
+King City	1051	1476	5	2
+Maryville	1346	1128	6	2
+Milan	1202	2875	5	2
+Mound City	1131	768	5	2
+Princeton	1401	2419	5	2
+Rock Port	1411	483	5	2
+Stanberry	1218	1462	5	2
+Tarkio	1440	622	5	2
+Terre Haute	1439	2766	5	2
+Trenton	1079	2383	6	2
+Unionville	1477	2997	5	2
+Auburn	1393	161	5	3
+Bellevue	2137	109	7	3
+Falls City	1061	398	6	3
+Humboldt	1164	55	5	3
+Nebraska City	1677	141	6	3
+Omaha	2256	60	8	3
+Peru	1474	266	5	3
+Plattsmouth	2011	118	6	3
+Offutt Air Force Base	2120	79	6	3
+Lake Panorama	2711	1609	5	0

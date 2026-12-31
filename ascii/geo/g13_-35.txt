@@ -1,0 +1,107 @@
+Colorado	Nebraska	Wyoming
+Acres Green	557	104	5	0
+Aurora	729	168	8	0
+Bennett	759	573	5	0
+Black Forest	13	299	6	0
+Brighton	985	179	7	0
+Burlington	306	2731	5	0
+Byers	711	772	5	0
+Calhan	36	703	5	0
+Carriage Club	532	99	5	0
+Castle Pines	458	104	5	0
+Castle Rock	372	144	7	0
+Centennial	579	123	8	0
+Cherry Hills Village	642	41	6	0
+Commerce City	808	66	7	0
+Cottonwood	562	198	5	0
+Deer Trail	615	956	4	0
+Denver	739	15	9	0
+Derby	839	81	6	0
+Elizabeth	360	403	5	0
+Englewood	648	12	7	0
+Federal Heights	851	1	6	0
+Flagler	293	1933	4	0
+Foxfield	592	208	5	0
+Glendale	705	66	6	0
+Gleneagle	45	176	6	0
+Grand View Estates	544	179	4	0
+Greenwood Village	617	49	6	0
+Heritage Hills	543	121	4	0
+Highlands Ranch	554	31	7	0
+Hugo	136	1530	5	0
+Kiowa	347	536	5	0
+Limon	264	1308	5	0
+Lone Tree	552	114	6	0
+Meridian	540	155	5	0
+Monument	92	127	6	0
+Northglenn	886	13	7	0
+Palmer Lake	122	83	5	0
+Parker	519	239	7	0
+Perry Park	257	8	5	0
+Ponderosa Park	408	349	5	0
+Simla	142	916	4	0
+Stonegate	531	196	6	0
+Strasburg	738	677	5	0
+Stratton	303	2395	4	0
+The Pinery	455	266	6	0
+Thornton	868	28	8	0
+Todd Creek	978	127	6	0
+Welby	837	41	6	0
+Woodmoor	101	153	6	0
+Wray	1076	2777	5	0
+Akron	1161	1786	5	0
+Aristocrat Ranchettes	1109	238	5	0
+Ault	1582	268	5	0
+Brush	1259	1376	6	0
+Dacono	1085	61	6	0
+Eaton	1530	289	6	0
+Evans	1376	308	7	0
+Firestone	1112	63	6	0
+Fort Lupton	1085	187	6	0
+Fort Morgan	1250	1200	6	0
+Frederick	1099	63	6	0
+Gilcrest	1282	222	5	0
+Greeley	1423	291	8	0
+Haxtun	1641	2373	5	0
+Holyoke	1584	2698	5	0
+Hudson	1074	357	5	0
+Johnstown	1337	88	6	0
+Julesburg	1988	2736	5	0
+Keenesburg	1108	480	5	0
+Kersey	1387	438	5	0
+La Salle	1349	298	5	0
+Lochbuie	1007	284	6	0
+Log Lane Village	1271	1170	5	0
+Mead	1233	1	6	0
+Milliken	1329	145	6	0
+Pierce	1636	245	5	0
+Platteville	1215	177	5	0
+Severance	1524	149	5	0
+Sterling	1626	1792	6	0
+Timnath	1529	15	4	0
+Wiggins	1231	927	5	0
+Windsor	1477	99	7	0
+Yuma	1122	2275	5	0
+Bayard	2755	1676	5	1
+Bridgeport	2665	1901	5	1
+Chappell	2093	2529	5	1
+Gering	2826	1340	6	1
+Harrisburg	2556	1261	3	1
+Kimball	2236	1337	5	1
+Minatare	2809	1496	5	1
+Mitchell	2940	1191	5	1
+Morrill	2963	1074	5	1
+Oshkosh	2405	2656	5	1
+Scottsbluff	2867	1333	6	1
+Sidney	2143	2022	6	1
+Terrytown	2847	1338	5	1
+Cheyenne	2140	180	7	2
+Pine Bluffs	2182	931	5	2
+Ranchettes	2219	210	6	2
+South Greeley	2097	194	6	2
+Fox Farm-College	2112	215	5	2
+Aetna Estates	738	327	5	0
+Dove Valley	577	164	6	0
+Castle Pines North	472	105	6	0
+Cherry Creek	611	139	6	0
+Inverness	577	139	5	0

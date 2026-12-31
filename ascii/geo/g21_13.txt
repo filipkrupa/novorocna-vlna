@@ -1,0 +1,14 @@
+Arkhangelskaya
+Yemtsa	73	1333	5	0
+Yemetsk	472	2780	6	0
+Yagry	1594	810	7	0
+Severodvinsk	1558	830	8	0
+Samoded	608	1511	5	0
+Novodvinsk	1416	1817	7	0
+Lukovetskiy	1296	2921	5	0
+Kodino	720	645	5	0
+Kholmogory	1228	2651	6	0
+Katunino	1392	1627	5	0
+Arkhangel’sk	1546	1552	8	0
+Vas’kovo	1412	1464	5	0
+Isakogorka	1446	1653	7	0

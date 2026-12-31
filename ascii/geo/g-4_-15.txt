@@ -1,0 +1,40 @@
+Bahia	Piauí
+Várzea Branca	2761	2036	6	1
+São Raimundo Nonato	2985	2301	7	1
+São Lourenço do Piauí	2828	2458	6	1
+São Braz do Piauí	2936	2001	6	1
+Remanso	2378	2919	7	0
+Redenção do Gurguéia	2511	418	6	1
+Jurema	2778	1871	6	1
+Guaribas	2605	1307	6	1
+Fartura do Piauí	2518	2210	6	1
+Currais	2986	601	6	1
+Campo Alegre de Lourdes	2483	1990	7	0
+Caracol	2721	1670	6	1
+Morro Cabeça no Tempo	2274	1091	6	1
+Bonfim do Piauí	2831	2125	6	1
+Bom Jesus	2926	641	7	1
+Xique-Xique	1177	2272	7	0
+Uibaí	663	2867	6	0
+Itaguaçu da Bahia	987	2601	6	0
+Riacho Frio	1875	47	6	1
+Riachão das Neves	254	90	7	0
+Parnaguá	1773	361	6	1
+Morpará	441	1719	6	0
+Mansidão	1284	966	6	0
+Ipupiara	180	2386	6	0
+Pilão Arcado	1999	2520	7	0
+Santa Rita de Cássia	991	481	7	0
+Ibipeba	359	2989	6	0
+Gentio do Ouro	571	2497	6	0
+Curimatá	1964	694	6	1
+Central	864	2887	6	0
+Buritirama	1292	1369	7	0
+Brotas de Macaúbas	1	2374	6	0
+Barra do Mendes	190	2941	6	0
+Barra	911	1858	7	0
+Anísio de Abreu	2811	1954	6	1
+Avelino Lopes	1863	1051	6	1
+Sebastião Barros	1183	166	5	1
+Júlio Borges	1673	761	6	1
+Dirceu Arcoverde	2657	2566	6	1

@@ -1,0 +1,134 @@
+	Ahal	Balkan	Golestan	North Khorasan	Razavi Khorasan	Semnan
+Gāmīshlī Yelqī	988	549	5	3
+Bāghū Kenāreh	793	31	5	3
+Ebrāhīmābād-e ‘Olyā	415	1724	5	6
+Narāb	1015	1591	5	3
+‘Azīzābād	1541	1695	4	3
+Şūfīān	1472	1502	5	3
+Kesr Pīshkamar	1520	1622	5	3
+Yesāqī	829	242	6	3
+Now Deh-e Malek	883	652	5	3
+Marzan Kalāteh	876	597	5	3
+Qarah Qāshlī	897	174	5	3
+‘Alīābād-e Kenār Shahr	898	521	5	3
+‘Aţāābād	981	621	6	3
+Sarkhonkalāteh	891	569	6	3
+Tūrang Tappeh	937	588	4	3
+Sālī Kandeh	773	77	5	3
+Ālū Kalāteh	894	488	5	3
+Chahār Chenār	908	553	5	3
+Mīr Maḩalleh	907	608	5	3
+Ma‘şūmābād	900	543	5	3
+Jelīn	854	538	6	3
+Vāleshābād	862	626	5	3
+Toqor Tappeh	861	647	5	3
+Sangdevīn	997	857	6	3
+Moghān	376	957	5	6
+Rāhanjān	258	765	4	6
+Mīānābād	505	1038	4	6
+Āq Qāyeh	1275	1159	6	3
+Sārlī Makhtūm	1283	1217	5	3
+Īgder-e Pā’īn	1272	1285	5	3
+Tamer-e Qarah Qūzī	1498	1500	6	3
+Ney Tappeh	1031	958	5	3
+Ţāleqān Tappeh	1343	1344	5	3
+Balūchābād	1062	895	4	3
+Ḩālī Ākhūnd	1219	1030	5	3
+Tūtlī-ye Kūchak	1289	1229	5	3
+Polī Ḩājjī	1267	1190	5	3
+Moḩammad Qolī Ākhūnd	1284	1248	5	3
+Gomīshān	1072	77	6	3
+Shahrak-e Beheshtī	1164	968	5	3
+Khīvalī	1072	706	5	3
+Kord	1018	646	5	3
+Gadamābād	1259	1146	6	3
+Āzādshahr	1086	1172	7	3
+Yolmeh Khandān	1020	499	5	3
+Anbār Ālūm	1133	620	6	3
+Sankhvāst	1099	2852	5	4
+Rūyān	350	1002	6	6
+Rāmīān	1016	1141	6	3
+Qoroq	890	713	6	3
+Qānqarmeh	1013	506	5	3
+Qarnābād	822	592	5	3
+Qarah Moşallá	1559	2878	5	4
+Dībāj	427	224	6	6
+Pīshkamar	1530	1593	6	3
+Panj Peykar	949	160	5	3
+Now Deh-e Khāndūz	1076	1263	5	3
+Negīnshahr	1139	1164	6	3
+Najaf	1572	2896	5	4
+Marāveh Tappeh	1904	1956	0	3
+Mollā Ḩasan	1548	2896	5	4
+Mīnūdasht	1230	1372	7	3
+Mazīnān	309	2816	5	5
+Meyami	411	1650	6	6
+Kord Kūy	793	112	7	3
+Korang	1222	1769	5	6
+Korand	1959	1517	6	3
+Khājeh Nafas	994	95	6	3
+Khartūt	1923	2660	4	4
+Khān Bebīn	1012	988	6	3
+Kerīk	1577	2950	5	4
+Sīmīn Shahr	1014	230	6	3
+Kalāleh	1379	1493	7	3
+Jazan	209	395	5	6
+Jājarm	950	2380	7	4
+Ḩaq ol Khvājeh	1149	1990	5	6
+Ḩājjī Qūshān	1428	1361	6	3
+Gūkjeh	1510	1538	5	3
+Gorgān	843	444	8	3
+Gonbad-e Kāvūs	1250	1167	8	3
+Gerī Dowjī	1080	726	5	3
+Garmeh	987	2289	0	4
+Gālīkesh	1273	1434	7	3
+Fāẕelābād	898	750	7	3
+Shahrud	418	976	8	6
+Dowzeyn	1126	1579	6	3
+Dehmollā	275	762	5	6
+Dāvarzan	351	2875	0	5
+Dasht	1306	2009	5	4
+Dāmghān	168	343	7	6
+Basţām	485	1000	6	6
+Bandar-e Torkaman	901	72	7	3
+Bālā Jāddeh	759	177	5	3
+Āshkhāneh	1562	2921	7	4
+Āqābād	1300	1242	6	3
+Amīrīyeh	28	140	5	6
+'Alī Ābād-e Katūl	910	867	7	3
+Abarsenj	582	920	5	6
+Yolmeh Sālīān	1185	733	6	3
+Zīārat	709	478	5	3
+Moḩammadābād	896	432	6	3
+Āq Qalā	1014	455	7	3
+Jūdāneh	382	1509	5	6
+Ebrāhīmābād-e Soflá	423	1712	4	6
+Etrek	1662	764	6	2
+Ýuwangala	2445	2500	5	2
+Ýartygala	2162	2238	5	2
+Tutlygala	2408	2728	5	2
+Gyzylbaýyr	2220	1653	5	2
+Näre	2449	2359	4	2
+Gyzylymam	2147	2040	5	2
+Kuruždeý	2341	2742	5	2
+Könegümmez	2384	2958	5	1
+Hojagala	2711	2340	5	2
+Hojagala	2252	2810	5	2
+Könekesir	2220	2925	5	2
+Gyzylarbat	2977	2278	7	2
+Magtymguly	2436	2284	6	2
+Janahyr	2973	2227	5	2
+Duzlydepe	2302	2745	5	2
+Durdyhan	2383	2738	4	2
+Çukurýurt	2231	2894	4	2
+Bugdaýly	2494	378	5	2
+Ak	2147	2119	5	0
+Ajyýap	1420	158	6	2
+Garadepe	2032	34	6	2
+Gamyşlyja	2393	17	5	2
+Gögerendag	2883	332	5	2
+Şahman	2406	461	5	2
+Gargyly	2240	2833	4	2
+Garakel	2428	2332	5	2
+Sakgar	2432	2394	5	2
+Ýankel	2429	2359	5	2

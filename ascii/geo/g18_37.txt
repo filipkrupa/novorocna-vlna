@@ -1,0 +1,5 @@
+Buryatiya Republic
+Severomuysk	2177	2570	6	0
+Novyy Uoyan	2157	706	6	0
+Bagdarin	444	2587	6	0
+Yanchukan	2251	1798	4	0

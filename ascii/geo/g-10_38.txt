@@ -1,0 +1,9 @@
+Western Australia
+Yalgoo	1656	2683	4	0
+Northampton	1650	638	5	0
+Mullewa	1460	1512	4	0
+Morawa	787	2008	4	0
+Kalbarri	2290	165	5	0
+Geraldton	1221	615	7	0
+Dongara	762	927	5	0
+Port Denison	726	921	5	0

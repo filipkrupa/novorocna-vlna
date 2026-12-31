@@ -1,0 +1,58 @@
+Buenos Aires	Cordoba	Santa Fe
+Wenceslao Escalante	2828	231	5	1
+Villa Mugueta	2689	1945	5	2
+Villa Constitución	2772	2670	7	2
+Chañar Ladeado	2675	963	6	2
+Villa Cañás	1996	1393	6	2
+Venado Tuerto	2254	1033	7	2
+Veinticinco de Mayo	568	2828	7	0
+Vedia	1502	1458	6	0
+Tres Algarrobos	804	226	5	0
+Trenque Lauquen	27	267	7	0
+San Nicolás de los Arroyos	2666	2789	8	0
+Salto	1708	2746	7	0
+Rufino	1738	289	6	2
+Rojas	1802	2266	7	0
+Ramallo	2515	2994	7	0
+Alfredo Demarchi	708	1594	5	0
+Pergamino	2109	2425	7	0
+Pérez Millán	2230	2906	6	0
+Pehuajó	189	1101	7	0
+Nueve de Julio	556	2115	7	0
+Monte Maíz	2796	399	6	1
+Melincué	2339	1543	0	2
+Mechita	930	2593	5	0
+María Teresa	1988	1086	6	2
+Lincoln	1132	1471	7	0
+La Cesira	2046	23	5	1
+Laborde	2845	143	6	1
+Junín	1406	2054	7	0
+Juan Bautista Alberdi	1561	1188	5	0
+Isla Verde	2761	597	6	1
+Guatimozín	2536	562	5	1
+Gobernador Gálvez	2970	2360	7	2
+Germania	1423	952	5	0
+Los Toldos	1000	1961	6	0
+General Pinto	1236	1108	0	0
+General Baldissera	2878	696	5	1
+General Arenales	1697	1693	0	0
+Firmat	2541	1517	6	2
+Cruz Alta	2992	1192	6	1
+Corral de Bustos	2716	814	6	1
+Colón	2103	1901	7	0
+Chivilcoy	1103	2981	7	0
+Chacabuco	1358	2529	7	0
+Cavanagh	2522	661	5	1
+Casilda	2955	1836	7	2
+Carlos Tejedor	608	580	6	0
+Carlos Casares	378	1635	7	0
+Canals	2438	115	6	1
+Camilo Aldao	2873	905	6	1
+Bragado	884	2510	7	0
+Arroyo Seco	2846	2488	7	2
+Arrecifes	1937	2897	7	0
+Arias	2360	597	6	1
+Florentino Ameghino	1156	533	6	0
+Alejo Ledesma	2395	376	5	1
+Alberti	968	2720	6	0
+América	502	26	6	0

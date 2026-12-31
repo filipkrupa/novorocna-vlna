@@ -1,0 +1,16 @@
+Newfoundland and Labrador
+Bloomfield	383	102	4	0
+Bonavista	650	885	5	0
+Catalina	517	919	5	0
+Centreville-Wareham-Trinity	1011	111	5	0
+Clarenville	167	35	6	0
+Clarenville-Shoal Harbour	181	30	5	0
+Dover	867	35	4	0
+Lethbridge	367	135	4	0
+Lumsden	1300	402	4	0
+Musgrave Harbour	1450	35	5	0
+Musgravetown	406	112	4	0
+New-Wes-Valley	1150	435	5	0
+Old Perlican	80	993	4	0
+Trinity Bay North	522	929	5	0
+George's Brook-Milton	221	37	5	0

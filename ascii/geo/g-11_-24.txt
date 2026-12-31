@@ -1,0 +1,41 @@
+Coquimbo Region	San Juan	Valparaiso
+Tamberías	1541	2578	0	1
+Rodeo	2790	2867	6	1
+Las Flores	2678	2795	5	1
+Iglesia	2589	2776	5	1
+Calingasta	1666	2579	5	1
+Barreal	1350	2528	6	1
+Vicuña	2965	1287	7	0
+Santa María	253	1343	6	2
+San Felipe	250	1274	7	2
+San Esteban	201	1419	6	2
+Salamanca	1221	1036	6	0
+Rinconada de Los Andes	167	1312	6	2
+Quintero	214	468	7	2
+Quillota	117	751	7	2
+Putaendo	374	1282	6	2
+Punitaqui	2166	741	6	0
+Puchuncaví	274	585	6	2
+Petorca	748	1065	5	2
+Papudo	492	556	6	2
+Panquehue	229	1164	6	2
+Paiguano	2971	1483	6	0
+Ovalle	2399	801	7	0
+Olmué	4	809	6	2
+Nogales	283	767	6	2
+Monte Patria	2305	1042	6	0
+Los Vilos	1087	500	6	0
+Los Andes	166	1402	7	2
+Llaillay	160	1044	7	2
+La Ligua	548	769	7	2
+La Cruz	173	774	6	2
+La Calera	213	802	7	2
+Illapel	1367	830	7	0
+Hijuelas	202	854	6	2
+Concón	78	484	7	2
+Combarbalá	1821	997	6	0
+Catemu	367	967	6	2
+Canela	1417	1150	6	0
+Calle Larga	145	1374	6	2
+Cabildo	569	928	7	2
+Andacollo	2766	915	6	0

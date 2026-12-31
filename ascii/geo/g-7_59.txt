@@ -1,0 +1,7 @@
+Central	Eastern	Western
+Suva	2863	1425	7	0
+Sigatoka	2857	507	6	2
+Navua	2777	1170	6	0
+Levuka	2933	2317	6	1
+Lami	2889	1409	7	0
+Nasinu	2929	1513	7	0

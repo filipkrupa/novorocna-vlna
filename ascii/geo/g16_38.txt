@@ -1,0 +1,30 @@
+East Aimak	Inner Mongolia	Zabaykalskiy (Transbaikal) Kray
+Adun Chulu	443	2184	0	1
+Hulun	649	2945	0	1
+A’ershan	701	2926	0	1
+E’erdun Wula	927	2766	0	1
+Ke’erlun	164	1857	0	1
+Hangwula	469	2462	0	1
+Dalai	1127	2971	0	1
+Saihan Tala	354	2165	0	1
+Alatan'molezhen	664	2811	0	1
+Tsagaanders	50	367	0	0
+Sümiyn Bulag	1133	883	0	0
+Sergelen	567	83	0	0
+Hulstay	433	867	0	0
+Halhgol	183	900	5	0
+Ereencav	1881	1725	2	0
+Dashbalbar	1546	403	0	0
+Choibalsan	73	533	7	0
+Sherlovaya Gora	2534	2318	6	2
+Olovyannaya	2946	1576	6	2
+Nizhniy Tsasuchey	2511	1125	5	2
+Mirnaya	2756	2053	5	2
+Guney	2514	556	5	2
+Dauriya	1926	2845	6	2
+Budulan	2557	913	5	2
+Borzya	2391	2534	7	2
+Yasnogorsk	2873	1696	6	2
+Kusocha	2703	1640	5	2
+Urtuyskiy	2727	1967	4	2
+Yasnaya	2828	1803	6	2

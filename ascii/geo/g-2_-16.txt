@@ -1,0 +1,65 @@
+Maranhão	Pará	Tocantins
+Vitorino Freire	1712	2754	7	0
+Viana	2780	2996	7	0
+Santa Inês	2333	2620	7	0
+Pio XII	2168	2847	7	0
+Pindaré-Mirim	2392	2657	7	0
+Penalva	2706	2826	7	0
+Paulo Ramos	1552	2759	7	0
+Montes Altos	167	933	6	0
+Monção	2508	2749	7	0
+Matinha	2899	2966	7	0
+Lago da Pedra	1440	2868	7	0
+João Lisboa	552	599	7	0
+Itaipava do Grajaú	857	2211	0	0
+Itaguatins	231	517	6	2
+Imperatriz	474	508	8	0
+Grajaú	181	1861	7	0
+Cajari	2679	2989	6	0
+Buritirana	408	985	0	0
+Bom Lugar	1628	2966	6	0
+Barra do Corda	494	2757	7	0
+Axixá do Tocantins	386	231	0	2
+Amarante do Maranhão	433	1258	7	0
+Altamira do Maranhão	1834	2535	6	0
+Augustinópolis	531	111	0	2
+Sampaio	652	127	6	2
+São Miguel do Tocantins	448	422	6	2
+Maurilândia do Tocantins	47	494	5	2
+Açailândia	1053	495	8	0
+Alto Alegre do Pindaré	2329	2153	7	0
+Arame	1114	1995	7	0
+Axixá do Tocantins	384	214	6	2
+Bom Jesus das Selvas	1516	1147	7	0
+Buritirama	407	982	6	0
+Cidelândia	826	218	6	0
+Dom Eliseu	1715	495	7	1
+Governador Newton Bello	2574	2324	6	0
+Itinga do Maranhão	1550	474	7	0
+Jenipapo dos Vieiras	629	2364	6	0
+Marajá do Sena	1376	2548	6	0
+Praia Norte	607	189	6	2
+Ribamar Fiquene	70	616	6	0
+Santa Luzia	2037	2342	7	0
+São Francisco do Brejão	877	614	6	0
+São João do Carú	2446	1744	6	0
+São Raimundo do Doca Bezerra	895	2923	6	0
+Senador La Rocque	558	709	6	0
+Sítio Novo	122	1301	6	0
+Sítio Novo do Tocantins	400	359	6	2
+Ulianópolis	2258	505	7	1
+Zé Doca	2725	2342	7	0
+Olho d’Água das Cunhãs	1861	2881	6	0
+Governador Edison Lobão	255	636	6	0
+Igarapé do Meio	2361	2811	6	0
+Bom Jardim	2457	2391	7	0
+Tufilândia	2327	2365	6	0
+Bela Vista do Maranhão	2259	2749	6	0
+Brejo de Areia	1669	2415	6	0
+Lagoa Grande do Maranhão	1009	2614	6	0
+Buriticupu	1679	1545	7	0
+Dom Eliseu	1703	448	0	1
+Lago do Junco	1394	2946	6	0
+Satubinha	1962	2762	6	0
+Itingá do Pará	1563	461	0	1
+Davinópolis	474	609	6	0

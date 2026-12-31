@@ -1,0 +1,128 @@
+Goiás	Minas Gerais	São Paulo
+Vargem Bonita	673	1634	5	1
+Uberaba	1252	68	8	1
+Três Ranchos	2646	218	5	0
+Tiros	1996	2036	6	1
+Tapiraí	1112	1980	5	1
+Tapira	1078	1177	6	1
+Serra do Salitre	1889	1310	6	1
+Serra da Saudade	1562	2204	5	1
+São Tomás de Aquino	216	902	6	1
+São Sebastião do Paraíso	83	1009	7	1
+São José da Bela Vista	407	360	6	2
+São José da Barra	282	1689	6	1
+São Joaquim da Barra	419	145	7	2
+São João Batista do Glória	359	1494	6	1
+São Gotardo	1689	1951	7	1
+São Gonçalo do Abaeté	2662	2167	6	1
+Santo Antônio do Monte	913	2706	7	1
+Santana do Jacaré	102	2869	6	1
+Santa Juliana	1691	475	6	1
+Sales Oliveira	228	162	6	2
+Sacramento	1135	560	7	1
+Romaria	2117	414	5	1
+Rio Paranaíba	1806	1753	6	1
+Rifaina	919	579	6	2
+Ribeirão Corrente	543	410	6	2
+Restinga	397	517	6	2
+Quartel Geral	1726	2443	5	1
+Presidente Olegário	2582	1582	6	1
+Pratinha	1249	1622	5	1
+Pratápolis	255	1139	6	1
+Piumhi	535	2042	7	1
+Pimenta	516	2201	6	1
+Doresópolis	713	2097	5	1
+Perdizes	1647	707	6	1
+Perdigão	1047	2916	6	1
+Pedrinópolis	1772	538	5	1
+Pedregulho	743	523	6	2
+Pedra do Indaiá	742	2791	6	1
+Patrocínio Paulista	361	718	6	2
+Patrocínio	2056	1008	7	1
+Patos de Minas	2421	1482	8	1
+Passos	281	1390	8	1
+Pains	629	2339	6	1
+Paineiras	2100	2466	6	1
+Ouvidor	2766	161	6	0
+Orlândia	280	113	7	2
+Nuporanga	269	248	6	2
+Nova Ponte	1848	325	6	1
+Morada Nova de Minas	2396	2643	6	1
+Monte Carmelo	2275	501	7	1
+Moema	1157	2589	6	1
+Medeiros	1004	1774	6	1
+Matutina	1777	2031	6	1
+Martinho Campos	1668	2763	6	1
+Luz	1199	2314	6	1
+Leandro Ferreira	1282	2975	5	1
+Lagoa Formosa	2221	1593	6	1
+Lagoa da Prata	977	2456	7	1
+Lagamar	2822	1193	6	1
+Jeriquara	689	411	6	2
+Japaraíba	859	2497	6	1
+Ituverava	661	219	7	2
+Itirapuã	359	781	6	2
+Itaú de Minas	261	1248	6	1
+Itapecerica	527	2874	7	1
+Iraí de Minas	2016	539	6	1
+Indianópolis	1961	83	6	1
+Ilicínea	64	2167	6	1
+Iguatama	826	2289	6	1
+Igarapava	962	253	7	2
+Ibiraci	538	878	6	1
+Ibiá	1522	1461	7	1
+Guimarânia	2156	1207	6	1
+Guará	572	176	6	2
+Cristais Paulista	595	582	6	2
+Guapé	238	2083	6	1
+Grupiara	2506	278	5	1
+Franca	461	599	8	2
+Formiga	536	2574	7	1
+Estrela do Sul	2254	307	6	1
+Estrela do Indaiá	1478	2212	5	1
+Douradoquara	2569	391	5	1
+Dores do Indaiá	1537	2398	6	1
+Delfinópolis	656	1146	6	1
+Cruzeiro da Fortaleza	2054	1326	5	1
+Cristais	124	2481	6	1
+Córrego Fundo	551	2445	6	1
+Córrego Danta	1176	2096	5	1
+Coromandel	2527	800	7	1
+Conquista	1063	458	6	1
+Claraval	599	715	6	1
+Cedro do Abaeté	1852	2289	5	1
+Catalão	2834	54	8	0
+Cássia	417	1078	6	1
+Cascalho Rico	2424	123	5	1
+Carmo do Rio Claro	28	1881	7	1
+Carmo do Paranaíba	1999	1684	7	1
+Capitólio	385	1950	6	1
+Capetinga	384	946	6	1
+Candeias	233	2724	6	1
+Campos Altos	1304	1829	6	1
+Campo Belo	103	2723	7	1
+Camacho	375	2843	5	1
+Buritizal	809	292	6	2
+Brodowski	9	341	7	2
+Bom Despacho	1264	2748	7	1
+Biquinhas	2217	2498	5	1
+Batatais	109	415	7	2
+Bambuí	994	2023	7	1
+Arcos	718	2461	7	1
+Araxá	1407	1059	8	1
+Araújos	1052	2834	6	1
+Arapuá	1966	1844	5	1
+Aramina	910	214	6	2
+Alpinópolis	136	1612	6	1
+Água Rasa	567	2833	7	1
+Aguanil	58	2607	6	1
+Abaeté	1840	2554	7	1
+Abadia dos Dourados	2514	597	6	1
+Davinópolis	2847	438	5	0
+Delta	1023	229	6	1
+Fortaleza de Minas	151	1282	5	1
+Santa Rosa da Serra	1470	2034	5	1
+São Roque de Minas	755	1634	6	1
+São Sebastião do Oeste	724	2995	6	1
+Três Marias	2794	2758	7	1
+Varjão de Minas	2622	1968	6	1

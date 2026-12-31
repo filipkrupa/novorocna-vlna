@@ -1,0 +1,929 @@
+Cagayan Valley	Central Luzon	Cordillera	Ilocos
+Zaragoza	449	796	7	1
+Yeban Norte	2022	1942	5	0
+Vizal Santo Niño	29	905	5	1
+Vizal San Pablo	62	900	5	1
+Villaviciosa	2438	626	5	2
+Villa Verde	1599	1188	0	0
+Villasis	902	588	7	3
+Villarosa	550	750	5	2
+Villa Isla	770	867	5	1
+Villa Aglipay	466	453	6	1
+Vigan	2575	387	7	3
+Victoria	578	682	0	1
+Vargas	593	487	5	1
+Uyong	1050	121	5	3
+Urdaneta	976	571	8	3
+Urbiztondo	823	329	6	3
+Upig	26	992	5	1
+Upi	2083	1835	6	0
+Unzad	919	539	5	3
+Umiray	221	1411	6	1
+Umingan	900	798	6	3
+Umanday Centro	938	215	6	3
+Ugad	2308	1800	5	0
+Ugac Sur	2613	1716	5	0
+Uddiawan	1559	1151	5	0
+Tupang	2905	1641	5	0
+Tumauini	2277	1809	5	0
+Tuguegarao	2616	1723	8	0
+Tuding	1411	642	6	2
+Tublay	1543	610	5	2
+Tubao	1348	412	0	3
+Tuba	1317	549	0	2
+Tuao	2736	1456	5	0
+Tuao	1588	1258	6	0
+Topdac	1555	712	5	2
+Tondol	1310	13	5	3
+Tondod	718	968	5	1
+Tombod	932	567	5	3
+Tocok	750	300	5	3
+Tococ East	825	426	5	3
+Tobuan	1056	110	5	3
+Toboy	1027	637	5	3
+Tinglayan	2276	1162	0	2
+Tinang	376	653	6	1
+Tikiw	312	861	5	1
+Telbang	1172	61	5	3
+Telabastagan	119	608	7	1
+Tebag East	981	467	5	3
+Tayum	2617	654	5	2
+Tayug	1027	743	6	3
+Tayabo	835	1031	6	1
+Tartaro	167	1017	6	1
+Tarlac City	480	598	8	1
+Tariji	521	614	5	1
+Tanudan	2296	1238	0	2
+Tanolong	804	414	5	3
+Tandoc	959	329	5	3
+Tamorong	2333	433	5	3
+Tamayo	877	285	6	3
+Talugtug	778	811	6	1
+Taloy	1333	500	5	2
+Taloy	924	396	5	3
+Talospatang	917	441	5	3
+Tal I Mun Doc	212	685	6	1
+Talavera	588	919	7	1
+Talang	25	838	5	1
+Talaga	384	589	6	1
+Taguing	2946	1755	5	0
+Tagudin	1936	444	7	3
+Tadian	1996	820	5	2
+Tacadang	1726	641	5	2
+Tabuating	392	941	6	1
+Tabon	271	913	5	1
+Tablac	2541	606	5	2
+Tablac	2216	454	5	3
+Tabiog	2564	745	5	2
+Tabio	1850	800	5	2
+Tabaan	1300	517	5	2
+Suyo	1976	525	6	3
+Suso	2359	461	5	3
+Sumabnit	1030	583	6	3
+Sula	457	396	5	1
+Sugpon	1843	516	0	3
+Sudipen	1906	462	0	3
+Suklayin	757	1550	6	1
+Subusub	1227	495	6	3
+Sual	1067	94	6	3
+Soyung	1700	1665	6	0
+Soledad	428	984	6	1
+Solano	1519	1181	7	0
+Solana	2653	1691	7	0
+Sison	1174	515	6	3
+Sinilian First	693	459	6	1
+Sindon	2060	2015	5	0
+Sinamar	1900	1567	6	0
+Sinait	2866	458	5	3
+Sinait	537	585	5	1
+Simimbaan	2119	1581	5	0
+Simanu Sur	2485	1834	5	0
+Sillawit	1873	1759	5	0
+Sigay	2083	600	5	3
+Siempre Viva	2229	1633	6	0
+Siclong	581	1224	5	1
+Sibul	800	1000	5	1
+Sibul	169	1062	6	1
+Sappaac	2512	651	5	2
+Sapang Buho	590	1125	5	1
+Sapang	703	525	6	1
+Sao-Atan	2574	620	5	2
+San Vicente	2597	374	0	3
+San Vicente	292	655	6	1
+San Vicente	213	819	6	1
+Santo Tomas	2400	1765	5	0
+Santo Tomas	1280	379	0	3
+Santo Tomas	750	962	6	1
+Santo Tomas	33	800	0	1
+Santo Rosario	645	861	6	1
+Santo Rosario	434	890	6	1
+Santo Niño	2886	1569	6	0
+Santo Niño	334	626	5	1
+Santol	1772	460	0	3
+Santol	162	567	8	1
+Santo Domingo	2635	411	0	3
+Santo Domingo	2160	1752	5	0
+Santo Domingo	587	877	0	1
+Santo Domingo	73	757	5	1
+Santo Cristo	338	593	6	1
+Santo Cristo	297	890	6	1
+Santiago	2294	445	0	3
+Santiago	1688	1549	8	0
+Santa Rosa	424	938	6	1
+Santa Rosa	368	617	6	1
+Santa Rita	619	870	5	1
+Santa Monica	358	720	6	1
+Santa Maria	2466	1752	6	0
+Santa Maria	2366	481	5	3
+Santa Maria	1952	445	7	3
+Santa Maria	981	700	0	3
+Santa Maria	644	426	5	1
+Santa Maria	523	793	6	1
+Santa Maria	87	770	5	1
+Santa Lucia	2117	453	5	3
+Santa Lucia	482	775	6	1
+Santa Lucia	368	486	6	1
+Santa Lucia	210	1006	5	1
+Santa Juliana	328	429	5	1
+Santa Ines West	557	464	6	1
+Santa Ignacia	617	436	6	1
+Santa Fe	1160	938	0	0
+Santa Fe	10	210	5	1
+Santa Cruz	2086	452	5	3
+Santa Cruz	308	853	5	1
+Santa Catalina	2597	359	0	3
+Santa Barbara	1001	402	6	3
+Santa Barbara	385	796	6	1
+Santa Ana	95	767	7	1
+Santa	2486	435	5	3
+San Sebastian	2623	364	5	3
+San Roque	261	652	5	1
+San Roque	9	938	6	1
+San Ricardo	596	973	5	1
+San Ramon	2413	708	6	2
+San Quintin	2542	520	0	2
+San Quintin	985	813	0	3
+Sonquil	988	391	5	3
+San Pedro Apartado	837	565	5	3
+San Pedro	2200	1883	5	0
+San Patricio	98	729	5	1
+Lloren	1333	433	6	3
+San Nicolas	1070	762	0	3
+San Nicolas	584	677	6	1
+San Nicolas	42	794	5	1
+San Narciso	14	80	7	1
+San Miguel	2550	733	5	2
+San Miguel	444	599	6	1
+San Miguel	142	976	7	1
+San Mateo	2138	1745	5	0
+San Mateo	1882	1587	6	0
+San Mateo	200	795	6	1
+San Mariano	1983	2014	6	0
+San Mariano	321	876	6	1
+San Manuel	2024	1636	6	0
+San Manuel	1065	669	0	3
+San Manuel	799	609	0	1
+San Manuel	491	665	6	1
+San Luis	1965	1828	5	0
+San Luis	721	1520	0	1
+San Luis	40	788	7	1
+Sanlibo	917	550	5	3
+San Leonardo	363	964	7	1
+San Juan	2742	458	5	3
+San Juan	2683	732	0	2
+San Juan	2406	1747	5	0
+San Juan	1669	341	0	3
+San Juan	290	65	6	1
+San Juan	23	677	5	1
+Malino	127	674	6	1
+San Jose	2893	1871	6	0
+San Jose	2150	1600	6	0
+Tabacao	650	941	5	1
+San Jose	33	783	6	1
+San Jacinto	1073	438	6	3
+San Jacinto	545	670	5	1
+Laug	47	751	5	1
+San Isidro	2465	603	0	2
+San Isidro	1733	1617	0	0
+San Isidro	235	641	6	1
+San Isidro	21	820	6	1
+San Ildefonso	2622	397	0	3
+San Ildefonso	81	941	7	1
+San Guillermo	1725	1810	6	0
+San Gabriel	1676	403	6	3
+San Gabriel First	767	457	5	3
+San Francisco	629	436	5	1
+San Francisco	356	840	7	1
+San Fernando	1616	317	7	3
+San Fernando	1389	1132	5	0
+San Fernando	34	684	8	1
+San Felipe	826	598	5	1
+San Felipe Old	501	908	5	1
+Poblacion, San Felipe	62	70	6	1
+San Fabian	1123	406	0	3
+San Fabian	596	907	5	1
+San Eugenio	1360	357	5	3
+San Esteban	2330	445	0	3
+San Emilio	2226	612	0	3
+Sandiat Centro	2073	1638	6	0
+San Cristobal	554	767	5	1
+San Clemente	712	359	5	1
+San Casimiro	553	781	5	1
+San Carlos	545	893	5	1
+San Carlos	40	763	5	1
+San Bernardo	2405	1752	5	0
+San Basilio	33	584	6	1
+San Antonio	2630	604	5	2
+San Antonio	2273	1791	5	0
+San Antonio	1350	1109	5	0
+San Antonio	306	856	7	1
+San Antonio	286	672	5	1
+San Antonio	153	688	5	1
+San Anton	348	920	6	1
+San Andres	719	778	5	1
+San Alejandro	561	849	5	1
+Sampaloc	817	867	5	1
+Samon	935	651	5	3
+Salvacion I	840	916	5	1
+Salinungan Proper	1869	1615	6	0
+Salinas	1369	1019	5	0
+Salcedo	2155	539	0	3
+Salcedo	857	600	5	1
+Salapungan	134	928	6	1
+Sagunto	1201	515	5	3
+Sagud-Bahley	1117	391	6	3
+Saguday	1543	1564	6	0
+Sagana	569	1152	5	1
+Sagada	2084	900	5	2
+Sadsadan	1933	867	5	2
+Sadanga	2165	1017	0	2
+Sablan	1493	495	5	2
+Sabangan	2004	923	0	2
+Roxas	2119	1620	6	0
+Rosario	1230	486	0	3
+Rosales	894	633	7	3
+Rizal	2849	1347	0	0
+Liwan	2519	1632	6	2
+Rizal	1719	1555	5	0
+Rizal	712	1106	7	1
+Rissing	1875	434	5	3
+Rimus	1876	397	6	3
+Reina Mercedes	1985	1827	6	0
+Real	809	345	5	3
+Ramos West	1698	1614	5	0
+Ramos	665	641	6	1
+Ramon	1784	1535	7	0
+Rajal Norte	445	863	6	1
+Ragan Norte	2323	1774	6	0
+Quirino	2156	670	0	3
+Quirino	2133	1700	0	0
+Quintong	956	322	5	3
+Quinarayan	2444	472	5	3
+Quibal	2716	1811	5	0
+Quezon	2313	1607	6	0
+Quezon	1500	1267	6	0
+Quezon	551	815	6	1
+Putlod	371	868	5	1
+Puro Pinget	2680	359	6	3
+Porais	755	1043	5	1
+Purac	252	17	5	1
+Pura	625	648	6	1
+Puncan	907	991	6	1
+Pulung Santol	46	562	6	1
+Pulungmasle	0	558	6	1
+Pulo	246	928	6	1
+Pugo	1322	467	5	3
+Puelay	887	574	6	3
+Pudoc	1922	424	5	3
+Pudoc North	2610	369	5	3
+Pozorrubio	1111	544	0	3
+Potia	1850	1483	0	2
+Porac	71	542	7	1
+Pulot	2734	712	5	2
+Polong Norte	903	421	5	3
+Polong	977	201	5	3
+Poitan	1904	1081	5	2
+Pogonsili	820	260	5	3
+Plaridel	659	1020	5	1
+Pio	47	519	7	1
+Pinukpuk	2617	1400	0	2
+Pinoma	1874	1707	5	0
+Pinili	2952	528	5	3
+Pindangan Centro	861	551	6	3
+Pinambaran	202	978	5	1
+Piñahan	627	1062	5	1
+Pilig	2343	1774	5	0
+Pilar	2416	595	0	2
+Pidigan	2570	590	5	2
+Piat	2791	1478	6	0
+Pias	345	1075	6	1
+Pias	17	562	5	1
+Peñarrubia	2565	652	0	2
+Peñaranda	351	1004	7	1
+Peñablanca	2633	1781	5	0
+Payocpoc Sur	1494	328	6	3
+Pau	28	724	5	1
+Patucannay	2607	626	5	2
+Patpata Segundo	2183	433	5	3
+Patoc	2460	706	4	2
+Patayac	963	423	5	3
+Pata	2715	1502	5	0
+Pasil	2383	1133	6	2
+Pasibi West	859	379	5	3
+Parista	854	928	5	1
+Parioc Segundo	2175	466	5	3
+Paringao	1572	324	6	3
+Paracelis	2267	1467	6	2
+Papaya	320	836	7	1
+Pantabangan	811	1144	6	1
+Panlinlang	183	700	5	1
+Paniqui	669	581	8	1
+Pangpang	939	309	5	3
+Pangascasan	1117	87	5	3
+Panganiban	1008	775	5	3
+Pangal Sur	1600	1670	5	0
+Pando	394	685	5	1
+Pandacaqui	172	655	7	1
+Pance	688	620	6	1
+Panan	213	27	5	1
+Panabingan	377	765	5	1
+Palusapis	683	863	5	1
+Palguyod	1123	520	5	3
+Paldit	1167	533	5	3
+Palayan City	541	1085	7	1
+Palacpalac	1131	531	5	3
+Paitan Este	1085	32	5	3
+Paitan Norte	833	741	5	1
+Pagsanahan Norte	2919	446	5	3
+Pagala	2570	711	5	2
+Padapada	552	516	5	1
+Paco Roman	660	1088	5	1
+Olea	862	494	5	3
+Oaqui	1858	412	5	3
+Nueva Era	2916	664	0	3
+Ninoy	860	248	5	3
+Nilombot	1031	437	6	3
+Nieves	328	949	6	1
+Nibaliw Central	1128	403	6	3
+Navatat	850	391	5	3
+Natubleng	1696	781	5	2
+Natonin	2109	1276	0	2
+Natividad	1044	799	6	3
+Nattapian	2675	1703	6	0
+Narvacan	2418	475	5	3
+Nangalisan	1434	478	5	2
+Nancamarinan	675	536	5	1
+Nancalobasaan	934	843	5	3
+Nampicuan	731	625	6	1
+Namboongan	1303	376	5	3
+Nambalan	599	460	5	1
+Nama	1141	543	5	3
+Nalsian Norte	845	451	5	3
+Naguilian	2023	1837	6	0
+Naguilian	1534	397	0	3
+Naguilayan	1003	291	6	3
+Naguelguel	1006	264	5	3
+Nagtipunan	1217	1600	6	0
+Nagsaing	981	338	6	3
+Nagrumbuan	1900	1710	5	0
+Nagpandayan	601	769	5	1
+Nagbukel	2447	525	6	3
+Murcia	404	609	6	1
+Muñoz East	2158	1614	6	0
+Muñoz	716	903	7	1
+Mungo	2724	1471	6	0
+Mozzozzin Sur	2457	1746	5	0
+Moriones	461	466	5	1
+Moncada	735	574	0	1
+Monamon	1883	883	6	2
+Minuri	1532	1855	5	0
+Minien East	977	481	6	3
+Minante Segundo	1902	1762	6	0
+Minanga Norte	2452	1785	5	0
+Minanga Norte	2760	1729	5	0
+Minallo	1987	1854	5	0
+Mexico	65	720	7	1
+Mayantoc	620	377	6	1
+Maturanoc	657	792	6	1
+Maticmatic	986	452	5	3
+Matayumtayum	517	710	5	1
+Masipi West	2379	1839	5	0
+Masaya Sur	1500	1747	6	0
+Masalipit	148	1037	5	1
+Maria Aurora	797	1474	6	1
+Marawa	417	838	6	1
+Mapolopolo	881	374	5	3
+Mapaniqui	107	923	6	1
+Mapandan	1025	455	6	3
+Mapalad	451	1084	5	1
+Mapalacsiao	428	653	6	1
+Maoay	2497	633	5	2
+Manibaug Pasig	96	564	7	1
+Mangatarem	787	292	6	3
+Mangaldan	1070	403	7	3
+Manga	2701	1860	5	0
+Mangga	250	909	5	1
+Mandili	179	877	6	1
+Mankayan	1863	783	6	2
+Manaring	2173	1903	5	0
+Manaoag	1044	486	7	3
+Manacsac	595	791	5	1
+Manabo	2433	705	0	2
+Mamonit	587	396	5	1
+Mambog	314	30	5	1
+Maluno Sur	1999	1964	5	0
+Maluid	549	653	5	1
+Maloma	114	64	6	1
+Mallig	2213	1611	0	0
+Maligaya	675	889	6	1
+Malibong East	847	327	5	3
+Malawa	958	278	5	3
+Malasiqui	920	414	0	3
+Malasin	1804	1784	5	0
+Malasin	1305	1106	5	0
+Malanay	1009	409	6	3
+Malacampa	643	411	6	1
+Malabago	982	359	5	3
+Maguinao	22	934	5	1
+Maguilling	2770	1498	5	0
+Magtangol	758	916	5	1
+Magtaking	985	183	6	3
+Magsingal	2685	424	6	3
+Magsaysay	2308	1778	0	0
+Magdalena	1952	1665	5	0
+Magallanes	1020	739	5	3
+Magalang	215	660	7	1
+Magalalag	2577	1735	5	0
+Maddela	1341	1685	6	0
+Maddarulug Norte	2607	1677	5	0
+Macray	2603	626	5	2
+Macayug	1094	432	5	3
+Macatbong	505	1079	5	1
+Macarse	425	775	5	1
+Macarcarmay	2567	674	5	2
+Macapsing	678	1132	5	1
+Macalva Norte	1349	387	5	3
+Macalong	1014	659	6	3
+Mabusag	2926	498	5	3
+Mabini	2099	1735	6	0
+Mabini	600	983	6	1
+Mabilog	395	666	5	1
+Mabilbila Sur	2507	441	5	3
+Mabilao	1154	425	5	3
+Mabilang	675	488	5	1
+Mabasa	1321	1126	5	0
+Mabalacat City	223	571	8	1
+Mababanaba	497	461	6	1
+Lusong	1867	442	5	3
+Kabayan	1624	840	0	2
+Lupao	879	898	6	1
+Lungog	2465	478	5	3
+Lunec	954	489	5	3
+Luna	1970	1729	5	0
+Luna	1853	376	0	3
+Lucap	1190	2	6	3
+Lubuagan	2355	1175	5	2
+Lubong	2575	649	5	2
+Luba	2318	695	0	2
+Lourdes	19	851	5	1
+Longos	1107	397	5	3
+Lomboy	493	717	5	1
+Loqueb Este	945	446	6	3
+Lobong	1081	470	5	3
+Loacan	1550	667	6	2
+Llanera	664	1018	6	1
+Lipcan	2580	623	5	2
+Linmansangan	830	296	6	3
+Lingtan	2614	627	5	2
+Lingey	2444	887	4	2
+Lingayen	1022	232	7	3
+Ligaya	509	1287	6	1
+Lidlidda	2269	521	0	3
+Licuan	2609	906	0	2
+Licab	544	763	6	1
+Libas	878	316	5	3
+Lepa	884	451	6	3
+Leones East	1363	392	5	3
+Lennec	684	734	5	1
+Layugan	2504	706	5	2
+Laya	2473	1468	6	2
+Lawang Kupang	348	858	5	1
+Laur	586	1183	6	1
+La Trinidad	1455	588	8	2
+Larion Alto	2631	1761	5	0
+Lapi	2716	1898	5	0
+La Paz	2675	686	5	2
+La Paz	1911	1668	6	0
+La Paz	441	729	7	1
+Lanna	2696	1700	5	0
+Langiden	2577	564	5	2
+Lanat	792	605	5	1
+Lamut	1649	1225	6	2
+Lambakin	372	861	5	1
+Lallayug	2707	1442	5	0
+Laguit Centro	947	190	6	3
+Lagayan	2721	707	5	2
+Lagawe	1800	1119	6	2
+Lagasit	993	794	5	3
+Lagangilang	2613	736	0	2
+Labrador	1028	144	5	3
+Labney	1103	466	5	3
+Labayug	1153	566	5	3
+Labaan	2444	826	4	2
+Kinakin	1908	1100	5	2
+Kibungan	1695	655	6	2
+Kiangan	1776	1086	0	2
+Kayapa	1359	887	0	0
+Kasibu	1317	1296	0	0
+Kapangan	1575	597	0	2
+Jones	1557	1703	6	0
+Jaen	328	919	7	1
+Itogon	1364	677	7	2
+Isla	895	301	5	3
+Iraga	2701	1655	6	0
+Ineangan	1318	1093	5	0
+Inabaan Sur	1263	478	5	3
+Ilagan	2149	1889	8	0
+Iguig	2751	1736	5	0
+Iba	454	410	6	1
+Hungduan	1836	1005	6	2
+Hapao	1880	1016	5	2
+Halog West	1367	415	5	3
+Dolores	95	529	6	1
+Hacienda	936	179	5	3
+Guiset East	1067	683	7	3
+Guinsadan	1964	868	6	2
+Guimba	661	768	7	1
+Guiling	843	615	5	3
+Gueset	950	633	5	1
+Gregorio del Pilar	2130	612	0	3
+Gohang	1925	1052	5	2
+Gerona	607	598	7	1
+General Tinio	351	1048	7	1
+General Mamerto Natividad	602	1052	6	1
+General Luna	731	1179	5	1
+Gayaman	1014	308	6	3
+Gappal	1836	1822	5	0
+Gapan	307	946	8	1
+Gamu	2050	1836	6	0
+Gammad	2710	1744	5	0
+Gambang	1750	783	5	2
+Galimuyod	2184	472	0	3
+Gadu	2629	1611	5	0
+Gabon	1014	369	5	3
+Gabaldon	452	1339	6	1
+Furao	2035	1797	5	0
+Fuerte	2534	370	5	3
+Estrella	750	1033	6	1
+Estipona	590	638	6	1
+Estefania	2800	1723	5	0
+Estacion	699	608	6	1
+Espiritu	2981	657	5	3
+Esperanza East	2023	1684	5	0
+Esmeralda	867	715	5	3
+Entablado	287	863	6	1
+Enrile	2560	1697	6	0
+Eden	2038	1598	5	0
+Echague	1705	1676	6	0
+Dupax del Sur	1284	1090	7	0
+Dupax Del Norte	1308	1106	7	0
+Dumpay	883	389	6	3
+Dumarais	435	692	5	1
+Dumabato	1317	1700	5	0
+Dulig	1002	169	5	3
+Doyong	972	354	5	3
+Dorongan Punta	815	323	6	3
+Don Pedro	885	430	5	3
+Doña Remedios Trinidad	0	1083	5	1
+Domampot	1000	650	6	3
+Domalanoan	1003	212	6	3
+Dolores	2648	709	5	2
+Dodan	2641	1794	5	0
+Ducligan	2439	803	4	2
+Divisoria	2523	1774	5	0
+Dingalan	390	1393	6	1
+Dinalongan	1140	1957	0	1
+Diliman Primero	25	952	6	1
+Dilan	1088	521	6	3
+Digdig	949	978	5	1
+Diffun	1590	1506	0	0
+Dicamay	1756	2004	5	0
+Dicabisagan	2082	2416	5	0
+Dibuluan	1519	1765	5	0
+Diaz	846	835	6	3
+Diamantina	1918	1627	5	0
+Diadi	1726	1359	6	0
+Del Pilar	36	699	7	1
+Del Carmen	5	534	6	1
+Dassun	2745	1711	6	0
+Darapidap	2200	418	5	3
+Daragutan	2000	2033	5	0
+Danglas	2701	656	0	2
+Dangdangla	2599	632	5	2
+Damortis	1241	406	5	3
+Damag	2007	1314	5	2
+Dalupirip	1326	724	5	2
+Dalipey	1800	717	5	2
+Ducligan	1911	1117	5	2
+Dalaoig	2949	1715	5	0
+Dagupan	2700	1504	5	0
+Dagupan	1043	333	8	3
+Dagup	1637	446	5	3
+Daguioman	2451	915	5	2
+Cuyapo	782	665	6	1
+Cut-cut Primero	483	586	6	1
+Culubasa	144	652	5	1
+Cullalabo del Sur	2103	1704	6	0
+Cosili East	2584	654	5	2
+Corrooy	1796	445	5	3
+Cordon	1674	1466	6	0
+Conversion	898	1128	5	1
+Conner	2796	1328	5	2
+Concepcion	444	801	6	1
+Concepcion	325	657	8	1
+Concepcion	221	831	5	1
+Comillas Norte	1959	747	5	3
+Comillas	398	700	6	1
+Collago	2753	726	5	2
+Cervantes	1991	736	5	3
+Cayanga	1115	399	5	3
+Cawayan Bugtong	634	777	5	1
+Cavite	678	770	5	1
+Cauayan	1935	1772	0	0
+Cauayan	151	672	6	1
+Caterman	2217	424	5	3
+Catablan	976	495	6	3
+Caronoan West	1263	446	5	3
+Carriedo	1031	755	5	3
+Carranglan	961	1064	6	1
+Carusucan	966	636	6	3
+Carmen	886	600	6	3
+Carmen	447	827	5	1
+Carig	2659	1744	5	0
+Cardona	572	590	5	1
+Caramutan	921	610	6	3
+Capulaan	905	537	5	3
+Capas	331	590	8	1
+Capandanan	959	695	5	3
+Caoayan	2562	397	5	3
+Cantoria	1844	404	5	3
+Candon	2195	452	6	3
+Candating	151	818	6	1
+Candaba	96	827	7	1
+Ganapi	2202	1865	5	0
+Canaoalan	1029	296	6	3
+Canan Norte	910	478	5	3
+Camiling	687	413	7	1
+Camias	167	974	6	1
+Cambulo	1952	1128	5	2
+Camaley	997	301	5	3
+Cama Juan	392	768	5	1
+Calumpang	174	1025	6	1
+Calomboyan	947	303	5	3
+San Isidro	443	726	6	1
+Calsib	847	264	5	3
+Calongbuyan	2165	427	5	3
+Calingcuan	333	583	5	1
+Calinaoan Malasin	2352	1741	5	0
+Calibutbut	115	598	6	1
+Calibungan	598	724	5	1
+Calepaan	1020	619	6	3
+Calayaan	567	514	5	1
+Calasiao	1011	360	8	3
+Calantas	19	518	6	1
+Calantac	2909	1723	5	0
+Calancuasan Norte	801	641	5	1
+Calamagui East	2488	1768	5	0
+Calaba	2618	616	6	2
+Calaba	300	874	6	1
+Cafe	337	706	5	1
+Cabuloan	2593	608	5	2
+Cabulay	1746	1498	5	0
+Cabugao	2793	458	6	3
+Cabog	315	1370	5	1
+Cabittaogan	2578	359	5	3
+Cabiao	249	855	7	1
+Cabayaoasan	663	551	5	1
+Cabatuan	1957	1669	0	0
+Cabarroguis	1511	1521	6	0
+Cabannungan Second	2125	1851	5	0
+Cabangan	158	57	5	1
+Cabanatuan City	486	966	8	1
+Cabalitian	1088	792	5	3
+Cabalaoangan	983	783	5	3
+Cabagan	2428	1770	7	0
+Caba	1432	345	6	3
+Butubut Norte	1803	434	5	3
+Butigui	2115	1433	5	2
+Busilak	1477	1124	5	0
+Burgos	2332	495	0	3
+Burgos	2089	1703	6	0
+Burgos	1825	1733	5	0
+Burgos	1519	463	0	3
+Burgos	1072	1050	6	1
+Burgos	729	572	7	1
+Burgos	495	405	5	1
+Bunol	667	834	5	1
+Bunhian	1981	1315	5	2
+Bundoc	486	717	6	1
+Bulualto	221	953	5	1
+Bulu	2333	1767	5	0
+Bulog	960	402	6	3
+Buliwao	1483	1233	5	0
+Buliran Segundo	267	867	5	1
+Buliran	546	960	5	1
+Bulaon	83	663	8	1
+Bularit	568	622	5	1
+Bulalacao	1836	808	5	2
+Buguias	1723	828	6	2
+Bugbog	2561	696	5	2
+Bugallon	953	216	6	3
+Buensuseso	193	673	6	1
+Buenlag	830	511	5	3
+Buenlag	627	582	5	1
+Bued	837	650	5	3
+Bucay	2540	719	5	2
+Botolan	290	25	7	1
+Botao	917	417	5	3
+Bontoc	2087	977	7	2
+Boñgalon	1000	159	5	3
+Bongabon	632	1145	7	1
+Bone South	1245	996	6	0
+Bolo	995	165	5	3
+Bolingit	959	350	5	3
+Boliney	2408	781	5	2
+Bolaoit	932	431	5	3
+Bokod	1489	831	0	2
+Bogtong	755	329	6	3
+Bocos	1926	1057	5	2
+Bobon Second	657	381	6	1
+Bobonan	1135	527	5	3
+Bitag Grande	2902	1850	6	0
+Bintawan	1576	1188	6	0
+Binmaley	1032	269	7	3
+Binguang	2459	1795	5	0
+Binday	1128	452	5	3
+Binalonan	1050	593	6	3
+Bilad	737	433	5	1
+Bicos	660	1041	6	1
+Bibiclat	522	862	6	1
+Bical Norte	815	435	5	3
+Betwagan	2083	967	5	2
+Besao	2095	858	5	2
+Benito Soliven	1982	1960	6	0
+Belance	1183	1250	5	0
+Bayombong	1481	1150	7	0
+Bayaoas	834	265	5	3
+Bayambang	813	456	8	3
+Bayabas	1450	517	5	2
+Bautista	784	498	5	3
+Bauko	1990	867	0	2
+Bauang	1531	333	7	3
+Bauan	2723	1680	6	0
+Battung	2723	1459	5	0
+Batitang	400	803	5	1
+Batasan Bata	144	941	6	1
+Batal	1688	1601	6	0
+Bataquil	1155	528	5	3
+Batad	1933	1136	5	2
+Basista	852	398	5	3
+Basing	985	268	5	3
+Barucboc Norte	2259	1606	5	0
+Baro	999	674	5	3
+Barlig	2037	1104	6	2
+Barangobong	878	548	5	3
+Baquero Norte	716	554	6	1
+Bantog	1009	693	6	3
+Bantay	2585	389	7	3
+Bantay	2438	758	5	2
+Banquero	2023	1778	5	0
+Bangued	2608	638	7	2
+Bangbangcag	2571	738	5	2
+Bangbangar	2608	605	5	2
+Bangar	1894	424	6	3
+Bangao	1821	840	6	2
+Banganan	1314	1054	5	0
+Bangad	2495	1777	5	0
+Bangad	502	1028	6	1
+Bangaan	1911	1150	5	2
+Banayoyo	2233	483	0	3
+Banaue	1914	1062	5	2
+Bañacao	2626	601	5	2
+Bambang	1387	1107	7	0
+Bamban	675	332	5	1
+Bamban	274	567	7	1
+Baluyot	796	461	5	3
+Balutu	299	692	5	1
+Balungao	898	688	0	3
+Baloy	805	774	5	1
+Balogo	990	283	5	3
+Baloc	643	885	6	1
+Balingueo	958	410	5	3
+Balingcanaway	482	685	6	1
+Balibago	162	595	6	1
+Balite	645	642	6	1
+Baler	759	1561	0	1
+Balbalan	2441	1202	5	2
+Balayang	550	694	5	1
+Balaoang	663	515	5	1
+Balaoan	1822	404	5	3
+Bakun	1790	663	0	2
+Bail	1287	400	5	3
+Bai	2733	748	5	2
+Bahay Pare	32	881	6	1
+Bagumbayan	2723	1447	6	0
+Bagulin	1608	439	5	3
+Baguio	1416	593	8	2
+Baguinge	1778	1106	5	2
+Bagong Tanza	1983	1611	5	0
+Bagong-Sikat	480	1307	5	1
+Bagabag	1607	1254	0	0
+Baggabag B	1506	1190	7	0
+Badoc	2927	476	6	3
+Bacundao Weste	915	477	5	3
+Baculongan	1800	833	6	2
+Bakulong	538	638	5	1
+Bactad Proper	978	610	5	3
+Bacsay	621	343	5	1
+Bacolor	0	652	0	1
+Bacnotan	1722	353	5	3
+Bacnor East	2034	1704	5	0
+Bacnar	886	344	6	3
+Bacag	930	582	6	3
+Bacabac	725	428	5	1
+Babo-Pangulo	83	517	6	1
+Awallan	2924	1913	5	0
+Aurora	1991	1637	6	0
+Atulayan	2665	1694	6	0
+Atok	1584	699	5	2
+Asingan	1005	669	6	3
+Arminia	436	564	5	1
+Aritao	1298	1034	6	0
+Aringay	1394	355	7	3
+Arenas	170	686	6	1
+Arayat	150	770	7	1
+Anulid	826	488	5	3
+Antipolo	618	1190	5	1
+Antagan Segunda	2283	1872	6	0
+Angeles City	150	583	8	1
+Angatel	806	343	5	3
+Angadanan	1755	1748	6	0
+Angad	2585	626	5	2
+Anao	729	625	0	1
+Anao	142	691	6	1
+Anambongan	866	389	5	3
+Anaba	1915	1150	4	2
+Amulung	2836	1724	5	0
+Amucao	464	686	5	1
+Ampusungan	1780	725	5	2
+Amlimay	1694	837	5	2
+Amganad	1891	1071	5	2
+Ambuclao	1483	750	5	2
+Ambasing	2072	899	5	2
+Amagbagan	1091	523	5	3
+Amacalan	582	611	5	1
+Alua	312	894	6	1
+Almendras	276	699	5	1
+Almaguer North	1350	1093	5	0
+Allangigan Primero	2174	492	5	3
+Alilem	1886	530	0	3
+Alicia	1779	1697	7	0
+Alibago	2117	1867	6	0
+Aliaga	500	843	7	1
+Alfonso Castañeda	801	1305	6	0
+Alcala	2902	1656	6	0
+Alcala	847	524	6	3
+Alac	988	806	5	3
+Alabug	2733	1468	5	0
+Akle	48	1073	5	1
+Aguilar	888	238	6	3
+Actangao	2571	629	5	2
+Agoo	1323	367	0	3
+Agoo	1083	100	7	3
+Aglipay	1489	1645	7	0
+Aggugaddah	2700	1802	5	0
+Agbannawag	2376	1548	5	2
+Agbannawag	679	1083	6	1
+Afusing Centro	2853	1627	5	0
+Acli	123	645	5	1
+Accusilian	2748	1463	5	0
+Acao	1526	376	6	3
+Abut	2354	1601	5	0
+Abang	2519	721	4	2
+Balas	50	586	5	1
+Magliman	35	664	5	1
+Motrico	414	677	5	1
+San Pascual	502	667	5	1
+Santo Niño	237	712	5	1
+Del Pilar	696	1086	5	1
+Ibung	1609	1186	6	0
+Santa Rosa	2586	608	5	2
+Cosili West	2583	643	5	2
+Siblong	2550	715	5	2
+Labon	2546	718	5	2
+Banglolao	2533	715	4	2
+Pakiling	2516	707	5	2
+Tubo	2267	736	0	2
+Tabuk	2415	1442	8	2
+Alaska	1381	337	5	3
+Galonogon	1966	1354	5	2

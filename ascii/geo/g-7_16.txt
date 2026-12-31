@@ -1,0 +1,11 @@
+Alaotra Mangoro	Atsinanana	Vatovavy Region
+Toamasina	2851	1402	8	1
+Vatomandry	1670	978	6	1
+Sahavato	400	333	7	2
+Nosy Varika	417	533	7	2
+Moramanga	2051	230	7	0
+Marolambo	950	117	7	1
+Mahanoro	1100	800	7	1
+Didy	2883	533	7	0
+Andovoranto	2046	1109	6	1
+Ampasimanolotra	2183	1067	7	1

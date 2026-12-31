@@ -1,0 +1,5 @@
+Aqmola	Karaganda	Kostanay	Ulytau Region
+Ulytau	655	1006	5	3
+Arkalyk	2250	904	7	2
+Shubarköl	882	2807	5	1
+Tasty-Taldy	2728	620	4	0

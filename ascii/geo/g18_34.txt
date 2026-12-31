@@ -1,0 +1,9 @@
+Irkutsk Oblast
+Zheleznogorsk-Ilimskiy	2577	2130	7	0
+Vidim	2409	1111	5	0
+Ust’-Uda	174	1029	6	0
+Shestakovo	2492	1960	5	0
+Khrebtovaya	2703	2249	5	0
+Bereznyaki	2937	1585	5	0
+Balagansk	6	1052	6	0
+Sayansk	113	178	7	0

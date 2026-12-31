@@ -1,0 +1,176 @@
+Kedah	Kelantan	Krabi	Nakhon Si Thammarat	Narathiwat	Pattani	Perlis	Phatthalung	Satun	Songkhla	Surat Thani	Trang	Yala
+Padang Mat Sirat	354	734	6	0
+Ayer Hangat	421	822	6	0
+Kuah	326	843	7	0
+Kampung Oran	465	1246	6	6
+Kampung Titi Tinggi	637	1263	6	6
+Kampung Chuping	501	1256	6	6
+Alor Janggus	174	1312	5	0
+Kampung Asun	333	1333	6	0
+Kangar	441	1199	7	6
+Bukit Kayu Hitam	517	1419	6	0
+Changloon	434	1431	6	0
+Kodiang	396	1308	6	0
+Kuala Perlis	400	1133	6	6
+Padang Sira	362	1340	5	0
+Kuala Sanglang	261	1196	5	0
+Jitra	268	1422	7	0
+Kepala Batas	204	1408	6	0
+Kuala Kedah	100	1300	6	0
+Langgar	148	1432	6	0
+Alor Setar	121	1360	8	0
+Tokai	29	1407	7	0
+Kangkong	0	1345	6	0
+Sintok	442	1523	6	0
+Kuala Nerang	258	1613	6	0
+Pokok Sena	171	1519	7	0
+Rantau Panjang	22	2977	5	1
+Padang Besar	383	1300	6	0
+Kampong Wang Tepus	250	1483	5	0
+Titi Gajah	202	1393	5	0
+Telaga Mas	167	1467	5	0
+Tebengau	46	1331	6	0
+Kampong Tajar	100	1417	6	0
+Sungai Baharu	164	1334	5	0
+Lepai	83	1367	5	0
+Kampung Pering	376	1336	6	0
+Pengkalan Kundor	78	1360	6	0
+Kampung Pengkalan Gelong	193	1383	5	0
+Kampung Padang Lalang	164	1310	6	0
+Padang Hang	206	1302	6	0
+Kampung Lubok Merbau	20	1729	5	0
+Limbong	133	1417	5	0
+Kampung Jerlun	214	1266	6	0
+Derga	121	1389	6	0
+Kampong Bukit Tinggi	200	1433	4	0
+Anak Bukit	184	1378	6	0
+Alor Merah	167	1383	6	0
+Kampung Kilim	406	850	6	0
+Kampung Bukit Hantu	363	783	5	0
+Kampung Baru Ulu Melaka	352	788	6	0
+Kampung Kok	368	683	6	0
+Kuala Teriang	364	715	5	0
+Lengkuas	28	1382	5	0
+Kampung Alor Mengkudu	88	1392	7	0
+Gunong	190	1341	6	0
+Simpang Empat	27	1396	6	0
+Kampung Hutan Arau	429	1282	7	6
+Pantai Cenang	294	728	6	0
+Tanjung Rhu	452	820	5	0
+FELCRA Lubek Sireh	650	1224	5	6
+Ban Yan Yao	2420	796	4	3
+Tham Phannara	2420	395	6	3
+Nopphitam	2722	749	0	3
+Lam Thap	2072	292	0	2
+Yan Ta Khao	1386	667	0	11
+Wiang Sa	2636	367	6	10
+Wang Wiset	1736	399	0	11
+Trang	1556	611	7	11
+Thung Yai	2301	366	0	3
+Thung Song	2165	680	7	3
+Tha Sala	2667	931	0	3
+Tha Phae	790	970	0	8
+Sikao	1572	345	0	11
+Si Banphot	1721	884	0	7
+Ron Phibun	2179	854	7	3
+Phrom Khiri	2523	823	0	3
+Phrasaeng	2568	248	0	10
+Phipun	2560	607	0	3
+Palian	1172	686	0	11
+Nakhon Si Thammarat	2433	967	8	3
+Na Bon	2262	595	0	3
+Lan Saka	2371	806	0	3
+La-ngu	885	788	0	8
+Kong Ra	1403	950	0	7
+Ko Lanta	1534	86	6	2
+Khlong Thom	1938	145	0	2
+Khian Sa	2843	199	0	10
+Khao Phanom	2265	51	0	2
+Kantang	1405	516	6	11
+Huai Yot	1789	635	6	11
+Chawang	2426	505	6	3
+Chai Buri	2462	76	6	10
+Thung Wa	1110	756	0	8
+Ban Na San	2800	364	7	10
+Ban Na Doem	2884	310	0	10
+Bang Khan	2027	474	0	3
+Ban Ao Makham	568	625	5	8
+Na Mom	959	1557	6	9
+Ban Mai	1204	1545	7	9
+Thepha	829	1964	0	9
+Bacho	517	2651	0	4
+Yi-ngo	403	2706	0	4
+Yaring	866	2369	7	5
+Yarang	760	2293	0	5
+Yala	540	2281	7	12
+Yaha	480	2132	0	12
+Than To	167	2180	0	12
+Tamot	1339	1112	0	7
+Ban Su-ngai Pa Di	72	2872	6	4
+Su-ngai Kolok	30	2966	7	4
+Songkhla	1199	1595	7	9
+Si Sakhon	231	2500	0	4
+Satun	623	1067	7	8
+Sathing Phra	1473	1439	0	9
+Sai Buri	701	2617	6	5
+Sadao	639	1423	7	9
+Saba Yoi	617	1952	0	9
+Rueso	394	2518	0	4
+Rattaphum	1135	1256	0	9
+Ranot	1778	1321	7	9
+Ra-ngae	297	2728	6	4
+Raman	479	2424	0	12
+Phatthalung	1618	1078	7	7
+Pa Bon	1269	1170	0	7
+Pattani	868	2250	7	5
+Panare	862	2491	0	5
+Pak Phayun	1342	1317	0	7
+Pak Phanang	2351	1202	7	3
+Nong Chik	844	2178	6	5
+Na Thawi	742	1691	0	9
+Narathiwat	426	2823	7	4
+Mayo	719	2410	0	5
+Mai Kaen	610	2667	0	5
+Krasae Sin	1615	1328	0	9
+Khuan Niang	1191	1354	0	9
+Khuan Khanun	1735	1009	0	7
+Khuan Kalong	845	1071	0	8
+Khuan Don	788	1078	0	8
+Khok Pho	731	2096	0	5
+Khao Chaison	1461	1134	0	7
+Krong Pi Nang	411	2274	0	12
+Su-ngai Padi	86	2880	0	4
+Ka Bang	415	2055	0	12
+Cho-airong	226	2811	0	4
+Hua Sai	2044	1306	6	3
+Hat Yai	1008	1477	8	9
+Chian Yai	2169	1145	0	3
+Cha-uat	1968	1000	0	3
+Chanae	99	2694	0	4
+Chana	915	1740	0	9
+Ban Nang Sata	266	2265	0	12
+Mae Lan	661	2240	0	5
+Khlong Hoi Khong	899	1389	0	9
+Kapho	560	2534	0	5
+Bang Klam	1090	1411	0	9
+Bang Kaeo	1429	1178	0	7
+Thung Yang Daeng	618	2427	0	5
+Saladan	1613	37	6	2
+Ban Asin Mittraphap	489	2103	4	12
+Ta Lo Wow	702	665	5	8
+Son	627	617	5	8
+Pante Malakar	684	644	5	8
+Manang	999	922	0	8
+Ratsada	1975	634	0	11
+Phra Phrom	2339	901	0	3
+Chulabhorn	2076	869	0	3
+Chang Klang	2371	562	0	3
+Chaloem Phra Kiat	2177	1036	0	3
+Srinagarindra	1570	944	0	7
+Hat Samran	1240	576	0	11
+Ban I Sing	561	2491	4	12
+Ban Na Saton	2099	1306	6	3
+Ban Sai Khao	2057	1205	6	3
+Singhanakhon	1239	1553	0	9
+Pa Phayom	1840	918	0	7
+Na Yong	1562	695	0	11

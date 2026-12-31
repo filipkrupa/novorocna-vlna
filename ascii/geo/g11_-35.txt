@@ -1,0 +1,40 @@
+New Mexico	Texas
+Clovis	1405	1795	7	0
+Dexter	197	627	5	0
+Fort Sumner	1472	754	5	0
+Hagerman	115	673	5	0
+Logan	2365	1589	5	0
+Melrose	1430	1368	4	0
+Midway	295	549	5	0
+Mosquero	2777	1043	3	0
+Portales	1186	1666	6	0
+Roswell	394	475	7	0
+Santa Rosa	1939	318	5	0
+Tatum	257	1682	5	0
+Texico	1389	1949	5	0
+Tucumcari	2172	1273	6	0
+Amherst	1010	2585	4	1
+Bovina	1514	2117	5	1
+Brownfield	181	2726	6	1
+Bushland	2192	2935	5	1
+Channing	2684	2670	4	1
+Dimmitt	1551	2688	6	1
+Earth	1233	2589	5	1
+Farwell	1383	1962	5	1
+Friona	1642	2276	6	1
+Hart	1385	2884	5	1
+Hartley	2886	2603	4	1
+Hereford	1815	2601	6	1
+Levelland	587	2622	6	1
+Littlefield	917	2675	6	1
+Meadow	337	2793	4	1
+Morton	725	2241	5	1
+Muleshoe	1226	2276	6	1
+Olton	1183	2865	5	1
+Plains	189	2172	5	1
+Sudan	1068	2476	5	1
+Sundown	456	2511	5	1
+Vega	2243	2572	5	1
+Wolfforth	506	2991	6	1
+Anton	811	2836	5	1
+Cannon Air Force Base	1397	1676	5	0

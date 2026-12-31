@@ -1,0 +1,10 @@
+Aktobe	Orenburg Oblast
+Temir	1143	127	5	0
+Shubarshi	580	183	6	0
+Kandyagash	1469	419	7	0
+Khromtau	2252	1436	7	0
+Embi	830	1150	6	0
+Badamsha	2562	1277	6	0
+Aktobe	2280	207	8	0
+Algha	1899	328	0	0
+Dombarovskiy	2758	2539	6	1

@@ -1,0 +1,20 @@
+Wyoming
+Bar Nunn	914	1657	5	0
+Buffalo	2348	1301	6	0
+Casper	867	1687	7	0
+Dayton	2875	738	5	0
+Douglas	760	2618	6	0
+Evansville	860	1732	5	0
+Gillette	2291	2498	7	0
+Glenrock	861	2128	5	0
+Hartrandt	887	1652	4	0
+Mills	841	1634	6	0
+Ranchester	2909	837	5	0
+Sheridan	2797	1044	6	0
+Sleepy Hollow	2233	2573	5	0
+Story	2575	1113	5	0
+Washakie Ten	2096	91	4	0
+Worland	2017	45	6	0
+Wright	1751	2508	5	0
+Vista West	867	1565	5	0
+Antelope Valley-Crestview	2225	2526	5	0

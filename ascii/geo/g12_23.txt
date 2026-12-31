@@ -1,0 +1,68 @@
+Badakhshan	Baghlan	Gorno-Badakhshan	Khatlon Province	Kunduz	Republican Subordination	Takhar
+Zaybāk	529	2344	0	0
+Yangī Qal‘ah	1466	611	6	6
+Bāzār-e Tashkān	882	1277	0	0
+Taloqan	736	535	7	6
+Shahrān	980	1739	0	0
+Rustāq	1126	830	7	6
+Qal‘ah-ye Kūf	2041	1473	0	0
+Nūsay	2444	1804	0	0
+Nahrīn	65	133	7	1
+Māymay	2409	2038	0	0
+Mashhad	817	1102	0	0
+Kuran wa Munjan	29	1773	0	0
+Khwājah Ghār	1066	421	0	6
+Deh Khwāhān	1890	1219	0	0
+Khānaqāh	626	537	0	6
+Khanabad	683	113	7	4
+Kalafgān	772	945	0	6
+Jurm	865	1834	7	0
+Ḩāfiz̧ Moghul	1056	1401	0	0
+Ghurayd Gharamē	522	1791	0	0
+Fayzabad	1117	1580	7	0
+Farkhār	573	858	6	6
+Dasht-e Qal‘ah	1154	444	7	6
+Dasht-e Archī	1133	167	6	4
+Darqad	1384	453	0	6
+Darāyim	867	1383	0	0
+Chīchkah	1070	298	6	4
+Chākarān	911	2069	0	0
+Chāh Āb	1398	815	0	6
+Būrkah	222	150	0	1
+Bahārak	1003	1907	7	0
+Ārt Khwājah	1086	480	6	6
+Ashkāsham	683	2533	6	0
+Āfāqī	662	351	0	6
+Ţāqchah Khānah	619	628	0	6
+March	1528	1448	0	0
+Zīrakī	1592	1558	0	0
+Pas Pul	1474	1616	0	0
+Yovon	2314	38	6	3
+Hulbuk	1805	645	7	3
+Vanj	2371	2455	5	2
+Tavildara	2695	1484	6	5
+Sovet	2047	588	6	3
+Shŭrobod	1841	1049	0	3
+Sarikhosor	2539	831	6	3
+Rŭshon	1945	2557	6	2
+Roshtqal’a	1258	2826	0	2
+Roghun	2783	871	6	5
+Panj	1236	99	6	3
+Farkhor	1492	404	7	3
+Vahdat	2556	14	7	5
+Obigarm	2717	709	6	5
+Norak	2389	323	6	3
+Moskva	1661	628	0	3
+Mŭ’minobod	2107	1032	6	3
+Kŭlob	1915	785	8	3
+Darband	2868	966	5	5
+Khovaling	2342	975	0	3
+Khorugh	1490	2553	7	2
+Qalaikhumb	2454	1789	5	2
+Ishqoshim	725	2613	7	2
+Fayzobod	2547	320	0	5
+Danghara	2096	340	7	3
+Chubek	1615	705	7	3
+Baljuvon	2308	677	0	3
+Roghun	2693	737	0	5
+Avzikent	1803	277	6	3

@@ -1,0 +1,30 @@
+New South Wales
+Wuuluman	450	2083	5	0
+Wongarbon	667	1759	5	0
+Wellington	444	1945	6	0
+Wee Waa	2773	2440	5	0
+Warren	1298	834	5	0
+Walgett	2975	1116	5	0
+Trundle	75	711	4	0
+Trangie	969	983	5	0
+Rylstone	200	2969	5	0
+Peak Hill	276	1191	5	0
+Nyngan	1436	194	5	0
+Narromine	769	1241	6	0
+Narrabri	2675	2783	6	0
+Mudgee	406	2587	6	0
+Montefiores	467	1933	4	0
+Mendooran	1177	2122	4	0
+Kandos	142	2968	5	0
+Gulgong	637	2532	5	0
+Gilgandra	1288	1663	5	0
+Geurie	599	1830	5	0
+Gulargambone	1665	1473	4	0
+Eulomogo	733	1683	5	0
+Dunedoo	984	2387	5	0
+Dubbo	757	1605	7	0
+Coonamble	2046	1389	5	0
+Coonabarabran	1723	2279	5	0
+Coolah	1172	2716	5	0
+Binnaway	1448	2379	4	0
+Baradine	2051	2069	5	0

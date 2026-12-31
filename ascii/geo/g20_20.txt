@@ -1,0 +1,8 @@
+Khanty-Mansia	Sverdlovsk Oblast
+Polunochnoye	870	415	5	1
+Pionerskiy	1195	2869	6	0
+Pelym	1016	1988	5	1
+Ous	906	1519	5	1
+Khulimsunt	2863	1644	5	0
+Ivdel’	691	421	7	1
+Malinovskiy	1196	2806	5	0

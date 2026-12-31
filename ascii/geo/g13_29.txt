@@ -1,0 +1,5 @@
+Heilongjiang	Xinjiang
+Ruoqiang	20	1166	6	1
+Tieganlike	29	1190	6	0
+Bingtuan Sanshiliu Tuan	244	1900	6	1
+Wutamu	22	1133	6	1

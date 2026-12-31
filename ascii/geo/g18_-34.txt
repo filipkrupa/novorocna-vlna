@@ -1,0 +1,5 @@
+Manitoba	Saskatchewan
+Cranberry Portage	586	622	5	0
+Creighton	750	99	5	1
+Flin Flon	767	126	6	0
+Snow Lake	879	1963	5	0

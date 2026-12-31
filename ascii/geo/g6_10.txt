@@ -1,0 +1,7 @@
+Northern State
+Dongola	1182	477	7	0
+Merowe	470	1811	6	0
+Kuraymah	550	1850	7	0
+Karmah an Nuzul	1633	417	6	0
+Argo	1517	417	6	0
+Ad Dabbah	50	950	6	0

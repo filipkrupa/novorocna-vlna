@@ -1,0 +1,20 @@
+Al Jawf Region	Aqaba	Ma’an	Red Sea	South Sinai	Southern District	Tabuk Region
+Taba	2492	1896	4	4
+Sharm el-Sheikh	916	1330	7	4
+Ras Gharib	1358	78	7	3
+Nuwaybi‘a	2047	1663	6	4
+Dahab	1482	1495	6	4
+El-Tor	1242	622	7	4
+Hurghada	257	813	8	3
+El Gouna	394	678	6	3
+Saint Catherine	1562	949	6	4
+Sānt Kātrīnā	1562	950	0	4
+Yotvata	2895	2061	4	5
+Eilat	2558	1948	7	5
+Be’er Ora	2710	1987	5	5
+Al Quwayrah	2800	2312	6	2
+Aqaba	2527	2008	7	1
+Ad Dīsah	2653	2511	0	1
+Tala Bay	2408	1979	5	1
+Ḩaql	2286	1947	7	0
+Duba	351	2690	7	6

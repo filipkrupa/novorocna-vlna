@@ -1,0 +1,41 @@
+New Brunswick	Quebec
+Baie-Comeau	1217	851	7	1
+Cap-Chat	1097	2315	5	1
+Chute-aux-Outardes	1117	601	5	1
+Port-Cartier	2033	2135	6	1
+Saint-Alexandre	2025	2138	5	1
+Sainte-Anne-des-Monts	1124	2508	6	1
+Sept-Îles	2200	2618	7	1
+Rimouski	449	476	7	1
+Carleton-sur-Mer	107	2872	6	1
+Campbellton	8	2327	6	0
+Matane	829	1478	6	1
+Amqui	464	1569	6	1
+Dalhousie	64	2625	5	0
+Lac-au-Saumon	421	1652	5	1
+Carleton	103	2880	5	1
+Mont-Joli	584	808	6	1
+Betsiamites	941	354	5	1
+Maliotenam	2211	2818	5	1
+Saint-Mathieu-de-Rioux	183	13	4	1
+Saint-Ulric	787	1298	5	1
+Saint-Anaclet-de-Lessard	466	584	5	1
+Sayabec	562	1313	5	1
+Pointe-à-la-Croix	16	2318	5	1
+Val-Brillant	531	1454	5	1
+Causapscal	364	1767	5	1
+Charlo	1	2671	5	0
+Eel River Crossing	16	2578	5	0
+Luceville	545	603	5	1
+Hauterive	1196	742	6	1
+Le Bic	375	306	5	1
+Heron Bay	22	2604	6	0
+Colombier	860	162	4	1
+Sainte-Jeanne-d'Arc	496	1040	5	1
+Saint-Valérien	338	336	5	1
+Saint-Moïse	549	1148	4	1
+Saint-Léon-le-Grand	377	1492	5	1
+Saint-Joseph-de-Lepage	573	834	4	1
+Saint-Donat	496	746	5	1
+Price	604	870	5	1
+Ragueneau	1071	466	5	1

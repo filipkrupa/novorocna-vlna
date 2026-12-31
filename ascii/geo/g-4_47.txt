@@ -1,0 +1,5 @@
+Queensland	Western Province
+Bamaga	1108	1389	5	0
+New Mapoon	1133	1383	4	0
+Thursday Island	1417	1219	5	0
+Daru	2922	2209	6	1

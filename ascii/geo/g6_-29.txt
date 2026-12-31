@@ -1,0 +1,3 @@
+Quintana Roo
+Cozumel	2500	57	7	0
+Las Fincas	2498	84	5	0

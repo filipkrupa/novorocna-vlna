@@ -1,0 +1,22 @@
+Xinjiang
+Yengiawat	2352	1469	0	0
+Wushi	2215	1232	0	0
+Wensu	2275	2236	7	0
+Tumxuk	2369	1963	0	0
+Qilan	1567	1617	0	0
+Kizil	2084	2518	0	0
+Kelpin	1502	1047	0	0
+Jiamu	2269	2560	0	0
+Wuluquele	1451	2484	0	0
+Aykol	1958	2136	6	0
+Awat	1641	2392	0	0
+Aqal	1431	1336	0	0
+Aqsu	2184	2279	9	0
+Aqchi	1935	400	0	0
+Saparbay	1919	723	0	0
+Yimamu	2204	1458	0	0
+Yamansu	2149	1085	0	0
+Bozidun	2715	2770	0	0
+Tumxuk	870	1061	8	0
+Yingbazha	2165	2263	0	0
+Bachu	785	543	0	0

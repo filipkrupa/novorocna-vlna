@@ -1,0 +1,41 @@
+Al Jafarah	Al Marqab	An Nuqat al Khams	Az Zawiyah	Jabal al Gharbi	Misratah	Tripoli
+Zuwarah	2931	82	7	2
+Zliten	2467	2569	8	5
+Yafran	2063	529	7	4
+Tarhuna	2435	1633	7	1
+Tripoli	2887	1187	9	6
+Tājūrā’	2882	1351	8	6
+Şurmān	2757	572	7	3
+Sīdī aş Şayd	2335	1479	6	6
+Şabrātah	2793	488	7	3
+Qaşr Khiyār	2697	1846	6	6
+Qaşr Bin Ghashīr	2683	1183	8	6
+Qaşr al Qarabūllī	2745	1715	7	6
+Mizdah	1449	985	6	4
+Kiklah	2083	700	6	4
+Janzūr	2819	1017	8	0
+Jādū	1955	29	6	4
+Zawiya	2752	728	8	3
+Gharyan	2172	1020	7	4
+Bi’r al Ghanam	2309	569	6	3
+Bani Walid	1746	1984	7	5
+Zintan	1932	253	7	4
+Az Zāwīyah	2757	728	8	3
+Az Zahrā’	2679	873	7	0
+As Sawānī	2717	1067	7	0
+Ar Rujbān	1950	167	6	4
+Ar Rayāyinah	2027	356	6	4
+An Nāşirīyah	2633	874	7	0
+Al Ajaylat	2757	376	8	2
+Al Qawāsim	2184	1060	6	4
+Al Māyah	2802	879	6	0
+Al Khums	2649	2262	8	1
+Al Khaḑrā’	2444	1767	6	1
+Al Jumayl	2853	61	8	2
+Al Ḩurshah	2765	674	7	3
+Al ‘Azīzīyah	2532	1018	7	0
+Al Aşābi‘ah	2033	867	7	4
+Abū Zayyān	2100	979	6	4
+Al-'Alūaṣ	2710	1967	6	1
+Qarqūzah	2746	842	6	3
+Msalātah	2583	2036	7	1

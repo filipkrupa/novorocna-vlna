@@ -1,0 +1,67 @@
+Araucania	Biobio	Ñuble
+Yungay	1880	2980	6	2
+Yumbel	1902	2439	6	1
+Vilcún	331	2774	7	0
+Victoria	767	2667	7	0
+Traiguén	750	2330	6	0
+Tomé	2382	2044	7	1
+Tirúa	658	1509	5	1
+Teodoro Schmidt	6	1911	6	0
+Temuco	264	2403	8	0
+Talcahuano	2275	1883	8	1
+Santa Juana	1825	2057	6	1
+Santa Bárbara	1332	2977	6	1
+San Nicolás	2499	2784	5	2
+San Ignacio	2200	2968	5	2
+Renaico	1329	2416	6	0
+Quirihue	2720	2459	6	2
+Quillón	2254	2525	6	2
+Purén	967	1929	6	0
+Saavedra	213	1603	6	0
+Pitrufquén	14	2363	7	0
+Perquenco	578	2623	5	0
+Penco	2259	2005	7	1
+Pemuco	2022	2904	6	2
+Padre Las Casas	239	2402	7	0
+Nueva Imperial	255	2050	7	0
+Ninhue	2606	2601	6	2
+Negrete	1413	2472	6	1
+Nacimiento	1497	2327	7	1
+Mulchén	1281	2759	7	1
+Lumaco	835	2094	6	0
+Lota	1910	1842	7	1
+Los Sauces	1019	2166	6	0
+Los Ángeles	1530	2646	8	1
+Los Álamos	1372	1540	7	1
+Lebu	1392	1346	7	1
+Lautaro	469	2563	7	0
+Laja	1716	2289	6	1
+Florida	2176	2339	6	1
+Labranza	235	2247	7	0
+Hualpén	2211	1898	7	1
+Hualqui	2027	2064	7	1
+Galvarino	586	2218	6	0
+Freire	47	2373	7	0
+Ercilla	937	2626	6	0
+El Carmen	2102	2974	6	2
+Curanilahue	1522	1655	7	1
+Cunco	68	2968	6	0
+Coronel	1966	1860	8	1
+Contulmo	984	1770	6	1
+Concepción	2173	1950	8	1
+Collipulli	1045	2566	7	0
+Coelemu	2513	2297	6	2
+Cobquecura	2867	2206	6	2
+Cholchol	398	2154	6	0
+Chillán Viejo	2377	2868	7	2
+Chillán	2393	2897	8	2
+Chiguayante	2074	1972	7	1
+Carahue	289	1839	7	0
+Cabrero	1966	2595	7	1
+Bulnes	2258	2701	6	2
+Arauco	1754	1682	7	1
+Angol	1205	2284	7	0
+Cañete	1200	1617	7	1
+San Pedro de la Paz	2161	1900	8	1
+Los Laureles	742	1941	6	0
+El Carmen	2709	2963	6	1

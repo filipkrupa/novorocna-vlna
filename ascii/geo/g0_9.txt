@@ -1,0 +1,12 @@
+Haut-Uele	North Kivu	Tshopo	Western Region
+Wamba	2148	995	6	0
+Katwa	89	2309	7	1
+Isiro	2774	616	8	0
+Butembo	142	2291	8	1
+Beni	491	2473	8	1
+Babamba	183	483	7	2
+Hyosha	698	2519	7	1
+Mangina	604	2310	7	1
+Nyahuka	675	2993	7	3
+Mpondwe	40	2725	7	3
+Kisinga	77	2868	6	3

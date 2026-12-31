@@ -1,0 +1,12 @@
+Kankan Region	Kayes	Kedougou
+Nyagassola	317	2883	0	0
+Fidako	104	2825	0	0
+Sagalo	200	1300	6	1
+Mahina	1904	1901	7	1
+Kokofata	883	2050	6	1
+Kita	1039	2512	7	1
+Kayes	2448	556	8	1
+Diéma	2540	2808	7	1
+Bafoulabé	1808	1167	7	1
+Saraya	832	246	5	2
+Noumofoukha	471	519	4	2

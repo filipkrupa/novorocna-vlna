@@ -1,0 +1,8 @@
+Alaska
+Emmonak	2778	477	5	0
+Kasigluk	896	2482	4	0
+Mountain Village	2086	1271	5	0
+Nunapitchuk	897	2541	4	0
+Pilot Station	1939	2125	4	0
+St. Mary's	2053	1822	4	0
+Alakanuk	2689	385	5	0

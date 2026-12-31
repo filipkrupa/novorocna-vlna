@@ -1,0 +1,11 @@
+Dadra and Nagar Haveli and Daman and Diu	Gujarat
+Verāval	2908	1368	8	1
+Una	2823	2038	7	1
+Sutrāpāra	2844	1483	7	1
+Pipāvāv Bandar	2973	2558	5	1
+Kodīnar	2794	1702	7	1
+Jāfarābād	2866	2366	7	1
+Diu	2714	1982	7	0
+Delvāda	2775	2046	6	1
+Ādri	2966	1289	6	1
+Bhalpara	2914	1387	6	1

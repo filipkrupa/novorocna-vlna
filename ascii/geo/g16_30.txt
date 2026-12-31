@@ -1,0 +1,20 @@
+Bayan-Ölgii Province	Hovd	Republic of Tyva	Uvs Province
+Ulaangom	1981	2067	7	3
+Tsagaantüngi	1050	450	0	0
+Tolbo	417	283	0	0
+Nogoonnuur	1616	242	0	0
+Naranbulag	1367	2567	0	3
+Namir	1106	1718	0	3
+Höhtolgoy	1280	910	0	3
+Havtsal	2100	1667	0	3
+Har-Us	1033	2033	0	3
+Har-Us	483	1433	0	1
+Harmod	2341	1606	0	3
+Harhiraa	1778	1904	0	3
+Dzüünhövöö	2610	2402	0	3
+Khovd	6	1642	7	1
+Buyant	67	1817	0	1
+Bayshint	1667	283	0	3
+Bayanhoshuu	233	1917	0	1
+Mugur-Aksy	2381	437	6	2
+Khandagayty	2733	2076	5	2

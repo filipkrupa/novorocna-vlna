@@ -1,0 +1,12 @@
+Alaska
+College	1857	2197	6	0
+Ester	1847	1986	5	0
+Fairbanks	1838	2284	7	0
+Healy	857	1034	5	0
+North Pole	1751	2651	5	0
+Two Rivers	1872	2962	5	0
+Moose Creek	1710	2856	5	0
+Badger	1800	2467	7	0
+Eielson Air Force Base	1663	2946	5	0
+Farmers Loop	1908	2301	6	0
+South Van Horn	1810	2212	4	0

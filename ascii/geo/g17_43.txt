@@ -1,0 +1,3 @@
+Amur Oblast	Khabarovsk
+Stoyba	1790	2718	5	0
+Etyrken	522	2526	4	1

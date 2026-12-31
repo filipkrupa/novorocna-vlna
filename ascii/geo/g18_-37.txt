@@ -1,0 +1,6 @@
+Alberta	Saskatchewan
+Bonnyville	267	265	6	0
+Buffalo Narrows	1861	2521	5	1
+Cold Lake	465	818	6	0
+Meadow Lake	133	2565	6	1
+Grand Centre	416	787	6	0

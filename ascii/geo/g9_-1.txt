@@ -1,0 +1,13 @@
+Adrar	Timimoun
+Tsabit	1350	2776	5	0
+Tilouline	39	2906	6	0
+Tidmaine	83	2891	6	0
+Tamest	426	2757	5	0
+Tamentit	761	2740	6	0
+Oulad Aïssa	2418	2912	5	1
+Metarfa	1584	2850	5	1
+Charouine	2015	2736	5	1
+Bouda	1003	2576	5	0
+Adrar	874	2706	7	0
+Talmine	2329	2503	5	1
+In Zghmir	97	2885	6	0

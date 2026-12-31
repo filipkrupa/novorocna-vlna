@@ -1,0 +1,42 @@
+Aswan	Asyut	Luxor	New Valley	Qena	Red Sea	Sohag
+Tūnis	2612	1687	7	6
+Ţimā	2908	1435	8	6
+Ţūd	1583	2533	7	2
+Ţahţā	2769	1502	8	6
+Sohag	2557	1695	8	6
+Şidfā	2966	1380	7	1
+Sāqultah	2658	1671	7	6
+Qūş	1915	2763	7	4
+Qina	2164	2727	8	4
+Qifţ	1998	2818	7	4
+Naqādah	1901	2724	7	4
+Nag Hammâdi	2049	2241	7	4
+Kom Ombo	477	2946	8	0
+Juhaynah	2674	1497	7	6
+Girga	2337	1893	8	6
+Jarājūs	1872	2756	7	4
+Esna	1293	2554	8	4
+Edfu	979	2877	7	0
+Farshūţ	2055	2163	7	4
+Dishnā	2122	2467	7	4
+Darāw	408	2923	7	0
+Az Zaynīyah Qiblī	1751	2678	7	2
+Aswān	91	2899	8	0
+As Sibā‘īyah	1194	2677	7	0
+Ar Radīsīyah Qiblī	907	2886	6	5
+Armant	1620	2543	7	4
+Al Waqf	2087	2423	7	4
+Luxor	1699	2642	8	2
+Al Marāghah	2700	1605	7	6
+Al Minshāh	2477	1804	7	6
+Al Khārjah	1451	547	7	3
+Al Ghanāyim	2875	1330	7	1
+Al Bayāḑīyah	1665	2635	7	2
+Al Başalīyah Baḩrī	1150	2717	7	0
+Al Balyanā	2236	2004	7	6
+Al Badārī	2993	1416	7	1
+Akhmīm	2562	1746	8	6
+Abū Ţisht	2120	2095	6	4
+Dār as Salām	2278	2056	7	6
+Aţ Ţārif	1738	2637	7	3
+Al-Khārijah	1250	550	7	3

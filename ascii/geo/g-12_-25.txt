@@ -1,0 +1,5 @@
+Maule Region
+Empedrado	408	2722	6	0
+Constitución	667	2588	7	0
+Chanco	263	2467	6	0
+Cauquenes	33	2678	7	0

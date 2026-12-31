@@ -1,0 +1,139 @@
+Gabès Governorate	Gafsa	Kairouan	Kasserine Governorate	Kebili Governorate	Mahdia Governorate	Medenine Governorate	Monastir Governorate	Sfax Governorate	Sidi Bouzid Governorate	Siliana Governorate	Sousse Governorate	Tataouine
+Matmata	544	972	5	0
+Zaouiet Sousse	2786	1627	7	11
+Zaouiet Kountech	2633	1767	6	7
+Souassi	2343	1547	6	5
+Wadhraf	983	970	6	0
+Touza	2635	1827	6	7
+Teboulbou	846	1114	6	0
+Teboulba	2640	1967	7	7
+Sousse	2825	1637	8	11
+Sbeitla	2232	123	7	3
+Sidi Amor Bou Hajela	2397	1048	6	2
+Sidi Alouane	2375	1939	6	5
+Sidi Bouzid	2038	485	7	9
+Sidi Bou Ali	2957	1473	6	11
+Sidi Ben Nour	2533	1917	6	7
+Sidi Ameur	2750	1700	6	7
+Sidi el Hani	2671	1316	5	11
+Sidi Abid	1700	1695	7	8
+Chorbane	2286	1386	6	5
+Sakiet ez Zit	1802	1764	8	8
+Sakiet ed Daier	1794	1806	8	8
+Skanes	2775	1795	7	7
+Salakta	2394	2044	5	5
+Sfax	1741	1760	8	8
+Sbiba	2543	74	6	3
+Ksour Essaf	2418	1995	7	5
+Ksiba	2770	1628	6	11
+Ksibet el Mediouni	2686	1843	6	7
+Ksar Hellal	2648	1890	7	7
+Bir Lahmar	150	1367	6	12
+Gabès	881	1098	8	0
+Midoun	808	1992	7	6
+Maatmeur	2752	1691	6	7
+Msaken	2729	1581	7	11
+Mareth	618	1285	6	0
+Menzel Chaker	1965	1369	5	8
+Menzel Kamel	2625	1667	6	7
+Melloulèche	2166	2035	6	5
+Maktar	2858	201	6	10
+Medenine	355	1505	7	6
+Lemta	2667	1883	6	7
+Kesra	2814	364	5	10
+Khunays	2717	1817	6	7
+Jilma	2273	424	6	9
+Zarzis	504	2112	7	6
+Jemna	578	15	6	4
+Djemmal	2622	1757	7	7
+Djebeniana	2035	1908	6	8
+Houmt Souk	876	1857	7	6
+Hammam Sousse	2861	1603	7	11
+Hamadet el Kebalou	2500	1867	6	7
+Haffouz	2632	676	6	2
+Ghomrassen	59	1337	6	12
+Rhennouch	941	1064	7	0
+Douz	466	20	7	4
+Dar Ali Ben Hassene	2500	1700	6	7
+Bou Chemma	902	1060	6	0
+Bou Merdès	2457	1728	6	5
+Bou Hadjar	2683	1867	6	7
+Bou Attouche	899	785	5	0
+Bir Ali Ben Khalifa	1736	1092	6	8
+Bir el Hafey	1932	193	6	9
+Ben Gardane	138	2220	7	6
+Beni Kheddache	253	1199	5	6
+Beni Hassane	2567	1809	6	7
+Banbalah	2700	1800	6	7
+Zarat	667	1349	6	0
+Zeramedine	2575	1735	6	7
+Ain Jaloulah	2800	805	5	2
+Skhira	1299	1070	6	8
+Sbikha	2933	1021	6	2
+Seïada	2669	1892	6	7
+Es Souda	2101	534	4	9
+As Sanad	1463	264	6	1
+Sahline	2752	1711	7	7
+Chebba	2237	2115	7	5
+Er Regueb	1859	787	6	9
+Rohia	2651	53	6	3
+Rejiche	2467	2038	6	5
+Ousseltia	2848	589	6	2
+Ouardenine	2709	1674	6	7
+Kairouan	2678	1096	8	2
+Gremda	1791	1721	7	8
+Kalaa Srira	2822	1557	7	11
+Kelaa Kebira	2873	1537	7	11
+El Golaa	485	7	6	4
+Monastir	2778	1826	7	7
+Moknine	2633	1900	7	7
+El Maknassi	1604	608	6	9
+Mezzouna	1578	842	6	9
+Métouia	959	996	7	0
+El Masdour	2682	1727	6	7
+Messadine	2764	1597	6	11
+El Mgarsa	817	1992	7	6
+Mahires	1528	1501	6	8
+Mahdia	2505	2062	7	5
+Kellabine	1709	2215	6	8
+El Jem	2300	1717	7	5
+Erriadh	821	1854	6	6
+Hencha	2122	1742	6	8
+El Hamma	892	796	7	0
+Ghraiba	1496	1211	5	8
+El Bahira	2333	2000	6	5
+Bekalta	2617	1995	7	7
+El Ain	1800	1783	7	8
+Agareb	1741	1525	6	8
+El Ala	2614	563	5	2
+El Abadlia	2140	853	5	9
+Akouda	2869	1565	7	11
+Ajim	726	1757	7	6
+Dar Haj Ahmed Ben Ameur	2666	967	5	2
+Dar el Haj Taïeb	1784	1744	7	8
+Hajeb el Aïoun	2396	544	6	2
+Ailet Jridani	2101	1034	5	2
+Menzel M’heri	2420	849	6	2
+Port el Kantaoui	2892	1594	6	11
+Jedelienne	2593	60	6	3
+Rouhia	2698	146	6	10
+Nasrallah	2356	831	6	2
+Ouerdanine	2690	1676	7	7
+Chehimet Nord	2434	1394	6	5
+Ezzouhour	2790	1583	6	11
+Nouvelle Matmata	630	1060	6	0
+Kondhar	2933	1302	6	11
+Ben Aoun	1853	144	6	9
+El Amra	2148	281	5	9
+Hebira	2168	1229	5	5
+Menzel Fersi	2551	1870	5	7
+Amiret El Fhoul	2444	1828	6	7
+Amiret Touazra	2486	1763	6	7
+Menzel Bouzaiane	1573	426	6	9
+Kerker	2482	1642	6	5
+Amiret Hajjaj	2501	1820	6	7
+Menzel Ennour	2669	1781	6	7
+Menzel Hayet	2542	1574	6	7
+Bennane Bodheur	2675	1836	6	7
+Bembla et Mnara	2699	1795	6	7
+Chenini Nahal	872	1055	6	0

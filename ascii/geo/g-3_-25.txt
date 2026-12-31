@@ -1,0 +1,24 @@
+Acre	Amazonas	Huánuco Department	Loreto	Ucayali
+Marechal Thaumaturgo	59	2208	6	0
+Porto Walter	731	2256	6	0
+Mâncio Lima	1386	2104	6	0
+Guajará	1454	2416	6	1
+Cruzeiro do Sul	1372	2322	7	0
+Rodrigues Alves	1264	2349	6	0
+Tournavista	71	295	5	2
+Tiruntán	1056	160	4	3
+Santa Elena	2974	909	5	3
+Pucallpa	621	446	8	4
+Masisea	395	695	0	4
+Honoria	231	291	5	2
+Puerto Callao	642	426	0	4
+Campo Verde	524	194	6	4
+Nueva Requena	689	138	0	4
+Roaboya	1236	71	5	3
+Alfonso Ugarte	1177	172	4	3
+Junín Pablo	148	799	4	4
+Caimito	146	685	4	4
+San Fernando	602	462	7	4
+San José	665	404	5	4
+San Juan	677	396	5	4
+San Francisco	724	359	5	4

@@ -1,0 +1,5 @@
+Pohnpei State
+Palikir	925	2161	6	0
+Kolonia Town	964	2206	6	0
+Kolonia	964	2206	6	0
+Madolenihm Municipality Government	835	2299	0	0

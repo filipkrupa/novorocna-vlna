@@ -1,0 +1,203 @@
+East Nusa Tenggara	West Nusa Tenggara
+Waworada	300	1799	0	1
+Utan	587	133	0	1
+Tangga	344	1694	0	1
+Teta Satu	431	1803	0	1
+Tepal	374	179	0	1
+Teluksantong	278	888	0	1
+Sumbawa Besar	507	420	7	1
+Sowa	625	1690	0	1
+Sondo	255	1665	0	1
+Simu	331	690	0	1
+Sila	498	1620	0	1
+Semongkat	428	319	0	1
+Semamung	348	429	0	1
+Sape	433	1983	6	1
+Kore	624	1299	0	1
+Sampungu	735	1544	0	1
+Sai	684	1659	0	1
+Sebewe	521	479	0	1
+Raba	539	1747	0	1
+Plampang	203	779	0	1
+Pototano	587	481	6	1
+Pai	568	2025	0	1
+Ntonggu	470	1761	0	1
+Ntoke	592	1907	0	1
+Ndano	504	1541	0	1
+Nangaraba	685	1768	0	1
+Kolo	628	1719	0	1
+Muer	251	731	0	1
+Mungkin	249	127	0	1
+Maronge	328	707	0	1
+Marenteh	453	18	0	1
+Maria	476	1843	0	1
+Lunyuk Ode	29	216	0	1
+Lopokloka	392	547	0	1
+Lenangguar	264	365	0	1
+Labuhansumbawa	527	401	0	1
+Labuhankananga	861	771	0	1
+Labuhanjambu	304	1020	0	1
+Labuan Bajo	504	2888	8	0
+Labuhanaji	781	486	0	1
+Komodo	411	2491	5	0
+Karumbu	305	1830	0	1
+Malaju	690	1394	0	1
+Kambu	614	1321	0	1
+Godo	439	1666	0	1
+Soro	443	1238	0	1
+Kesi	466	1192	0	1
+Kempo	457	1248	0	1
+Taloko	599	1317	0	1
+Dompu	463	1463	7	1
+Karangbugis	503	422	0	1
+Bima	540	1727	8	1
+Baturotok	335	146	0	1
+Batudulang	413	281	0	1
+Labuhanbadas	536	368	0	1
+Penyaring Bawah	530	466	0	1
+Kowo	465	2006	0	1
+Keli	610	1799	0	1
+Lela	559	1751	0	1
+Penaraga	534	1757	0	1
+Pisang	530	1757	0	1
+Rontu	520	1754	0	1
+Kumbe	515	1770	0	1
+Kendo Satu	531	1780	0	1
+Penanae	540	1764	0	1
+Dodu Dua	511	1796	0	1
+Nungga	517	1793	0	1
+Ntobo	550	1779	0	1
+Rato	526	1765	0	1
+Batutering	334	480	0	1
+Sebasang	350	446	0	1
+Kelungkung	448	337	0	1
+Ngeru	483	516	0	1
+Jorok Dalam	589	135	0	1
+Orong	587	130	0	1
+Satowebrang	584	127	0	1
+Motong Barat	585	131	0	1
+Tengah Satu	582	131	0	1
+Rhee Beru	582	236	0	1
+Sebedo	571	163	0	1
+Seseng	533	230	0	1
+Tolotangga	236	1635	0	1
+Lantebaru	368	1774	0	1
+Doro Oo	314	1763	0	1
+Rupe	305	1838	0	1
+Kalodu	341	1838	0	1
+Lampe Satu	488	1801	0	1
+Ta’a	482	1841	0	1
+Sigih	463	1850	0	1
+Raba	439	1863	0	1
+Oinao	423	1827	0	1
+Kuta	414	1781	0	1
+Lambitu	403	1772	0	1
+Kenari	382	2840	0	0
+Dalong	435	2936	0	0
+Merombok	460	2897	0	0
+Melo	402	2961	0	0
+Melati	433	1927	0	1
+Sangia	437	1984	0	1
+Nae	435	1982	0	1
+Raioi	437	1979	0	1
+Bau	438	1972	0	1
+Rasabau	434	1984	0	1
+Kalede	429	1987	0	1
+Naru	428	1993	0	1
+Sukamaju	426	1972	0	1
+Wadusari	426	1908	0	1
+Lanta Timur	382	1999	0	1
+Balai	401	1983	0	1
+Manggekompo	583	1617	0	1
+Oo	578	1598	0	1
+Donggo	575	1595	0	1
+Manggenae	569	1618	0	1
+Sangari	558	1579	0	1
+Palama	525	1537	0	1
+Sangiang	703	1933	0	1
+Hidirasa	675	1922	0	1
+Oitui	667	1978	0	1
+Bantawora	674	1894	0	1
+Tawali	659	1915	0	1
+Kara	660	1919	0	1
+Benteng	638	1917	0	1
+Pisangkemeng	197	777	0	1
+Boal Atas	209	963	0	1
+Pali	624	1309	0	1
+Nusajaya	518	1306	0	1
+Lanci Satu	507	1318	0	1
+Sumur Lima	506	1299	0	1
+Samangawah	505	1299	0	1
+Ncera	365	1745	0	1
+Lido	371	1734	0	1
+Ompuboi	372	1710	0	1
+Simpasai	309	1665	0	1
+Waworada	330	1688	0	1
+Karano	292	1730	0	1
+Labuhankuris	419	634	0	1
+Lukkarya	571	288	0	1
+Rasabou	463	1255	0	1
+Npongge	447	1292	0	1
+Bolengpulau	562	2994	0	0
+Rungkam	527	2990	0	0
+Waewaso	509	2897	0	0
+Cempa	507	2878	0	0
+Tolomango	495	1613	0	1
+Melati	493	1623	0	1
+Leu	493	1624	0	1
+Tambe	490	1605	0	1
+Beringin	476	1572	0	1
+Rate	460	1555	0	1
+Woro	427	1544	0	1
+Pataha	470	2010	0	1
+Naebugis	423	2007	0	1
+Bombo	387	2013	0	1
+Sigirato	381	2013	0	1
+Soriutu	481	1323	0	1
+Rato	494	1621	0	1
+Campa	414	1580	0	1
+Rora	523	1511	0	1
+Woja	363	1354	0	1
+Nangabere	183	2965	0	0
+Tao	312	2824	0	0
+Mesa	472	2746	0	0
+Mangge	323	1946	0	1
+Mawu	717	1837	0	1
+Bente	650	1782	0	1
+Saneo	529	1450	0	1
+Lasi Dua	698	1403	0	1
+Piong	643	1254	0	1
+Boro	631	1277	0	1
+Kore Barat	625	1295	0	1
+Kalate	457	1247	0	1
+Konte	455	1234	0	1
+Sorinomo	737	796	0	1
+Karangmete	724	750	0	1
+Parang	256	981	0	1
+Ampu	277	1005	0	1
+Bantu	267	1027	0	1
+Ongko	261	1044	0	1
+Doropeti	653	822	0	1
+Mekarjaya	113	793	0	1
+Labangka Satu	100	768	0	1
+Baodesasampar	361	151	0	1
+Tangkanpulit	340	174	0	1
+Muhajirin	97	718	0	1
+Marisgama	88	684	0	1
+Karangtengah	98	744	0	1
+Songkar B	515	497	0	1
+Poto	501	478	0	1
+Osapsio	521	413	0	1
+Kembansari	519	410	0	1
+Karangbalong	510	425	0	1
+Sempe Atas	345	363	0	1
+Tatebal	246	354	0	1
+Sukamaju	26	202	0	1
+Krida	22	188	0	1
+Padasuka	7	207	0	1
+Sobeok	242	186	0	1
+Monggo	486	1567	0	1
+Poja Nae	498	2039	0	1
+Rora Timur	513	1482	0	1
+Karangdima	525	392	0	1
+Woha	382	1648	0	1

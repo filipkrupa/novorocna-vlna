@@ -1,0 +1,29 @@
+Inner Mongolia	Jilin	Liaoning
+Xinfa	2583	2450	0	1
+Xiawa	586	539	0	0
+Xi Ail	2900	2800	0	1
+Xar Holoi	560	754	0	0
+Tuchengzi	339	808	0	0
+Tongliao	1612	2265	8	0
+Tianshan	1887	93	0	0
+Taijiying	170	973	0	2
+Lubei	2609	956	0	0
+Loujiadian	58	672	0	2
+Liushutun	627	2968	0	2
+Kailu	1583	1200	0	0
+Jurh	2200	1667	0	0
+Kulun	731	1776	0	0
+Heichengzi	140	975	0	2
+Gaoliban	2883	1800	0	0
+Fuxin	16	1659	9	2
+Dolod	2500	1450	0	0
+Xinhua	2583	2867	0	1
+Daqin Tal	887	675	0	0
+Bor Ondor	2267	2400	0	1
+Beisijia	146	679	0	2
+Bayan Tal	2400	450	0	0
+Xizhahaqi	676	2886	0	2
+Zhangqiang	683	2991	0	2
+Huanghuatala	657	777	0	0
+Yilongyong	640	648	0	0
+Baga Borihe	926	560	0	0

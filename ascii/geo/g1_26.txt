@@ -1,0 +1,7 @@
+Southern Province
+Weligama	2975	2430	7	0
+Talpe	3000	2279	5	0
+Matara	2949	2535	7	0
+Koggala	2989	2329	5	0
+Devinuwara	2928	2589	7	0
+Mirissa city	2947	2458	6	0

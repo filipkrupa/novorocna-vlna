@@ -1,0 +1,41 @@
+Bahia
+Amélia Rodrigues	2601	245	7	0
+Terra Nova	2608	375	6	0
+Saubara	2262	231	6	0
+São Sebastião do Passé	2488	505	7	0
+São Gonçalo dos Campos	2566	49	7	0
+São Francisco do Conde	2373	320	7	0
+São Félix	2395	28	6	0
+Santo Amaro	2453	288	7	0
+Santanópolis	2975	134	6	0
+Salvador	2024	509	9	0
+Salinas da Margarida	2129	236	6	0
+Pojuca	2569	672	7	0
+Pedrão	2854	357	6	0
+Ouriçangas	2988	372	6	0
+Muritiba	2374	10	7	0
+Mata de São João	2470	701	7	0
+Maragogipe	2222	81	7	0
+Madre de Deus	2259	379	7	0
+Jaguaripe	1887	104	6	0
+Itaparica	2112	321	7	0
+Itanagra	2737	958	6	0
+Itacaré	721	4	7	0
+Irará	2950	233	7	0
+Feira de Santana	2733	33	9	0
+Dias d'Ávila	2387	703	7	0
+Coração de Maria	2767	250	7	0
+Conceição do Jacuípe	2683	233	7	0
+Conceição da Feira	2494	1	7	0
+Vera Cruz	2040	391	7	0
+Catu	2647	621	7	0
+Candeias	2332	449	7	0
+Camaçari	2302	676	8	0
+Cachoeira	2399	34	7	0
+Praia do Baixio	2894	1306	5	0
+Aramari	2918	501	6	0
+Araçás	2789	797	6	0
+Alagoinhas	2864	581	8	0
+Lauro de Freitas	2106	673	8	0
+Simões Filho	2216	596	8	0
+Teodoro Sampaio	2696	359	6	0

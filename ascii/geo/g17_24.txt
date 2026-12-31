@@ -1,0 +1,6 @@
+Aqmola	North Kazakhstan	Omsk Oblast
+Kishkenekol’	2636	341	6	1
+Yereymentau	624	1103	6	0
+Bestobe	1498	1096	6	0
+Zavodskoy	1470	15	6	0
+Russkaya Polyana	2780	1884	6	2

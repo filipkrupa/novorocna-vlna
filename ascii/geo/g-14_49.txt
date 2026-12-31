@@ -1,0 +1,18 @@
+Tasmania
+Scottsdale	842	517	5	0
+Scamander	544	1261	4	0
+Saint Marys	417	1188	4	0
+St Helens	680	1239	5	0
+Perth	428	171	5	0
+Longford	395	119	6	0
+Lilydale	750	218	4	0
+Legana	634	46	6	0
+Launceston	561	135	7	0
+Hadspen	499	74	5	0
+Evandale	431	253	5	0
+Cressy	314	78	5	0
+Carrick	468	10	4	0
+Campbell Town	74	494	5	0
+Bridport	1000	392	5	0
+Bicheno	126	1302	5	0
+Stieglitz	678	1306	4	0

@@ -1,0 +1,8 @@
+Mato Grosso
+Alto Boa Vista	326	2621	6	0
+Canabrava do Norte	946	2169	6	0
+Confresa	1356	2431	7	0
+Porto Alegre do Norte	1123	2367	6	0
+Santa Cruz Do Xingu	1844	1606	5	0
+São José do Xingu	1196	1256	6	0
+Vila Rica	1988	2884	7	0

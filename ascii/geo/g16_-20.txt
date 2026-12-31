@@ -1,0 +1,26 @@
+Newfoundland and Labrador	Quebec
+Bay St. George South	228	1158	5	0
+Cape St. George	492	823	5	0
+Corner Brook	950	2048	7	0
+Côte-Nord-du-Golfe-du-Saint-Laurent	2480	384	5	1
+Cox's Cove	1117	1918	4	0
+Deer Lake	1167	2568	6	0
+Humber Arm South	1009	1865	5	0
+Irishtown-Summerside	983	2018	5	0
+Kippens	550	1368	5	0
+Lark Harbour	1102	1633	4	0
+Lourdes	650	1001	4	0
+Massey Drive	933	2102	5	0
+McIver's	1071	1878	4	0
+Meadows	995	1952	4	0
+Mount Moriah	967	1960	4	0
+Norris Point	1527	2115	4	0
+Pasadena	1017	2402	5	0
+Port au Choix	2717	2635	5	0
+Port Saunders	2650	2702	4	0
+Reidville	1233	2618	4	0
+Rocky Harbour	1600	2085	5	0
+Stephenville	550	1418	6	0
+Stephenville Crossing	504	1563	5	0
+St. George's	429	1518	5	0
+Trout River	1483	1868	4	0

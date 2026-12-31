@@ -1,0 +1,29 @@
+Gujarat	Rajasthan	Sindh
+Vāv	365	2512	6	0
+Tharād	396	2626	7	0
+Sānchor	754	2773	7	1
+Pokaran	2920	2916	7	1
+Jhāb	1024	2834	6	1
+Jaisalmer	2918	1904	7	1
+Diyodar	109	2774	6	0
+Dhorīmanna	1204	2437	6	1
+Chītalwāna	909	2661	6	1
+Bhābhar	72	2597	7	0
+Bārmer	1746	2392	7	1
+Utarlai	1814	2466	6	1
+Umarkot	1363	742	8	2
+Tando Mitha Khan	1996	203	5	2
+Samaro	1281	396	6	2
+Pithoro	1511	378	6	2
+Naukot	858	402	7	2
+Nabisar	1067	643	6	2
+Mithi	737	797	7	2
+Mirwah Gorchani	1310	50	6	2
+Mirpur Khas	1528	13	8	2
+Kunri	1179	566	8	2
+Islamkot	699	1180	6	2
+Diplo	467	581	6	2
+Digri	1157	111	8	2
+Dhoro Naro	1505	571	7	2
+Chhor	1513	784	7	2
+Abdullah Khaskheli	1281	325	5	2

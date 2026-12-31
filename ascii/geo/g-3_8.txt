@@ -1,0 +1,8 @@
+Haut-Lomami	Lomami	Tanganyika
+Mulongo	1165	2999	7	0
+Malemba-Nkulu	955	2796	7	0
+Kipamba	794	2420	7	0
+Kanyama	1483	174	7	0
+Kamina	265	998	8	0
+Kabinda	2862	482	8	1
+Kabalo	2947	2914	7	2

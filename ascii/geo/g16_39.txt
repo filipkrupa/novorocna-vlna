@@ -1,0 +1,35 @@
+Inner Mongolia	Zabaykalskiy (Transbaikal) Kray
+Suqin Huimin	2456	2772	0	0
+Manzhouli	1600	433	7	0
+Jalai Nur	1450	700	8	0
+Heishantou	2214	2504	0	0
+Hailar	1200	2700	8	0
+Bayan Tuohai	1133	2733	0	0
+Amgalang	250	1200	0	0
+Baorixile	1347	2785	0	0
+Wangong	1190	1890	0	0
+Bayin Tala Dahan’er Minzu	1016	2726	0	0
+Honghua’erji	271	2980	0	0
+Yiminhe	587	2773	0	0
+Fendou	1197	2769	0	0
+Xie’ertala	1301	2909	0	0
+Jianshe	1255	2774	0	0
+Dalaidong	1380	110	0	0
+Bei’er	27	471	0	0
+Baogede Wula	456	248	0	0
+Jibu Hulangtu	966	760	0	0
+Xinbaoli Gedong	722	1781	0	0
+Amu Gulang Baolige	359	1141	0	0
+Wu’erbu Baolige	67	2044	0	0
+Xinbaoli Gexi	324	1548	0	0
+Cuogang	1258	1102	0	0
+Lingquan	1405	677	6	0
+Hulunbuir	1211	2756	8	0
+Zabaykal’sk	1651	327	6	1
+Priargunsk	2365	2095	6	1
+Krasnokamensk	2093	1032	7	1
+Klichka	2443	996	5	1
+Kalga	2925	1899	5	1
+Kadaya	2932	2296	5	1
+Aleksandrovskiy Zavod	2926	937	5	1
+Abagaytuy	1583	833	4	1

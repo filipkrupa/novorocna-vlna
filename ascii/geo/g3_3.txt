@@ -1,0 +1,91 @@
+Adamawa	Bauchi	Borno State	Gombe State	Jigawa State	Kano State	Plateau State	Taraba State	Yobe State
+Zalanga	1614	1176	6	1
+Zadawa	2450	1367	6	1
+Yuli	697	1274	6	1
+Yanda Bayo	2507	1746	6	1
+Yamrat	1112	826	6	1
+Wuyo	1385	2697	6	2
+Wase	94	956	0	6
+Toro	1059	69	0	1
+Talasse	968	2679	0	3
+Takai	2576	109	6	5
+Tafawa Balewa	760	552	0	1
+Samamiya	2349	640	6	4
+Sade	2360	1673	6	1
+Potiskum	2714	2081	7	8
+Pindiga	984	1952	8	3
+Panyam	408	215	6	6
+Pankshin	325	435	7	6
+Ningi	2078	569	0	1
+Nafada	2096	2333	7	3
+Mangu	521	98	0	6
+Misau	2314	1467	6	1
+Mallam Sidi	1468	2293	0	3
+Madara	2780	1448	6	1
+Lere	711	340	6	1
+Lau	208	2275	6	7
+Langtang	142	791	6	6
+Lamurde	608	2793	0	0
+Lame	1442	240	6	1
+Kwaya Kusar	1503	2843	0	2
+Kumo	1048	2211	7	3
+Kiyawa	2784	607	6	4
+Kirfi	1406	1405	0	1
+Warji	2178	752	0	1
+Karim Lamido	314	2187	0	7
+Kari	2247	1561	6	1
+Kaltungo	820	2309	6	3
+Kafin Madaki	1689	761	0	1
+Kafarati	1383	2096	6	3
+Angware	991	108	0	6
+Jama’are	2670	928	0	1
+Lajere	2980	2440	6	8
+Itas	2858	964	0	1
+Hinna	1304	2499	6	3
+Gwaram	2277	884	6	4
+Gwaram	1233	1286	6	1
+Guyuk	907	2928	0	0
+Gujba	2500	2934	6	8
+Gombe	1290	2167	9	3
+Giade	2391	1200	0	1
+Gaya	2861	3	7	5
+Garko	1175	2165	7	3
+Gantsa	2663	726	0	4
+Gabarin	2109	1444	6	1
+Fika	2287	2308	0	8
+Dutse	2756	339	6	4
+Dukku	1824	1772	6	3
+Disina	2481	919	6	1
+Dindima	1226	1151	6	1
+Dengi	369	962	6	6
+Deba	1212	2387	6	3
+Daura	2554	2406	7	8
+Darazo	1999	1411	6	1
+Dambam	2679	1708	0	1
+Damaturu	2747	2961	7	8
+Damagum	2678	2335	0	8
+Dadiya	619	2441	6	3
+Bununu	882	681	6	1
+Dass	1001	516	6	1
+Briyel	1348	2610	0	2
+Boi	561	502	6	1
+Bogoro	669	605	0	1
+Birnin Kudu	2452	479	7	4
+Billiri	890	2218	0	3
+Biliri	867	2226	6	3
+Bauchi	1310	844	9	1
+Bara	1936	2682	0	8
+Bara	1374	1729	6	3
+Bajoga	1852	2432	0	3
+Azare	2675	1191	8	1
+Amper	355	701	6	6
+Alkaleri	1267	1332	0	1
+Albasu	2674	141	0	5
+Akko	1289	1973	6	3
+Ajingi	2968	37	0	5
+Yana	2407	1013	0	1
+Sabon Garin Nangere	2849	2073	0	8
+Tunkus	22	614	0	6
+Kwal	371	619	0	6
+Boh	782	2279	0	3
+Chakwama	2560	664	8	4

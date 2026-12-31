@@ -1,0 +1,40 @@
+Heilongjiang	Xinjiang
+Xidi	2066	2739	0	1
+Wujiaqu	2163	522	8	1
+Ürümqi	1801	600	9	1
+Turpan	948	2179	8	1
+Toqsun	792	1654	0	1
+Santai	2090	1889	0	1
+Jimsar	1997	2190	0	1
+Bofeng	2156	983	0	1
+Ewirgol	964	661	0	1
+Dabancheng	1356	1305	0	1
+Changji	2008	305	8	1
+Anningqu	1983	533	0	1
+Diwopu	1883	483	0	1
+Ergong	1850	567	0	1
+Tiechanggou	1917	783	0	1
+Lucaogou	1867	783	0	1
+Shuimogou	1836	655	0	1
+Yushugou	2047	129	0	1
+Erliugong	2053	170	0	1
+Changshanzi	2089	612	0	1
+Sandaoba	2128	621	0	1
+Yangmaogong	2158	586	0	1
+Liugong	2076	402	0	1
+Daxiqu	2107	277	0	1
+Dianba	2124	330	0	1
+Xibeiwan	2073	2562	0	1
+Beiting	2064	2209	0	1
+Qingyanghu	2083	1965	0	1
+Laotai	2119	1864	0	1
+Baiyanghe	2019	765	0	0
+Bingchao	2090	375	0	0
+Jimusa’er	1993	2170	0	0
+Gumudi	1955	673	0	1
+Huoche Xizhan	1871	420	0	1
+Xingfulu	1785	635	0	1
+Yangzi Jianglu	1773	589	0	1
+Beijinglu	1834	574	0	1
+Gaochang	941	2186	0	1
+Gumudi	1963	626	0	1

@@ -1,0 +1,69 @@
+Victoria
+Wycheproof	2922	2227	4	0
+Winchelsea	755	2983	5	0
+Willaura	1455	1740	4	0
+Wedderburn	2581	2614	5	0
+Warrnambool	618	1488	7	0
+Warracknabeal	2747	1393	5	0
+Timboon	516	1980	5	0
+Terang	759	1921	5	0
+Stawell	1944	1781	6	0
+Snake Valley	1388	2585	4	0
+Smythesdale	1357	2686	5	0
+Smythes Creek	1400	2783	5	0
+Skipton	1314	2365	4	0
+Scarsdale	1321	2667	5	0
+Rupanyup	2372	1632	4	0
+Ross Creek	1350	2750	5	0
+Portland	654	603	6	0
+Port Fairy	615	1237	5	0
+Port Campbell	381	1996	4	0
+Penshurst	1125	1291	4	0
+Nhill	2667	650	5	0
+Napoleons	1333	2833	4	0
+Murtoa	2380	1467	5	0
+Mortlake	919	1808	5	0
+Miners Rest	1519	2801	5	0
+Maryborough	1954	2739	6	0
+Macarthur	966	1002	4	0
+Lorne	460	2976	5	0
+Linton	1314	2563	4	0
+Koroit	708	1367	5	0
+Kaniva	2621	242	5	0
+Inglewood	2425	2868	5	0
+Horsham	2289	1200	6	0
+Heywood	867	629	5	0
+Hamilton	1256	1022	6	0
+Haddon	1400	2717	5	0
+Enfield	1272	2794	4	0
+Elliminyt	629	2580	5	0
+Edenhope	1963	297	5	0
+Dunolly	2140	2734	5	0
+Dunkeld	1350	1344	4	0
+Donald	2631	1981	5	0
+Dimboola	2544	1033	5	0
+Dereel	1183	2767	4	0
+Dennington	645	1434	5	0
+Creswick	1576	2895	5	0
+Coleraine	1402	691	5	0
+Colac	661	2585	6	0
+Cobden	671	2075	5	0
+Clunes	1705	2786	5	0
+Charlton	2736	2349	5	0
+Casterton	1415	403	5	0
+Carisbrook	1952	2817	5	0
+Camperdown	766	2150	5	0
+Bushfield	667	1517	4	0
+Buninyong	1350	2884	5	0
+Boort	2884	2720	5	0
+Bolwarra	717	617	4	0
+Birregurra	663	2785	5	0
+Beaufort	1570	2383	5	0
+Ballarat	1434	2850	8	0
+Avoca	1910	2474	5	0
+Ararat	1715	1927	6	0
+Apollo Bay	241	2672	5	0
+Allansford	614	1594	5	0
+Cardigan Village	1483	2714	4	0
+Portland West	646	574	4	0
+Invermay	1484	2882	5	0

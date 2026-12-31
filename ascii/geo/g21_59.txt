@@ -1,0 +1,3 @@
+Chukotka
+Beringovskiy	61	2350	5	0
+Anadyr	1734	510	6	0

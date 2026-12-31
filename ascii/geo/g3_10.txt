@@ -1,0 +1,5 @@
+Southern Kordofan	Upper Nile
+Talodi	1632	380	6	0
+Abu Jibeha	2456	1229	7	0
+Malakal	533	1660	8	1
+Kodok	889	2109	6	1

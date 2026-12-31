@@ -1,0 +1,14 @@
+Manitoba	Minnesota	Ontario
+Ear Falls	2640	2765	5	2
+Emo	633	2166	5	2
+Fort Frances	617	2600	6	2
+Kenora	1767	1510	6	2
+Moose Lake	1206	694	5	0
+Vermilion Bay	1860	2612	5	2
+Baudette	712	1400	5	1
+International Falls	601	2589	6	1
+Littlefork	399	2444	4	1
+Ponemah	21	1086	5	1
+Ranier	613	2651	4	1
+Roseau	846	237	5	1
+Warroad	905	686	5	1

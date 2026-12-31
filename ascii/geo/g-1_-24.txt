@@ -1,0 +1,4 @@
+Amazonas Department	Loreto
+Tarapacá	108	2258	5	0
+La Pedrera	1676	2426	5	0
+Remanso	592	823	0	1

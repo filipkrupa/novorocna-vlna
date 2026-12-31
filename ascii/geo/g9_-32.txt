@@ -1,0 +1,109 @@
+Louisiana	Texas
+Beasley	2497	82	4	1
+Cameron	2798	2675	4	0
+Hackberry	2996	2658	5	0
+Alvin	2424	756	7	1
+Anahuac	2773	1317	5	1
+Angleton	2169	568	7	1
+Arcola	2496	534	5	1
+Bacliff	2507	1008	6	1
+Bailey Prairie	2152	491	5	1
+Barrett	2880	937	5	1
+Baytown	2735	1023	7	1
+Beach City	2662	1110	5	1
+Bayou Vista	2326	1061	5	1
+Boling	2264	56	5	1
+Bolivar Peninsula	2478	1420	5	1
+Brazoria	2044	431	5	1
+Brookshire	2786	49	6	1
+Brookside Village	2587	675	5	1
+Central Gardens	2995	1986	6	1
+Channelview	2776	885	7	1
+Cinco Ranch	2739	242	6	1
+Clear Lake Shores	2547	968	5	1
+Clute	2025	601	6	1
+Cove	2827	1198	4	1
+Crosby	2912	938	5	1
+Cumings	2578	206	5	1
+Cypress	2969	303	8	1
+Damon	2291	265	4	1
+Danbury	2228	655	5	1
+Deer Park	2705	876	7	1
+Dickinson	2461	949	7	1
+El Lago	2564	955	5	1
+Fairchilds	2431	220	5	1
+Fannett	2926	1749	5	1
+Fifth Street	2598	449	5	1
+Four Corners	2669	342	6	1
+Freeport	1954	640	6	1
+Fresno	2539	553	6	1
+Friendswood	2529	799	7	1
+Fulshear	2690	100	6	1
+Galveston	2301	1202	7	1
+Greatwood	2554	324	6	1
+Groves	2948	2083	6	1
+Highlands	2819	944	6	1
+Hillcrest	2393	741	5	1
+Hitchcock	2348	984	6	1
+Holiday Lakes	2210	483	5	1
+Houston	2763	637	9	1
+Hudson	2902	498	6	1
+Humble	2999	738	6	1
+Iowa Colony	2482	585	5	1
+Jamaica Beach	2190	1020	5	1
+Jersey Village	2888	437	6	1
+Jones Creek	1969	545	5	1
+Katy	2786	176	6	1
+Kemah	2543	980	5	1
+La Marque	2369	1029	6	1
+La Porte	2666	981	7	1
+Lake Jackson	2034	566	7	1
+League City	2507	905	7	1
+Liverpool	2295	721	4	1
+Manvel	2463	642	6	1
+Matagorda	1691	33	4	1
+Meadows Place	2651	412	6	1
+Mission Bend	2694	335	7	1
+Missouri City	2619	462	7	1
+Mont Belvieu	2848	1109	6	1
+Nassau Bay	2545	909	6	1
+Nederland	2974	2008	6	1
+Needville	2399	162	5	1
+New Territory	2594	319	6	1
+Old River-Winfree	2868	1167	5	1
+Oyster Creek	2003	668	5	1
+Pasadena	2691	791	8	1
+Pattison	2825	5	4	1
+Pearland	2564	714	8	1
+Pecan Grove	2626	268	6	1
+Pleak	2489	192	5	1
+Port Arthur	2885	2058	7	1
+Port Neches	2991	2041	6	1
+Richmond	2582	239	6	1
+Richwood	2056	590	6	1
+Rosenberg	2557	191	7	1
+Rosharon	2352	540	5	1
+San Leon	2483	1078	6	1
+Santa Fe	2378	894	6	1
+Seabrook	2564	975	6	1
+Sheldon	2868	872	5	1
+Shoreacres	2620	990	5	1
+Sienna Plantation	2486	492	6	1
+Simonton	2679	23	5	1
+South Houston	2663	765	6	1
+Stafford	2616	442	6	1
+Stowell	2790	1617	5	1
+Sugar Land	2620	365	7	1
+Surfside Beach	1944	711	4	1
+Sweeny	2039	301	6	1
+Taylor Lake Village	2575	950	5	1
+Texas City	2384	1097	7	1
+Van Vleck	2018	111	5	1
+Webster	2538	882	6	1
+West Columbia	2144	355	6	1
+Wild Peach Village	2084	366	5	1
+Winnie	2820	1616	5	1
+Bay City	1983	31	6	1
+Weston Lakes	2683	64	5	1
+Oak Cliff Place	2927	373	5	1
+Tiki Island	2297	1083	5	1

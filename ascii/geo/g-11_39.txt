@@ -1,0 +1,11 @@
+Western Australia
+Southern Cross	1773	2324	4	0
+Quairading	988	396	4	0
+Pingelly	467	82	5	0
+Narrogin	67	178	6	0
+Merredin	1519	1274	5	0
+Kellerberrin	1368	720	5	0
+Cunderdin	1346	234	5	0
+Corrigin	666	872	5	0
+Bruce Rock	1120	1147	4	0
+Brookton	628	10	5	0

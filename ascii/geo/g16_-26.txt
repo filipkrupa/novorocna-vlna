@@ -1,0 +1,8 @@
+Quebec
+Barraute	433	367	5	0
+Lebel-sur-Quévillon	1050	1017	5	0
+Matagami	1763	373	5	0
+Senneterre	393	760	5	0
+Val-d'Or	97	203	7	0
+Waswanipi	1733	1834	5	0
+Landrienne	547	48	5	0

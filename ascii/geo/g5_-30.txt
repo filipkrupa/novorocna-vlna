@@ -1,0 +1,277 @@
+Alta Verapaz	Atlántida Department	Belize District	Campeche	Cayo District	Copán Department	Cortés Department	Izabal Department	Orange Walk District	Petén	Quintana Roo	Santa Bárbara Department	Stann Creek	Toledo District	Yoro Department	Zacapa
+Unitedville	2210	1066	5	4
+Teakettle Village	2230	1145	5	4
+Spanish Lookout	2263	991	5	4
+Silk Grass	1883	1667	5	12
+Shipyard	2894	1345	6	8
+Seine Bight Village	1569	1635	5	12
+Sarawina	1971	1726	5	12
+Santa Familia	2186	926	5	4
+Santa Elena	2161	945	6	4
+Santa Cruz	1234	923	4	13
+San Pedro	2916	2034	6	2
+San Pedro	1272	1046	5	13
+San Miguel	1293	1068	5	13
+San Jose Soccoths	2085	870	5	4
+San Jose	1267	906	5	13
+San Ignacio	2159	930	7	4
+San Felipe	2873	1227	5	8
+San Felipe	1133	1095	4	13
+Sand Hill	2640	1632	5	2
+San Antonio	2079	976	5	4
+San Antonio	1244	976	5	13
+Roaring Creek	2259	1204	5	4
+Red Bank Village	1616	1441	5	12
+Punta Gorda	1098	1190	6	13
+Pueblo Viejo	1205	858	4	13
+Pomona	1995	1626	5	12
+Placencia	1514	1634	6	12
+Ontario Village	2221	1108	5	4
+Maya Mopan	1660	1475	5	12
+Maskall	2878	1688	5	2
+Lord’s Bank	2545	1667	6	2
+Ladyville	2554	1710	6	2
+Jalacte	1158	853	5	13
+Independence and Mango Creek	1534	1581	6	12
+Hopkins	1863	1716	5	12
+Hattieville	2448	1606	5	2
+Guinea Grass	2967	1402	6	8
+Georgeville	2191	1025	5	4
+Georgetown	1653	1492	4	12
+Franks Eddy	2261	1363	4	4
+Forest Home	1139	1167	4	13
+Esperanza	2175	956	5	4
+Duck Run	2219	984	5	4
+Double Head Cabbage	2544	1442	4	2
+Dolores	989	789	4	13
+Dangriga	1970	1767	6	12
+Crooked Tree	2776	1458	5	2
+Cristo Rey	2131	945	5	4
+Cowpen	1567	1467	5	12
+Cotton Tree	2274	1286	5	4
+Caye Caulker	2737	1972	5	2
+Camelote	2239	1173	5	4
+Callac Creek	2127	863	4	4
+Burrell Boom	2569	1595	5	2
+Bullet Tree Falls	2168	889	6	4
+Blue Creek Village	2893	1110	5	8
+Biscayne	2717	1543	4	2
+Big Fall	1257	1109	5	13
+Benque Viejo el Carmen	2075	861	6	4
+Belmopan	2254	1236	6	4
+Belize City	2500	1802	7	2
+August Pine Ridge	2972	1275	5	8
+El Arenal	2024	847	5	4
+Valley of Peace	2335	1165	5	4
+Santa Rosa Village	1666	1546	5	12
+San Roman Village	1653	1526	5	12
+Indian Creek Village	1315	1168	5	13
+Trio Village	1515	1364	5	13
+San Juan	1562	1485	5	12
+San Margos	1217	1099	5	13
+Seven Miles El Progresso	2102	1051	5	4
+St. Margaret	2090	1389	5	4
+Blackman Eddy	2217	1083	4	4
+Armenia	2155	1254	5	4
+Indian Creek	2752	1281	5	8
+Santa Martha	2970	1616	5	8
+Gardenia	2670	1581	4	2
+Mahogany Heights	2339	1433	5	2
+Western Paradise	2471	1705	5	2
+Billy White	2211	950	5	4
+Buena Vista	2251	1059	5	4
+Duck Run 2	2242	973	4	4
+Duck Run 3	2259	960	5	4
+Los Tambos	2324	988	4	4
+Lower Barton Creek	2158	1085	4	4
+St. Matthew's	2274	1356	5	4
+Hope Creek	2003	1687	5	12
+Maya Center	1798	1618	5	12
+Santa Cruz	1698	1575	5	12
+Steadfast	1999	1576	4	12
+Valley Community	2002	1551	5	4
+Bella Vista	1509	1468	6	13
+Bladen	1472	1375	5	13
+Eldridgeville	1138	1159	4	13
+Hicattee	1283	1123	4	13
+New Road Area	1108	1187	4	13
+San Isidro	1512	1455	5	13
+San Pablo	1612	1420	4	13
+Silver Creek	1280	1110	4	13
+Senahú	416	178	6	0
+Santa Ana	1806	173	6	9
+San Luis	1199	560	6	9
+San José	1983	100	5	9
+San Francisco	1798	65	6	9
+San Benito	1917	81	7	9
+San Andrés	1969	88	6	9
+Río Hondo	45	415	6	15
+Puerto Barrios	727	1402	8	7
+Poptún	1331	583	6	9
+Panzos	399	359	7	0
+Morales	472	1159	6	7
+Los Amates	256	903	5	7
+Lívingston	828	1250	6	7
+La Tinta	317	117	0	0
+Lanquín	576	19	5	0
+Gualán	120	643	7	15
+Flores	1923	101	7	9
+El Estor	532	669	7	7
+El Chal	1643	347	0	9
+Dolores	1512	583	6	9
+Melchor de Mencos	2066	848	6	9
+Chahal	791	395	6	0
+Cahabón	607	188	6	0
+Fray Bartolomé de Las Casas	805	139	0	0
+Puerto Cortez	826	2070	8	6
+Yoro	138	2872	6	14
+Yorito	67	2717	7	14
+Villanueva	315	2006	7	6
+Victoria	504	2174	5	14
+Trinidad	142	1767	6	11
+Travesía	863	2095	5	6
+Tras Cerros	300	1333	6	11
+Toyós	550	2350	5	14
+Tornabé	750	2450	5	1
+Tela	774	2533	7	1
+Sula	248	1440	5	11
+Subirana	200	2550	5	14
+Santa Rita	200	2117	7	14
+Santa Rita	167	2717	6	14
+Santa Elena	383	1867	5	6
+Santa Cruz Minas	367	1700	5	11
+Santa Ana	650	2933	5	1
+San Pedro Sula	506	1974	9	6
+San Nicolás	3	1248	5	5
+San Marcos	302	1584	6	11
+San Manuel	331	2079	6	6
+San Luis	127	1561	7	11
+San Juan Pueblo	583	2767	6	1
+San José de Tarros	300	1300	5	11
+San José de Oriente	33	1883	5	11
+San José del Boquerón	519	2102	5	6
+San José de Colinas	41	1698	6	11
+San José	317	2833	5	14
+San Joaquín	61	1088	5	5
+San Francisco de Yojoa	14	2028	7	6
+San Francisco	650	2950	5	1
+San Buenaventura	24	2006	5	6
+San Antonio de Cortés	116	1959	7	6
+San Antonio	600	2850	5	1
+San Antonio	333	2850	5	14
+Río Lindo	46	2014	5	6
+Río Chiquito	634	1759	5	6
+Río Blanquito	728	2098	5	6
+Quimistán	348	1595	7	11
+Quebrada Seca	661	2051	5	6
+Quebrada de Yoro	433	2217	5	14
+Punta Ocote	200	2717	5	14
+Puerto Alto	700	2133	5	6
+Pueblo Nuevo	347	2010	5	6
+Pueblo Nuevo	0	1250	5	5
+Protección	28	1353	5	11
+Potrerillos	633	1700	5	6
+Potrerillos	267	1567	5	11
+Potrerillos	230	2036	7	6
+Pinalejo	387	1608	6	11
+Pimienta Vieja	233	2033	6	6
+Petoa	269	1711	6	11
+Peña Blanca	533	1950	5	6
+Paujiles	100	2650	5	14
+Oropéndolas	17	2067	5	6
+Omoa	776	1962	7	6
+Ocote Paulino	417	2400	5	14
+Nuevo Chamelecón	383	1983	5	6
+Nueva Granada	117	1900	5	6
+Nueva Florida	467	2500	5	14
+Nueva Esperanza	267	2400	5	14
+Nueva Armenia	33	900	5	5
+Naco	391	1817	6	6
+Morazán	317	2400	6	14
+Monterrey	589	2119	5	6
+Mojimán	281	2413	5	14
+Mezapa	583	2350	6	1
+Mezapa	550	2617	5	1
+Matarras	517	2600	5	1
+Macuelizo	313	1459	7	11
+Los Tangos	146	1321	5	5
+Lomitas	100	2783	5	14
+Loma Alta	398	1437	5	11
+La Zumbadora	14	1099	5	5
+La Unión	133	1450	5	11
+La Trinidad	100	2800	5	14
+Las Vegas	17	2550	5	14
+La Sarrosa	233	2167	5	14
+La Sabana	374	2068	5	6
+La Rosa	350	2933	5	14
+La Reina	117	1367	5	11
+La Playona	118	1018	5	5
+La Mina	317	2167	5	14
+La Masica	617	2883	6	1
+La Lima	433	2083	7	6
+La Jutosa	642	2008	6	6
+La Jigua	33	1200	5	5
+La Bueso	617	2143	5	6
+Laguna Verde	200	1833	5	11
+La Guacamaya	250	2200	5	14
+La Flecha	292	1510	5	11
+La Estancia	283	2450	5	14
+La Esperanza	417	1817	5	6
+La Esperanza	51	902	5	5
+La Entrada	64	1254	6	5
+Joconal	355	1367	5	11
+Ilama	68	1777	5	11
+Hicaque	717	2633	5	1
+Guaimitas	500	2283	5	14
+Guacamaya	20	1850	5	11
+Florida	27	1164	6	5
+El Zapote	17	2150	5	6
+El Zapotal del Norte	517	1950	5	6
+El Triunfo de la Cruz	767	2567	5	1
+El Rancho	667	2050	5	6
+El Progreso	400	2200	8	14
+El Porvenir	833	2067	5	6
+El Portillo de González	283	2400	5	14
+El Plan	326	2050	5	6
+El Perico	83	1900	5	6
+El Olivar	83	2117	5	6
+El Ocotón	33	1117	5	5
+El Negrito	317	2300	7	14
+El Milagro	400	2033	5	6
+El Marañón	395	1946	5	6
+El Llano	179	2120	5	6
+El Ermitano	250	1317	5	11
+El Corozal	67	1383	5	11
+El Ciruelo	294	1492	5	11
+El Bálsamo	67	2533	5	14
+Cuyamel	665	1805	6	6
+Correderos	418	1545	5	11
+Corinto	583	1633	5	6
+Concepción del Norte	167	1867	6	11
+Concepción de la Barranca	167	1283	5	5
+Cofradía	400	1850	7	6
+Chotepe	417	2017	5	6
+Choloma	614	2047	8	6
+Chivana	750	2017	5	6
+Chiquila	233	1417	5	11
+Chinda	117	1800	6	11
+Chalmeca	96	1320	5	5
+Casa Quemada	267	1450	5	11
+Casa Quemada	117	1917	5	6
+Camalote	333	1667	5	11
+Callejones	167	1350	5	11
+Buenos Aires	483	1817	5	6
+Buenos Aires	33	1033	5	5
+Bejuco	133	2067	5	6
+Baracoa	776	2147	6	6
+Baja Mar	889	2145	5	6
+Azacualpa	344	1448	6	11
+Ayapa	112	2824	5	14
+Atenas de San Cristóbal	683	2683	5	1
+Armenta	500	1950	5	6
+Arizona	633	2683	7	1
+Agualote	336	1447	5	11
+Agua Blanca Sur	250	2117	6	14
+La Ruidosa	236	1249	5	5
+La Union	2899	1119	5	10
+Santo Domingo	2999	623	4	3

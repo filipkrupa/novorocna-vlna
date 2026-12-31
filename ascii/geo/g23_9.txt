@@ -1,0 +1,11 @@
+Finnmark	Lapland
+Utsjoki	909	28	5	1
+Vuonnabahta	1173	1556	0	0
+Vadsø	1073	2749	6	0
+Mehamn	2041	851	5	0
+Kjøllefjord	1946	346	5	0
+Hesseng	688	2997	5	0
+Bjørnevatn	667	2987	5	0
+Berlevåg	1858	2086	5	0
+Båtsfjord	1634	2718	5	0
+Tana Bru	1199	1192	0	0

@@ -1,0 +1,117 @@
+Michigan	Minnesota	Wisconsin
+Bessemer	1481	2947	5	0
+Ironwood	1455	2829	6	0
+Arnold	1880	910	5	1
+Aurora	2530	763	5	1
+Babbitt	2709	1055	5	1
+Barnum	1503	311	4	1
+Bayport	21	219	5	1
+Birchwood	61	24	5	1
+Biwabik	2533	660	5	1
+Buhl	2494	222	5	1
+Carlton	1664	575	5	1
+Center City	394	183	4	1
+Chisago City	374	110	6	1
+Chisholm	2489	116	6	1
+Cloquet	1722	541	6	1
+Cook	2852	310	4	1
+Dellwood	90	28	5	1
+Duluth	1783	893	7	1
+Ely	2903	1133	5	1
+Esko	1706	637	5	1
+Eveleth	2462	460	5	1
+Floodwood	1929	80	4	1
+Forest Lake	279	15	7	1
+Gilbert	2489	535	5	1
+Grand Marais	2750	2666	5	1
+Grant	84	90	6	1
+Harris	586	25	5	1
+Hermantown	1807	762	6	1
+Hibbing	2427	62	6	1
+Hinckley	1011	56	5	1
+Hoyt Lakes	2520	861	5	1
+Hugo	160	7	6	1
+Lindstrom	389	152	6	1
+Mahtomedi	70	48	6	1
+Marine on Saint Croix	198	229	4	1
+Moose Lake	1454	238	5	1
+Mountain Iron	2532	376	5	1
+North Branch	511	20	6	1
+North Saint Paul	12	8	6	1
+Oak Park Heights	31	207	6	1
+Parkville	2531	421	5	1
+Pine City	826	31	5	1
+Proctor	1747	775	5	1
+Rock Creek	757	38	5	1
+Rush City	686	35	5	1
+Sandstone	1131	133	5	1
+Scandia	254	194	6	1
+Scanlon	1707	572	5	1
+Shafer	387	252	5	1
+Silver Bay	2294	1743	5	1
+Stacy	398	13	5	1
+Stillwater	56	194	6	1
+Taylors Falls	402	348	5	1
+Two Harbors	2023	1329	5	1
+Virginia	2523	463	6	1
+Wyoming	336	3	6	1
+Almena	417	967	4	2
+Amery	307	638	5	2
+Ashland	1592	2116	6	2
+Athens	33	2926	5	2
+Balsam Lake	452	545	5	2
+Barron	401	1151	5	2
+Bloomer	100	1511	5	2
+Boyceville	44	959	5	2
+Bruce	457	1727	5	2
+Cameron	409	1256	5	2
+Centuria	451	446	5	2
+Chetek	314	1349	5	2
+Chief Lake	927	1667	4	2
+Clam Falls	689	706	4	2
+Clayton	331	829	4	2
+Clear Lake	252	729	5	2
+Cornell	167	1851	5	2
+Cumberland	532	981	5	2
+Dorchester	3	2664	5	2
+Dresser	356	366	5	2
+Frederic	659	533	5	2
+Glenwood City	59	828	5	2
+Glidden	1135	2421	4	2
+Grantsburg	776	317	5	2
+Hayward	1013	1515	5	2
+Hurley	1450	2813	5	2
+Iron River	1564	1592	5	2
+Joel	361	765	5	2
+Ladysmith	463	1896	5	2
+Lake Nebagamon	1515	1300	5	2
+Little Round Lake	965	1632	5	2
+Luck	576	517	5	2
+Medford	139	2660	6	2
+Mellen	1326	2339	4	2
+Milltown	526	491	5	2
+Minong	1099	1175	4	2
+Montreal	1428	2754	5	2
+New Auburn	204	1442	4	2
+New Richmond	123	463	6	2
+Osceola	321	295	5	2
+Park Falls	934	2558	5	2
+Phillips	697	2600	5	2
+Poplar	1584	1201	4	2
+Prentice	546	2713	4	2
+Rib Lake	317	2792	5	2
+Rice Lake	506	1262	6	2
+Saint Croix Falls	410	360	5	2
+Shell Lake	739	1075	5	2
+Siren	786	619	5	2
+Solon Springs	1353	1178	4	2
+Somerset	124	326	5	2
+Spooner	822	1111	5	2
+Star Prairie	197	469	4	2
+Stetsonville	77	2685	4	2
+Superior	1721	896	7	2
+Superior Village	1657	896	4	2
+Turtle Lake	394	858	5	2
+Washburn	1673	2105	5	2
+Webster	877	633	4	2
+Mercer	1166	2937	4	2

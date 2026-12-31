@@ -1,0 +1,10 @@
+Atsimo-Andrefana	Menabe
+Toliara	650	1667	8	0
+Sakaraha	1100	2533	7	0
+Morombe	2255	1361	7	0
+Manja	2567	2333	0	1
+Betioky	279	2381	7	0
+Behompy	750	1850	6	0
+Antanimena	450	2100	6	0
+Ankazoabo	1717	2517	7	0
+Anakao	333	1650	5	0

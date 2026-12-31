@@ -1,0 +1,46 @@
+	Addis Ababa	Amhara	Bīnshangul Gumuz	Oromiya
+Werota	2917	1700	7	2
+T’īs Isat	2483	1583	7	2
+Tīlīlī	1850	1017	7	2
+Shambu	567	1100	7	4
+Nek’emtē	83	550	8	4
+Nefas Mewch’a	2733	2467	7	2
+Mot’a	2083	1867	7	2
+Mertule Maryam	1833	2267	7	2
+Mer’āwī	2417	1167	7	2
+Mambuk	2283	217	7	3
+Lumamē	1250	1933	7	2
+Kachīsī	600	1833	7	4
+Injibara	2000	917	7	2
+Ījajī	0	1317	6	4
+Gurbetē	2356	954	7	2
+Gīnch’ī	33	2150	7	4
+Gimja Bēt Maryam	1850	883	7	2
+Genet	67	2500	7	4
+Gēdo	17	1450	7	4
+Gebre Guracha	800	2400	7	4
+Finote Selam	1700	1267	7	2
+Filakit	2667	2800	7	2
+Fichē	800	2733	7	4
+Dibate	1650	217	7	3
+Dembech’a	1550	1483	7	2
+Dejen	1167	2133	6	2
+Debre Werk’	1667	2167	6	2
+Debre Tabor	2850	2017	8	2
+Debre Mark’os	1350	1733	8	2
+Dayē	883	2267	7	4
+Dangila	2267	833	7	2
+Burē	1700	1067	7	2
+Bichena	1450	2200	7	2
+Bahir Dar	2594	1391	8	2
+Āyana	883	617	7	4
+Ādīs K’idamē	2083	883	7	2
+Ādīs ‘Alem	33	2400	7	4
+Addis Ababa	25	2747	9	1
+Ādēt	2267	1483	7	2
+Chagni	1956	505	7	0
+Shendi	1641	947	7	0
+Burayu	35	2661	8	4
+Ginja Bet	1850	893	7	2
+Gutin	566	636	7	4
+Wegeda	2216	2365	7	2

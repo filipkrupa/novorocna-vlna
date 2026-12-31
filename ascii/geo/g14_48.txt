@@ -1,0 +1,22 @@
+Hokkaido	Sakhalin Oblast
+Motomachi	1826	96	7	0
+Honchō	1704	21	6	0
+Teshikaga	1480	496	6	0
+Shiranuka	963	89	6	0
+Shibetsu	1659	1132	7	0
+Shibecha	1278	563	6	0
+Honmachi	1911	667	6	0
+Rausu	2018	1192	6	0
+Nemuro	1324	1575	7	0
+Nakashibetsu	1548	972	7	0
+Kushiro	975	375	8	0
+Koshimizu	1859	465	6	0
+Hamanaka-sakuraminami	1153	1103	6	0
+Akkeshi	1036	852	6	0
+Abashiri	2021	270	7	0
+Ozora	1913	169	6	0
+Tsurui	1250	296	5	0
+Mizumotomachi	1838	596	6	0
+Yuzhno-Kurilsk	2027	1861	6	1
+Otrada	2068	1865	5	1
+Shikotan	1799	2722	5	1

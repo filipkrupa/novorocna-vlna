@@ -1,0 +1,93 @@
+Barinas	Falcón	Lara	Mérida	Portuguesa	Trujillo	Yaracuy	Zulia
+Yaritagua	1081	2876	8	6
+Villa Bruzual	332	2880	7	4
+Valera	318	1396	8	5
+Urumaco	2200	1745	0	1
+Urachiche	1158	2992	7	6
+Trujillo	366	1563	7	5
+Torondoy	35	986	0	3
+Tocópero	2499	2741	0	1
+Tía Juana	1259	637	7	7
+Siquisique	1571	2298	0	2
+Sinamaica	2087	144	0	7
+Sarare	781	2837	0	2
+San Timoteo	790	929	7	7
+Santa Rita	1536	489	7	7
+Santa Isabel	632	1192	0	5
+Santa Cruz de Mara	1793	315	7	7
+Santa Cruz de Bucaral	1819	2723	0	1
+Santa Apolonia	471	988	0	5
+Carvajal	307	1410	0	5
+San Rafael	1962	270	7	7
+San Luis	2120	2316	0	1
+San Francisco	1554	296	0	7
+San Carlos del Zulia	1	73	8	7
+Sanare	752	2348	7	2
+Sabana Grande	402	1202	0	5
+Sabana de Parra	1121	2964	7	6
+Sabana de Mendoza	435	1225	7	5
+Quíbor	929	2380	7	2
+Punto Fijo	2692	1801	8	1
+Punta Gorda	1334	586	6	7
+Punta Cardón	2658	1785	8	1
+Puerto Cumarebo	2486	2647	7	1
+Pueblo Nuevo	2948	2077	6	1
+Píritu	2366	2862	0	1
+Píritu	371	2790	7	4
+Pedregal	2021	1879	0	1
+Paraíso de Chabasquén	433	2053	0	4
+Pampanito	410	1499	7	5
+Pampán	445	1524	7	5
+Ospino	296	2546	7	4
+Nueva Bolivia	140	909	7	3
+Motatán	392	1409	7	5
+Monte Carmelo	188	1188	0	5
+Mene Grande	846	1073	7	7
+Mene de Mauroa	1681	964	6	1
+Masparrito	2	1699	0	0
+Maracaibo	1642	389	9	7
+Los Rastrojos	1026	2758	8	2
+La Vela de Coro	2461	2434	7	1
+La Quebrada	155	1423	0	5
+La Plata	1320	728	0	7
+Lagunillas	1130	741	7	7
+La Cruz de Taratara	2063	2287	0	1
+La Concepción	1619	162	8	7
+Concepción	1412	311	7	7
+Judibana	2759	1816	7	1
+Guanare	39	2266	8	4
+Escuque	297	1328	6	5
+El Toro	1954	352	0	7
+El Tocuyo	787	2207	7	2
+El Paradero	773	1385	0	5
+El Dividive	475	1265	6	5
+El Corozo	1121	956	0	7
+Duaca	1286	2838	7	2
+Dabajuro	2023	1322	7	1
+Coro	2408	2322	8	1
+Concepción	1800	233	0	7
+Ciudad Ojeda	1202	685	8	7
+Churuguara	1812	2463	0	1
+Chiquinquirá	1443	353	6	7
+Chejendé	619	1643	0	5
+Carora	1173	1919	8	2
+Carache	629	1771	0	5
+Canape Capatárida	2175	1379	0	1
+Campo Elías	395	1941	0	5
+Caja Seca	142	933	7	7
+Cabure	2145	2388	0	1
+Cabudare	1027	2738	8	2
+Cabimas	1399	548	8	7
+Boconó	254	1749	7	5
+Bobures	242	825	6	7
+Biscucuy	360	2017	0	4
+Betijoque	381	1267	0	5
+Barquisimeto	1065	2643	9	2
+Bachaquero	962	876	0	7
+Araure	581	2761	8	4
+Los Puertos de Altagracia	1715	478	8	7
+Acarigua	555	2804	8	4
+Agua Blanca	662	2893	0	4
+El Playón	100	2954	0	4
+Arapuey	259	1048	0	3
+Santa Cruz de los Taques	2823	1744	7	1

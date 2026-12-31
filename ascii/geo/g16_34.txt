@@ -1,0 +1,23 @@
+Arkhangai Province	Bulgan	Buryatiya Republic	Central Aimak	Orhon	Selenge Province
+Teshig	1947	661	0	1
+Sört	1318	2382	6	1
+Sharga	1042	89	5	1
+Orhontuul	950	2976	0	5
+Mandal	631	1529	0	1
+Maanĭt	297	1426	0	1
+Ingettolgoy	1462	1974	0	1
+Hutag	1395	693	6	1
+Hüremt	663	623	0	1
+Höshööt	101	557	0	0
+Erhet	274	981	0	1
+Erdenet	1033	2083	7	4
+Darhan	255	1881	0	1
+Burgaltay	1265	2743	0	5
+Bulgan	812	1535	6	1
+Bugat	1067	1666	0	1
+Bat-Öldziyt	216	2773	0	3
+Jargalant	1057	2402	5	4
+Jargalant	1129	2408	0	4
+Zakamensk	2376	1287	6	2
+Kholtoson	2298	1310	5	2
+Bayangol	2698	1466	5	2

@@ -1,0 +1,66 @@
+Bahia	Minas Gerais
+Wanderley	2880	1112	6	0
+Urandi	229	2345	6	0
+Baianópolis	2692	461	6	0
+Tanque Novo	1454	2509	6	0
+Tabocas do Brejo Velho	2296	990	6	0
+Sítio do Mato	1915	1535	6	0
+São Desidério	2637	27	7	0
+Santana	2017	949	7	0
+Santa Maria da Vitória	1612	801	7	0
+Rio do Pires	1872	2708	6	0
+Rio do Antônio	589	2924	6	0
+Riacho de Santana	1391	2061	7	0
+Pindaí	508	2313	6	0
+Serra Dourada	2239	1050	6	0
+Paratinga	2309	1816	7	0
+Paramirim	1557	2761	7	0
+Palmas de Monte Alto	733	1838	7	0
+Oliveira dos Brejinhos	2683	2104	7	0
+São João das Missões	117	917	0	1
+Matina	1091	2151	6	0
+Matias Cardoso	145	1078	6	1
+Manga	244	1068	6	1
+Malhada	664	1226	6	0
+Macaúbas	1981	2301	7	0
+Licínio de Almeida	318	2492	6	0
+Lagoa Real	965	2858	6	0
+Jacaraci	150	2567	6	0
+Iuiu	586	1446	6	0
+Igaporã	1227	2286	6	0
+Ibotirama	2815	1779	7	0
+Ibitiara	2348	2782	6	0
+Ibipitanga	2118	2514	6	0
+Ibiassucê	741	2743	6	0
+Canápolis	1929	798	6	0
+Guanambi	777	2219	7	0
+Espinosa	74	2181	7	1
+Cotegipe	2972	742	6	0
+Correntina	1657	363	7	0
+Coribe	1171	546	6	0
+Cocos	816	466	6	0
+Caturama	1671	2709	6	0
+Carinhanha	695	1235	7	0
+Candiba	589	2133	6	0
+Caetité	931	2525	7	0
+Caculé	497	2778	7	0
+Cristópolis	2764	584	6	0
+Brejolândia	2514	1039	6	0
+Botuporã	1618	2477	6	0
+Boquira	2177	2269	7	0
+Bom Jesus da Lapa	1745	1582	7	0
+Barreiras	2847	10	8	0
+Angical	2993	306	6	0
+Catolândia	2682	139	5	0
+Érico Cardoso	1582	2860	6	0
+Feira da Mata	787	719	6	0
+Juvenília	738	840	6	1
+Miravânia	259	596	6	1
+Montalvânia	577	634	6	1
+Novo Horizonte	2192	2832	6	0
+São Félix do Coribe	1599	805	6	0
+Sebastião Laranjeiras	427	2060	6	0
+Muquém do São Francisco	2934	1451	6	0
+Beira Rio	2746	2245	5	0
+Jaborandi	1380	530	6	0
+Serra do Ramalho	1458	1420	7	0

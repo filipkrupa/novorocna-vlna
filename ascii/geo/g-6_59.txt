@@ -1,0 +1,9 @@
+Northern	Western
+Vatukoula	499	850	6	1
+Vaileka	621	1153	6	1
+Tavua	558	862	6	1
+Savusavu	1221	2336	6	0
+Nadi	197	416	7	1
+Lautoka	383	450	7	1
+Labasa	1567	2365	7	0
+Ba	466	674	6	1

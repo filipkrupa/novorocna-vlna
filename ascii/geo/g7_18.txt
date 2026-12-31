@@ -1,0 +1,9 @@
+Abu Dhabi	Ad Dhahirah	Al Buraimi	Eastern Province
+Al Wiqan	2754	1327	5	0
+Al'Arad	2847	1527	5	0
+Al Araad	2865	1523	5	0
+‘Ibrī	2226	2516	8	1
+Al Māzim	2402	2283	5	1
+Yanqul	2586	2540	6	1
+Al Wadan	2624	1563	5	2
+Shaybah	1592	96	5	3

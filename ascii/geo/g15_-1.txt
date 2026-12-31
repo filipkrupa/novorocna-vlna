@@ -1,0 +1,1435 @@
+Brittany	New Aquitaine	Pays de la Loire
+Blaye	128	2338	6	1
+Yzernay	2021	2296	5	2
+Yves	1019	1952	5	1
+Xanton-Chassenon	1453	2303	4	2
+Vue	2199	1119	5	2
+Vritz	2581	1930	5	2
+Vouvant	1572	2231	5	2
+Vouillé-les-Marais	1388	2037	4	2
+Vouillé	1315	2632	5	1
+Vix	1364	2140	5	2
+Vivy	2326	2944	5	2
+Vitré	1283	2802	4	1
+Visseiche	2956	1698	5	0
+Virsac	33	2550	5	1
+Vion	2819	2761	5	2
+Villiers-en-Plaine	1409	2463	5	1
+Villiers-Charlemagne	2922	2324	5	2
+Villevêque	2561	2576	5	2
+Villepot	2776	1722	4	2
+Villeneuve-la-Comtesse	1098	2495	5	1
+Villemoisan	2464	2107	4	2
+Villedoux	1241	1932	5	1
+Villedieu-la-Blouère	2147	1937	5	2
+Villebernier	2254	2969	5	2
+Villaines-sous-Malicorne	2764	2901	5	2
+Vihiers	2146	2465	6	2
+Vigneux-de-Bretagne	2325	1263	6	2
+Viennay	1690	2756	5	1
+Vieillevigne	1972	1566	5	2
+Vezins	2121	2288	5	2
+Vertou	2169	1527	7	2
+Vertheuil	250	2166	5	1
+Verruyes	1517	2710	5	1
+Vernoux-en-Gâtine	1636	2487	4	1
+Vern-d'Anjou	2601	2165	5	2
+Vérines	1194	2033	5	1
+Vergeroux	967	2017	5	1
+Vénérand	794	2441	4	1
+Vendrennes	1826	1877	5	2
+Vendays-Montalivet	356	1939	5	1
+Venansault	1686	1486	6	2
+Velluire	1405	2106	4	2
+Vay	2555	1298	5	2
+Vaux-sur-Mer	645	1940	6	1
+Vaudelnay	2137	2796	5	2
+Vauchrétien	2332	2523	5	2
+Vasles	1576	2975	5	1
+Varzay	706	2265	5	1
+Varrains	2222	2936	5	2
+Varaize	923	2577	4	1
+Varades	2385	1970	5	2
+Vannes	2657	238	7	0
+Vandré	1055	2235	5	1
+Vallon-sur-Gée	2963	2932	5	2
+Vallet	2161	1733	6	2
+Vallans	1216	2449	4	1
+Vairé	1603	1244	5	2
+Usseau	1174	2420	4	1
+Trizay	882	2103	5	1
+Trignac	2318	811	6	2
+Triaize	1393	1802	5	2
+Tresbœuf	2883	1453	5	0
+Trémentines	2123	2213	5	2
+Trélazé	2446	2533	6	2
+Treize-Vents	1920	2151	5	2
+Treize-Septiers	1985	1770	5	2
+Treillières	2331	1373	6	2
+Treffléan	2682	386	5	0
+Treffieux	2620	1462	4	2
+Trédion	2793	407	5	0
+Tréal	2839	776	4	0
+Trans-sur-Erdre	2477	1626	5	2
+Touvois	1903	1316	5	2
+Touvérac	383	2800	4	1
+Toutlemonde	2056	2232	5	2
+Torfou	2037	1884	5	2
+Tonnay-Charente	944	2108	6	1
+Tonnay-Boutonne	968	2293	5	1
+Tillières	2144	1837	5	2
+Tigné	2200	2572	5	2
+Tiffauges	2013	1888	5	2
+Tiercé	2616	2532	6	2
+Thourie	2855	1519	4	0
+Thouarsais-Bouildroux	1620	2120	4	2
+Thouars	1981	2788	6	1
+Thouaré-sur-Loire	2270	1556	6	2
+Thouarcé	2267	2499	5	2
+Thorigny	1613	1759	5	2
+Thorigné	1291	2749	5	1
+Thénezay	1720	2972	5	1
+Thénac	668	2346	5	1
+Theix	2629	349	6	0
+Théhillac	2568	884	4	0
+Thairé	1074	1997	5	1
+Teuillac	93	2452	5	1
+Tesson	633	2347	5	1
+Teillé	2462	1722	5	2
+Teillay	2808	1461	5	0
+Tauriac	49	2500	5	1
+Taupont	2959	561	5	0
+Taugon	1309	2165	4	1
+Taizé	1925	2885	5	1
+Taillebourg	836	2355	4	1
+Surzur	2579	370	5	0
+Surin	1461	2537	4	1
+Surgères	1108	2249	6	1
+Sulniac	2676	428	5	0
+Sucé-sur-Erdre	2333	1467	6	2
+Souzay	2236	2991	4	2
+Souvigné-sur-Sarthe	2827	2611	4	2
+Soussans	56	2300	5	1
+Soullans	1796	1099	5	2
+Soulignonne	777	2213	4	1
+Soulaire	2579	2447	5	2
+Soulaines-sur-Aubance	2364	2477	5	2
+Soulac-sur-Mer	511	1875	5	1
+Soudan	2738	1694	5	2
+Soucelles	2569	2579	5	2
+Soubise	924	1991	5	1
+Sonnac	839	2728	4	1
+Somloire	2032	2392	5	2
+Solesmes	2851	2698	5	2
+Sixt-sur-Aff	2776	920	5	0
+Sion-les-Mines	2735	1408	5	2
+Sigournais	1706	2013	5	2
+Sigogne	737	2841	5	1
+Sévérac	2550	924	5	2
+Sérigné	1501	2155	5	2
+Sérent	2823	494	5	0
+Séné	2619	263	6	0
+Semussac	600	2087	5	1
+Seiches-sur-le-Loir	2574	2644	5	2
+Segré	2687	2127	6	2
+Segonzac	618	2780	5	1
+Secondigny	1610	2583	5	1
+Sciecq	1373	2529	4	1
+Savennières	2382	2343	5	2
+Savenay	2361	1058	6	2
+Sautron	2263	1328	6	2
+Saumur	2259	2922	7	2
+Saulnières	2916	1412	4	0
+Saujon	672	2074	6	1
+Sarzeau	2527	230	6	0
+Sarrigné	2501	2615	5	2
+Sanxay	1494	2992	4	1
+Sansais	1275	2413	4	1
+Salles-sur-Mer	1105	1945	5	1
+Sallertaine	1860	1043	5	2
+Saligny	1808	1574	5	2
+Salignac-sur-Charente	672	2572	4	1
+Salignac	16	2620	5	1
+Saivres	1433	2763	5	1
+Saint-Yzan-de-Soudiac	141	2589	5	1
+Saint-Xandre	1204	1896	6	1
+Saint-Vivien-de-Médoc	431	1964	5	1
+Saint-Vivien	1079	1947	5	1
+Saint-Vincent-sur-Oust	2700	853	5	0
+Saint-Vincent-sur-Jard	1415	1451	5	2
+Saint-Vincent-sur-Graon	1517	1610	5	2
+Saint-Vincent-Sterlanges	1741	1913	4	2
+Saint-Vincent-la-Châtre	1221	2963	4	1
+Saint-Vincent-des-Landes	2656	1505	5	2
+Saint-Viaud	2256	981	5	2
+Saint-Varent	1890	2768	5	1
+Saint-Urbain	1877	991	5	2
+Saint-Trojan-les-Bains	842	1792	5	1
+Saint-Symphorien	1264	2508	5	1
+Saint-Sulpice-le-Verdon	1894	1582	4	2
+Saint-Sulpice-des-Landes	2576	1793	4	2
+Saint-Sulpice-de-Royan	672	1988	5	1
+Saint-Sulpice-de-Cognac	760	2618	5	1
+Saint-Simon-de-Bordes	395	2546	4	1
+Saint-Sever-de-Saintonge	700	2500	4	1
+Saint-Seurin-sur-l'Isle	14	2998	5	1
+Saint-Seurin-de-Cursac	161	2372	5	1
+Saint-Seurin-de-Cadourne	287	2211	5	1
+Saint-Servant	2915	487	5	0
+Saint-Senoux	2905	1212	5	0
+Saint-Sébastien-sur-Loire	2208	1497	7	2
+Saint-Savinien	878	2320	5	1
+Saint-Savin	139	2551	5	1
+Saint-Sauveur-d'Aunis	1216	2112	5	1
+Saint-Sauveur	202	2165	5	1
+Saint-Sauvant	739	2495	4	1
+Saint-Saturnin-sur-Loire	2394	2564	5	2
+Saint-Saturnin-du-Limet	2812	1933	4	2
+Saint-Saturnin-du-Bois	1140	2329	5	1
+Saint-Romans-lès-Melle	1207	2810	4	1
+Saint-Romain-de-Benet	692	2153	5	1
+Saint-Rogatien	1151	1929	5	1
+Saint-Révérend	1699	1170	5	2
+Saint-Rémy-la-Varenne	2397	2685	5	2
+Saint-Rémy-en-Mauges	2272	1925	5	2
+Saint-Rémy	1371	2473	5	1
+Saint-Quentin-en-Mauges	2291	2088	5	2
+Saint-Prouant	1758	2044	5	2
+Saint-Porchaire	821	2216	5	1
+Saint-Pompain	1441	2400	5	1
+Saint-Pierre-Montlimart	2270	1973	5	2
+Saint-Pierre-le-Vieux	1387	2250	5	2
+Saint-Pierre-du-Chemin	1695	2298	5	2
+Saint-Pierre-d'Oléron	944	1694	6	1
+Saint-Pierre-des-Échaubrognes	1989	2256	5	1
+Saint-Philbert-du-Peuple	2393	2956	5	2
+Saint-Philbert-de-Grand-Lieu	2036	1359	6	2
+Saint-Philbert-de-Bouaine	1987	1480	5	2
+Saint-Perreux	2669	892	5	0
+Saint-Père-en-Retz	2207	955	6	2
+Saint-Paul-Mont-Penit	1797	1338	4	2
+Saint-Paul-en-Pareds	1824	2014	5	2
+Saint-Paul-en-Gâtine	1633	2384	4	1
+Saint-Paul-du-Bois	2081	2455	4	2
+Saint-Paul	148	2395	5	1
+Saint-Pardoux	1571	2694	5	1
+Saint-Palais-sur-Mer	643	1912	5	1
+Saint-Nolff	2704	348	5	0
+Saint-Nicolas-de-Redon	2644	934	5	2
+Saint-Nazaire-sur-Charente	937	1948	5	1
+Saint-Nazaire	2275	782	7	2
+Saint-Molf	2392	574	5	2
+Saint-Michel-Mont-Mercure	1829	2117	5	2
+Saint-Michel-le-Cloucq	1485	2247	5	2
+Saint-Michel-Chef-Chef	2180	843	5	2
+Saint-Mesmin	1794	2266	5	2
+Saint-Même-le-Tenu	2021	1206	5	2
+Saint-Même-les-Carrières	644	2858	5	1
+Saint-Melaine-sur-Aubance	2370	2505	5	2
+Saint-Médard-de-Guizières	16	2941	5	1
+Saint-Maxire	1400	2522	5	1
+Saint-Maurice-le-Girard	1644	2195	4	2
+Saint-Maurice	2034	2491	4	1
+Saint-Maurice-des-Noues	1602	2277	4	2
+Saint-Mathurin-sur-Loire	2412	2680	5	2
+Saint-Mathurin	1565	1285	5	2
+Saint-Martin-sur-Oust	2746	746	5	0
+Saint-Martin sous Mouzeuil	1460	2012	5	2
+Saint-Martin-lès-Melle	1221	2835	5	1
+Saint-Martin-Lacaussade	147	2357	5	1
+Saint-Martin-du-Fouilloux	2431	2295	5	2
+Saint-Martin-du-Bois	2707	2258	5	2
+Saint-Martin-des-Tilleuls	1974	1949	5	2
+Saint-Martin-des-Noyers	1722	1821	5	2
+Saint-Martin-de-Sanzay	2082	2801	5	1
+Saint-Martin-de-Saint-Maixent	1395	2807	5	1
+Saint-Martin-de-Ré	1203	1633	5	1
+Saint-Martin-de-la-Place	2317	2852	5	2
+Saint-Martin-de-Fraigneau	1435	2255	5	2
+Saint-Martin-de-Bernegoue	1238	2651	5	1
+Saint-Mars-la-Réorthe	1862	2074	5	2
+Saint-Mars-la-Jaille	2525	1815	5	2
+Saint-Mars-du-Désert	2364	1590	6	2
+Saint-Mars-de-Coutais	2113	1264	5	2
+Saint-Mariens	117	2597	5	1
+Saint-Mard	1086	2289	5	1
+Saint-Marcel	2804	581	5	0
+Saint-Malô-du-Bois	1929	2100	5	2
+Saint-Malo-de-Phily	2877	1212	4	0
+Saint-Malo-de-Guersac	2351	820	5	2
+Saint-Malo-de-Beignon	2957	850	4	0
+Saint-Maixent-sur-Vie	1740	1179	5	2
+Saint-Maigrin	419	2719	4	1
+Saint-Macaire-en-Mauges	2124	2008	6	2
+Saint-Lyphard	2398	691	5	2
+Saint-Lumine-de-Coutais	2055	1273	5	2
+Saint-Lumine-de-Clisson	2083	1663	5	2
+Saint-Lézin	2250	2226	4	2
+Saint-Léger-sous-Cholet	2093	2090	5	2
+Saint-Léger-les-Vignes	2136	1268	5	2
+Saint-Léger-des-Bois	2461	2290	5	2
+Saint-Léger-de-Montbrun	2000	2867	5	1
+Saint-Léger	621	2416	4	1
+Saint-Laurent-sur-Sèvre	1959	2107	6	2
+Saint-Laurent-du-Mottay	2351	2051	5	2
+Saint-Laurent-des-Autels	2285	1811	5	2
+Saint-Laurent-de-la-Prée	982	1959	5	1
+Saint-Laurent-de-la-Plaine	2317	2197	5	2
+Saint-Laurent-de-Cognac	697	2591	5	1
+Saint-Lambert-la-Potherie	2483	2322	5	2
+Saint-Lambert-du-Lattay	2302	2367	5	2
+Saint-Just	2765	1039	5	0
+Saint-Just-Luzac	800	1967	5	1
+Saint-Julien-de-Vouvantes	2642	1760	5	2
+Saint-Julien-des-Landes	1641	1286	5	2
+Saint-Julien-de-Concelles	2254	1614	6	2
+Saint-Jouin-de-Marnes	1881	2945	4	1
+Saint-Joachim	2382	799	6	2
+Saint-Jean-la-Poterie	2636	874	5	0
+Saint-Jean-du-Bois	2873	2961	4	2
+Saint-Jean-de-Thouars	1964	2788	5	1
+Saint-Jean-des-Mauvrets	2399	2551	5	2
+Saint-Jean-de-Monts	1793	939	6	2
+Saint-Jean-de-Liversay	1269	2125	5	1
+Saint-Jean-de-Boiseau	2194	1275	6	2
+Saint-Jean-d'Angély	944	2479	6	1
+Saint-Jean-Brévelay	2845	277	5	0
+Saint-Jean	2246	2616	5	2
+Saint-Jacut-les-Pins	2685	785	5	0
+Saint-Hippolyte	919	2107	5	1
+Saint-Hilaire-le-Vouhis	1688	1869	5	2
+Saint-Hilaire-la-Palud	1264	2287	5	1
+Saint-Hilaire-de-Voust	1591	2351	4	2
+Saint-Hilaire-de-Villefranche	851	2470	5	1
+Saint-Hilaire de Talmont	1470	1397	6	2
+Saint-Hilaire-des-Loges	1471	2336	5	2
+Saint-Hilaire-de-Riez	1721	1054	6	2
+Saint-Hilaire-de-Loulay	2002	1669	6	2
+Saint-Hilaire-de-Clisson	2062	1691	5	2
+Saint-Hilaire-de-Chaléons	2103	1134	5	2
+Saint-Herblon	2408	1904	5	2
+Saint-Herblain	2212	1349	7	2
+Saint-Guyomard	2781	487	5	0
+Saint-Gravé	2726	719	4	0
+Saint-Girons-d'Aiguevives	140	2458	5	1
+Saint-Gilles-Croix-de-Vie	1700	1054	6	2
+Saint-Gildas-des-Bois	2516	963	5	2
+Saint-Gildas-de-Rhuys	2501	161	5	0
+Saint-Gervais	1903	1001	5	2
+Saint-Gervais	18	2537	5	1
+Saint-Germain-sur-Moine	2117	1878	5	2
+Saint-Germain-des-Prés	2410	2166	5	2
+Saint-Germain-de-Prinçay	1721	1978	5	2
+Saint-Germain-de-Marencennes	1078	2211	5	1
+Saint-Germain-de-Lusignan	450	2539	5	1
+Saint-Géréon	2370	1801	5	2
+Saint-Georges-sur-Loire	2408	2237	5	2
+Saint-Georges-sur-Layon	2197	2632	4	2
+Saint-Georges-du-Bois	1142	2265	5	1
+Saint-Georges-des-Sept-Voies	2350	2717	4	2
+Saint-Georges-des-Coteaux	764	2289	5	1
+Saint-Georges-de-Pointindoux	1645	1377	5	2
+Saint-Georges-de-Noisné	1493	2743	4	1
+Saint-Georges-de-Montaigu	1947	1707	5	2
+Saint-Georges-de-Didonne	605	2000	6	1
+Saint-Genis-de-Saintonge	482	2432	5	1
+Saint-Genès-de-Fronsac	25	2643	4	1
+Saint-Gelais	1383	2610	5	1
+Saint-Fulgent	1853	1822	5	2
+Saint-Fort-sur-Gironde	461	2279	5	1
+Saint-Fort	2799	2279	5	2
+Saint-Florent-le-Vieil	2361	1985	5	2
+Saint-Florent-des-Bois	1594	1684	5	2
+Saint-Fiacre-sur-Maine	2142	1583	5	2
+Sainte-Verge	2008	2789	5	1
+Saint-Étienne-du-Bois	1831	1405	5	2
+Saint-Étienne-de-Montluc	2276	1220	6	2
+Saint-Étienne-de-Mer-Morte	1929	1257	5	2
+Corcoué-sur-Logne	1967	1417	5	2
+Saint-Estèphe	265	2228	5	1
+Sainte-Soulle	1189	1984	5	1
+Sainte-Sévère	753	2761	4	1
+Saintes	747	2365	7	1
+Sainte-Reine-de-Bretagne	2441	806	5	2
+Sainte-Radégonde-des-Noyers	1375	1939	5	2
+Sainte-Radegonde	1983	2750	5	1
+Sainte-Pazanne	2104	1190	6	2
+Sainte-Ouenne	1444	2555	4	1
+Sainte-Néomaye	1373	2741	5	1
+Sainte-Marie-de-Ré	1150	1689	5	1
+Sainte-Marie	2694	999	5	0
+Sainte-Luce-sur-Loire	2255	1517	6	2
+Sainte-Hermine	1556	1944	5	2
+Sainte-Gemmes-sur-Loire	2423	2443	6	2
+Sainte-Gemme-la-Plaine	1484	1888	5	2
+Sainte-Gemme	771	2110	5	1
+Sainte-Foy	1545	1325	5	2
+Sainte-Florence	1797	1847	5	2
+Sainte-Flaive-des-Loups	1612	1420	5	2
+Sainte-Eanne	1383	2850	4	1
+Sainte-Christine	2287	2152	4	2
+Sainte-Cécile	1743	1886	5	2
+Sainte-Blandine	1241	2726	4	1
+Sainte-Anne-sur-Vilaine	2730	1174	5	0
+Sainte-Anne-sur-Brivet	2461	996	5	2
+Sainte-Anne-d'Auray	2704	46	5	0
+Saint-Dolay	2545	845	5	0
+Saint-Dizant-du-Gua	433	2297	4	1
+Saint-Denis-la-Chevasse	1823	1641	5	2
+Saint-Denis-d'Oléron	1034	1622	5	1
+Saint-Cyr-en-Bourg	2195	2939	5	2
+Saint-Cyr-des-Gâts	1569	2117	4	2
+Saint-Cybardeaux	768	2971	5	1
+Saint-Crespin-sur-Moine	2100	1813	5	2
+Saint-Congard	2770	682	4	0
+Voulmentin	1944	2486	4	1
+Saint-Clément-des-Levées	2332	2816	5	2
+Saint-Clément-des-Baleines	1226	1457	4	1
+Saint-Clément-de-la-Place	2526	2253	5	2
+Saint-Ciers-sur-Gironde	291	2389	5	1
+Saint-Ciers-du-Taillon	423	2360	4	1
+Saint-Ciers-de-Canesse	84	2390	5	1
+Saint-Ciers-d'Abzac	31	2722	5	1
+Saint-Christophe-du-Ligneron	1824	1236	5	2
+Saint-Christophe-du-Bois	2029	2055	5	2
+Saint-Christophe	1145	2053	5	1
+Saint-Christoly-de-Blaye	131	2492	5	1
+Saint-Brice	688	2723	5	1
+Saint-Brevin-les-Pins	2247	834	6	2
+Saint-Bonnet-sur-Gironde	355	2340	5	1
+Saint-Avé	2687	265	6	0
+Saint-Avaugourd-des-Landes	1514	1515	5	2
+Saint-Augustin-des-Bois	2459	2204	5	2
+Saint-Augustin	684	1890	5	1
+Saint-Aubin-le-Cloud	1652	2646	5	1
+Saint-Aubin-du-Plain	1924	2524	4	1
+Saint-Aubin-des-Ormeaux	1992	1957	5	2
+Saint-Aubin-des-Châteaux	2720	1513	5	2
+Saint-Aubin-de-Luigné	2327	2335	5	2
+Saint-Aubin-de-Blaye	268	2439	5	1
+Saint-Armel	2573	289	5	0
+Saint-Androny	190	2350	4	1
+Saint-André-Treize-Voies	1934	1588	5	2
+Saint-André-sur-Sèvre	1783	2321	4	1
+Saint-André-des-Eaux	2314	689	6	2
+Saint-André-de-Lidon	600	2251	5	1
+Saint-André-de-la-Marche	2100	2006	5	2
+Saint-Amand-sur-Sèvre	1869	2204	5	1
+Saint-Allouestre	2911	277	4	0
+Saint-Aigulin	157	2991	5	1
+Saint-Aignan-sur-Roë	2840	1863	5	2
+Saint-Agnant	872	2039	5	1
+Saffré	2501	1421	5	2
+Sablons	26	2806	5	1
+Sablonceaux	719	2112	5	1
+Sablé-sur-Sarthe	2838	2667	6	2
+Ruffigné	2757	1507	4	2
+Ruffiac	2819	718	5	0
+Royan	628	1968	6	1
+Roussay	2090	1936	5	2
+Rou	2236	2842	4	2
+Rouillac	776	2936	5	1
+Rougé	2783	1552	5	2
+Rouans	2185	1140	5	2
+Romegoux	872	2195	4	1
+Romans	1359	2772	4	1
+Rochetrejoux	1789	2004	5	2
+Rocheservière	1939	1490	5	2
+Rochefort-sur-Loire	2357	2344	5	2
+Rochefort-en-Terre	2699	663	4	0
+Rochefort	943	2032	7	1
+Rivedoux-Plage	1159	1729	5	1
+Rioux	637	2289	5	1
+Rieux	2598	891	5	0
+Riaillé	2519	1704	5	2
+Rezé	2191	1431	7	2
+Retiers	2914	1621	5	0
+Rétaud	679	2272	5	1
+Réparsac	730	2763	4	1
+Renazé	2793	1943	5	2
+Renac	2721	1025	5	0
+Remungol	2933	104	5	0
+Remouillé	2056	1623	5	2
+Reignac	423	2816	4	1
+Reignac	234	2492	5	1
+Réguiny	2977	254	5	0
+Redon	2652	916	6	0
+Réaux	478	2626	4	1
+Réaumur	1720	2197	5	2
+Rannée	2924	1759	5	0
+Radenac	2963	287	5	0
+Rablay-sur-Layon	2295	2424	5	2
+Quimiac	2406	519	5	2
+Quilly	2462	1046	5	2
+Questembert	2661	547	6	0
+Quelneuc	2824	934	4	0
+Quelaines-Saint-Gault	2933	2200	5	2
+Puyravault	1375	1918	4	2
+Puilboreau	1186	1882	6	1
+Pugnac	82	2504	5	1
+Puceul	2522	1383	4	2
+Pruillé	2578	2338	4	2
+Prissé-la-Charrière	1150	2500	4	1
+Prinquiau	2363	988	5	2
+Préfailles	2128	784	5	2
+Précigné	2766	2675	5	2
+Prailles	1322	2781	4	1
+Prahecq	1259	2654	5	1
+Pouzauges	1782	2162	6	2
+Pouillé-les-Côteaux	2456	1838	5	2
+Pouillé	1507	2050	4	2
+Pouancé	2740	1824	5	2
+Port-Saint-Père	2134	1251	5	2
+Pornichet	2267	662	6	2
+Pornic	2116	897	6	2
+Porcaro	2910	801	4	0
+Pont-Saint-Martin	2124	1415	6	2
+Pont-l'Abbé-d'Arnoult	828	2125	5	1
+Pontchâteau	2439	906	6	2
+Pons	580	2452	6	1
+Pompaire	1608	2766	5	1
+Pommerieux	2824	2102	4	2
+Poligné	2888	1314	5	0
+Poillé-sur-Vègre	2919	2734	4	2
+Pluneret	2676	41	6	0
+Plumergat	2742	82	5	0
+Plumelin	2862	113	5	0
+Pluméliau	2958	26	5	0
+Plumelec	2838	359	5	0
+Pluherlin	2696	637	5	0
+Plougoumelen	2652	82	5	0
+Ploërmel	2932	603	6	0
+Ploeren	2656	134	6	0
+Pleugriffet	2987	315	5	0
+Pleucadeuc	2759	624	5	0
+Plessé	2542	1113	6	2
+Plescop	2698	194	6	0
+Pléchâtel	2895	1251	5	0
+Plaudren	2779	306	5	0
+Plassay	819	2275	4	1
+Plassac	104	2353	5	1
+Pissotte	1497	2192	5	2
+Pisany	702	2218	5	1
+Piriac-sur-Mer	2379	453	5	2
+Pipriac	2808	1052	5	0
+Pierric	2687	1264	5	2
+Peujard	37	2560	5	1
+Petosse	1481	2091	4	2
+Petit-Mars	2394	1545	5	2
+Pessines	729	2282	4	1
+Périssac	19	2676	5	1
+Périgny	1154	1903	6	1
+Périgné	1187	2745	5	1
+Pérignac	624	2535	5	1
+Pénestin	2482	524	5	0
+Pellouailles-les-Vignes	2522	2560	5	2
+Peillac	2713	780	5	0
+Péault	1502	1779	4	2
+Péaule	2581	643	5	0
+Paulx	1963	1245	5	2
+Pauillac	200	2251	6	1
+Parthenay	1648	2753	6	1
+Parcé-sur-Sarthe	2844	2799	5	2
+Pannecé	2485	1760	5	2
+Pancé	2881	1341	5	0
+Pamproux	1396	2946	5	1
+Palluau	1805	1381	4	2
+Paimboeuf	2287	970	5	2
+Ozillac	394	2606	4	1
+Oulmes	1400	2333	5	2
+Oudon	2347	1713	5	2
+Orvault	2271	1376	7	2
+Orignolles	231	2766	4	1
+Orgères	2998	1332	5	0
+Olonne-sur-Mer	1535	1227	6	2
+Oiron	1951	2918	5	1
+Nyoiseau	2717	2083	5	2
+Nuillé-sur-Vicoin	2985	2216	5	2
+Nueil-sur-Layon	2118	2634	5	2
+Nueil-les-Aubiers	1933	2417	6	1
+Nuaillé	2095	2204	5	2
+Nozay	2565	1374	5	2
+Noyen-sur-Sarthe	2872	2900	5	2
+Noyant-la-Gravoyère	2703	2043	5	2
+Noyal-sur-Brutz	2776	1655	4	2
+Noyalo	2610	320	4	0
+Noyal-Muzillac	2592	543	5	0
+Notre-Dame-des-Landes	2381	1291	5	2
+Notre-Dame-de-Riez	1745	1092	5	2
+Notre-Dame-de-Monts	1831	869	5	2
+Nort-sur-Erdre	2440	1501	6	2
+Noirmoutier-en-l'Île	2005	758	6	2
+Nivillac	2535	717	5	0
+Niort	1323	2541	7	1
+Nieul-sur-Mer	1204	1832	6	1
+Nieul-le-Virouil	408	2469	4	1
+Nieulle-sur-Seudre	750	2000	5	1
+Nieul-lès-Saintes	760	2268	5	1
+Nieul-le-Dolent	1575	1490	5	2
+Neuvy-en-Mauges	2267	2175	5	2
+Neuvy-Bouin	1676	2540	4	1
+Neuillé	2341	2965	5	2
+Nesmy	1591	1598	5	2
+Néré	975	2764	5	1
+Nercillac	715	2754	5	1
+Naujac-sur-Mer	255	1975	4	1
+Nanteuil	1412	2826	5	1
+Nantes	2217	1447	8	2
+Nalliers	1471	1970	5	2
+Naizin	2990	167	5	0
+Muzillac	2553	518	6	0
+Mûrs-Erigné	2396	2447	6	2
+Muron	1035	2171	5	1
+Mozé-sur-Louet	2358	2448	5	2
+Mouzillon	2141	1716	5	2
+Mouzeil	2448	1652	5	2
+Moutiers-sur-le-Lay	1554	1842	4	2
+Moutiers-sous-Chantemerle	1695	2382	4	1
+Moutiers-sous-Argenton	1954	2608	4	1
+Moutiers	2967	1785	5	0
+Moustoir-Remungol	2997	98	4	0
+Moustoir-Ac	2855	165	5	0
+Moulis-en-Médoc	59	2230	5	1
+Moulidars	661	2962	4	1
+Mouilleron-le-Captif	1720	1541	6	2
+Mouilleron-en-Pareds	1676	2151	5	2
+Mougon	1295	2713	5	1
+Mouchamps	1781	1937	5	2
+Mortagne-sur-Sèvre	1992	2047	6	2
+Mortagne-sur-Gironde	481	2211	5	1
+Mornac-sur-Seudre	710	1971	4	1
+Moréac	2919	178	5	0
+Morannes	2745	2583	5	2
+Montroy	1155	1989	4	1
+Montrevault	2261	1954	5	2
+Montreuil-sur-Maine	2650	2301	4	2
+Montreuil-Bellay	2131	2846	6	2
+Montreuil	1408	2162	4	2
+Montpellier-de-Médillan	636	2254	4	1
+Montournais	1743	2234	5	2
+Montoir-de-Bretagne	2328	851	6	2
+Montlieu-la-Garde	250	2750	5	1
+Montjean-sur-Loire	2388	2141	5	2
+Montils	649	2496	4	1
+Montguyon	217	2813	5	1
+Montfaucon-Montigné	2100	1883	5	2
+Monterblanc	2743	319	5	0
+Monteneuf	2873	790	4	0
+Montendre	286	2592	5	1
+Montchaude	448	2799	4	1
+Montbert	2058	1511	5	2
+Montaigu	1975	1689	6	2
+Monsireigne	1744	2051	5	2
+Monnières	2132	1644	5	2
+Moncoutant	1724	2411	5	1
+Moncontour	1882	2982	5	1
+Molac	2730	565	5	0
+Moisdon-la-Rivière	2621	1627	5	2
+Moëze	905	1965	4	1
+Missiriac	2836	650	5	0
+Missillac	2482	841	6	2
+Missé	1948	2808	5	1
+Miré	2758	2508	5	2
+Mirambeau	373	2429	5	1
+Migron	803	2603	4	1
+Mézeray	2826	2982	5	2
+Meursac	650	2190	5	1
+Meucon	2718	234	5	0
+Messac	2825	1191	5	0
+Mesquer	2400	540	5	2
+Mesnard-la-Barotière	1859	1901	5	2
+Meslay-du-Maine	2951	2444	5	2
+Meschers-sur-Gironde	559	2043	5	1
+Mésanger	2433	1769	5	2
+Mervent	1523	2244	5	2
+Merpins	683	2600	5	1
+Mernel	2898	1032	5	0
+Méral	2960	2018	5	2
+Menomblet	1732	2287	4	2
+Ménil	2776	2323	5	2
+Ménigoute	1496	2941	5	1
+Melle	1224	2857	6	1
+Melay	2183	2306	5	2
+Médis	643	2035	5	1
+Mazières-en-Mauges	2046	2183	5	2
+Mazières-en-Gâtine	1533	2677	5	1
+Mazeray	908	2436	5	1
+Mazé	2456	2727	6	2
+Maxent	2983	966	5	0
+Mauzé-Thouarsais	1976	2722	5	1
+Mauzé-sur-le-Mignon	1196	2332	5	1
+Mauves-sur-Loire	2297	1609	5	2
+Maure-de-Bretagne	2892	1008	5	0
+Maumusson	2482	1894	5	2
+Maulévrier	2010	2255	5	2
+Matha	868	2680	5	1
+Massais	2006	2656	4	1
+Marzan	2541	676	5	0
+Martinet	1677	1320	4	2
+Martigné-Ferchaud	2829	1682	5	0
+Martigné-Briand	2234	2571	5	2
+Marsilly	1231	1862	5	1
+Marsas	68	2617	5	1
+Marsais-Sainte-Radégonde	1538	2119	4	2
+Marsais	1125	2400	5	1
+Marsac-sur-Don	2595	1320	5	2
+Marigny	1198	2581	5	1
+Marigné-Peuton	2870	2187	4	2
+Marigné	2723	2382	4	2
+Margaux	41	2323	5	1
+Mareuil-sur-Lay-Dissais	1533	1767	5	2
+Marennes	823	1895	6	1
+Marcillé-Robert	2950	1639	5	0
+Marcillac	269	2476	5	1
+Marcenais	58	2662	4	1
+Marcamps	40	2507	5	1
+Maransin	71	2732	5	1
+Marans	1309	2008	6	1
+Malville	2360	1137	5	2
+Malicorne-sur-Sarthe	2814	2916	5	2
+Malestroit	2810	616	5	0
+Malansac	2677	703	5	0
+Maisdon-sur-Sèvre	2098	1615	5	2
+Mainxe	643	2811	4	1
+Maillezais	1372	2261	5	2
+Maillé	1342	2211	5	2
+Magné	1315	2453	5	1
+Machecoul	1993	1177	6	2
+Maché	1755	1314	5	2
+Macau	6	2381	5	1
+Luzay	1924	2805	4	1
+Lussant	961	2178	5	1
+Lusanger	2681	1412	5	2
+Luçon	1455	1834	6	2
+Loyat	2990	617	5	0
+Louzy	2012	2813	5	1
+Louresse	2239	2687	4	2
+Louplande	2950	2950	5	2
+Loulay	1046	2490	5	1
+Louisfert	2675	1567	5	2
+Louin	1802	2839	5	1
+Loué	2995	2846	5	2
+Louailles	2792	2748	4	2
+Longeville-sur-Mer	1417	1500	5	2
+Longèves	1229	2011	4	1
+Loix	1223	1559	4	1
+Loiré	2615	2021	5	2
+Loigné-sur-Mayenne	2873	2251	5	2
+Lohéac	2867	1116	4	0
+Locminé	2887	164	6	0
+Locmariaquer	2569	55	5	0
+Locmaria-Grand-Champ	2757	213	5	0
+Lizio	2863	474	5	0
+Livré-la-Touche	2883	2033	5	2
+Listrac-Médoc	74	2208	5	1
+Liré	2343	1835	5	2
+Limerzel	2636	646	5	0
+Lignières-Sonneville	559	2817	4	1
+Ligné	2411	1622	5	2
+Lieuron	2851	1057	4	0
+Lézigné	2636	2704	4	2
+Lezay	1265	2991	5	1
+Le Vieil-Baugé	2532	2881	5	2
+Le Verdon-sur-Mer	546	1938	5	1
+Le Tour-du-Parc	2526	354	5	0
+Le Thou	1084	2083	5	1
+Le Theil-de-Bretagne	2920	1570	5	0
+Le Temple-de-Bretagne	2329	1209	5	2
+Le Tallud	1631	2702	5	1
+Les Verchers-sur-Layon	2155	2704	5	2
+Les Ulmes	2220	2821	4	2
+Les Touches-de-Périgny	908	2732	4	1
+Les Touches	2442	1569	5	2
+Les Sorinières	2147	1470	6	2
+Les Sables-d'Olonne	1497	1215	6	2
+Les Rosiers-sur-Loire	2352	2775	5	2
+Les Rairies	2651	2794	5	2
+Les Portes-en-Ré	1250	1500	4	1
+Les Ponts-de-Cé	2423	2475	6	2
+Les Peintures	69	2902	5	1
+Lesparre-Médoc	307	2062	6	1
+Les Nouillers	931	2336	4	1
+Moutiers-les-Mauxfaits	1494	1573	5	2
+Les Moutiers-en-Retz	2064	1001	5	2
+Les Mathes	718	1852	5	1
+Les Magnils-Reigniers	1483	1783	5	2
+Les Lucs-sur-Boulogne	1844	1506	5	2
+Les Landes-Genusson	1964	1881	5	2
+Les Herbiers	1871	1984	6	2
+Les Gonds	715	2383	5	1
+Les Fougerêts	2741	787	5	0
+Les Essarts	1774	1770	6	2
+Les Essards	792	2241	4	1
+Les Epesses	1883	2100	5	2
+Le Sel-de-Bretagne	2900	1383	4	0
+Les Églisottes-et-Chalaures	98	2961	5	1
+Les Clouzeaux	1630	1491	5	2
+Les Châtelliers-Châteaumur	1855	2180	5	2
+Les Brouzils	1887	1678	5	2
+Les Alleuds	2319	2592	4	2
+Le Roc-Saint-André	2864	550	5	0
+Le Puy-Notre-Dame	2125	2765	5	2
+Le Puiset-Doré	2231	1885	5	2
+Le Pouliguen	2272	567	6	2
+Port-des-Barques	948	1922	5	1
+Le Poiré-sur-Vie	1769	1491	6	2
+Le Poiré-sur-Velluire	1411	2104	4	2
+Le Plessis-Macé	2543	2326	5	2
+Le Plessis-Grammoire	2499	2570	5	2
+Le Pin-en-Mauges	2254	2101	5	2
+Le Pin	2350	833	4	2
+Le Pin	1863	2345	5	1
+Le Petit-Fougeray	2928	1391	4	0
+Le Perrier	1820	1007	5	2
+Le Pellerin	2199	1245	6	2
+Le Pallet	2138	1664	5	2
+Le Mesnil-en-Vallée	2366	2065	5	2
+Le May-sur-Èvre	2137	2107	6	2
+Le Marillais	2357	1923	4	2
+Le Louroux Béconnais	2521	2114	5	2
+Le Loroux-Bottereau	2238	1650	6	2
+Le Longeron	2018	1942	5	2
+Le Langon	1438	2050	5	2
+Le Landreau	2204	1695	5	2
+Le Hézo	2586	298	4	0
+Le Guerno	2583	592	4	0
+Le Gué-de-Velluire	1373	2078	4	2
+Le Gua	726	2056	5	1
+Le Girouard	1568	1400	4	2
+Legé	1885	1401	6	2
+Le Gâvre	2521	1252	5	2
+Le Fuilet	2283	1887	5	2
+Le Fouilloux	190	2874	4	1
+Le Fief-Sauvin	2221	1958	5	2
+Le Fenouiller	1719	1100	5	2
+Le Douhet	819	2431	4	1
+Le Croisic	2293	482	6	2
+Le Coudray-Macouard	2195	2881	5	2
+Le Chay	639	2105	4	1
+Le Champ-Saint-Père	1508	1654	5	2
+Le Cellier	2320	1653	5	2
+Le Busseau	1580	2405	5	1
+Le Boupère	1796	2074	5	2
+Bono	2640	50	5	0
+Le Bois-Plage-en-Ré	1186	1608	5	1
+Le Bignon	2099	1509	5	2
+Le Bernard	1438	1529	4	2
+La Vraie-Croix	2690	456	5	0
+La Verrie	1961	2005	5	2
+La Vergne	963	2436	4	1
+Lavau-sur-Loire	2307	1033	4	2
+La Varenne	2311	1680	5	2
+La Vallée	891	2159	4	1
+Lauzach	2614	455	4	0
+La Turballe	2346	493	6	2
+La Trinité-Surzur	2605	406	4	0
+La Tremblade	770	1858	6	1
+La Tranche-sur-Mer	1343	1563	5	2
+La Tourlandry	2144	2303	5	2
+La Tessoualle	2005	2149	5	2
+La Tardière	1661	2267	5	2
+Lassy	2979	1129	5	0
+La Selle-Craonnaise	2843	1957	5	2
+La Séguinière	2063	2060	6	2
+La Salle-et-Chapelle-Aubry	2250	2025	5	2
+La Salle-de-Vihiers	2156	2363	5	2
+Laruscade	108	2659	5	1
+Larré	2712	484	4	0
+La Rouxière	2442	1933	5	2
+La Ronde	1299	2192	5	1
+La Romagne	2061	1978	5	2
+La Roche-sur-Yon	1670	1572	7	2
+La Rochelle	1163	1848	7	1
+La Roche-Blanche	2440	1860	5	2
+La Roche-Bernard	2519	698	5	0
+Larmor-Baden	2587	103	5	0
+Largeasse	1693	2500	5	1
+La Réorthe	1607	1950	5	2
+La Renaudière	2120	1941	5	2
+La Remaudière	2238	1756	5	2
+La Regrippière	2182	1824	5	2
+La Rabatelière	1861	1738	5	2
+La Pouëze	2554	2191	5	2
+La Possonnière	2374	2312	5	2
+La Pommeraye	2355	2140	6	2
+La Pommeraie-sur-Sèvre	1835	2222	5	2
+La Planche	2017	1565	5	2
+La Plaine-sur-Mer	2137	808	5	2
+La Plaine	2068	2365	5	2
+La Peyratte	1675	2851	5	1
+La Petite-Boissière	1884	2258	4	1
+Lansac	61	2457	4	1
+La Noë-Blanche	2804	1259	5	0
+Langon	2720	1151	5	0
+Landrais	1070	2138	4	1
+Landevieille	1642	1194	5	2
+Landes	993	2403	4	1
+Landeronde	1658	1429	5	2
+Landemont	2265	1760	5	2
+La Mothe-Saint-Héray	1361	2887	5	1
+La Mothe-Achard	1618	1341	5	2
+La Montagne	2190	1316	6	2
+La Merlatière	1768	1699	4	2
+La Ménitré	2403	2731	5	2
+La Membrolle-sur-Longuenée	2561	2327	5	2
+La Meilleraye-de-Bretagne	2560	1598	5	2
+La Meilleraie-Tillay	1741	2154	5	2
+La Meignanne	2517	2331	5	2
+Lamarque	96	2282	5	1
+Lalleu	2856	1489	4	0
+La Limouzinière	1993	1403	5	2
+La Jumellière	2280	2270	5	2
+La Jubaudière	2172	2108	5	2
+La Jaudonnière	1643	2037	4	2
+La Jarrie	1129	1990	5	1
+La Jarne	1128	1928	5	1
+Lairoux	1448	1734	4	2
+Laillé	2978	1281	6	0
+Laigné	2842	2181	5	2
+La Haie-Fouassière	2155	1601	6	2
+La Guyonnière	1965	1749	5	2
+La Guérinière	1967	767	5	2
+La Guerche-de-Bretagne	2942	1769	6	0
+La Gripperie-Saint-Symphorien	800	2049	4	1
+La Grigonnais	2527	1333	5	2
+Lagord	1189	1846	6	1
+Lagorce	70	2861	5	1
+La Génétouze	1733	1483	5	2
+La Gaubretière	1943	1935	5	2
+La Garnache	1892	1168	6	2
+La Gacilly	2765	868	5	0
+La Foye-Monjault	1186	2462	4	1
+La Forêt-sur-Sèvre	1770	2351	5	1
+La Flotte	1186	1673	5	1
+La Flocellière	1832	2139	5	2
+La Flèche	2698	2924	6	2
+La Ferrière-en-Parthenay	1657	2923	5	1
+La Ferrière	1714	1685	6	2
+La Faute-sur-Mer	1332	1678	5	2
+La Dominelais	2762	1312	5	0
+La Daguenière	2419	2569	5	2
+La Croix-Helléan	2957	499	4	0
+La Couarde-sur-Mer	1194	1574	5	1
+La Cornuaille	2511	2016	5	2
+La Copechagnière	1849	1652	4	2
+La Clotte	118	2852	4	1
+La Chevrolière	2091	1389	6	2
+La Chevallerais	2468	1328	4	2
+La Chaussaire	2200	1854	4	2
+La Châtaigneraie	1650	2259	5	2
+La Chapelle-sur-Oudon	2677	2173	4	2
+La Chapelle-sur-Erdre	2300	1448	6	2
+La Chapelle-Saint-Sauveur	2441	2015	4	2
+La Chapelle-Saint-Laurent	1746	2523	5	1
+La Chapelle-Saint-Florent	2334	1944	5	2
+La Chapelle-Rousselin	2213	2205	4	2
+La Chapelle-Palluau	1783	1377	5	2
+La Chapelle-Neuve	2865	57	5	0
+La Chapelle-Launay	2372	1028	5	2
+La Chapelle-Heulin	2177	1659	5	2
+La Chapelle-Hermier	1685	1279	4	2
+La Chapelle-Glain	2623	1803	5	2
+La Chapelle-Gaceline	2784	893	4	0
+La Chapelle-du-Genêt	2182	1981	5	2
+La Chapelle-des-Pots	760	2459	5	1
+La Chapelle-des-Marais	2448	758	5	2
+La Chapelle-Bouëxic	2929	1059	5	0
+La Chapelle-Basse-Mer	2272	1662	6	2
+La Chapelle-Achard	1589	1353	5	2
+La Chaize-le-Vicomte	1673	1708	5	2
+La Chaize-Giraud	1648	1182	4	2
+L'Absie	1632	2423	5	1
+La Bruffière	2014	1802	5	2
+La Brousse	889	2636	4	1
+La Brée-les-Bains	1015	1651	5	1
+La Boissière-des-Landes	1564	1541	5	2
+La Boissière-de-Montaigu	1951	1808	5	2
+La Bohalle	2421	2603	5	2
+La Bernerie-en-Retz	2081	963	5	2
+La Bernardière	2049	1734	5	2
+La Barre-de-Monts	1884	881	5	2
+Labarde	15	2360	4	1
+Juvardeil	2655	2501	5	2
+Jurignac	534	2962	4	1
+Jumelles	2435	2896	6	2
+Juillac-le-Coq	590	2739	4	1
+Juigné-sur-Sarthe	2864	2713	5	2
+Juigné sur Loire	2407	2524	5	2
+Juigné	2719	2606	6	2
+Bourg de Joué-sur-Erdre	2496	1580	5	2
+Josselin	2956	452	5	0
+Jonzac	446	2565	6	1
+Javrezac	701	2642	4	1
+Jarzé	2555	2767	5	2
+Jarnac-Champagne	559	2600	5	1
+Jarnac	682	2827	6	1
+Jard-sur-Mer	1416	1423	5	2
+Janzé	2960	1501	6	0
+Jans	2621	1386	5	2
+Jallais	2197	2133	5	2
+Issé	2623	1549	5	2
+Ingrandes	2405	2077	5	2
+Hourtin	186	1942	5	1
+Hiers	850	1925	4	1
+Héric	2413	1348	6	2
+Herbignac	2449	683	6	2
+Haute-Goulaine	2199	1570	6	2
+Guîtres	41	2814	5	1
+Guipry	2825	1158	5	0
+Guimps	466	2753	4	1
+Guillac	2911	533	5	0
+Guignen	2921	1137	5	0
+Guichen	2968	1204	6	0
+Guérande	2328	571	6	2
+Guer	2904	880	6	0
+Guenrouet	2519	1043	5	2
+Guénin	2907	20	5	0
+Guémené-Penfao	2630	1167	6	2
+Guéhenno	2893	360	5	0
+Guégon	2938	435	5	0
+Grues	1399	1696	5	2
+Grosbreuil	1541	1385	5	2
+Grez-Neuville	2603	2318	5	2
+Grez-en-Bouère	2874	2478	5	2
+Grézac	603	2158	4	1
+Granzay-Gript	1217	2517	5	1
+Le Grand-Village-Plage	861	1763	5	1
+Grand-Fougeray	2724	1267	5	0
+Grand-Champ	2759	154	6	0
+Gourville	830	2985	4	1
+Gournay-Loizé	1150	2950	4	1
+Gourgé	1728	2832	5	1
+Gorges	2101	1697	5	2
+Gondeville	671	2850	4	1
+Glénay	1860	2748	4	1
+Glénac	2727	867	5	0
+Givrand	1671	1114	5	2
+Gimeux	636	2630	5	1
+Gétigné	2076	1750	5	2
+Gesté	2182	1891	5	2
+Germond-Rouvre	1450	2583	5	1
+Germignac	573	2663	4	1
+Genté	628	2686	5	1
+Gensac-la-Pallue	651	2747	5	1
+Genouillé	1023	2215	4	1
+Gennes-sur-Seiche	2989	1875	5	0
+Gennes-sur-Glaize	2854	2391	5	2
+Gennes	2340	2769	5	2
+Générac	180	2453	4	1
+Gémozac	569	2325	5	1
+Geay	871	2235	4	1
+Gauriaguet	43	2603	5	1
+Gauriac	68	2387	5	1
+Gaillan-en-Médoc	325	2045	5	1
+Frossay	2245	1064	5	2
+Frontenay-Rohan-Rohan	1253	2462	5	1
+Fromentières	2864	2333	5	2
+Froidfond	1869	1241	5	2
+Fresnay-en-Retz	2024	1124	5	2
+Freigné	2549	1877	5	2
+François	1371	2654	5	1
+Foussignac	714	2876	4	1
+Foussais-Payré	1533	2317	5	2
+Fouras	988	1907	6	1
+Fougeré	2628	2852	5	2
+Fougeré	1659	1767	5	2
+Fors	1236	2590	5	1
+Forges	1106	2104	5	1
+Fontenille-Saint-Martin-d'Entraigues	1117	2867	4	1
+Fontenay-le-Comte	1467	2194	6	2
+Fontcouverte	772	2409	5	1
+Fontaines	1424	2179	5	2
+Fontaine-Guérin	2487	2811	5	2
+Férel	2482	656	5	0
+Fercé-sur-Sarthe	2900	2968	4	2
+Fercé	2796	1584	4	2
+Feneu	2572	2407	5	2
+Fégréac	2585	955	5	2
+Faye-l'Abbesse	1830	2647	4	1
+Fay-de-Bretagne	2415	1208	5	2
+Faveraye-Mâchelles	2250	2500	4	2
+Falleron	1882	1297	5	2
+Eyrans	189	2383	4	1
+Exoudun	1344	2918	4	1
+Exireuil	1433	2808	5	1
+Étriché	2651	2556	5	2
+Étauliers	224	2426	5	1
+Étaules	732	1901	5	1
+Essé	2957	1575	5	0
+Esnandes	1250	1884	5	1
+La Baule-Escoublac	2292	636	6	2
+Ercé-en-Lamée	2830	1440	5	0
+Erbray	2656	1682	5	2
+Épieds	2143	2954	4	2
+Épargnes	542	2197	5	1
+Épannes	1230	2416	5	1
+Entrammes	2999	2285	5	2
+Elven	2732	409	6	0
+Écoyeux	822	2494	5	1
+Écouflant	2531	2472	6	2
+Échiré	1390	2584	5	1
+Échillais	899	2047	5	1
+Durtal	2672	2766	5	2
+Drefféac	2476	942	5	2
+Drain	2337	1792	5	2
+Doué-la-Fontaine	2193	2724	6	2
+Donnezac	248	2556	5	1
+Donges	2318	925	6	2
+Dompierre-sur-Yon	1739	1612	5	2
+Dompierre-sur-Mer	1188	1936	6	1
+Domalain	2996	1759	5	0
+Dolus-d'Oléron	917	1733	5	1
+Doix	1392	2194	5	2
+Distré	2223	2889	5	2
+Derval	2668	1328	5	2
+Denée	2379	2392	5	2
+Daumeray	2701	2639	5	2
+Damvix	1315	2266	5	2
+Damgan	2520	422	5	0
+Cussac-Fort-Médoc	117	2267	5	1
+Cuillé	2971	1881	5	2
+Cugand	2064	1745	5	2
+Cruguel	2879	404	4	0
+Crossac	2412	832	5	2
+Crosmières	2746	2848	5	2
+Croix-Chapeau	1109	1994	5	1
+Criteuil-la-Magdeleine	538	2784	4	1
+Crevin	2937	1338	5	0
+Cré-sur-Loir	2677	2842	4	2
+Cravans	597	2289	4	1
+Craon	2848	2050	6	2
+Cramchaban	1217	2283	4	1
+Cozes	584	2168	5	1
+Coutures	2363	2645	4	2
+Coutras	41	2871	6	1
+Courtillers	2803	2696	4	2
+Cournon	2746	895	4	0
+Courlay	1779	2432	5	1
+Courcoury	710	2423	4	1
+Courçon	1244	2187	5	1
+Courbillac	768	2819	4	1
+Courbeveille	2993	2113	4	2
+Coulonges-sur-l'Autize	1483	2401	5	1
+Coulon	1324	2415	5	1
+Couffé	2392	1708	5	2
+Couëron	2215	1275	7	2
+Coudray	2791	2356	4	2
+Cossé-le-Vivien	2945	2088	5	2
+Corzé	2560	2609	5	2
+Corsept	2277	939	5	2
+Corps-Nuds	2978	1413	5	0
+Corpe	1505	1819	5	2
+Coron	2128	2353	5	2
+Corné	2471	2650	5	2
+Corme-Royal	745	2186	5	1
+Corme-Écluse	631	2144	5	1
+Cordemais	2291	1121	5	2
+Contigné	2730	2483	4	2
+Conquereuil	2625	1249	5	2
+Congrier	2810	1883	5	2
+Condéon	408	2862	4	1
+Concourson-sur-Layon	2174	2660	4	2
+Commequiers	1763	1162	5	2
+Combrée	2704	1970	5	2
+Combrand	1865	2311	5	1
+Comblessac	2876	916	4	0
+Colpo	2819	190	5	0
+Cognac	696	2671	7	1
+Coëx	1697	1240	5	2
+Coësmes	2883	1559	5	0
+Clisson	2087	1717	6	2
+Clion	480	2499	5	1
+Clessé	1716	2594	5	1
+Clermont-Créans	2718	2985	5	2
+Clérac	182	2773	5	1
+Clefs-Val d'Anjou	2625	2930	5	2
+Clavette	1140	1972	5	1
+Civrac-de-Blaye	112	2557	5	1
+Ciré-d'Aunis	1055	2069	5	1
+Cholet	2059	2120	7	2
+Chizé	1116	2653	5	1
+Chiché	1797	2640	5	1
+Chey	1304	2949	4	1
+Cheviré-le-Rouge	2595	2819	5	2
+Chevanceaux	304	2767	5	1
+Cherveux	1416	2643	5	1
+Cherves-Richemont	743	2649	5	1
+Chermignac	685	2325	5	1
+Chérac	705	2561	5	1
+Chepniers	258	2690	4	1
+Chênehutte-Trèves-Cunault	2311	2840	5	2
+Chenay	1325	2966	4	1
+Chenac-Saint-Seurin-d'Uzet	517	2183	4	1
+Chemiré-le-Gaudin	2929	2983	5	2
+Chemillé-Melay	2215	2275	6	2
+Chéméré	2117	1083	5	2
+Chemellier	2341	2642	4	2
+Chemazé	2787	2225	5	2
+Cheix-en-Retz	2182	1186	4	2
+Cheffois	1667	2210	5	2
+Cheffes	2617	2500	5	2
+Chef-Boutonne	1109	2930	5	1
+Chazé-sur-Argos	2617	2108	5	2
+Chazé-Henry	2753	1888	5	2
+Chavagnes-les-Redoux	1717	2081	5	2
+Chavagnes-en-Paillers	1892	1748	5	2
+Chavagnes	2270	2545	5	2
+Chauvé	2152	1013	5	2
+Chauray	1361	2622	6	1
+Chaudron-en-Mauges	2288	2015	5	2
+Chaudefonds-sur-Layon	2325	2293	5	2
+Chauché	1829	1727	5	2
+Châtillon-sur-Thouet	1663	2761	5	1
+Châtelais	2758	2073	4	2
+Châtelaillon-Plage	1073	1912	6	1
+Châteauneuf-sur-Sarthe	2681	2512	5	2
+Châteauneuf-sur-Charente	598	2946	5	1
+Châteauneuf	1918	1088	4	2
+Château-Guibert	1580	1764	5	2
+Château-Gontier	2827	2295	6	2
+Château-d'Olonne	1504	1259	6	2
+Châteaubriant	2717	1624	6	2
+Châteaubernard	673	2685	6	1
+Chassors	697	2790	5	1
+Chasnais	1460	1771	4	2
+Charron	1295	1893	5	1
+Charcé-Saint-Ellier-sur-Aubance	2358	2588	4	2
+Chanzeaux	2263	2357	5	2
+Chantonnay	1687	1949	6	2
+Chantenay-Villedieu	2921	2839	5	2
+Chanteloup-les-Bois	2095	2315	4	2
+Chanteloup	2966	1385	5	0
+Chanteloup	1766	2476	5	1
+Chaniers	718	2442	5	1
+Champtocé-sur-Loire	2413	2134	5	2
+Champtoceaux	2337	1734	5	2
+Champmillon	640	3000	4	1
+Champigné	2664	2428	5	2
+Champdeniers-Saint-Denis	1483	2600	5	1
+Champagnolles	514	2363	4	1
+Champagné-les-Marais	1381	1879	5	2
+Champagne	832	2090	4	1
+Champagnac	425	2618	4	1
+Chambretaud	1922	2034	5	2
+Chambon	1127	2151	5	1
+Chamadelle	104	2923	4	1
+Chalonnes-sur-Loire	2351	2236	6	2
+Challans	1846	1121	6	2
+Challain-la-Potherie	2635	1954	5	2
+Chalandray	1661	2997	5	1
+Chaillevette	731	1942	5	1
+Chaillé-les-Marais	1397	1977	5	2
+Chacé	2214	2928	5	2
+Cézac	90	2580	5	1
+Cersay	2046	2646	5	1
+Cerizay	1822	2335	6	1
+Cercoux	130	2794	5	1
+Celles-sur-Belle	1262	2788	5	1
+Cavignac	101	2610	5	1
+Castelnau-de-Médoc	27	2201	5	1
+Casson	2386	1442	5	2
+Cartelègue	185	2420	5	1
+Cars	130	2380	5	1
+Carquefou	2297	1508	6	2
+Caro	2864	681	5	0
+Carentoir	2817	865	5	0
+Carcans	79	1955	5	1
+Cantenay-Épinard	2533	2431	5	2
+Cantenac	29	2346	5	1
+Candé	2561	1963	5	2
+Campénéac	2958	705	5	0
+Campbon	2412	1030	5	2
+Camoël	2482	604	4	0
+Caden	2631	712	5	0
+Cabariot	926	2143	5	1
+Bussac-Forêt	213	2630	5	1
+Bussac-sur-Charente	783	2367	5	1
+Burie	773	2577	5	1
+Brûlon	2969	2765	5	2
+Brûlain	1202	2680	4	1
+Bruc-sur-Aff	2815	980	5	0
+Brossac	330	2955	4	1
+Brizambourg	820	2522	5	1
+Brissarthe	2701	2551	4	2
+Brissac-Quincé	2356	2551	5	2
+Brioux-sur-Boutonne	1142	2777	5	1
+Brion-près-Thouet	2053	2813	5	1
+Brion	2441	2844	5	2
+Briollay	2564	2492	5	2
+Brie	2951	1462	5	0
+Brézé	2173	2939	5	2
+Bréville	797	2738	4	1
+Breuil-Magné	984	2041	5	1
+Breuillet	692	1945	5	1
+Breuil-Barret	1652	2318	4	2
+Bretignolles-sur-Mer	1628	1143	5	2
+Bretignolles	1863	2393	4	1
+Bressuire	1842	2510	7	1
+La Crèche	1367	2700	6	1
+Brech	2721	3	6	0
+Braud-et-Saint-Louis	248	2374	5	1
+Brandivy	2774	55	5	0
+Brain-sur-Longuenée	2585	2238	5	2
+Brains	2169	1277	5	2
+Boyard-Ville	967	1757	5	1
+Bouzillé	2337	1889	5	2
+Bouvron	2418	1151	5	2
+Boutiers-Saint-Trojan	713	2701	5	1
+Boussay	2044	1813	5	2
+Bournezeau	1636	1828	5	2
+Bourneau	1540	2183	4	2
+Bourg	41	2441	5	1
+Bourgneuf-en-Retz	2043	1047	5	2
+Bourgneuf-en-Mauges	2312	2165	5	2
+Bourgneuf	1167	1976	5	1
+Bourg-des-Comptes	2930	1257	5	0
+Bourg-Charente	673	2779	5	1
+Bourgbarré	2995	1385	5	0
+Bourcefranc-le-Chapus	850	1850	5	1
+Boulogne	1793	1681	4	2
+Bouin	1974	1002	5	2
+Bouillé-Ménard	2742	2032	4	2
+Bouillé-Loretz	2079	2728	5	1
+Bouguenais	2179	1375	6	2
+Boufféré	1962	1660	5	2
+Bouessay	2875	2607	4	2
+Bouère	2864	2521	5	2
+Bouée	2320	1090	4	2
+Bouchemaine	2422	2391	6	2
+Bouchamps-lès-Craon	2815	2007	4	2
+Bouaye	2143	1311	6	2
+Botz-en-Mauges	2307	1999	4	2
+Bords	897	2205	5	1
+Bonzac	8	2777	4	1
+Bonnœuvre	2533	1767	4	2
+Boistrudan	2970	1599	4	0
+Boisredon	314	2461	4	1
+Boismé	1775	2564	5	1
+Bois-de-Céné	1938	1114	5	2
+Bohal	2781	561	4	0
+Boësse	1976	2527	4	1
+Bocé	2507	2918	4	2
+Blou	2362	2963	5	2
+Blaison-Gohier	2400	2623	5	2
+Blain	2476	1236	6	2
+Billiers	2532	510	5	0
+Bignan	2879	226	5	0
+Bierné	2810	2457	4	2
+Beurlay	861	2163	5	1
+Bessines	1302	2484	5	1
+Besné	2397	909	5	2
+Berson	108	2413	5	1
+Berric	2632	475	5	0
+Bernay-Saint-Martin	1067	2383	4	1
+Benon	1204	2182	4	1
+Benet	1368	2402	5	2
+Belligné	2468	1972	5	2
+Belleville-sur-Vie	1783	1569	5	2
+Beignon	2971	828	5	0
+Bégrolles-en-Mauges	2141	2060	5	2
+Béganne	2596	759	5	0
+Bégadan	357	2106	5	1
+Bedenac	168	2698	4	1
+Bécon-les-Granits	2503	2198	5	2
+Béceleuf	1471	2493	4	1
+Beauvoir-sur-Niort	1182	2526	5	1
+Beauvoir-sur-Mer	1915	959	5	2
+Beauvais-sur-Matha	883	2811	4	1
+Beaurepaire	1910	1911	5	2
+Beaupréau	2202	2005	6	2
+Beaulieu-sur-Layon	2311	2410	5	2
+Beaulieu-sous-Parthenay	1576	2765	4	1
+Beaulieu-sous-la-Roche	1677	1389	5	2
+Beaufort-en-Vallée	2440	2783	6	2
+Beaucouzé	2475	2368	6	2
+Bazouges-sur-le-Loir	2689	2831	5	2
+Bazoges-en-Pareds	1657	2082	5	2
+Bazoges-en-Paillers	1909	1863	5	2
+Bayon-sur-Gironde	50	2417	5	1
+Bauné	2500	2681	5	2
+Baulon	2985	1068	5	0
+Baugé-en-Anjou	2544	2893	5	2
+Batz-sur-Mer	2277	520	5	2
+Indre	2200	1333	6	2
+Basse-Goulaine	2215	1534	6	2
+Barret	489	2798	5	1
+Barbezieux-Saint-Hilaire	473	2848	6	1
+Barbechat	2278	1715	5	2
+Barbâtre	1944	820	5	2
+Ballots	2895	1953	5	2
+Ballon	1057	2048	4	1
+Ballée	2933	2584	5	2
+Bains-sur-Oust	2703	928	5	0
+Bain-de-Bretagne	2847	1314	6	0
+Baignes-Sainte-Radegonde	385	2764	5	1
+Baden	2618	80	5	0
+Azé	2822	2317	5	2
+Azay-sur-Thouet	1625	2649	5	1
+Azay-le-Brûlé	1401	2753	5	1
+Aytré	1134	1882	6	1
+Avy	553	2491	4	1
+Avrillé	2507	2410	6	2
+Avrillé	1469	1507	5	2
+Avoise	2866	2793	4	2
+Avessac	2653	1010	5	2
+Avensan	36	2242	5	1
+Availles-sur-Seiche	2961	1803	4	0
+Auzay	1442	2132	4	2
+Auvers-le-Hamon	2902	2648	5	2
+Auray	2667	16	6	0
+Aumagne	875	2596	4	1
+Aulnay	1021	2653	5	1
+Augé	1440	2712	5	1
+Augan	2919	721	5	0
+Aubigny	1598	1546	5	2
+Aubie	19	2594	5	1
+Athée	2887	2049	4	2
+Astillé	2963	2148	4	2
+Assérac	2429	609	5	2
+Assais-les-Jumeaux	1783	2950	5	1
+Asnières-la-Giraud	890	2478	5	1
+Arzon	2549	104	5	0
+Arzal	2517	623	5	0
+Arvert	741	1872	5	1
+Arthon-en-Retz	2117	1061	5	2
+Ars-en-Ré	1208	1484	5	1
+Ars	643	2617	5	1
+Arradon	2626	177	6	0
+Arquenay	2986	2430	4	2
+Argenton-les-Vallées	1985	2550	5	1
+Ardin	1474	2442	5	1
+Ardillières	1059	2108	5	1
+Archingeay	931	2294	4	1
+Archiac	522	2698	5	1
+Arces	554	2139	4	1
+Arçais	1297	2308	4	1
+Apremont	1750	1259	5	2
+Antigny	1620	2231	5	2
+Angrie	2570	2026	4	2
+Angoulins	1105	1893	5	1
+Angles	1408	1596	5	2
+Anglade	211	2363	5	1
+Angers	2472	2448	8	2
+Angeac-Champagne	607	2703	4	1
+Anetz	2381	1894	5	2
+Andrezé	2172	2048	5	2
+Andilly	1253	1973	5	1
+Andard	2457	2602	5	2
+Ancenis	2367	1833	6	2
+Ambon	2554	443	5	0
+Ambillou-Château	2262	2656	5	2
+Ambès	11	2468	5	1
+Amailloux	1747	2684	5	1
+Allonne	1582	2617	4	1
+Allaire	2637	835	5	0
+Aizenay	1740	1391	6	2
+Airvault	1827	2862	5	1
+Aigrefeuille-sur-Maine	2080	1596	5	2
+Aiffres	1289	2585	6	1
+Abzac	16	2871	5	1
+Abbaretz	2553	1467	5	2
+Saint-Julien-Beychevelle	167	2258	5	1
+Geneston	2056	1489	5	2
+Le Fresne-sur-Loire	2401	2072	4	2
+L'Île-d'Yeu	1725	651	6	2
+Île-aux-Moines	2596	156	4	0

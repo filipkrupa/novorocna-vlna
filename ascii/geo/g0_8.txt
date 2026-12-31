@@ -1,0 +1,4 @@
+Bas-Uele	Tshopo
+Yangambi	768	440	7	1
+Kisangani	515	1191	9	1
+Buta	2786	730	7	0

@@ -1,0 +1,11 @@
+Khanty-Mansia
+Zelenoborsk	1471	1043	5	0
+Uray	130	1789	7	0
+Sovetskiy	1361	584	7	0
+Sherkaly	2758	2475	5	0
+Nyagan	2141	2394	7	0
+Yugorsk	1312	331	7	0
+Kommunisticheskiy	1679	1482	5	0
+Andra	2515	2888	5	0
+Agirish	1925	23	5	0
+Priob’ye	2521	2596	6	0

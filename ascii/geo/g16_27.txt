@@ -1,0 +1,30 @@
+	Abai Region	Altai Krai	East Kazakhstan
+Qasym Qaysenov	1874	1495	0	3
+Zhezkent	2931	362	6	1
+Zhalghyztobe	1211	216	6	3
+Ūst’-Talovka	2551	848	6	3
+Ul’ba	2266	2378	6	3
+Suykbulak	1708	49	5	1
+Shemonaikha	2629	911	7	3
+Shar	1587	49	6	1
+Serebryansk	1684	2297	0	3
+Samarskoye	1022	2366	0	3
+Pervorossiyskoye	1717	2849	5	3
+Öskemen	1971	1606	8	3
+Ognyovka	1684	2017	5	3
+Novaya Shūl’ba	2540	329	0	1
+Novaya Bukhtarma	1629	2521	6	3
+Ridder	2345	2516	7	3
+Kurchum	566	2661	6	3
+Kokpekty	750	1400	6	0
+Kokpekty	755	1386	5	1
+Glubokoye	2139	1311	6	3
+Kalbatau	1330	573	7	1
+Boko	1056	637	5	1
+Belousovka	2133	1525	6	3
+Belogorskiy	1479	2141	5	3
+Auezov	1710	580	6	1
+Asubulak	1540	1995	6	3
+Aksuat	717	2700	6	0
+Altayskiy	2246	1363	5	3
+Gornyak	2995	467	6	2

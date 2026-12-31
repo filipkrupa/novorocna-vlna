@@ -1,0 +1,10 @@
+Chuuk	Yap State
+Houk	689	2299	0	0
+Polowat	1357	2199	0	0
+Pulap Village	1637	2428	5	0
+Pulap	1637	2429	0	0
+Tamatam	1539	2414	0	0
+Onoun	2575	2687	0	0
+Onoun	2579	2683	4	0
+Satawal	1382	32	0	1
+Satawal Village	1380	26	4	1

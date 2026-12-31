@@ -1,0 +1,64 @@
+Bashkortostan Republic	Kirov Oblast	Orenburg Oblast	Samara Oblast	Tatarstan Republic	Udmurtiya Republic
+Zav’yalovo	2792	2376	0	5
+Zainsk	1319	1069	7	4
+Yermekeyevo	73	2675	6	0
+Yelabuga	1762	1044	7	4
+Vyatskiye Polyany	2229	61	7	1
+Vavozh	2775	931	6	5
+Uva	2991	1185	6	5
+Urussu	597	2456	6	4
+Tuymazy	606	2712	7	0
+Agidel’	1909	2934	6	0
+Subkhankulovo	557	2812	6	0
+Sosnovka	2255	284	6	1
+Sigayevo	2422	2776	6	5
+Shugurovo	508	1133	5	4
+Shentala	434	466	6	3
+Sharan	821	2992	6	0
+Severnoye	93	1542	6	2
+Serafimovskiy	424	2796	6	0
+Sarmanovo	1254	1588	6	4
+Sarapul	2476	2798	7	5
+Pychas	2503	1441	5	5
+Pirogovo	2780	2150	5	5
+Oktyabrsky	481	2471	8	0
+Novosheshminsk	1066	241	6	4
+Nizhnyaya Maktama	864	1428	6	4
+Nizhnetroitskiy	339	2683	6	0
+Nizhnekamsk	1638	815	8	4
+Naberezhnyye Chelny	1737	1420	8	4
+Muslyumovo	1307	2189	6	4
+Mozhga	2446	1216	7	5
+Menzelinsk	1728	2102	6	4
+Mendeleyevsk	1897	1311	7	4
+Mamadysh	1703	404	6	4
+Malaya Purga	2557	2004	6	5
+Lubyany	2038	400	5	4
+Leninogorsk	597	1451	7	4
+Krasnaya Polyana	2242	144	6	1
+Klyavlino	265	1027	6	3
+Kizner	2275	508	6	5
+Kiyasovo	2349	2124	5	5
+Kil’mez’	2945	64	6	1
+Khokhryaki	2916	2322	5	5
+Karakulino	2012	2707	6	5
+Karabash	693	1584	6	4
+Kamyshla	117	1143	6	3
+Kamskiye Polyany	1431	417	6	4
+Izhevsk	2852	2199	9	5
+Isakly	131	537	6	3
+Grakhovo	2050	968	5	5
+Dzhalil’	1024	1736	6	4
+Cheremshan	661	511	6	4
+Chelno-Vershiny	415	86	6	3
+Buranovo	2589	2332	4	5
+Bugulma	538	1798	7	4
+Bavly	398	2251	7	4
+Bakaly	1179	2796	6	0
+Aznakayevo	858	2080	7	4
+Alnashi	2187	1479	6	5
+Al’met’yevsk	904	1318	8	4
+Aktyubinskiy	814	1806	6	4
+Russkiy Aktash	1038	1121	6	4
+Agryz	2523	1994	6	4
+Zainsk	1284	999	0	4

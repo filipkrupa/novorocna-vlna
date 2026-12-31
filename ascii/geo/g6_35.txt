@@ -1,0 +1,207 @@
+Bolikhamsai	Hai Phong	Hanoi	Hà Tĩnh Province	Hưng Yên Province	Nghệ An Province	Ninh Binh	Phu Tho	Quảng Ninh	Thanh Hóa Province
+Ban Napè	305	72	5	0
+Ban Namuang	233	171	4	0
+Yên Vinh	667	667	8	5
+Khánh Vĩnh Yên	463	713	6	3
+Yên Thượng	883	283	5	5
+Yên Thành	999	471	0	5
+Yên Ninh	2184	1061	0	6
+Xuân Mai	2900	583	7	2
+Xuân Lạc	1000	283	6	5
+Vụ Bản	2464	443	6	7
+Vĩnh Lộc	2054	616	0	9
+Vinh	673	692	9	5
+Vân Đình	2735	772	0	2
+Văn Điển	2946	845	0	2
+Trương Xá Nội	1917	917	6	9
+Trường Sơn	383	733	6	3
+Hồng Lĩnh	529	706	7	3
+Triều Khúc	2981	802	6	2
+Tĩnh Gia	1446	779	0	9
+Thường Xuân	1903	347	0	9
+Thường Nga	450	667	6	3
+Vượng Lộc	481	734	6	3
+Thọ Xuân	1931	522	0	9
+Thanh Nê	2388	1438	0	4
+Thanh Liệt	2967	817	7	2
+Thanh Hóa	1800	767	9	9
+Thanh Chương	779	334	0	5
+Thái Bình	2450	1340	7	4
+Kim Tân	2131	675	0	9
+Thạch Hà	368	861	6	3
+Tân Kỳ	1048	268	0	5
+Sầm Sơn	1733	900	8	9
+Quỳnh Lôi	2983	867	6	2
+Quỳnh Côi	2662	1327	0	4
+Quỳ Hợp	1325	183	0	5
+Quỳ Châu	1552	94	0	5
+Quan Hóa	2385	100	0	9
+Quảng Yên	2942	1803	0	8
+Phụng Nghia	2950	717	6	2
+Phủ Lý	2545	912	8	6
+Phúc Trạch	133	767	6	3
+Phúc Sơn	967	50	6	5
+Phố Châu	513	424	6	3
+Bến Sung	1631	578	0	9
+Phát Diệm	2091	1083	0	6
+Núi Đèo	2916	1674	0	1
+Ninh Giang	2731	1398	0	1
+Hoa Lư	2258	980	8	6
+Như Quỳnh	2982	985	0	4
+Nho Quan	2323	752	0	6
+Ngô Đồng	2283	1443	0	6
+Ngọc Lặc	2092	368	0	9
+Ngọc Hồi	2922	852	6	2
+Tiền Hải	2406	1504	0	4
+Nghi Xuân	658	752	5	3
+Nghi Sơn	1327	821	8	9
+Quán Hành	779	646	6	5
+Nghĩa Đàn	1300	433	6	5
+Nga Sơn	2007	970	7	9
+Nam Định	2434	1177	8	6
+Nam Đàn	728	498	0	5
+Mỹ Lộc	2441	1102	0	6
+Mỹ Hào	2917	1083	8	4
+Liễu Đề	2221	1187	0	6
+Phú Lộc	441	671	6	3
+Lang Chánh	2156	242	0	9
+Thị Trấn Lam Sơn	1905	406	7	9
+Lai Cách	2933	1248	0	1
+Kỳ Anh	62	1298	8	3
+Kinh Môn	2990	1555	0	1
+Kim Liên	883	317	7	5
+Kim Bài	2853	770	0	2
+Kiến An	2805	1626	8	1
+Kẻ Sặt	2910	1148	0	1
+Ich Hau	450	850	6	3
+Huyền Tụng	2950	1550	6	1
+Hương Khê	177	700	6	3
+Hưng Yên	2646	1051	8	4
+Hạ Long	2950	2073	8	8
+Hòa Mạc	2642	989	0	6
+Hòa Bình	2817	338	8	7
+Hà Tĩnh	343	906	8	3
+Haiphong	2865	1683	9	1
+Hải Dương	2941	1333	8	1
+Hà Đông	2971	779	7	2
+Đức Thọ	540	583	6	3
+Đố Sơn	2714	1789	7	1
+Anh Son	969	75	0	5
+Diễn Thành	977	600	7	5
+Diêm Điền	2558	1569	0	4
+Dại Mỗ	2988	767	7	2
+Cửa Lô	817	717	6	5
+Chúc Sơn	2924	702	0	2
+Chi Nê	2491	778	0	7
+Cầu Giát	1146	631	0	5
+Cát Bà	2728	2048	7	1
+Cẩm Xuyên	250	1001	6	3
+Cẩm Thủy	2209	469	0	9
+Bùi Xá	390	825	6	3
+Bỉm Sơn	2078	860	7	9
+Bến Thủy	650	700	6	5
+Bẩn Yên Nhân	2937	1057	0	4
+Bạch Mai	2983	833	7	2
+An Dương	2864	1613	0	1
+Tam Điệp	2156	917	0	6
+Thị Trấn Vân Du	2152	731	7	9
+Quảng Xương	1729	783	0	9
+Nông Cống	1624	649	0	9
+Yên Cát	1663	429	0	9
+Bút Sơn	1858	855	0	9
+Cành Nàng	2348	229	0	9
+Hậu Lộc	1914	886	0	9
+Triệu Sơn	1819	604	0	9
+Thị Trấn Sao Vàng	1889	462	7	9
+Quán Lào	1972	651	0	9
+Hà Trung	2013	853	0	9
+Rừng Thông	1819	733	0	9
+Vạn Hà	1887	679	0	9
+Đà Bắc	2877	254	0	7
+Mường Khến	2614	279	0	7
+Hàng Trạm	2395	622	6	7
+Thị Trấn Thanh Hà	2595	679	6	7
+Bo	2673	536	6	7
+Lương Sơn	2871	526	0	7
+Kỳ Sơn	2887	352	0	7
+Cao Phong	2704	321	0	7
+Me	2347	836	0	6
+Thiên Tồn	2299	952	0	6
+Thị Trấn Bình Minh	1991	1063	6	6
+Yên Thịnh	2162	1007	0	6
+Xuân Trường	2292	1333	0	6
+Yên Định	2201	1296	0	6
+Hanoi	2328	1012	0	2
+Gôi	2333	1078	6	6
+Nam Giang	2333	1178	0	6
+Cổ Lễ	2323	1266	0	6
+Quế	2581	873	0	6
+Vĩnh Trụ	2560	1028	0	6
+Bình Mỹ	2491	1010	0	6
+Thanh Lưu	2474	953	0	6
+Hưng Hà	2590	1224	0	4
+Vũ Thư	2437	1291	0	4
+Đông Hưng	2557	1355	0	4
+An Lão	2823	1556	0	1
+Tiên Lãng	2725	1554	0	1
+Núi Đối	2751	1669	0	1
+Cô Tô	2973	2766	6	8
+Thanh Miện	2787	1246	0	1
+Nam Sách	2992	1336	0	1
+Gia Lộc	2868	1300	0	1
+Tứ Kỳ	2819	1407	0	1
+Thanh Hà	2898	1426	0	1
+Phú Thái	2963	1510	0	1
+Văn Giang	2943	931	0	4
+Yên Mỹ	2886	1036	0	4
+Khoái Châu	2839	978	0	4
+Lương Bằng	2740	1060	7	4
+Ân Thi	2818	1091	0	4
+Trần Cao	2730	1180	0	4
+Vương	2701	1118	0	4
+Quốc Oai	2990	641	0	2
+Thường Tín	2869	861	0	2
+Phú Xuyên	2745	914	0	2
+Đại Nghĩa	2687	745	0	2
+Thanh Xuân	2995	800	8	2
+Hưng Nguyên	672	629	0	5
+Vũ Quang	384	506	5	3
+Nghèn	451	780	6	3
+Xóm Mười Lăm	1223	657	5	5
+Tân Tiến	431	796	5	3
+Thuần Thiện	474	787	6	3
+Hòa Hợp	311	910	5	3
+Vinhomes Ocean Park	2995	947	7	2
+Ecopark	2962	932	7	4
+Vinhomes Times City	2994	868	7	2
+Kim Song Trường	463	687	6	3
+Đồng Lộc	376	717	6	3
+Bạch Long Vĩ	2131	2731	4	1
+Hoàng Mai	1268	716	8	5
+Yên Lộc	465	709	6	3
+Thanh Lộc	478	712	6	3
+Vĩnh Lộc	449	721	5	3
+Gia Hanh	424	687	6	3
+Khánh Lộc	443	741	6	3
+Kim Lộc	491	683	5	3
+Mỹ Lộc	365	753	6	3
+Quang Lộc	404	769	6	3
+Song Lộc	480	679	5	3
+Sơn Lộc	372	780	6	3
+Thiên Lộc	504	769	6	3
+Thượng Lộc	391	700	6	3
+Tiến Lộc	429	796	6	3
+Trung Lộc	424	732	6	3
+Trường Lộc	466	693	5	3
+Tùng Lộc	458	815	6	3
+Xuân Lộc	419	758	6	3
+Thanh Nguyên	2415	926	6	6
+Thiên Cầm	278	1079	6	3
+Yên Nghĩa	2954	735	7	2
+Dương Nội	2977	754	7	2
+Định Công	2984	827	7	2
+Hoàng Liệt	2964	841	7	2
+Khương Đình	2984	815	7	2
+Kiến Hưng	2958	790	7	2
+Lĩnh Nam	2980	890	7	2
+Tương Mai	2989	855	8	2

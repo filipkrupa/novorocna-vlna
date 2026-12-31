@@ -1,0 +1,10 @@
+Cuando Province	North-West	Zambezi Region
+Mucusso	2979	426	0	0
+Tsau	835	1456	5	1
+Toteng	617	1950	4	1
+Shakawe	2635	842	6	1
+Sehithwa	533	1717	5	1
+Nokaneng	1333	1267	5	1
+Maun	1017	2417	7	1
+Gumare	1631	1162	6	1
+Bagani	2889	616	5	2

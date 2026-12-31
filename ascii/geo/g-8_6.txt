@@ -1,0 +1,11 @@
+Ghanzi	Hardap Region	Omaheke Region
+Kuli	950	2067	5	0
+Charles Hill	1724	2093	6	0
+Ncojane	866	2295	5	0
+Witvlei	1590	494	5	2
+Otjinene	2861	784	5	2
+Omitara	1710	8	5	2
+Omawewozonyanda	2399	1418	4	2
+Leonardville	495	791	5	2
+Hoachanas	79	53	5	1
+Gobabis	1547	972	7	2

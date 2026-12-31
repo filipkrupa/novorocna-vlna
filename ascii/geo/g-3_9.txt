@@ -1,0 +1,7 @@
+Haut-Katanga	Luapula Province	Northern Province	Tanganyika
+Pweto	534	1901	7	0
+Pepa	1302	2777	7	3
+Baudhuinville	1916	2737	7	3
+Manono	1701	399	7	3
+Kaputa	531	2662	7	2
+Chiengi	340	2161	6	1

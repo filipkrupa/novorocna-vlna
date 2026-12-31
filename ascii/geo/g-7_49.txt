@@ -1,0 +1,14 @@
+Queensland
+Strathdickie	667	1617	5	0
+Seaforth	100	1968	5	0
+Red Hill	683	1500	6	0
+Proserpine	599	1580	5	0
+Home Hill	1341	412	5	0
+Collinsville	448	844	5	0
+Cannon Valley	683	1652	5	0
+Cannonvale	723	1698	6	0
+Brandon	1446	353	5	0
+Bowen	986	1248	6	0
+Bloomsbury	283	1600	4	0
+Ayr	1426	407	6	0
+Airlie Beach	732	1715	5	0

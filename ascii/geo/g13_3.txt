@@ -1,0 +1,195 @@
+Corsica	Sardinia
+Zonza	2749	171	5	0
+Ventiseri	2944	333	5	0
+Figari	2488	130	5	0
+Sotta	2545	196	5	0
+Solaro	2904	327	4	0
+Sari-Solenzara	2835	375	5	0
+San-Gavino-di-Carbini	2721	148	5	0
+Porto-Vecchio	2591	279	6	0
+Pianottoli-Caldarello	2494	56	5	0
+Levie	2702	125	5	0
+Conca	2735	332	5	0
+Bonifacio	2387	157	5	0
+Villasimius	145	518	5	1
+Villasalto	492	390	5	1
+Villaputzu	441	576	6	1
+Villanova Strisaili	960	464	5	1
+Villanovafranca	644	2	5	1
+Villagrande Strisaili	959	509	5	1
+Ussassai	810	395	4	1
+Ussana	394	75	6	1
+Ulassai	810	500	5	1
+Tortolì	926	656	6	1
+Tertenia	695	579	5	1
+Suelli	563	132	5	1
+Soleminis	348	181	5	1
+Sinnai	303	203	6	1
+Silius	517	294	5	1
+Seulo	870	236	5	1
+Seui	839	323	5	1
+Settimo San Pietro	291	186	6	1
+Sestu	298	92	6	1
+Serri	702	145	4	1
+Serdiana	375	159	5	1
+Senorbì	533	132	6	1
+Selegas	568	103	5	1
+Selargius	258	163	7	1
+Sarroch	66	9	6	1
+San Vito	441	541	5	1
+San Sperate	358	8	6	1
+Sant'Andrea Frius	479	170	5	1
+San Nicolo'Gerrei	498	306	5	1
+San Basilio	538	198	5	1
+Samatzai	483	35	5	1
+Sadali	815	272	5	1
+Quartu Sant'Elena	229	250	7	1
+Quartucciu	253	178	6	1
+Pula	7	2	6	1
+Pimentel	487	65	5	1
+Perdasdefogu	680	441	5	1
+Osini	823	496	5	1
+Ortacesus	539	87	5	1
+Orroli	692	250	5	1
+Nurri	711	230	5	1
+Nuraminis	443	14	5	1
+Nurallao	789	78	5	1
+Nuragus	778	37	5	1
+Muravera	420	575	6	1
+Monserrato	256	144	7	1
+Monastir	384	44	6	1
+Meana Sardo	945	74	5	1
+Maracalagonis	286	229	6	1
+Mandas	655	130	5	1
+Lotzorai	969	664	5	1
+Loceri	858	584	5	1
+Lanusei	879	540	6	1
+La Maddalena	144	12	6	1
+Laconi	853	52	5	1
+Isili	740	111	5	1
+Ilbono	893	546	5	1
+Jerzu	793	518	5	1
+Guasila	560	44	5	1
+Guamaggiore	568	74	5	1
+Goni	579	285	4	1
+Girasole	952	661	4	1
+Gesturi	732	21	5	1
+Gesico	616	107	5	1
+Gergei	699	100	5	1
+Genoni	794	8	5	1
+Gairo Sant'Elena	850	505	5	1
+Gadoni	914	186	5	1
+Esterzili	780	284	4	1
+Escolca	699	121	4	1
+Escalaplano	626	354	5	1
+Elmas	269	50	6	1
+Elini	900	532	4	1
+Donorì	432	127	5	1
+Dolianova	378	177	6	1
+Castiadas	237	500	3	1
+Cagliari	231	119	8	1
+Burcei	344	360	5	1
+Belvì	962	184	4	1
+Barumini	702	3	5	1
+Barrali	475	102	5	1
+Bari Sardo	841	646	5	1
+Ballao	549	362	5	1
+Atzara	992	76	5	1
+Arzana	917	528	5	1
+Armungia	522	381	4	1
+Aritzo	959	193	5	1
+Arbatax	934	706	5	1
+Olia Speciosa	278	525	4	1
+Santa Maria Navarrese	990	684	5	1
+Cardedu	797	627	5	1
+Siurgus Donigala	600	187	5	1
+Urzulei	1093	508	5	1
+Triei	1035	640	5	1
+Torpè	1628	679	5	1
+Tonara	1025	172	5	1
+Tiana	1067	148	4	1
+Teti	1097	119	4	1
+Tempio Pausania	1901	105	6	1
+Telti	1876	353	5	1
+Tanaunella	1684	725	5	1
+Talana	1042	496	5	1
+Sorgono	1026	102	5	1
+Siniscola	1573	697	6	1
+Sarule	1228	166	5	1
+San Teodoro	1774	669	5	1
+Santa Teresa Gallura	2239	189	5	1
+Sant'Antonio di Gallura	1991	302	5	1
+San Pantaleo	2046	468	4	1
+Aglientu	2079	113	4	1
+La Caletta	1610	751	5	1
+Posada	1632	719	5	1
+Pattada	1581	111	5	1
+Palau	2179	382	5	1
+Padru	1766	521	5	1
+Ozieri	1586	3	6	1
+Ovodda	1095	161	5	1
+Ottana	1234	45	5	1
+Osidda	1524	221	4	1
+Oschiri	1720	101	5	1
+Orune	1408	370	5	1
+Orotelli	1307	121	5	1
+Orosei	1378	692	6	1
+Orgosolo	1205	354	6	1
+Orani	1252	181	5	1
+Oniferi	1272	170	5	1
+Onifai	1407	650	5	1
+Onanì	1485	443	4	1
+Olzai	1182	147	5	1
+Ollolai	1168	178	5	1
+Oliena	1276	402	6	1
+Olbia	1923	498	7	1
+Nuoro	1320	326	7	1
+Nule	1463	191	5	1
+Nughedu San Nicolò	1557	21	5	1
+Monti	1807	326	5	1
+Mamoiada	1215	282	5	1
+Luras	1936	175	5	1
+Luogosanto	2047	206	5	1
+Lula	1470	487	5	1
+Cannigione	2114	437	5	1
+Loiri Porto San Paolo	1843	498	5	1
+Lodine	1149	219	4	1
+Lodè	1591	539	5	1
+Loculi	1407	611	4	1
+La Maddalena	2214	408	6	1
+Irgoli	1410	631	5	1
+Illorai	1353	2	5	1
+Golfo Aranci	1983	633	5	1
+Gavoi	1161	195	5	1
+Galtellì	1385	612	5	1
+Fonni	1119	253	6	1
+Dorgali	1292	587	6	1
+Calangianus	1920	193	6	1
+Cala Gonone	1281	630	5	1
+Bultei	1457	64	5	1
+Buddusò	1577	258	6	1
+Bottidda	1392	10	4	1
+Bortigiadas	1892	44	4	1
+Bono	1414	32	5	1
+Bitti	1480	384	5	1
+Berchiddeddu	1822	463	4	1
+Berchidda	1785	165	5	1
+Benetutti	1457	168	5	1
+Baunei	1031	664	5	1
+Austis	1071	89	5	1
+Arzachena	2076	391	6	1
+Anela	1442	57	4	1
+Alà dei Sardi	1650	328	5	1
+Aggius	1930	65	5	1
+Desulo	1015	231	5	1
+Golfo Aranci	2006	615	5	1
+Budoni	1705	704	5	1
+Villanova Tulo	780	214	5	1
+Porto Cervo	2141	533	5	1
+Porto San Paolo	1875	627	5	1
+Pittulongu	1948	570	4	1
+Su Planu	255	107	6	1
+Cortexandra	291	71	4	1
+Santa Maria	438	595	4	1
+Buddittogliu Straulas	1743	647	4	1
+Murta Maria	1890	588	4	1

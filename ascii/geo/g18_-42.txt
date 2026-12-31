@@ -1,0 +1,6 @@
+British Columbia
+Fort St. James	456	1737	5	0
+Burns Lake	230	239	5	0
+Fraser Lake	58	1150	5	0
+Mackenzie	1336	2906	5	0
+Vanderhoof	17	1980	6	0

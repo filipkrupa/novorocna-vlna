@@ -1,0 +1,6 @@
+Central Sulawesi	North Maluku
+Sanana	941	2978	7	1
+Salakan	1692	291	0	0
+Dofa	1205	2365	0	1
+Bobong	1054	1384	0	1
+Banggai	1411	499	0	0

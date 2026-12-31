@@ -1,0 +1,29 @@
+Central Province	Lusaka Province	Mashonaland West	Matabeleland North	Southern Province
+Sinazongwe	739	462	6	4
+Siavonga	1462	1709	7	4
+Nakambala	2168	780	6	4
+Monze	1729	477	7	4
+Mazabuka	2144	748	8	4
+Maamba	633	150	7	4
+Lusaka	2593	1287	9	1
+Lubombo	2133	876	6	4
+Kafue	2231	1181	8	1
+Gwembe	1502	607	5	4
+Chongwe	2671	1682	7	1
+Chirundu	1964	1843	7	4
+Chilanga Township	2429	1270	7	1
+Nampundwe	2492	924	6	0
+Chalimbana	2615	1701	6	1
+Chilongolo	2508	1165	6	1
+Chinkuli	2700	1416	6	1
+Chisankane	2518	1351	7	1
+Chunga	2683	1269	8	1
+Lusaka West	2681	1110	7	1
+Madido	2645	1374	7	1
+Namalombwe	2609	1190	7	1
+Ntandabale	2610	1422	7	1
+Palabana	2554	1534	7	1
+Karoi	1190	2692	7	2
+Kariba	1483	1800	7	2
+Chirundu	1967	1850	5	2
+Binga	380	341	6	3

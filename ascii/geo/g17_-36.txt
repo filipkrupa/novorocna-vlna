@@ -1,0 +1,21 @@
+Saskatchewan
+Biggar	1060	12	5	0
+Big River	2833	982	4	0
+Bruno	1267	2482	4	0
+Central Business District	1130	1338	6	0
+Dalmeny	1341	1229	5	0
+Davidson	267	2016	5	0
+Delisle	924	865	5	0
+Humboldt	1200	2874	6	0
+Langham	1359	1038	5	0
+Lanigan	850	2966	5	0
+Martensville	1283	1332	6	0
+Outlook	488	944	5	0
+Prince Albert	2200	2232	7	0
+Rosthern	1667	1666	5	0
+Saskatoon	1132	1331	8	0
+Shellbrook	2217	1599	5	0
+Wakaw	1650	2266	5	0
+Waldheim	1621	1347	5	0
+Warman	1317	1432	6	0
+Watrous	667	2532	5	0

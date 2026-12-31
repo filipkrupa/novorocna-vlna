@@ -1,0 +1,19 @@
+Bayan-Ölgii Province	Heilongjiang	Hovd	Xinjiang
+Qinghe	1668	380	0	3
+Qagan Gol	1480	746	0	3
+Ertai	1057	151	0	3
+Araltobe	1521	217	0	3
+Agax Obo	1286	421	0	3
+Arele	1748	312	0	1
+Takeshiken	1189	806	0	1
+Üyönch	1050	2017	0	2
+Urdgol	2833	2650	0	2
+Ulaantolgoy	1683	2783	0	2
+Tsenher	1917	2117	0	2
+Tögrög	2424	2224	0	2
+Rashaant	2866	699	0	0
+Jargalant	1927	1088	6	0
+Duut	2517	1633	0	2
+Bürenhayrhan	1092	1548	5	2
+Bor-Üdzüür	800	2283	0	2
+Altanteel	2110	2844	0	2

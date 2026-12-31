@@ -1,0 +1,151 @@
+Bahia
+Wagner	2713	832	6	0
+Vitória da Conquista	134	1161	8	0
+Vera Cruz	2367	967	7	0
+Varzedo	2028	2606	6	0
+Valença	1630	2927	7	0
+Utinga	2918	906	6	0
+Uruçuca	407	2716	7	0
+Ubatã	791	2474	7	0
+Ubaitaba	688	2677	6	0
+Ubaíra	1732	2337	7	0
+Boa Vista do Tupim	2338	1393	6	0
+Tremedal	24	589	6	0
+Terra Nova	2633	1333	6	0
+Taperoá	1462	2901	7	0
+Tanhaçu	979	752	7	0
+Sobradinho	2167	2900	6	0
+Serra Preta	2840	2668	6	0
+Segrêdo	2985	330	0	0
+Seabra	2583	230	7	0
+Sapeaçu	2273	2818	6	0
+São Miguel das Matas	1952	2544	6	0
+São Felipe	2153	2911	7	0
+São Felipe	160	605	6	0
+Santo Estêvão	2570	2749	7	0
+Santo Antônio de Jesus	2031	2739	8	0
+Santa Terezinha	2228	2477	6	0
+Santana	533	200	6	0
+Santa Inês	1708	2181	6	0
+Santa Cruz da Vitória	39	2188	6	0
+Ruy Barbosa	2716	1506	7	0
+Rio de Contas	1415	184	6	0
+Wenceslau Guimarães	1314	2522	7	0
+Poções	470	1635	7	0
+Piripá	60	280	6	0
+Piraí do Norte	1238	2621	6	0
+Piatã	1848	227	6	0
+Rafael Jambeiro	2592	2499	7	0
+Palmeiras	2471	441	6	0
+Nova Itarana	1973	1931	6	0
+Nova Ibiá	1190	2374	6	0
+Nova Canaã	206	1858	6	0
+Milagres	2130	2141	6	0
+Nilo Peçanha	1401	2893	6	0
+Nazaré	1965	2986	7	0
+Mutuípe	1771	2495	7	0
+Muritiba	2083	2750	7	0
+Muniz Ferreira	1997	2890	6	0
+Mucugê	1992	628	6	0
+Mirante	758	1222	6	0
+Maraú	896	2985	7	0
+Maracás	1559	1569	7	0
+Malhada de Pedras	612	121	6	0
+Maetinga	337	508	6	0
+Macajuba	2864	1640	6	0
+Livramento do Brumado	1349	154	7	0
+Lençóis	2437	610	6	0
+Teolândia	1398	2508	6	0
+Lajedo do Tabocal	1525	1777	6	0
+Lajedinho	2644	1094	5	0
+Laje	1818	2575	7	0
+Jussiape	1483	407	6	0
+Jitaúna	987	2102	6	0
+Jiquiriça	1743	2428	6	0
+Jequié	1141	1915	8	0
+Jaguaquara	1469	2029	7	0
+Ituberá	1265	2852	7	0
+Ituaçu	1187	703	6	0
+Itiruçu	1468	1850	6	0
+Itaquara	1549	2059	6	0
+Itapitanga	577	2435	6	0
+Itapé	102	2579	6	0
+Itamari	1222	2316	6	0
+Itajuípe	322	2625	7	0
+Itagibá	716	2157	6	0
+Itagi	837	1994	6	0
+Itaeté	2014	1028	6	0
+Itabuna	214	2720	8	0
+Itaberaba	2472	1693	7	0
+Iraquara	2751	381	7	0
+Iramaia	1714	1049	6	0
+Irajuba	1749	1916	6	0
+Ipirá	2842	2263	7	0
+Ipiaú	866	2261	7	0
+Ipecaetá	2684	2693	6	0
+Ilhéus	201	2968	8	0
+Iguaí	244	1911	7	0
+Igrapiúna	1174	2858	6	0
+Ibirataia	933	2359	6	0
+Ibirapitanga	836	2626	7	0
+Ibiquera	2349	1066	5	0
+Ibicuí	158	2013	6	0
+Ibicoara	1587	714	7	0
+Ibicaraí	135	2413	7	0
+Iaçu	2233	1788	7	0
+Guajeru	453	60	6	0
+Gongogi	675	2532	6	0
+Gandu	1256	2513	7	0
+Floresta Azul	140	2340	6	0
+Firmino Alves	15	2076	6	0
+Dom Macedo Costa	2095	2807	6	0
+Dom Basílio	1240	229	6	0
+Cruz das Almas	2330	2898	7	0
+Contendas do Sincorá	1237	959	6	0
+Condeúba	105	31	6	0
+Conceição do Almeida	2221	2830	6	0
+Coaraci	359	2449	6	0
+Castro Alves	2234	2572	7	0
+Caraíbas	274	741	6	0
+Camamu	1053	2897	7	0
+Cairu	1513	2956	6	0
+Governador Mangabeira	2400	2958	7	0
+Cabaceiras do Paraguaçu	2464	2809	6	0
+Caatiba	23	1593	6	0
+Buerarema	41	2700	6	0
+Brumado	796	335	7	0
+Brejões	1896	2204	6	0
+Boninal	2298	172	6	0
+Bom Jesus da Serra	626	1495	6	0
+Boa Nova	637	1792	6	0
+Barro Preto	190	2529	6	0
+Barra do Rocha	794	2395	6	0
+Barra da Estiva	1374	673	7	0
+Barra do Choça	119	1421	7	0
+Aratuípe	1921	2998	6	0
+Aracatu	572	538	6	0
+Apuarema	1144	2256	6	0
+Anguera	2849	2754	6	0
+Andaraí	2193	669	6	0
+Anagé	388	864	7	0
+Amargosa	1970	2395	7	0
+Presidente Tancredo Neves	1547	2579	7	0
+Almadina	295	2363	6	0
+Aiquara	871	2112	6	0
+Abaíra	1750	336	6	0
+Antônio Cardoso	2565	2880	6	0
+Aurelino Leal	683	2673	6	0
+Caetanos	662	1091	6	0
+Cravolândia	1641	2185	6	0
+Dário Meira	564	2092	6	0
+Elísio Medrado	2054	2478	6	0
+Itatim	2288	2302	6	0
+Lafaiete Coutinho	1344	1788	6	0
+Manoel Vitorino	852	1759	6	0
+Marcionílio Souza	1997	1469	6	0
+Planaltino	1741	1631	6	0
+Planalto	330	1529	7	0
+Presidente Jânio Quadros	311	322	6	0
+Souto Soares	2911	362	6	0
+Nova Redenção	2183	929	6	0
+Livramento de Nossa Senhora	1359	157	7	0

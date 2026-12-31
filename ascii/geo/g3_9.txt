@@ -1,0 +1,10 @@
+Northern Bahr al Ghazal	Southern Kordofan	Unity	West Kordofan
+Kadugli	2011	2718	7	1
+Babanūsah	2333	800	7	3
+Al Mijlad	2033	733	7	3
+Al Lagowa	2400	2133	6	3
+Al Fūlah	2733	1358	7	1
+Abyei	595	1435	7	3
+Al-Fulah	2712	1346	0	3
+Winejok	12	571	8	0
+Bentiu	257	2798	6	2

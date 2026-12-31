@@ -1,0 +1,3 @@
+Fitovinany Region	Vatovavy Region
+Mananjary	2770	342	7	1
+Manakara	1851	11	7	0

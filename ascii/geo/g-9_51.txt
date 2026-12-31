@@ -1,0 +1,11 @@
+Queensland
+Tin Can Bay	1081	3	5	0
+Noosa Heads	606	90	6	0
+Caloundra	197	122	7	0
+Alexandra Headland	328	101	6	0
+Rainbow Beach	1096	92	5	0
+Mount Coolum	434	91	6	0
+Yandina Creek	461	39	5	0
+Sunshine Coast	343	80	8	0
+Twin Waters	366	81	5	0
+Sunshine Beach	594	108	5	0

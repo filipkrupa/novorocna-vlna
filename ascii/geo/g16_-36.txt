@@ -1,0 +1,12 @@
+Montana	Saskatchewan
+Assiniboia	1633	2016	5	1
+Caronport	2450	2182	5	1
+Gravelbourg	1883	1449	5	1
+Herbert	2433	782	5	1
+Moose Jaw	2400	2466	7	1
+Swift Current	2283	199	6	1
+Glasgow	197	1363	5	0
+Malta	360	126	5	0
+Poplar	113	2802	5	0
+Scobey	793	2579	5	0
+Wolf Point	91	2359	5	0

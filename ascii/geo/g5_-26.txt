@@ -1,0 +1,25 @@
+Clarendon	Kingston	Manchester	Saint Catherine Parish	Saint Thomas Parish	St. Elizabeth
+Yallahs	2875	1438	6	4
+Trinity Ville	2961	1486	5	4
+Spanish Town	2991	1043	8	3
+Southfield	2888	333	5	5
+Seaforth	2936	1543	6	4
+Rocky Point	2774	739	5	0
+Race Course	2836	715	5	0
+Port Royal	2937	1159	5	1
+Portmore	2971	1113	8	3
+Old Harbour Bay	2909	903	6	3
+Old Harbour	2941	891	7	3
+Nain	2965	395	5	5
+Morant Bay	2881	1591	6	4
+May Pen	2965	755	7	0
+Malvern	2967	300	5	5
+Lionel Town	2810	759	6	0
+Kingston	2997	1206	9	1
+Hayes	2876	763	6	0
+Golden Grove	2934	1727	5	4
+Easington	2924	1412	5	4
+Dalvey	2912	1751	5	4
+Bull Savannah	2887	410	6	5
+Bath	2948	1651	5	4
+Alligator Pond	2869	432	5	2

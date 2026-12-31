@@ -1,0 +1,73 @@
+Aïn Témouchent	Mascara	Melilla	Naama	Oran	Oriental	Sidi Bel Abbès	Tlemcen
+Melilla	2294	62	7	2
+Tlemcen	1878	1685	8	7
+Sig	2528	2806	7	1
+Sidi ech Chahmi	2659	2478	7	4
+Sidi Ben Adda	2306	1819	6	0
+Sidi Bel Abbes	2190	2369	8	6
+Sidi Abdelli	2069	1863	7	7
+Sfizef	2235	2756	7	6
+Sebdou	1637	1669	7	7
+Remchi	2062	1566	7	7
+Ouled Mimoun	1905	1966	7	7
+Oran	2699	2364	9	4
+Nedroma	2014	1252	7	7
+Naama	267	2683	6	3
+Mers el Kebir	2728	2292	7	4
+Mecheria	545	2719	7	3
+Mansoûra	1862	1661	7	7
+Maghnia	1850	1272	7	7
+Hennaya	1951	1632	7	7
+Assi Bou Nif	2692	2501	7	4
+Hammam Bou Hadjar	2379	2032	7	0
+Ghazaouet	2096	1142	7	7
+Gdyel	2781	2574	7	4
+Es Senia	2648	2376	7	4
+En Nedjma	2648	2430	7	4
+El Malah	2391	1908	7	0
+El Amria	2524	1984	7	0
+Chetouane	1921	1705	7	7
+Bou Tlelis	2573	2100	7	4
+Bou Hanifia el Hamamat	2315	2950	7	1
+Bir el Djir	2720	2455	7	4
+Bensekrane	2075	1776	7	7
+Beni Saf	2301	1618	7	0
+Beni Mester	1870	1577	7	7
+Arzew	2850	2682	7	4
+Aïn Temouchent	2297	1860	7	0
+’Aïn el Turk	2744	2231	7	4
+Aïn el Bya	2804	2698	7	4
+’Aïn el Berd	2364	2487	6	6
+Aghlal	2201	1930	6	0
+Sidi Senoussi سيدي سنوسي	1997	1906	6	7
+Boubker	1474	1270	5	5
+Zaïo	1943	267	7	5
+Touissite	1479	1232	5	5
+Tiouli	1367	1163	0	5
+Tendrara	50	1000	6	5
+Taourirt	1407	103	8	5
+Taouima	2130	72	0	5
+Selouane	2073	58	7	5
+Saidia	2082	771	6	5
+Rislane	1770	540	0	5
+Ras Kebdana	2141	575	6	5
+Oujda	1681	1091	9	5
+Oued el Himer	1449	1099	5	5
+Naima	1603	782	5	5
+Nador	2168	66	8	5
+Madagh	2010	663	5	5
+Kariat Arkmane	2107	253	6	5
+Jerada	1310	840	7	5
+Hassi Berkane	1839	133	0	5
+Guenfouda	1484	954	0	5
+El Aïoun	1583	494	7	5
+Berkane	1920	680	8	5
+Beni Enzar	2260	70	7	5
+Bni Drar	1860	1010	6	5
+Ain Erreggada	1933	770	5	5
+Aïn Beni Mathar	1010	968	6	5
+Ahfir	1954	900	7	5
+Aklim	1920	570	6	5
+Mosquée	1806	587	5	5
+Bouizazarene Ihaddadene	2158	26	6	5
+Sidi Slimane Echcharaa	1908	649	7	5

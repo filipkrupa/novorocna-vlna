@@ -1,0 +1,4 @@
+Aysén
+Puerto Aysén	2597	2308	6	0
+Coyhaique	2425	2934	7	0
+Cochrane	744	2430	5	0

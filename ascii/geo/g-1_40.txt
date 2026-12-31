@@ -1,0 +1,23 @@
+Central Sulawesi	South Sulawesi
+Wotu	409	804	0	1
+Wonorejo	506	813	0	1
+Tentena	1244	648	0	0
+Tagolu	1561	773	0	0
+Poso	1604	752	7	0
+Pendolo	925	685	5	0
+Parigi	2184	177	0	0
+Pagimana	2204	2651	0	0
+Palopo	7	197	8	1
+Masamba	446	328	7	1
+Mangkutana	511	812	0	1
+Malili	365	1095	0	1
+Luwuk	2048	2787	7	0
+Kolonodale	1018	1336	0	0
+Kasiguncu	1579	655	0	0
+Bungku	453	1972	7	0
+Bonebone	400	519	0	1
+Ampana	2131	1584	7	0
+Sukamaju	390	466	0	1
+Lamasi	183	176	0	1
+Walenrang	158	122	0	1
+Batuputih	42	181	0	1

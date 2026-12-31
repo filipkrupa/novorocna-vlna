@@ -1,0 +1,97 @@
+Central Region	Ituri	Northern Region	Western Region
+Mangbwalu	1945	39	7	1
+Djugu	1919	503	7	1
+Bunia	1559	252	8	1
+Aru	2862	841	7	1
+Zombo	2514	909	0	2
+Wobulenzi	728	2512	7	0
+Wanseko	2178	1382	6	3
+Wakiso	404	2459	7	0
+Pakwach	2463	1498	7	2
+Paidha	2417	986	7	2
+Ntoroko	1041	481	0	3
+Nkoma	300	617	6	3
+Nebbi	2478	1089	7	2
+Namayumba	529	2249	7	0
+Namasuba	689	2421	7	0
+Nakasongola	1309	2456	6	0
+Nakaseke	752	2385	0	0
+Mukono	353	2755	8	0
+Muhororo	938	759	5	3
+Mubende	558	1395	8	0
+Mpigi	225	2314	7	0
+Mityana	418	2023	8	0
+Masindi Port	1696	2086	6	3
+Masindi	1674	1715	8	3
+Lwakyomba	1117	1400	7	3
+Luwero	849	2473	7	0
+Lugazi	368	2938	8	0
+Lira	2250	2900	8	2
+Kyenjojo	633	621	7	3
+Kyegegwa	502	1041	7	3
+Kyarusozi	784	531	6	3
+Kiziba	514	2351	7	0
+Kiryandongo	1876	2062	0	3
+Kireka	348	2649	6	0
+Kira	400	2633	8	0
+Kilembe	198	13	6	3
+Kikube	1356	1222	6	3
+Kigumba	1808	2005	7	3
+Kigorobya	1616	1309	6	3
+Kiboga	916	1774	7	0
+Kibiito	477	192	6	3
+Kibale	800	1067	6	3
+Kayunga	702	2889	7	0
+Katoke	758	683	6	3
+Katabi	84	2470	8	0
+Kasozi	20	499	7	3
+Kasese	183	83	8	3
+Kasanje	153	2401	7	0
+Kasangati	438	2602	8	0
+Kasanda	557	1802	6	0
+Kasambya	433	1233	6	0
+Kanoni	177	1881	0	0
+Kamwenge	187	454	7	3
+Kampala	316	2582	9	0
+Kakumiro	781	1324	6	3
+Kakiri	420	2391	7	0
+Kajansi	215	2535	8	0
+Kagadi	938	809	7	3
+Hoima	1433	1352	8	3
+Hima	349	162	6	3
+Gulu	2775	2299	8	2
+Gombe	203	2088	6	0
+Fort Portal	662	275	7	3
+Entebbe	56	2479	8	0
+Bweyogerere	358	2663	6	0
+Butemba	1159	1611	6	0
+Bundibugyo	711	65	7	3
+Bunamwaya	253	2557	8	0
+Buliisa	2118	1412	6	3
+Bukuya	679	1820	7	0
+Bukomero	698	2029	6	0
+Buhimba	1347	1308	7	3
+Buhesi	581	210	6	3
+Bombo	574	2515	7	0
+Apac	1976	2539	7	2
+Anaka	2601	1947	7	2
+Amolatar	1616	2840	0	2
+Nwoya	2634	2001	0	2
+Oyam	2235	2385	0	2
+Amuru	2814	1939	0	2
+Kyankwanzi	1201	1801	0	0
+Kole	2400	2800	0	2
+Opit	2611	2476	7	2
+Buyale	1934	2116	7	3
+Lweeza	210	2585	5	0
+Kampala Central Division	325	2575	0	0
+Rwiimi	380	230	6	3
+Kyengera	295	2502	8	0
+Gombe	487	2479	0	0
+Nansana	364	2529	9	0
+Muhorro	915	751	7	3
+Butunduzi	555	855	6	3
+Kiryandongo Refugee Camp	1940	2166	6	3
+Kyaka II Refugee Camp	367	1108	7	3
+Kyangwali Refugee Camp	1188	783	7	3
+Rwamwanja Refugee Camp	348	654	7	3

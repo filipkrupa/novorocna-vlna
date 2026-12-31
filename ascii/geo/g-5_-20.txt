@@ -1,0 +1,16 @@
+Mato Grosso
+Nova Olímpia	203	2712	6	0
+Santo Afonso	505	2997	0	0
+Comodoro	1337	214	6	0
+Campo Novo do Parecis	1325	2108	7	0
+Campos de Júlio	1101	852	6	0
+Denise	260	2946	6	0
+Nova Lacerda	524	391	6	0
+Nova Maringá	1974	2926	6	0
+Tangará da Serra	381	2514	8	0
+Sapezal	1458	1180	7	0
+Brasnorte	2880	1997	6	0
+Campos de Júlio	1275	740	0	0
+Conquista d'Oeste	459	459	6	0
+Campo Novo do Parecis	1349	2101	0	0
+Nova Lacerda	527	415	0	0

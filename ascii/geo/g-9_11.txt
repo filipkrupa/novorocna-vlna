@@ -1,0 +1,9 @@
+Gaza Province	Inhambane Province
+Xai-Xai	1948	644	8	0
+Macia	1973	99	7	0
+Quissico	2280	1742	6	1
+Bilene	1727	242	6	0
+Manjacaze	2276	856	6	0
+Inharrime	2523	2030	6	1
+Chibuto	2313	531	7	0
+Xilembene	2311	258	7	0

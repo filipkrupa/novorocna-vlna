@@ -1,0 +1,56 @@
+Annaba	Constantine	El Tarf	Guelma	Jendouba Governorate	Jijel	Kef Governorate	Mila	Oum el Bouaghi	Sardinia	Skikda	Souk Ahras
+Zighout Youcef	533	712	7	1
+Telerghma	117	354	7	7
+Tamalous	838	640	7	10
+Souk Ahras	286	1951	8	11
+Skikda	876	909	8	10
+Sidi Mérouane	521	261	7	7
+Sedrata	129	1534	7	11
+Rouached	458	43	7	7
+Oued Zenati	316	1164	7	3
+Mila	450	264	7	7
+M’Daourouch	78	1820	7	11
+Kerkera	929	586	7	10
+Héliopolis	504	1443	7	3
+Hamma Bouziane	412	596	7	1
+Guelma	462	1426	8	3
+Grarem	516	327	7	7
+El Tarf	767	2314	6	2
+El Milia	755	272	7	5
+El Khroub	263	694	7	1
+El Kala	896	2443	7	2
+El Hadjar	804	1737	7	0
+El Arrouch	653	836	7	10
+Drean	685	1751	7	2
+Didouche Mourad	453	636	7	1
+Constantine	365	615	8	1
+Chelghoum el Aïd	163	167	7	7
+Boumahra Ahmed	458	1514	7	3
+Bou Hadjar	504	2107	6	2
+Besbes	702	1847	7	2
+Berrahal	835	1453	6	0
+Ben Mehidi	770	1906	7	2
+Azzaba	739	1105	7	10
+Annaba	900	1767	8	0
+Aïn Smara	267	501	7	1
+Aïn M’Lila	37	572	7	8
+’Aïn Abid	232	943	7	1
+Ahmed Bel Hadj	801	1608	7	0
+Ali Mendjeli	246	567	7	1
+Berrahab	208	1103	5	3
+Collo	1006	560	7	10
+Sidi Amar	820	1716	7	0
+Teulada	2967	2771	5	9
+Domus de Maria	2945	2863	5	9
+Wadi Maliz	468	2550	5	4
+Tabarka	954	2758	7	4
+Sakiet Sidi Youssef	223	2355	6	6
+Nibbar	294	2767	5	6
+Jendouba	501	2780	7	4
+Ghardimaou	448	2441	7	4
+Bou Salem	607	2970	6	4
+Ben Metir	754	2751	5	4
+Aïne Draham	779	2687	6	4
+El Kef	174	2705	7	6
+Fernana	655	2696	6	4
+Touiref	341	2587	5	6

@@ -1,0 +1,34 @@
+Borough of Arima	Chaguanas	Couva-Tabaquite-Talparo	Delta Amacuro	Diego Martin Regional Corporation	Mayaro	Monagas	Penal/Debe	Point Fortin	Port of Spain	Princes Town	San Fernando	San Juan/Laventille	Sangre Grande Regional Corporation	Siparia Regional Corporation	Sucre	Tobago	Tunapuna/Piarco
+Tunapuna	1652	1611	6	17
+Talparo	1500	1733	5	2
+Tabaquite	1388	1703	5	2
+Siparia	1145	1493	6	14
+Scarborough	2182	2265	6	16
+Sangre Grande	1587	1870	6	13
+San Fernando	1280	1532	7	11
+Rio Claro	1306	1824	7	5
+Princes Town	1272	1629	6	10
+Port of Spain	1667	1481	7	9
+Point Fortin	1174	1316	6	8
+Petit Valley	1700	1453	6	4
+Peñal	1167	1533	6	7
+Paradise	1653	1637	6	17
+Mucurapo	1663	1463	6	9
+Mon Repos	1280	1554	7	11
+Marabella	1306	1553	7	11
+Laventille	1649	1501	7	12
+Gasparillo	1317	1574	6	2
+Diego Martin	1721	1434	7	4
+Debe	1208	1547	5	7
+Couva	1422	1533	6	2
+Claxton Bay	1366	1540	6	2
+Chaguanas	1517	1583	7	1
+California	1409	1527	5	2
+Arouca	1629	1665	6	17
+Arima	1637	1718	7	0
+Yaguaraparo	1568	174	6	15
+Tucupita	63	948	7	3
+Temblador	5	355	7	6
+Pedernales	971	748	0	3
+Irapa	1570	418	0	15
+Güiria	1577	702	7	15

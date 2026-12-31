@@ -1,0 +1,15 @@
+	Central	Kweneng
+Shoshong	961	2510	6	1
+Serowe	1612	2711	7	1
+Orapa	2689	1376	6	1
+Mopipi	2817	883	5	1
+Mookane	312	2659	5	1
+Moijabana	1373	2411	5	1
+Mahalapye	896	2814	7	1
+Letlhakane	2585	1593	7	1
+Khudumelapye	117	750	5	2
+Xumo	2833	583	5	1
+Kalamare	1066	2570	5	1
+Bonwapitse	961	2638	4	1
+Boatlaname	400	1833	5	0
+Salajwe	304	717	5	2

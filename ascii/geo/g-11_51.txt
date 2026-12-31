@@ -1,0 +1,23 @@
+New South Wales
+Woolgoolga	2889	201	6	0
+Valla Beach	2407	11	5	0
+Urunga	2503	14	5	0
+Upper Orara	2717	0	5	0
+Sawtell	2635	101	6	0
+Repton	2557	37	4	0
+Nana Glen	2867	17	5	0
+Nambucca Heads	2357	9	6	0
+Moonee Beach	2794	153	5	0
+Karangi	2733	50	4	0
+Corindi	2974	196	5	0
+Coramba	2780	13	5	0
+Coffs Harbour	2704	114	7	0
+Bonville	2617	60	5	0
+Boambee	2660	68	5	0
+Toormina	2646	88	6	0
+Arrawarra	2939	191	4	0
+Emerald Beach	2836	182	5	0
+Sandy Beach	2853	192	5	0
+South West Rocks	2114	41	6	0
+Korora	2754	115	5	0
+Arrawarra Headland	2930	197	4	0

@@ -1,0 +1,3366 @@
+Aargau	Aosta Valley	Auvergne-Rhône-Alpes	Baden-Wurttemberg	Basel-City	Basel-Landschaft	Bern	Bourgogne-Franche-Comté	Fribourg	Geneva	Glarus	Grand Est	Grisons	Jura	Lombardy	Lucerne	Neuchâtel	Nidwalden	Obwalden	Piedmont	Saint Gallen	Schaffhausen	Schwyz	Solothurn	Thurgau	Ticino	Uri	Valais	Vaud	Zug	Zurich
+Zwingen	2438	1530	5	5
+Zweisimmen	1555	1373	5	6
+Zuzgen	2525	1900	5	0
+Bad Zurzach	2588	2294	6	0
+Zürich	2367	2550	8	30
+Zunzgen	2449	1808	5	5
+Zumikon	2332	2623	6	30
+Zullwil	2391	1600	4	23
+Zug	2172	2517	7	29
+Zuchwil	2202	1566	6	23
+Zollikon	2340	2574	6	30
+Zollikofen	1999	1458	6	6
+Zofingen	2288	1946	6	0
+Zimmerwald	1881	1477	5	6
+Zermatt	1020	1749	6	27
+Zell	2137	1925	5	15
+Zeihen	2476	2085	5	0
+Zeglingen	2417	1906	4	5
+Zäziwil	1902	1662	5	6
+Yvorne	1331	959	5	28
+Yvonand	1800	742	5	28
+Yverdon-les-Bains	1779	641	7	28
+Yens	1519	418	5	28
+Wyssachen	2079	1829	5	6
+Wynigen	2106	1667	5	6
+Wynau	2256	1816	5	6
+Würenlos	2442	2363	6	0
+Würenlingen	2534	2257	6	0
+Worben	2103	1295	5	6
+Worb	1930	1563	6	6
+Wollerau	2195	2719	6	22
+Wolhusen	2060	2074	6	15
+Wolfwil	2269	1797	5	23
+Wölflinswil	2461	1998	5	0
+Wolfenschiessen	1903	2394	5	17
+Wohlen	2351	2275	6	0
+Wohlen	1971	1357	6	6
+Wittnau	2481	1976	5	0
+Winterthur	2506	2724	8	30
+Winikon	2236	2048	4	15
+Windisch	2479	2218	6	0
+Wimmis	1676	1640	5	6
+Willisau	2122	1994	6	15
+Wiler	1403	1782	4	27
+Wilderswil	1664	1862	5	6
+Wilchingen	2667	2468	5	21
+Wila	2419	2845	5	30
+Wil	2604	2508	5	30
+Wikon	2263	1968	5	15
+Wiedlisbach	2252	1646	5	6
+Wetzikon	2326	2798	7	30
+Wettingen	2466	2327	6	0
+Werthenstein	2056	2102	5	15
+Wernetshausen	2299	2865	4	30
+Wengi	2084	1399	4	6
+Welschenrohr	2281	1527	5	23
+Weisslingen	2431	2768	5	30
+Weiningen	2420	2436	5	30
+Weggis	2032	2432	6	15
+Wegenstetten	2498	1931	5	0
+Wauwil	2185	2021	5	15
+Wattenwil	1770	1508	5	6
+Wasterkingen	2590	2471	4	30
+Wängi	2497	2953	6	24
+Wangen an der Aare	2232	1653	5	6
+Wangen	2344	1870	6	23
+Walterswil	2112	1778	4	6
+Waltenschwil	2333	2298	5	0
+Wallisellen	2415	2597	6	30
+Walkringen	1949	1620	5	6
+Waldenburg	2383	1750	5	5
+Wald	2276	2914	5	30
+Walchwil	2102	2517	5	29
+Wahlen	2402	1515	5	5
+Wagenhausen	2660	2848	5	24
+Wädenswil	2227	2669	6	30
+Vuadens	1615	1017	5	8
+Vouvry	1337	890	5	27
+Vorderthal	2122	2902	5	22
+Vordemwald	2276	1901	5	0
+Volketswil / Volketswil (Dorf)	2390	2691	5	30
+Vitznau	2010	2484	5	15
+Visperterminen	1259	1902	5	27
+Visp	1294	1881	6	27
+Vira	1143	2842	4	25
+Vionnaz	1311	901	5	27
+Villnachern	2471	2160	5	0
+Villmergen	2350	2248	6	0
+Villigen	2527	2215	5	0
+Villeret	2158	1019	5	6
+Villeneuve	1399	927	6	28
+Villaz-Saint-Pierre	1721	956	5	8
+Villars-sur-Ollon	1298	1056	5	28
+Villars-sur-Glâne	1791	1117	6	8
+Vicques	2350	1413	5	13
+Veytaux	1421	930	5	28
+Veyrier	1167	184	6	9
+Vex	1212	1398	5	27
+Vevey	1463	843	7	28
+Vétroz	1222	1279	6	27
+Versoix	1284	162	6	9
+Verscio	1185	2732	5	25
+Vernier	1217	85	7	9
+Vernayaz	1137	1039	5	27
+Verbier	1100	1227	5	27
+Vendlincourt	2453	1151	4	13
+Veltheim	2438	2147	5	0
+Vechigen	1946	1561	6	6
+Vaulruz	1622	988	5	8
+Varen	1319	1607	5	27
+Vandœuvres	1222	203	5	9
+Vallorbe	1713	379	5	28
+Uznach	2224	2983	6	20
+Utzenstorf	2132	1554	5	6
+Uttigen	1794	1578	5	6
+Uster	2347	2721	7	30
+Urtenen	2027	1501	6	6
+Ursenbach	2137	1772	5	6
+Unterstammheim	2639	2791	4	30
+Untersiggenthal	2502	2256	6	0
+Unterseen	1685	1847	6	6
+Unterschächen	1863	2769	5	26
+Unterlunkhofen	2321	2381	5	0
+Unterkulm	2310	2114	5	0
+Unteriberg	2063	2805	5	22
+Unterengstringen	2414	2448	5	30
+Ehrendingen	2502	2347	6	0
+Unterägeri	2136	2585	6	29
+Uitikon	2369	2457	5	30
+Uhwiesen	2671	2635	5	30
+Ufhusen	2117	1896	5	15
+Uffikon	2211	2018	4	15
+Uetikon	2264	2679	5	30
+Uetendorf	1774	1573	6	6
+Uerkheim	2304	2023	5	0
+Uerikon	2237	2757	5	30
+Ueberstorf	1866	1310	5	8
+Udligenswil	2090	2403	5	15
+Twann	2094	1157	5	6
+Turtmann	1300	1702	5	27
+Turgi	2492	2254	5	0
+Turbenthal	2436	2846	5	30
+Tuggen	2203	2949	5	22
+Trun	1743	2987	5	12
+Trüllikon	2635	2689	4	30
+Trubschachen	1922	1845	5	6
+Trub	1942	1880	5	6
+Troistorrents	1229	916	6	27
+Trimbach	2366	1887	6	23
+Triengen	2236	2077	6	15
+Treyvaux	1728	1138	5	8
+Trélex	1415	208	5	28
+Travers	1940	676	5	16
+Trasadingen	2669	2430	4	21
+Tramelan	2223	1103	6	6
+Trachselwald	2017	1736	5	6
+Törbel	1238	1852	4	27
+Toffen	1860	1492	5	6
+Thundorf	2546	2964	5	24
+Thun	1751	1622	7	6
+Thierrens	1704	755	4	28
+Thierachern	1753	1574	5	6
+Therwil	2499	1557	6	5
+Thayngen	2747	2707	6	21
+Thalwil	2292	2564	6	30
+Thalheim	2435	2100	5	0
+Teufenthal	2329	2118	5	0
+Tesserete	1068	2965	5	25
+Termen	1327	2021	5	27
+Tegerfelden	2558	2289	5	0
+Tecknau	2449	1885	5	5
+Tavannes	2221	1198	5	6
+Täuffelen	2066	1199	5	6
+Täsch	1068	1778	5	27
+Tann	2269	2850	5	30
+Tanay	1345	830	5	27
+Tafers	1815	1219	5	8
+Sursee	2171	2111	6	15
+Sumiswald	2027	1745	6	6
+Sulz	2536	2096	5	0
+Suhr	2372	2080	6	0
+Subingen	2199	1619	5	23
+Strengelbach	2279	1929	6	0
+Stettlen	1958	1525	5	6
+Stettfurt	2526	2953	5	24
+Steinhausen	2195	2486	6	29
+Steinerberg	2055	2586	5	22
+Steinen	2050	2612	5	22
+Stein am Rhein	2659	2860	5	21
+Stein	2544	1953	5	0
+Steffisburg	1778	1632	6	6
+Steckborn	2667	2983	5	24
+Staufen	2382	2167	5	0
+Stansstad	1977	2336	6	17
+Stans	1958	2366	6	17
+Staldenried	1229	1883	4	27
+Stalden	1233	1873	5	27
+Staffelbach	2284	2042	5	0
+Stäfa	2243	2723	6	30
+Stadel	2529	2464	5	30
+Stabio	848	2936	6	25
+Spreitenbach	2423	2368	6	0
+Spiringen	1873	2730	5	26
+Spiez	1685	1691	6	6
+Sottens	1655	742	4	28
+Sorens	1669	1052	5	8
+Sorengo	998	2938	5	25
+Soral	1144	43	4	9
+Solothurn	2208	1537	6	23
+Siviriez	1659	878	5	8
+Sissach	2464	1809	6	5
+Siselen	2032	1189	4	6
+Sirnach	2462	2998	6	24
+Sitten	1227	1356	7	27
+Sins	2193	2394	5	0
+Silenen	1789	2673	5	26
+Sigriswil	1717	1713	6	6
+Signau	1919	1724	5	6
+Siglistorf	2545	2380	4	0
+Sierre	1292	1536	6	27
+Siebnen	2174	2898	6	22
+Sessa	999	2820	4	25
+Seon	2348	2161	6	0
+Semsales	1573	929	5	8
+Sempach	2136	2191	6	15
+Sementina	1184	2992	5	25
+Sembrancher	1078	1153	5	27
+Selzach	2205	1455	5	23
+Seltisberg	2462	1720	5	5
+Seftigen	1788	1539	5	6
+Seengen	2325	2207	5	0
+Seelisberg	1973	2587	4	26
+Seedorf	2034	1312	5	6
+Seedorf	1882	2616	5	26
+Seeberg	2156	1666	5	6
+Schwyz	2021	2654	6	22
+Schwarzenberg	2017	2173	5	15
+Schwaderloch	2585	2145	5	0
+Schüpfheim	1952	2017	5	15
+Schüpfen	2037	1377	5	6
+Schübelbach	2173	2928	6	22
+Schötz	2169	1989	5	15
+Schönenwerd	2369	2002	6	23
+Schönenbuch	2539	1506	5	5
+Schöftland	2306	2051	5	0
+Schnottwil	2112	1394	5	23
+Schmitten	1858	1250	6	8
+Schmerikon	2225	2948	5	20
+Schlossrued	2292	2088	5	0
+Schlieren	2397	2448	6	30
+Schleitheim	2748	2482	5	21
+Schinznach Dorf	2447	2141	5	0
+Schinznach Bad	2450	2168	5	0
+Schindellegi	2175	2713	5	22
+Schenkon	2178	2132	5	15
+Schattdorf	1865	2655	6	26
+Schangnau	1828	1860	5	6
+Schafisheim	2377	2143	5	0
+Schaffhausen	2697	2635	7	21
+Saxon	1149	1175	5	27
+Savigny	1538	732	5	28
+Savièse	1251	1346	6	27
+Sattel	2082	2636	5	22
+Satigny	1215	36	5	9
+Sarnen	1896	2245	6	18
+Sarmenstorf	2311	2249	5	0
+San Nazzaro	1132	2803	4	25
+Sankt Stephan	1508	1396	5	6
+Sankt Niklaus	1177	1803	5	27
+Sankt Gallenkappel	2244	2964	5	20
+Sankt Antoni	1822	1261	5	8
+Samstagern	2192	2682	5	30
+Salvan	1119	1021	5	27
+Salgesch	1312	1571	5	27
+Sâles	1635	973	5	8
+Saland	2391	2853	4	30
+Saint-Ursanne	2365	1154	4	13
+Saint-Sulpice	1911	562	4	16
+Saint-Prex	1480	460	6	28
+Saint-Maurice	1218	1003	5	27
+Saint-Martin	1173	1444	5	27
+Saint-Livres	1508	388	4	28
+Saint-Léonard	1252	1417	5	27
+Saint-Imier	2153	997	6	6
+Saint-Gingolph	1392	806	5	27
+Sainte-Croix	1822	503	6	28
+Saint-Cergue	1446	157	5	28
+Saint-Blaise	2015	988	5	16
+Saint-Aubin-Sauges	1894	773	5	16
+Saillon	1170	1188	5	27
+Saignelégier	2256	996	5	13
+Saicourt	2243	1206	4	6
+Safenwil	2322	1983	5	0
+Sachseln	1867	2233	6	18
+Saas-Grund	1123	1937	5	27
+Saas-Fee	1108	1927	5	27
+Saanen	1489	1260	6	6
+Rüti	2256	2856	6	30
+Ruswil	2084	2126	6	15
+Russikon	2397	2775	5	30
+Rüschlikon	2307	2551	6	30
+Rüschegg	1780	1392	5	6
+Rupperswil	2401	2129	6	0
+Rünenberg	2433	1883	5	5
+Rümlang	2450	2530	6	30
+Rüeggisberg	1822	1439	5	6
+Rue	1619	822	5	8
+Rudolfstetten	2371	2381	6	0
+Rüderswil	1984	1722	5	6
+Rubigen	1899	1545	5	6
+Rovio	933	2987	5	25
+Rougemont	1488	1207	5	28
+Rotkreuz	2143	2431	6	29
+Rothrist	2305	1892	6	0
+Rothenthurm	2104	2676	5	22
+Rossinière	1468	1084	4	28
+Röschenz	2424	1480	5	5
+Rorbas	2531	2576	5	30
+Root	2115	2390	6	15
+Ronco sopra Ascona	1146	2728	4	25
+Romont	1697	919	6	8
+Römerswil	2169	2245	5	15
+Romanel-sur-Lausanne	1564	605	5	28
+Rolle	1458	335	6	28
+Rohrbach	2135	1813	5	6
+Rohr	2410	1953	5	23
+Roggwil	2241	1821	5	6
+Rodersdorf	2481	1458	5	23
+Roche	1361	933	5	28
+Riva San Vitale	901	2972	5	25
+Ringgenberg	1701	1894	5	6
+Riggisberg	1810	1480	5	6
+Riedholz	2232	1568	5	23
+Riddes	1173	1224	5	27
+Rickenbach	2552	2797	4	30
+Richterswil	2206	2697	6	30
+Richenthal	2218	1945	5	15
+Riaz	1642	1062	5	8
+Rheinfelden	2554	1794	6	0
+Reutigen	1694	1621	5	6
+Renens	1540	588	7	28
+Rekingen	2572	2318	5	0
+Reinach	2257	2181	6	0
+Reigoldswil	2398	1687	5	5
+Reiden	2247	1971	6	15
+Reichenburg	2171	2977	5	22
+Regensdorf	2434	2469	6	30
+Reconvilier	2234	1222	5	6
+Rechthalten	1768	1240	5	8
+Raron	1312	1800	5	27
+Rapperswil	2226	2822	7	20
+Randogne	1310	1501	5	27
+Ramsen	2708	2809	5	21
+Rämismühle	2439	2822	4	30
+Rafz	2604	2543	5	30
+Radelfingen	2021	1272	5	6
+Pura	986	2869	5	25
+Pully	1510	662	6	28
+Puidoux	1501	782	5	28
+Prilly	1537	605	6	28
+Presinge	1220	255	4	9
+Pratteln	2521	1694	6	5
+Praroman	1751	1178	5	8
+Prangins	1395	250	5	28
+Porrentruy	2417	1076	6	13
+Ponthaux	1815	1041	4	8
+Plasselb	1735	1251	5	8
+Plan-les-Ouates	1168	117	6	9
+Plaffeien	1742	1287	5	8
+Pieterlen	2175	1338	5	6
+Pfyn	2597	2954	5	24
+Pfungen	2514	2642	5	30
+Pfaffhausen	2365	2624	5	30
+Pfeffingen	2460	1590	5	5
+Pfeffikon	2248	2178	4	15
+Pfaffnau	2228	1897	5	15
+Pfäffikon	2365	2792	6	30
+Pfäffikon	2201	2778	6	22
+Peseux	1987	889	6	16
+Péry	2194	1249	5	6
+Perroy	1467	353	5	28
+Perrefitte	2276	1342	4	6
+Penthalaz	1611	525	5	28
+Payerne	1822	938	6	28
+Paudex	1505	668	5	28
+Pampigny	1581	429	5	28
+Palézieux	1542	840	5	28
+Pailly	1701	675	4	28
+Ottenbach	2282	2404	5	30
+Othmarsingen	2401	2214	5	0
+Otelfingen	2461	2391	5	30
+Ostermundigen	1957	1490	0	6
+Ossingen	2612	2728	5	30
+Osogna	1312	2986	5	25
+Orvin	2161	1214	5	6
+Orsières	1029	1144	5	27
+Orpund	2139	1308	5	6
+Oron-la-Ville	1571	826	5	28
+Ormalingen	2469	1872	5	5
+Orbe	1725	531	6	28
+Opfikon	2432	2576	7	30
+Onex	1184	102	6	9
+Olten	2350	1903	6	23
+Ollon	1295	993	6	28
+Oftringen	2314	1925	6	0
+Oetwil / Oetwil an der Limmat	2428	2395	4	30
+Oetwil	2270	2720	6	30
+Oensingen	2288	1716	6	23
+Ochlenberg	2150	1736	4	6
+Obfelden	2264	2422	6	30
+Oberwil	2514	1558	6	5
+Oberweningen	2502	2407	5	30
+Urdorf	2385	2426	6	30
+Obersiggenthal	2487	2297	6	0
+Oberschrot	1741	1281	5	8
+Oberrüti	2167	2394	5	0
+Oberrieden	2274	2578	6	30
+Oberönz	2178	1695	5	6
+Oberlunkhofen	2312	2392	5	0
+Oberkirch	2156	2116	5	15
+Oberiberg	2038	2779	5	22
+Obergösgen	2365	1952	5	23
+Oberglatt	2476	2519	5	30
+Oberentfelden	2356	2046	6	0
+Oberengstringen	2408	2465	6	30
+Endingen	2537	2290	5	0
+Oberembrach	2488	2618	4	30
+Oberdorf	2394	1752	5	5
+Oberdiessbach	1841	1617	5	6
+Oberburg	2037	1627	5	6
+Oberbuchsiten	2313	1768	5	23
+Oberbipp	2261	1664	5	6
+Oberbalm	1874	1403	5	6
+Nyon	1383	240	6	28
+Nürensdorf	2448	2649	5	30
+Nunningen	2394	1620	5	23
+Novazzano	841	2982	5	25
+Novaggio	1010	2856	5	25
+Nottwil	2135	2138	5	15
+Noréaz	1801	1028	4	8
+Noiraigue	1956	725	4	16
+Nods	2115	1080	4	6
+Wichtrach	1850	1577	6	6
+Niederrohrdorf	2424	2304	5	0
+Niederlenz	2401	2176	6	0
+Niedergösgen	2372	1988	6	23
+Niedergesteln	1312	1784	4	27
+Erlinsbach	2398	2008	5	23
+Niederbuchsiten	2296	1772	5	23
+Niederbipp	2272	1696	6	6
+Nidau	2125	1240	6	6
+Neunkirch	2690	2500	5	21
+Neuhausen	2686	2615	6	21
+Neuenkirch	2100	2204	6	15
+Neuenhof	2450	2327	6	0
+Neudorf	2177	2209	5	15
+Neuchâtel	1992	931	7	16
+Nebikon	2192	1978	5	15
+Naters	1325	1989	6	27
+Nänikon	2370	2689	5	30
+Muttenz	2523	1645	6	5
+Murten/Morat	1928	1117	6	8
+Muri	2274	2339	6	0
+Muri	1931	1487	6	6
+Murgenthal	2271	1839	5	0
+Muotathal	1977	2765	5	22
+Müntschemier	1995	1146	5	6
+Münsingen	1873	1561	6	6
+Mund	1315	1941	4	27
+Münchwilen	2477	2997	6	24
+Münchenstein	2518	1610	6	5
+Münchenbuchsee	2022	1450	6	6
+Mumpf	2546	1921	5	0
+Mühlethurnen	1813	1509	5	6
+Mühleberg	1955	1261	5	6
+Mühlau	2229	2389	5	0
+Muhen	2336	2055	5	0
+Moutier	2278	1370	6	13
+Moudon	1668	798	6	28
+Môtiers	1911	611	5	16
+Morschach	1983	2618	5	22
+Mörigen	2085	1214	5	6
+Morgins	1239	852	5	27
+Morges	1511	499	6	28
+Morcote	925	2916	4	25
+Montricher	1600	377	5	28
+Montreux	1433	911	7	28
+Monthey	1255	954	6	27
+Monte Carasso	1186	2999	5	25
+Montana	1313	1488	5	27
+Montagny	1793	612	5	28
+Montagnola	983	2918	5	25
+Mönchaltorf	2310	2720	5	30
+Mollens	1578	363	4	28
+Möhlin	2559	1843	6	0
+Minusio	1178	2815	6	25
+Miège	1311	1547	5	27
+Mézières	1680	926	5	8
+Meyrin	1234	80	7	9
+Mex	1185	1000	4	27
+Messen	2092	1445	5	23
+Mervelier	2344	1500	4	13
+Merishausen	2760	2611	4	21
+Merenschwand	2259	2376	5	0
+Menznau	2084	2040	5	15
+Menzingen	2178	2592	6	29
+Menziken	2240	2190	6	0
+Mendrisio	870	2982	6	25
+Mellingen	2419	2273	6	0
+Melide	955	2947	5	25
+Melchnau	2182	1851	5	6
+Melano	922	2984	5	25
+Meisterschwanden	2295	2229	5	0
+Meiringen	1727	2187	6	6
+Meinisberg	2160	1348	5	6
+Meilen	2272	2646	6	30
+Meierskappel	2125	2443	5	15
+Meggen	2047	2375	6	15
+Mauensee	2167	2068	5	15
+Matzingen	2520	2934	5	24
+Matzendorf	2304	1628	5	23
+Matten	1678	1869	5	6
+Massagno	1013	2944	6	25
+Martigny-Ville	1103	1072	6	27
+Martigny-Combe	1078	1051	5	27
+Marthalen	2629	2653	5	30
+Marsens	1656	1059	5	8
+Marly	1776	1165	6	8
+Maracon	1550	872	4	28
+Männedorf	2257	2699	6	30
+Mammern	2646	2915	4	24
+Malvaglia	1406	2982	5	25
+Malters	2036	2182	6	15
+Malleray	2238	1273	5	6
+Maisprach	2525	1845	5	5
+Magglingen	2139	1214	4	6
+Maggia	1247	2706	5	25
+Magden	2529	1811	5	0
+Magadino	1149	2856	5	25
+Madiswil	2165	1799	5	6
+Lyssach	2064	1582	5	6
+Lyss	2074	1307	6	6
+Luzern	2050	2306	7	15
+Lützelflüh	2008	1692	6	6
+Lutry	1502	686	6	28
+Luthern	2058	1917	5	15
+Luterbach	2214	1585	5	23
+Lungern	1786	2160	5	18
+Lully	1834	845	4	8
+Lugano	1010	2960	7	25
+Lucens	1709	839	5	28
+Lotzwil	2191	1791	5	6
+Lostorf	2384	1947	6	23
+Losone	1169	2759	6	25
+Lommis	2517	2997	5	24
+Lohn	2755	2668	4	21
+Lodrino	1300	2980	5	25
+Locarno	1171	2800	6	25
+Littau	2050	2263	6	15
+Linthal	1921	2998	5	10
+Linden	1847	1678	5	6
+Lindau	2443	2674	4	30
+Ligornetto	862	2952	5	25
+Lignières	2083	1066	5	16
+Ligerz	2084	1135	4	6
+Liestal	2485	1734	6	5
+Liesberg	2404	1428	5	5
+Liebistorf	1909	1196	4	8
+Liddes	992	1187	5	27
+Leytron	1187	1208	5	27
+Leysin	1342	1012	5	28
+Le Vaud	1478	236	5	28
+Leuzigen	2175	1458	5	6
+Leutwil	2310	2173	5	0
+Leukerbad	1379	1627	5	27
+Leuk	1317	1634	5	27
+Les Verrières	1904	480	5	16
+Les Ponts-de-Martel	1997	731	5	16
+Les Geneveys-sur-Coffrane	2015	851	5	16
+Les Breuleux	2211	1008	5	13
+Les Brenets	2068	705	5	16
+Les Bois	2177	905	5	13
+Lenzburg	2389	2175	6	0
+Lens	1283	1450	5	27
+Le Noirmont	2225	958	5	13
+Lenk	1458	1443	5	6
+Lengnau	2182	1368	6	6
+Le Mont-sur-Lausanne	1558	631	6	28
+Le Locle	2056	749	6	16
+Le Landeron	2057	1071	6	16
+Leissigen	1655	1775	5	6
+Leibstadt	2588	2176	5	0
+Le Chenit	1607	231	6	28
+Léchelles	1829	1016	4	8
+Lavertezzo	1259	2838	5	25
+Lauterbrunnen	1593	1909	5	6
+Lausen	2471	1760	6	5
+Lausanne	1516	633	8	28
+Lauperswil	1966	1742	5	6
+Laupersdorf	2313	1655	5	23
+Laupen	1902	1240	5	6
+Laufenburg	2560	2062	5	0
+Laufen	2422	1499	6	5
+Läufelfingen	2395	1856	5	5
+Lauerz	2033	2583	5	22
+La Tour-de-Trême	1611	1065	5	8
+La Tour-de-Peilz	1453	859	6	28
+La Sarraz	1659	511	5	28
+La Sagne	2046	809	5	16
+La Roche	1696	1137	5	8
+Langnau	1939	1787	6	6
+Langenthal	2215	1796	6	6
+Langenbruck	2349	1768	5	5
+La Neuveville	2066	1097	5	6
+Landiswil	1958	1680	4	6
+Lamboing	2117	1135	4	6
+Lalden	1300	1902	4	27
+Lajoux	2279	1137	4	13
+La Côte-aux-Fées	1867	490	4	16
+St-Légier-La Chiésaz	1472	874	0	28
+Lachen	2192	2853	6	22
+La Chaux-de-Fonds	2100	826	7	16
+La Brévine	1981	606	5	16
+L'Abbaye	1650	319	0	28
+Küttigen	2415	2050	6	0
+Küssnacht	2086	2442	6	22
+Küsnacht	2318	2584	6	30
+Künten	2389	2330	5	0
+Kriens	2031	2285	7	15
+Kriegstetten	2174	1598	5	23
+Krauchthal	2010	1566	5	6
+Krattigen	1661	1728	5	6
+Koppigen	2131	1605	5	6
+Konolfingen	1879	1620	6	6
+Köniz	1924	1415	7	6
+Kölliken	2333	2022	6	0
+Kollbrunn	2458	2783	5	30
+Koblenz	2610	2238	5	0
+Knutwil	2200	2073	5	15
+Knonau	2224	2462	5	30
+Kloten	2452	2585	6	30
+Klingnau	2584	2249	5	0
+Kleinlützel	2425	1416	5	23
+Kleindietwil	2146	1790	4	6
+Kirchlindach	2000	1417	5	6
+Kirchdorf	1821	1548	5	6
+Kirchberg	2085	1583	6	6
+Killwangen	2432	2351	5	0
+Kilchberg	2324	2545	6	30
+Kiesen	1820	1584	5	6
+Kerzers	1976	1196	6	8
+Kerns	1901	2275	6	18
+Kehrsatz	1910	1471	5	6
+Kappelen	2060	1269	5	6
+Kandersteg	1495	1673	5	6
+Kandergrund	1562	1659	5	6
+Kallnach	2020	1235	5	6
+Kaisten	2542	2043	5	0
+Kaiseraugst	2540	1726	5	0
+Jussy	1236	267	5	9
+Jonen	2297	2393	5	0
+Jona	2230	2839	6	20
+Jeuss	1904	1163	4	8
+Jegenstorf	2048	1508	6	6
+Jaun	1611	1276	4	8
+Iserables	1162	1245	5	27
+Isenthal	1911	2561	4	26
+Iragna	1326	2967	4	25
+Inwil	2125	2349	5	15
+Intragna	1178	2700	5	25
+Interlaken	1684	1866	6	6
+Ins	2006	1106	5	6
+Ingenbohl	1999	2615	6	22
+Illnau	2411	2721	5	30
+Illgau	1988	2725	5	22
+Ibach	2011	2645	5	22
+Hüttwilen	2607	2873	5	24
+Huttwil	2115	1862	6	6
+Hüttlingen	2578	2981	5	24
+Hüntwangen	2596	2491	4	30
+Hünenberg	2175	2425	6	29
+Horw	2017	2310	6	15
+Hornussen	2500	2063	5	0
+Horgen	2260	2598	7	30
+Hombrechtikon	2253	2772	6	30
+Hölstein	2423	1770	5	5
+Holderbank	2333	1753	4	23
+Hohenrain	2181	2318	5	15
+Hochwald	2454	1645	5	23
+Hochdorf	2168	2292	6	15
+Hitzkirch	2224	2264	5	15
+Hinwil	2294	2844	6	30
+Hindelbank	2043	1541	5	6
+Himmelried	2421	1600	5	23
+Hilterfingen	1735	1662	6	6
+Hildisrieden	2151	2226	5	15
+Hettlingen	2546	2705	5	30
+Herzogenbuchsee	2188	1706	6	6
+Herrliberg	2291	2615	6	30
+Hermiswil	1831	1478	5	6
+Hermance	1301	243	5	9
+Hergiswil	1984	2309	6	17
+Hérémence	1180	1405	5	27
+Herdern	2603	2911	5	24
+Herbetswil	2296	1593	4	23
+Henggart	2563	2682	5	30
+Hendschiken	2386	2218	5	0
+Hemmental	2734	2585	4	21
+Heitenried	1828	1299	5	8
+Heimiswil	2068	1667	5	6
+Heimberg	1795	1604	6	6
+Heiligenschwendi	1751	1684	4	6
+Hauteville	1670	1110	4	8
+Hausen am Albis / Hausen (Dorf)	2245	2533	5	30
+Hasle	1978	2053	5	15
+Hallau	2696	2458	5	21
+Hägglingen	2389	2253	5	0
+Hägendorf	2335	1841	6	23
+Hagenbuch	2520	2889	5	30
+Habkern	1726	1863	4	6
+Gurtnellen	1738	2628	4	26
+Gunzwil	2211	2179	5	15
+Gunzgen	2314	1831	5	23
+Guggisberg	1768	1329	5	6
+Gsteig	1665	1873	5	6
+Gstaad	1472	1287	6	6
+Gryon	1274	1060	5	28
+Gruyères	1583	1082	5	8
+Grosswangen	2133	2050	5	15
+Andelfingen	2594	2678	5	30
+Grossaffoltern	2065	1357	5	6
+Grône	1253	1459	5	27
+Grolley	1834	1071	5	8
+Grindelwald	1624	2036	6	6
+Grimisuat	1259	1384	5	27
+Greppen	2054	2430	5	15
+Grenchen	2192	1396	6	23
+Grellingen	2442	1589	5	5
+Greifensee	2367	2681	6	30
+Gravesano	1042	2918	5	25
+Gränichen	2359	2102	6	0
+Granges	1762	888	4	28
+Grandvillard	1539	1086	4	8
+Grandson	1809	646	5	28
+Le Grand-Saconnex	1232	121	6	9
+Grandcour	1872	928	5	28
+Grancy	1592	464	4	28
+Grächen	1195	1837	5	27
+Goumoens-la-Ville	1659	604	4	28
+Gossau	2305	2758	6	30
+Gorgier	1901	780	5	16
+Gordola	1183	2867	6	25
+Gordevio	1226	2743	5	25
+Gontenschwil	2272	2144	5	0
+Gondiswil	2147	1871	5	6
+Gollion	1585	510	4	28
+Goldingen	2265	2962	5	20
+Goldau	2048	2546	6	22
+Glovelier	2335	1206	5	13
+Glattfelden	2559	2502	5	30
+Gland	1421	270	6	28
+Giswil	1833	2181	5	18
+Gipf-Oberfrick	2499	2005	5	0
+Giornico	1401	2874	5	25
+Gingins	1409	178	5	28
+Gimel	1509	307	5	28
+Gilly	1458	297	5	28
+Giffers	1762	1208	5	8
+Geuensee	2200	2107	5	15
+Gettnau	2141	1970	5	15
+Gerzensee	1840	1545	5	6
+Gersau	1994	2525	5	22
+Gerlafingen	2171	1572	6	23
+Genolier	1435	218	5	28
+Geneva	1202	146	8	9
+Genestrerio	853	2961	5	25
+Gempen	2476	1660	5	23
+Gelterkinden	2465	1852	6	5
+Gelfingen	2214	2265	5	15
+Gebenstorf	2481	2239	6	0
+Gampelen	2012	1058	5	6
+Gampel	1316	1742	5	27
+Gals	2028	1052	4	6
+Galmiz	1949	1158	4	8
+Gachnang	2539	2853	5	24
+Gächlingen	2703	2499	5	21
+Fully	1139	1115	6	27
+Füllinsdorf	2507	1731	6	5
+Fulenbach	2271	1831	5	23
+Frutigen	1587	1649	6	6
+Froideville	1601	681	5	28
+Frick	2512	2025	6	0
+Fribourg	1802	1151	7	8
+Frenkendorf	2507	1716	6	5
+Freienbach	2205	2758	6	22
+Frauenkappelen	1954	1338	5	6
+Frauenfeld	2558	2899	7	24
+Fraubrunnen	2086	1527	5	6
+Founex	1333	192	5	28
+Fontenais	2403	1081	5	13
+Fontainemelon	2055	887	5	16
+Flurlingen	2684	2630	5	30
+Flühli	1884	2016	5	15
+Flüelen	1905	2624	5	26
+Fleurier	1902	583	5	16
+Flamatt	1890	1322	6	8
+Flaach	2576	2606	5	30
+Fischingen	2414	2969	5	24
+Fiesch	1400	2135	5	27
+Feusisberg	2187	2747	6	22
+Feuerthalen	2691	2644	5	30
+Ferenbalm	1949	1211	5	6
+Feldmeilen	2279	2622	6	30
+Fehraltorf	2388	2751	6	30
+Faoug	1908	1078	4	28
+Fällanden	2372	2639	5	30
+Faido	1477	2801	5	25
+Fahrni	1794	1655	5	6
+Eysins	1382	207	5	28
+Evolène	1114	1494	5	27
+Evionnaz	1181	1022	5	27
+Evilard	2150	1239	5	6
+Ettiswil	2150	2018	5	15
+Ettingen	2482	1547	6	5
+Estavayer-le-Lac	1849	846	6	8
+Escholzmatt	1913	1934	5	15
+Eschlikon	2464	2964	5	24
+Eschenz	2648	2875	5	24
+Eschenbach	2240	2922	6	20
+Erstfeld	1819	2651	6	26
+Ersigen	2094	1595	5	6
+Erschwil	2374	1541	5	23
+Erlenbach im Simmental	1660	1554	5	6
+Erlenbach	2303	2597	6	30
+Erlach	2042	1097	5	6
+Eriz	1788	1771	4	6
+Eriswil	2078	1851	5	6
+Ependes	1754	1146	5	8
+Epalinges	1549	668	6	28
+Entlebuch	1996	2064	5	15
+Enney	1567	1084	4	8
+Ennetbürgen	1984	2410	6	17
+Engelberg	1821	2401	6	18
+Emmetten	1957	2515	5	17
+Emmen	2078	2273	7	15
+Embrach	2506	2594	6	30
+Elgg	2497	2865	5	30
+Eischoll	1294	1780	4	27
+Einsiedeln	2128	2747	6	22
+Eiken	2534	1988	5	0
+Eich	2151	2167	5	15
+Egliswil	2349	2186	5	0
+Eglisau	2577	2521	5	30
+Eggiwil	1876	1796	5	6
+Egg	2300	2690	6	30
+Egerkingen	2320	1784	5	23
+Effingen	2489	2103	4	0
+Ecuvillens	1758	1083	5	8
+Echallens	1641	633	6	28
+Ebikon	2079	2340	6	15
+Dürrenroth	2090	1792	5	6
+Dürrenäsch	2321	2159	5	0
+Dürnten	2279	2842	5	30
+Düdingen	1849	1191	6	8
+Dübendorf	2397	2619	7	30
+Dottikon	2384	2240	5	0
+Dornach	2480	1616	6	23
+Dorénaz	1149	1043	4	27
+Doppleschwand	2018	2055	4	15
+Dompierre	1852	991	4	8
+Domdidier	1867	1013	5	8
+Dombresson	2072	959	5	16
+Disentis	1703	2851	5	12
+Dietwil	2147	2394	5	0
+Dietlikon / Dietlikon (Dorf)	2418	2619	6	30
+Dietikon	2402	2400	7	30
+Diessenhofen	2689	2750	0	24
+Diemtigen	1649	1565	5	6
+Dielsdorf	2481	2459	6	30
+Diegten	2414	1811	5	5
+Derendingen	2199	1588	6	23
+Densbüren	2453	2053	5	0
+Delémont	2365	1345	6	13
+Deitingen	2215	1619	5	23
+Dättwil	2455	2285	5	0
+Därstetten	1659	1491	5	6
+Därligen	1662	1808	4	6
+Dallenwil	1924	2388	5	17
+Daillens	1621	549	4	28
+Dagmersellen	2214	1985	5	15
+Dachsen	2665	2618	5	30
+Cully	1489	729	5	28
+Cugy	1815	889	5	8
+Cugnasco	1175	2917	5	25
+Cudrefin	1956	1019	5	28
+Crissier	1546	576	6	28
+Cressier	2049	1035	5	16
+Crémines	2283	1440	4	6
+Crassier	1375	164	5	28
+Couvet	1925	633	5	16
+Courtételle	2341	1318	5	13
+Courtemaîche	2457	1048	4	13
+Courtelary	2178	1072	5	6
+Courtedoux	2408	1041	5	13
+Court	2240	1337	5	6
+Courroux	2361	1374	5	13
+Courrendlin	2339	1372	5	13
+Courgevaux	1906	1112	5	8
+Courgenay	2405	1125	5	13
+Courfaivre	2335	1282	5	13
+Cossonay	1614	506	5	28
+Cortaillod	1943	844	6	16
+Corsier	1263	225	5	9
+Cornol	2408	1163	5	13
+Cornaux	2040	1019	5	16
+Corminboeuf	1810	1105	5	8
+Corgémont	2195	1145	5	6
+Cordast	1876	1152	5	8
+Coppet	1317	191	5	28
+Contone	1151	2926	5	25
+Conthey	1224	1303	6	27
+Confignon	1173	84	5	9
+Concise	1850	720	5	28
+Comano	1036	2955	5	25
+Colombier	1557	473	4	28
+Collombey	1274	948	6	27
+Coeuve	2452	1100	4	13
+Chippis	1280	1540	5	27
+Chézard-Saint-Martin	2066	933	5	16
+Cheyres	1814	787	5	8
+Chexbres	1482	778	5	28
+Chevenez	2393	1000	4	13
+Cheseaux	1586	606	6	28
+Chermignon-d'en Haut	1288	1475	5	27
+Chêne-Bourg	1195	194	6	9
+Chavornay	1702	569	5	28
+Chavannes	1530	571	6	28
+Châtel-Saint-Denis	1527	901	6	8
+Château-d'Oex	1475	1132	5	28
+Charrat	1125	1131	5	27
+Charmey	1620	1165	5	8
+Chardonne	1477	827	5	28
+Champéry	1175	869	5	27
+Champagne	1832	660	4	28
+Chamoson	1203	1223	5	27
+Cham	2182	2464	6	29
+Chalais	1268	1511	5	27
+Cevio	1315	2603	5	25
+Cernier	2059	900	5	16
+Céligny	1351	195	4	9
+Caux	1432	939	5	28
+Caslano	974	2877	5	25
+Cartigny	1174	20	5	9
+Carouge	1181	139	7	9
+Capolago	904	2979	4	25
+Canobbio	1036	2966	5	25
+Cagiallo	1067	2973	4	25
+Cadro	1046	2987	5	25
+Cadenazzo	1152	2947	5	25
+Cadempino	1037	2934	5	25
+Buus	2506	1864	5	5
+Buttwil	2268	2311	5	0
+Buttisholz	2114	2094	5	15
+Buttes	1888	551	4	16
+Bussigny	1551	556	6	28
+Büsserach	2394	1541	5	23
+Bursins	1453	291	4	28
+Büron	2212	2094	5	15
+Bürglen	1876	2665	6	26
+Burgistein	1785	1500	5	6
+Burgdorf	2059	1628	6	6
+Büren an der Aare	2140	1372	5	6
+Bürchen	1281	1815	4	27
+Buochs	1974	2423	6	17
+Bullet	1831	554	4	28
+Bulle	1618	1057	7	8
+Bülach	2522	2540	7	30
+Buchs	2394	2082	6	0
+Buchrain	2096	2347	6	15
+Buchholterberg	1814	1675	5	6
+Buchberg	2573	2563	5	21
+Bubikon	2267	2818	5	30
+Bubendorf	2446	1738	6	5
+Brüttisellen	2422	2633	5	30
+Brütten	2473	2676	5	30
+Brüttelen	2023	1148	4	6
+Brugg	2481	2209	6	0
+Brügg	2124	1279	6	6
+Broc	1605	1099	5	8
+Brittnau	2260	1947	6	0
+Brissago	1120	2712	5	25
+Brislach	2418	1543	5	5
+Brig	1317	1983	6	27
+Brienzwiler	1751	2101	4	6
+Brienz	1755	2038	5	6
+Bretzwil	2398	1652	5	5
+Bremgarten	2351	2342	6	0
+Breitenbach	2407	1546	5	23
+Bözen	2496	2085	4	0
+Bowil	1893	1698	5	6
+Le Bouveret	1383	860	5	27
+Boudry	1950	838	6	16
+Boudevilliers	2027	889	5	16
+Bottmingen	2523	1572	6	5
+Bottenwil	2285	2006	5	0
+Bottens	1616	661	5	28
+Bösingen	1892	1228	5	8
+Borex	1379	176	5	28
+Bonstetten	2315	2468	5	30
+Boniswil	2317	2190	5	0
+Bönigen	1687	1894	5	6
+Bonfol	2477	1152	4	13
+Boncourt	2495	1013	5	13
+Boltigen	1628	1391	5	6
+Bolligen	1975	1497	6	6
+Bogis-Bossey	1354	166	4	28
+Bodio	1378	2910	5	25
+Blumenstein	1742	1521	5	6
+Blonay	1468	896	6	28
+Blauen	2450	1519	4	5
+Bitsch	1338	2011	5	27
+Birsfelden	2553	1623	6	5
+Birrwil	2291	2197	5	0
+Birr	2434	2209	6	0
+Bironico	1114	2933	4	25
+Birmenstorf	2462	2248	5	0
+Birmensdorf	2355	2443	6	30
+Bioggio	1014	2911	5	25
+Binningen	2540	1569	6	5
+Biglen	1926	1625	5	6
+Bière	1538	334	5	28
+Biel/Bienne	2137	1246	7	6
+Biberist	2180	1562	6	23
+Biasca	1360	2970	6	25
+Bex	1250	1010	6	28
+Bévilard	2237	1283	5	6
+Bevaix	1930	815	6	16
+Bettlach	2201	1424	6	23
+Bettingen	2570	1664	5	4
+Beromünster	2206	2193	5	15
+Bernex	1176	75	6	9
+Bern	1948	1447	8	6
+Beringen	2698	2574	5	21
+Berikon	2352	2372	6	0
+Bercher	1691	708	5	28
+Benken	2653	2654	4	30
+Belp	1891	1498	6	6
+Belmont-sur-Lausanne	1519	676	5	28
+Bellmund	2109	1246	5	6
+Bellevue	1257	155	5	9
+Bellerive	1923	1022	4	28
+Belfaux	1822	1107	5	8
+Beinwil	2261	2205	5	0
+Begnins	1442	248	5	28
+Beggingen	2767	2535	4	21
+Beckenried	1967	2476	5	17
+Beatenberg	1699	1794	5	6
+Bavois	1684	567	4	28
+Bauma	2367	2879	5	30
+Baulmes	1790	523	5	28
+Bauen	1936	2578	4	26
+Bätterkinden	2132	1538	5	6
+Bassersdorf	2443	2629	6	30
+Basse-Nendaz	1190	1312	6	27
+Bassecourt	2338	1244	5	13
+Basel	2558	1573	8	4
+Bärschwil	2382	1472	5	23
+Bäriswil	2019	1527	5	6
+Bäretswil	2337	2856	5	30
+Barberêche	1857	1159	4	8
+Bannwil	2240	1736	4	6
+Baltschieder	1309	1866	5	27
+Balsthal	2316	1693	6	23
+Ballwil	2154	2322	5	15
+Ballens	1555	373	4	28
+Ballaigues	1730	414	5	28
+Bagnes	1083	1217	6	27
+Baden	2473	2306	7	0
+Bachenbülach	2503	2546	5	30
+Bäch	2204	2732	5	22
+Baar	2196	2530	7	29
+Ayer	1181	1601	4	27
+Ayent	1282	1410	5	27
+Avry-sur-Matran	1788	1067	5	8
+Avenches	1880	1041	5	28
+Avegno	1205	2745	4	25
+Auw	2211	2366	5	0
+Auvernier	1975	879	5	16
+Autigny	1737	1020	4	8
+Augst	2536	1715	5	5
+Aubonne	1495	392	5	28
+Au	2242	2644	6	30
+Attiswil	2247	1614	5	6
+Attinghausen	1863	2630	5	26
+Attalens	1506	850	5	8
+Assens	1613	622	5	28
+Ascona	1155	2773	6	25
+Arzo	876	2941	5	25
+Arzier	1460	208	5	28
+Arth	2063	2523	6	22
+Arogno	959	2984	5	25
+Arni	1935	1665	5	6
+Arlesheim	2494	1620	6	5
+Aristau	2287	2364	5	0
+Arisdorf	2513	1765	5	5
+Ardon	1210	1260	5	27
+Arconciel	1747	1122	4	8
+Arch	2165	1431	5	6
+Arbaz	1278	1385	5	27
+Apples	1552	429	5	28
+Anières	1277	222	5	9
+Andermatt	1636	2594	5	26
+Amsoldingen	1728	1582	5	6
+Altishofen	2199	1970	5	15
+Alterswil	1796	1259	5	8
+Altendorf	2190	2838	6	22
+Altdorf	1880	2644	6	26
+Alpthal	2070	2716	4	22
+Alpnach	1942	2272	6	18
+Allschwil	2551	1536	6	5
+Alle	2425	1130	5	13
+Alchenstorf	2125	1636	4	6
+Albeuve	1517	1057	4	8
+Alberswil	2150	2003	4	15
+Airolo	1529	2612	5	25
+Aigle	1318	965	6	28
+Agno	999	2900	5	25
+Agarn	1297	1663	5	27
+Affoltern am Albis	2277	2451	6	30
+Aeschi b. Spiez	1658	1697	5	6
+Aesch	2471	1597	6	5
+Aesch	2256	2241	5	15
+Aedermannsdorf	2304	1611	4	23
+Adliswil	2310	2525	6	30
+Adligenswil	2065	2361	6	15
+Adelboden	1491	1560	5	6
+Acquarossa	1455	2943	5	25
+Aarwangen	2238	1769	6	6
+Aarburg	2321	1900	6	0
+Aarberg	2044	1276	6	6
+Aarau	2393	2044	7	0
+Aadorf	2492	2901	6	24
+Riehen	2579	1647	7	4
+Chêne-Bougeries	1198	186	6	9
+Meinier	1247	234	5	9
+Puplinge	1210	231	5	9
+Thônex	1188	199	6	9
+Itingen	2467	1785	5	5
+Arboldswil	2414	1718	4	5
+Ecublens	1529	563	6	28
+Zwillikon	2288	2431	4	30
+Schachen	2324	2473	5	30
+Hedingen	2298	2448	5	30
+Dorf	2573	2648	4	30
+Langwiesen	2684	2661	5	30
+Kleinandelfingen	2601	2684	5	30
+Oberstammheim	2632	2800	5	30
+Neu-Rheinau	2634	2609	4	30
+Freienstein	2533	2585	5	30
+Hochfelden	2523	2516	5	30
+Höri	2508	2512	5	30
+Bückler-Dörnler	2508	2515	4	30
+Ober-Höri	2504	2497	4	30
+Birchwil	2454	2635	5	30
+Grossacker/Opfikon	2427	2579	5	30
+Rietgrabenhang	2424	2577	5	30
+Winkel	2492	2554	5	30
+Boppelsen	2469	2406	5	30
+Neerach	2511	2471	5	30
+Riedt	2501	2471	5	30
+Niederhasli	2480	2486	5	30
+Hofstetten	2478	2506	5	30
+Sonnhalde	2453	2461	5	30
+Laubisser	2448	2477	4	30
+Adlikon	2447	2466	5	30
+Sand	2441	2478	5	30
+Schibler	2488	2451	5	30
+Adetswil	2340	2840	4	30
+Weid (bei Adetswil)	2340	2849	4	30
+Oberdürnten	2279	2862	4	30
+Breitenmatt	2277	2875	4	30
+Bertschikon	2320	2758	4	30
+Grüt	2312	2783	5	30
+Hadlikon	2288	2857	5	30
+Pilgerhof	2266	2867	4	30
+Laupen	2265	2929	4	30
+Oberkempten	2329	2820	5	30
+Widum	2328	2792	4	30
+Mühlehalde	2283	2534	5	30
+Gattikon	2284	2548	5	30
+Dorf	2239	2736	5	30
+Kehlhof	2235	2739	4	30
+Rebwies	2347	2586	5	30
+Zollikerberg	2345	2601	6	30
+Altlandenberg	2372	2868	4	30
+Oberhittnau	2359	2824	4	30
+Winterberg	2457	2694	4	30
+Grafstal	2443	2700	4	30
+Tagelswangen	2431	2673	5	30
+Esslingen	2283	2710	5	30
+Benglen	2361	2637	5	30
+Aesch	2330	2654	5	30
+Scheuren	2322	2658	4	30
+Binz	2356	2627	5	30
+Wermatswil	2364	2742	5	30
+Riedikon	2332	2713	4	30
+Wangen	2412	2645	5	30
+Dinhard	2555	2767	4	30
+Rümikon	2502	2787	4	30
+Schottikon	2499	2815	4	30
+Ober-Ohringen	2527	2714	4	30
+Fahrweid (südl. Teil)	2408	2414	4	30
+Schwerzenbach	2382	2657	6	30
+Steinmaur	2497	2452	5	30
+Rifferswil	2244	2497	4	30
+Gockhausen	2381	2600	5	30
+Weiach	2559	2433	5	30
+Stadt Winterthur (Kreis 1)	2495	2720	6	30
+Dänikon	2447	2406	5	30
+Wülflingen (Kreis 6)	2510	2683	6	30
+Sulz	2540	2789	5	30
+Seglingen	2572	2521	5	30
+Niederglatt	2491	2500	5	30
+Fahrweid (nördl. Teil)	2414	2415	5	30
+Ebmatingen	2350	2640	5	30
+Seen (Kreis 3)	2476	2770	6	30
+Aesch	2337	2441	5	30
+Geroldswil	2422	2411	5	30
+Wolfhausen	2256	2799	5	30
+Seuzach Dorf	2536	2732	6	30
+Obermeilen	2266	2656	5	30
+Elsau-Räterschen	2502	2799	5	30
+Ittigen	1974	1483	6	6
+Crans-Montana	1313	1479	6	27
+Dörflingen	2706	2722	5	21
+Rottenschwil	2314	2361	0	0
+Vufflens-le-Château	1526	472	4	28
+Lully VD	1505	465	5	28
+Préverenges	1519	527	6	28
+Langnau am Albis	2289	2541	6	30
+Langendorf	2220	1515	5	23
+Cologny	1217	180	6	9
+Troinex	1163	147	5	9
+Buckten	2410	1845	4	5
+Merlischachen	2066	2405	5	22
+Muralto	1173	2802	5	25
+Münchenwiler	1913	1126	0	6
+Stetten	2740	2663	5	21
+Löhningen	2701	2552	5	21
+Jongny	1479	841	5	28
+Reinach	2497	1592	6	5
+Sisseln	2553	1992	5	0
+Givisiez	1812	1126	5	8
+Gletterens	1895	937	4	8
+Aire-la-Ville	1191	43	5	9
+Hausen	2464	2210	5	0
+Veyras	1302	1536	0	27
+Känerkinden	2412	1837	0	5
+Saint Saphorin	1473	796	0	28
+Cuarnens	1625	437	0	28
+Rütihof	2440	2271	5	0
+Les Avanchets	1222	108	6	9
+Bünzen	2310	2324	0	0
+Villars-Burquin	1849	628	4	28
+Biberstein	2416	2085	0	0
+Saint-George	1514	260	0	28
+Saubraz	1516	330	4	28
+Berolle	1558	336	0	28
+Mauraz	1606	421	0	28
+Chavannes-le-Veyron	1607	451	0	28
+La Chaux	1617	472	0	28
+Chevilly	1643	477	0	28
+Moiry	1649	453	0	28
+Ferreyres	1658	485	0	28
+Orny	1668	526	0	28
+Pompaples	1667	510	0	28
+Penthéréaz	1682	604	0	28
+Vuarrens	1686	648	0	28
+Rueyres	1693	692	0	28
+Bas-Vully	1962	1113	5	8
+Marin-Epagnier	2010	999	6	16
+Tägertschi	1875	1585	0	6
+Oberrohrdorf	2418	2320	6	0
+Kirchleerau	2276	2066	0	0
+Matran	1786	1098	0	8
+Oberhof	2449	2003	0	0
+Besenbüren	2314	2346	0	0
+Avully	1170	5	5	9
+Choulex	1225	228	5	9
+Laconnex	1157	31	4	9
+Tenniken	2437	1811	0	5
+Gansingen	2543	2135	0	0
+Vuisternens-devant-Romont	1653	930	0	8
+Riviera	1131	2717	6	25
+Wettswil	2337	2475	0	30
+Oberkulm	2299	2122	0	0
+Savosa	1019	2942	0	25
+Aeugst am Albis	2267	2485	0	30
+Pont-la-Ville	1698	1111	0	8
+Servion	1571	778	0	28
+Chéserex	1399	175	0	28
+Valeyres-sous-Montagny	1799	611	0	28
+Bedigliora	1003	2841	0	25
+Uebeschi	1738	1556	0	6
+Kleinbösingen	1894	1205	0	8
+Niedermuhlern	1858	1467	0	6
+Cheseaux-Noréaz	1782	670	0	28
+Rochefort	1978	808	0	16
+Corcelles-le-Jorat	1606	743	0	28
+Rüegsau	2025	1674	0	6
+Auswil	2136	1832	0	6
+Rümligen	1830	1495	0	6
+Surpierre	1746	859	0	8
+Oberhünigen	1880	1657	0	6
+Les Clées	1732	463	0	28
+Busswil bei Melchnau	2186	1832	0	6
+Walliswil bei Niederbipp	2236	1690	0	6
+Rüti bei Lyssach	2057	1577	0	6
+Zell im Wiesental	2706	1852	6	3
+Wutöschingen	2660	2368	6	3
+Wittnau	2950	1817	5	3
+Wittlingen	2655	1651	5	3
+Wieslet	2688	1798	4	3
+Wies	2748	1768	4	3
+Wieden	2841	1882	4	3
+Wembach	2773	1887	4	3
+Welschingen	2825	2762	5	3
+Weilheim	2667	2233	5	3
+Weil am Rhein	2593	1621	7	3
+Wehr	2630	1904	6	3
+Waldshut-Tiengen	2623	2217	7	3
+Volkertshausen	2817	2867	5	3
+Utzenfeld	2800	1917	4	3
+Tuttlingen	2985	2818	7	3
+Tunau	2786	1924	4	3
+Todtnau	2829	1944	6	3
+Todtmoos	2740	2002	5	3
+Titisee-Neustadt	2921	2191	6	3
+Tengen	2821	2661	6	3
+Sulzburg	2841	1708	5	3
+Stühlingen	2746	2448	6	3
+Steißlingen	2800	2933	6	3
+Steinen	2644	1739	6	3
+Stegen	2983	1967	6	3
+Sölden	2933	1817	5	3
+Singen	2759	2840	7	3
+Schwörstadt	2593	1878	5	3
+Schopfheim	2651	1821	7	3
+Schönenberg	2794	1882	4	3
+Schönau im Schwarzwald	2786	1894	5	3
+Schluchsee	2817	2183	5	3
+Schliengen	2757	1576	6	3
+Schallstadt	2959	1758	6	3
+Schallbach	2650	1633	4	3
+Sankt Blasien	2763	2127	6	3
+Rümmingen	2641	1642	5	3
+Rielasingen-Worblingen	2735	2840	6	3
+Rickenbach	2619	1979	6	3
+Rheinfelden	2560	1787	7	3
+Reichenbach	2929	2226	4	3
+Radolfzell	2742	2971	7	3
+Pfaffenweiler	2933	1750	5	3
+Orsingen-Nenzingen	2843	2959	5	3
+Öhningen	2662	2887	6	3
+Oberried	2933	1950	5	3
+Neuhausen ob Eck	2973	2928	0	3
+Neuhausen	2838	2774	4	3
+Neuenburg am Rhein	2814	1560	6	3
+Murg	2555	2022	6	3
+Müllheim	2808	1630	6	3
+Moos	2724	2935	5	3
+Merzhausen	2967	1833	6	3
+Maulburg	2646	1782	6	3
+Lottstetten	2633	2567	5	3
+Lörrach	2615	1665	7	3
+Löffingen	2884	2344	6	3
+Lenzkirch	2868	2202	6	3
+Laufenburg	2565	2060	6	3
+Kirchzarten	2967	1950	6	3
+Kandern	2714	1662	6	3
+Jestetten	2650	2567	6	3
+Inzlingen	2589	1691	5	3
+Immendingen	2933	2733	6	3
+Ibach	2733	2067	4	3
+Hüfingen	2925	2488	6	3
+Horben	2933	1867	5	3
+Hohentengen	2570	2432	5	3
+Höchenschwand	2733	2167	5	3
+Hinterzarten	2903	2107	5	3
+Hilzingen	2767	2783	6	3
+Herrischried	2667	2000	5	3
+Heitersheim	2875	1657	6	3
+Häusern	2750	2167	5	3
+Hausen	2916	2674	5	3
+Hausen	2681	1840	5	3
+Hauingen	2644	1695	5	3
+Hasel	2653	1897	5	3
+Hartheim	2933	1633	6	3
+Grenzach-Wyhlen	2550	1683	6	3
+Grafenhausen	2775	2257	0	3
+Gottmadingen	2735	2777	6	3
+Görwihl	2643	2075	6	3
+Gersbach (Schopfheim)	2698	1932	4	3
+Geisingen	2925	2650	6	3
+Gailingen	2697	2756	5	3
+Gaienhofen	2683	2983	5	3
+Friedenweiler	2918	2256	5	3
+Freiburg	2996	1852	8	3
+Fischingen	2650	1600	5	3
+Müllheim-Feldberg	2774	1641	5	3
+Eschbach	2891	1655	0	3
+Engen	2855	2773	6	3
+Eisenbach	2961	2268	5	3
+Eimeldingen	2633	1600	5	3
+Eigeltingen	2858	2898	5	3
+Efringen-Kirchen	2650	1567	6	3
+Ebringen	2958	1777	5	3
+Donaueschingen	2955	2497	7	3
+Dogern	2610	2167	5	3
+Dettighofen	2623	2485	5	3
+Büsingen	2696	2688	5	3
+Buggingen	2847	1638	6	3
+Buchenbach	2961	2009	5	3
+Brombach	2633	1695	6	3
+Breitnau	2933	2083	5	3
+Bräunlingen	2930	2448	6	3
+Bonndorf	2819	2341	6	3
+Bollschweil	2921	1790	5	3
+Böllen	2800	1841	3	3
+Blumberg	2841	2533	6	3
+Binzen	2633	1617	5	3
+Bernau	2800	2038	5	3
+Bad Säckingen	2554	1946	6	3
+Bad Krozingen	2917	1700	0	3
+Badenweiler	2802	1672	6	3
+Bad Bellingen	2731	1558	6	3
+Auggen	2783	1600	5	3
+Au	2950	1833	5	3
+Anselfingen	2845	2764	5	3
+Albbruck	2591	2130	6	3
+Aitern	2800	1900	4	3
+Aach	2842	2854	5	3
+Tüllingen	2602	1644	5	3
+Eggingen	2700	2400	5	3
+Emmingen-Liptingen	2933	2883	6	3
+Lauchringen	2627	2314	6	3
+Mühlhausen-Ehingen	2811	2812	5	3
+Ühlingen-Birkendorf	2717	2317	6	3
+Münstertal/Schwarzwald	2855	1784	6	3
+Dachsberg	2729	2100	0	3
+Salzert	2604	1682	5	3
+Zimmersheim	2721	1388	5	11
+Zillisheim	2696	1297	5	11
+Yvoire	1367	330	4	2
+Wuenheim	2874	1206	5	11
+Wittersdorf	2622	1275	5	11
+Wittenheim	2811	1328	6	11
+Wittelsheim	2809	1242	6	11
+Westhalten	2957	1260	5	11
+Werentzhouse	2518	1355	4	11
+Wentzwiller	2551	1479	4	11
+Wattwiller	2836	1178	5	11
+Waltenheim	2658	1426	4	11
+Walheim	2643	1267	5	11
+Waldighofen	2550	1315	5	11
+Vy-lès-Lure	2645	445	4	7
+Vuillecin	1939	322	4	7
+Vuillafans	2065	215	4	7
+Voujeaucourt	2475	774	5	7
+Vougy	1068	472	5	2
+Viuz-la-Chiésaz	812	66	5	2
+Viuz-en-Sallaz	1147	408	6	2
+Viry	1113	38	5	2
+Vinzier	1349	619	5	2
+Villers-le-Sec	2599	220	4	7
+Villers-le-Lac	2063	667	6	7
+Villersexel	2551	433	5	7
+Ville-la-Grand	1203	250	6	2
+Ville-en-Sallaz	1145	421	5	2
+Villaz	951	194	5	2
+Villarodin	208	710	4	2
+Villargondran	264	377	5	2
+Villard-sur-Doron	726	540	4	2
+Village-Neuf	2607	1570	5	11
+Vieux-Thann	2804	1121	5	11
+Vieux-Ferrette	2503	1301	4	11
+Vieux-Charmont	2522	837	5	7
+Vieilley	2336	80	4	7
+Vézelois	2608	915	5	7
+Veyrier-du-Lac	882	177	5	2
+Vétraz-Monthoux	1174	259	6	2
+Vesoul	2626	143	7	7
+Vescemont	2744	844	5	7
+Vers	1089	31	4	2
+Verrens	655	318	4	2
+Verchaix	1098	682	4	2
+Vercel-Villedieu-le-Camp	2183	401	5	7
+Ventron	2940	871	5	11
+Venthon	686	410	4	2
+Veigy	1268	263	5	2
+Vecoux	2978	637	5	11
+Vaux-et-Chantegrue	1808	245	4	7
+Vauvillers	2922	98	4	7
+Vandoncourt	2468	902	5	7
+Valmeinier	186	481	4	2
+Valloire	165	430	5	2
+Valentigney	2464	832	6	7
+Valdoie	2670	842	6	7
+Val-d'Isère	451	975	5	2
+Vaivre-et-Montoille	2630	104	5	7
+Vailly	1302	539	4	2
+Vacheresse	1325	673	4	2
+Ungersheim	2878	1308	5	11
+Ugine	756	415	6	2
+Uffholtz	2821	1178	5	11
+Uffheim	2650	1442	5	11
+Tours-en-Savoie	654	441	5	2
+Tignes	496	925	5	2
+Thyez	1082	538	6	2
+Thorens-Glières	995	246	5	2
+Thonon-les-Bains	1370	480	7	2
+Thônes	881	326	6	2
+Thollon-les-Mémises	1390	714	4	2
+Thise	2285	81	5	7
+Thiéfosse	2970	731	4	11
+Thann	2808	1103	6	11
+Ternuay-Melay-et-Saint-Hilaire	2786	633	4	7
+Tarcenay	2158	113	4	7
+Taninges	1109	592	5	2
+Talloires	841	214	5	2
+Taillecourt	2495	854	5	7
+Tagolsheim	2657	1271	4	11
+Steinsoultz	2552	1337	4	11
+Steinbrunn-le-Haut	2660	1348	4	11
+Steinbrunn-le-Bas	2675	1367	4	11
+Steinbach	2821	1153	5	11
+Staffelfelden	2826	1252	5	11
+Spechbach-le-Haut	2682	1216	4	11
+Spechbach-le-Bas	2670	1227	5	11
+Soultzmatt	2962	1238	5	11
+Soultz-Haut-Rhin	2888	1229	6	11
+Soppe-le-Haut	2732	1061	4	11
+Soppe-le-Bas	2718	1088	4	11
+Sondernach	2998	1074	4	11
+Sombacour	1952	258	4	7
+Sochaux	2508	827	6	7
+Sillingy	948	44	5	2
+Sierentz	2658	1454	5	11
+Seythenex	726	300	4	2
+Seynod	885	88	6	2
+Sewen	2807	906	4	11
+Sevrier	864	140	6	2
+Sevenans	2587	866	5	7
+Servoz	932	762	5	2
+Servance	2814	683	5	7
+Serraval	801	340	4	2
+Sermamagny	2691	837	5	7
+Sergy	1251	2	5	2
+Seppois-le-Bas	2538	1173	5	11
+Sentheim	2756	1053	5	11
+Seloncourt	2460	855	6	7
+Ségny	1296	73	5	2
+Séez	624	801	5	2
+Scionzier	1060	553	6	2
+Sciez	1333	384	6	2
+Scientrier	1116	325	5	2
+Schweighouse-Thann	2753	1166	5	11
+Schlierbach	2683	1407	5	11
+Sauverny	1315	118	5	2
+Sausheim	2787	1373	6	11
+Saulxures-sur-Moselotte	2949	770	5	11
+Saulx	2700	283	4	7
+Saulnot	2562	631	4	7
+Saône	2223	117	5	7
+Sancey-le-Grand	2295	583	5	7
+Samoëns	1083	726	5	2
+Sallanches	944	632	6	2
+Salins-les-Thermes	472	531	5	2
+Salbert	2670	813	5	7
+Saint-Vital	628	299	4	2
+Saint-Sylvestre	837	19	4	2
+Saint-Sixt	1052	328	4	2
+Saint-Sigismond	1075	613	4	2
+Saint-Sauveur	2805	386	5	7
+Saint-Remy	2833	100	5	7
+Saint-Rémy-de-Maurienne	400	267	5	2
+Saint-Paul-sur-Isère	598	439	4	2
+Saint-Paul-en-Chablais	1380	625	5	2
+Saint-Offenge-dessous	734	3	4	2
+Saint-Michel-de-Maurienne	220	469	5	2
+Saint-Maximin	421	33	4	2
+Saint-Maurice-sur-Moselle	2859	825	5	11
+Saint-Maurice-Colombier	2450	650	5	7
+Saint-Martin-de-la-Porte	239	447	4	2
+Saint-Martin-de-Belleville	382	505	5	2
+Saint-Martin-Bellevue	963	158	5	2
+Saint-Loup-sur-Semouse	2883	275	6	7
+Saint-Louis	2592	1559	7	11
+Saint-Laurent	1046	358	4	2
+Saint-Julien-en-Genevois	1144	83	6	2
+Saint-Jorioz	831	158	6	2
+Saint-Jeoire	1137	462	5	2
+Saint-Jean-de-Tholome	1113	395	5	2
+Saint-Jean-de-Sixt	923	412	5	2
+Saint-Jean-de-Maurienne	275	353	6	2
+Saint-Jean-de-la-Porte	556	129	5	2
+Saint-Jean-d'Aulps	1234	653	5	2
+Saint-Hippolyte	2319	816	5	7
+Saint-Gingolph	1392	796	4	2
+Saint-Gervais-les-Bains	891	717	6	2
+Saint-Germain-le-Châtelet	2698	959	4	7
+Saint-Germain	2725	531	5	7
+Saint-Genis-Pouilly	1244	21	6	2
+Saint-Ferréol	764	309	5	2
+Saint-Etienne-de-Cuines	350	283	5	2
+Sainte-Suzanne	2500	768	5	7
+Sainte-Marie-de-Cuines	338	304	4	2
+Sainte-Marie	2508	697	5	7
+Sainte-Hélène-sur-Isère	614	321	5	2
+Sainte-Hélène-du-Lac	483	65	4	2
+Sainte-Foy-Tarentaise	589	885	5	2
+Saint-Cergues	1230	319	5	2
+Saint-Bon-Tarentaise	434	637	5	2
+Saint-Barthélemy	2750	584	5	7
+Saint-Avre	355	306	4	2
+Saint-André-de-Boëge	1189	393	4	2
+Saint-Amarin	2875	1029	5	11
+Rustenhart	2941	1461	5	11
+Rupt-sur-Moselle	2923	663	5	11
+Rumersheim-le-Haut	2851	1521	5	11
+Ruelisheim	2824	1357	5	11
+Roye	2670	541	5	7
+Roulans	2316	229	5	7
+Rougemont-le-Château	2735	967	5	7
+Rougemont	2482	356	5	7
+Rougegoutte	2733	850	5	7
+Rouffach	2958	1300	6	11
+Rosenau	2637	1536	5	11
+Roppentzwiller	2541	1331	4	11
+Roppe	2670	919	4	7
+Ronchamp	2701	636	5	7
+Roderen	2782	1089	5	11
+Roches-lès-Blamont	2408	850	4	7
+Roche-lez-Beaupré	2283	117	5	7
+Rixheim	2750	1402	6	11
+Rioz	2425	66	5	7
+Rimbach-près-Masevaux	2828	952	4	11
+Riespach	2540	1287	4	11
+Riedisheim	2748	1367	6	11
+Richwiller	2780	1281	5	11
+Retzwiller	2632	1094	4	11
+Reiningue	2752	1233	5	11
+Reignier-Ésery	1133	267	6	2
+Réguisheim	2896	1353	5	11
+Réchésy	2509	1112	5	7
+Rantzwiller	2652	1375	5	11
+Ranspach-le-Bas	2587	1446	4	11
+Ranspach	2886	1010	5	11
+Randens	546	310	5	2
+Ramonchamp	2894	742	5	11
+Raedersheim	2889	1282	5	11
+Raedersdorf	2475	1366	4	11
+Raddon-et-Chapendu	2845	474	5	7
+Quintal	843	84	5	2
+Quincey	2612	186	5	7
+Queige	719	459	5	2
+Pusey	2652	126	5	7
+Pulversheim	2838	1301	5	11
+Publier	1388	544	6	2
+Pringy	946	126	5	2
+Présilly	1092	78	4	2
+Présentevillers	2501	730	4	7
+Prémanon	1463	19	4	7
+Praz-sur-Arly	837	573	5	2
+Pralognan-la-Vanoise	383	719	5	2
+Port-sur-Saône	2688	50	5	7
+Pont-de-Roide	2387	768	6	7
+Pontcharra	436	18	6	2
+Pontarlier	1903	355	7	7
+Polaincourt-et-Clairefontaine	2882	70	5	7
+Poisy	921	64	6	2
+Plombières-les-Bains	2963	458	5	11
+Plancher-les-Mines	2761	743	5	7
+Plancher-Bas	2720	730	5	7
+Pierrefontaine-les-Varans	2216	540	5	7
+Pfetterhouse	2501	1166	5	11
+Pfastatt	2769	1303	6	11
+Pfaffenheim	2986	1289	5	11
+Petit-Landau	2731	1519	4	11
+Pers-Jussy	1106	270	5	2
+Perrignier	1306	439	5	2
+Pérouse	2637	892	5	7
+Peisey-Nancroix	546	756	4	2
+Peillonnex	1129	377	5	2
+Passy	923	696	6	2
+Passavant-la-Rochère	2968	36	5	7
+Pallud	684	389	4	2
+Oye-et-Pallet	1849	330	4	7
+Ottmarsheim	2788	1508	5	11
+Osenbach	2986	1218	5	11
+Orschwihr	2935	1233	5	11
+Ornex	1273	100	5	2
+Ornans	2107	143	6	7
+Orcier	1313	489	5	2
+Orchamps-Vennes	2130	525	5	7
+Onnion	1173	478	5	2
+Oltingue	2491	1392	5	11
+Offemont	2663	878	6	7
+Oderen	2910	975	5	11
+Obersaasheim	2990	1558	5	11
+Oberhergheim	2967	1395	5	11
+Oberentzen	2943	1376	4	11
+Oberdorf	2560	1306	4	11
+Novillars	2285	129	5	7
+Notre-Dame-des-Millières	622	337	5	2
+Notre-Dame-de-Bellecombe	808	518	4	2
+Nonglard	920	22	4	2
+Nommay	2538	842	5	7
+Noidans-lès-Vesoul	2613	126	5	7
+Niffer	2714	1509	4	11
+Niederhergheim	2986	1398	5	11
+Neydens	1122	104	5	2
+Neuwiller	2524	1514	4	11
+Neuvecelle	1395	613	5	2
+Nâves-Parmelan	935	192	5	2
+Navenne	2609	162	5	7
+Nangy	1155	306	5	2
+Nancray	2245	183	5	7
+Naisey-les-Granges	2217	250	4	7
+Mûres	806	38	4	2
+Munchhouse	2869	1452	5	11
+Mulhouse	2752	1329	8	11
+Muespach-le-Haut	2547	1402	5	11
+Moûtiers	485	531	6	2
+Mouthe	1707	189	5	7
+Morzine	1181	707	5	2
+Morvillars	2549	934	5	7
+Morteau	2058	607	6	7
+Morschwiller-le-Bas	2736	1270	5	11
+Morre	2226	75	5	7
+Morillon	1083	676	4	2
+Morez	1525	26	6	7
+Morbier	1537	15	5	7
+Moosch	2860	1049	5	11
+Montvalezan	612	846	4	2
+Mont-Saxonnex	1051	474	5	2
+Montriond	1201	688	5	2
+Montreux-Vieux	2618	1022	5	11
+Montreux-Château	2610	999	5	7
+Montperreux	1826	342	4	7
+Montmélian	505	56	6	2
+Montlebon	2038	611	5	7
+Montigny-lès-Vesoul	2638	72	4	7
+Montfaucon	2236	82	5	7
+Montenois	2492	666	5	7
+Montécheroux	2349	806	4	7
+Mont-de-Lans	36	131	5	2
+Montbéliard	2510	798	7	7
+Montailleur	617	278	4	2
+Monnetier-Mornex	1160	207	5	2
+Moffans-et-Vacheresse	2630	551	4	7
+Mœrnach	2504	1254	4	11
+Modane	200	669	6	2
+Mignovillard	1791	126	4	7
+Mieussy	1134	524	5	2
+Michelbach-le-Bas	2592	1466	5	11
+Méziré	2533	921	5	7
+Meythet	918	94	6	2
+Meyenheim	2914	1356	5	11
+Metz-Tessy	933	110	5	2
+Métabief	1770	354	5	7
+Messery	1350	291	5	2
+Mésigny	990	4	4	2
+Merxheim	2911	1295	5	11
+Meroux	2596	899	4	7
+Méribel	415	565	5	2
+Mercury	675	337	5	2
+Menthon-Saint-Bernard	860	196	5	2
+Menthonnex-en-Bornes	1052	173	4	2
+Mélisey	2752	580	5	7
+Megève	857	618	6	2
+Maxilly-sur-Léman	1398	631	5	2
+Mathay	2439	785	5	7
+Massongy	1318	331	5	2
+Masevaux	2777	997	5	11
+Marthod	727	403	5	2
+Marnaz	1064	527	6	2
+Marlens	766	344	5	2
+Marin	1379	526	5	2
+Marignier	1090	500	6	2
+Margencel	1341	414	5	2
+Marchaux	2321	132	5	7
+Marcellaz	1147	356	5	2
+Manspach	2618	1105	4	11
+Manigod	861	369	5	2
+Mandeure	2449	808	6	7
+Mamirolle	2199	159	5	7
+Malmerspach	2865	1035	4	11
+Malbuisson	1798	304	4	7
+Mailley-et-Chazelot	2539	52	4	7
+Maîche	2252	803	6	7
+Magny-Vernois	2670	475	5	7
+Magland	1021	621	5	2
+Mâcot-la-Plagne	550	667	5	2
+Machilly	1251	332	5	2
+Lyaud	1340	526	5	2
+Luze	2597	740	4	7
+Luxeuil-les-Bains	2817	365	6	7
+Lutterbach	2760	1280	6	11
+Lusans	2353	204	5	7
+Lure	2683	497	6	7
+Lully	1285	417	4	2
+Lullin	1285	523	4	2
+Lugrin	1402	653	5	2
+Luemschwiller	2655	1287	4	11
+Lucinges	1192	315	5	2
+Lovagny	904	33	5	2
+Lougres	2471	688	5	7
+Longevelle-sur-Doubs	2453	652	4	7
+Loisin	1292	310	5	2
+Linthal	2953	1125	4	11
+Lièvremont	1970	423	4	7
+Leymen	2496	1485	5	11
+Levier	1953	121	5	7
+Valdahon	2150	350	6	7
+Le Thillot	2879	763	6	11
+Les Villards-sur-Thônes	914	375	5	2
+Les Rousses	1484	63	5	7
+Les Ollières	978	181	5	2
+Les Mollettes	463	58	4	2
+Les Marches	500	4	5	2
+Les Houches	893	806	5	2
+Les Hôpitaux-Neufs	1778	372	4	7
+Les Gras	1995	545	4	7
+Les Gets	1155	665	5	2
+Les Fourgs	1835	400	5	7
+Les Fontenelles	2199	740	4	7
+Les Fins	2078	630	5	7
+Les Écorces	2216	797	4	7
+Les Contamines-Montjoie	822	729	5	2
+Les Combes	2067	550	4	7
+Les Clefs	861	329	4	2
+Lescheraines	713	105	4	2
+Les Allues	433	556	5	2
+Le Russey	2161	729	5	7
+Lepuix	2761	814	5	7
+Le Petit-Bornand-les-Glières	1001	396	5	2
+Le Ménil	2905	782	5	11
+Leimbach	2794	1101	5	11
+Le Grand-Bornand	942	431	5	2
+Le Clerjus	2962	324	4	11
+Le Châtelard	686	137	4	2
+Le Bourg-d'Oisans	55	34	5	2
+Lauw	2756	1018	5	11
+Lautenbachzell	2941	1146	5	11
+Lautenbach	2941	1158	5	11
+La Tour	1133	431	5	2
+Lathuile	784	204	5	2
+Larringes	1369	571	5	2
+La Rochette	458	114	5	2
+La Roche-sur-Foron	1071	304	6	2
+La Rivière-Drugeon	1868	218	5	7
+Lanslebourg-Mont-Cenis	286	876	4	2
+Landser	2685	1390	5	11
+Landry	572	739	4	2
+La Muraz	1123	204	5	2
+La Longeville	2000	471	4	7
+Laissaud	448	39	4	2
+La Giettaz	864	494	4	2
+La Côte	2687	573	4	7
+La Cluse-et-Mijoux	1883	383	5	7
+La Clusaz	907	434	5	2
+Lachapelle-sous-Chaux	2705	821	4	7
+La Chambre	359	300	5	2
+La Bresse	3000	865	6	11
+Labergement-Sainte-Marie	1774	279	5	7
+La Bâthie	628	449	5	2
+La Balme-de-Sillingy	969	42	6	2
+Kruth	2931	965	5	11
+Kœtzingue	2650	1383	4	11
+Kirchberg	2798	958	5	11
+Kingersheim	2791	1326	6	11
+Kembs	2689	1503	6	11
+Kappelen	2619	1439	4	11
+Juvigny	1215	282	4	2
+Jungholtz	2885	1196	4	11
+Jougne	1763	388	5	7
+Joncherey	2529	1003	5	7
+Jettingen	2599	1373	4	11
+Issenheim	2904	1252	5	11
+Illzach	2774	1352	6	11
+Illfurth	2674	1266	5	11
+Husseren-Wesserling	2884	990	5	11
+Huningue	2605	1578	6	11
+Huez	82	59	5	2
+Houtaud	1916	311	5	7
+Hombourg	2759	1507	5	11
+Hochstatt	2704	1277	5	11
+Hirtzfelden	2911	1446	5	11
+Hirtzbach	2598	1222	5	11
+Hirsingue	2588	1253	5	11
+Hésingue	2578	1519	5	11
+Héry-sur-Alby	797	11	5	2
+Hermillon	298	361	4	2
+Hérimoncourt	2443	882	6	7
+Héricourt	2573	761	6	7
+Helfrantzkirch	2607	1415	5	11
+Heiteren	2970	1540	5	11
+Heimsbrunn	2727	1227	5	11
+Heimersdorf	2572	1241	4	11
+Heidwiller	2659	1239	4	11
+Hégenheim	2563	1524	5	11
+Hauteluce	749	581	5	2
+Hartmannswiller	2862	1216	4	11
+Hagenthal-le-Bas	2525	1478	5	11
+Hagenbach	2649	1158	4	11
+Habsheim	2730	1418	6	11
+Habère-Poche	1250	473	5	2
+Habère-Lullin	1235	455	4	2
+Guyans-Vennes	2157	571	4	7
+Gundolsheim	2930	1295	4	11
+Guewenheim	2753	1093	5	11
+Guebwiller	2917	1200	6	11
+Gruffy	789	56	5	2
+Grosmagny	2723	886	4	7
+Groisy	1010	170	5	2
+Grilly	1331	114	4	2
+Grignon	651	378	5	2
+Grésy-sur-Isère	599	254	5	2
+Grentzingen	2564	1300	4	11
+Granges-Narboz	1882	319	4	7
+Grandvillars	2539	971	5	7
+Grand-Charmont	2527	826	6	7
+Goux-les-Usiers	1973	277	4	7
+Giromagny	2743	827	5	7
+Gilly-sur-Isère	659	351	5	2
+Gilley	2047	483	5	7
+Gex	1333	58	6	2
+Gennes	2250	117	4	7
+Galfingue	2706	1224	4	11
+Gaillard	1185	207	6	2
+Frotey-lès-Vesoul	2621	188	5	7
+Frotey-lès-Lure	2655	553	4	7
+Frontenex	633	312	5	2
+Froideconche	2821	415	5	7
+Frœningen	2683	1267	4	11
+Friesen	2565	1151	4	11
+Fresse-sur-Moselle	2876	786	5	11
+Fresse	2763	633	4	7
+Frasne	1856	159	5	7
+Francin	499	34	5	2
+Frambouhans	2219	765	4	7
+Frahier-et-Chatebier	2667	750	5	7
+Foussemagne	2636	1005	4	7
+Fourneaux	190	649	5	2
+Fougerolles	2885	405	6	7
+Fontenoy-le-Château	2974	200	5	11
+Fontcouverte-la Toussuire	250	300	4	2
+Fontaine-lès-Luxeuil	2856	335	5	7
+Fontaine	2661	1000	4	7
+Fontain	2199	25	5	7
+Foncine-le-Haut	1658	70	5	7
+Folgensbourg	2550	1446	4	11
+Flumet	818	514	5	2
+Flaxlanden	2695	1315	5	11
+Flangebouche	2140	471	4	7
+Fillinges	1159	342	5	2
+Féternes	1356	548	5	2
+Fessy	1274	413	4	2
+Fessenheim	2916	1535	5	11
+Fesches-le-Châtel	2524	905	5	7
+Ferrette	2494	1314	5	11
+Ferney-Voltaire	1259	111	6	2
+Ferdrupt	2907	709	5	11
+Fellering	2897	986	5	11
+Feldkirch	2865	1274	5	11
+Feissons-sur-Isère	560	471	4	2
+Feigères	1112	79	5	2
+Faverney	2767	104	5	7
+Faverges	751	292	6	2
+Faucogney-et-la-Mer	2841	564	4	7
+Exincourt	2495	832	5	7
+Excenevex	1353	352	5	2
+Évires	1038	225	5	2
+Évian-les-Bains	1401	588	6	2
+Étupes	2505	871	5	7
+Étrembières	1179	227	5	2
+Étouvans	2465	720	5	7
+Étercy	893	6	4	2
+Etaux	1068	295	5	2
+Étalans	2151	273	5	7
+Esserts-Blay	614	436	4	2
+Essert	2633	817	5	7
+Esprels	2536	373	4	7
+Eschentzwiller	2713	1398	5	11
+Épierre	453	295	4	2
+Épagny	936	83	5	2
+Entremont	956	389	4	2
+Ensisheim	2866	1351	6	11
+Éloie	2690	873	5	7
+Échenoz-la-Méline	2601	135	5	7
+Échenevex	1309	40	5	2
+Durmenach	2529	1339	5	11
+Durlinsdorf	2486	1240	4	11
+Dung	2503	752	4	7
+Duingt	825	201	5	2
+Draillant	1304	459	4	2
+Douvaine	1305	304	6	2
+Doussard	775	226	5	2
+Doubs	1928	351	5	7
+Dorans	2589	838	4	7
+Dommartin-lès-Remiremont	2999	640	5	11
+Dommartin	1923	307	4	7
+Domancy	912	653	5	2
+Divonne-les-Bains	1357	135	6	2
+Dingy-Saint-Clair	907	226	5	2
+Dietwiller	2693	1403	5	11
+Didenheim	2719	1302	5	11
+Devecey	2322	19	5	7
+Dessenheim	2978	1489	5	11
+Désandans	2534	677	4	7
+Denney	2660	918	4	7
+Deluz	2294	202	5	7
+Delle	2508	1000	6	7
+Dasle	2478	897	5	7
+Dannemarie	2630	1119	5	11
+Danjoutin	2618	862	5	7
+Damprichard	2244	881	5	7
+Dampierre-sur-Linotte	2511	233	4	7
+Dampierre-sur-le-Doubs	2475	731	4	7
+Dampierre-les-Bois	2506	913	5	7
+Dambenois	2545	868	4	7
+Cuvat	976	118	5	2
+Cusy	766	28	5	2
+Curienne	567	8	4	2
+Cruseilles	1030	108	6	2
+Cruet	529	92	5	2
+Cravanche	2653	832	5	7
+Cranves-Sales	1188	299	6	2
+Cran-Gevrier	900	100	7	2
+Couthenans	2590	725	5	7
+Courchevel	415	636	5	2
+Courcelles-lès-Montbéliard	2501	785	5	7
+Cornimont	2960	830	6	11
+Cornier	1093	299	5	2
+Cordon	921	605	5	2
+Corbenay	2893	330	5	7
+Copponex	1051	73	4	2
+Contamine-sur-Arve	1142	332	5	2
+Conflans-sur-Lanterne	2817	217	4	7
+Combloux	898	644	5	2
+Colombier-Fontaine	2452	690	5	7
+Collonges-sous-Salève	1142	154	5	2
+Coise	528	144	5	2
+Cluses	1063	575	7	2
+Clerval	2392	499	5	7
+Citers	2742	409	5	7
+Choisy	994	59	5	2
+Chignin	524	12	5	2
+Chevry	1281	39	5	2
+Chèvremont	2629	921	5	7
+Chevenoz	1340	636	4	2
+Chens-sur-Léman	1325	271	5	2
+Chenebier	2644	720	4	7
+Chavanod	890	39	5	2
+Chaux	2715	835	5	7
+Châtillon-sur-Cluses	1088	580	5	2
+Châtillon-le-Duc	2305	8	5	7
+Châtenois-les-Forges	2559	849	5	7
+Châtel	1265	840	5	2
+Châteauneuf	549	172	4	2
+Charvonnex	977	160	5	2
+Charquemont	2214	820	5	7
+Chapeiry	850	33	4	2
+Champey	2585	679	5	7
+Champanges	1372	553	5	2
+Champagny-en-Vanoise	455	693	4	2
+Champagney	2705	682	5	7
+Chamoux-sur-Gelon	534	214	5	2
+Chamonix-Mont-Blanc	924	869	6	2
+Châlonvillars	2641	784	5	7
+Chalezeule	2258	75	5	7
+Chalampé	2820	1541	5	11
+Chagey	2612	734	4	7
+Chaffois	1912	273	5	7
+Cevins	591	454	5	2
+Cessy	1320	75	5	2
+Cervens	1286	440	5	2
+Cernex	1063	49	5	2
+Cernay	2810	1177	6	11
+Cercier	1026	49	4	2
+Carspach	2616	1210	5	11
+Bussang	2884	853	5	11
+Buschwiller	2559	1507	5	11
+Burnhaupt-le-Haut	2732	1144	5	11
+Burnhaupt-le-Bas	2718	1161	5	11
+Burdignin	1221	424	4	2
+Buhl	2928	1187	5	11
+Brunstatt	2721	1320	6	11
+Bruebach	2701	1359	5	11
+Brides-les-Bains	453	568	4	2
+Brevilliers	2582	790	4	7
+Breurey-lès-Faverney	2755	131	4	7
+Breuches	2799	329	5	7
+Brenthonne	1272	397	5	2
+Bozel	443	649	5	2
+Bourogne	2563	917	5	7
+Bourguignon	2414	780	5	7
+Bourg-Saint-Maurice	615	768	6	2
+Bourbach-le-Bas	2775	1059	4	11
+Boult	2381	1	4	7
+Bouclans	2246	238	5	7
+Bossey	1150	158	4	2
+Bons-en-Chablais	1265	371	6	2
+Bonneville	1080	407	6	2
+Bonnétage	2200	700	5	7
+Bonne	1172	324	5	2
+Bonnay	2333	50	4	7
+Bollwiller	2858	1262	5	11
+Bois-d'Amont	1533	138	5	7
+Bogève	1193	421	5	2
+Boëge	1207	404	5	2
+Blotzheim	2603	1497	5	11
+Blodelsheim	2885	1536	5	11
+Blamont	2385	848	5	7
+Bitschwiller-lès-Thann	2830	1079	5	11
+Bisel	2535	1218	4	11
+Bians-les-Usiers	1964	275	4	7
+Beure	2207	5	5	7
+Bethoncourt	2535	805	6	7
+Bessoncourt	2645	932	5	7
+Besançon	2249	18	8	7
+Berrwiller	2850	1219	5	11
+Bernwiller	2691	1189	4	11
+Bernex	1362	678	5	2
+Bergholtz	2917	1247	5	11
+Bellevaux	1259	534	5	2
+Bellentre	570	714	5	2
+Belleherbe	2265	658	4	7
+Belfort	2642	854	7	7
+Beaumont	1104	121	5	2
+Beaufort	719	573	5	2
+Beaucourt	2489	922	6	7
+Bavilliers	2622	835	6	7
+Bavans	2485	733	6	7
+Baume-les-Dames	2353	361	6	7
+Baudoncourt	2779	346	4	7
+Battenheim	2820	1382	5	11
+Basse-sur-le-Rupt	2986	757	5	11
+Bartenheim	2634	1480	5	11
+Bart	2489	771	5	7
+Bantzenheim	2825	1514	5	11
+Balschwiller	2671	1169	5	11
+Ballersdorf	2624	1161	5	11
+Ballaison	1298	328	5	2
+Balgau	2928	1539	5	11
+Baldersheim	2801	1381	5	11
+Badevel	2498	941	5	7
+Ayse	1081	446	5	2
+Avoudrey	2137	434	5	7
+Aviernoz	978	228	5	2
+Autechaux-Roide	2392	814	4	7
+Aussois	229	742	4	2
+Audincourt	2483	853	6	7
+Attenschwiller	2567	1463	5	11
+Athesans-Étroitefontaine	2600	517	4	7
+Aspach-le-Haut	2777	1131	5	11
+Aspach-le-Bas	2761	1151	5	11
+Aspach	2642	1234	5	11
+Arvillard	443	118	5	2
+Arthaz-Pont-Notre-Dame	1159	266	5	2
+Armoy	1351	517	5	2
+Argentine	494	313	5	2
+Arenthon	1107	333	5	2
+Arc-sous-Cicon	2051	380	4	7
+Arçon	1949	378	5	7
+Archamps	1132	126	5	2
+Arcey	2523	662	5	7
+Arbusigny	1093	219	5	2
+Arbouans	2499	795	5	7
+Arbin	512	71	5	2
+Arâches-la-Frasse	1043	631	5	2
+Anthy-sur-Léman	1355	427	5	2
+Annemasse	1194	238	7	2
+Annecy-le-Vieux	920	144	7	2
+Annecy	909	126	7	2
+Anjoutey	2701	933	4	7
+Andilly	1058	65	4	2
+Andelnans	2603	866	5	7
+Amancy	1073	329	5	2
+Amancey	2038	72	4	7
+Amance	2801	59	5	7
+Amagney	2305	151	4	7
+Altkirch	2624	1240	6	11
+Allonzier-la-Caille	1001	119	5	2
+Allinges	1335	463	5	2
+Allevard	394	75	6	2
+Allenjoie	2535	897	4	7
+Allemond	129	37	5	2
+Alex	890	236	5	2
+Alby-sur-Chéran	817	17	5	2
+Albertville	675	391	6	2
+Albanne	206	420	4	2
+Aiton	561	260	5	2
+Aime	556	650	5	2
+Aillevillers-et-Lyaumont	2920	338	5	7
+Aigueblanche	505	502	5	2
+Aiguebelle	544	304	5	2
+Abondance	1279	721	5	2
+Abbévillers	2432	917	5	7
+Les Deux Alpes	12	125	5	2
+Val Thorens	298	584	5	2
+Belle-Plagne	509	707	5	2
+Zimone	449	2037	4	19
+Zeme	197	2667	5	14
+Volpiano	199	1775	6	19
+Vogogna	1010	2291	5	19
+Vizzola Ticino	626	2697	2	14
+Viù	238	1373	4	19
+Vittuone	488	2951	6	14
+Vistrorio	441	1768	4	19
+Vinzaglio	323	2520	4	19
+Villefranche	741	1416	4	1
+Villata	386	2433	5	19
+Villa San Secondo	5	2135	4	19
+Villar Focchiardo	112	1238	5	19
+Villareggia	309	1977	5	19
+Villarboit	438	2337	4	19
+Villanova Monferrato	181	2478	5	19
+Villadossola	1071	2267	6	19
+Villa del Bosco	617	2278	4	19
+Villa Cortese	567	2887	6	14
+Vignale Monferrato	10	2397	4	19
+Vigliano Biellese	563	2105	6	19
+Viggiù	871	2909	5	14
+Vigevano	314	2854	7	14
+Vicolungo	475	2461	5	19
+Vico Canavese	493	1779	4	19
+Vestignè	387	1953	4	19
+Vespolate	350	2669	5	19
+Verrone	508	2115	5	19
+Verres	667	1689	5	1
+Verolengo	190	1971	5	19
+Vermezzo	396	2979	5	14
+Vergiate	722	2695	6	14
+Vercelli	322	2420	7	19
+Venegono Superiore	752	2897	6	14
+Venegono Inferiore	736	2895	6	14
+Venaria Reale	126	1631	7	19
+Venaus	157	1011	5	19
+Vedano Olona	776	2888	6	14
+Varzo	1207	2253	5	19
+Varese	821	2825	7	14
+Varallo Pombia	668	2629	6	19
+Varallo	814	2258	6	19
+Vaprio D'Agogna	603	2554	5	19
+Vanzone	978	2108	4	19
+Vanzago	526	2991	6	14
+Vanzaghello	580	2782	6	14
+Valprato Soana	522	1549	3	19
+Valperga	370	1661	5	19
+Valpelline	825	1326	4	1
+Valmacca	101	2584	4	19
+Vallo	267	1879	4	19
+Valle San Nicolao	607	2141	3	19
+Valle Mosso	631	2148	5	19
+Valle Lomellina	151	2670	5	14
+Valgioie	64	1349	5	19
+Valganna	902	2823	5	14
+Valenza	12	2644	6	19
+Valeggio	151	2861	4	14
+Valduggia	727	2327	5	19
+Usseglio	233	1220	4	19
+Uggiate Trevano	823	2960	5	14
+Turbigo	531	2737	6	14
+Tronzano Vercellese	342	2174	5	19
+Tronzano Lago Maggiore	1089	2733	4	14
+Tromello	209	2871	5	14
+Trivero-Prativero-Ponzone	660	2174	6	19
+Trino	195	2296	6	19
+Tricerro	236	2327	4	19
+Trecate	434	2736	7	19
+Traversella	509	1749	4	19
+Travedona Monate	804	2671	5	14
+Trarego	1034	2670	4	19
+Trana	39	1421	5	19
+Tradate	708	2908	6	14
+Torre Beretti	60	2671	4	14
+Torrazzo	499	1954	4	19
+Tornavento	583	2715	4	14
+Tornaco	357	2717	5	19
+Turin	70	1687	9	19
+Torgnon	806	1570	4	1
+Tonco	23	2189	5	19
+Tollegno	591	2051	5	19
+Ticineto	96	2553	5	19
+Terruggia	82	2444	4	19
+Ternate	787	2699	5	14
+Terdobbiate	376	2695	4	19
+Tavagnasco	544	1823	5	19
+Taino	762	2617	5	14
+Susa	137	1058	6	19
+Superga	77	1770	4	19
+Suno	631	2544	5	19
+Sumirago	737	2784	6	14
+Suardi	32	2741	4	14
+Stroppiana	230	2455	5	19
+Stresa	882	2538	6	19
+Strambino	380	1890	6	19
+Staffa	969	1967	4	19
+Sparone	414	1545	5	19
+Sozzago	398	2723	5	19
+Sordevolo	573	1973	5	19
+Somma Lombardo	682	2708	6	14
+Sologno	537	2573	4	19
+Solbiate Olona	650	2882	6	14
+Solbiate Arno	720	2814	5	14
+Sizzano	577	2436	5	19
+Silvano Pietra	39	2946	4	14
+Sillavengo	521	2441	4	19
+Settimo Vittone	549	1833	5	19
+Settimo Torinese	139	1770	7	19
+Settimo Rottaro	408	1994	4	19
+Sesto Calende	726	2634	6	14
+Serravalle Sesia	685	2309	6	19
+Serralunga di Crea	101	2281	3	19
+Semiana	137	2730	4	14
+Sedriano	491	2972	6	14
+Scopello	774	2094	4	19
+Sciolze	95	1878	5	19
+Gazzada Schianno	780	2833	6	14
+Scarmagno	385	1841	4	19
+Scaldasole	125	2910	5	14
+Sauze d'Oulx	27	861	5	19
+Sartirana Lomellina	114	2667	5	14
+Santo Stefano Ticino	486	2916	6	14
+Santhià	368	2170	6	19
+Sant'Antonino di Susa	108	1273	6	19
+Sant'Angelo Lomellina	247	2643	5	14
+Sant'Ambrogio di Torino	96	1366	6	19
+Santa Maria Maggiore	1137	2461	5	19
+San Ponso	351	1671	4	19
+San Pietro Mosezzo	455	2544	5	19
+San Nazzaro Sesia	438	2425	4	19
+Sannazzaro de' Burgondi	102	2906	6	14
+San Mauro Torinese	104	1768	6	19
+San Maurizio D'Opaglio	773	2396	5	19
+San Maurizio	217	1631	6	19
+San Martino Canavese	395	1816	4	19
+San Lorenzo	1127	2201	3	19
+San Giusto Canavese	315	1810	5	19
+San Giorio	128	1177	5	19
+San Giorgio di Lomellina	175	2790	5	14
+San Giorgio Canavese	336	1798	5	19
+San Gillio	141	1533	5	19
+San Germano Vercellese	351	2247	5	19
+Sangano	25	1450	5	19
+San Francesco al Campo	227	1655	6	19
+Sandigliano	522	2077	5	19
+San Benigno Canavese	226	1784	6	19
+Samone	449	1842	5	19
+Samarate	624	2785	6	14
+Salussola	447	2111	4	19
+Saluggia	237	2015	5	19
+Sali Vercellese	310	2329	3	19
+Salassa	362	1683	5	19
+Sala Monferrato	75	2361	4	19
+Sala Biellese	509	1958	4	19
+Salbertrand	74	887	4	19
+Saint-Vincent	751	1648	6	1
+San Leonardo	824	1181	4	1
+Saint-Pierre	712	1227	5	1
+Saint-Oyen	824	1214	4	1
+Sabbia	857	2236	3	19
+Rubiana	136	1384	5	19
+Pragelato-Ruà	14	942	4	19
+Rovasenda	539	2316	5	19
+Rosasco	250	2579	4	14
+Ronsecco	253	2277	4	19
+Rondissone	246	1964	5	19
+Ronco Canavese	501	1547	4	19
+Romentino	463	2718	6	19
+Romano Canavese	399	1869	5	19
+Romagnano Sesia	633	2387	5	19
+La Cretaz-Roisan	784	1313	5	1
+Rodallo	281	1875	5	19
+Rocca Canavese	309	1579	4	19
+Robecco sul Naviglio	437	2886	6	14
+Robecchetto Con Induno	528	2771	6	14
+Robbio	289	2593	6	14
+Robassomero	198	1568	5	19
+Roasio	605	2285	5	19
+Rivoli	71	1515	7	19
+Rive	214	2417	4	19
+Rivarolo Canavese	328	1721	6	19
+Rivara	330	1649	5	19
+Rivalta di Torino	33	1520	6	19
+Rivalba	117	1888	4	19
+Rimella	908	2182	2	19
+Rimasco	860	2064	3	19
+Rima	885	1999	3	19
+Rhemes-Notre-Dame	570	1119	3	1
+Revigliasco	16	1733	5	19
+Rescaldina	620	2949	6	14
+Recetto	460	2435	5	19
+Reano	52	1428	5	19
+Re	1131	2546	4	19
+Ranco	797	2571	5	14
+Rancio Valcuvia	916	2772	4	14
+Quinto Vercellese	379	2362	4	19
+Quincinetto	562	1808	5	19
+Quassolo	523	1833	4	19
+Quart	741	1415	5	1
+Quarona	760	2267	5	19
+Quarna Sopra	873	2374	4	19
+Quagliuzzo	427	1781	4	19
+Prè Saint Didier	764	986	4	1
+Premosello-Chiovenda	1004	2330	5	19
+Premeno	978	2596	4	19
+Pray	675	2210	5	19
+Prato Sesia	651	2373	5	19
+Prascorsano	367	1617	4	19
+Prarolo	281	2478	4	19
+Pralungo	590	2040	5	19
+Postua	714	2229	4	19
+Portula	675	2172	4	19
+Porto Valtravaglia	961	2681	5	14
+Porto Ceresio	913	2897	5	14
+Pont-Saint-Martin	595	1795	6	1
+Lavena Ponte Tresa	967	2857	6	14
+Pontestura	142	2333	5	19
+Pont Canavese	421	1600	5	19
+Pombia	656	2628	5	19
+Pomaro Monferrato	62	2596	4	19
+Pollone	580	2006	5	19
+Pollein	728	1351	5	1
+Pogno	758	2386	5	19
+Pogliano Milanese	538	2994	6	14
+Piode	771	2053	3	19
+Pino sulla Sponda del Lago Maggiore	1101	2739	4	14
+Pieve Vergonte	1013	2261	5	19
+Pieve del Cairo	49	2803	5	14
+Pieve Albignola	113	2960	5	14
+Piedimulera	1024	2259	5	19
+Piedicavallo	690	1955	3	19
+Piea	27	2071	4	19
+Pianezza	104	1550	6	19
+Pezzana	262	2484	5	19
+Pettinengo	613	2104	5	19
+Pessinetto	287	1415	4	19
+Pertengo	236	2417	4	19
+Pernate	460	2678	5	19
+Pella	797	2384	4	19
+Pecetto	18	1751	5	19
+Pavone Canavese	442	1853	5	19
+Pavarolo	67	1839	4	19
+Paruzzaro	748	2515	5	19
+Parona	282	2751	5	14
+Parella	430	1791	4	19
+Parabiago	560	2945	7	14
+Pallanzeno	1042	2259	5	19
+Palestro	303	2533	5	14
+Palazzolo Vercellese	186	2233	5	19
+Palazzo Canavese	460	1978	4	19
+Ozzero	368	2924	5	14
+Ozzano Monferrato	106	2372	5	19
+Ozegna	348	1745	5	19
+Oyace	851	1383	3	1
+Oulx	36	834	5	19
+Ottobiano	154	2832	5	14
+Ottiglio	54	2340	4	19
+Ossona	507	2893	6	14
+Osmate	789	2655	5	14
+Orta San Giulio	797	2414	4	19
+Ornavasso	968	2416	5	19
+Orio Canavese	329	1860	5	19
+Orbassano	5	1538	7	19
+Cursolo	1099	2568	3	19
+Omegna	880	2407	6	19
+Oltrona di San Mamette	756	2977	5	14
+Olgiate Olona	637	2881	6	14
+Olgiate Comasco	784	2968	6	14
+Olevano di Lomellina	213	2717	5	14
+Oleggio	597	2642	6	19
+Oldenico	403	2381	4	19
+Olcenengo	363	2310	4	19
+Oglianico	342	1692	5	19
+Occimiano	60	2507	5	19
+Occhieppo Superiore	564	2006	5	19
+Occhieppo Inferiore	550	2021	6	19
+Novara	447	2621	8	19
+Novalesa	191	1014	4	19
+Nosate	551	2725	4	14
+Nomaglio	536	1860	4	19
+Nole	242	1570	6	19
+Noasca	453	1315	3	19
+Nichelino	0	1653	7	19
+Netro	540	1947	4	19
+Nerviano	553	2979	6	14
+Murisengo	82	2136	5	19
+Mozzate	675	2956	6	14
+Motta Visconti	288	2993	6	14
+Mottalciata	500	2211	4	19
+Motta Dè Conti	194	2521	5	19
+Mosso Santa Maria	650	2137	5	19
+Mortara	249	2733	6	14
+Mornago	745	2750	5	14
+Morimondo	354	2956	4	14
+Morgex	757	1041	5	1
+Morano sul Po	166	2367	5	19
+Montjovet	708	1674	5	1
+Montiglio	65	2099	4	19
+Monteu da Po	150	2014	4	19
+Montechiaro d'Asti	7	2113	5	19
+Montanaro	233	1855	6	19
+Montalto Dora	490	1863	5	19
+Montalenghe	337	1838	5	19
+Mongrando	528	2007	6	19
+Moncucco Torinese	67	1932	4	19
+Moncalvo	51	2263	5	19
+Momo	574	2554	5	19
+Mollia	817	2030	3	19
+Mirabello Monferrato	35	2524	5	19
+Milanere	104	1434	5	19
+Miazzina	976	2523	4	19
+Mezzomerico	620	2606	5	19
+Mezzana Bigli	60	2847	4	14
+Mergozzo	962	2454	5	19
+Mercenasco	360	1880	5	19
+Mercallo	748	2670	5	14
+Meina	791	2538	5	19
+Mede	97	2737	6	14
+Mazze	300	1933	5	19
+Mathi	255	1542	5	19
+Masserano	595	2222	5	19
+Massazza	492	2165	4	19
+Masera	1139	2325	5	19
+Marzio	938	2858	4	14
+Marnate	629	2909	6	14
+Moriondo Torinese	39	1941	4	19
+Marcallo	483	2872	6	14
+Marano Ticino	628	2632	5	19
+Malnate	794	2881	6	14
+Malesco	1128	2498	5	19
+Magnago	579	2802	6	14
+Magenta	465	2885	7	14
+Macugnaga	969	1968	4	19
+Maccagno	1044	2734	5	14
+Lurate Caccivio	767	2999	6	14
+Lurago Marinone	705	2983	5	14
+Lumellogno	408	2588	5	19
+Luino	1002	2745	6	14
+Lu	2	2486	5	19
+Lozzolo	619	2323	5	19
+Loranzè	443	1813	5	19
+Lonate Pozzolo	592	2752	6	14
+Lonate Ceppino	709	2879	6	14
+Lomello	120	2796	5	14
+Lombardore	236	1737	5	19
+Locate Varesino	690	2930	6	14
+Locana	414	1457	5	19
+Livorno Ferraris	283	2078	6	19
+Lillianes	629	1841	4	1
+Lignana	286	2344	4	19
+Lessona	587	2194	5	19
+Lessolo	478	1816	5	19
+Lesa	821	2560	5	19
+Lenta	557	2384	5	19
+Lemie	229	1292	3	19
+Leini	183	1714	6	19
+Legnano	598	2915	7	14
+Laveno	909	2620	6	14
+Lauriano	160	1995	5	19
+La Thuile	714	951	5	1
+La Salle	745	1073	5	1
+Lanzo Torinese	277	1482	6	19
+Langosco	215	2564	4	14
+Landiona	497	2422	4	19
+Lamporo	231	2098	4	19
+La Magdeleine	810	1619	3	1
+Ivrea	467	1876	7	19
+Issogne	655	1686	5	1
+Issime	685	1854	4	1
+Ispra	815	2613	6	14
+Isola Sant'Antonio	30	2849	4	19
+Invorio	757	2487	5	19
+Inveruno	514	2850	6	14
+Pallanza-Intra-Suna	938	2571	7	19
+Ingria	467	1571	2	19
+Induno Olona	846	2841	6	14
+Guazzora	14	2848	4	19
+Grugliasco	65	1580	7	19
+Groscavallo	368	1258	2	19
+Gropello Cairoli	177	2994	6	14
+Grignasco	680	2344	6	19
+Gressoney-Saint-Jean	773	1828	4	1
+Gressoney-La-Trinitè	830	1823	4	1
+Gressan	721	1293	5	1
+Greggio	451	2385	4	19
+Grazzano Badoglio	40	2311	4	19
+Gravellona Toce	929	2432	6	19
+Gravellona	328	2764	5	14
+Cravagliana	848	2202	3	19
+Granozzo con Monticello	360	2573	5	19
+Graglia	558	1979	4	19
+Gozzano	743	2437	6	19
+Gorla Maggiore	664	2895	6	14
+Golasecca	698	2661	5	14
+Gignese	864	2509	4	19
+Giaveno	44	1347	6	19
+Giarole	61	2567	4	19
+Ghislarengo	529	2385	5	19
+Ghirla	925	2822	5	14
+Ghiffa	953	2604	5	19
+Ghemme	599	2420	5	19
+Germagnano	263	1469	5	19
+Gemonio	879	2675	5	14
+Gavirate	837	2726	6	14
+Gattinara	613	2365	6	19
+Gassino Torinese	129	1829	6	19
+Garlasco	195	2923	6	14
+Ganna	902	2826	4	14
+Gambolò	262	2858	6	14
+Gambarana	29	2763	4	14
+Galliate	479	2698	6	19
+Gallarate	660	2792	7	14
+Gaglianico	537	2078	5	19
+Gaby	713	1882	4	1
+Gabiano	157	2195	4	19
+Front	279	1664	4	19
+Frassinetto	438	1609	4	19
+Frassineto Po	133	2535	5	19
+Frassinello Monferrato	33	2387	4	19
+Forno Canavese	343	1590	5	19
+Formigliana	429	2292	4	19
+Formazza	1377	2426	4	19
+Fontanetto Po	194	2192	5	19
+Fontaneto D'Agogna	643	2479	5	19
+Foglizzo	274	1821	5	19
+Fobello	890	2158	3	19
+Fiano	216	1526	5	19
+Ferrera Erbognone	115	2865	5	14
+Ferno	615	2757	6	14
+Fenestrelle	36	1049	4	19
+Feletto	303	1745	5	19
+Favria	331	1688	6	19
+Fara Novarese	554	2457	5	19
+Falmenta	1073	2589	4	19
+Fagnano Olona-Bergoro	670	2860	6	14
+Exilles	98	929	4	19
+Etroubles	821	1231	4	1
+Emarese	725	1690	3	1
+Dumenza	1021	2787	5	14
+Druogno	1134	2433	4	19
+Druento	133	1575	6	19
+Dorno	154	2951	6	14
+Domodossola	1117	2293	6	19
+Divignano	662	2600	5	19
+Desana	269	2358	5	19
+Dairago	566	2863	6	14
+Curiglia	1061	2805	4	14
+Cuorgnè	393	1650	6	19
+Cunico	41	2096	4	19
+Cuggiono	507	2816	6	14
+Cuceglio	359	1816	5	19
+Crugnola	730	2745	5	14
+Crova	331	2211	4	19
+Maglione-Crosa	603	2149	4	19
+Crodo	1217	2322	5	19
+Crevacuore	685	2244	5	19
+Cressa	648	2509	4	19
+Crescentino	199	2086	6	19
+Craveggia	1141	2489	4	19
+Cozzo	192	2611	4	14
+Courmayeur	797	969	5	1
+Costanzana	237	2369	5	19
+Cossato	570	2185	6	19
+Cortanze	14	2089	4	19
+Cornale	43	2911	4	14
+Corio	312	1534	5	19
+Corgeno	746	2688	5	14
+Corbetta	467	2919	6	14
+Corana	63	2970	4	14
+Confienza	331	2559	5	14
+Condove	116	1309	6	19
+Comerio	842	2742	5	14
+Comabbio	774	2678	5	14
+Collobiano	397	2348	3	19
+Collegno	79	1567	7	19
+Cogne	607	1358	5	1
+Coggiola	686	2183	5	19
+Cocquio	863	2688	6	14
+Cocconato	86	2040	5	19
+Coazze	52	1301	5	19
+Cittiglio	896	2666	6	14
+Cisliano	444	2987	5	14
+Cislago	659	2973	6	14
+Ciriè	235	1601	6	19
+Cinzano	95	1924	4	19
+Cintano	428	1688	3	19
+Cilavegna	311	2745	6	14
+Cigliano	308	2023	6	19
+Chivasso	191	1890	7	19
+Chiomonte	119	984	5	19
+Chieri	11	1821	7	19
+Chialamberto	363	1344	4	19
+Chatillon	750	1617	6	1
+Charvensod	720	1324	5	1
+Champdepraz	685	1657	3	1
+Chambave	744	1549	4	1
+Cesara	834	2368	4	19
+Cerro Maggiore	594	2954	6	14
+Cerrione	469	2068	4	19
+Cergnago	198	2772	4	14
+Ceresole Reale	432	1235	3	19
+Cereseto	87	2318	4	19
+Ceres	313	1390	4	19
+Cerano	409	2784	6	19
+Cellio	755	2312	4	19
+Cavaria Con Premezzo	692	2803	6	14
+Cavallirio	662	2397	5	19
+Cavaglià	406	2092	5	19
+Castronno	748	2814	6	14
+Castiglione Olona	753	2873	6	14
+Castelseprio	714	2862	5	14
+Castelnuovo Nigra	438	1695	3	19
+Castelnuovo Don Bosco	41	1964	5	19
+Castelnovetto	254	2611	4	14
+Castelletto Sopra Ticino	720	2634	6	19
+Castellazzo Novarese	513	2487	4	19
+Castellanza	611	2896	6	14
+Castellamonte	383	1709	6	19
+Castano Primo	552	2776	6	14
+Castagneto Po	159	1886	5	19
+Cassolnovo	361	2812	6	14
+Casorzo	22	2338	4	19
+Casorezzo	523	2902	6	14
+Casorate Sempione	671	2745	6	14
+Caselle Torinese	175	1643	6	19
+Caselette	110	1486	5	19
+Casei	8	2927	5	14
+Cascinette d'Ivrea	480	1906	5	19
+Casanova Elvo	400	2294	4	19
+Casalzuigno	905	2709	5	14
+Casalvolone	400	2465	5	19
+Casalino	358	2524	4	19
+Casale Monferrato	133	2453	7	19
+Casaleggio Novara	488	2493	5	19
+Casale Corte Cerro	915	2414	5	19
+Casalborgone	130	1940	5	19
+Casabianca	221	1946	4	19
+Carpignano Sesia	533	2417	5	19
+Carnago	722	2834	6	14
+Carisio	410	2200	4	19
+Caresana	221	2505	5	19
+Carema	584	1809	4	19
+Carcoforo	909	2050	3	19
+Caravino	400	1960	5	19
+Caravate	879	2654	5	14
+Caprie	119	1333	5	19
+Capolago	794	2810	4	14
+Cantoira	340	1384	4	19
+Cannobio	1062	2696	6	19
+Cannero Riviera	1022	2679	5	19
+Canischio	375	1596	4	19
+Canegrate	568	2927	6	14
+Candia Lomellina	177	2595	5	14
+Candia Canavese	327	1884	5	19
+Candelo	541	2107	6	19
+Campione	968	2972	5	14
+Campiglia Cervo	663	2000	3	19
+Campertogno	799	2032	3	19
+Camino	157	2294	4	19
+Cameriano	397	2537	5	19
+Cameri	502	2662	6	19
+Camburzano	544	2002	4	19
+Caluso	305	1891	6	19
+Caltignaga	521	2586	5	19
+Calliano	8	2257	5	19
+Cairate	688	2868	5	14
+Buttigliera Alta	68	1433	5	19
+Busto Garolfo	548	2883	6	14
+Busto Arsizio	611	2849	7	14
+Bussoleno	140	1144	6	19
+Buscate	544	2813	6	14
+Busano	331	1657	5	19
+Buronzo	480	2266	5	19
+Burolo	481	1934	5	19
+Brusson	759	1729	4	1
+Brusnengo	590	2252	5	19
+Brusasco	155	2061	5	19
+Bruino	15	1478	6	19
+Brosso	492	1802	4	19
+Grand Brissogne	726	1393	3	1
+Brissago-Valtravaglia	949	2746	4	14
+Brinzio	889	2787	5	14
+Briga Novarese	729	2456	5	19
+Breuil-Cervinia	934	1632	5	1
+Breme	128	2626	5	14
+Breia	765	2306	3	19
+Brebbia	830	2650	5	14
+Brandizzo	177	1836	6	19
+Bozzole	69	2606	4	19
+Bosconero	266	1766	5	19
+Borriana	508	2039	5	19
+Borgo Vercelli	357	2465	5	19
+Borgo Ticino	689	2604	6	19
+Borgosesia	720	2275	6	19
+Borgo San Martino	93	2524	5	19
+Borgone Susa	123	1236	5	19
+Borgomasino	362	1988	5	19
+Borgomanero	699	2462	7	19
+Borgolavezzaro	319	2699	5	19
+Borgofranco d'Ivrea	516	1859	5	19
+Borgo d'Ale	350	2052	5	19
+Borgiallo	418	1670	4	19
+Borgaro Torinese	151	1655	6	19
+Bolzano Novarese	763	2442	5	19
+Bollengo	472	1941	5	19
+Boffalora Sopra Ticino	467	2831	6	14
+Boccioleto	830	2113	3	19
+Bionaz	874	1423	3	1
+Bioglio-Portula-Andrè	615	2136	4	19
+Biella	563	2058	7	19
+Bianzè	308	2122	5	19
+Biandronno	813	2709	5	14
+Biandrate	453	2464	5	19
+Beura	1080	2298	5	19
+Besozzo	849	2665	6	14
+Besnate	699	2767	6	14
+Besate	313	2970	5	14
+Besano	889	2891	5	14
+Berzano di San Pietro	94	1954	4	19
+Bernate Ticino	479	2818	5	14
+Benna	515	2124	5	19
+Bellinzago Novarese	569	2643	6	19
+Belgirate	841	2571	4	19
+Beinasco	25	1586	6	19
+Baveno	908	2500	6	19
+Bastida de' Dossi	40	2922	4	14
+Bassignana	1	2733	5	19
+Bareggio	479	2998	6	14
+Bardonecchia	75	699	5	19
+Bard	609	1745	3	1
+Barbania	291	1634	5	19
+Balzola	184	2403	5	19
+Balocco	456	2281	3	19
+Balmuccia	819	2141	3	19
+Balme	302	1219	3	19
+Baldissero Torinese	68	1813	5	19
+Balangero	270	1519	5	19
+Baceno	1261	2319	4	19
+Azzate	778	2794	6	14
+Azeglio	423	1992	5	19
+Aymavilles	701	1247	5	1
+Avigliana	80	1396	6	19
+Arvier	702	1163	5	1
+Arsago Seprio	688	2735	6	14
+Arona	759	2557	6	19
+Arola	809	2358	4	19
+Armeno	821	2446	5	19
+Arluno	503	2942	6	14
+Arignano	40	1902	4	19
+Arconate	541	2849	6	14
+Arborio	496	2388	5	19
+Appiano Gentile	735	2981	6	14
+Aosta	738	1317	7	1
+Anzola d'Ossola	989	2345	4	19
+Bannio	984	2146	4	19
+Antronapiana	1061	2115	4	19
+Antey-Saint-Andrè	806	1587	4	1
+Angera	776	2579	6	14
+Andrate	526	1881	4	19
+Andorno Cacciorna	611	2056	5	19
+Andezeno	34	1866	5	19
+Ameno	789	2440	4	19
+Alpignano	93	1524	6	19
+Alpette	409	1578	4	19
+Almese-Rivera	119	1401	6	19
+Alice Superiore	461	1779	4	19
+Alice Castello	369	2073	5	19
+Alfiano Natta	49	2207	4	19
+Albonese	293	2706	4	14
+Albizzate	727	2803	6	14
+Albiano d'Ivrea	434	1948	5	19
+Albano Vercellese	426	2381	4	19
+Alagna Valsesia	852	1938	4	19
+Alagna	169	2889	5	14
+Ala di Stura	315	1303	4	19
+Ailoche	698	2221	3	19
+Agrano	846	2415	4	19
+Agliè	368	1768	5	19
+Abbiategrasso	398	2917	7	14
+Viganella	1052	2194	3	19
+Verbania	921	2552	7	19
+Cardano al Campo	649	2769	6	14
+Cassano Magnago	672	2827	7	14
+Arcisate	856	2868	6	14
+Pino Torinese	40	1777	6	19
+Brozolo	117	2072	4	19
+Coassolo Torinese	298	1460	5	19
+Mompantero	147	1043	4	19
+Capriglio	4	2009	3	19
+Roure	2	1132	5	19
+San Raffaele Cimena	147	1849	5	19
+Traves	268	1431	4	19
+Val della Torre	155	1445	5	19
+Corsione	1	2145	3	19
+Verrua Savoia	157	2092	5	19
+Piovà Massaia	55	2050	4	19
+Robella	102	2102	3	19
+Agrate Conturbia	675	2560	5	19
+Cella Monte	74	2392	4	19
+Conzano	20	2456	4	19
+Saint-Denis	753	1555	3	1
+Verrayes	763	1535	4	1
+Passerano Marmorito	56	2019	4	19
+Castelletto Merli	74	2240	4	19
+Cerrina	121	2214	4	19
+Coniolo Bricco	148	2371	4	19
+Lozza	776	2858	5	14
+Malgesso	828	2676	5	14
+Masciago Primo	918	2781	4	14
+Mesenzana	952	2765	5	14
+Montegrino Valtravaglia	974	2767	4	14
+Orino	881	2716	5	14
+Saltrio	873	2924	5	14
+Drezzo	815	2995	5	14
+Odalengo Piccolo	72	2206	4	19
+San Giorgio Monferrato	107	2416	5	19
+Bizzarone	834	2943	5	14
+Carbonate	685	2938	5	14
+Castelnuovo Bozzente	765	2944	5	14
+Ayas	815	1689	5	1
+Challand-Saint-Anselme	715	1735	4	1
+Challand-Saint-Victor	690	1705	4	1
+Chamois	839	1619	3	1
+Champorcher	624	1622	4	1
+Petit Fenis	751	1464	3	1
+Introd	693	1182	4	1
+Bodio Lomnago	789	2751	5	14
+Brezzo di Bedero	978	2717	5	14
+Cadegliano-Viconago	959	2843	5	14
+Castelveccana	948	2666	5	14
+Solbiate	790	2933	5	14
+Veniano	716	2985	5	14
+Gornate Olona	742	2860	5	14
+Oggiona con Santo Stefano	704	2817	6	14
+Veddasca	1071	2799	4	14
+Beregazzo con Figliaro	781	2944	5	14
+Faloppio	810	2964	5	14
+Velezzo Lomellina	163	2737	3	14
+Frazione Chiesa	694	2212	3	19
+Callabiana - Chiesa	631	2097	3	19
+Pontey	739	1588	4	1
+Rhemes-Saint-Georges	652	1154	4	1
+Saint-Christophe	754	1347	5	1
+Saint Marcel	731	1448	5	1
+Saint-Nicolas	717	1167	4	1
+Ville Sur Sarre	733	1259	3	1
+Valsavarenche	592	1210	4	1
+Valtournenche	876	1624	5	1
+Camandona	644	2100	4	19
+Cerreto Castello	564	2161	4	19
+Curino	627	2236	4	19
+Mezzana Mortigliengo	627	2190	4	19
+Selve Marcone	620	2087	3	19
+Soprana	639	2199	5	19
+Vallanzengo	603	2150	4	19
+Veglio	641	2114	4	19
+Antrona Schieranco	1060	2115	4	19
+Brovello-Carpugnino	842	2532	4	19
+Calasca-Castiglione	1021	2215	5	19
+Cavaglio-Spoccia	1071	2631	4	19
+Madonna del Sasso	792	2370	4	19
+Montescheno	1067	2232	4	19
+Oggebbio	991	2647	5	19
+San Bernardino Verbano	956	2519	5	19
+Valstrona	908	2343	5	19
+Albugnano	78	1971	4	19
+Molino dei Torti	24	2894	4	19
+Mombello Monferrato	133	2250	4	19
+Moncestino	155	2161	3	19
+Odalengo Grande	109	2167	3	19
+Olivola	37	2368	3	19
+Ponzano Monferrato	85	2266	4	19
+Rosignano Monferrato	81	2400	4	19
+Solonghello	129	2283	3	19
+Treville	97	2360	4	19
+Arnad	647	1717	5	1
+Fontainemore	647	1860	3	1
+Hone	614	1739	5	1
+Agra	1037	2768	4	14
+Azzio	885	2709	5	14
+Barasso	840	2757	5	14
+Bedero Valcuvia	911	2796	4	14
+Brenta	894	2684	5	14
+Brusimpiano	945	2890	5	14
+Caronno Varesino	736	2832	6	14
+Castello Cabiaglio	894	2758	4	14
+Clivio	863	2931	5	14
+Cuasso al Monte	915	2879	4	14
+Cugliate-Fabiasco	946	2819	5	14
+Cunardo	934	2808	5	14
+Daverio	778	2773	5	14
+Duno	914	2738	4	14
+Gorla Minore	641	2903	6	14
+Jerago Con Orago	705	2796	6	14
+Leggiuno	876	2621	5	14
+Varano Borghi	774	2704	5	14
+Fenegrò	702	3000	5	14
+Cassinetta di Lugagnano	422	2906	5	14
+Mesero	502	2855	6	14
+San Vittore Olona	586	2941	6	14
+Borgo San Siro	235	2913	4	14
+Frascarolo	47	2682	5	14
+Bairo	386	1755	4	19
+Baldissero Canavese	410	1744	4	19
+Villadeati	72	2168	4	19
+Villamiroglio	135	2171	3	19
+Allein	807	1273	3	1
+Avise	709	1140	3	1
+Donnas	603	1775	5	1
+Doues	819	1306	3	1
+Gignod	780	1296	4	1
+Jovencan	715	1273	4	1
+Nus	740	1467	5	1
+Ollomont	850	1311	3	1
+Perloz	614	1808	3	1
+Pont-Bozet	607	1686	3	1
+Valgrisenche	630	1064	3	1
+Villeneuve	702	1207	4	1
+Bardello	836	2697	5	14
+Bisuschio	871	2868	6	14
+Bregano	826	2688	5	14
+Brunello	765	2795	5	14
+Buguggiate	782	2811	5	14
+Cadrezzate	799	2643	5	14
+Cantello	822	2896	5	14
+Casale Litta	768	2741	5	14
+Cazzago Brabbia	796	2735	5	14
+Cremenaga	989	2803	5	14
+Crosio della Valle	760	2770	4	14
+Cuveglio	906	2733	5	14
+Cuvio	896	2734	5	14
+Ferrera di Varese	933	2789	4	14
+Galliate Lombardo	785	2770	5	14
+Germignaga	991	2724	5	14
+Grantola	949	2774	5	14
+Inarzo	786	2736	5	14
+Luvinate	840	2772	5	14
+Marchirolo	948	2833	5	14
+Monvalle	858	2631	5	14
+Morazzone	764	2828	6	14
+Sangiano	875	2633	5	14
+Albiolo	806	2939	5	14
+Limido Comasco	689	2980	5	14
+Albairate	420	2937	6	14
+San Giorgio Su Legnano	574	2914	6	14
+Zelo Surrigone	388	2985	5	14
+Castello d'Agogna	235	2687	5	14
+Nicorvo	286	2668	4	14
+Villa Biscossi	91	2787	3	14
+Chiesanuova	417	1656	3	19
+Chiusa di San Michele	104	1327	5	19
+Ciconio	330	1759	4	19
+Colleretto Castelnuovo	422	1680	4	19
+Colleretto Giacosa	433	1799	4	19
+Cossano Canavese	388	1992	4	19
+Fiorano Canavese	468	1834	5	19
+Givoletto	162	1496	5	19
+Grosso	256	1557	5	19
+Pratiglione	353	1596	4	19
+Ribordone	433	1502	2	19
+Salerano Canavese	458	1851	4	19
+San Didero	135	1213	4	19
+Pila	770	2081	3	19
+Rossa	833	2124	3	19
+Salasco	326	2264	4	19
+Bogogno	663	2535	5	19
+Briona	542	2480	5	19
+Colazza	793	2500	4	19
+Comignago	715	2564	5	19
+Soriso	740	2410	4	19
+Veruno	689	2529	5	19
+Donato	526	1910	4	19
+Magnano	463	2003	4	19
+Piatto	590	2135	4	19
+Ronco Biellese	578	2091	5	19
+Sagliano Micca	626	2043	5	19
+Sostegno	653	2270	4	19
+Tavigliano	622	2052	5	19
+Valdengo	567	2138	5	19
+Villanova Biellese	482	2194	3	19
+Arizzano	957	2583	5	19
+Aurano	1000	2588	3	19
+Cambiasca	962	2545	5	19
+Quarna Sotto	869	2363	4	19
+Seppiana	1058	2217	4	19
+Vignone	961	2564	5	19
+Villette	1132	2534	4	19
+Bruzolo	141	1195	5	19
+Cafasse	249	1519	5	19
+Castiglione Torinese	119	1807	6	19
+Chianocco	149	1170	4	19
+Chiaverano	499	1903	5	19
+Giaglione	139	1015	4	19
+Gravere	125	1018	4	19
+Issiglio	446	1753	4	19
+La Cassa	180	1516	5	19
+Levone	317	1606	4	19
+Lugnacco	445	1782	4	19
+Lusigliè	318	1765	4	19
+Mattie	118	1115	4	19
+Meugliano	490	1779	3	19
+Mombello di Torino	46	1921	4	19
+Monastero di Lanzo	302	1440	3	19
+Moncenisio	204	985	3	19
+Montaldo Torinese	65	1850	4	19
+Pecco	452	1777	4	19
+Perosa Canavese	397	1831	4	19
+Pertusio	356	1642	4	19
+Piverone	446	2007	5	19
+Rivarossa	250	1720	5	19
+Rosta	68	1465	6	19
+Rueglio	468	1755	4	19
+San Carlo Canavese	245	1606	5	19
+San Colombano Belmonte	382	1621	4	19
+Strambinello	423	1770	4	19
+Usseaux	49	1029	3	19
+Vallo Torinese	224	1496	5	19
+Villanova Canavese	244	1552	5	19
+Vische	336	1945	5	19
+Asigliano Vercellese	261	2409	5	19
+Caresanablot	357	2392	5	19
+San Giacomo Vercellese	498	2327	4	19
+Cervatto	883	2162	2	19
+Rassa	768	2012	3	19
+Riva Valdobbia	831	1957	4	19
+Scopa	793	2114	4	19
+Vocca	833	2196	3	19
+Barengo	576	2514	5	19
+Boca	679	2409	5	19
+Casalbeltrame	438	2467	5	19
+Cavaglietto	602	2502	4	19
+Cavaglio D'Agogna	613	2486	5	19
+Cureggio	675	2460	5	19
+Dormelletto	736	2567	5	19
+Gargallo	729	2425	5	19
+Maggiora	689	2422	5	19
+Mandello Vitta	496	2460	4	19
+Miasino	802	2430	4	19
+Nibbiola	372	2657	5	19
+Pisano	796	2515	4	19
+Aramengo	101	2000	3	19
+Buttigliera d'Asti	22	1951	5	19
+Cerreto d'Asti	52	2035	4	19
+Frinco	4	2172	4	19
+Moransengo	115	2025	3	19
+Penango	33	2252	4	19
+Pino d'Asti	57	1986	4	19
+Tonengo	118	2002	3	19
+Viale	0	2050	4	19
+Alzano Scrivia	18	2881	4	19
+Camagna Monferrato	18	2430	4	19
+Crevoladossola	1149	2297	6	19
+Germagno	893	2388	4	19
+Loreglia	907	2371	3	19
+Casapinta	616	2196	4	19
+Castelletto Cervo	521	2225	4	19
+Dorzano	426	2099	4	19
+Gifflenga	493	2232	2	19
+Miagliano	613	2045	4	19
+Muzzano	561	1989	4	19
+Ponderano	538	2056	5	19
+Quaregna	581	2164	5	19
+Roppolo	421	2070	4	19
+Rosazza	676	1977	3	19
+Ternengo	589	2114	4	19
+Viverone	427	2049	5	19
+Zubiena	493	1996	4	19
+Zumaglia	594	2089	4	19
+Bee	963	2575	4	19
+Caprezzo	982	2563	4	19
+Ceppo Morelli	971	2067	4	19
+Cossogno	964	2510	4	19
+Gurro	1085	2568	4	19
+Intragna	995	2574	3	19
+Massiola	912	2320	3	19
+Montecrestese	1164	2326	3	19
+Nonio	846	2378	4	19
+Premia	1268	2338	4	19
+Toceno	1145	2469	5	19
+Trasquera	1213	2213	4	19
+Trontano	1122	2333	4	19
+Casciago	832	2783	6	14
+Cassano Valcuvia	932	2768	4	14
+Binago	782	2922	6	14
+Cagno	811	2917	5	14
+Rodero	824	2915	5	14
+Ronago	832	2984	5	14
+Valmorea	815	2931	5	14
+Ceretto Lomellina	245	2672	4	14
+Galliavola	98	2819	4	14
+Banchette	454	1856	5	19
+Barone Canavese	326	1873	4	19
+Maglione	347	2013	4	19
+Marentino	54	1876	5	19
+Meana di Susa	122	1065	4	19
+Mezzenile	295	1396	4	19
+San Sebastiano da Po	168	1957	4	19
+Torrazza Piemonte	215	1977	5	19
+Torre Canavese	392	1760	4	19
+Trausella	490	1763	3	19
+Vaie	102	1289	5	19
+Varisella	208	1484	4	19
+Vialfrè	381	1818	4	19
+Vidracco	431	1757	4	19
+Villarbasse	45	1468	5	19
+Villar Dora	115	1384	5	19
+Civiasco	808	2294	4	19
+Guardabosone	702	2249	4	19
+Moncrivello	332	1996	5	19
+Garbagna Novarese	389	2661	5	19
+Gattico	707	2520	5	19
+Massino Visconti	824	2541	5	19
+Nebbiuno	808	2526	5	19
+Oleggio Castello	749	2527	5	19
+Pettenasco	817	2407	5	19
+Mosso	650	2138	5	19
+Cavagnolo	152	2049	5	19
+Feriolo	930	2479	5	19
+Lisanza	739	2599	5	14
+Monasterolo	235	1508	5	19
+Fondotoce	946	2492	4	19
+Gerbole	1	1507	6	19
+Bolladello-Peveranza	686	2845	6	14
+Ceresane-Curanuova	524	2007	5	19
+Ferriera	84	1430	5	19
+Chef-Lieu	751	1354	5	1
+Cantalupo	578	2983	5	14
+Gaggino	808	2964	5	14
+Fornaci	28	1599	5	19
+Gerbido	44	1614	5	19
+Montan-Angelin-Arensod	728	1276	5	1
+Saint Maurice	718	1255	5	1
+Bodio	790	2751	5	14
+Pomaretto	152	2047	5	19
+Tonengo-Casale	286	1940	5	19
+Pasta	11	1552	5	19
+Piana San Raffaele	153	1850	5	19
+Montelera	154	1443	5	19
+Drubiaglio-Grangia	96	1419	5	19
+Gabbio-Cereda-Ramate	910	2421	5	19
+Baratte	112	1236	5	19
+Savonera	114	1615	5	19
+Castello	950	2676	5	14
+Villair-Amerique	748	1390	5	1
+Brenno Useria	861	2878	5	14
+Torrion Quartara	418	2615	5	19
+Borgo Melano	16	1577	5	19
+Cuasso al Piano	895	2880	5	14
+Fénis	735	1495	5	1
+Vergnasco	488	2086	5	19
+Baraggia	855	2909	5	14
+Camnago-Boscone	805	2979	5	14
+Mantegazza	509	2973	5	14
+Figliaro	780	2945	5	14
+Tetti Neirotti	53	1541	5	19
+Cerello-Battuello	447	2931	5	14
+Monte	715	2822	5	14
+Casone	498	2876	5	14
+Furato	515	2881	5	14
+Casate	492	2828	5	14
+Cimbro	736	2720	5	14
+Cascina Elisa	604	2800	5	14
+Agrate	675	2561	5	19
+San Maurizio	603	2287	5	19
+La Place	654	1684	5	1
+Beregazzo	770	2959	5	14
+Paquier	879	1626	5	1
+Rovate	710	2846	5	14
+Calcinate del Pesce	816	2763	5	14
+Villadosia	750	2728	5	14
+Livera	612	2106	5	19
+Plan Felinaz-Felinaz	727	1334	5	1
+Novaretto	118	1355	5	19
+Crocemosso	644	2154	5	19
+Massina	645	2974	5	14
+Cerone	399	1892	5	19
+Cascina Restelli	681	2989	5	14
+San Pietro	5	1765	5	19
+Casterno	430	2870	5	14
+Montonate	747	2773	5	14
+Cascine Maggio	759	2812	5	14
+Rogorotto	506	2969	5	14
+Olimpia	126	1730	5	19
+Pontepietra	43	1319	5	19
+Castellazzo	474	2944	5	14
+Remondò	240	2804	5	14
+Gaggiolo	838	2910	5	14
+Poppino	1014	2765	5	14
+Maddalena	662	2684	5	14
+Baraggione	648	2499	5	19
+Pontetto-Roldo	1152	2321	5	19
+Caldana	871	2692	5	14
+San Macario	609	2774	5	14
+Capovilla-Castello	595	2197	5	19
+Sant'Antonino	252	2049	5	19
+San Bernardino	36	1397	5	19
+Croppo	1114	2309	5	19
+Concagno	799	2910	4	14
+Borgo Revel	193	2022	4	19
+Are	285	1893	4	19
+Baraggia	619	2519	4	19
+Coarezza	681	2645	4	14
+Neyran-Etabloz	732	1414	4	1
+Pont Suaz-Ampaillant	727	1319	4	1
+Grangia	142	1163	4	19
+Bedero	978	2719	4	14
+Cascinazza	417	2885	4	14
+Benne	290	1552	4	19
+Giardino-Botto	654	2161	4	19
+Lassolaz	739	1589	4	1
+San Giorgio	108	2414	4	19
+Gornate Superiore	754	2861	4	14
+Berriat	707	1676	4	1
+Revislate	693	2553	4	19
+Malanghero	201	1662	4	19
+Corbiglia	49	1493	4	19
+Porossan	756	1327	4	1
+Cavagnano	905	2871	4	14
+Fornaci	595	2609	4	19
+Variney Chez Roncoz	769	1311	4	1
+Boschetto	234	1905	4	19
+Colmegna	1027	2756	4	14
+Vigellio	461	2115	4	19
+Dagnente	782	2535	4	19
+Sant'Eusebio	593	2274	4	19
+Arpuilles	754	1306	4	1
+Bieno	952	2512	4	19
+Piano	964	2753	4	14
+Chantignan	749	1411	4	1
+Ghevio	782	2503	4	19
+Gonte	995	2650	4	19
+Fontanella-Ozino	620	2169	4	19
+Plan d'Introd	692	1183	4	1
+La Villa	267	1431	4	19
+San Giuseppe	147	1043	4	19
+Coassolo	298	1461	4	19
+Lanvario	640	2199	4	19
+Santino	956	2519	4	19
+Villa-Nabian	690	1705	4	1
+Quincod	715	1735	4	1
+Antagnod	815	1689	4	1
+Valentino	156	2094	4	19
+Borgo	639	2115	4	19
+Mongnod	805	1568	4	1
+Brovello	842	2532	4	19
+Barquedo	743	2496	4	19
+Saint-Rhémy	836	1184	2	1
+Vauda Canavese Superiore	279	1619	5	19
+Castellazzo de' Barzi	443	2899	5	14
+Valle Cerrina	115	2212	4	19
+Mappano	148	1708	6	19

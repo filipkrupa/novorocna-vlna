@@ -1,0 +1,6 @@
+Amazonas	Rondônia
+Porto Velho	238	2096	9	1
+Lábrea	1736	1204	7	0
+Humaitá	1483	2969	7	0
+Canutama	2466	1617	6	0
+Candeias do Jamari	190	2304	7	1

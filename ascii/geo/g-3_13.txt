@@ -1,0 +1,18 @@
+Dar es Salaam Region	Lindi	Pwani	Zanzibar Central/South	Zanzibar Urban/West
+Zanzibar	2836	198	9	4
+Vikindu	1993	298	7	2
+Sokoni	2567	550	7	3
+Nganane	2600	550	5	3
+Mkuranga	1882	208	7	2
+Mbumi	1094	210	6	2
+Mapinga	2400	67	7	2
+Mahonda	2550	467	6	3
+Koani Ndogo	2867	283	5	3
+Koani	2867	283	5	3
+Kisarawe	2100	67	6	2
+Kilwa Masoko	75	513	7	1
+Kilindoni	1086	662	7	2
+Dar es Salaam	2177	270	9	0
+Bungu	1366	58	7	2
+Bububu	2900	217	6	4
+Mwandege	2024	289	7	2

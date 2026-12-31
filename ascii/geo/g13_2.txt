@@ -1,0 +1,252 @@
+Corsica	Sardinia
+Sartène	2617	2983	5	0
+Propriano	2676	2904	5	0
+Pietrosella	2836	2846	5	0
+Petreto	2783	2981	4	0
+Olmeto	2717	2918	5	0
+Grosseto-Prugna	2871	2964	5	0
+Cuttoli-Corticchiato	2983	2917	5	0
+Coti-Chiavari	2773	2771	4	0
+Cauro	2918	2915	5	0
+Albitreccia	2863	2943	5	0
+Alata	2976	2742	5	0
+Ajaccio	2919	2738	7	0
+Afa	2984	2798	5	0
+Zerfaliu	961	2710	5	1
+Zeddiani	989	2596	5	1
+Villaurbana	885	2778	5	1
+Villaspeciosa	311	2926	5	1
+Villasor	381	2943	6	1
+Villanova Truschedu	988	2752	4	1
+Villanovaforru	632	2870	4	1
+Villamassargia	275	2641	5	1
+Villamar	619	2959	5	1
+Villacidro	457	2741	6	1
+Vallermosa	364	2796	5	1
+Uta	292	2952	6	1
+Ussaramanna	693	2908	4	1
+Usellus	808	2852	4	1
+Uras	698	2701	5	1
+Turri	705	2917	4	1
+Tuili	715	2960	5	1
+Tratalias	103	2579	5	1
+Tramatza	1003	2649	5	1
+Terralba	721	2635	6	1
+Solarussa	955	2674	5	1
+Solanas	930	2553	5	1
+Siris	712	2775	4	1
+Sini	754	2905	4	1
+Simaxis	930	2690	5	1
+Simala	721	2828	4	1
+Siliqua	301	2806	5	1
+Silì	918	2622	5	1
+Siddi	673	2888	4	1
+Siapiccia	928	2763	4	1
+Siamanna	919	2762	5	1
+Siamaggiore	950	2635	4	1
+Setzu	723	2940	4	1
+Serrenti	493	2977	6	1
+Serramanna	423	2922	6	1
+Senis	823	2939	4	1
+Segariu	564	2982	5	1
+Sardara	615	2821	6	1
+Sant'Antioco	70	2452	6	1
+Sant'Anna Arresi	6	2642	5	1
+Santa Giusta	881	2609	6	1
+Santadi	94	2713	5	1
+Villa San Pietro	36	2997	5	1
+San Nicolò d'Arcidano	684	2644	5	1
+Sanluri	562	2900	6	1
+San Giovanni Suergiu	110	2520	5	1
+San Gavino Monreale	550	2791	6	1
+Samugheo	949	2942	5	1
+Samassi	482	2905	6	1
+Ruinas	906	2897	4	1
+Riola Sardo	994	2541	5	1
+Portoscuso	207	2381	6	1
+Pompu	725	2796	4	1
+Piscinas	74	2666	5	1
+Perdaxius	160	2611	5	1
+Pauli Arbarei	662	2922	4	1
+Pau	792	2802	4	1
+Paringianu	174	2430	4	1
+Palmas Arborea	877	2644	5	1
+Pabillonis	592	2721	5	1
+Oristano	904	2593	7	1
+Albagiara	787	2862	4	1
+Nuxis	155	2740	5	1
+Nureci	823	2975	4	1
+Nuraxinieddu	938	2599	5	1
+Nurachi	975	2540	5	1
+Narcao	167	2675	5	1
+Musei	302	2666	5	1
+Morgongiori	746	2770	5	1
+Mogoro	684	2777	6	1
+Mogorella	864	2859	4	1
+Matzaccara	132	2453	4	1
+Masullas	700	2784	5	1
+Masainas	50	2629	5	1
+Marrubiu	751	2638	6	1
+Lunamatrona	649	2900	5	1
+Las Plassas	680	2984	4	1
+Iglesias	309	2537	7	1
+Guspini	540	2635	6	1
+Gonnostramatza	683	2833	5	1
+Gonnosnò	761	2871	5	1
+Gonnosfanadiga	494	2662	6	1
+Gonnoscodina	700	2836	4	1
+Gonnesa	265	2470	6	1
+Giba	72	2636	5	1
+Genuri	743	2924	4	1
+Furtei	563	2948	5	1
+Fordongianus	994	2810	5	1
+Fluminimaggiore	439	2498	5	1
+Donigala Fenugheddu	935	2573	5	1
+Domusnovas	324	2649	6	1
+Decimoputzu	335	2914	6	1
+Decimomannu	310	2970	6	1
+Curcuris	746	2832	4	1
+Collinas	641	2840	5	1
+Carloforte	141	2304	6	1
+Carbonia	165	2521	7	1
+Capoterra	175	2972	6	1
+Calasetta	107	2368	5	1
+Cabras	929	2532	6	1
+Buggerru	398	2402	5	1
+Baressa	713	2875	5	1
+Barbusi	202	2508	4	1
+Baratili San Pietro	992	2556	5	1
+Baradili	722	2897	3	1
+Villa Verde	796	2821	4	1
+Bacu Abis	243	2465	5	1
+Asuni	871	2946	4	1
+Assolo	809	2919	4	1
+Assemini	291	2999	7	1
+Arbus	526	2600	6	1
+Arborea	773	2581	5	1
+Allai	957	2864	4	1
+Ales	768	2815	5	1
+Villanova Monteleone	1503	2471	5	1
+Usini	1664	2539	6	1
+Uri	1638	2489	5	1
+Ulà Tirso	1046	2903	4	1
+Tula	1732	2984	5	1
+Trinità d'Agultu e Vignola	1984	2916	5	1
+Tresnuraghes	1252	2521	5	1
+Torralba	1513	2765	5	1
+Tissi	1678	2561	5	1
+Tinnura	1269	2548	4	1
+Thiesi	1524	2720	5	1
+Tadasuni	1110	2884	4	1
+Suni	1281	2549	5	1
+Stintino	1952	2220	5	1
+Sorso	1799	2576	6	1
+Sorradile	1106	2932	4	1
+Soddì	1130	2878	3	1
+Sindia	1295	2657	5	1
+Siligo	1575	2728	5	1
+Silanus	1287	2892	5	1
+Sennori	1788	2593	6	1
+Sennariolo	1212	2556	4	1
+Seneghe	1081	2614	5	1
+Semestene	1398	2725	4	1
+Sedini	1853	2817	5	1
+Sedilo	1173	2920	5	1
+Scano di Montiferro	1215	2587	5	1
+Sassari	1726	2556	7	1
+San Vero Milis	1014	2598	5	1
+Santu Lussurgiu	1141	2655	5	1
+Santa Maria Coghinas	1904	2864	5	1
+Sagama	1262	2578	4	1
+Romana	1484	2586	4	1
+Putifigari	1561	2461	5	1
+Pozzomaggiore	1398	2659	5	1
+Porto Torres	1834	2405	7	1
+Ploaghe	1671	2750	6	1
+Perfugas	1832	2884	5	1
+Paulilatino	1085	2764	5	1
+Padria	1396	2630	4	1
+Ossi	1675	2593	6	1
+Osilo	1743	2671	5	1
+Ortueri	1035	2986	5	1
+Olmedo	1652	2380	5	1
+Nulvi	1784	2744	5	1
+Nughedu Santa Vittoria	1101	2952	4	1
+Norbello	1135	2832	5	1
+Noragugume	1224	2920	4	1
+Neoneli	1065	2947	4	1
+Narbolia	1048	2576	5	1
+Muros	1679	2618	5	1
+Mores	1547	2833	5	1
+Montresta	1374	2500	4	1
+Monteleone Rocca Doria	1472	2561	3	1
+Modolo	1275	2530	4	1
+Milis	1050	2637	5	1
+Martis	1778	2809	4	1
+Mara	1410	2637	4	1
+Magomadas	1263	2523	4	1
+Macomer	1262	2767	6	1
+Lei	1306	2919	4	1
+Laerru	1817	2836	5	1
+Ittiri	1592	2570	6	1
+Ittireddu	1544	2901	4	1
+Giave	1452	2752	4	1
+Ghilarza	1121	2836	6	1
+Flussio	1265	2538	4	1
+Florinas	1649	2665	5	1
+Fertilia	1594	2282	5	1
+Erula	1792	2944	4	1
+Dualchi	1229	2897	4	1
+Cuglieri	1188	2568	5	1
+Cossoine	1431	2716	5	1
+Codrongianos	1656	2681	5	1
+Codaruina	1928	2824	5	1
+Chiaramonti	1748	2821	5	1
+Cheremule	1505	2726	4	1
+Castelsardo	1913	2715	6	1
+Cargeghe	1669	2615	4	1
+Busachi	1034	2888	5	1
+Burgos	1391	2996	5	1
+Bulzi	1847	2830	4	1
+Bosa	1299	2498	6	1
+Borutta	1522	2744	4	1
+Bortigali	1283	2839	5	1
+Borore	1216	2804	5	1
+Boroneddu	1113	2870	4	1
+Bonorva	1418	2768	5	1
+Bonnanaro	1533	2764	5	1
+Bonarcado	1098	2655	5	1
+Bolotana	1324	2961	5	1
+Birori	1266	2816	4	1
+Bidonì	1113	2936	4	1
+Bessude	1554	2728	4	1
+Bauladu	1021	2672	4	1
+Banari	1571	2701	4	1
+Badesi	1965	2882	5	1
+Ardauli	1084	2912	5	1
+Ardara	1621	2810	4	1
+Alghero	1560	2320	7	1
+Aidomaggiore	1171	2857	4	1
+Abbasanta	1128	2818	5	1
+Li Punti-San Giovanni	1763	2489	6	1
+Tergu	1867	2715	4	1
+Valledoria	1929	2823	5	1
+Villaperuccio	112	2670	5	1
+Villa Sant'Antonio	859	2902	4	1
+Esporlatu	1385	2990	4	1
+Viddalba	1913	2890	5	1
+Ollastra	951	2734	5	1
+Trinità d'Agultu	1986	2914	5	1
+Nebida	314	2438	5	1
+La Muddizza	1910	2801	4	1
+Lu Bagnu	1902	2686	5	1
+Cortoghiana	212	2465	5	1
+Poggio dei Pini	147	2971	5	1
+Ottava	1785	2475	5	1
+San Nicola	1611	2988	5	1
+Bancali	1735	2463	5	1
+Riomurtas	180	2706	4	1
+Tanca Marchese	740	2607	4	1
+Coop. Cento	138	2995	4	1
+Is Urigus	135	2495	4	1
+Nuraxi Figus	223	2433	4	1

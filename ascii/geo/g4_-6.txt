@@ -1,0 +1,214 @@
+	Banjul	Cacheu	Central River	Dakar	Diourbel Region	Fatick	Kaffrine	Kaolack	Kolda	Lower River	North Bank	Oio	Sédhiou	Thies	Western	Ziguinchor
+Old Yundum	1363	1314	6	15
+Yundum	1346	1327	6	15
+Yallal	1550	2300	4	11
+Wurokang	1383	2183	4	10
+Wellingara Ba	1417	2600	5	10
+Welingara	1404	1326	7	15
+Tujering	1319	1215	6	15
+Toniataba	1433	2417	5	10
+Tankular	1418	1963	5	10
+Tanji	1350	1211	6	15
+Tambana	1505	1826	5	11
+Sutukung	1467	2733	5	10
+Sukuta	1533	2800	4	10
+Sukuta	1410	1292	7	15
+Somita	1206	1694	5	15
+Soma	1433	2467	6	10
+Sintet	1233	2183	5	15
+Sinchu Balla	1600	2967	6	3
+Si Kunda	1433	2433	5	10
+Sifoe	1184	1302	6	15
+Sibito	1383	2267	4	10
+Serekunda	1438	1322	8	1
+Sara Kunda	1533	2583	5	11
+Sanyang	1268	1240	6	15
+Sankwia	1467	2483	5	10
+Sankandi	1300	2167	4	10
+Sanchaba	1422	1290	7	15
+Sami	1583	2800	5	3
+Sambang	1533	2667	5	3
+Salikene	1483	2033	5	11
+Saba	1516	1951	5	11
+Pateh Sam	1617	2933	5	3
+Pakali Nding	1467	2450	5	10
+Old Jeswang	1459	1337	6	1
+No Kunda	1567	2167	5	11
+Nioro	1350	2250	5	10
+Nema Kunku	1250	2117	7	15
+Medina Kanuma	1493	1477	5	11
+Mayork	1233	2033	4	15
+Massembe	1417	2367	5	10
+Mansa Konko	1443	2464	5	10
+Manjai Kunda	1445	1297	7	1
+Mandinari	1373	1397	6	15
+Madina	1500	2750	4	10
+Latri Sabiji	1413	1321	6	15
+Lamin	1352	1566	7	11
+Kunkujang	1390	1327	7	15
+Kumbijae	1533	2567	4	11
+Kuli Kunda	1333	2083	4	10
+Kotu	1459	1295	7	1
+Konti Kunda Niji	1567	2217	5	11
+Kololi	1450	1283	6	15
+Kinteh Kunda	1507	1933	4	11
+Kerewan	1490	1911	6	11
+Keneba	1329	1985	5	10
+Katchang	1500	2250	5	11
+Katamina	1550	2717	4	3
+Kartung	1095	1238	6	15
+Karantaba	1667	2967	5	3
+Karantaba	1433	2483	5	10
+Kanifing	1446	1326	6	1
+Kalagi	1249	2164	5	15
+Kaimbujae NDing	1285	1379	6	15
+Kaiaf	1400	2383	5	10
+Jiroff	1417	2300	4	10
+Jiffin	1417	2417	5	10
+Jifarong	1300	2133	5	10
+Jeriko	1583	2333	4	11
+Jenoi	1483	2433	5	10
+Jassong	1400	2683	5	10
+Jarrol	1244	2155	5	15
+Jarreng	1617	2817	5	3
+Janneh Kunda	1380	1862	5	10
+Jamisa	1417	1283	6	15
+Jambanjali	1280	1271	6	15
+Jali	1350	2033	5	10
+India	1567	2250	4	11
+Gunjur	1523	1972	5	11
+Gunjur	1202	1266	7	15
+Ghana Town	1384	1234	5	15
+Fass	1800	2933	5	3
+Farafenni	1567	2400	7	11
+Faji Kunda	1418	1333	7	15
+Essau	1484	1465	6	11
+Dumbutu	1350	2167	5	10
+Dongoro Ba	1383	2717	4	10
+Dobo	1550	2033	4	11
+Djalabango	1281	1321	6	15
+Dippa Kunda	1440	1313	7	1
+Diganteh	1367	2567	4	10
+Daru Rilwan	1550	2017	5	11
+Dankunku	1567	2683	5	3
+Chilla	1550	1717	5	11
+Bwiam	1235	1914	6	15
+Busumbala	1339	1312	7	15
+Bureng	1417	2717	5	10
+Buniadu	1550	2667	5	3
+Bulok	1177	1584	5	15
+Buiba Mandinka	1433	2550	4	10
+Brufut	1389	1250	7	15
+Brikama	1271	1351	7	15
+Bijilo	1418	1270	6	15
+Bati Ndar	1700	2800	5	3
+Barra	1483	1454	6	11
+Baro Kunda	1483	2733	5	10
+Bantang Killing	1583	2300	5	11
+Banjul NDing	1373	1343	6	15
+Banjul	1453	1422	7	1
+Bambali	1483	2667	5	11
+Bakoti	1430	1302	7	15
+Bakau	1478	1318	7	1
+Bajana	1317	2117	5	10
+Amdalai	1432	1277	5	15
+Albadarr	1334	1613	5	11
+Abuko	1404	1344	6	15
+Kerr Serign	1432	1280	6	15
+Bakau Wasulun	1484	1331	6	0
+New Jeshwang	1447	1335	7	1
+Talinding	1426	1327	7	1
+Sinchu Alagi	1375	1322	7	15
+Sinchu Sorry	1388	1314	6	15
+São Domingos	402	1799	6	2
+Mansôa	73	2681	6	12
+Mansabá	292	2817	6	12
+Ingoré	405	2203	6	2
+Farim	484	2778	6	12
+Canchungo	433	1917	6	2
+Canchungo	67	1967	6	2
+Cacheu	274	1835	6	2
+Bula	104	2292	6	2
+Bissorã	223	2552	6	12
+Bissorã	40	2572	6	12
+Ziguinchor	568	1727	8	16
+Yoff	2747	510	7	4
+Touba	2862	2125	9	5
+Tivaouane	2952	1185	8	14
+Tionk Essil	786	1478	6	16
+Tiébo	2633	1767	8	5
+Thiadiaye	2420	1297	7	14
+Thiès Nones	2783	1033	8	14
+Thiès	2789	1074	8	14
+Tanaf	650	2574	6	13
+Soum	2082	1519	6	6
+Somone	2486	925	6	14
+Sokone	1878	1632	6	6
+Séndou	2672	795	5	4
+Sibassor	2186	1841	6	8
+Sédhiou	708	2443	7	13
+Sébikhotane	2745	862	7	4
+Saré Yoba Diéga	766	2892	5	9
+Sangalkam	2780	772	6	4
+Samine Escale	494	2369	6	13
+Rufisque	2715	727	8	4
+Pout	2771	939	7	14
+Poukham Un	2358	1588	7	6
+Poponguine	2557	886	6	14
+Pikine	2765	609	9	4
+Passy	1986	1738	6	6
+Oussouye	485	1453	6	16
+Nioro du Rip	1750	2200	7	8
+Niakoul Rab	2784	726	7	4
+Nguékhokh	2513	996	7	14
+Ngaparou	2464	944	6	14
+Nganda	1833	2583	6	7
+Ndofane	1917	2067	6	8
+Keur Médoune	2758	2096	7	5
+Mbour	2422	1036	8	14
+Mbos Ndiamb	2468	1933	6	6
+Mbos	2365	2254	6	8
+Mbaké	2790	2092	8	5
+Marsassoum	828	2019	6	9
+Malèm Hodar	2089	2708	6	7
+Khombole	2764	1308	7	14
+Keur Madiabel	1847	1942	6	8
+Keur Babakar Toumbou	2109	1281	5	6
+Kbombole	2767	1300	6	14
+Kayar	2919	880	7	14
+Karang Poste	1607	1576	6	6
+Kaolack	2152	1927	8	8
+Kahone	2158	1964	7	8
+Kaffrine	2106	2449	7	7
+Joal	2173	1151	7	14
+Guinguinéo	2270	2055	7	8
+Goudomp	578	2128	6	13
+Gossas Village	2484	1886	6	6
+Gandiaye	2244	1728	6	8
+Foundiougne	2123	1531	6	6
+Fatick	2332	1595	7	6
+Fas	2354	1966	6	8
+Dougnane	2959	1130	7	14
+Diourbel	2648	1756	8	5
+Diouloulou	1050	1400	6	16
+Diofior	2190	1339	6	6
+Diattakounda	570	2316	6	13
+Diana Malari	848	2750	5	13
+Ndiamakouta	1317	2367	6	13
+Diakhao	2463	1711	6	6
+Dakar	2694	556	9	4
+Bounkiling	1050	2300	6	13
+Birkelane	2129	2256	6	7
+Bignona	810	1774	7	16
+Bargny	2697	770	7	4
+Adéane	630	1983	5	16
+Sali	2441	981	7	14
+Diamniadio	2721	818	7	4
+Guédiawaye	2774	598	8	4
+Warang	2373	1056	5	14
+Baboucar Toumbou	2109	1281	5	6
+Cap Skirring	350	1283	5	16
+Bambey	2701	1541	7	5
+Mermoz Boabab	2706	524	6	4
+N’diareme limamoulaye	2781	616	7	4
+Madina Wandifa	1058	2357	6	13

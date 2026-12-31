@@ -1,0 +1,28 @@
+Louga	Saint-Louis	Thies	Trarza
+Tékane	1602	2651	7	3
+Rosso	1514	2195	6	3
+Ndiago	1168	1490	6	3
+Mederdra	1923	2344	6	3
+KeurMassène	1538	1785	5	3
+Ouâd Nâga	2953	2305	6	3
+R'kiz	1915	2763	6	3
+Ghouba	1628	2045	4	3
+Taguilalett	2040	2480	5	3
+Ouad Naga	2966	2482	6	3
+Saint-Louis	1018	1510	8	1
+Rosso	1420	2202	6	1
+Ross-Bétio	1273	1862	6	1
+Richard-Toll	1462	2299	7	1
+Pal	914	1740	6	1
+Ndibène Dahra	334	2523	7	0
+Ndiagne	409	1929	6	0
+Mékhé	110	1378	7	2
+Mboro	141	1113	7	2
+Mbeuleukhé	649	2651	5	0
+Louga	619	1776	8	0
+Linguère	395	2881	6	0
+Kébémer	365	1566	7	0
+Guéoul	483	1650	6	0
+Gaé	1567	2550	6	1
+Dara	348	2520	7	0
+Dagana	1477	2400	7	1

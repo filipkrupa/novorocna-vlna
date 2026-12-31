@@ -1,0 +1,343 @@
+New York	Ontario
+Amherstview	2223	1355	6	1
+Athens	2633	2051	5	1
+Bath	2183	1217	5	1
+Belleville	2167	617	7	1
+Brockville	2591	2313	7	1
+Calvin Park	2233	1476	5	1
+Campbellford	2308	201	5	1
+Deseronto	2200	951	5	1
+Gananoque	2333	1834	6	1
+Greater Napanee	2250	1051	6	1
+Kingscourt	2247	1496	6	1
+Kingston	2230	1519	8	1
+Kingston Mills	2293	1555	4	1
+Madoc	2508	526	5	1
+Marmora	2483	317	5	1
+Morrisburg	2900	2817	5	1
+Napanee	2250	1051	6	1
+Norwood	2383	17	5	1
+Perth	2900	1751	6	1
+Picton	2002	854	6	1
+Polson Park	2232	1470	5	1
+Prescott	2717	2484	6	1
+Prince Edward	2000	751	7	1
+Quinte West	2107	430	7	1
+Sharbot Lake	2774	1313	5	1
+Smiths Falls	2905	1977	6	1
+Stirling	2300	451	5	1
+Strathcona Park	2255	1476	5	1
+Tweed	2475	684	5	1
+Williamsville	2238	1501	5	1
+Camillus	1039	1696	5	0
+Clyde	1084	1131	5	0
+Rush	996	354	5	0
+Wayland	568	410	5	0
+Adams	1809	1976	5	0
+Adams Center	1860	1995	5	0
+Addison	103	766	5	0
+Afton	228	2473	5	0
+Alexandria Bay	2336	2082	5	0
+Alfred	254	209	6	0
+Andover	156	204	5	0
+Antwerp	2199	2393	4	0
+Apalachin	70	1845	5	0
+Arkport	395	303	5	0
+Auburn	932	1434	7	0
+Augusta	975	2499	5	0
+Aurora	754	1298	4	0
+Avoca	410	579	5	0
+Avon	912	254	5	0
+Bainbridge	293	2521	5	0
+Baldwinsville	1159	1667	6	0
+Bath	337	682	6	0
+Bergen	1085	58	5	0
+Bernhards Bay	1245	2066	5	0
+Big Flats	137	1063	6	0
+Binghamton	99	2082	7	0
+Black River	2013	2206	5	0
+Blossvale	1280	2356	5	0
+Bolivar	1071	2111	5	0
+Boonville	1484	2663	5	0
+Branchport	599	846	5	0
+Breesport	173	1266	4	0
+Brewerton	1238	1859	6	0
+Bridgeport	1155	2031	5	0
+Bridgeport	916	1248	5	0
+Brighton	1148	449	7	0
+Brockport	1214	61	6	0
+Brownville	2007	2016	5	0
+Calcium	2022	2154	5	0
+Caledonia	973	147	5	0
+Camden	1335	2252	5	0
+Campbell	233	803	4	0
+Canandaigua	874	712	6	0
+Canaseraga	461	223	4	0
+Canastota	1080	2249	6	0
+Candor	233	1658	5	0
+Canisteo	270	394	5	0
+Canton	2596	2831	6	0
+Cape Vincent	2128	1667	5	0
+Carthage	1978	2391	5	0
+Cassville	946	2746	5	0
+Cato	1168	1427	4	0
+Cayuga	919	1274	4	0
+Cayuga Heights	460	1512	6	0
+Cazenovia	930	2147	5	0
+Centerport	1041	1407	6	0
+Central Square	1287	1854	5	0
+Chadwicks	1028	2728	5	0
+Chaumont	2067	1870	4	0
+Chenango Bridge	167	2138	5	0
+Chittenango	1045	2133	6	0
+Churchville	1104	116	5	0
+Cicero	1176	1881	7	0
+Cincinnatus	542	2104	5	0
+Clark Mills	1092	2620	5	0
+Clarkson	1233	72	6	0
+Clay	1186	1828	7	0
+Clayton	2239	1914	5	0
+Cleveland	1240	2116	5	0
+Clifton Springs	962	860	5	0
+Clinton	1048	2621	5	0
+Cohocton	502	493	5	0
+Columbus	684	2627	5	0
+Conklin	34	2196	6	0
+Constantia	1248	2000	5	0
+Coopers Plains	182	858	4	0
+Copenhagen	1893	2326	5	0
+Corning	143	945	6	0
+Cortland	601	1820	6	0
+Croghan	1896	2608	4	0
+Crystal Beach	814	736	4	0
+Dansville	561	304	6	0
+De Kalb Junction	2505	2726	4	0
+DeRuyter	758	2116	4	0
+Deansboro	995	2571	5	0
+Depauville	2138	1935	4	0
+Deposit	60	2580	5	0
+Dexter	2008	1956	5	0
+Dryden	491	1703	5	0
+Dundee	523	1023	5	0
+Durhamville	1121	2329	4	0
+Earlville	740	2455	5	0
+East Avon	909	294	4	0
+East Ithaca	427	1536	5	0
+East Rochester	1109	513	6	0
+East Syracuse	1065	1921	5	0
+Edmeston	698	2756	4	0
+Elbridge	1035	1552	5	0
+Elmira	90	1192	7	0
+Elmira Heights	130	1179	6	0
+Endicott	98	1951	6	0
+Endwell	113	1979	6	0
+Evans Mills	2088	2193	4	0
+Fair Haven	1316	1298	5	0
+Fair Haven	769	1732	5	0
+Fairmount	1047	1761	6	0
+Fairport	1099	558	6	0
+Fayetteville	1030	1996	6	0
+Forest Home	454	1532	4	0
+Frankfort	1039	2930	5	0
+Freeville	514	1653	4	0
+Fulton	1323	1583	6	0
+Galeville	1090	1827	6	0
+Gang Mills	146	888	6	0
+Geneseo	796	183	6	0
+Geneva	869	1022	6	0
+Georgetown	768	2263	5	0
+Glen Park	2001	2034	4	0
+Gorham	799	868	4	0
+Gouverneur	2337	2537	6	0
+Great Bend	2034	2281	5	0
+Greece	1210	307	6	0
+Greene	329	2230	5	0
+Groton	588	1633	5	0
+Hailesboro	2310	2554	4	0
+Hamilton	827	2455	6	0
+Hamlin	1303	79	6	0
+Hammondsport	408	776	4	0
+Hannibal	1321	1421	4	0
+Harrisville	680	2537	4	0
+Harrisville	2152	2679	4	0
+Hartwick	660	2951	4	0
+Hemlock	794	394	4	0
+Henrietta	1059	388	7	0
+Heuvelton	2618	2593	5	0
+Hilton	1288	207	6	0
+Holcomb	902	580	5	0
+Homer	637	1821	5	0
+Honeoye Falls	952	410	5	0
+Hornell	328	339	6	0
+Horseheads	167	1179	6	0
+Ilion	1015	2965	6	0
+Interlaken	617	1275	4	0
+Ira	1221	1444	5	0
+Irondequoit	1213	420	7	0
+Ithaca	441	1503	7	0
+Johnson City	116	2041	6	0
+Jordan	1065	1527	5	0
+Keuka Park	615	908	5	0
+Kirkville	1075	2048	6	0
+La Fargeville	2195	2034	4	0
+Lacona	1643	1931	4	0
+Lakeland	1090	1760	5	0
+Lakeview	432	2135	6	0
+Lakeville	836	295	5	0
+Lansing	484	1520	5	0
+Le Roy	978	16	6	0
+Lima	905	389	5	0
+Lindley	28	860	5	0
+Liverpool	1106	1782	5	0
+Livonia	821	331	5	0
+Lowville	1787	2508	5	0
+Lyncourt	1081	1874	6	0
+Lyons	1064	1010	5	0
+Lyons Falls	1625	2633	4	0
+Macedon	1069	701	5	0
+Madrid	2750	2869	5	0
+Manchester	970	770	5	0
+Manlius	1002	2023	6	0
+Marathon	442	1968	5	0
+Marcellus	983	1660	5	0
+Marion	1143	811	5	0
+Mattydale	1098	1855	6	0
+McGraw	596	1907	5	0
+Melrose Park	909	1460	5	0
+Mexico	1460	1771	5	0
+Middleport	791	2440	5	0
+Minetto	1398	1523	5	0
+Minoa	1076	1999	5	0
+Mohawk	1011	2996	5	0
+Montour Falls	347	1155	5	0
+Moravia	713	1578	5	0
+Morris	549	2755	4	0
+Morrisville	899	2360	5	0
+Mount Morris	726	126	5	0
+Munsons Corners	582	1791	5	0
+Naples	615	598	5	0
+Nedrow	975	1859	5	0
+New Berlin	624	2668	5	0
+New Hartford	1073	2712	5	0
+New York Mills	1105	2709	5	0
+Newark	1047	905	6	0
+Newark Valley	224	1817	5	0
+Newport	1186	2986	4	0
+North Gates	1176	299	6	0
+North Hornell	346	339	5	0
+North Rose	1186	1108	4	0
+North Syracuse	1135	1870	6	0
+Norwich	531	2476	6	0
+Nunda	580	58	5	0
+Odessa	337	1211	4	0
+Ogdensburg	2694	2514	6	0
+Oneida Castle	1083	2366	4	0
+Oneida	1093	2349	6	0
+Oneonta	453	2936	6	0
+Ontario	1221	717	5	0
+Oriskany	1157	2667	5	0
+Oriskany Falls	939	2539	4	0
+Oswego	1455	1490	6	0
+Otego	397	2826	5	0
+Ovid	676	1177	4	0
+Owego	103	1738	6	0
+Oxford	442	2402	5	0
+Painted Post	162	906	5	0
+Palmyra	1064	767	5	0
+Penn Yan	661	946	6	0
+Peru	1082	1592	5	0
+Phelps	958	943	5	0
+Philadelphia	2154	2291	5	0
+Phoenix	1231	1699	5	0
+Pine Valley	225	1154	5	0
+Pittsford	1091	485	5	0
+Port Byron	1035	1376	5	0
+Port Dickinson	133	2104	5	0
+Port Leyden	1583	2655	4	0
+Prattsburgh	524	711	4	0
+Pulaski	1567	1872	5	0
+Pultneyville	1280	814	4	0
+Red Creek	1247	1276	4	0
+Redfield	1533	2178	4	0
+Redwood	2301	2199	4	0
+Richland	1570	1952	6	0
+Rochester	1155	384	8	0
+Rome	1213	2544	7	0
+Rushville	760	774	4	0
+Sackets Harbor	1946	1881	5	0
+Sand Ridge	1256	1770	5	0
+Sandy Creek	1644	1914	5	0
+Savannah	1067	1240	4	0
+Savona	289	782	5	0
+Scio	171	21	4	0
+Scottsville	1026	255	5	0
+Seneca Falls	911	1203	6	0
+Seneca Knolls	1120	1714	5	0
+Sherburne	678	2501	5	0
+Sherrill	1074	2402	5	0
+Shortsville	956	779	5	0
+Sidney	315	2608	6	0
+Skaneateles	947	1571	5	0
+Sodus	1238	939	5	0
+Sodus Point	1272	1011	5	0
+Solvay	1058	1793	6	0
+South Corning	122	963	5	0
+South Hill	406	1515	6	0
+Southport	55	1181	6	0
+Spencer	210	1507	5	0
+Spencerport	1186	196	5	0
+Stannards	86	78	5	0
+Star Lake	2160	2968	5	0
+Sylvan Beach	1196	2270	5	0
+Sylvan Beach	465	892	5	0
+Syracuse	1048	1853	8	0
+Theresa	2215	2203	5	0
+Trumansburg	542	1334	5	0
+Tully	798	1891	5	0
+Unadilla	325	2688	5	0
+Union Springs	840	1307	5	0
+Utica	1101	2767	7	0
+Van Etten	199	1448	4	0
+Vernon	1080	2461	5	0
+Vestal	85	1946	7	0
+Victor	983	591	5	0
+Verona	1138	2429	5	0
+Village Green	1133	1687	6	0
+Volney	1343	1642	6	0
+Waddington	2864	2796	5	0
+Walton	170	2871	5	0
+Wampsville	1075	2293	4	0
+Washington Mills	1050	2727	5	0
+Waterloo	905	1137	6	0
+Watertown	1975	2089	7	0
+Waterville	931	2620	5	0
+Watkins Glen	381	1127	5	0
+Waverly	10	1473	6	0
+Webster	1212	570	6	0
+Weedsport	1049	1437	5	0
+Wellsburg	16	1273	4	0
+Wellsville	122	52	6	0
+West Carthage	1974	2385	5	0
+West Elmira	78	1155	6	0
+West End	469	2906	5	0
+West Henrietta	1040	338	6	0
+West Winfield	885	2807	5	0
+Westvale	1039	1782	6	0
+Whitesboro	1122	2708	5	0
+Whitney Point	329	2032	5	0
+Williamson	1224	814	5	0
+Windsor	76	2360	5	0
+Wolcott	1221	1185	5	0
+Yorkville	1113	2729	5	0
+Honeoye	790	483	4	0
+Victory	1197	1346	4	0
+Fort Drum	2058	2238	6	0
+Big Flats Airport	169	1110	6	0
+Cortland West	594	1774	5	0
+Newfield Hamlet	358	1408	5	0
+Northeast Ithaca	470	1538	5	0
+Northwest Ithaca	471	1459	5	0
+Gates-North Gates	1165	299	6	0
+Horseheads North	193	1192	5	0
+Springwater Hamlet	635	404	4	0
+York Hamlet	870	113	4	0

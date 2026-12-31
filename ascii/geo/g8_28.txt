@@ -1,0 +1,293 @@
+Bihar	Jharkhand	Koshi	Madhesh	Uttar Pradesh
+Wāris Alīganj	1017	1640	7	0
+Tekāri	943	843	7	0
+Teghra	1490	1940	7	0
+Tārāpur	1091	2662	6	0
+Supaul	2115	2595	7	0
+Sukhpur Solhani	2064	2544	6	0
+Siwān	2221	356	8	0
+Sītāmarhi	2594	1491	7	0
+Silao	1084	1428	7	0
+Sikandarpur	2043	53	7	4
+Shitāb Diāra	1756	613	6	0
+Sherghāti	559	792	7	0
+Sheohar	2514	1293	7	0
+Sheikhpura	1140	1841	7	0
+Shāhpur	1603	404	6	0
+Sasarām	949	16	8	0
+Samāstipur	1862	1780	7	0
+Sāhibganj	2308	927	7	0
+Saharsa	1875	2596	8	0
+Sagauli	2764	743	7	0
+Rusera	1754	2026	7	0
+Revelganj	1790	636	7	0
+Reoti	1851	378	7	4
+Raxaul	2980	851	7	0
+Rājgīr	1028	1421	7	0
+Rajauli	645	1500	7	0
+Rafiganj	818	634	7	0
+Purāini	1143	2980	7	0
+Pupri	2471	1703	6	0
+Piro	1332	405	7	0
+Patna	1594	1136	9	0
+Obra	891	374	6	0
+Nirmāli	2314	2585	7	0
+Nawāda	887	1544	7	0
+Naubatpur	1499	961	7	0
+Nāsriganj	1051	328	7	0
+Nabīnagar	607	126	7	0
+Muzaffarpur	2123	1391	8	0
+Murlīganj	1897	2996	7	0
+Munger	1375	2475	8	0
+Mothīhāri	2649	917	8	0
+Mokameh	1397	1922	7	0
+Mohiuddinnagar	1574	1669	6	0
+Mehsi	2356	1093	7	0
+Masaurhi Buzurg	1354	1032	7	0
+Marhaura	1973	868	7	0
+Maniar	1985	172	7	4
+Maner	1646	873	7	0
+Mairwa	2232	163	7	0
+Mahārājgani	2110	504	7	0
+Madhupur	274	2639	7	1
+Madhubani	2354	2072	7	0
+Madhuban	2439	1136	6	0
+Madhepura	1921	2793	7	0
+Luckeesarai	1177	2095	7	0
+Lālganj	1869	1174	7	0
+Koelwār	1581	798	7	0
+Kodarma	468	1594	7	1
+Koāth	1326	260	6	0
+Khusropur	1482	1385	6	0
+Kharagpur	1124	2556	7	0
+Khagaul	1579	1046	7	0
+Khagaria	1502	2467	7	0
+Kesariyā	2350	871	6	0
+Kantai	2214	1297	7	0
+Kāb	1389	789	6	0
+Jhumri Telaiya	435	1530	7	1
+Jhanjhārpur	2265	2280	7	0
+Jhajha	771	2379	7	0
+Jainagar	2590	2138	7	0
+Jasidih	514	2646	6	1
+Jamūī	926	2225	7	0
+Gogri Jamālpur	1411	2659	7	0
+Jamālpur	1313	2489	8	0
+Jahānābād	1214	987	8	0
+Jagdīspur	1468	419	7	0
+Islāmpur	1141	1206	7	0
+Husainābād	528	0	7	1
+Hisua	834	1417	7	0
+Hilsa	1316	1282	7	0
+Hesla	63	1879	6	1
+Hathwa	2355	298	6	0
+Hānspura	1057	549	6	0
+Hājīpur	1685	1210	8	0
+Gopālganj	2467	440	7	0
+Giridih	186	2309	8	1
+Ghogardīha	2280	2470	6	0
+Gaya	797	1004	8	0
+Fatwa	1510	1305	7	0
+Fatehpur	1509	1194	6	0
+Ekangar Sarai	1223	1230	6	0
+Dumraon	1553	151	7	0
+Dumra	2567	1520	6	0
+Domchānch	475	1692	6	1
+Dighwāra	1744	1010	7	0
+Dhanwār	411	1982	6	1
+Dhāka	2675	1167	7	0
+Deoghar	490	2699	8	1
+Daudnagar	1035	401	7	0
+Darbhanga	2152	1897	8	0
+Dinapore	1637	1048	8	0
+Medininagar	40	66	7	1
+Dalsingh Sarai	1668	1836	7	0
+Chāpra	1780	747	8	0
+Chaupāran	387	1253	6	1
+Chatrā	206	871	7	1
+Chākia	2416	1047	7	0
+Chākāi	549	2398	6	0
+Burhai	357	2546	5	1
+Bodh Gaya	698	987	7	0
+Bishungarh	15	1755	6	1
+Bikramganj	1211	255	7	0
+Bikram	1447	863	7	0
+Bihtā	1559	871	7	0
+Bihār Sharīf	1201	1524	8	0
+Bihārīganj	1734	2988	7	0
+Bhāgalpur	1244	2972	8	0
+Bettiah	2802	503	8	0
+Belsand	2444	1401	7	0
+Begusarai	1419	2134	8	0
+Bāruni	1475	1968	7	0
+Baruāri	2030	2596	6	0
+Barki Saria	176	1889	7	1
+Bariārpur	1288	2576	6	0
+Barhiya	1288	2021	7	0
+patamda	300	1417	6	1
+Bārh	1483	1709	7	0
+Bar Bigha	1219	1733	7	0
+Barauli	2381	586	7	0
+Bānsdīh	1884	218	7	4
+Bānka	881	2923	7	0
+Bangaon	1867	2512	7	0
+Ballia	1421	2314	7	0
+Bakhtiyārpur	1462	1532	7	0
+Bakhri	1599	2261	7	0
+Bairāgnia	2741	1273	7	0
+Bagaha	529	1060	7	0
+Aurangābād	752	374	8	0
+Asarganj	1150	2686	6	0
+Arwal	1243	666	7	0
+Arrah	1556	663	8	0
+Amarpur	1040	2902	7	0
+Bakhtiarpur	1456	1533	7	0
+Bāra	806	790	6	0
+Mirganj	2373	335	7	0
+Sultānganj	1238	2736	7	0
+Areraj	2550	680	7	0
+Barbigha	1217	1733	7	0
+Bhagirathpur	2270	2063	5	0
+Benipur	2055	2146	7	0
+Rosera	1755	2032	7	0
+Sonepur	1696	1167	7	0
+Mahnar Bazar	1610	1481	7	0
+Bād	1113	293	5	0
+Sānrha	1798	750	6	0
+Bānsdih	1878	873	5	0
+Pareo	1558	802	6	0
+Hāt Saraiyā	2795	485	6	0
+Tola Rāmpurwā Motalke Kurwa Mathiā	2866	528	6	0
+Tola Mansārāut	2801	539	6	0
+Kargahiā Purab	2789	530	6	0
+Unwa Birit	2785	815	5	0
+Arak	1612	222	6	0
+Jānpur	1296	879	6	0
+Men	1030	892	5	0
+Makhdumpur	1066	972	7	0
+Saraiya	801	82	6	0
+Madhurampur Dehri	969	196	8	0
+Telkap	705	9	6	0
+Shāhpur	31	54	6	1
+Chainpur	12	47	6	1
+Nokha	1105	116	7	0
+Bela	1557	431	7	0
+Tār	1396	343	6	0
+Eār	1427	337	6	0
+Dariāpur	1385	1964	6	0
+Bhāgīrathpur	1894	1776	6	0
+Dharampur	1875	1769	6	0
+Chak Nur	1874	1760	6	0
+Mathurāpur	1871	1788	6	0
+Jitwārpur Nizāmat	1849	1801	6	0
+Jitwārpur Chauth	1850	1807	6	0
+Bhuindhara	1852	1761	6	0
+Balari urf Jagdishpur Deal	1812	1808	6	0
+Pataili	1787	1832	6	0
+Bhagwānpur Kamla	1771	1783	6	0
+Chaita	1767	1879	6	0
+Angār	1805	1907	6	0
+Bhagwānpur Desua	1812	1838	6	0
+Supaul	1825	1851	6	0
+Muriāro	1821	1903	6	0
+Bishunpur Hakīmābād	1845	1843	6	0
+Bānsdih	1979	1925	6	0
+Chand Chaur	1728	1786	7	0
+Bela Megh	1711	1774	6	0
+Baikunthpur Barhanda	1683	1768	6	0
+Mehsāri	1733	1850	6	0
+Mansur Chak	1623	1921	6	0
+Konrā	310	1422	6	1
+Pelāwāl	16	1338	6	1
+Marāi Kalān	21	1351	6	1
+Meru	10	1467	6	1
+Karma	454	1551	6	1
+Bekobār	419	1589	6	1
+Satghara	2398	2168	6	0
+Nurpur	1424	2044	6	0
+Bihāt	1425	2021	7	0
+Mālhīpur	1407	2023	6	0
+Laruāra	1454	2121	6	0
+Ghāzīpur	1098	2660	6	0
+Lāu	946	876	6	0
+Pahārpur	759	968	5	0
+Nohsa	1565	1056	6	0
+Kurthaur	1562	1122	6	0
+Mirchi	1555	1214	6	0
+Mircha	1547	1219	5	0
+Chhitman	1545	1235	5	0
+Sonāwān	1544	1239	5	0
+Gyan Chak	1550	1242	5	0
+Simli Murārpur	1579	1240	6	0
+Gauharpur	1543	1235	5	0
+Mahuli	1543	1227	6	0
+Sabalpur	1561	1270	6	0
+Sālehpur Kasāra	1551	1261	5	0
+Punādih	1548	1265	6	0
+Kurwa	1397	1347	5	0
+Chak Abdul Ghani	1856	1737	5	0
+Bajopur	1874	1744	5	0
+Barauni	1471	1976	7	0
+Karīho	2121	2649	6	0
+Chain Singh Patti	2150	2621	6	0
+Bainia	2137	2587	5	0
+Bina	2079	2633	6	0
+Karanpur	2085	2564	6	0
+Baspiti	2094	2529	6	0
+Telwa	2088	2517	6	0
+Bakaur	2063	2505	5	0
+Balha	2045	2545	6	0
+Bairo	2014	2510	6	0
+Ekma	2054	2612	6	0
+Jhahura	2049	2669	5	0
+Laukāha	2034	2647	6	0
+Bela	2051	2644	5	0
+Amha	2052	2691	6	0
+Itahāri	2072	2674	5	0
+Hardi	2078	2681	7	0
+Tilodih	212	2247	6	1
+Sirsia	212	2313	6	1
+Patrodih	158	2317	6	1
+Paratdiha	164	2307	6	1
+Maheshlundi	176	2266	6	1
+Dāndedih	163	2327	6	1
+Nautan	2720	475	0	0
+Chanpatia	2944	538	7	0
+Pakridayal	2563	1045	7	0
+Motipur	2253	1161	7	0
+Bahadurpur	2115	1902	6	0
+Barhi	304	1414	6	1
+Pataliputra Housing Colony	1627	1107	5	0
+Shahjangi	1231	2954	6	0
+Yehiapur	2149	1396	6	0
+Paria	1281	2581	6	0
+Singhesar Asthan	1982	2794	6	0
+Tola Baliadih	737	2433	6	0
+Mohanpur	2605	1518	6	0
+Tola Pairamatihana	676	2347	6	0
+Tola Chain	741	2407	6	0
+Dumari urf Damodarpur Shahjahan	2105	1358	6	0
+Majhauli Khetal	2110	1366	6	0
+Saidpura	1577	1045	6	0
+Padri	2164	1912	6	0
+Talkhapur Dumra	2561	1507	6	0
+Shekhpura	2144	1391	6	0
+Habibpur	1238	2947	6	0
+Damodarpur	2140	1351	6	0
+Rajopatti urf Kota Bazar	2584	1505	6	0
+Kataiya	2568	83	7	0
+Dinapur Cantonment	1636	1020	7	0
+Phulwari Sharif	1578	1072	7	0
+Dinapur Nizamat	1638	1051	8	0
+Cherra	12	1750	6	1
+Satgawan	548	282	6	1
+Kewas Nizamat	1826	1861	6	0
+Lakhmipur Maheshpatti Deal	1797	1799	6	0
+Siraha	2654	2208	7	3
+Rājbirāj	2540	2748	7	3
+Malaṅgawā	2856	1560	7	3
+Lahān	2720	2483	8	3
+Janakpur	2729	1926	8	3
+Jaleshwar	2649	1800	7	3
+Gaur	2764	1277	7	3
+Triyuga	2792	2699	7	2

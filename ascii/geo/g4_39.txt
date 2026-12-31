@@ -1,0 +1,5 @@
+Mimaropa
+Salvacion	133	2933	5	0
+Panlaitan	119	2849	5	0
+Busuanga	158	2918	0	0
+Buluang	233	2876	5	0

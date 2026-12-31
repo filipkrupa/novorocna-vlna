@@ -1,0 +1,44 @@
+Eastern Cape	Free State	Northern Cape
+Whittlesea	824	2824	7	0
+Venterstad	2224	1799	6	0
+Trompsburg	2966	1780	6	1
+Tarkastad	991	2259	6	0
+Steynsburg	1704	1823	6	0
+Sterkstroom	1443	2554	6	0
+Springfontein	2736	1704	6	1
+Somerset East	278	1588	7	0
+Smithfield	2786	2531	6	1
+Seymour	444	2765	5	0
+Rouxville	2582	2837	6	1
+Queenstown	1102	2875	8	0
+Queensdale	1129	2979	7	0
+Philipstown	2563	473	5	2
+Philippolis	2734	1274	6	1
+Petrusville	2919	659	0	2
+Pearston	418	1138	6	0
+Noupoort	1813	950	6	2
+Nieu-Bethesda	1133	555	5	0
+Molteno	1603	2362	6	0
+Middledrift	181	2988	5	0
+Middelburg	1507	1006	7	0
+Jansenville	57	672	6	0
+James Calata	1879	2807	6	0
+Hogsback	405	2940	5	0
+Hofmeyr	1347	1804	6	0
+Graaff Reinet	748	531	7	0
+Fort Beaufort	225	2634	7	0
+De Aar	2350	12	7	2
+Cradock	836	1619	7	0
+Cookhouse	257	1800	6	0
+Colesberg	2280	1097	6	2
+Burgersdorp	2002	2329	6	0
+Bethulie	2501	1975	6	1
+Bedford	321	2087	6	0
+Balfour	460	2679	5	0
+Aliwal North	2306	2711	7	0
+Alice	213	2834	6	0
+Adelaide	293	2296	6	0
+Aberdeen	524	65	6	0
+Gariep Dam	2399	1495	5	1
+Msobomvu	301	2859	5	0
+Oakglen	1949	433	6	2

@@ -1,0 +1,9 @@
+East Kalimantan	North Kalimantan
+Tanjung Selor	2838	365	7	1
+Sangatta	505	528	0	0
+Benua Baru	977	980	0	0
+Salinbatu	2941	343	0	1
+Bontang	132	485	8	0
+Bontang Baru	119	487	0	0
+Long Beluah	2760	89	0	1
+Tanjung Palas	2830	343	0	1

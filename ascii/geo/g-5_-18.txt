@@ -1,0 +1,15 @@
+Goiás	Mato Grosso
+Nova Xavantina	336	1641	7	1
+Aruanã	80	2917	6	0
+Água Boa	950	1841	7	1
+Canarana	1448	1732	7	1
+Gaúcha do Norte	1758	920	6	1
+Novo São Joaquim	94	982	6	1
+Querência	2403	1800	6	1
+Ribeirão Cascalheira	2058	2176	6	1
+Serra Nova Dourada	2909	2600	5	1
+Bom Jesus do Araguaia	2826	2492	6	1
+Campinápolis	459	1205	6	1
+Gaúcha do Norte	1820	746	0	1
+Santo Antônio do Leste	198	390	6	1
+Nova Nazaré	1010	2201	6	1

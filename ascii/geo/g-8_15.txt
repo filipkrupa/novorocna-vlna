@@ -1,0 +1,26 @@
+Anosy	Atsimo-Andrefana	Atsimo-Atsinanana	Fitovinany Region	Ihorombe	Upper Matsiatra	Vatovavy Region
+Vondrozo	1183	2283	7	2
+Vohipeno	1650	2833	6	3
+Vohipaho	450	2500	7	2
+Vohimanitra	2300	2700	6	3
+Vangaindrano	650	2600	7	2
+Savana	1617	2900	6	3
+Ranohira	1517	400	6	4
+Manato	1600	2483	6	2
+Ivohibe	1517	1883	7	4
+Ivato	1583	2267	6	2
+Ikongo	2117	2433	7	3
+Ikalamavony	2850	1583	6	5
+Ihosy	1597	1126	7	4
+Ifatsy	1600	2750	6	3
+Ifanadiana	2700	2633	6	6
+Fianarantsoa	2547	2086	8	5
+Farafangana	1178	2826	7	2
+Fandrandava	2483	2250	6	5
+Betroka	733	1083	6	0
+Beroroha	2333	167	6	1
+Anandravy	1100	2367	6	5
+Ambohimahasoa	2883	2217	6	5
+Amboanjo	2000	2850	6	3
+Ambalavao	2167	1933	7	5
+Ambalasoa	883	1000	6	0

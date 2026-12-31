@@ -1,0 +1,28 @@
+Tibet	Uttarakhand
+Toding	1481	1798	0	0
+Gar	2501	2098	7	0
+Gar	2119	2056	0	0
+Diyag	1725	1249	4	0
+Qumudi	2201	1184	0	0
+Langjiu	2359	2427	0	0
+Uttarkāshi	730	443	6	1
+Ukhimath	516	1092	5	1
+Tehri	391	480	7	1
+Srīnagar	222	783	7	1
+Rudraprayāg	285	984	5	1
+Rishīkesh	108	293	7	1
+Rāīwāla Bara	19	229	6	1
+Rāipur	311	90	7	1
+Pīpalkoti	426	1431	5	1
+Pauri	153	777	7	1
+Narendranagar	162	287	6	1
+Mussoorie	455	71	7	1
+Kedārnāth	720	1068	4	1
+Joshīmath	555	1564	6	1
+Gangotri	996	943	5	1
+Doiwāla	177	117	6	1
+Devaprayāg	146	603	5	1
+Dehradun	324	34	9	1
+Clement Town	264	9	7	1
+Birbhaddar	71	282	6	1
+Barkot	809	206	6	1

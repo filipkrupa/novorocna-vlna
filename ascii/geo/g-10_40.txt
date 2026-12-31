@@ -1,0 +1,4 @@
+Western Australia
+Leonora	1115	1331	5	0
+Laverton	1375	2399	5	0
+Leinster	2080	697	5	0

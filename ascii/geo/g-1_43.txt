@@ -1,0 +1,13 @@
+Maluku	Southwest Papua
+Wanurian	1754	2566	0	1
+Waisai	2762	1507	7	1
+Waigama	1164	832	0	1
+Wahai	205	538	0	0
+Sorong	2120	2261	8	1
+Seget	1588	1975	0	1
+Saonek	2562	1756	0	1
+Mega	2336	2905	0	1
+Makbon	2252	2539	0	1
+Kabare	2985	1832	0	1
+Doom	2113	2236	0	1
+Aimas	2043	2335	0	1

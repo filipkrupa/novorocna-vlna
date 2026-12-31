@@ -1,0 +1,48 @@
+Baghlan	Bamyan	Daykundi	Ghazni	Ghowr	Kabul	Logar	Maidan Wardak Province	Paktika	Parwan	Samangan	Sar-e Pol Province
+Wulêswālī Bihsūd	1344	1906	0	7
+Tukzār	2948	421	6	11
+Mīray	325	2441	0	3
+Zaṟah Sharan	146	2792	6	8
+Tōrmay	688	2402	0	3
+Tagāw-Bāy	2699	62	6	11
+Siyāhgird	2006	2856	0	9
+Markaz-e Sayyidābād	1000	2713	6	7
+Sang-e Māshah	140	1440	0	3
+Sang-e Chārak	2850	437	6	11
+Rū-ye Sang	2320	1634	0	1
+Rāmak	522	2626	0	3
+Quchanghī	1062	278	0	2
+Qarah Bāgh	198	2108	0	3
+Pul-e Khumrī	2945	2715	7	0
+Panjāb	1388	1023	6	1
+Paghmān	1588	2951	7	5
+Nīlī	722	130	7	2
+Nayak	1734	953	0	1
+Ōkak	898	1957	0	3
+Mīrān	1220	2313	0	7
+Mutā Khān	240	2866	0	8
+Larkird	2489	664	6	11
+La‘l	1501	280	0	4
+Khudāydād Khēl	2178	1688	0	1
+Khinjān	2589	2901	0	0
+Kalān Deh	837	2402	0	7
+Jalrēz	1471	2654	0	7
+Ghazni	554	2421	8	3
+Dōshī	2609	2685	0	0
+Dūāb	2563	1822	0	10
+Dehī	2958	1280	0	10
+Ḩukūmatī Dahanah-ye Ghōrī	2906	2489	5	0
+Charkh	797	2937	0	6
+Chahār Qal‘ah	553	2298	0	3
+Bulōlah	1877	2088	0	1
+Bāzār-e Tālah	2392	2223	0	0
+Barakī	939	2922	6	6
+Baraki Barak	967	2949	7	6
+Bāmyān	1822	1827	7	1
+‘Alāqahdārī Yōsuf Khēl	52	2650	0	8
+Langar	2995	2051	0	10
+Chowṉêy	383	272	0	2
+Chandal Bā’ī	1585	2955	0	5
+Dahan-e Jarf	1929	2463	0	9
+Maydanshakhr	1396	2866	5	7
+Sharan	176	2730	5	8

@@ -1,0 +1,20 @@
+	Guelmim-Oued Noun	Souss-Massa
+Al Mahbas	414	2952	6	0
+Haouza	100	990	5	0
+Zag	1022	2706	6	1
+Tiznit	2697	2268	7	2
+Tassila	2971	2358	6	2
+Tarsouat	2582	2973	0	2
+Tarhjicht	2058	2571	6	1
+Tan-Tan	1438	897	7	1
+Tanalt	2775	2832	0	2
+Sidi Ifni	2380	1827	7	2
+Reggada	2580	2299	0	2
+Ouijjane	2628	2460	0	2
+Mirleft	2578	1968	6	1
+Messeïed	1015	1186	5	1
+Guelmim	1987	1943	8	1
+Bou Izakarn	2177	2288	6	1
+Assa	1610	2570	6	1
+Lakhsas	2366	2249	6	1
+El Ouatia	1496	667	6	1

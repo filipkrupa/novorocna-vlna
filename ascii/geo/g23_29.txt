@@ -1,0 +1,4 @@
+Krasnoyarsk Krai
+Talnakh	487	1397	7	0
+Norilsk	353	1203	8	0
+Kayyerkan	379	744	7	0

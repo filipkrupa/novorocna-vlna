@@ -1,0 +1,172 @@
+Madhya Pradesh	Maharashtra	Rajasthan
+Yāval	168	698	7	1
+Vidisha	2526	2811	8	0
+Varangaon	18	910	7	1
+Unhel	2338	559	6	0
+Ujjain	2182	776	8	0
+Ubaidullāhganj	1998	2586	7	0
+Tonk Khurd	2098	1216	6	0
+Timurni	1371	2227	7	0
+Telhāra	27	1839	7	1
+Tarāna	2334	1043	7	0
+Talen	2569	1728	6	0
+Tāl	2720	385	6	0
+Suthālia	2996	2140	6	0
+Susner	2947	1088	6	0
+Sultānpur	2138	2934	6	0
+Sonkach	1972	1347	6	0
+Shujālpur	2407	1710	7	0
+Shamsābād	2815	2496	6	0
+Shājāpur	2426	1278	7	0
+Shāhpur	1195	2907	6	0
+Shāhpur	237	1226	7	0
+Seoni Mālwa	1450	2466	7	0
+Sendhwa	686	96	7	0
+Sehore	2200	2083	8	0
+Sāvda	151	889	7	1
+Satwās	1536	1685	6	0
+Sārangpur	2567	1473	7	0
+Sānwer	1974	827	6	0
+Sānchi	2486	2738	6	0
+Sanāwad	1174	1070	7	0
+Rehti	1738	2434	6	0
+Rāver	248	1035	7	1
+Ratlām	2330	40	8	0
+Rajpur	940	136	7	0
+Raisen	2330	2781	7	0
+Punāsa	1235	1393	8	0
+Polāia Kalān	2212	1553	6	0
+Piploda	2350	433	6	0
+Pipalrawān	2163	1470	6	0
+Pandhāna	698	1225	6	0
+Pāl	362	901	6	1
+Pachor	2710	1734	7	0
+Nepānagar	454	1393	7	0
+Nasrullāhganj	1684	2271	7	0
+Narsinghgarh	2708	2093	7	0
+Namli	2461	60	6	0
+Nal Khera	2836	1243	6	0
+Nagda	2458	418	8	0
+Mundi	1067	1493	6	0
+Mhow	1559	765	7	0
+Mānpur	1432	621	6	0
+Mānglya	1815	926	6	0
+Māndu	1341	401	6	0
+Māndleshwar	1176	660	6	0
+Manāwar	1236	89	7	0
+Maksi	2260	1146	7	0
+Makron	2507	1075	6	0
+Maheshwar	1176	587	7	0
+Kothri Kalān	2072	1830	6	0
+Khujner	2786	1618	6	0
+Khirkiya	1167	1861	7	0
+Khātegaon	1596	1913	7	0
+Khargone	823	614	8	0
+Khandwa	824	1351	8	0
+Khāchrod	2423	282	7	0
+Kasrāwad	1127	611	7	0
+Kāntāphor	1577	1560	6	0
+Kannod	1668	1743	6	0
+Kānar	2672	1171	6	0
+Iāwar	2009	1501	6	0
+Jaora	2638	127	7	0
+Jalgaon Jamod	52	1535	7	1
+Jalgaon	3	566	8	1
+Itārsi	1615	2762	8	0
+Indore	1718	833	9	0
+Iklehra	2147	1390	6	0
+Ichhāwar	2028	2017	6	0
+Narmadapuram	1747	2727	8	0
+Hāt Piplia	1769	1300	6	0
+Hātod	1794	739	6	0
+Harda	1344	2095	7	0
+Gogāpur	2557	517	6	0
+Ghogaon	916	747	6	0
+Gautampura	1987	519	6	0
+Faizpur	168	860	7	1
+Dhārni	553	1890	6	0
+Dharangaon	12	274	7	1
+Dharampuri	1150	344	6	0
+Dhār	1594	298	7	0
+Dhāmnod	1209	471	7	0
+Dewas	1966	1055	8	0
+Depālpur	1851	542	6	0
+Chopda	246	299	7	1
+Chikhaldara	400	2319	6	1
+Chicholi	1012	2671	6	0
+Chhapera	2895	1454	6	0
+Chhanerā	961	1695	7	0
+Chāndūr Bāzār	239	2747	6	1
+Burhānpur	309	1230	8	0
+Bora	2659	1811	6	0
+Biaora	2921	1911	7	0
+Bhusawal	44	785	8	1
+Bhopal	2255	2403	9	0
+Bhonrāsa	1993	1210	6	0
+Bhikangaon	868	964	6	0
+Bhainsdehi	645	2630	6	0
+Betūl Bazār	856	2929	6	0
+Betūl	901	2902	8	0
+Betma	1687	615	6	0
+Berasia	2631	2434	7	0
+Basoda	2852	2937	7	0
+Barwāh	1254	1039	7	0
+Barod	2789	812	6	0
+Barnagar	2049	378	7	0
+Barauda	2558	249	6	0
+Bāgli	1641	1349	6	0
+Badnāwar	2022	233	7	0
+Bābai	1703	2935	6	0
+Athner	624	2915	6	0
+Ashta	2018	1722	7	0
+Anjangaon	165	2309	7	1
+Anjad	1042	55	7	0
+Amalner	40	59	7	1
+Alot	2763	557	7	0
+Akot	96	2059	7	1
+Akodia	2380	1599	6	0
+Agar	2712	1016	7	0
+Achalpur	257	2510	8	1
+Pithampur	1602	696	8	0
+Mandideep	2082	2533	7	0
+Mehidpur	2489	658	7	0
+Loharda	1592	1596	6	0
+Budhni	1787	2681	6	0
+Ghoradongri	1124	3000	6	0
+Mahrāgaon	1606	2756	6	0
+Rānīpur	1576	2977	6	0
+Dhodra Mohār	1274	2886	6	0
+Golkhera	1438	660	6	0
+Bāngarda	1759	795	6	0
+Pīplya Kumar	1768	912	6	0
+Lassodyāmeri	1783	913	6	0
+Bāngarda Chhota	1744	814	7	0
+Sihāsa	1703	779	6	0
+Bānk	1703	804	6	0
+Ahīrkheri	1680	805	6	0
+Rāvu	1637	815	7	0
+Sāter	1570	779	6	0
+Pālda	1680	894	6	0
+Limbodi	1667	890	6	0
+Bicholi Hapsi	1715	939	6	0
+Dehri	1668	520	6	0
+Karnāwad	1736	1244	6	0
+Ārya	1921	1943	5	0
+Kandāri	61	810	6	1
+Nimbhora Budrukh	49	842	6	1
+Omkareshwar	1242	1150	6	0
+Khata Khedi	2872	2290	5	0
+Garha Brahman	2869	2357	5	0
+Chandpura	2853	2297	4	0
+Patalpani	2841	2354	4	0
+Sangvi	808	613	6	0
+Pipri	1063	401	6	0
+Nagri	2848	144	6	0
+Swroop Nagar	2827	2942	6	0
+Ordnance Factory Itarsi	1573	2865	6	0
+Bhilakhedi	1599	2704	6	0
+Pankhedi	2347	1836	6	0
+Satlapur	2113	2527	6	0
+Kolar	2165	2419	7	0
+Kolvi	2942	599	6	2
+Pat	2541	917	5	0

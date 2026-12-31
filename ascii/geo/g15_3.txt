@@ -1,0 +1,3626 @@
+Appenzell Ausserrhoden	Appenzell Innerrhoden	Baden-Wurttemberg	Balzers	Bavaria	Emilia-Romagna	Eschen	Gamprin	Glarus	Grisons	Lombardy	Mauren	Planken	Ruggell	Saint Gallen	Schaan	Schellenberg	Thurgau	Ticino	Trentino-Alto Adige	Triesen	Triesenberg	Tyrol	Vaduz	Veneto	Vorarlberg
+Zöblen	2508	1480	4	22
+Zirl	2274	2240	6	22
+Zellberg	2233	2850	4	22
+Zell am Ziller	2233	2883	5	22
+Zams	2158	1590	5	22
+Wolfurt	2467	750	6	25
+Wildermieming	2317	2017	5	22
+Wiesing	2405	2797	5	22
+Wenns	2167	1733	5	22
+Weissenbach am Lech	2442	1641	5	22
+Weiler	2300	650	5	25
+Weer	2304	2645	5	22
+Wattens	2294	2591	6	22
+Wattenberg	2283	2600	5	22
+Warth	2250	1183	4	25
+Wängle	2487	1690	4	22
+Wald am Arlberg	2133	1033	4	25
+Wald	2200	1767	4	22
+Vorderhornbach	2370	1539	4	22
+Vomp	2333	2683	5	22
+Völs	2250	2333	6	22
+Voldöpp	2445	2883	5	22
+Volders	2283	2567	6	22
+Vils	2550	1633	5	22
+Viktorsberg	2301	675	4	25
+Unterperfuss	2267	2250	4	22
+Untermieming	2295	1980	4	22
+Umhausen	2135	1928	5	22
+Uderns	2317	2867	5	22
+Übersaxen	2253	671	4	25
+Tumpen	2167	1900	4	22
+Tulfes	2258	2533	5	22
+Tschagguns	2074	903	5	25
+Trins	2083	2417	5	22
+Tobadill	2125	1514	4	22
+Thüringen	2200	767	5	25
+Thaur	2295	2475	6	22
+Tal	2267	700	4	25
+Terfens	2324	2644	4	22
+Telfs	2307	2068	6	22
+Telfes im Stubai	2167	2367	5	22
+Tarrenz	2267	1767	5	22
+Tannheim	2499	1516	5	22
+Sulzberg	2522	914	5	25
+Sulz	2287	652	5	25
+Stummerberg	2283	2917	4	22
+Stumm	2291	2888	5	22
+Strengen	2126	1462	5	22
+Strass im Zillertal	2396	2820	5	22
+Steinach am Brenner	2083	2467	5	22
+Steeg	2244	1294	4	22
+Stanz bei Landeck	2148	1553	4	22
+Stanzach	2383	1567	4	22
+Stans	2367	2717	5	22
+Stams	2276	1983	5	22
+Stallehr	2140	856	4	25
+Sölden	1967	2000	5	22
+Hall in Tirol	2283	2517	6	22
+Sistrans	2233	2450	5	22
+Silz	2267	1933	5	22
+Silbertal	2094	983	5	25
+Sibratsgfäll	2427	1038	4	25
+Serfaus	2040	1603	5	22
+Seefeld in Tirol	2330	2188	5	22
+See	2300	1967	4	22
+See	2083	1467	5	22
+Schwendau	2198	2859	5	22
+Schwaz	2352	2710	6	22
+Schwarzach	2449	762	6	25
+Schruns	2080	919	6	25
+Schoppernau	2312	1016	5	25
+Schönwies	2197	1657	5	22
+Schönberg im Stubaital	2183	2417	5	22
+Schöfens	2135	2460	4	22
+Schnifis	2217	733	5	25
+Schnepfau	2352	945	4	25
+Schmirn	2083	2567	0	22
+Schlitters	2380	2839	5	22
+Schlins	2200	700	5	25
+Schattwald	2514	1461	3	22
+Scharnitz	2389	2265	5	22
+Sautens	2208	1865	5	22
+Satteins	2217	667	5	25
+Sankt Jakob	2141	1292	4	22
+Sankt Gallenkirch	2021	973	5	25
+Sankt Anton im Montafon	2117	867	5	25
+St Anton am Arlberg	2127	1264	5	22
+Rum	2283	2450	6	22
+Röthis	2293	655	5	25
+Roppen	2217	1817	5	22
+Röns	2217	700	4	25
+Rinn	2250	2500	5	22
+Riezlern	2358	1188	5	25
+Rietz	2286	2031	5	22
+Riefensberg	2501	958	5	25
+Ried im Oberinntal	2050	1650	5	22
+Reutte	2483	1717	6	22
+Reuthe	2371	895	4	25
+Reith bei Seefeld	2300	2200	5	22
+Reith im Alpbachtal	2417	2878	5	22
+Rehmen	2322	998	5	25
+Rattenberg	2439	2894	4	22
+Rankweil	2271	643	6	25
+Ranggen	2257	2211	5	22
+Ramsau im Zillertal	2204	2875	5	22
+Raggal	2211	837	4	25
+Radfeld	2448	2914	5	22
+Prutz	2083	1667	5	22
+Polling in Tirol	2283	2150	5	22
+Pill	2324	2680	5	22
+Pians	2135	1512	4	22
+Pfunds	1967	1550	5	22
+Pfons	2142	2461	4	22
+Pflach	2517	1717	5	22
+Pfaffenhofen	2300	2083	5	22
+Pettneu	2146	1337	5	22
+Pertisau	2441	2692	4	22
+Patsch	2205	2415	5	22
+Pankrazberg	2317	2817	5	22
+Oetz	2200	1900	5	22
+Oberweg	2133	2517	4	22
+Pettnau	2292	2160	5	22
+Obermieming	2309	1974	5	22
+Oberletzen	2517	1700	4	22
+Oberhofen im Inntal	2298	2086	5	22
+Nüziders	2167	800	6	25
+Nofels	2255	578	0	25
+Neustift im Stubaital	2117	2317	6	22
+Nesselwängle	2483	1617	4	22
+Nenzing	2184	705	6	25
+Nauders	1889	1501	5	22
+Natters	2234	2373	5	22
+Nassereith	2317	1833	5	22
+Namlos	2350	1667	3	22
+Mutters	2233	2383	5	22
+Musau	2532	1673	4	22
+Muntlix	2283	659	5	25
+Münster	2422	2834	5	22
+Mühlau	2283	2400	6	22
+Mötz	2283	1950	5	22
+Möggers	2562	817	4	25
+Mittelberg	2351	1172	5	25
+Mils bei Solbad Hall	2283	2533	6	22
+Mils bei Imst	2206	1675	4	22
+Mieming	2300	1983	0	22
+Mieders	2167	2383	5	22
+Meiningen	2299	579	5	25
+Mehrn	2423	2881	5	22
+Medraz	2143	2343	5	22
+Mayrhofen	2167	2867	6	22
+Mauern	2100	2467	4	22
+Matrei am Brenner	2128	2452	5	22
+Mariatal	2448	2872	5	22
+Mäder	2350	617	6	25
+Lustenau	2426	659	7	25
+Ludesch	2200	783	6	25
+Lorüns	2133	850	4	25
+Lochau	2533	750	6	25
+Liesfeld	2476	2997	4	22
+Lermoos	2404	1881	5	22
+Lechaschau	2488	1707	5	22
+Lech	2208	1142	5	25
+Lauterach	2476	729	6	25
+Lans	2238	2431	5	22
+Langen	2517	817	5	25
+Landeck	2140	1566	6	22
+Ladis	2075	1649	4	22
+Kundl	2467	2983	6	22
+Krumbach	2483	936	5	25
+Kramsach	2443	2875	0	22
+Kolsassberg	2282	2653	5	22
+Koblach	2333	600	6	25
+Klösterle	2133	1083	4	25
+Kleinsöll	2485	2992	4	22
+Klaus	2309	647	5	25
+Kennelbach	2483	767	5	25
+Kematen in Tirol	2250	2267	5	22
+Kauns	2078	1692	4	22
+Karrösten	2225	1766	4	22
+Karres	2217	1783	4	22
+Kappl	2067	1383	5	22
+Kapfing	2333	2850	5	22
+Kaltenbach	2283	2867	5	22
+Jungholz	2574	1447	4	22
+Jerzens	2151	1747	5	22
+Jenbach	2392	2772	6	22
+Ischgl	2013	1292	5	22
+Inzing	2274	2198	6	22
+Innsbruck	2263	2395	8	22
+Weerberg	2298	2666	5	22
+Innerbraz	2150	917	5	25
+Imsterberg	2205	1696	5	22
+Imst	2245	1740	6	22
+Hörbranz	2550	750	6	25
+Hohenweiler	2584	780	5	25
+Hohenems	2361	687	6	25
+Höfen	2467	1683	5	22
+Höchst	2459	640	6	25
+Hirschegg	2348	1171	5	25
+Hippach	2204	2865	5	22
+Helfenstein	2333	2867	4	22
+Heiterwang	2450	1750	4	22
+Hatting	2279	2168	5	22
+Häselgehr	2317	1500	4	22
+Hart im Zillertal	2351	2865	5	22
+Hard	2483	683	6	25
+Hainzenberg	2218	2900	5	22
+Haiming	2250	1883	5	22
+Großdorf	2434	915	5	25
+Grins	2140	1514	5	22
+Gries im Sellrain	2196	2156	4	22
+Gries am Brenner	2038	2481	5	22
+Grän	2500	1550	4	22
+Gramais	2267	1533	3	22
+Götzis	2333	633	6	25
+Götzens	2236	2312	6	22
+Gortipohl	2011	999	4	25
+Göfis	2234	635	5	25
+Gaschurn	1986	1027	5	25
+Galtür	1967	1183	5	22
+Gallzein	2368	2772	4	22
+Gaißau	2467	600	5	25
+Fußach	2479	663	6	25
+Fulpmes	2152	2349	5	22
+Fügenberg	2352	2842	5	22
+Fügen	2347	2849	5	22
+Fritzens	2305	2589	5	22
+Fraxern	2315	674	5	25
+Forchach	2417	1583	4	22
+Flirsch	2150	1400	5	22
+Fliess	2117	1617	5	22
+Flaurling	2291	2123	5	22
+Fiss	2057	1617	5	22
+Finkenberg	2153	2822	5	22
+Fiecht	2350	2700	5	22
+Fendels	2054	1678	4	22
+Feldkirch	2236	597	7	25
+Elmen	2340	1543	4	22
+Elbigenalp	2290	1436	4	22
+Eichenberg	2533	783	4	25
+Ehenbichl	2467	1700	4	22
+Egg	2432	898	5	25
+Eben am Achensee	2414	2761	0	22
+Düns	2224	717	4	25
+Dornbirn	2414	742	7	25
+Doren	2493	880	5	25
+Dalaas	2124	991	5	25
+Bürs	2150	800	5	25
+Buch in Tirol	2374	2754	5	22
+Bruck am Ziller	2390	2851	4	22
+Brixlegg	2429	2878	5	22
+Breitenwang	2487	1734	5	22
+Breitenbach am Inn	2478	2974	5	22
+Bregenz	2503	747	7	25
+Brandenberg	2491	2895	5	22
+Bludesch	2200	733	5	25
+Bludenz	2155	823	6	25
+Blons	2223	834	4	25
+Bizau	2369	928	5	25
+Birgitz	2235	2299	5	22
+Bildstein	2450	767	5	25
+Bichlbach	2420	1790	4	22
+Biberwier	2383	1900	4	22
+Bezau	2385	901	5	25
+Beschling	2192	681	4	25
+Berwang	2408	1747	4	22
+Baumkirchen	2300	2567	5	22
+Batschuns	2276	672	5	25
+Barwies	2305	1966	5	22
+Bartholomäberg	2092	908	5	25
+Axams	2231	2279	6	22
+Ausserweg	2133	2483	5	22
+Außerschmirn	2083	2533	4	22
+Ausserbraz	2149	901	5	25
+Au	2322	981	5	25
+Aschau	2267	2900	5	22
+Arzl im Pitztal	2207	1763	5	22
+Andelsbuch	2412	893	5	25
+Ampass	2263	2462	5	22
+Altach	2354	652	6	25
+Aldrans	2250	2450	5	22
+Achenkirch	2527	2706	5	22
+Absam	2296	2506	6	22
+Obernberg am Brenner	2017	2417	4	22
+Statz	2117	2450	4	22
+Mühlbachl	2133	2450	3	22
+Ötztal-Bahnhof	2233	1850	5	22
+Vomperbach	2333	2667	4	22
+Leutasch	2369	2144	5	22
+Maurach	2421	2753	5	22
+Gschnitz	2045	2351	4	22
+Sankt Leonhard im Pitztal	2067	1850	5	22
+Navis	2131	2540	0	22
+Ellbögen	2167	2450	5	22
+Sellrain	2217	2217	5	22
+Oberperfuss	2245	2248	5	22
+Igls	2231	2410	5	22
+Obsteig	2300	1933	5	22
+Kolsass	2300	2633	5	22
+Gnadenwald	2317	2567	5	22
+Ehrwald	2400	1917	5	22
+Laimach	2217	2867	5	22
+Gerlosberg	2220	2935	4	22
+Rohrberg	2233	2917	4	22
+Ried im Zillertal	2300	2867	5	22
+Finsing	2327	2860	5	22
+Alpbach	2399	2944	5	22
+Brand	2101	737	5	25
+Damüls	2280	892	4	25
+Bürserberg	2146	777	4	25
+Holzgau	2260	1344	4	22
+Schröcken	2258	1092	4	25
+Alberschwende	2450	832	5	25
+Mellau	2350	881	5	25
+Frastanz	2217	630	6	25
+Sonntag	2239	898	0	25
+Längenfeld	2074	1970	6	22
+Vandans	2096	865	5	25
+Schwarzenberg	2414	852	5	25
+Hittisau	2458	960	5	25
+Dünserberg	2228	724	3	25
+Mittelberg	2206	643	5	25
+Neu-Terfens	2315	2635	4	22
+Hippach-Schwendberg	2203	2851	4	22
+Aschau im Zillertal	2266	2895	5	22
+Heiligkreuz	2286	2493	4	22
+Kristen	2243	2290	4	22
+Grinzens	2229	2253	5	22
+Tux	2156	2729	5	22
+Lingenau	2450	922	5	25
+Langenegg	2469	897	5	25
+Tösens	2018	1607	5	22
+Thüringerberg	2214	785	5	25
+Kaunertal	2031	1746	4	22
+Buch	2486	821	4	25
+Vals	2045	2533	4	22
+Zuzwil	2475	112	6	14
+Zuoz	1602	960	5	9
+Zizers	1936	565	5	9
+Zernez	1699	1093	5	9
+Wuppenau	2496	109	5	17
+Wittenbach	2461	386	6	14
+Wildhaus	2206	354	5	14
+Wil	2462	46	7	14
+Wigoltingen	2598	31	5	17
+Weinfelden	2567	100	6	17
+Weesen	2134	96	5	14
+Wattwil	2300	87	6	14
+Walzenhausen	2449	605	5	0
+Walenstadt	2124	312	6	14
+Waldstatt	2356	283	5	0
+Waldkirch	2469	287	5	14
+Wäldi	2634	95	5	17
+Vals Platz	1616	180	5	9
+Uzwil	2437	134	6	14
+Uttwil	2584	341	5	17
+Urnäsch	2317	280	5	0
+Unterwasser	2197	309	4	14
+Untervaz	1928	534	5	9
+Trogen	2408	465	5	0
+Trimmis	1901	561	5	9
+Tiefencastel	1660	579	4	9
+Thusis	1697	439	5	9
+Teufen	2391	386	6	0
+Tamins	1830	406	5	9
+Tägerwilen	2657	140	5	17
+Sulgen	2540	186	5	17
+Stampa	1343	591	4	9
+Speicher	2411	443	6	0
+Silvaplana	1458	795	5	9
+Sils im Domleschg	1700	454	5	9
+Sevelen	2122	486	6	14
+Sent	1817	1337	5	9
+Sennwald	2261	503	6	14
+Sils-Segl Maria	1429	764	5	9
+Scuol	1797	1298	5	9
+Schwellbrunn	2353	249	5	0
+Schwanden	1995	70	5	8
+Schönholzerswilen	2517	141	5	17
+Schiers	1970	687	5	9
+Scharans	1718	459	5	9
+Schänis	2160	45	5	14
+Scanfs	1612	985	4	9
+Savognin	1597	598	5	9
+Sargans	2049	441	6	14
+San Vittore	1237	107	5	9
+Santa Maria in Calanca	1263	145	0	9
+Sankt Peterzell	2318	176	5	14
+St. Moritz	1499	843	6	9
+Sankt Margrethen	2453	637	6	14
+Sankt Gallen	2424	375	7	14
+Samnaun	1944	1361	5	9
+Samedan	1534	873	5	9
+Salmsach	2554	372	5	17
+Saas im Prättigau	1910	809	5	9
+Rüthi	2295	539	5	14
+Rueun	1778	148	4	9
+Rorschach	2478	490	6	14
+Romanshorn	2566	379	6	17
+Roggwil	2500	396	5	17
+Rickenbach bei Wil	2449	49	5	17
+Rheineck	2466	590	5	14
+Rhäzüns	1799	398	5	9
+Rehetobel	2426	483	5	0
+Rebstein	2398	585	6	14
+Quarten	2107	242	5	14
+Promontogno	1339	558	0	9
+Poschiavo	1324	1058	5	9
+Pontresina	1495	901	5	9
+La Punt Chamues-ch	1579	920	0	9
+Pianezzo	1170	25	4	18
+Oberuzwil	2431	127	6	14
+Obersaxen	1750	100	5	9
+Oberriet	2321	568	6	14
+Oberhelfenschwil	2357	111	5	14
+Oberegg	2425	551	5	1
+Niederurnen	2126	54	5	8
+Niederhelfenschwil	2475	185	5	14
+Niederbüren	2465	206	5	14
+Netstal	2063	57	5	8
+Näfels	2098	64	6	8
+Müstair	1627	1446	5	9
+Muolen	2521	325	5	14
+Münsterlingen	2632	233	5	17
+Müllheim	2602	4	5	17
+Mosnang	2363	43	5	14
+Mörschwil	2471	423	5	14
+Morbio Superiore	860	23	4	18
+Morbio Inferiore	849	19	6	18
+Mollis	2089	72	5	8
+Mogelsberg	2362	135	5	14
+Mesocco	1394	233	5	9
+Mastrils	1970	545	4	9
+Märstetten-Dorf	2593	69	5	17
+Malix	1812	532	4	9
+Malans	1981	575	5	9
+Maienfeld	2005	531	5	9
+Luzein	1920	761	5	9
+Lütisburg	2395	83	5	14
+Lumino	1230	64	5	18
+Luchsingen	1966	37	5	8
+Lostallo	1313	197	4	9
+Lichtensteig	2324	88	5	14
+Lenzerheide	1722	559	5	9
+Langrickenbach	2594	247	5	17
+Landquart	1950	567	6	9
+Laax	1805	258	5	9
+Küblis	1914	779	5	9
+Krummenau	2248	171	5	14
+Kreuzlingen	2651	175	7	17
+Klosters Serneus	1889	838	6	9
+Kirchberg	2412	40	6	14
+Kesswil	2593	317	5	17
+Kaltbrunn	2214	26	6	14
+Jonschwil	2424	87	5	14
+Jenins	2001	557	5	9
+Jenaz	1929	713	5	9
+Ilanz	1774	205	5	9
+Igis	1945	572	6	9
+Hundwil	2365	318	5	0
+Horn	2494	462	5	17
+Homburg	2635	8	5	17
+Hinterrhein	1533	200	3	9
+Herisau	2386	279	6	0
+Hemberg	2301	175	5	14
+Heiden	2443	533	6	0
+Haslen	2369	368	4	1
+Haldenstein	1879	526	5	9
+Häggenschwil	2495	345	5	14
+Güttingen	2603	287	5	17
+Grüsch	1980	646	5	9
+Grono	1248	148	5	9
+Grabs	2182	444	6	14
+Gottlieben	2664	134	4	17
+Gossau	2416	255	6	14
+Gorduno	1216	31	4	18
+Gonten	2327	347	5	1
+Gommiswald	2231	24	5	14
+Goldach	2474	467	6	14
+Gnosca	1234	22	4	18
+Glarus	2041	68	6	8
+Giubiasco	1172	8	6	18
+Ganterschwil	2381	92	5	14
+Gams	2204	442	5	14
+Gais	2361	454	5	0
+Flums	2091	343	6	14
+Flims	1837	285	5	9
+Flawil	2413	183	6	14
+Fläsch	2026	514	4	9
+Filzbach	2119	132	4	8
+Filisur	1673	686	4	9
+Fideris	1916	741	4	9
+Felsberg	1846	476	5	9
+Falera	1801	231	4	9
+Ermatingen	2671	86	5	17
+Erlen	2548	234	5	17
+Ennenda	2034	79	5	8
+Engi	1982	153	4	8
+Elm	1919	172	5	8
+Eichberg	2344	531	5	14
+Egnach	2543	380	6	17
+Eggersriet	2442	469	5	14
+Ebnat-Kappel	2262	125	6	14
+Domat	1835	451	6	9
+Diepoldsau	2386	656	6	14
+Degersheim	2374	200	6	14
+Davos	1804	837	6	9
+Cresciano	1279	3	4	18
+Claro	1258	23	5	18
+Churwalden	1781	544	5	9
+Chur	1850	533	7	9
+Chiasso	832	31	6	18
+Celerina	1512	858	5	9
+Cazis	1719	433	5	9
+Cauco	1335	121	3	9
+Castel San Pietro	862	8	5	18
+Camorino	1165	5	5	18
+Bütschwil	2360	72	5	14
+Buseno	1274	107	3	9
+Bürglen	2549	149	5	17
+Bühler	2373	425	5	0
+Buchs	2167	478	6	14
+Brusio	1260	1124	5	9
+Brunnadern	2336	130	5	14
+Bronschhofen	2478	35	6	14
+Breíl	1770	60	5	9
+Bottighofen	2636	209	5	17
+Bonaduz	1811	398	5	9
+Bilten	2150	26	5	8
+Bergün	1629	748	4	9
+Berg	2579	166	5	17
+Benken	2199	7	5	14
+Bellinzona	1193	17	7	18
+Balgach	2406	607	6	14
+Balerna	846	7	5	18
+Bad Ragaz	2006	503	6	14
+Au	2431	634	6	14
+Arvigo	1302	113	3	9
+Arosa	1778	676	5	9
+Arbon	2517	433	6	17
+Appenzell	2331	410	6	1
+Andwil	2439	274	5	14
+Andeer	1603	426	5	9
+Amriswil	2547	296	6	17
+Amden	2149	142	5	14
+Altstätten	2378	547	6	14
+Altnau	2611	262	5	17
+Affeltrangen	2526	33	5	17
+Abtwil	2424	321	4	14
+Thal	2467	566	6	14
+Colla	1092	54	4	18
+Haag (Rheintal)	2210	489	5	14
+Oberurnen	2114	59	5	8
+Braggio	1303	124	0	9
+Hohentannen	2509	225	0	17
+Donat	1628	430	0	9
+Röfels	2010	545	0	9
+Woringen	2917	1200	5	4
+Wolpertswende	2895	612	6	2
+Wollmatingen	2692	146	6	2
+Wolfratshausen	2913	2422	6	4
+Wolfertschwenden	2894	1267	5	4
+Wolfegg	2820	795	5	2
+Wilhelmsdorf	2866	426	6	2
+Wildsteig	2701	1938	5	4
+Wildpoldsried	2767	1400	5	4
+Wiggensbach	2748	1230	6	4
+Wielenbach	2874	2159	0	4
+Weyarn	2858	2799	5	4
+Westendorf	2933	1717	5	4
+Wessobrunn	2874	2025	5	4
+Wertach	2603	1410	5	4
+Weitnau	2642	1127	6	4
+Weißensberg	2581	726	5	4
+Weingarten	2810	639	7	2
+Weilheim	2841	2155	7	4
+Wasserburg	2572	632	6	4
+Warngau	2832	2722	5	4
+Wangen	2690	832	7	2
+Waltenhofen	2673	1307	6	4
+Wallhausen	2748	134	5	2
+Wallgau	2517	2283	5	4
+Waldburg	2748	722	5	2
+Wald	2972	1301	5	4
+Wald	2933	167	5	2
+Wald	2723	1558	0	4
+Wackersberg	2733	2550	5	4
+Waal	2997	1778	5	4
+Waakirchen	2773	2673	6	4
+Vogt	2767	767	6	2
+Vilgertshofen	2950	1917	5	4
+Valley	2893	2779	5	4
+Vagen	2874	2884	5	4
+Untrasried	2833	1383	5	4
+Unterwaldhausen	2900	467	0	2
+Unterthingau	2772	1504	5	4
+Unteregg	2967	1467	5	4
+Unterdießen	2983	1833	5	4
+Unterammergau	2617	2027	5	4
+Uffing	2714	2150	5	4
+Überlingen	2770	171	7	2
+Tutzing	2909	2280	6	4
+Thaining	2973	1958	5	4
+Tettnang	2669	591	6	2
+Tegernsee	2712	2758	6	4
+Sulzberg	2660	1350	6	4
+Stöttwang	2883	1717	5	4
+Stötten am Auerberg	2739	1689	5	4
+Stockach	2851	9	6	2
+Stetten	2690	299	5	2
+Steingaden	2700	1867	5	4
+Stiefenhofen	2593	1004	5	4
+Staad	2681	208	5	2
+Spatzenhausen	2717	2200	5	4
+Sonthofen	2518	1283	7	4
+Sipplingen	2797	97	5	2
+Sindelsdorf	2725	2333	5	4
+Sigmarszell	2589	762	5	4
+Seeshaupt	2825	2302	5	4
+Seehausen am Staffelsee	2689	2185	5	4
+Seeg	2650	1600	5	4
+Schwangau	2577	1734	5	4
+Schwaigen	2617	2150	4	4
+Schwabsoien	2833	1833	5	4
+Schwabbruck	2825	1836	5	4
+Schongau	2812	1897	6	4
+Schliersee	2736	2859	6	4
+Schlier	2770	674	5	2
+Schlehdorf	2658	2315	5	4
+Scheidegg	2581	848	6	4
+Schäftlarn	2990	2456	6	4
+Saulgrub	2666	2025	5	4
+Sauldorf	2944	108	5	2
+Sauerlach	2972	2654	6	4
+Sachsenkam	2805	2644	5	4
+Ruderatshofen	2817	1583	5	4
+Rückholz	2667	1550	5	4
+Rottenbuch	2733	1967	5	4
+Rottach-Egern	2690	2771	6	4
+Rott	2905	1973	0	4
+Röthenbach	2623	974	5	4
+Rot	2923	105	6	2
+Roßhaupten	2650	1717	0	4
+Ronsberg	2896	1416	5	4
+Riegsee	2699	2234	5	4
+Riedhausen	2909	429	4	2
+Rieden	2950	1650	5	4
+Rettenberg	2574	1292	6	4
+Reichling	2923	1928	5	4
+Reichertshausen	2899	2558	6	4
+Reichersbeuern	2767	2633	5	4
+Ravensburg	2782	611	7	2
+Raisting	2917	2100	5	4
+Prem	2683	1800	5	4
+Polling	2811	2132	5	4
+Pöcking	2967	2300	6	4
+Pfullendorf	2926	258	6	2
+Pfronten	2582	1550	6	4
+Pforzen	2930	1614	5	4
+Penzberg	2753	2377	6	4
+Peiting	2795	1930	6	4
+Peißenberg	2805	2070	6	4
+Pähl	2900	2183	5	4
+Owingen	2810	172	6	2
+Ottobeuren	2941	1300	6	4
+Otterfing	2909	2675	6	4
+Ostrach	2950	383	6	2
+Osterzell	2883	1750	4	4
+Opfenbach	2633	833	5	4
+Ohlstadt	2633	2233	5	4
+Ofterschwang	2500	1233	5	4
+Oberteuringen	2724	470	6	2
+Oberstdorf	2407	1279	6	4
+Oberstaufen	2556	1022	6	4
+Obersöchering	2733	2217	5	4
+Oberreute	2563	944	5	4
+Oberostendorf	2944	1743	5	4
+Obermaiselstein	2450	1233	5	4
+Oberhausen	2783	2133	5	4
+Obergünzburg	2845	1418	6	4
+Oberau	2560	2139	0	4
+Oberammergau	2598	2067	6	4
+Nonnenhorn	2574	610	5	4
+Niederwangen	2672	799	5	2
+Neukirch	2657	703	5	2
+Neuburg	2771	1356	5	4
+Nesselwang	2623	1502	5	4
+Murnau am Staffelsee	2681	2201	6	4
+Münsing	2900	2367	6	4
+Mühlingen	2917	17	5	2
+Mittenwald	2442	2262	6	4
+Miesbach	2789	2834	6	4
+Meßkirch	2995	115	6	2
+Memmingerberg	2988	1223	5	4
+Memmingen	2984	1185	7	4
+Meersburg	2694	271	6	2
+Meckenbeuren	2700	567	6	2
+Mauerstetten	2894	1671	5	4
+Markt Rettenbach	2947	1396	5	4
+Marktoberdorf	2780	1617	6	4
+Markdorf	2719	390	6	2
+Maierhöfen	2650	1050	5	4
+Litzelstetten	2714	173	6	2
+Lindenberg	2603	885	6	4
+Lindau	2546	684	7	4
+Leutkirch	2827	1021	7	2
+Lenggries	2683	2575	6	4
+Lengenwang	2700	1600	5	4
+Legau	2856	1130	5	4
+Lechbruck	2702	1795	5	4
+Lautrach	2898	1118	5	4
+Lauben	2783	1300	5	4
+Langenargen	2599	542	6	2
+Lachen	2946	1239	5	4
+Krün	2505	2279	5	4
+Kronburg	2904	1157	5	4
+Kreuth	2641	2745	5	4
+Kressbronn am Bodensee	2598	597	6	2
+Kraftisried	2779	1471	4	4
+Konstanz	2660	176	7	2
+Königseggwald	2933	417	4	2
+Königsdorf	2815	2481	5	4
+Kochel	2659	2368	6	4
+Kißlegg	2789	884	6	2
+Kinsau	2883	1917	5	4
+Kempten (Allgäu)	2727	1314	7	4
+Kaufbeuren	2882	1622	7	4
+Jengen	2999	1726	5	4
+Jachenau	2606	2434	5	4
+Isny	2693	1039	6	2
+Irsee	2908	1572	5	4
+Irschenberg	2833	2917	5	4
+Ingenried	2817	1783	5	4
+Immenstadt im Allgäu	2560	1214	6	4
+Immenstaad am Bodensee	2667	367	6	2
+Illmensee	2862	372	5	2
+Iffeldorf	2767	2317	5	4
+Icking	2950	2433	5	4
+Huglfing	2767	2167	5	4
+Hoßkirch	2950	450	4	2
+Horgenzell	2805	497	6	2
+Hopferau	2617	1633	5	4
+Holzkirchen	2877	2702	6	4
+Hohenthann	2978	2957	5	4
+Hohenschwangau	2556	1741	5	4
+Hohenpeißenberg	2800	2000	6	4
+Hohenfurch	2850	1900	5	4
+Herrsching am Ammersee	2999	2177	6	4
+Hergensweiler	2617	783	5	4
+Hergatz	2650	833	0	4
+Heimenkirch	2630	903	5	4
+Heiligenberg	2821	313	5	2
+Hawangen	2967	1267	5	4
+Hausham	2747	2841	6	4
+Haldenwang	2800	1350	5	4
+Halblech	2632	1820	5	4
+Hagnau	2677	318	5	2
+Habach	2733	2283	5	4
+Günzach	2825	1435	5	4
+Guggenhausen	2900	450	4	2
+Grünkraut	2744	656	5	2
+Grünenbach	2629	1008	5	4
+Großweil	2676	2301	5	4
+Greiling	2767	2617	5	4
+Grainau	2476	2024	5	4
+Görisried	2707	1510	5	4
+Gmund am Tegernsee	2751	2738	6	4
+Glonn	2988	2867	6	4
+Gestratz	2650	983	5	4
+Geretsried	2858	2481	7	4
+Garmisch-Partenkirchen	2492	2096	7	4
+Gaißach	2750	2583	5	4
+Füssen	2571	1702	6	4
+Fürstenberg	2685	156	5	2
+Friesenried	2875	1535	5	4
+Friedrichshafen	2657	476	7	2
+Frickingen	2814	273	5	2
+Fleischwangen	2883	483	4	2
+Fischbachau	2720	2951	6	4
+Feldkirchen-Westerham	2907	2843	6	4
+Feldafing	2946	2293	6	4
+Farchant	2530	2112	5	4
+Eurasburg	2854	2406	6	4
+Ettal	2567	2100	5	4
+Eschenlohe	2600	2183	0	4
+Eriskirch	2625	542	6	2
+Eisenharz	2689	958	5	2
+Eisenberg	2614	1607	0	4
+Eichstegen	2933	500	4	2
+Eglofs	2663	931	5	2
+Egling	2923	2505	6	4
+Eggenthal	2917	1517	5	4
+Egg	2693	193	5	2
+Ebenweiler	2900	517	5	2
+Durach	2694	1344	6	4
+Dingelsdorf	2739	156	5	2
+Dietramszell	2849	2595	6	4
+Dietmannsried	2808	1289	6	4
+Dießen am Ammersee	2951	2103	6	4
+Dickenreishausen	2953	1170	5	4
+Dettingen	2734	116	5	2
+Denklingen	2917	1850	5	4
+Daisendorf	2713	268	5	2
+Christazhofen	2723	965	5	2
+Burggen	2777	1817	5	4
+Burgberg	2537	1289	5	4
+Buchenberg	2696	1239	6	4
+Bruckmühl	2879	2911	6	4
+Boms	2976	516	4	2
+Bolsterlang	2467	1233	5	4
+Böhen	2883	1300	4	4
+Bodolz	2567	667	5	4
+Bodnegg	2710	688	5	2
+Böbing	2756	1989	5	4
+Blaichach	2542	1258	6	4
+Biessenhofen	2831	1640	6	4
+Bidingen	2830	1726	5	4
+Bichl	2720	2412	5	4
+Betzigau	2733	1383	5	4
+Bernried	2866	2294	0	4
+Bernbeuren	2737	1777	5	4
+Bermatingen	2733	350	5	2
+Bergatreute	2850	750	5	2
+Berg	2967	2354	0	4
+Berg	2817	600	0	2
+Benningen	2967	1217	5	4
+Benediktbeuern	2706	2415	5	4
+Balderschwang	2467	1100	4	4
+Baisweil	2944	1540	5	4
+Baindt	2850	667	6	2
+Baienfurt	2829	652	6	2
+Bad Wurzach	2908	897	6	2
+Bad Wiessee	2717	2717	6	4
+Bad Waldsee	2920	755	7	2
+Bad Tölz	2761	2559	6	4
+Bad Kohlgrub	2667	2050	5	4
+Bad Heilbrunn	2747	2459	5	4
+Aying	2970	2778	6	4
+Aulendorf	2951	637	6	2
+Antdorf	2751	2308	5	4
+Andechs	2975	2183	5	4
+Amtzell	2700	750	5	2
+Altusried	2804	1214	6	4
+Altshausen	2933	533	6	2
+Altenstadt	2824	1875	5	4
+Allensbach	2715	71	6	2
+Aitrang	2817	1533	5	4
+Aitrach	2933	1083	5	2
+Aichstetten	2893	1078	5	2
+Apfeldorf	2900	1933	5	4
+Eglfing	2733	2183	5	4
+Missen-Wilhams	2600	1117	5	4
+Oy-Mittelberg	2633	1433	6	4
+Weiler-Simmerberg	2583	914	6	4
+Bodman-Ludwigshafen	2818	55	6	2
+Herdwangen-Schönach	2850	200	5	2
+Uhldingen-Mühlhofen	2733	250	6	2
+Ebersbach-Musbach	2967	583	5	2
+Reichenau	2689	64	6	2
+Salem	2763	290	6	2
+Fronreute	2871	569	6	2
+Zovencedo	429	2504	4	24
+Zogno	794	660	6	10
+Zinasco Nuovo	122	1	4	10
+Zinasco Vecchio	128	30	5	10
+Zimella	332	2377	5	24
+Zibido San Giacomo	360	111	5	10
+Zibido al Lambro	279	274	4	10
+Zibello	18	1130	5	5
+Ziano di Fiemme	1286	2565	5	19
+Panchià	1286	2541	5	19
+Zevio	372	2129	6	24
+Zermeghedo	476	2374	5	24
+Zerbolò	207	14	5	10
+Zerbo	110	396	4	10
+Zelo Buon Persico	412	432	6	10
+Zanica	641	686	6	10
+Zanè	722	2449	6	24
+Zandobbio	686	858	5	10
+Zambana	1152	2096	5	19
+Voltido	112	1333	4	10
+Volta Mantovana	322	1659	6	10
+Volongo	212	1302	4	10
+Volargne	537	1818	5	24
+Volano	917	2064	5	19
+Vobarno	642	1499	6	10
+Vo	456	2445	5	24
+Visano	317	1371	5	10
+Vipiteno	1893	2430	6	19
+Vione	1248	1448	4	10
+Vimodrone	515	288	6	10
+Vimercate	615	368	7	10
+Vilpiano	1559	2223	4	19
+Villongo	669	931	6	10
+Villimpenta	141	2032	5	10
+Villaverla	649	2492	6	24
+Vergano-Villa	794	375	5	10
+Villasanta	606	308	6	10
+Villa Pedergnano	585	994	5	10
+Uttenheim	1865	2948	5	19
+Villanuova sul Clisi	599	1453	6	10
+Villanterio	218	361	5	10
+Villanova	26	999	5	5
+Villanova d'Ardenghi	170	41	4	10
+Villamarzana	15	2692	5	24
+Villalta	577	2680	4	24
+Villa Lagarina	918	2033	5	19
+Villa Guardia	775	23	6	10
+Villaganzerla	436	2619	5	24
+Villaga	403	2535	4	24
+Villafranca di Verona	354	1845	6	24
+Villafontana	293	2085	4	24
+Villa Estense	175	2670	5	24
+Villadose	72	2899	6	24
+Villa	1204	1134	5	10
+Villa di Serio	723	735	6	10
+Villa di Chiavenna	1331	481	5	10
+Villa del Conte	585	2859	5	24
+Villa d'Almè	748	617	6	10
+Villachiara	354	931	5	10
+Villabruna-Umin	1057	2927	5	24
+Villa Bartolomea	155	2354	5	24
+Villa	718	1279	5	10
+Villa Carcina	633	1196	6	10
+Vigo Rendena	1080	1721	4	19
+Vigonza	435	2975	6	24
+Vigolo Vattaro	1005	2198	5	19
+Vigolo	716	1026	4	10
+Vigo di Fassa	1419	2674	5	19
+Vigodarzere	458	2886	6	24
+Vignola	1044	2277	2	19
+Vignate	499	377	6	10
+Vigasio	318	1944	6	24
+Vidigulfo	292	235	6	10
+Vicenza	547	2547	8	24
+Vezzano	1079	1997	5	19
+Vezza d'Oglio	1239	1398	5	10
+Vestone	708	1396	6	10
+Vestenanova	574	2229	4	24
+Vescovato	174	1165	6	10
+Vescovana	134	2713	4	24
+Vervò	1310	2120	4	19
+Vertova	810	849	6	10
+Vertemate Con Minoprio	725	73	6	10
+Veronella	324	2326	5	24
+Verona	439	1994	8	24
+Verolavecchia	329	1055	5	10
+Verolanuova	328	1079	6	10
+Vernate	316	60	4	10
+Vermiglio	1297	1691	5	19
+Verdello	604	629	6	10
+Vercurago	809	422	5	10
+Verceia	1199	455	5	10
+Velturno	1667	2597	5	19
+Vellezzo Bellini	269	101	5	10
+Veleso	909	181	4	10
+Vela	1082	2102	5	19
+Veggiano	447	2713	5	24
+Vedeseta	891	539	4	10
+Vattaro	994	2218	5	19
+Vas	938	2936	4	24
+Varna	1739	2637	5	19
+Varenna	1011	285	5	10
+Varedo	598	163	6	10
+Vaprio d'Adda	576	524	6	10
+Vandoies di Sotto	1816	2722	5	19
+Vandoies di Sopra	1815	2745	4	19
+Valtorta	977	535	3	10
+Valstagna	851	2666	5	24
+Valrovina	787	2689	4	24
+Valnegra	949	689	4	10
+Valmadrera-Caserta	846	358	6	10
+Valli del Pasubio	740	2264	5	24
+Vallese	328	2086	5	24
+Valle	1069	1430	4	10
+Valle	586	2412	4	24
+Vallarga	1843	2727	5	19
+Vall'Alta	761	826	5	10
+Vallà	707	2933	5	24
+San Nicolò	1463	1410	5	10
+Valeggio sul Mincio	353	1736	6	24
+Valdobbiadene	897	2982	6	24
+Valdagno	645	2299	7	24
+Bondione	1035	1008	4	10
+Vailate	462	603	6	10
+Vaiano Cremasco	371	588	6	10
+Vadena	1414	2305	3	19
+Usmate-Velate	648	362	6	10
+Urgnano	599	695	6	10
+Turano Lodigiano	248	622	5	10
+Tuenno	1328	2023	5	19
+Tubre	1644	1463	5	19
+Truccazzano	485	470	5	10
+Trovo	283	35	5	10
+Trodena	1322	2350	4	19
+Triuggio	661	267	6	10
+Trissino	560	2377	6	24
+Trigolo	330	814	5	10
+Tribiano	413	377	5	10
+Tribano	209	2836	5	24
+Trezzo sull'Adda	605	514	6	10
+Trezzano sul Naviglio	422	63	7	10
+Trezzano Rosa	582	486	6	10
+Treviglio	521	591	7	10
+Trevenzuolo	270	1934	5	24
+Tresenda	1161	1080	5	10
+Trescore Cremasco	403	623	5	10
+Trescore Balneario	694	842	6	10
+Tres	1322	2097	4	19
+Treponti	367	2709	5	24
+Trento	1068	2121	8	19
+Tremignon	521	2806	5	24
+Tremezzo	984	216	5	10
+Tremenico	1076	366	4	10
+Tregnago	514	2164	5	24
+Trecenta	29	2459	5	24
+Travagliato	524	1080	6	10
+Traona	1147	533	5	10
+Transacqua	1174	2833	5	19
+Toscolano Maderno	640	1608	6	10
+Torri di Quartesolo	519	2625	6	24
+Torri del Benaco	610	1687	5	24
+Torricella del Pizzo	20	1295	4	10
+Torreglia	336	2736	6	24
+Torre d'Isola	218	77	3	10
+Torre di Santa Maria	1234	852	4	10
+Torre de' Picenardi	143	1288	5	10
+Torre del Mangano	252	130	5	10
+Torre de' Busi	774	480	4	10
+Torre Boldone	717	708	6	10
+Torrebelvicino	716	2319	6	24
+Torno	856	117	5	10
+Tornata	104	1431	4	10
+Tormeno	504	2552	4	24
+Torlino Vimercati	417	595	4	10
+Torbole sul Garda	870	1876	0	19
+Torbole Casaglia	513	1117	6	10
+Tonezza del Cimone	859	2346	4	24
+Tonadico	1181	2839	5	19
+Tombolo	639	2824	6	24
+Tires	1468	2527	4	19
+Tirano	1215	1163	6	10
+Tione di Trento	1035	1727	5	19
+Ticengo	369	828	4	10
+Tiarno di Sotto	894	1684	4	19
+Tiarno di Sopra	891	1672	5	19
+Thiene	709	2480	7	24
+Tezze	690	2707	6	24
+Tezze	992	2670	5	19
+Tezze	534	2370	5	24
+Tesimo	1565	2169	4	19
+Tesero	1292	2509	5	19
+Terrossa	463	2319	5	24
+Terrazzo	173	2395	5	24
+Termeno	1342	2242	5	19
+Terlano	1532	2247	5	19
+Terlago	1097	2045	5	19
+Terento	1830	2783	5	19
+Tenno	919	1832	4	19
+Tencarola	395	2809	6	24
+Temù	1250	1466	4	10
+Telve	1070	2480	5	19
+Telgate	628	849	6	10
+Teglio	1172	1064	5	10
+Tavernole	746	1240	5	10
+Tavernola Bergamasca	708	1045	5	10
+Tavazzano	328	405	6	10
+Tassullo	1343	2045	5	19
+Tarres	1607	1876	4	19
+Taceno	1023	364	4	10
+Sustinente	71	2022	5	10
+Sulzano	687	1100	5	10
+Sueglio	1086	334	4	10
+Strozza	773	579	5	10
+Strigno	1067	2522	5	19
+Stradella	74	302	6	10
+Storo	849	1580	5	19
+Stezzano	650	652	6	10
+Stenico	1051	1856	4	19
+Stelvio	1598	1546	4	19
+Stanghella	135	2757	5	24
+Stanghe	1882	2378	4	19
+Stagno Lombardo	75	1089	5	10
+Sporminore	1237	2029	4	19
+Spormaggiore	1219	2048	5	19
+Spirano	581	669	6	10
+Spino d'Adda	401	487	6	10
+Spineda	750	2878	5	24
+Spineda	61	1512	4	10
+Sovere	812	1034	6	10
+Sotto il Monte Giovanni XXIII	706	503	5	10
+Sossano	358	2508	5	24
+Sospiro	108	1159	5	10
+Sormano	878	246	4	10
+Sorisole	731	637	6	10
+Soresina	288	859	6	10
+Soprabolzano	1529	2404	5	19
+Sonico	1166	1351	5	10
+Sondrio	1169	871	6	10
+Sondalo	1330	1327	5	10
+Soncino	400	868	6	10
+Sona	433	1840	6	24
+Sommacampagna	405	1844	6	24
+Solto Collina	782	1026	5	10
+Solferino	372	1566	5	10
+Solesino	179	2746	6	24
+Solarolo Rainerio	81	1357	5	10
+Solaro	614	83	6	10
+Solagna	820	2718	5	24
+Soave	420	2246	6	24
+Soave	195	1724	5	10
+Sluderno	1665	1583	5	19
+Siziano	316	204	6	10
+Siviano	715	1080	4	10
+Siusi	1541	2559	5	19
+Siror	1188	2831	4	19
+Sirmione	497	1605	6	10
+Silandro	1628	1768	6	19
+Seveso	647	143	7	10
+Settimo	479	1909	5	24
+Settequerce	1511	2265	4	19
+Sesto San Giovanni	533	226	7	10
+Sesto ed Uniti	176	914	5	10
+Serravalle	810	2015	4	19
+Sermide	3	2293	5	10
+Serle	561	1368	5	10
+Serina	871	731	5	10
+Seriate	685	725	7	10
+Sergnano	428	701	5	10
+Seren del Grappa	996	2856	5	24
+Seregno	650	205	7	10
+Senna Lodigiana	150	594	5	10
+Seniga	245	1178	5	10
+Senale	1511	2110	3	19
+Senago	576	126	7	10
+Selvino	785	753	5	10
+Selvazzano Dentro	388	2792	6	24
+Selva dei Molini	1890	2858	4	19
+Selva	1555	2760	5	19
+Sellero	1051	1348	5	10
+Segrate	492	298	7	10
+Sedrina	781	624	5	10
+Secugnago	231	594	5	10
+Naz-Sciaves - Natz-Schabs	1769	2666	5	19
+Schio	713	2357	7	24
+Schilpario	1009	1155	5	10
+Schiavon	697	2646	5	24
+Scandolara Ripa d'Oglio	222	1157	4	10
+Scandolara Ravara	53	1302	5	10
+Saviore	1080	1398	4	10
+Saronno	625	35	7	10
+Sarnico	671	962	6	10
+Sarmeola	424	2817	6	24
+Sarmato	57	497	5	5
+Sarezzo	661	1197	6	10
+Sarentino	1641	2354	5	19
+Sardagna	1064	2096	5	19
+Sarche	1048	1953	4	19
+Sarcedo	701	2530	5	24
+San Zenone al Po	109	362	4	10
+San Zenone al Lambro	327	356	5	10
+San Zenone degli Ezzelini	780	2837	6	24
+San Zeno di Montagna	637	1732	5	24
+Sanzeno	1366	2076	4	19
+San Vittore	1308	383	5	10
+San Vittore	430	2222	4	24
+San Vito di Leguzzano	685	2389	5	24
+San Vito	755	2916	5	24
+San Vito	417	14	5	10
+San Valentino alla Muta	1764	1534	4	19
+Santorso	734	2388	6	24
+Celat-San Tomaso Agordino	1381	2974	3	24
+Sant'Elena	187	2712	5	24
+Santa Valburga	1550	2000	5	19
+Sant'Antonio	1461	1417	5	10
+Sant'Antonio	196	1794	6	10
+Sant'Anna d'Alfaedo	627	1952	4	24
+Sant'Angelo Lodigiano	235	407	6	10
+Sant'Andrea in Monte	1699	2678	4	19
+Sant'Ambrogio di Valpolicella	521	1836	6	24
+Santa Maria In Stelle	493	2035	5	24
+Santa Maria	1550	1133	5	10
+Santa Margherita d'Adige	212	2558	5	24
+Santa Giustina in Colle	575	2900	6	24
+Santa Giuletta	34	181	5	10
+Santa Croce Bigolina	666	2719	4	24
+Santa Cristina	158	400	5	10
+Santa Cristina Valgardena	1563	2732	5	19
+Santa Brigida	985	621	4	10
+San Sigismondo	1812	2803	4	19
+San Sebastiano	652	1257	7	10
+San Rocco	552	2087	4	24
+San Quirico	677	2273	5	24
+San Pietro Viminario	245	2820	5	24
+San Pietro in Gu	609	2674	5	24
+San Pietro	1641	2683	4	19
+San Pietro	1258	385	5	10
+San Pellegrino Terme	834	668	6	10
+San Paolo	372	1024	5	10
+San Pancrazio	1586	2086	4	19
+San Pancrazio	425	2023	5	24
+San Nazzaro	76	899	5	5
+San Nazario	840	2689	5	24
+San Michele in Bosco	112	1571	4	10
+San Michele All'Adige	1190	2132	5	19
+San Mauro di Saline	565	2112	4	24
+San Martino Siccomario	163	141	6	10
+San Martino di Venezze	125	2870	5	24
+San Martino di Lupari	651	2860	6	24
+San Martino del Lago	72	1316	4	10
+San Martino della Battaglia	438	1601	5	10
+San Martino Dall'Argine	97	1518	5	10
+San Martino Buon Albergo	421	2096	6	24
+San Martino in Passiria	1784	2227	5	19
+San Lorenzo di Sebato	1785	2908	5	19
+San Leonardo in Passiria	1813	2246	5	19
+Sanguinetto	186	2144	5	24
+San Giuliano Milanese	394	291	7	10
+San Giuliano	69	994	4	5
+San Giovanni Lupatoto	382	2045	7	24
+San Giovanni in Croce	74	1373	5	10
+San Giovanni Ilarione	519	2237	5	24
+San Giovanni Bianco	873	654	5	10
+San Giorgio in Salici	427	1789	5	24
+San Giorgio in Brenta	613	2772	4	24
+San Giorgio in Bosco	589	2807	5	24
+San Gervasio Bresciano	308	1147	5	10
+San Genesio ed Uniti	234	180	5	10
+San Genesio Atesino	1535	2330	5	19
+San Floriano	518	1908	5	24
+San Fiorano	138	721	5	10
+San Felice del Benaco	583	1554	5	10
+San Felice	1494	2130	4	19
+San Felice	143	1074	5	10
+San Fedele Superiore	967	67	5	10
+Sandrigo	661	2589	6	24
+San Donato Milanese	410	268	7	10
+San Damiano al Colle	27	349	4	10
+San Colombano al Lambro	183	490	6	10
+San Colombano	813	1370	5	10
+San Cipriano Po	109	281	4	10
+San Cassiano	1277	397	5	10
+San Briccio	455	2119	4	24
+San Bonifacio	396	2274	6	24
+San Benedetto Po	46	1934	6	10
+San Bellino	29	2592	5	24
+San Bassano	244	810	5	10
+Salvirola	356	779	5	10
+Salvatronda	674	2977	5	24
+Salorno	1241	2212	5	19
+Salò	607	1521	6	10
+Salizzole	240	2095	5	24
+Salionze	405	1723	5	24
+Saletto	229	2538	5	24
+Sale Marasino	706	1112	5	10
+Salcedo	758	2566	4	24
+Sairano	137	52	5	10
+Saccolongo	402	2749	5	24
+Sabbio Chiese	656	1422	5	10
+Rudiano	490	886	6	10
+Rubano	425	2791	5	24
+Rozzano	382	156	7	10
+Rozzampia	679	2502	5	24
+Rovigo	70	2790	7	24
+Rovetta	892	982	5	10
+Rovereto	890	2041	7	19
+Roverè della Luna	1250	2172	5	19
+Roverbella	267	1770	6	10
+Rovello Porro	652	39	6	10
+Rovellasca	667	49	6	10
+Rovato	563	1002	6	10
+Rovagnate	737	371	5	10
+Rottofreno	55	550	5	5
+Rossano Veneto	703	2804	6	24
+Rosate	350	17	6	10
+Rosà	702	2761	6	24
+Ronzone	1424	2153	4	19
+Roncone	983	1668	5	19
+Roncoferraro	138	1942	5	10
+Ronco All'Adige	336	2237	5	24
+Roncegno	1049	2408	5	19
+Roncajette	345	2937	5	24
+Roncà	480	2293	5	24
+Romeno	1395	2119	5	19
+Romano di Lombardia	521	754	6	10
+Romanengo	378	788	5	10
+Romagnano	1018	2106	5	19
+Rogolo	1137	485	4	10
+Rognano	288	90	4	10
+Rodigo	199	1625	5	10
+Rodengo	1800	2700	5	19
+Lucino-Rodano	476	353	5	10
+Roccafranca	464	913	5	10
+Roccabianca	8	1218	5	5
+Robecco d'Oglio	259	1077	5	10
+Robbiate	688	437	6	10
+Roana	877	2453	5	24
+Rivolta d'Adda	470	513	6	10
+Rivarolo Mantovano	73	1437	5	10
+Rivarolo del Re	31	1473	5	10
+Riva del Garda	886	1841	6	19
+Ripalta Nuova	332	692	5	10
+Rio di Pusteria	1797	2668	5	19
+Scena	1688	2189	5	19
+Riese Pio X	729	2918	5	24
+Rho	532	40	7	10
+Rezzato	512	1317	6	10
+Rezzago	867	249	4	10
+Revò	1392	2058	5	19
+Revere	52	2131	5	10
+Resia	1828	1521	4	19
+Resana	635	2955	5	24
+Remedello di Sotto	260	1380	5	10
+Remedello di Sopra	279	1371	5	10
+Regona	205	819	4	10
+Recoaro Terme	704	2222	5	24
+Rasura	1101	553	4	10
+Rampazzo	538	2684	4	24
+Ramon	714	2868	5	24
+Raldon	349	2038	6	24
+Racines	1867	2300	6	19
+Quistello	8	1984	5	10
+Quinzano d'Oglio	314	1008	6	10
+Quinto Vicentino	575	2628	5	24
+Quingentole	38	2046	5	10
+Quero	921	2932	5	24
+Pusiano	815	282	5	10
+Pumenengo	480	868	5	10
+Pressana	283	2407	5	24
+Presina	561	2752	4	24
+Preore	1047	1760	4	19
+Premana	1052	421	5	10
+Predore	681	1013	5	10
+Predazzo	1311	2600	6	19
+Prato Allo Stelvio	1619	1591	5	19
+Prata Camportaccio	1307	395	5	10
+Pralboino	267	1218	5	10
+Pozzonovo	196	2792	5	24
+Pozzoleone	650	2671	5	24
+Pozzolengo	405	1630	5	10
+Pozzaglio ed Uniti	200	1051	5	10
+Pozza di Fassa	1428	2687	5	19
+Povegliano Veronese	347	1881	6	24
+Postalesio	1174	777	4	10
+Postal	1609	2193	5	19
+Possagno	848	2885	5	24
+Posina	791	2262	4	24
+Portalbera	98	318	5	10
+Porlezza	1037	129	6	10
+Pontida	731	511	5	10
+Pontevico	273	1092	6	10
+Ponte San Pietro	706	591	6	10
+Ponte San Nicolò	367	2923	6	24
+Ponterotto-Giustizia	453	2828	4	24
+Ponte Nossa	866	884	5	10
+Ponte Lambro	825	225	6	10
+Ponte Gardena	1597	2531	4	19
+Ponte di Legno	1259	1510	5	10
+Ponte di Barbarano	392	2578	5	24
+Ponte Arche	1035	1873	5	19
+Pontecchio Polesine	20	2813	5	24
+Ponte Caffaro	821	1527	5	10
+Ponso	182	2579	5	24
+Ponna Superiore	990	94	4	10
+Poncarale	461	1180	6	10
+Pompiano	431	989	5	10
+Polverara	309	2955	5	24
+Polesine Parmense	17	1090	4	5
+Poiano	470	2019	5	24
+Poiana Maggiore	290	2502	5	24
+Pognana Lario	880	158	5	10
+Poggiridenti Alto	1175	926	4	10
+Plaus	1656	2042	4	19
+Pizzighettone	187	788	6	10
+Piuro	1330	421	5	10
+Piubega	227	1532	5	10
+Pisogne	808	1110	6	10
+Piovene Rocchette	756	2433	6	24
+Piombino Dese	610	2994	6	24
+Pioltello	501	331	7	10
+Pinzolo	1160	1764	5	19
+Pincara	1	2621	5	24
+Pilcante	771	2001	4	19
+Pigra	957	126	4	10
+Pieve Tesino	1068	2611	4	19
+Pieve San Giacomo	132	1188	5	10
+Pieve Porto Morone	110	440	5	10
+Pieveottoville	13	1155	4	5
+Pieve d'Olmi	90	1124	5	10
+Pieve	773	1759	4	10
+Pietramurata	1020	1943	5	19
+Pietra de' Giorgi	21	230	4	10
+Pietole	114	1818	5	10
+Piazzola sul Brenta	538	2784	6	24
+Piazzatorre	993	689	4	10
+Piazza Brembana	948	673	5	10
+Piazza	877	2158	4	19
+Piazza	587	1155	6	10
+Piazza	216	2142	4	24
+Piateda Centro	1160	935	5	10
+Piantedo	1137	428	5	10
+Pianezze	741	2627	4	24
+Piamborno	920	1225	6	10
+Pian Camuno	842	1142	5	10
+Pianazzo	1428	344	3	10
+Piadena	129	1371	5	10
+Piacenza d'Adige	127	2543	5	24
+Piacenza	52	693	8	5
+Lama Pezzoli	44	2909	5	24
+Pettorazza Grimani	136	2988	5	24
+Pessina Cremonese	185	1248	4	10
+Peschiera del Garda	439	1686	6	24
+Bettola-Zeloforomagno	431	309	6	10
+Pescarolo	194	1186	5	10
+Pescantina	485	1868	6	24
+Pernumia	259	2787	5	24
+Pergine Valsugana	1064	2238	6	19
+Perca	1793	2983	4	19
+Alba-Penia	1458	2797	5	19
+Pellizzano	1310	1758	4	19
+Pellegrina	229	2020	5	24
+Pedesina	1082	549	3	10
+Pederobba	876	2950	5	24
+Pedavena	1040	2883	5	24
+Pavone del Mella	301	1210	5	10
+Pavia	192	159	7	10
+Paullo	418	400	6	10
+Pastrengo	496	1799	5	24
+Passirano	597	1070	6	10
+Paspardo	1032	1369	4	10
+Parzanica	739	1035	4	10
+Parre	875	891	5	10
+Parona	479	1944	5	24
+Parcines	1684	2073	5	19
+Paratico	659	958	6	10
+Pantigliate	435	352	6	10
+Pandino	406	552	6	10
+Pancarana	75	51	4	10
+Palù del Fersina	1130	2351	4	19
+Palù	325	2156	5	24
+Palosco	589	836	6	10
+Palazzolo sull'Oglio	597	887	6	10
+Pagnona	1060	403	4	10
+Padua	408	2886	8	24
+Paderno Franciacorta	587	1080	5	10
+Paderno Dugnano	569	165	7	10
+Paderno d'Adda	679	445	6	10
+Paderno Ponchielli	238	929	5	10
+Padergnone	1060	1985	4	19
+Padenghe sul Garda	508	1519	6	10
+Ostiglia	70	2135	6	10
+Ostiano	223	1255	5	10
+Osteno-Claino	1004	87	4	10
+Ossago Lodigiano	242	537	5	10
+Ospitaletto	552	1076	6	10
+Ospedaletto Euganeo	218	2603	6	24
+Ospedaletto	1043	2554	4	19
+Osnago	675	392	6	10
+Orzivecchi	421	963	5	10
+Orzinuovi	402	923	6	10
+Ortisei	1576	2672	6	19
+Orsenigo	778	180	5	10
+Ornica	989	578	4	10
+Ornago	600	421	6	10
+Oris	1630	1646	5	19
+Orio Litta	162	554	5	10
+Orio al Serio	675	691	5	10
+Origgio	597	16	6	10
+Orgiano	334	2460	5	24
+Orezzo	805	822	4	10
+Ora	1347	2297	5	19
+Oppeano	303	2180	5	24
+Opera	374	211	6	10
+Oneta	871	819	4	10
+Oltre Il Colle	889	769	4	10
+Olmo al Brembo	970	650	4	10
+Olmeneta	235	1023	5	10
+Vassena	930	284	4	10
+Olginate	791	419	6	10
+Oggiono	791	348	6	10
+Offlaga	385	1117	5	10
+Offanengo	379	742	6	10
+Odolo	645	1383	5	10
+Nuvolento	546	1388	5	10
+Noventa Vicentina	294	2548	6	24
+Nove	722	2678	6	24
+Novate Milanese	531	140	7	10
+Novate Mezzola	1219	450	5	10
+Nova Ponente	1414	2425	5	19
+Nova Milanese	589	198	7	10
+Nova Levante	1429	2539	5	19
+Novaledo	1023	2366	4	19
+Novacella	1743	2648	4	19
+Nomi	929	2072	5	19
+Nogarole Rocca	290	1883	4	24
+Nogara	181	2060	6	24
+Nembro	744	761	6	10
+Negrar	529	1939	6	24
+Nave	585	1279	6	10
+Naturno	1648	2001	6	19
+Nalles	1543	2206	5	19
+Nago-Torbole	876	1891	5	19
+San Pietro Mussolino	584	2259	5	24
+Musso	1113	274	5	10
+Mura	713	1342	4	10
+Muggiò	589	228	7	10
+Mozzecane	308	1816	6	24
+Mozzanica	477	688	6	10
+Motta Baluffi	56	1259	4	10
+Motta	595	2498	5	24
+Motella	345	1010	4	10
+Mossini	1179	864	4	10
+Moso in Passiria	1832	2167	4	19
+Moscazzano	294	681	4	10
+Mortizza	77	756	4	5
+Morterone	875	482	1	10
+Morter	1607	1823	4	19
+Mori	852	1981	6	19
+Morbegno	1137	574	6	10
+Monzambano	385	1693	5	10
+Monza	580	272	8	10
+Montù Beccaria	36	313	4	10
+Montorso Vicentino	491	2360	5	24
+Montorio	458	2066	6	24
+Montodine	284	709	5	10
+Montichiari	413	1398	6	10
+Monticello Conte Otto	598	2572	6	24
+Monticelli d'Ongina	89	934	5	5
+Monteviale	559	2457	5	24
+Monte Marenzo	772	455	5	10
+Monteleone	194	409	4	10
+Montegrotto Terme	331	2786	6	24
+Montegaldella	437	2670	5	24
+Monteforte d'Alpone	420	2284	6	24
+Monte di Malo	660	2361	5	24
+Montecchio Maggiore-Alte Ceccato	504	2412	7	24
+Montecchia di Crosara	482	2254	5	24
+Montebello Vicentino	459	2383	6	24
+Montanaso Lombardo	335	466	5	10
+Montanara	135	1719	5	10
+Montagnana	232	2465	6	24
+Montagna	1330	2300	5	19
+Monselice	239	2750	6	24
+Monno	1212	1340	4	10
+Moniga del Garda	527	1537	5	10
+Monclassico	1334	1886	5	19
+Monasterolo del Castello	763	932	5	10
+Molveno	1142	1963	5	19
+Molteno	778	304	5	10
+Mühlen in Taufers	1899	2943	5	19
+Molina di Ledro	871	1774	5	19
+Moglia	14	2267	5	10
+Moggio	932	486	4	10
+Moena	1377	2659	5	19
+Mizzole	479	2060	5	24
+Missaglia	707	335	6	10
+Misinto	661	81	6	10
+Misano di Gera d'Adda	469	621	5	10
+Miradolo Terme	171	444	5	10
+Mirabella	686	2568	4	24
+Minerbe	232	2352	6	24
+Milan	464	190	9	10
+Michellorie	286	2308	4	24
+Mezzolombardo	1208	2096	6	19
+Mezzoldo	1013	666	4	10
+Mezzocorona	1212	2123	6	19
+Mezzavia	322	2811	5	24
+Mezzano	1154	2809	5	19
+Mezzanino	125	205	5	10
+Mezzana Rabattone	95	32	4	10
+Mezzana	1317	1800	5	19
+Mestrino	441	2759	6	24
+Mese	1304	378	5	10
+Merlara	167	2445	5	24
+Merate	689	421	6	10
+Merano	1668	2160	7	19
+Ruffrè	1415	2178	4	19
+Menaggio	1021	239	5	10
+Melzo	498	420	6	10
+Meltina	1587	2255	4	19
+Mello	1155	547	5	10
+Meleti	120	836	4	10
+Melegnano	358	324	6	10
+Melara	64	2201	5	24
+Megliadino San Vitale	196	2524	5	24
+Medole	326	1514	5	10
+Medolago	671	498	5	10
+Meda	661	153	7	10
+Mazzo di Valtellina	1257	1255	5	10
+Mazzin	1457	2700	3	19
+Mattarello	1009	2130	6	19
+Massimeno	1141	1773	3	19
+Maslianico	843	48	5	10
+Maserà di Padova	318	2865	6	24
+Maser	807	2975	5	24
+Martinengo	572	768	6	10
+Marostica	745	2662	6	24
+Marone	737	1096	5	10
+Marola	540	2626	5	24
+Marmirolo	219	1756	6	10
+Marlengo	1653	2145	5	19
+Mariano Comense	697	182	7	10
+Mareta	1892	2349	4	19
+Mardimago	107	2837	5	24
+Marco	843	2009	5	19
+Marcheno	706	1214	5	10
+Marcaria	122	1533	5	10
+Maranza	1815	2660	4	19
+Marano Vicentino	696	2432	6	24
+Marano di Valpolicella	556	1916	4	24
+Mapello	713	554	6	10
+Mantua	160	1798	7	10
+Manerbio	354	1138	6	10
+Mandello del Lario	922	320	6	10
+Malonno	1122	1318	5	10
+Malo	659	2416	6	24
+Malles Venosta	1688	1547	5	19
+Malgrate	849	376	6	10
+Maleo	166	762	5	10
+Malè	1354	1912	5	19
+Malcesine	761	1809	5	24
+Mairano	448	1080	5	10
+Mairano	358	69	5	10
+Magugnano	701	1762	5	24
+Magno	707	1199	5	10
+Magnacavallo	6	2183	5	10
+Maggio	926	459	5	10
+Magasa	781	1616	4	10
+Madonna di Campiglio	1227	1826	4	19
+Madignano	345	723	5	10
+Maccacari	143	2135	5	24
+Luzzana	715	881	5	10
+Lutago	1949	2918	5	19
+Luson - Luesen	1746	2761	5	19
+Lusiana	784	2575	4	24
+Lusia	98	2665	5	24
+Luserna	923	2323	4	19
+Lurago d'Erba	751	218	6	10
+Lungavilla	42	78	5	10
+Lumignano	460	2588	5	24
+Stallavena-Lugo	563	1997	5	24
+Lugagnano	433	1884	6	24
+Montano Lucino	784	42	6	10
+Lozzo Atestino	294	2605	5	24
+Lovere	814	1070	6	10
+Loria Bessica	730	2865	6	24
+Loreggiola	609	2919	5	24
+Loreggia	597	2948	6	24
+Lonigo	386	2384	6	24
+Longostagno	1555	2492	4	19
+Longare	477	2607	5	24
+Longa	681	2642	5	24
+Lonato	461	1477	6	10
+Lomazzo	697	34	6	10
+Lomagna	666	377	6	10
+Lograto	485	1057	5	10
+Lodi Vecchio	304	418	6	10
+Lodi	310	501	7	10
+Locate di Triulzi	357	225	6	10
+Livo	1405	2019	4	19
+Livo	1168	304	4	10
+Livinallongo del Col di Lana	1482	2954	5	24
+Livigno	1536	1133	6	10
+Lissone	612	240	7	10
+Lissaro	461	2746	5	24
+Liscate	483	410	6	10
+Linate	447	272	5	10
+Limone sul Garda	815	1793	5	10
+Limena	469	2846	6	24
+Limbiate	600	125	7	10
+Lierna	958	305	5	10
+Liedolo	792	2820	5	24
+Libiola	63	2061	5	10
+Lezzeno	944	185	5	10
+Levico Terme	1012	2304	6	19
+Levà	666	2533	5	24
+Lentate sul Seveso	676	118	6	10
+Leno	369	1217	6	10
+Lenno	973	191	5	10
+Lenna	943	679	4	10
+Lendinara	83	2603	6	24
+Legnaro	342	2965	6	24
+Legnago	194	2302	7	24
+Leffe	798	884	6	10
+Lecco	856	397	7	10
+Lazise	505	1739	5	24
+Lazfons	1670	2551	4	19
+Lavis	1141	2109	6	19
+Lavenone	739	1439	4	10
+Lauregno	1454	2062	3	19
+Laudes	1679	1532	4	19
+Lastebasse	915	2274	3	24
+Lasino	1024	1984	4	19
+Lasa	1618	1698	5	19
+Lardirago	236	233	5	10
+Lardaro	969	1661	4	19
+Lanzo d'Intelvi	979	22	5	10
+Landriano	312	260	6	10
+Lana	1612	2157	6	19
+Lamon	1047	2750	5	24
+Lallio	663	629	6	10
+Laives	1427	2338	6	19
+Laion	1608	2566	5	19
+Lainate	572	27	7	10
+Lagundo	1681	2126	5	19
+Laglio	881	137	5	10
+Laghetti	1275	2240	5	19
+Laces	1616	1857	5	19
+Lacchiarella	323	138	6	10
+Cappelletta	105	1778	5	10
+Izano	356	751	5	10
+Isorella	309	1323	5	10
+Isola Vicentina	629	2446	6	24
+Isola Dovarese	173	1309	5	10
+Isola della Scala	269	2008	6	24
+Iseo	659	1050	6	10
+Inzago	540	483	6	10
+Inverno	199	384	4	10
+Inverigo	738	218	6	10
+Introbio	974	450	5	10
+Illasi	467	2182	5	24
+Capitello	208	2140	5	24
+Gussola	12	1349	5	10
+Gussago	584	1157	6	10
+Guidizzolo	321	1578	6	10
+Guardamiglio	107	685	5	10
+Grumolo Pedemonte	724	2492	5	24
+Grumolo delle Abbadesse	517	2672	5	24
+Grumes	1221	2293	4	19
+Grumello del Monte	635	875	6	10
+Grumello Cremonese	194	864	5	10
+Grosotto	1282	1259	5	10
+Grosio	1300	1276	6	10
+Grontardo	201	1152	5	10
+Gromo	962	926	5	10
+Gromlongo	729	541	5	10
+Grisignano di Zocco	487	2708	5	24
+Grigno	1016	2636	5	19
+Griante	995	236	4	10
+Grezzana	523	2017	6	24
+Fontane-Zurane-Gresine	633	1047	6	10
+Grazie	154	1694	4	10
+Gravedona-San Gregorio	1146	301	5	10
+Grauno	1230	2298	4	19
+Gratacasolo	829	1129	5	10
+Granze	156	2715	5	24
+Grantorto	603	2732	5	24
+Grandate	767	53	5	10
+Gragnano Trebbiense	12	571	5	5
+Gottolengo	293	1269	6	10
+Gossolengo	2	618	5	5
+Gosaldo	1221	2956	5	24
+Gorno	862	842	5	10
+Gorle	701	714	6	10
+Gorgonzola	531	405	6	10
+Gordona	1292	367	5	10
+Goito	251	1661	6	10
+Glorenza	1671	1557	5	19
+Giussano	700	209	7	10
+Giussago	284	140	5	10
+Ghisalba	594	758	6	10
+Ghedi	402	1277	6	10
+Quartiano	358	418	5	10
+Gerosa	850	572	4	10
+Gerola Alta	1060	550	4	10
+Gerenzago	206	361	5	10
+Gera Lario	1170	367	4	10
+Genzone	180	348	4	10
+Genivolta	333	877	5	10
+Gazzuolo	62	1572	5	10
+Gazzo	582	2707	5	24
+Gazzo	180	1897	4	10
+Gazzaniga	793	830	6	10
+Gazoldo degli Ippoliti	200	1578	5	10
+Gavello	25	2914	5	24
+Gavardo-Sopraponte	589	1443	6	10
+Garzeno	1134	250	4	10
+Gargnano	686	1659	5	10
+Gargazzone	1585	2202	5	19
+Gardone Val Trompia	691	1186	6	10
+Gardone Riviera	624	1567	5	10
+Garda	579	1718	5	24
+Garbagnate Milanese	574	75	7	10
+Gandino	811	898	6	10
+Ganda	1555	1780	4	19
+Gambara	254	1294	6	10
+Galzignano	308	2731	5	24
+Gallio	885	2534	5	24
+Gallignano	438	838	5	10
+Galliera Veneta	667	2822	6	24
+Galbiate	816	379	6	10
+Gais	1837	2949	5	19
+Gaggiano	405	35	6	10
+Fusine	1149	750	4	10
+Fundres	1889	2706	4	19
+Fumane	542	1885	5	24
+Friola	678	2679	4	24
+Fratte	583	2900	5	24
+Fratta Polesine	28	2643	5	24
+Foza	897	2631	4	24
+Fortezza	1790	2610	4	19
+Fornovo San Giovanni	497	677	5	10
+Formigara	223	771	5	10
+Foppolo	1043	758	4	10
+Fonzaso	1016	2799	5	24
+Fontaniva	635	2754	6	24
+Fontanella	469	802	6	10
+Fontana Pradosa	62	463	4	5
+Fontana Nuova-Bevia	1412	1968	4	19
+Monticelli-Fontana	430	2137	5	24
+Fondo	1439	2137	5	19
+Fombio	141	680	5	10
+Folgaria	915	2168	5	19
+Flero	483	1177	6	10
+Flavon	1298	2030	4	19
+Fino Mornasco	743	50	6	10
+Filighera	175	316	5	10
+Fiesse	232	1324	5	10
+Fiera di Primiero	1176	2829	4	19
+Fiè Allo Sciliar	1517	2501	5	19
+Fiavè	1005	1842	4	19
+Ferrara di Monte Baldo	674	1859	3	24
+Feltre	1021	2900	6	24
+Farfengo	368	979	4	10
+Fara Vicentino	744	2545	5	24
+Fara Gera d'Adda	557	537	6	10
+Fanzolo	712	2990	5	24
+Falzes	1814	2883	5	19
+Falcade Alto	1355	2857	3	24
+Fai della Paganella	1178	2069	5	19
+Faedo Valtellino	1153	906	4	10
+Este	223	2664	6	24
+Esino Lario	994	334	4	10
+Esine	925	1251	5	10
+Erbezzo	640	2001	4	24
+Erbè	242	1971	5	24
+Erba	809	226	6	10
+Endine	790	976	5	10
+Egna	1318	2273	5	19
+Edolo	1178	1333	6	10
+Dueville	636	2551	6	24
+Dubino	1167	430	5	10
+Dro	961	1912	5	19
+Drena	969	1945	4	19
+Dovera	364	544	5	10
+Dossobuono	393	1911	6	24
+Dosimo	185	1104	5	10
+Dorio	1100	319	4	10
+Dongo	1130	282	5	10
+Domaso	1153	332	5	10
+Dolcè	601	1852	4	24
+Dizzasco-Biazzeno	944	100	4	10
+Dimaro	1326	1873	5	19
+Desio	618	202	7	10
+Desenzano del Garda	471	1536	7	10
+Dervio	1077	307	5	10
+Taio	1321	2066	5	19
+Denno	1274	2049	5	19
+Dello	419	1076	5	10
+Delebio	1136	462	5	10
+Dazio	1161	601	4	10
+Darfo	878	1181	0	10
+Daone	947	1621	4	19
+Dambel	1405	2093	4	19
+Dalmine	649	606	7	10
+Cusio	991	602	4	10
+Cusano	552	184	6	10
+Curtarolo	524	2837	5	24
+Curon Venosta	1808	1543	4	19
+Curno	689	609	6	10
+Cumignano sul Naviglio	355	836	4	10
+Croviana	1345	1903	4	19
+Crotta d'Adda	159	857	4	10
+Crosano	820	1973	4	19
+Crone	737	1475	5	10
+Creto	941	1640	5	19
+Crespiatica	351	577	5	10
+Crespano del Grappa	828	2834	6	24
+Crespadoro	620	2226	4	24
+Cremona	133	1021	7	10
+Cremeno	935	471	4	10
+Crema	363	682	7	10
+Credera	303	655	4	10
+Creazzo	532	2478	6	24
+Covo	499	771	5	10
+Costermano	586	1739	5	24
+Costa Volpino	828	1101	6	10
+Costa Valle Imagna	803	504	4	10
+Costa Sant'Abramo	167	967	5	10
+Costa di Rovigo	52	2696	5	24
+Costa di Mezzate	663	796	5	10
+Costabissara	583	2485	5	24
+Corvara in Badia	1550	2873	5	19
+Corticelle Pieve	424	1120	5	10
+Corteolona	158	372	5	10
+Corte Franca	630	988	6	10
+Corte de' Cortesi	273	1007	4	10
+Cortaccia sulla Strada del Vino	1314	2224	5	19
+Corsico	431	111	7	10
+Corno Giovine	134	758	5	10
+Cornegliana	303	2853	5	24
+Cornedo Vicentino	616	2332	6	24
+Cornate d'Adda	628	474	6	10
+Cornaredo	501	27	7	10
+Cornalba	849	746	4	10
+Cornaiano	1463	2281	5	19
+Cormano	549	160	7	10
+Coredo	1349	2090	5	19
+Corbiolo	600	2031	5	24
+Copiano	197	325	5	10
+Conselve	232	2875	6	24
+Condino	882	1594	5	19
+Concorezzo	589	334	6	10
+Conco	800	2610	5	24
+Concadirame	94	2730	5	24
+Comun Nuovo	623	662	6	10
+Como	808	83	7	10
+Commessaggio	38	1545	5	10
+Cizzago-Comezzano	469	958	5	10
+Comazzo	442	463	5	10
+Colturano	382	334	5	10
+Colombaro-Timoline	644	994	6	10
+Cologno Monzese	530	278	7	10
+Cologno al Serio	576	709	6	10
+Cologne	579	942	6	10
+Cologna Veneta	308	2380	6	24
+Collio	811	1335	5	10
+Collepietra	1485	2455	5	19
+Colle Isarco	1939	2442	5	19
+Colico Piano	1132	377	6	10
+Colere	975	1084	5	10
+Colà	474	1743	5	24
+Cogolo	1353	1693	5	19
+Cogollo del Cengio	784	2425	5	24
+Codogno	162	702	6	10
+Coccaglio	564	972	6	10
+Clusone	887	946	6	10
+Clusane	662	1000	5	10
+Cles	1363	2033	6	19
+Cizzago	471	950	0	10
+Cividate Camuno	941	1266	5	10
+Cividate al Piano	555	830	6	10
+Civezzano	1091	2185	5	19
+Cittadella	645	2785	6	24
+Cismon del Grappa	920	2728	4	24
+Ciserano	588	601	6	10
+Cisano Bergamasco	742	471	6	10
+Cirimido	700	13	5	10
+Cinte Tesino	1057	2614	4	19
+Cinisello Balsamo	558	215	7	10
+Cingia de' Botti	85	1275	5	10
+Cimego	912	1613	4	19
+Cimbergo	1024	1366	4	10
+Cigole	308	1190	5	10
+Cignone	269	985	4	10
+Cignano	372	1105	4	10
+Cicognolo	168	1194	5	10
+Ciardes	1639	1942	5	19
+Chiusa	1640	2566	5	19
+Chiuro	1167	986	5	10
+Chiuppano	763	2458	5	24
+Chiesa in Valmalenco	1267	849	5	10
+Gionghi-Cappella	937	2275	4	19
+Chienes	1807	2840	4	19
+Chiavenna	1321	398	6	10
+Chiari	538	927	6	10
+Chiampo	547	2283	6	24
+Cevo	1081	1370	5	10
+Ceto	1003	1352	4	10
+Cesuna	838	2456	4	24
+Cesiomaggiore	1087	2985	5	24
+Cesano Maderno	629	152	7	10
+Cervesina	61	17	5	10
+Cerveno	1002	1328	4	10
+Certosa di Pavia	254	133	5	10
+Certosa	1705	1911	4	19
+Cernusco sul Naviglio	525	333	7	10
+Cernobbio	843	72	6	10
+Cermes	1633	2147	5	19
+Cermenate	702	84	6	10
+Cerlongo	279	1650	5	10
+Ceriano Laghetto	629	80	6	10
+Cerete Alto	867	995	4	10
+Cereta	305	1641	4	10
+Cerese	118	1789	6	10
+Ceresara	262	1570	5	10
+Ceregnano	48	2868	5	24
+Cerea	189	2217	6	24
+Cercino	1158	508	4	10
+Centrale	727	2480	5	24
+Centa San Nicolò	969	2232	4	19
+Ceneselli	14	2369	5	24
+Cene	781	827	6	10
+Cencenighe Agordino	1352	2968	5	24
+Cembra	1175	2222	5	19
+Cedrasco	1149	768	4	10
+Cedegolo	1074	1351	5	10
+Cazzano Sant'Andrea	811	885	5	10
+Cazzago San Martino-Calino	584	1023	6	10
+Cavriana	348	1596	5	10
+Cavenago di Brianza	583	413	6	10
+Cavenago d'Adda	283	599	5	10
+Cavedago	1185	2033	4	19
+Cavargna	1091	112	4	10
+Cavareno	1408	2139	5	19
+Cava Manara	140	108	5	10
+Cavalese	1290	2459	5	19
+Cavajon Veronese	540	1770	5	24
+Cavacurta	190	742	5	10
+Cataeggio	1214	638	4	10
+Castro	804	1066	5	10
+Casto	695	1321	5	10
+Castione della Presolana	915	1055	5	10
+Castiglione d'Intelvi	958	90	5	10
+Castiglione delle Stiviere	390	1486	6	10
+Castiglione d'Adda	217	693	6	10
+Castenedolo	474	1291	6	10
+Castelvetro Piacentino	102	990	6	5
+Castelverde	188	997	5	10
+Castel San Giovanni	60	438	6	5
+Castelrotto	1567	2561	5	19
+Castelnuovo Bocca d'Adda	111	864	5	10
+Castelnuovo	1054	2489	5	19
+Castelnuovo	247	1455	5	10
+Castel Mella	499	1146	6	10
+Castelmassa	18	2315	5	24
+Castellucchio	150	1649	5	10
+Castello Tesino	1063	2632	5	19
+Castello di Godego	693	2880	5	24
+Castello Molina di Fiemme	1282	2433	5	19
+Castello dell'Acqua	1145	1016	3	10
+Castello	570	1509	5	10
+Castelli Calepio	613	885	6	10
+Castelleone	296	761	6	10
+Castelguglielmo	25	2537	5	24
+Castelgomberto	583	2390	6	24
+Castel Goffredo	294	1473	6	10
+Castel Gabbiano	468	718	4	10
+Castelfranco Veneto	671	2928	7	24
+Castelfondo	1456	2118	4	19
+Casteldidone	71	1406	4	10
+Castel d'Ario	188	1974	6	10
+Castelcucco	830	2883	5	24
+Castel Condino	914	1603	4	19
+Castelbello-Ciardes - Kastelbell-Tschars	1628	1907	5	19
+Castelbaldo	122	2455	5	24
+Castegnato	561	1114	6	10
+Casteggio	14	125	6	10
+Castagnaro	118	2409	5	24
+Cassina de' Pecchi	516	360	6	10
+Cassiglio	967	612	3	10
+Cassano d'Adda	526	515	6	10
+Caspoggio	1264	862	5	10
+Casorate Primo	311	17	6	10
+Casoni	759	2810	5	24
+Casnigo	813	869	5	10
+Casarile	317	104	6	10
+Casirate d'Adda	495	569	5	10
+Caselle Lurani	280	360	5	10
+Caselle	750	2980	5	24
+Casazza	749	906	6	10
+Casatisma	46	131	5	10
+Casatenovo	695	313	6	10
+Casargo	1039	387	4	10
+Casalserugo	315	2912	6	24
+Casalromano	198	1366	5	10
+Casalpusterlengo	179	648	6	10
+Casaloldo	254	1477	5	10
+Casalmoro	261	1411	5	10
+Casalmorano	288	899	5	10
+Casalmaiocco	352	371	5	10
+Casaletto Ceredano	318	617	5	10
+Casaleone	168	2194	6	24
+Casale di Scodosia	192	2474	6	24
+Casalbuttano	252	962	5	10
+Carzago Riviera	524	1461	5	10
+Carvico	702	486	6	10
+Carugate	550	340	6	10
+Carpiano	340	274	5	10
+Carpenedolo	362	1431	6	10
+Carona	1021	785	4	10
+Carnate	648	378	6	10
+Carmignano di Brenta	626	2706	6	24
+Carmignano	151	2648	4	24
+Carlazzo	1042	165	5	10
+Carisolo	1169	1759	5	19
+Carimate	707	108	5	10
+Carenno	802	463	5	10
+Corneno-Galliano-Carella Mariaga	817	267	5	10
+Cardano	1493	2393	4	19
+Carceri	195	2621	5	24
+Carbonara di Po	35	2229	5	10
+Carbonara al Ticino	164	65	5	10
+Caravaggio	496	642	6	10
+Carate Brianza	676	237	6	10
+Capriolo	633	932	6	10
+Caprino Veronese	605	1795	5	24
+Caprino	749	492	5	10
+Capriate San Gervasio	613	530	6	10
+Capriana	1263	2338	4	19
+Capralba	444	644	5	10
+Cappella de' Picenardi	159	1230	4	10
+Capo di Ponte	1030	1343	5	10
+Capergnanica	339	645	5	10
+Caorso	49	875	5	5
+Canzo	849	271	6	10
+Cantù	741	131	7	10
+Olgiate Molgora	730	403	6	10
+Canneto sull'Oglio	152	1383	6	10
+Canneto Pavese	50	279	5	10
+Candiana	222	2993	5	24
+Canazei	1476	2769	5	19
+Canal San Bovo	1157	2730	4	19
+Canale d'Agordo	1357	2914	4	24
+Campo Tures	1908	2960	5	19
+Campospinoso	94	246	5	10
+Campo San Martino	549	2828	5	24
+Camposampiero	564	2935	6	24
+Villa-Campolasta	1666	2365	5	19
+Campodoro	489	2753	5	24
+Campodolcino	1403	352	4	10
+Campo di Trens	1874	2486	5	19
+Campodenno	1258	2033	4	19
+Campodarsego	498	2922	6	24
+Campitello di Fassa	1476	2741	4	19
+Campitello	87	1606	5	10
+Campiglia dei Berici	335	2542	5	24
+Camparada	655	323	5	10
+Campagnola	279	2999	5	24
+Camisano Vicentino	522	2708	6	24
+Camisano	445	745	5	10
+Camerata Cornello	900	656	4	10
+Cambiago	580	435	6	10
+Camairago	205	727	4	10
+Calvisano	345	1343	6	10
+Calvenzano	496	600	6	10
+Calvene	766	2511	5	24
+Calvatone	127	1441	5	10
+Calusco d'Adda	688	471	6	10
+Caltrano	773	2456	5	24
+Calolziocorte	795	438	6	10
+Calò	679	263	5	10
+Calliano	933	2095	5	19
+Calendasco	87	596	5	5
+Caldonazzo	994	2264	5	19
+Caldogno-Rettorgole-Cresole	608	2503	6	24
+Caldes	1367	1940	4	19
+Caldaro sulla Strada del Vino	1413	2246	6	19
+Calcio	508	849	6	10
+Calcinato	457	1409	6	10
+Calcinate	620	798	6	10
+Calavino	1046	1984	5	19
+Cagnola	282	2868	5	24
+Caglio	871	237	4	10
+Caerano di San Marco	782	2999	6	24
+Cadoneghe	443	2927	5	24
+Cadine	1090	2068	5	19
+Cadignano	361	1058	5	10
+Caderzone Terme	1129	1756	4	19
+Ca' degli Oppi	295	2130	5	24
+Buttapietra	341	1999	6	24
+Bussolengo	469	1854	6	24
+Buscoldo	94	1696	5	10
+Burgusio	1711	1529	5	19
+Buglio in Monte	1183	675	5	10
+Brunico	1799	2934	6	19
+Brunate	821	99	5	10
+Brumano	855	501	3	10
+Brugine	297	2992	5	24
+Brugherio	553	299	7	10
+Bronzolo	1403	2321	5	19
+Broni	64	260	6	10
+Brivio	737	442	6	10
+Brignano Gera d'Adda	543	644	6	10
+Brienno	912	131	4	10
+Brez	1432	2106	4	19
+Bresso	538	189	7	10
+Bressanvido	647	2634	5	24
+Bressanone	1715	2656	6	19
+Bressana	78	131	5	10
+Bresega	208	2583	4	24
+Brescia	536	1215	8	10
+Brentonico	819	1955	5	19
+Breno	959	1306	5	10
+Brennero	2006	2506	5	19
+Brenna	743	187	5	10
+Brendola	478	2439	5	24
+Brembio	212	572	5	10
+Brembilla	822	597	5	10
+Brembate	605	555	6	10
+Breguzzo	1007	1698	4	19
+Breganze	705	2561	6	24
+Braone	990	1342	4	10
+Bozzolo	103	1480	6	10
+Bovolone	261	2118	6	24
+Bovolenta	269	2936	5	24
+Marchesino-Bovo	367	2000	5	24
+Bovisio-Masciago	610	153	6	10
+Bovezzo	590	1242	6	10
+Bovegno	791	1270	5	10
+Botticino	530	1311	6	10
+Bottanuco	639	509	6	10
+Botta	768	614	5	10
+Bosisio Parini	801	290	5	10
+Bosentino-Migazzone	1002	2223	5	19
+Bosco Chiesanuova	621	2032	5	24
+Bosco	443	2795	5	24
+Boschetto	166	1027	5	10
+Borso del Grappa	810	2774	6	24
+Borno	947	1202	5	10
+Bornasco	267	218	5	10
+Bormio	1467	1370	6	10
+Borgosatollo	477	1240	6	10
+Borgo San Giacomo	348	968	6	10
+Borgoricco-San Michele delle Badesse-Sant'Eufemi	535	2941	6	24
+Borgonovo Valtidone	14	443	6	5
+Borgoforte	52	1750	5	10
+Borgo di Terzo	721	891	5	10
+Borgo Valsugana	1051	2458	6	19
+Borghetto Lodigiano	213	499	5	10
+Bordolano	292	987	4	10
+Bonferraro	184	2012	5	24
+Bonavigo	258	2279	5	24
+Bonavicina	244	2184	5	24
+Bonate Sopra	682	560	6	10
+Santo Stefano-Bonaldo	367	2332	5	24
+Bolzano Vicentino	602	2622	6	24
+Bolzano	1491	2340	8	19
+Bollate	546	121	7	10
+Boffalora d'Adda	359	496	5	10
+Bocenago	1119	1759	4	19
+Darfo Boario Terme	892	1189	6	10
+Bionde	200	2100	4	24
+Binasco	331	94	6	10
+Gabbioneta	216	1220	4	10
+Bienno	935	1292	5	10
+Biassono	629	271	6	10
+Bianzone	1187	1109	5	10
+Bevilacqua	232	2395	5	24
+Bevadoro	511	2738	5	24
+Besenello	944	2109	5	19
+Besana in Brianza	702	295	6	10
+Berzo Inferiore	930	1277	5	10
+Berzo	1093	1333	4	10
+Bertonico	233	668	5	10
+Berlingo	503	1034	5	10
+Bergantino	61	2252	5	24
+Bergamo	696	667	8	10
+Bereguardo	257	27	5	10
+Berbenno di Valtellina	1166	747	5	10
+Bellano	1044	307	5	10
+Bellagio	988	262	5	10
+Belgioioso	159	313	6	10
+Belfiore	382	2211	5	24
+Battaglia Terme	285	2784	6	24
+Bassano del Grappa	767	2727	7	24
+Bassano Bresciano	328	1129	5	10
+Baselga di Pinè	1133	2246	5	19
+Bascapè	306	314	5	10
+Barzanò	733	314	6	10
+Barzana	733	568	5	10
+Giacciano con Baruchella	67	2450	5	24
+Barni	911	266	4	10
+Barlassina	656	129	6	10
+Barghe	678	1408	5	10
+Bardolino	541	1733	6	24
+Barbona	103	2705	3	24
+Barbianello	76	206	4	10
+Barbarano Vicentino	409	2543	5	24
+Baranzate	527	117	6	10
+Baone	242	2685	5	24
+Ballabio	896	423	6	10
+Bagolino	825	1462	5	10
+Bagnolo San Vito	89	1877	5	10
+Bagnolo Mella	428	1186	6	10
+Bagnolo Cremasco	361	613	6	10
+Bagnolo	272	1891	5	24
+Bagnoli di Sopra	187	2884	5	24
+Rabbi Fonti	1399	1850	5	19
+Badia Polesine	95	2494	6	24
+Badia Pavese	121	469	4	10
+Badia Calavena	565	2152	5	24
+Badia	1608	2896	5	19
+Azzone	979	1113	4	10
+Azzanello	313	920	4	10
+Avio	734	1939	5	19
+Averara	988	632	4	10
+Avelengo	1646	2224	3	19
+Auna di Sotto	1512	2441	4	19
+Asso	861	267	5	10
+Asolo	789	2917	6	24
+Asola	220	1412	6	10
+Asiago	876	2512	5	24
+Arzignano	520	2334	7	24
+Arzercavalli	244	2939	4	24
+Artogne	854	1166	5	10
+Arten	1008	2829	5	24
+Arsiero	804	2356	5	24
+Arsiè	982	2758	5	24
+Arre	217	2929	5	24
+Arquà Petrarca	269	2720	5	24
+Arosio	719	208	6	10
+Argegno	942	126	4	10
+Arese	550	77	6	10
+Arena Po	94	363	4	10
+Ardesio	936	930	5	10
+Ardenno	1167	647	5	10
+Arcugnano-Torri	496	2548	5	24
+Arcore	627	325	6	10
+Arcole	361	2287	5	24
+Arco	918	1887	6	19
+Arcene	577	615	6	10
+Aprica	1152	1149	5	10
+San Michele	1455	2262	6	19
+Anzù	1009	2933	4	24
+Anzano del Parco	770	198	5	10
+Anterivo	1278	2367	4	19
+Antegnate	486	791	5	10
+Annone di Brianza	802	331	5	10
+Annicco	243	879	5	10
+Anguillara Veneta	142	2885	5	24
+Angolo Terme	892	1150	5	10
+Anfo	766	1494	4	10
+Andalo	1166	2004	5	19
+Alzano Lombardo	737	726	6	10
+Altavilla Vicentina	513	2469	6	24
+Almenno San Salvatore	750	597	6	10
+Almenno San Bartolomeo	739	581	6	10
+Almè	739	616	6	10
+Aldeno	978	2093	5	19
+Albuzzano	187	274	5	10
+Albino	764	799	6	10
+Albignasego	347	2868	6	24
+Albignano	501	493	5	10
+Albiate	655	250	6	10
+Albiano	1145	2195	5	19
+Albettone	358	2584	5	24
+Albes	1677	2631	4	19
+Albaredo	1103	590	4	10
+Albaredo d'Adige	319	2278	5	24
+Albano Sant'Alessandro	688	767	6	10
+Ala	761	2005	6	19
+Airuno	754	428	5	10
+Agugliaro	325	2585	5	24
+Agrate Brianza	574	348	6	10
+Agnadello	445	554	5	10
+Agna	171	2956	5	24
+Affi	553	1786	5	24
+Adro	621	962	6	10
+Acquanegra sul Chiese	164	1433	5	10
+Acquanegra Cremonese	169	891	5	10
+Acquafredda	307	1413	5	10
+Abbazia Pisani	613	2854	5	24
+Abbadia Lariana	899	335	5	10
+Abano Terme	358	2787	6	24
+Brusaporto	671	760	6	10
+Cloz	1416	2086	4	19
+Pieve Emanuele	351	203	6	10
+Osio Sotto	616	589	6	10
+Scanzorosciate	711	735	6	10
+Bedizzole	510	1423	6	10
+Lumezzane	648	1265	7	10
+Mazzano	520	1354	5	10
+Beccacivetta	357	1957	6	24
+Noventa	414	2951	6	24
+Castelnuovo del Garda	439	1760	6	24
+Romano d'Ezzelino	779	2767	6	24
+Saonara	365	2985	5	24
+Mediglia	395	332	5	10
+Buccinasco	407	108	3	10
+Caronno Pertusella	598	46	6	10
+Gerenzano	640	1	6	10
+Uboldo	615	4	6	10
+Pero	510	87	6	10
+Pessano Con Bornago	549	381	6	10
+Settimo Milanese	478	56	6	10
+Cassola	734	2799	6	24
+Basiglio	359	159	6	10
+Bussero	534	372	6	10
+Verano Brianza	689	225	6	10
+Treviolo	674	612	6	10
+Concesio	605	1217	6	10
+San Pietro in Cariano	518	1886	6	24
+Cesano Boscone	442	94	7	10
+Cesate	596	76	6	10
+Carrara San Giorgio	293	2818	6	24
+Bernareggio	648	405	6	10
+Blessagno	959	98	4	10
+Blevio	842	105	5	10
+Bulgarograsso	747	6	6	10
+Cadorago-Caslino al Piano	727	38	6	10
+Carate Urio	872	122	5	10
+Caslino d'Erba	839	226	5	10
+Casnate Con Bernate	756	73	6	10
+Merone	787	244	6	10
+Moltrasio	860	98	5	10
+Montorfano	786	144	5	10
+Nesso	912	157	5	10
+San Siro	1066	269	5	10
+Novedrate	698	121	5	10
+Ossuccio	970	180	5	10
+Parè	811	9	5	10
+Peglio	1160	295	4	10
+Plesio	1047	229	4	10
+Sala Comacina	964	166	4	10
+San Bartolomeo Val Cavargna	1083	149	5	10
+San Fermo della Battaglia	809	47	6	10
+San Nazzaro Val Cavargna	1089	127	4	10
+Stazzona	1139	275	4	10
+Bema	1108	564	3	10
+Cino	1158	485	4	10
+Sernio	1224	1205	4	10
+Tresivio	1176	943	5	10
+Albavilla	800	185	6	10
+Bregnano	698	59	6	10
+Casasco Intelvi	944	76	4	10
+Assago	409	126	6	10
+Basiano	582	463	5	10
+Bellusco	620	419	6	10
+Consiglio di Rumo	1143	293	5	10
+Cremia	1086	271	5	10
+Faggeto Lario	859	159	5	10
+Gironico al Piano	801	3	5	10
+Grandola ed Uniti	1025	213	5	10
+Mezzegra	982	205	5	10
+Nobile-Monguzzo	780	230	5	10
+Montemezzo	1179	371	4	10
+Pellio Intelvi	980	59	5	10
+Pianello del Lario	1103	277	5	10
+Schignano	930	102	5	10
+Trezzone	1172	352	4	10
+Valbrona	877	299	5	10
+Val Rezzo	1073	112	4	10
+Castione Andevenno	1173	800	5	10
+Pozzo d'Adda	573	503	5	10
+Pozzuolo Martesana	514	456	6	10
+Renate	724	280	6	10
+Roncello	602	455	6	10
+Bedulita	791	552	4	10
+Canonica d'Adda	576	542	6	10
+Carobbio degli Angeli	665	829	5	10
+Cenate Sopra	713	822	5	10
+Cenate di Sotto	699	826	5	10
+Moio de' Calvi	952	701	4	10
+Mozzo	699	609	6	10
+Palazzago	753	534	5	10
+Pedrengo	696	735	6	10
+Peia	799	899	5	10
+Pianico	810	1043	5	10
+Piario	896	927	5	10
+Piazzolo	980	671	3	10
+Pognano	586	640	5	10
+Ponteranica	732	652	6	10
+Fara Olivana	495	749	4	10
+Foresto Sparso	691	920	5	10
+Isola di Fondra	979	747	4	10
+Locatello	835	534	5	10
+Oltressenda Alta	915	945	4	10
+San Paolo d'Argon	688	802	6	10
+Spinone al Lago	765	922	5	10
+Rota d'Imagna	831	512	5	10
+Sant'Omobono Terme	808	536	5	10
+Taleggio	893	565	4	10
+Ubiale Clanezzo	784	619	5	10
+Scano al Brembo	719	609	5	10
+Valgoglio	975	914	4	10
+Torre de' Roveri	697	763	5	10
+Valleve	1028	744	3	10
+Vilminore di Scalve	998	1094	5	10
+Bione	673	1339	5	10
+Brione	642	1148	4	10
+Verdellino	601	608	6	10
+Viadanica	685	961	5	10
+Vigano San Martino	726	896	5	10
+Costa di Serina	833	742	4	10
+Algua	826	722	2	10
+Agnosine	650	1353	5	10
+Alfianello	267	1148	5	10
+Idro	736	1473	5	10
+Lodrino	720	1278	5	10
+Lozio	986	1261	4	10
+Manerba del Garda	550	1552	6	10
+Corvino San Quirico	11	162	5	10
+Inverno e Monteleone	198	385	5	10
+Mornico Losana	10	206	5	10
+Collebeato	581	1210	6	10
+Corteno Golgi	1166	1243	4	10
+Erbusco	599	972	5	10
+Incudine	1220	1359	4	10
+Irma	771	1285	3	10
+Longhena	438	1060	4	10
+Losine	983	1316	4	10
+Malegno	951	1274	5	10
+Milzano	274	1199	5	10
+Ome	627	1121	5	10
+Cappella Cantone	247	838	4	10
+Casale Cremasco	432	714	5	10
+Corte de' Cortesi con Cignone	273	1008	5	10
+Gadesco-Pieve Delmona	158	1116	5	10
+Polpenazze del Garda	551	1505	5	10
+Prevalle	551	1422	6	10
+Persico Dosimo	186	1105	5	10
+Urago d'Oglio	516	870	5	10
+Montescano	32	284	3	10
+Mottella	164	1844	6	10
+Bastida Pancarana	86	85	5	10
+La Valle - Wengen	1658	2924	5	19
+Bleggio Superiore	1025	1838	5	19
+Bresimo	1412	1968	4	19
+Cimoneri	984	2072	3	19
+Commezzadura	1322	1840	5	19
+Fierozzo	1111	2318	4	19
+Garniga Nuova	1003	2087	4	19
+Giovo	1156	2153	5	19
+Lona-Lases	1144	2220	5	19
+Montagne	1059	1751	4	19
+Redavalle	38	202	5	10
+Robecco Pavese	48	150	4	10
+Roncaro	228	275	5	10
+Rovescala	7	346	5	10
+Sant'Alessio Con Vialone	222	226	4	10
+Pieve di Bono	942	1640	5	19
+Rumo	1441	2019	5	19
+Sagron Mis	1195	2943	4	19
+Sant'Orsola Terme	1109	2302	5	19
+Terragnolo	878	2155	5	19
+Vigo di Ton	1265	2088	4	19
+Trambileno	869	2073	5	19
+Torre de' Negri	150	335	4	10
+Torricella Verzate	20	174	4	10
+Valfloriana	1250	2343	4	19
+Vallarsa	783	2118	5	19
+Villa-Agnedo	1054	2528	5	19
+Brentino Belluno	657	1894	5	24
+Brenzone	700	1761	5	24
+Lavagno	439	2134	6	24
+Travacò Siccomario	149	160	5	10
+Verretto	40	113	4	10
+Verrua Po	107	175	5	10
+Gerre de' Caprioli	90	1051	3	10
+Zeccone	258	201	5	10
+Zenevredo	54	327	4	10
+Pedemonte	908	2309	5	24
+Ripalta Arpina	302	729	5	10
+Ripalta Guerina	306	704	4	10
+San Daniele Po	67	1176	5	10
+San Pietro Valdastico	887	2362	4	24
+Velo d'Astico	788	2368	5	24
+Fonte Alto	802	2862	5	24
+Pieve di Coriano	34	2108	5	10
+Ponti sul Mincio	412	1685	5	10
+Redondesco	166	1512	5	10
+Serravalle a Po	66	2082	4	10
+Bersone	944	1633	4	19
+Bolbeno	1033	1738	4	19
+Brione	895	1590	4	19
+Megliadino San Fidenzio	217	2516	5	24
+Cagnò	1394	2041	4	19
+Villanova	489	2975	6	24
+Vò	328	2642	5	24
+Lisignago	1161	2188	4	19
+Malosco	1436	2146	4	19
+Nanno	1315	2047	4	19
+Nogaredo	913	2024	5	19
+Ossana	1307	1738	4	19
+Ronzo-Chienis	890	1950	5	19
+Pelugo	1089	1724	4	19
+Sarnonico	1419	2142	4	19
+Segonzano	1190	2260	5	19
+Sfruz	1340	2124	4	19
+Smarano	1343	2110	4	19
+Soraga	1395	2666	4	19
+Sover	1222	2316	4	19
+Tenna	1016	2264	5	19
+Terzolas	1361	1926	4	19
+Torcegno	1074	2450	4	19
+Varena	1306	2458	5	19
+Zuclo	1034	1751	4	19
+Angiari	223	2277	5	24
+Boschi Sant'Anna	218	2356	4	24
+Cerro Veronese	574	2042	5	24
+Colognola ai Colli	434	2184	5	24
+Grancona	422	2452	3	24
+Roveredo di Guà	273	2444	5	24
+Roverè Veronese	593	2070	4	24
+Lugo di Vicenza	745	2529	5	24
+Monfumo	831	2920	4	24
+Terrassa Padovana	244	2903	5	24
+Calvignasco	326	28	3	10
+Nibionno	746	269	5	10
+Castegnero	442	2585	5	24
+Palazzo Pignano	390	570	5	10
+Terranova dei Passerini	215	662	4	10
+Cosio Valtellino	1135	552	6	10
+Forcola	1159	660	5	10
+Menarola	1299	361	3	10
+Samolaco	1242	394	5	10
+Isolaccia	1489	1294	5	10
+Valdisotto	1434	1357	5	10
+Val Masino	1215	638	5	10
+Marmentino	755	1285	4	10
+Monticelli Brusati	635	1100	5	10
+Muscoline	562	1462	5	10
+Ossimo Superiore	946	1231	4	10
+Paisco Loveno	1079	1293	4	10
+Pertica Alta	742	1344	4	10
+Pertica Bassa	753	1372	4	10
+Pezzaze	776	1236	5	10
+Preseglie	668	1397	5	10
+Provaglio d'Iseo	635	1045	6	10
+Provaglio Val Sabbia	689	1434	5	10
+Puegnago sul Garda	567	1510	5	10
+Remedello	278	1372	5	10
+Rodengo-Saiano	600	1107	6	10
+Gardola	742	1719	4	10
+Trebbio	713	1461	4	10
+Vallio Terme	610	1397	5	10
+Valvestino	761	1595	4	10
+Castelletto di Branduzzo	69	98	5	10
+Concei	906	1729	5	19
+Sovramonte	1059	2787	5	24
+Paderno del Grappa	829	2858	5	24
+Roè Volciano	612	1489	6	10
+Soiano	528	1513	5	10
+Aldino	1366	2355	5	19
+Andriano	1518	2231	5	19
+Barbiano - Barbian	1603	2521	5	19
+Brennero - Brenner	1938	2442	5	19
+Caines - Kuens	1700	2170	4	19
+Cornedo All'Isarco	1490	2406	2	19
+Cortina sulla Strada del Vino	1269	2222	4	19
+Funes - Villnoess	1643	2678	5	19
+Magrè sulla Strada del Vino	1288	2211	5	19
+Proves - Proveis	1477	2022	4	19
+Racines - Ratschings	1882	2378	6	19
+Renon	1542	2457	6	19
+Rodengo - Rodeneck	1780	2690	5	19
+San Martino in Badia	1682	2898	4	19
+Senales	1706	1908	5	19
+Tirolo	1691	2154	5	19
+Ultimo - Ulten	1548	2004	5	19
+Prati	1900	2465	5	19
+Valle Aurina - Ahrntal	1996	2980	6	19
+Vandoies - Vintl	1815	2721	5	19
+Verano - Voeran	1605	2226	5	19
+Villandro - Villanders	1631	2537	5	19
+Vallada Agordina	1364	2934	4	24
+Cavaso del Tomba	861	2898	5	24
+Castello di Brianza	759	345	5	10
+Colle Brianza	762	364	5	10
+Garbagnate Monastero	773	301	5	10
+Monticello Brianza	709	316	6	10
+Castiraga Vidardo	257	405	5	10
+Albese Con Cassano	795	164	6	10
+Alserio	779	200	5	10
+Cavallasca	810	33	5	10
+Civenna	940	271	4	10
+Corrido	1048	136	5	10
+Laino	984	75	4	10
+Lasnigo	882	266	4	10
+Albosaggia	1147	854	4	10
+Briosco	710	241	5	10
+Cogliate	646	79	6	10
+Correzzana	667	308	5	10
+Dresano	373	358	5	10
+Gessate	548	438	6	10
+Gudo Visconti	374	0	5	10
+Lazzate	672	84	6	10
+Lesmo	649	307	6	10
+Macherio	640	274	6	10
+Masate	567	464	5	10
+Mezzago	629	445	6	10
+Sulbiate	640	428	6	10
+Veduggio Con Colzano	734	270	6	10
+Vizzolo Predabissi	356	348	5	10
+Adrara San Rocco	716	959	5	10
+Ambivere	720	550	5	10
+Aviatico	798	771	4	10
+Barbata	475	777	4	10
+Bianzano	773	918	4	10
+Boltiere	601	578	6	10
+Bonate Sotto	668	559	6	10
+Bossico	828	1045	5	10
+Chignolo d'Isola	668	528	5	10
+Colzate	817	856	5	10
+Corna Imagna	831	545	4	10
+Entratico	708	873	5	10
+Filago	638	556	5	10
+Fiorano al Serio	800	843	5	10
+Fonteno	759	1019	4	10
+Fuipiano Valle Imagna	854	528	4	10
+Gandellino	991	946	4	10
+Gaverina Terme	756	887	4	10
+Gorlago	674	823	6	10
+Madone	650	550	6	10
+Premolo	870	875	5	10
+Presezzo	692	570	6	10
+Riva di Solto	774	1039	5	10
+Castelcovati	502	946	6	10
+Castana	27	272	4	10
+Chignolo Po	148	482	5	10
+Costa de' Nobili	132	379	4	10
+Magherno	224	329	5	10
+Marcignago	253	79	5	10
+Marzano	248	295	5	10
+Campagnola Cremasca	398	669	4	10
+Casaletto Vaprio	408	629	5	10
+Cella Dati	95	1221	4	10
+Derovere	110	1248	3	10
+Drizzona	142	1350	4	10
+Malagnino	135	1115	5	10
+Spinadesco	149	926	5	10
+Castelbelforte	212	1892	5	10
+Motteggiana	33	1763	5	10
+Cunevo	1286	2035	4	19
+Daiano	1302	2449	4	19
+Dorsino	1073	1897	4	19
+Isera	888	2009	5	19
+Ronchi Valsugana	1068	2435	3	19
+Rivoli Veronese	572	1812	4	24
+Selva di Progno	611	2138	4	24
+Alonte	366	2427	4	24
+Altissimo	614	2252	4	24
+Asigliano Veneto	305	2446	4	24
+Brogliano	589	2365	5	24
+Campolongo sul Brenta	827	2701	4	24
+Carrè	749	2458	5	24
+Enego	942	2706	5	24
+Mason Vicentino	719	2607	5	24
+Montecchio Precalcino	666	2564	5	24
+Montegalda	446	2675	5	24
+Mossano	420	2554	4	24
+Mussolente	779	2806	5	24
+Pove del Grappa	798	2730	5	24
+Sarego	408	2402	5	24
+Alano di Piave	907	2908	5	24
+Altivole	754	2956	5	24
+Segusino	917	2956	5	24
+Cartura	268	2857	5	24
+Urbana	193	2445	5	24
+Vighizzolo d'Este	176	2625	4	24
+Villafranca Padovana	492	2794	5	24
+Arquà Polesine	10	2740	5	24
+Castelnovo Bariano	27	2288	5	24
+Ragoli	1054	1779	4	19
+Alzate Brianza	770	182	5	10
+Capiago-Intimiano-Olmeda	769	128	6	10
+Carugo	708	197	6	10
+Cassina Rizzardi	752	25	5	10
+Castelmarte	832	233	5	10
+Cerano d'Intelvi	944	88	4	10
+Colonno	958	153	4	10
+Cucciago	739	93	5	10
+Cusino	1075	153	4	10
+Dosso del Liro	1164	273	4	10
+Figino Serenza	710	131	6	10
+Guanzate	728	20	6	10
+Lambrugo	759	240	5	10
+Lipomo	793	120	6	10
+Longone al Segrino	814	251	5	10
+Luisago	763	35	5	10
+Magreglio	921	263	4	10
+Proserpio	828	246	5	10
+Mantello	1152	489	4	10
+Montagna in Valtellina	1178	903	5	10
+Ponte in Valtellina	1175	978	5	10
+San Giacomo Filippo	1338	371	4	10
+Spriana	1220	864	3	10
+Talamona	1138	613	6	10
+Tartano	1106	679	3	10
+Tovo di Sant'Agata	1245	1247	4	10
+Vervio	1253	1241	3	10
+Aicurzio	640	415	5	10
+Bellinzago Lombardo	542	446	5	10
+Bubbiano	327	15	5	10
+Burago di Molgora	596	382	6	10
+Busnago	616	464	6	10
+Grezzago	591	497	5	10
+Ronco Briantino	666	405	5	10
+Settala	454	387	5	10
+Sovico	646	263	6	10
+Vedano al Lambro	609	268	6	10
+Adrara San Martino	702	949	5	10
+Arzago d'Adda	481	564	5	10
+Azzano San Paolo	658	673	6	10
+Bagnatica	661	781	5	10
+Bariano	513	704	6	10
+Berbenno	815	571	5	10
+Berzo San Fermo	719	903	5	10
+Bolgare	632	814	6	10
+Cavernago	625	766	5	10
+Chiuduno	651	849	6	10
+Cortenuova	539	788	5	10
+Credaro	661	931	5	10
+Dossena	880	697	4	10
+Fino del Monte	893	994	5	10
+Gandosso	659	889	4	10
+Grassobbio	657	726	6	10
+Grone	727	909	4	10
+Isso	477	759	4	10
+Levate	625	624	5	10
+Lurano	566	640	5	10
+Montello	672	806	5	10
+Morengo	531	706	5	10
+Mornico al Serio	591	809	5	10
+Ranzanico	788	935	4	10
+Rogno	857	1132	5	10
+Roncobello	956	752	4	10
+Roncola	769	561	4	10
+Songavazzo	879	990	4	10
+Suisio	657	502	6	10
+Terno d'Isola	685	531	6	10
+Villa d'Adda	714	462	6	10
+Villa d'Ogna	905	931	5	10
+Barbariga	405	1054	5	10
+Brandico	454	1053	5	10
+Caino	609	1313	5	10
+Calvagese della Riviera	539	1446	5	10
+Capovalle	753	1544	4	10
+Capriano del Colle	475	1132	6	10
+Castrezzato	511	981	6	10
+Cellatica	582	1180	5	10
+Corzano	444	1007	5	10
+Gianico	866	1175	5	10
+Maclodio	478	1042	5	10
+Montirone	446	1229	6	10
+Niardo	976	1333	5	10
+Nuvolera	532	1369	5	10
+Polaveno	661	1124	5	10
+Pontoglio	569	853	6	10
+Roncadelle	527	1154	6	10
+San Zeno Naviglio	493	1218	6	10
+Trenzano	477	1011	6	10
+Zone	763	1116	5	10
+Battuda	275	78	4	10
+Borgarello	241	141	5	10
+Bosnasco	64	357	3	10
+Casanova Lonati	94	213	4	10
+Linarolo	162	270	5	10
+Monticelli Pavese	111	513	4	10
+Oliva Gessi	6	173	2	10
+Pinarolo Po	70	167	5	10
+Sommo	133	87	5	10
+Spessa	114	349	4	10
+Torre d'Arese	243	317	5	10
+Torrevecchia Pia	282	296	5	10
+Trivolzio	258	43	5	10
+Valle Salimbene	172	234	4	10
+Vistarino	211	308	5	10
+Bonemerse	114	1077	5	10
+Ca' d'Andrea	120	1277	4	10
+Casaletto di Sopra	419	783	4	10
+Castelvisconti	305	941	4	10
+Chieve	340	616	5	10
+Corte de' Frati	218	1102	5	10
+Cremosano	395	638	5	10
+Fiesco	337	778	5	10
+Gombito	262	729	4	10
+Martignana di Po	11	1380	5	10
+Monte Cremasco	372	573	5	10
+Pianengo	402	695	5	10
+Pieranica	426	610	5	10
+Quintano	420	619	5	10
+Ricengo	406	724	5	10
+Borgofranco sul Po	47	2209	4	10
+Mariana Mantovana	193	1487	4	10
+Villa Poma	2	2114	5	10
+Amblar	1395	2147	4	19
+Bezzecca	897	1718	4	19
+Bieno	1082	2556	4	19
+Bondo	1000	1692	4	19
+Bondone	806	1550	4	19
+Calceranica al Lago	1005	2244	5	19
+Carano	1292	2440	5	19
+Carzano	1071	2494	4	19
+Cavedine	995	1974	5	19
+Cavizzana	1367	1958	4	19
+Cis	1398	2003	4	19
+Don	1389	2136	4	19
+Faedo	1192	2161	4	19
+Faver	1181	2237	5	19
+Fornace	1118	2208	5	19
+Frassilongo	1090	2297	3	19
+Giustino	1151	1768	5	19
+Bulciago	751	285	5	10
+Calco	724	413	5	10
+Cassago Brianza	738	293	6	10
+Civate	828	343	6	10
+Cortenova	1000	385	5	10
+Costa Masnaga	770	276	6	10
+Erve	822	453	5	10
+Garlate	812	400	5	10
+Imbersago	706	444	5	10
+Parlasco	1018	345	3	10
+Pasturo	952	444	5	10
+Perego	738	363	5	10
+Perledo	1015	296	4	10
+Pescate	833	394	5	10
+Rogeno	782	274	5	10
+Santa Maria Hoè	744	374	5	10
+Sirtori	737	331	5	10
+Suello	817	312	5	10
+Valgreghentino	779	413	5	10
+Verderio Inferiore	666	433	5	10
+Verderio Superiore	668	440	5	10
+Casaletto Lodigiano	293	362	4	10
+Cervignano d'Adda	374	424	5	10
+Graffignana	206	454	5	10
+Mairago	252	578	4	10
+Ospedaletto Lodigiano	169	579	5	10
+Pieve Fissiraga	263	458	5	10
+San Martino in Strada	275	526	5	10
+Sordio	342	364	5	10
+Valera Fratta	257	336	5	10
+Villanova del Sillaro	238	482	4	10
+Romallo	1397	2066	4	19
+Samone	1082	2523	4	19
+San Lorenzo in Dorsino	1077	1908	5	19
+Scurelle	1065	2506	5	19
+Spera	1070	2509	4	19
+Spiazzo	1104	1739	5	19
+Strembo	1120	1751	4	19
+Telve di Sopra	1071	2472	4	19
+Terres	1310	2023	4	19
+Valda	1207	2265	4	19
+Villa Rendena	1063	1713	4	19
+Caldiero	414	2177	6	24
+Cazzano di Tramigna	473	2203	5	24
+Isola Rizza	292	2199	5	24
+Mezzane di Sotto	482	2127	5	24
+Roverchiara	268	2245	5	24
+San Pietro di Morubio	242	2227	5	24
+Sorgà	213	1980	4	24
+Velo Veronese	607	2095	4	24
+Cartigliano	713	2696	5	24
+Gambellara	460	2340	5	24
+Gambugliano	588	2439	4	24
+Laghi	825	2272	3	24
+Nogarole Vicentino	560	2288	4	24
+Rotzo	862	2396	4	24
+San Germano dei Berici	402	2471	4	24
+Sovizzo	527	2446	5	24
+Zugliano	730	2524	5	24
+Rocca Pietore	1434	2977	4	24
+Boara Pisani	108	2783	5	24
+Cervarese Santa Croce	424	2688	5	24
+Masi	109	2489	5	24
+San Giorgio delle Pertiche	541	2894	6	24
+Bagnolo di Po	15	2501	4	24
+Canda	36	2503	4	24
+San Pietro in Cerro	21	950	4	5
+Barzago	755	314	5	10
+Barzio	943	467	5	10
+Cassina Valsassina	932	479	4	10
+Cernusco Lombardone	691	399	6	10
+Cesana Brianza	817	300	5	10
+Crandola Valsassina	1023	379	4	10
+Cremella	739	301	5	10
+Dolzago	767	339	5	10
+Ello	786	365	5	10
+Introzzo	1081	341	3	10
+Margno	1031	382	4	10
+Montevecchia	705	381	3	10
+Primaluna	984	438	5	10
+Sirone	773	322	5	10
+Vendrogno	1034	329	3	10
+Vestreno	1083	325	4	10
+Viganò	725	325	5	10
+Abbadia Cerreto	312	594	4	10
+Borgo San Giovanni	278	435	5	10
+Caselle Landi	103	796	5	10
+Cornovecchio	137	799	4	10
+Galgagnano	358	445	5	10
+Livraga	192	546	5	10
+Maccastorna	147	855	3	10
+Marudo	253	377	5	10
+Massalengo-Motta Vigana	265	490	6	10
+Merlino	433	430	5	10
+Mulazzano	372	398	5	10
+Salerano sul Lambro	297	385	5	10
+San Rocco al Porto	82	697	5	10
+Santo Stefano Lodigiano	119	735	5	10
+Somaglia	149	633	5	10
+Bene Lario	1029	184	4	10
+Cabiate	674	174	6	10
+Ramponio Verna	997	66	4	10
+San Fedele Intelvi	968	81	5	10
+Senna Comasco	763	111	5	10
+Sorico	1173	384	4	10
+Tavernerio	801	141	6	10
+Turate	657	4	6	10
+Vercana	1159	335	4	10
+Zelbio	905	181	4	10
+Andalo Valtellino	1136	474	4	10
+Caiolo	1150	815	5	10
+Colorina	1154	729	5	10
+Lanzada	1269	869	5	10
+Lovero	1231	1229	4	10
+Noviglio	359	52	5	10
+Caponago	566	376	6	10
+Cerro al Lambro	330	339	5	10
+Cusago	450	37	5	10
+Blello	838	571	2	10
+Pregnana Milanese	516	7	6	10
+Bracca	823	708	3	10
+Branzi	1002	759	4	10
+Brembate di Sopra	717	579	6	10
+Castel Rozzone	552	620	5	10
+Torre Pallavicina	446	877	5	10
+Onore	892	1011	5	10
+Osio Sopra	629	585	6	10
+Pagazzano	534	671	5	10
+Paladina	731	606	6	10
+Pontirolo Nuovo	569	569	6	10
+Pradalunga	746	782	6	10
+Ranica	723	713	6	10
+Solza	679	491	5	10
+Azzano Mella	455	1117	5	10
+Ono San Pietro	1017	1328	5	10
+Paitone	552	1402	5	10
+Ceranova	260	243	5	10
+Cigognola	33	245	4	10
+Cura Carpignano	212	256	5	10
+Pizzale	39	50	4	10
+Rea	113	155	4	10
+Imer	1149	2789	5	19
+Nave San Rocco	1168	2105	5	19
+Pieve di Ledro	888	1731	4	19
+Pomarolo	928	2043	5	19
+Praso	950	1636	4	19
+Prezzo	935	1633	4	19
+Scena - Schenna	1690	2186	5	19
+Valsanzibio	294	2723	5	24
+Custoza	377	1797	5	24
+Vigo	978	1980	5	19
+Povo	1067	2155	6	19
+Ospedaletto	505	1842	5	24
+Collalbo	1537	2463	5	19
+Montemerlo	380	2708	5	24
+Cadenabbia	989	236	5	10
+Pilzone	674	1081	5	10
+Corrubbio	487	1904	5	24
+Civesio	396	267	6	10
+Fizzonasco	372	191	5	10
+Caleppio	434	383	5	10
+Vigonzone	273	310	5	10
+Trepalle	1527	1176	4	10
+Agliate	685	238	5	10
+Ceniga	951	1901	4	19
+Vigo Meano	1134	2134	5	19
+Crespignaga	794	2943	5	24
+Lodrone-Darzo	830	1536	5	19
+Caselle	413	1896	6	24
+Valgatara	535	1912	5	24
+Coldrano	1623	1826	5	19
+Lanzè	586	2661	5	24
+Sandrà	461	1787	5	24
+La Villa	1586	2905	5	19
+Riscone	1777	2951	5	19
+Ried	1930	2524	5	19
+Zerbino	494	1166	5	10
+Ponte San Marco	477	1413	5	10
+Vidalengo	522	641	5	10
+Masano	514	676	5	10
+Cimnago	689	128	4	10
+Bornato	594	1041	5	10
+Cavalcaselle	437	1727	5	24
+Arbizzano-Santa Maria	495	1938	6	24
+Roncanova	143	2103	5	24
+Tagliuno	643	909	0	10
+Terraverde-Corte Palasio	316	562	5	10
+Miola di Pinè	1127	2248	5	19
+Bolzone	334	662	4	10
+Zappello	333	673	4	10
+Rablà	1670	2065	5	19
+Cagnano	315	2504	5	24
+San Mamete	1025	54	4	10
+San Bernardo	1401	1844	4	19
+Borgonato	621	1018	4	10
+Osteno	1007	84	4	10
+San Giacomo	1160	1025	5	10
+Santa Margherita	798	2026	5	19
+Pasturago	327	77	4	10
+Pedemonte	503	1919	5	24
+San Nicolò a Trebbia	57	605	6	5
+Ca' di David	381	1998	6	24
+Basson	451	1894	5	24
+Feriole	375	2754	5	24
+Semogo	1485	1270	5	10
+San Vigilio	1699	2931	5	19
+Pera	1441	2693	4	19
+Molina	1272	2417	5	19
+Mezzate	444	295	5	10
+San Bovio-San Felice	463	313	6	10
+Pradelle	1486	1314	4	10
+Romano Banco	423	107	7	10
+Mejaniga	458	2906	6	24
+San Zeno-San Giuseppe	757	2762	6	24
+Piazza	509	1424	6	10
+Ponte Cingoli	598	1107	6	10
+Belvedere	690	2772	6	24
+Vill'Albese	797	189	6	10
+Villatora	388	2967	6	24
+Mandriola-Sant'Agostino	369	2851	6	24
+Caselle	411	2817	6	24
+Eremo	131	1743	6	10
+Canova-San Zeno	721	400	6	10
+Santa Margherita	634	230	6	10
+Regoledo	1133	546	6	10
+Strà-Montanara-Pieve	424	2157	6	24
+Rogoredo-Valaperta-Rimoldo	677	333	6	10
+Carobbio	664	830	6	10
+Lunetta-Frassino	160	1821	6	10
+Vighignolo	495	43	6	10
+Roè	626	1500	6	10
+Onè	784	2874	6	24
+Solarolo	550	1555	5	10
+Piazza Caduti	705	503	5	10
+Mombretto	424	365	5	10
+San Giacomo	1456	2334	5	19
+San Vigilio	608	1194	5	10
+Levata	125	1768	5	10
+Parmezzana Calzana	633	1095	5	10
+Pieve	539	2829	5	24
+Vigliano-Bettolino	433	344	5	10
+Castelnovo	616	2459	5	24
+Ravina	1039	2112	5	19
+Monticello	712	315	5	10
+Chiesa	690	913	5	10
+Torchione-Moia	1155	860	5	10
+Vighizzolo	435	1355	5	10
+Brognoligo-Costalunga	449	2294	5	24
+Bolognano-Vignole	912	1905	5	19
+Taggì	461	2819	5	24
+Grignano Polesine	44	2747	5	24
+Trecella	515	479	5	10
+Passirana	548	44	5	10
+San Pietro	442	2130	5	24
+Sinigo	1635	2179	5	19
+Gallo-Tre Re-Mezzana Corti	126	122	5	10
+Osigo	875	296	5	10
+Castelminio	645	2987	5	24
+Riozzo	346	322	5	10
+Vidardo	257	402	5	10
+Meledo	438	2416	5	24
+Pionca	466	2962	5	24
+Lucino	783	43	5	10
+Scannabue-Cascine Capri	393	593	5	10
+Santa Maria di Non	513	2854	5	24
+Selino Basso	810	535	5	10
+San Gregorio	343	2299	5	24
+Capriano	723	255	5	10
+Villa Raverio	692	262	5	10
+Zoccorino-Vergo	697	254	5	10
+Alpo	377	1920	5	24
+Millepini	470	338	5	10
+Sant'Agata Martesana	522	384	5	10
+Geromina	536	575	5	10
+Onigo	857	2991	5	24
+Mairano	310	359	5	10
+Casco	711	825	5	10
+Malavicina	299	1787	5	10
+Tregasio	678	288	5	10
+Buffalora-Bettole	497	1275	5	10
+Quattro Strade	696	377	5	10
+Montano	794	22	5	10
+San Biagio	375	2737	5	24
+Canonica	656	287	5	10
+Sala al Barro	821	362	5	10
+Bertipaglia	316	2885	5	24
+Campagnola	358	2050	5	24
+Bastia	386	2652	5	24
+Caniezza	853	2899	5	24
+San Biagio	99	1847	5	10
+Sesto Cremonese	176	914	5	10
+Maresso	688	356	5	10
+Battaglione-Bagnara	116	1067	5	10
+Ca' Rainati	758	2851	5	24
+Tabiago-Cibrone	756	267	5	10
+Gavarno-Tribulina	717	775	5	10
+Grignano	618	542	5	10
+Velasca	632	355	5	10
+Cavino	517	2885	5	24
+Asparetto	220	2183	5	24
+Locara	412	2333	5	24
+Zorlesco	200	616	5	10
+Oltre Brenta	412	2998	5	24
+Cepina	1436	1357	5	10
+Pineta	1440	2347	5	19
+Montesolaro	721	118	5	10
+Quaderni	329	1790	5	24
+Saletto	474	2860	5	24
+Cologna-Caraverio	756	346	5	10
+Premenugo	468	385	5	10
+Abbazia	748	842	5	10
+Fraviano	1297	1692	5	19
+Piangaiano	789	995	5	10
+Castelletto	331	1233	5	10
+Villaguattera	444	2818	5	24
+Folzano	496	1207	5	10
+Ronco	596	1135	5	10
+Moncucco	310	39	5	10
+Raffa	570	1530	5	10
+Villaggio del Sole	614	107	5	10
+San Paolo	1472	2260	5	19
+Arlate	724	442	5	10
+Cereda-Cozza Cornedo	602	2367	5	24
+Villanova	640	392	5	10
+Negrone	710	758	5	10
+Villa d'Asolo	772	2900	5	24
+Lodetto	551	1032	5	10
+Cunettone-Villa	588	1518	5	10
+Monticello di Fara	429	2390	5	24
+Sant'Apollinare	41	2825	5	24
+Nigoline-Bonomelli	629	987	5	10
+San Vito al Mantico	472	1892	5	24
+Sabbionara	742	1957	5	19
+Tavernelle	515	2449	5	24
+Villapinta	1175	680	5	10
+Poianella	630	2629	5	24
+Vigardolo	606	2589	5	24
+Manera	673	41	5	10
+Roggione	184	807	5	10
+Giovenzano	273	116	5	10
+Novagli	387	1439	5	10
+Villaggio Residenziale	528	467	5	10
+Costa-Barco	583	1039	5	10
+Guinzano	257	159	5	10
+Campofiorenzo-California	668	317	5	10
+Sacca	900	1220	5	10
+Rotta	162	146	5	10
+Fantasina	573	1178	5	10
+Spinimbecco	144	2372	5	24
+Tombelle	398	2982	5	24
+Pievedizio	461	1088	5	10
+Bosco Ex Parmigiano	107	1039	5	10
+Rosegaferro	344	1809	5	24
+Prata Centro	1308	396	5	10
+Cellore	486	2178	5	24
+Badile	351	127	5	10
+Garbagnate	770	298	5	10
+Brongio	765	313	5	10
+Provezze	631	1073	5	10
+Gavarno Rinnovata	725	763	5	10
+Sant'Andrea	647	2896	5	24
+Viadana	372	1336	5	10
+Ludriano	448	933	5	10
+Triginto	402	325	5	10
+Costa Lambro	685	247	5	10
+Pradelle	283	1871	5	24
+Campese	806	2713	5	24
+Lambrinia	158	527	5	10
+Novoledo	646	2510	5	24
+Caldierino-Rota	416	2157	5	24
+Crispi Cavour	582	2501	5	24
+Puginate	711	58	5	10
+Ardole San Marino	156	1105	5	10
+Terradura	323	2824	5	24
+Ronco	527	359	5	10
+Madrano-Canzolino	1084	2217	5	19
+Fane	579	1964	5	24
+Nosadello	403	530	5	10
+Villassio	863	845	5	10
+Santa Corinna	340	89	5	10
+Bargano	240	447	5	10
+Molino-Mozzi-Bittarelli	613	2235	5	24
+San Vito	419	2962	5	24
+Badalasco	542	555	5	10
+Duomo	532	1021	5	10
+Tavo	501	2861	5	24
+Stradella	172	1873	5	10
+Forette	342	1945	5	24
+Buso	65	2848	5	24
+San Zeno	634	1730	5	24
+Belforte	81	1562	5	10
+Bettola	332	21	5	10
+Porto d'Adda	662	476	5	10
+Cassino d'Alberi	392	391	5	10
+Torrazza dei Mandelli	566	399	5	10
+Bulgorello	724	55	5	10
+Villaggio Montegrappa	546	2614	5	24
+Brozzo	720	1231	5	10
+Leone-Santa Elisabetta	1732	2649	5	19
+Ronchi di Campanile	458	2775	5	24
+San Giacomo	594	1477	5	10
+Laxolo	809	600	5	10
+Calozzo	1101	275	5	10
+Stravignino	775	1238	5	10
+Azzano	981	203	5	10
+Giavenale	700	2400	5	24
+Arlesega	461	2719	5	24
+Calmasino	521	1752	5	24
+Case Nuove	610	1394	5	10
+Navedano	755	95	5	10
+Sant'Antonio	404	1356	5	10
+Porzano	401	1196	5	10
+Prosto	1329	421	5	10
+Basella	614	729	5	10
+San Zeno	319	1829	5	24
+Sant'Andrea	543	994	5	10
+Carpeneda	648	1467	5	10
+Monterotondo	609	1043	5	10
+Robbiano	418	310	5	10
+Sega	520	1802	5	24
+Rustega	569	2976	5	24
+Retegno	149	699	5	10
+Rifiano	1703	2181	5	19
+Nava	762	363	5	10
+Correggioli	66	2168	5	10
+Provinciale Gasparona	736	2636	5	24
+Perzacco	364	2186	5	24
+Casanova del Morbasco	163	963	5	10
+Pozzolo	303	1717	5	10
+Cascine San Pietro	506	532	5	10
+Barbasso	120	1907	5	10
+Chiesa	564	1462	5	10
+Carpi	136	2395	5	24
+Casteldarne	1799	2841	5	19
+Canale-San Cristoforo	1042	2231	5	19
+Roncola	673	593	5	10
+Badetto	997	1343	5	10
+Gualdrasco	280	204	5	10
+Cascina Nuova	653	64	5	10
+Quartiere Sarmazzano	366	339	5	10
+Torriano	262	120	5	10
+Capodimonte	467	1266	5	10
+Maristella	151	1053	5	10
+Colmirano	906	2938	5	24
+Andrate-Molinetto	744	76	5	10
+Codogna-Cardano	1028	210	5	10
+Monzoro	459	43	5	10
+Fabbrica Durini	751	196	5	10
+Era	1244	395	5	10
+Sottocastello	667	1394	5	10
+Pizzoletta	328	1833	5	24
+Berlinghetto	511	1041	5	10
+Foen	1041	2910	5	24
+Monticello-Mondonico	736	394	5	10
+Villabella	403	2246	5	24
+Marter	1032	2391	5	19
+Occagno	929	99	5	10
+Vigano	382	29	5	10
+Calchera-Frontale	834	512	5	10
+Ambria-Spino	809	681	5	10
+San Gallo	563	1308	5	10
+Quinzanello	419	1098	5	10
+Cavaione	479	445	5	10
+Pairana	320	287	5	10
+Albarè Stazione	572	1756	5	24
+Deserto	201	2690	5	24
+San Felice	460	2035	5	24
+Alberone	690	2848	5	24
+Fontana	623	1103	5	10
+Vaccarino	508	2826	5	24
+Campagnola	485	1407	5	10
+Pittolo	14	664	5	5
+Cizzolo	10	1665	5	10
+Rodeghieri-Rigoni-Podestà-Costa	890	2515	5	24
+Zona Laurin	1678	2145	5	19
+Verla	1158	2153	5	19
+Esenta	417	1480	5	10
+Breda Cisoni	10	1530	5	10
+Gozzolina	359	1486	5	10
+Coniolo	383	976	5	10
+Susà	1051	2221	5	19
+Villandro	1631	2538	5	19
+Pederiva	423	2466	5	24
+Sant'Eulalia	817	2816	5	24
+Albaro	353	2192	5	24
+Collio	638	1508	5	10
+Boffetto	1160	956	5	10
+San Giovanni	1980	2942	5	19
+Isolalta	337	1923	5	24
+Villa d'Adige	109	2436	5	24
+Madonnina e Cologno	364	361	5	10
+Castione	1173	800	5	10
+Celatica-Tolari	665	902	5	10
+Tarmassia	271	2056	5	24
+Tavernaro	1083	2156	5	19
+Villamontagna	1087	2159	5	19
+Teodone	1803	2952	5	19
+Ronchetto Delle Rane	401	182	5	10
+Pesine Bisse	599	1752	5	24
+Cortenuova	716	298	5	10
+Favirano	782	454	5	10
+Montericco	492	1957	5	24
+Marcellise	461	2107	5	24
+Penzano	810	258	5	10
+Dal Pozzo	631	55	5	10
+Menà	89	2434	5	24
+Grezzano	317	1859	5	24
+Ponchiera	1181	872	5	10
+Valproto	558	2647	4	24
+Barbiano	1604	2521	4	19
+Mezzane	348	1396	4	10
+Nogarazza	509	2510	4	24
+Fumo	23	153	4	10
+Tabellano	17	1721	4	10
+Castiglione Mantovano	264	1806	4	10
+Caluri	380	1879	4	24
+Balbiano	382	357	4	10
+Camoneone	785	569	4	10
+San Giorgio	902	1864	4	19
+Zona Artigianale Foroni	340	1735	4	24
+San Marco	412	2723	4	24
+Pesina Spezie	602	1771	4	24
+Villa Saviola	30	1800	4	10
+Villarazzo	680	2904	4	24
+Santo Stefano in Vairano	378	676	4	10
+Romanore	67	1757	4	10
+Crist	974	1322	4	10
+Pagnano	809	2889	4	24
+San Matteo	17	1630	4	10
+Borgonuovo	1329	438	4	10
+Seregnano	1091	2198	4	19
+Roncolevà	251	1911	4	24
+Bure	526	1871	4	24
+Calvenzano	269	380	4	10
+Briale	704	1317	4	10
+Camisasca	767	256	4	10
+Valtrighe	696	537	4	10
+Castelletto Po	69	101	4	10
+Cadilana	330	545	4	10
+San Pietro	381	98	4	10
+Somaggia	1254	421	4	10
+Bustighera	400	343	4	10
+Calignano	213	282	4	10
+Terraglione	484	2897	4	24
+Grole	375	1528	4	10
+Moirago	370	137	4	10
+Segno	1306	2075	4	19
+Ramodipalo Rasa	80	2561	4	24
+Poggiana	719	2882	4	24
+Zona Industriale	718	2405	4	24
+Masserini	803	831	4	10
+Stazione	1895	2441	4	19
+Camporinaldo	164	470	4	10
+Campovico	1146	590	4	10
+Castionetto	1176	1005	4	10
+Caselle	275	2363	4	24
+Pisana	171	2754	4	24
+Secula	481	2617	4	24
+Scarpizzolo	378	1049	4	10
+Poiana di Granfion	486	2730	4	24
+Plemo	915	1236	4	10
+San Martino Pizzolano	164	621	4	10
+Baricetta	58	2998	4	24
+Barco	1004	2338	4	19
+Basiasco	265	590	4	10
+Muliparte	816	2985	4	24
+Case Manzoni-Pascolo-Coroldo	789	307	4	10
+Formigosa	125	1865	4	10
+Sacro Cuore	750	2796	4	24
+Lavagna	462	444	4	10
+Fornaci	199	678	4	10
+Grossa	559	2705	4	24
+Cassina Fra Martino	718	433	4	10
+Turago Bordone	293	168	4	10
+Bagnolo	358	2374	4	24
+Mussolini	510	2976	4	24
+Sant'Anna	1527	1176	4	10
+Poscante	784	688	4	10
+Maragnole	687	2604	4	24
+Gazzadina	1129	2128	4	19
+Segabiello	543	1046	4	10
+San Cataldo	71	1783	4	10
+Seghe	799	2372	4	24
+Caviola	1364	2896	4	24
+Rivadolmo	249	2644	4	24
+Tombazosana	315	2257	4	24
+Sant'Antonio	757	485	4	10
+Cogollo	546	2156	4	24
+Barcuzzi	487	1495	4	10
+Carbonara	365	2636	4	24
+San Martino	1777	2898	4	19
+Santo	674	2487	4	24
+Casateia	1883	2407	4	19
+Marne	624	558	4	10
+Vallescuropasso-Località Stefano	52	245	4	10
+Canezza	1078	2277	4	19
+Fornaci	726	241	4	10
+Torbiato	612	984	4	10
+Casottole	228	68	4	10
+Mure	734	2611	4	24
+Bettole	490	1270	4	10
+Bottaiano	416	742	4	10
+Chizzola	812	2007	4	19
+Prisco-Sandrin Piccolo	487	2859	4	24
+Patuzza	513	1379	4	10
+San Faustino	666	1344	4	10
+Foiana	1592	2147	4	19
+Sedena	487	1473	4	10
+Piussogno	1152	507	4	10
+Olza-Fogarole	106	963	4	5
+Fossarmato	194	220	4	10
+Villa	1780	2690	4	19
+Lases	1146	2219	4	19
+Madonna	152	125	4	10
+Pressano	1152	2106	4	19
+Rivalta	657	1893	4	24
+Palù	1158	2142	4	19
+Gazzane	658	1379	4	10
+Fengo	184	887	4	10
+Pianezze del Lago	492	2472	4	24
+Monasterolo	763	931	4	10
+Santa Lucia	501	1823	4	24
+San Michele	777	2691	4	24
+Pieve Vecchia	566	1547	4	10
+Velo	774	2566	4	24
+Cremignane	650	1018	4	10
+Ancignano	662	2630	4	24
+Vigalfo	196	282	4	10
+Gaggio	745	256	4	10
+Colla-Muggiasca	983	623	4	10
+Vignola	1088	275	4	10
+Canton Madonna	423	2766	4	24
+Lomaniga	703	358	4	10
+Pratolongo	709	514	4	10
+Crebbio	913	334	4	10
+Coriano	276	2288	4	24
+Dosso-Ville	753	1274	4	10
+Beverare	133	2945	4	24
+Ceredello	592	1785	4	24
+Villaraspa	718	2626	4	24
+Camazzole	647	2699	4	24
+Mirabello	150	614	4	10
+Treschè Conca	839	2429	4	24
+Gallese	224	2332	4	24
+Sarmego	500	2674	4	24
+Rizzolaga-Campolongo	1149	2272	4	19
+Bargnano	431	1038	4	10
+Cascine Calderari	231	127	4	10
+Facen-Travagola	1029	2863	4	24
+Sant'Anna Morosina	603	2836	4	24
+Mignete	394	431	4	10
+Villanuova	442	867	4	10
+Cadipietra	1996	2980	4	19
+Covelo	979	2070	4	19
+Sirta	1158	661	4	10
+San Zenone	642	1147	4	10
+Sachet	1370	2931	4	24
+Canneto	51	281	4	10
+San Genesio	1658	2925	4	19
+Mornico	11	209	4	10
+Santa Maria dei Sabbioni	244	839	4	10
+Moscheri	869	2074	4	19
+Villa d'Oneta	871	819	4	10
+Lemna	858	160	4	10
+Caines	1698	2171	4	19
+San Rocco	9	162	4	10
+Cedessano	689	1434	4	10
+Meiern	1565	1783	4	19
+Fontanafredda	292	2662	4	24
+Don	1221	2956	4	24
+Aurogna	1171	355	4	10
+Servo	1058	2787	4	24
+Longhi	907	2311	4	24
+Longomoso	1544	2468	4	19
+Centrale	1161	2303	4	19
+Serone	1156	582	3	10
+Ghiaie	682	581	5	10
+Sciaves	1769	2666	4	19
+Verano	1604	2226	4	19
+Sant'Orsola	1109	2302	4	19
+Ponte di Nanto	424	2594	5	24
+San Lorenzo di Rovetta	880	975	5	10
+Canove di Roana	864	2473	5	24
+Poggiridenti Piano	1170	927	5	10
+Pie' Falcade	1357	2872	5	24
+Via Pastrengo	476	1829	5	24
+Baruchella	66	2452	5	24
+Castelbello	1629	1907	5	19
+Cerete Basso	860	993	5	10
+Pozzaglio	200	1053	5	10
+Cantù Asnago	717	99	5	10
+Ossimo Inferiore	943	1236	5	10
+Ubiale	783	617	5	10
+Demo	1087	1341	5	10
+Bivio Cava Manara	142	121	5	10
+Villa	1331	484	5	10
+Paderno	828	2856	5	24
+Botta	832	533	5	10
+Velo	790	2367	5	24
+Cascina Valle-Stazione di Carimate	695	111	4	10
+Vilminore	998	1095	4	10
+Roverchiaretta	258	2261	4	24
+San Fidenzio	216	2518	4	24
+Ramon-Campagna	710	2836	4	24
+Ponte di Castegnero	437	2601	4	24
+Madonna di Dossobuono	410	1930	4	24
+Villa di Molvena	727	2625	4	24
+San Biagio	588	1463	4	10
+Masi di Cavalese	1282	2484	4	19
+Cortenuova di Sopra	544	781	4	10
+Meano	1125	2118	5	19
+Preara-Moraro-Levà Nord	680	2543	5	24
+Codiverno	476	2946	5	24
+Gazzolo-Volpino	375	2313	5	24
+Villanova del Ghebbo Canton	59	2643	5	24
+Molinetto	494	1359	6	10
+Due Carrare	292	2824	5	24
+Muzza di Cornegliano Laudense	285	472	5	10
+Poasco-Sorigherio	403	231	5	10
+Vago	420	2130	6	24
+Ca' Morosini	113	2619	0	24
+Dimaro-Folgarida	1332	1872	0	19
+Campo dei Fiori	551	199	0	10
+Sant'Eufemia della Fonte	521	1283	5	10
+Santa Caterina D'este	196	2621	5	24
+Setteville	921	2931	6	24
+Via Monti Lessini	435	2042	0	24
+Vaduz	2142	522	6	23
+Triesenberg	2118	542	5	21
+Triesen	2108	528	6	20
+Schellenberg	2231	547	5	16
+Schaan	2165	509	6	15
+Ruggell	2238	525	5	13
+Planken	2185	544	4	12
+Nendeln	2198	543	5	6
+Mauren	2218	544	6	11
+Gamprin	2220	509	5	7
+Eschen	2211	522	6	6
+Bendern	2212	507	5	7
+Balzers	2067	504	6	3
+Mäls	2061	496	5	3

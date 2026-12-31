@@ -1,0 +1,5 @@
+Baja California	Baja California Sur
+Bahía Tortugas	691	2105	5	1
+Guerrero Negro	960	2944	6	1
+Bahía Asunción	142	2704	5	1
+El Morro	1043	1813	4	0

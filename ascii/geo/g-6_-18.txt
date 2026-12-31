@@ -1,0 +1,34 @@
+Goiás	Mato Grosso
+Torixoreu	1801	1444	6	1
+Tesouro	1921	447	5	1
+Alto Taquari	164	718	6	1
+Santa Rita do Araguaia	674	795	6	0
+Ribeirãozinho	1511	1306	5	1
+Piranhas	1573	2178	6	0
+Montividiu	556	2825	6	0
+Mineiros	431	1449	7	0
+Jataí	121	2278	8	0
+Iporá	1558	2882	7	0
+Guiratinga	1655	238	6	1
+General Carneiro	2289	1245	6	1
+Diorama	1766	2744	5	0
+Caiapônia	1043	2190	6	0
+Britânia	2759	2839	6	0
+Bom Jardim de Goiás	1790	1828	6	0
+Barra do Garças	2110	1743	7	1
+Baliza	1804	1455	5	0
+Araguainha	1144	968	5	1
+Araguaiana	2266	2169	5	1
+Aragarças	2102	1749	7	0
+Amorinópolis	1381	2906	5	0
+Alto Garças	1056	472	6	1
+Alto Araguaia	685	785	6	1
+Arenópolis	1614	2440	5	0
+Doverlândia	1280	1681	6	0
+Montes Claros de Goiás	1992	2603	6	0
+Palestina de Goiás	1267	2468	5	0
+Perolândia	471	1936	5	0
+Ponte Branca	1236	1167	5	1
+Portelândia	646	1321	5	0
+Santa Fé de Goiás	2231	2894	6	0
+Pontal do Araguaia	2093	1743	6	1

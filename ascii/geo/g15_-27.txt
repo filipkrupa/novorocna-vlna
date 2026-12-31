@@ -1,0 +1,30 @@
+Ontario	Quebec
+Bracebridge	33	1684	6	0
+Burk's Falls	617	1600	5	0
+Cache Bay	1367	1017	4	0
+Callander	1217	1634	6	0
+Capreol	1706	79	5	0
+Englehart	2824	1126	5	0
+Saint-Édouard-de-Fabre	2200	1634	4	1
+Greater Sudbury	1490	10	8	0
+Haileybury	2449	1363	5	0
+Huntsville	333	1784	7	0
+Markstay-Warren	1467	517	5	0
+Mattawa	1317	2300	5	0
+North Bay	1317	1534	7	0
+Notre-Dame-du-Lac	1750	1950	5	1
+Parry Sound	347	965	6	0
+Powassan	1033	1650	5	0
+Saint-Bruno-de-Guigues	2467	1567	5	1
+Saint-Isidore	2433	1700	5	1
+South River	833	1617	5	0
+Sturgeon Falls	1367	1084	6	0
+Sundridge	767	1600	5	0
+Témiscaming	1721	1903	5	1
+Temiskaming Shores	2494	1285	6	0
+Ville-Marie	2333	1567	5	1
+West Nipissing	1372	1075	6	0
+Valley East	1645	3	6	0
+Haliburton Village	49	2491	5	0
+United Townships of Dysart, Dudley, Harcourt, Gu	200	2583	6	0
+Evanturel	2768	1175	4	0

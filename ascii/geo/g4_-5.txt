@@ -1,0 +1,91 @@
+	Bafatá	Boké Region	Central River	Gabú	Guidimaka	Kaffrine	Kedougou	Kolda	Labé Region	Tambacounda	Upper River
+Wassu	1691	121	5	3
+Walliba Kunda	1367	983	4	11
+Tuba-Wuli	1433	750	4	11
+Tuba Koto	1633	100	4	3
+Tuba	1467	317	4	3
+Sutukoba	1500	983	5	11
+Sun Kunda	1383	1150	5	11
+Sulolor	1450	333	5	3
+Sukuta	1617	83	5	3
+Sudowol	1367	1033	5	11
+Saruja	1550	83	5	3
+Sanunding	1283	883	5	11
+Sabi	1233	800	6	11
+Perai	1383	967	5	11
+Nyamanari	1333	1133	5	11
+Mara Magai	1517	83	4	3
+Madina Tunjang	1433	250	5	3
+Madina	1700	117	5	3
+Madiana	1517	467	6	3
+Kunting	1533	333	5	3
+Kuntaur	1671	110	5	3
+Kumbija	1267	817	5	11
+Kulari	1400	917	6	11
+Koina	1483	1133	6	11
+Kerewan	1367	783	4	11
+Kass Wollof	1783	67	5	3
+Jakhaly	1550	33	5	3
+Jakaba	1650	117	5	3
+Jababa	1367	633	4	11
+Gunjur Kuta	1533	883	5	11
+Giroba Kunda	1300	800	4	11
+Janjanbureh	1540	236	6	3
+Garawol	1417	1050	6	11
+Gambissar	1317	1050	6	11
+Galleh Manda	1433	217	5	3
+Farato	1400	783	6	11
+Dobbo	1467	367	5	3
+Dingirie	1767	83	4	3
+Diabugu Basilla	1333	1050	5	11
+Diabugu	1383	600	5	11
+Denton	1500	67	5	3
+Demba Kunda	1250	733	6	11
+Daba Kunda	1317	700	5	11
+Cha Kunda	1383	467	4	3
+Brikama Nding	1533	67	5	3
+Brikama Ba	1533	67	6	3
+Brifu	1500	1067	5	11
+Basse Santa Su	1310	786	6	11
+Banto Nding	1467	917	5	11
+Bansang	1433	350	6	3
+Bani	1550	267	4	3
+Bakadagy	1300	617	5	11
+Badja Kunda	1467	950	6	11
+Badari	1333	900	4	11
+Alohungari	1317	767	6	11
+Youkounkoun	531	1878	6	2
+Mali	79	2702	6	9
+Koundara	483	1700	7	2
+Kamabi	400	1583	6	2
+Foula Mori	167	1150	0	2
+Sonaco	400	517	5	4
+Pirada	663	846	5	4
+Pitche	323	1047	6	4
+Jabicunda	317	450	6	0
+Gabú	280	778	7	4
+Contuboel	391	429	6	1
+Bambadinca	23	139	6	1
+Bafatá	166	338	7	1
+Diogountourou	2770	2749	6	5
+Diaguily	2848	2607	6	5
+Vélingara	1150	883	7	8
+Tambacounda	1771	1333	8	10
+Sélikénié	700	267	5	8
+Salémata	629	2183	6	7
+Pata	1433	50	5	8
+Médina-Yorofoula	1300	283	5	8
+Médina Gounas	1136	1244	7	8
+Malèm Niani	1933	700	5	10
+Kounkané	933	917	6	8
+Koungneul Sossé	1967	183	7	6
+Koungheul	1983	200	7	6
+Koumpentoum	1983	433	6	10
+Kotiari	1900	1550	6	10
+Kolda	894	59	8	8
+Kidira	2457	2783	6	10
+Kédougou	556	2819	7	7
+Goudiry	2181	2282	6	10
+Diaoubé	917	833	7	8
+Dabo	883	517	6	8
+Bakel	2902	2541	6	10

@@ -1,0 +1,7 @@
+Gao	Mopti	Tombouctou
+Gourma Rharous	1878	1077	0	2
+Gao	1272	2955	8	0
+Douentza	6	48	7	1
+Bourem	1955	2651	7	0
+I-n-Tillit	546	2539	7	0
+Tessit	217	2700	6	0

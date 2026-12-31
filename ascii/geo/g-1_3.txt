@@ -1,0 +1,18 @@
+Moyen-Ogooué	Ngouni	Niari	Nyanga	Ogooué-Ivindo	Ogooué-Maritime
+Nyanga	86	2888	0	2
+Tsogni	196	1161	6	3
+Tchibanga	67	1982	7	3
+Oyam	2800	1683	7	0
+Omboué	1425	262	5	5
+Ndendé	599	2358	6	1
+Ndjolé	2822	1765	6	0
+Mouila	1132	2056	7	1
+Moabi	578	2001	6	3
+Mimongo	1380	2607	5	1
+Mbigou	1100	2906	6	1
+Makanda	1046	1977	5	1
+Lébamba	788	2470	6	1
+Lambaréné	2300	1241	7	0
+Gamba	350	1000	6	5
+Fougamou	1785	1584	6	1
+Booué	2908	2938	6	4

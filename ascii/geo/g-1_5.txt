@@ -1,0 +1,14 @@
+Cuvette	Mai-Ndombe	Plateaux	Équateur
+Nioki	280	2690	7	1
+Lukolela	1940	2182	6	3
+Bolobo	842	1232	7	1
+Tchikapika	1736	1180	5	0
+Owando	2518	900	7	0
+Olombo	1735	900	6	2
+Ngo	513	756	6	2
+Mossaka	1780	1799	7	0
+Loukoléla	1962	2114	6	0
+Gamboma	1124	864	7	2
+Boundji	1974	359	6	0
+Boko	2577	748	5	0
+Oyo	1835	970	7	0

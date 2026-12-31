@@ -1,0 +1,33 @@
+Hokkaido
+Setana	451	1851	6	0
+Okushiri	172	1512	5	0
+Yakumo	254	2269	6	0
+Toyoura	573	2708	6	0
+Tōyako-onsemmachi	567	2817	6	0
+Tomari	1067	2500	5	0
+Suttsu	788	2226	5	0
+Sōbetsu	556	2886	5	0
+Furubira	1273	2637	5	0
+Shikabe	30	2823	6	0
+Rusutsu	734	2873	5	0
+Rebun	574	2601	5	0
+Rankoshimachi	809	2539	6	0
+Oshamambe	509	2377	6	0
+Niki	1150	2767	6	0
+Nagatoyomachi	700	2062	5	0
+Muroran	317	2988	7	0
+Higashimorichō	110	2599	6	0
+Yoichi	1204	2770	6	0
+Makkari	758	2803	5	0
+Kyōgoku	863	2906	5	0
+Kutchan	901	2741	6	0
+Kuromatsunai	668	2306	5	0
+Kozawa	971	2679	6	0
+Kimobetsu	790	2935	5	0
+Kamoenai	1138	2434	5	0
+Iwanai	974	2509	6	0
+Imagane	423	2009	6	0
+Funama	1290	2601	5	0
+Date	468	2868	7	0
+Akaigawa	1083	2817	5	0
+Niseko Town	779	2669	6	0

@@ -1,0 +1,15 @@
+São Paulo
+Sete Barras	2612	74	6	0
+Registro	2512	156	7	0
+Praia Grande	2994	1597	8	0
+Peruíbe	2680	1002	7	0
+Pedro de Toledo	2725	767	6	0
+Pariquera-Açu	2285	119	6	0
+Mongaguá	2907	1379	7	0
+Miracatu	2719	540	7	0
+Juquiá	2679	365	6	0
+Itariri	2711	826	6	0
+Itanhaém	2817	1211	8	0
+Iguape	2292	445	7	0
+Cananéia	1985	73	6	0
+Ilha Comprida	2259	460	6	0

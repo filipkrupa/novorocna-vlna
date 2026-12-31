@@ -1,0 +1,20 @@
+Reunion
+Vincendo	2629	1670	6	0
+Les Trois-Bassins	2900	1300	6	0
+Salazie	2973	1539	6	0
+Saint-Pierre	2661	1478	7	0
+Saint-Philippe	2639	1768	6	0
+Saint-Paul	2990	1271	8	0
+Saint-Louis	2714	1411	7	0
+Saint-Leu	2829	1288	7	0
+Saint-Joseph	2622	1617	7	0
+Sainte-Rose	2871	1796	6	0
+Saint-Benoît	2962	1715	7	0
+Petite-Île	2647	1564	6	0
+Le Tampon	2723	1518	7	0
+Les Avirons	2759	1337	6	0
+La Plaine-des-Palmistes	2866	1628	6	0
+L'Étang-Salé	2750	1383	6	0
+Entre-Deux	2767	1467	6	0
+Cilaos	2864	1472	6	0
+Piton Saint-Leu	2780	1315	7	0

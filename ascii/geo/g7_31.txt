@@ -1,0 +1,32 @@
+Chin State	Magway	Mandalay Region	Mizoram	Sagaing Region
+North Vanlaiphai	2132	65	5	3
+Ngūr	2538	373	7	3
+Khawhai	2378	128	5	3
+Khawzawl	2518	189	6	3
+Biate	2249	121	5	3
+Bualpui NG ?E?	1518	42	5	3
+Sangau ?E?	1741	57	5	3
+Ye-u	1767	2428	7	4
+Yesagyo	632	2246	7	1
+Webula	2017	917	5	0
+Ta Dar U	420	2876	5	2
+Shwebo	1569	2698	7	4
+Sagaing	879	2980	7	4
+Pakokku	335	2084	8	1
+Nyaung-U	201	1908	7	2
+Myingyan	460	2388	8	2
+Monywa	1109	2136	8	4
+Mawlaik	2643	1405	7	4
+Kyi	696	2374	5	2
+Kyaw	928	1358	5	1
+Kanbalu	2203	2517	7	4
+Kalewa	2198	1302	6	4
+Kalemyo	2190	1064	8	4
+In Gyin Thay Taw	42	2453	5	2
+Ingongyi	2045	1429	5	4
+Hakha	1645	611	7	0
+Falam	1913	678	6	0
+Darling	1110	201	4	0
+Tedim	2376	654	6	0
+Cangva	1268	839	5	0
+Pan Set	2049	1715	5	4

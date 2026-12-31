@@ -1,0 +1,9 @@
+Amazonas
+Urucará	464	2240	6	0
+Silves	161	1791	6	0
+Itapiranga	251	1978	6	0
+Guajará	33	2333	6	0
+Barreirinha	207	2930	7	0
+São Sebastião do Uatumã	435	2127	6	0
+Boa Vista do Ramos	30	2413	0	0
+Rio Preto da Eva	302	298	7	0

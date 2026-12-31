@@ -1,0 +1,36 @@
+Krabi	Phang Nga	Phuket	Surat Thani
+Ban Talat Yai	1885	2400	7	2
+Ban Talat Nua	1885	2386	7	2
+Thap Put	2516	2640	0	1
+Thalang	2032	2334	0	2
+Thai Mueang	2399	2261	0	1
+Takua Thung	2384	2451	0	1
+Takua Pa	2870	2344	7	1
+Plai Phraya	2533	2864	0	0
+Phuket	1891	2398	7	2
+Phanom	2855	2813	0	3
+Phang Nga	2451	2530	6	1
+Krabi	2073	2911	7	0
+Ko Yao	2110	2592	0	1
+Kathu	1918	2333	7	2
+Kapong	2697	2409	0	1
+Ban Ko Sire	1887	2426	7	2
+Rawai	1780	2325	6	2
+Ban Phru Nai	1955	2590	6	1
+Nuea Khlong	2071	2999	6	0
+Ban Mai Khao	2127	2307	6	2
+Ban Ko Kaeo	1936	2397	6	2
+Ban Khao Lak	2615	2240	5	1
+Ban Kata	1821	2307	6	2
+Ban Karon	1848	2299	6	2
+Ban Kamala	1955	2283	7	2
+Ban Ao Nang	2046	2810	6	0
+Ao Luek	2378	2721	6	0
+Wichit	1889	2385	7	2
+Patong	1896	2297	6	2
+Ban Chalong	1845	2339	6	2
+Ban Ratsada	1910	2402	7	2
+Mueang Phuket	1863	2364	0	2
+Phi Phi Don	1740	2772	5	0
+Nai Harn	1779	2307	6	2
+Ban Takhun	2904	2885	0	3

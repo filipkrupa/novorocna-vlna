@@ -1,0 +1,10 @@
+East Sepik Province	Enga Province	Hela Province	Sandaun Province	Western Province
+Wewak	2450	2632	6	0
+Wabag	509	2722	6	1
+Tari	155	1947	6	2
+Porgera	537	2148	5	1
+Olsobip	613	517	5	4
+Laiagam	669	2791	5	1
+Ambunti	1783	1818	5	0
+Aitape	2863	1349	6	3
+Tabubil	726	229	6	4

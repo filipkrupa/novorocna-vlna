@@ -1,0 +1,5 @@
+Morobe Province	Oro Province	West New Britain Province
+Popondetta	235	1233	7	1
+Kokoda	122	736	6	1
+Kandrian	2793	2547	5	2
+Finschhafen	2396	848	5	0

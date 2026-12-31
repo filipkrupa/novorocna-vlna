@@ -1,0 +1,72 @@
+Florida	Grand Cay
+Grand Cay	220	2672	4	1
+Buckhead Ridge	130	106	5	0
+Cape Canaveral	1406	395	6	0
+Cocoa	1386	258	6	0
+Cocoa Beach	1321	391	6	0
+Cypress Quarters	252	186	5	0
+Daytona Beach Shores	2176	17	6	0
+Edgewater	1989	98	7	0
+Fellsmere	768	399	6	0
+Florida Ridge	580	613	6	0
+Fort Pierce	447	674	7	0
+Gifford	675	591	6	0
+Glencoe	2026	28	5	0
+Hobe Sound	59	864	6	0
+Indialantic	1089	434	5	0
+Indian Harbour Beach	1149	412	6	0
+Indian River Estates	364	690	6	0
+Indian River Shores	717	616	6	0
+Indiantown	27	514	6	0
+Jensen Beach	254	770	6	0
+June Park	1072	320	6	0
+Jupiter Island	31	899	5	0
+Lakewood Park	543	598	6	0
+Malabar	1004	434	5	0
+Melbourne	1084	392	7	0
+Melbourne Beach	1068	440	5	0
+Melbourne Village	1085	334	4	0
+Merritt Island	1359	310	7	0
+Micco	881	500	6	0
+Mims	1665	155	6	0
+New Smyrna Beach	2026	73	7	0
+North River Shores	218	730	5	0
+Oak Hill	1864	145	5	0
+Okeechobee	244	170	6	0
+Palm Bay	1034	411	8	0
+Palm City	168	734	7	0
+Palm Shores	1184	347	5	0
+Ponce Inlet	2096	63	5	0
+Port Orange	2138	4	7	0
+Port Saint John	1477	211	6	0
+Port Saint Lucie	294	650	8	0
+Port Salerno	144	799	6	0
+Rio	219	761	5	0
+River Park	314	653	6	0
+Rockledge	1351	275	7	0
+Roseland	836	507	5	0
+Saint Lucie	489	660	4	0
+Satellite Beach	1176	410	6	0
+Sebastian	816	529	7	0
+Sewall's Point	199	798	5	0
+Sharpes	1432	240	5	0
+South Beach	591	656	5	0
+South Patrick Shores	1202	391	6	0
+Stuart	198	747	6	0
+Taylor Creek	217	210	6	0
+Titusville	1612	192	7	0
+Vero Beach	639	603	6	0
+Wabasso	748	564	4	0
+Wabasso Beach	765	601	5	0
+West Melbourne	1072	347	7	0
+West Vero Corridor	638	514	6	0
+White City	374	666	5	0
+Winter Beach	719	579	5	0
+Grant-Valkaria	940	429	6	0
+Fort Pierce North	474	641	6	0
+Fort Pierce South	410	645	6	0
+Hutchinson Island South	299	780	6	0
+Cocoa West	1359	229	6	0
+Vero Beach South	616	587	7	0
+Viera East	1262	286	6	0
+Viera West	1245	266	6	0

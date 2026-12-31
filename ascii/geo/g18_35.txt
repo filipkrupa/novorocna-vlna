@@ -1,0 +1,7 @@
+Irkutsk Oblast
+Zvëzdnyy	2749	1480	5	0
+Zhigalovo	810	159	6	0
+Ust’-Kut	2798	787	7	0
+Magistral’nyy	2171	2442	6	0
+Kazachinskoye	2272	2582	5	0
+Yantal’	2847	254	5	0

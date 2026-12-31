@@ -1,0 +1,9 @@
+Arkhangelskaya	Karelia
+Segezha	745	1316	7	1
+Nadvoitsy	889	1258	6	1
+Solovetsky	2025	2710	5	0
+Kem’	1957	1592	6	1
+Engozero	2788	937	4	1
+Belomorsk	1530	1763	6	1
+Ambarnyy	2898	715	5	1
+Rabocheostrovsk	1985	1776	5	1

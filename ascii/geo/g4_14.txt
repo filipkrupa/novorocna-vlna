@@ -1,0 +1,111 @@
+Aden	Al Bayda	Al Hudaydah	Aḑ Ḑāli‘	Dhamār	Ibb Governorate	Laḩij	Ma’rib	Obock	Raymah	Southern Red Sea	Tadjourah	Ta‘izz
+Khôr Angar	387	1335	5	8
+Dorra	150	476	5	11
+Alaïli Ḏaḏḏa‘	422	896	5	8
+Waddi	354	926	5	8
+Egahlou	125	937	5	8
+Assab	1009	739	7	10
+Ḑawrān	1774	2442	0	3
+Najd al Jamā‘ī	1916	2324	0	5
+Z̧almah al ‘Ulyā	2102	2094	0	5
+Sūq ar Rubū‘	2512	2015	0	4
+Ash Shuqayrah	1135	1786	0	12
+Al Masālīyah	1532	1996	0	12
+Ar Rawnah	1756	1803	0	12
+Ar Ramādī	1956	1785	0	5
+Al Aḩad	2258	1642	0	4
+Aḑ Ḑil‘	2672	1818	0	9
+Zarājah	2867	2379	0	4
+Zabīd	2195	1315	7	2
+Yufrus	1455	1947	0	12
+Yarīm	2298	2378	7	5
+Dhī Jalāl	1624	2708	0	3
+‘Ubāl	2988	1544	0	2
+Taiz	1580	2021	9	12
+Riḩāb	2228	2188	0	5
+Radā‘	2415	2837	0	1
+Qa‘ţabah	1855	2706	0	3
+Al Musaymīr	1444	2615	1	6
+Markaz Mudhaykirah	1890	1969	0	5
+Mawza‘	1268	1510	0	12
+Māwiyah	1583	2348	0	12
+Milāḩ	2416	2786	0	1
+Ma‘bar	2794	2294	0	4
+Laḩij	1057	2882	7	6
+Juban	2012	2875	0	3
+Jiblah	1922	2147	0	5
+Ibb	1967	2183	9	5
+Ḩays	1932	1483	0	2
+Ḩayfān	1318	2280	0	12
+Ḩammām ‘Alī	2664	2148	0	4
+Ḩabīl al Jabr	1604	2986	0	6
+Al Ḩabīlayn	1520	2851	0	6
+Dhubāb	943	1410	0	12
+Dhī as Sufāl	1834	2115	7	5
+Dhamār	2543	2405	8	4
+Ḑawrān ad Daydah	2739	2207	0	4
+Dār an Nāşir	1557	2015	0	12
+Bayt al Faqīh	2516	1324	7	2
+Al ‘Awābil	1838	2864	0	3
+At Turbah	1213	2124	0	12
+At Tuḩaytā’	2184	1226	0	2
+At Tawāhī	785	2980	0	0
+As Sayyānī	1843	2174	0	5
+As Saddah	2122	2421	0	5
+Ash Shaykh ‘Uthmān	877	2993	0	0
+Ash Shaţţ	894	2036	0	6
+An Nādirah	2096	2476	0	5
+Al ‘Udayn	1969	1997	0	5
+Mocha	1318	1250	6	12
+Al Misrākh	1461	2020	0	12
+Al Milāḩ	1426	2826	0	6
+Markaz al Marīr	1982	1595	0	2
+Al Marāwi‘ah	2831	1154	0	2
+Al Manşūrīyah	2686	1299	0	2
+Al Manşūrah	860	2982	0	0
+Al Makhādir	2122	2198	0	5
+Al Madu	1857	2818	5	3
+Kirsh	1365	2490	0	6
+Al Khawkhah	1807	1249	0	2
+Al Jarrāḩī	2133	1388	0	2
+Al Ḩusayn	1792	2769	0	3
+Al Ḩudaydah	2798	955	9	2
+Al Burayqah	739	2884	0	0
+Ad Durayhimī	2637	1055	0	2
+Ad Dimnah	1454	2182	0	12
+Ad Dann	2352	1853	0	4
+Aḑ Ḑāli‘	1696	2731	6	3
+Markaz Bilād aţ Ţa‘ām	2834	1536	0	9
+Al Jum‘ah	2738	1965	0	4
+Al Ḩadīyah	2526	1570	0	9
+Kusmah	2582	1637	0	9
+Al Jabīn	2704	1599	0	9
+Riqāb	2886	1465	0	2
+As Sukhnah	2794	1436	0	2
+Al Nashmah	1390	1968	0	12
+Ar Rubū‘	1780	1869	0	12
+Maqbanah	1664	1687	0	12
+Z̧abah	2491	2131	0	4
+Ar Riḑā’ī	2017	2394	0	5
+Al Mayfa’ah	2464	2549	0	4
+Ar Raḑmah	2220	2587	0	5
+Ḩammām Damt	2090	2670	0	3
+Zakhim	2295	2685	0	1
+Ţawr al Bāḩah	1182	2300	0	6
+Al ‘Ayn	1330	2092	0	12
+Qaryat Al kudshi al Ra'inah	1691	1872	5	12
+Qaryat ad Da‘īs	1988	2275	0	5
+Ḩazm al ‘Udayn	2027	2005	0	5
+Raḩabah	2895	2989	0	7
+Al ‘Aqabah	2272	2787	0	1
+Al Qurayshīyah	2512	2854	0	1
+Ḩawrah	1358	2146	0	12
+Ḩadādah	1175	2275	0	6
+Ḩabīl ar Raydah	1644	2851	0	6
+Aş Şalw	1329	2217	0	12
+Al-Medy Village, قرية المدي	2402	1792	5	4
+Village of ALAMRAH	1743	1730	6	12
+Al Qabyal	1237	2406	5	6
+Najd Al Tha'ub	1222	2412	5	6
+Al Madakisha	1237	2406	6	6
+Al-Shabatayn	1737	2639	4	3

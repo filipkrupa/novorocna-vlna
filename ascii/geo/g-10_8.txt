@@ -1,0 +1,50 @@
+Free State	North West	Northern Cape
+Wolmaransstad	2803	1983	7	1
+Witpoort	2828	2127	5	1
+Wesselsbron	2145	2366	7	0
+Welkom	2023	2735	8	0
+Warrenton	1886	848	6	2
+Virginia	1896	2866	8	0
+Viljoenskroon	2792	2949	7	0
+Verkeerdevlei	1167	2778	5	0
+Theunissen	1589	2701	7	0
+Thaba Nchu	791	2839	7	0
+Taung	2469	787	0	1
+Schweizer-Reneke	2811	1329	7	1
+Ritchie	962	603	6	2
+Reddersburg	347	2168	6	0
+Petrusburg	884	1414	6	0
+Pampierstad	2217	688	7	2
+Orania	186	412	5	2
+Odendaalsrus	2126	2691	7	0
+Makwassie	2684	1995	6	1
+Luckhoff	250	788	6	0
+Leeudoringstad	2763	2235	6	1
+Kutloanong	2167	2750	7	0
+Koffiefontein	593	1003	6	0
+Kimberley	1268	762	8	2
+Jan Kempdorp	2078	831	6	1
+Jagersfontein	239	1427	6	0
+Jacobsdal	872	774	6	0
+Hopetown	375	85	0	2
+Hoopstad	2167	1908	6	0
+Hertzogville	1872	1504	6	0
+Hartswater	2250	797	0	2
+Glaudina	2963	1630	5	1
+Fauresmith	251	1315	6	0
+Edenburg	263	1936	6	0
+Dewetsdorp	417	2665	6	0
+Dealesville	1325	1767	6	0
+Christiana	2086	1161	7	1
+Bultfontein	1712	2150	7	0
+Winnie Mandela	1300	2458	6	0
+Botshabelo	733	2726	8	0
+Bothaville	2611	2617	7	0
+Boshof	1461	1240	6	0
+Bloemhof	2353	1607	7	1
+Bloemfontein	879	2214	9	0
+Barkly West	1465	522	6	2
+Amalia	2752	1046	6	1
+Allanridge	2246	2644	7	0
+Ikgomotseng	1265	2108	6	0
+Boipelo	2435	185	6	1

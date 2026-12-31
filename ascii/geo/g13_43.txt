@@ -1,0 +1,14 @@
+North Hamgyong
+Yŏnsa-ŭp	2908	11	7	0
+Sŭngam-nodongjagu	2670	669	6	0
+Ŏrang	2448	656	7	0
+Ranam	2714	684	7	0
+Hwasŏng	2256	493	7	0
+Myŏngch’ŏn	2071	429	7	0
+Kyŏngsŏng	2588	606	7	0
+Kilju	1964	328	7	0
+Hwadae	1838	497	7	0
+Hoemul-li	2434	670	6	0
+Hau-ri	2201	470	6	0
+Chongjin	2796	776	8	0
+Myŏnggan-dong	2137	495	7	0

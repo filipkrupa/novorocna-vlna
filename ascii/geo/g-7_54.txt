@@ -1,0 +1,9 @@
+North Province
+Wala	1288	1647	5	0
+Voh	33	2700	5	0
+Poum	767	2017	5	0
+Pouébo	608	2579	5	0
+Ouégoa	650	2433	5	0
+Koumac	433	2283	5	0
+Kaala-Gomén	333	2400	5	0
+Hienghène	317	2933	5	0

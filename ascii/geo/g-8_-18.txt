@@ -1,0 +1,191 @@
+Mato Grosso do Sul	Paraná	São Paulo
+Santa Rita do Pardo	2698	1171	0	0
+Xambrê	264	510	6	1
+Uniflor	913	1843	5	1
+Umuarama	234	675	8	1
+Tupi Paulista	2619	2429	6	2
+Tuneiras do Oeste	129	1124	6	1
+Terra Rica	1274	1380	6	1
+Terra Boa	232	1556	6	1
+Teodoro Sampaio	1468	1833	7	2
+Tarabai	1698	2441	6	2
+Tapejara	267	1127	6	1
+Tamboara	800	1500	6	1
+Tamarana	277	2903	6	1
+Taciba	1610	2715	6	2
+Sertanópolis	941	2964	6	1
+Sarandi	556	2126	8	1
+São Tomé	462	1409	6	1
+São Pedro do Ivaí	135	2144	6	1
+São Jorge do Ivaí	567	1707	6	1
+São João do Pau d'Alho	2732	2334	5	2
+São João do Caiuá	1148	1663	6	1
+São João do Ivaí	6	2181	6	1
+São Carlos do Ivaí	685	1524	6	1
+Santo Inácio	1302	2206	6	1
+Santo Expedito	2149	2608	5	2
+Santo Antônio do Caiuá	1265	1658	5	1
+Santa Mercedes	2649	2245	5	2
+Santa Isabel do Ivaí	997	803	6	1
+Santa Inês	1363	2097	5	1
+Santa Fé	962	2195	6	1
+Santa Cruz de Monte Castelo	1047	703	6	1
+Sandovalina	1544	2237	5	2
+Sabáudia	683	2447	6	1
+Rondon	589	1239	6	1
+Rolândia	690	2631	7	1
+Rio Bom	238	2589	5	1
+Ribeirão dos Índios	2162	2398	5	2
+Regente Feijó	1779	2697	7	2
+Quinta do Sol	148	1870	6	1
+Querência do Norte	916	516	6	1
+Primeiro de Maio	1149	2972	6	1
+Presidente Venceslau	2124	2156	7	2
+Presidente Prudente	1874	2611	8	2
+Presidente Epitácio	2237	1884	7	2
+Presidente Bernardes	1994	2447	6	2
+Pracinha	2149	2913	5	2
+Porto Rico	1228	733	5	1
+Euclides da Cunha Paulista	1443	1410	6	2
+Pôrto Barra do Ivinheima	1033	333	6	0
+Angélica	1840	228	0	0
+Porecatu	1244	2621	6	1
+Planaltina do Paraná	977	1084	6	1
+Pitangueiras	769	2414	5	1
+Pirapozinho	1725	2500	7	2
+Piquerobi	2111	2269	5	2
+Perobal	104	590	6	1
+Pérola	195	316	6	1
+Peabiru	87	1657	6	1
+Paulicéia	2682	2169	6	2
+Paranavaí	927	1535	7	1
+Paranapoema	1345	1914	5	1
+Paranacity	1070	1849	6	1
+Paraíso do Norte	719	1398	6	1
+Panorama	2644	2140	6	2
+Paiçandu	543	1951	7	1
+Pacaembu	2438	2739	6	2
+Ouro Verde	2511	2300	6	2
+Ourizona	595	1801	5	1
+Nova Londrina	1234	1015	6	1
+Nova Independência	2896	2510	6	2
+Nova Guataporanga	2666	2356	5	2
+Nova Esperança	816	1795	7	1
+Nova Aliança do Ivaí	823	1398	5	1
+Nossa Senhora das Graças	1086	2206	5	1
+Narandiba	1593	2476	6	2
+Nantes	1379	2763	5	2
+Munhoz de Melo	852	2226	6	1
+Monte Castelo	2701	2431	6	2
+Mirante do Paranapanema	1708	2094	6	2
+Mirandópolis	2866	2898	7	2
+Mirador	742	1224	5	1
+Marumbi	294	2361	6	1
+Martinópolis	1854	2829	7	2
+Maringá	575	2061	8	1
+Marilena	1264	960	6	1
+Marilândia do Sul	255	2692	6	1
+Mariápolis	2201	2819	5	2
+Marialva	515	2208	7	1
+Maria Helena	384	795	6	1
+Marabá Paulista	1892	2038	6	2
+Mandaguari	479	2318	7	1
+Mandaguaçu	653	1905	7	1
+Lupionópolis	1245	2343	6	1
+Lucélia	2280	2981	7	2
+Londrina	690	2837	9	1
+Lobato	992	2049	6	1
+Loanda	1077	863	7	1
+Lavínia	2832	2960	6	2
+Kaloré	176	2332	6	1
+Jussara	379	1531	6	1
+Junqueirópolis	2485	2566	7	2
+Japurá	530	1447	6	1
+Jandaia do Sul	397	2357	7	1
+Jaguapitã	887	2468	6	1
+Ivatuba	381	1779	5	1
+Ivinhema	1699	171	0	0
+Itaúna do Sul	1269	1113	5	1
+Itambé	339	2010	6	1
+Itaguajé	1382	2034	6	1
+Presidente Castelo Branco	722	1846	6	1
+Irapuru	2429	2655	6	2
+Indianópolis	524	1304	6	1
+Indiana	1826	2748	6	2
+Inajá	1251	1802	5	1
+Iguaraçu	803	2172	6	1
+Iepê	1339	2924	6	2
+Icaraíma	604	386	6	1
+Ibiporã	731	2952	7	1
+Guaraci	1027	2350	6	1
+Guaraçaí	2972	2793	6	2
+Guaporema	657	1221	5	1
+Guairaçá	1066	1314	6	1
+Flórida Paulista	2385	2828	6	2
+Flórida	913	2046	5	1
+Florestópolis	1137	2613	6	1
+Floresta	389	1918	6	1
+Flora Rica	2324	2616	5	2
+Floraí	683	1696	6	1
+Fênix	84	2021	6	1
+Estrela do Norte	1512	2340	5	2
+Engenheiro Beltrão	203	1731	6	1
+Emilianópolis	2167	2517	5	2
+Dracena	2517	2467	7	2
+Cruzeiro do Sul	1038	1839	6	1
+Cruzeiro do Oeste	215	927	7	1
+Colorado	1163	2027	7	1
+Cidade Gaúcha	620	1055	6	1
+Cianorte	337	1395	7	1
+Doutor Camargo	444	1782	6	1
+Centenário do Sul	1179	2405	6	1
+Cambira	399	2420	6	1
+Cambé	724	2722	8	1
+Califórnia	333	2644	6	1
+Caiuá	2168	2002	6	2
+Caiabu	1988	2764	5	2
+Cafeara	1207	2284	5	1
+Borrazópolis	59	2413	6	1
+Bom Sucesso	290	2236	6	1
+Bela Vista do Paraíso	1003	2809	6	1
+Batayporã	1705	729	6	0
+Bataguassu	2286	1578	7	0
+Atalaia	849	1946	6	1
+Astorga	767	2334	7	1
+Araruna	68	1504	6	1
+Arapongas	581	2576	8	1
+Apucarana	449	2539	8	1
+Anhumas	1705	2613	6	2
+Ângulo	805	2085	5	1
+Anaurilândia	1812	1282	6	0
+Amaporã	904	1212	6	1
+Alvorada do Sul	1220	2769	6	1
+Álvares Machado	1921	2528	7	2
+Alto Paraná	871	1681	6	1
+Altônia	126	98	6	1
+Alfredo Marcondes	2045	2587	6	2
+Adamantina	2315	2928	7	2
+Brasilândia	2744	1963	6	0
+Cafezal do Sul	98	487	6	1
+Diamante do Norte	1344	1140	6	1
+Douradina	619	708	6	1
+Esperança Nova	276	189	5	1
+Ivaté	591	631	6	1
+Jardim Olinda	1450	1964	5	1
+Mauá da Serra	99	2771	6	1
+Miraselva	1034	2515	5	1
+Nova Andradina	1767	657	7	0
+Nova Olímpia	528	911	6	1
+Novo Horizonte do Sul	1328	139	6	0
+Novo Itacolomi	236	2493	5	1
+Prado Ferreira	961	2558	5	1
+Santo Anastácio	2024	2349	6	2
+Rosana	1420	941	6	2
+Santa Mônica	892	891	5	1
+São Jorge do Patrocínio	238	121	6	1
+São Pedro do Paraná	1176	780	5	1
+Tapira	677	932	6	1
+Taquarussu	1512	649	5	0
+São Manoel do Paraná	604	1353	5	1
+Alto Paraíso	492	272	5	1
+Cruzmaltina	6	2556	5	1

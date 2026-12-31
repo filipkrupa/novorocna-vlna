@@ -1,0 +1,17 @@
+Quebec
+Gaspé	833	1518	6	0
+Havre-Saint-Pierre	2243	2397	5	0
+Perce	488	1701	5	0
+Chandler	349	1321	6	0
+Grande-Riviere	400	1499	5	0
+Murdochville	958	499	5	0
+Bonaventure	46	507	5	0
+New-Richmond	161	142	6	0
+New Carlisle	10	664	5	0
+Caplan	103	316	5	0
+Maria	175	14	5	0
+Cascapedia-Saint-Jules	251	91	5	0
+Grande-Vallée	1224	867	5	0
+Saint-Siméon	71	432	5	0
+Saint-Alphonse	189	372	4	0
+Hope	42	813	4	0

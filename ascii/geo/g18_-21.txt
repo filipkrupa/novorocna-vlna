@@ -1,0 +1,4 @@
+Newfoundland and Labrador
+Hopedale	1467	2797	4	0
+Nain	2542	1305	5	0
+Natuashish	1916	1876	5	0

@@ -1,0 +1,14 @@
+Altai	East Kazakhstan	Xinjiang
+Habahe	58	2416	0	2
+Altay	1736	254	7	1
+Ulken Naryn	1212	508	6	1
+Marqaköl	426	1735	0	1
+Maleyevsk	1814	291	5	1
+Verkh-Uymon	2213	1739	4	0
+Verkhniy Uymon	2213	1739	4	0
+Ust’-Koksa	2272	1626	6	0
+Ust’-Kan	2933	766	5	0
+Onguday	2750	2134	6	0
+Mul’ta	2172	1958	4	0
+Kupchegen	2620	2425	4	0
+Inya	2456	2627	5	0

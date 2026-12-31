@@ -1,0 +1,17 @@
+Central Kalimantan	West Kalimantan
+Tumbang Jutuh	1718	2576	5	0
+Tongkiling	864	2876	0	0
+Semuda	138	1973	0	0
+Semilat	692	1212	0	0
+Sampit	469	1950	8	0
+Rantaupulut	991	1196	0	0
+Petakbehandang	922	2436	0	0
+Pembuanghulu	491	1151	0	0
+Pangkalanbuun	317	626	8	0
+Palangkaraya	792	2917	8	0
+Nangah Pinoh	2667	733	0	1
+Nanga Bulik	838	489	0	0
+Manismata	533	33	6	1
+Kumai	260	726	0	0
+Kotawaringin	527	473	0	0
+Kotabesi	628	2002	0	0

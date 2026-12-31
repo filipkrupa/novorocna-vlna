@@ -1,0 +1,5 @@
+Karaganda	Pavlodar Region
+Qarqaraly	1412	472	6	0
+Bayanaul	2793	701	6	1
+Prigorodnoye	1692	584	5	0
+Aktogay	167	300	6	0

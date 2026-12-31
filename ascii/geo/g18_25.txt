@@ -1,0 +1,13 @@
+Novosibirsk Oblast	Omsk Oblast
+Vengerovo	1683	1745	6	0
+Ust’-Tarka	1567	706	6	0
+Tatarsk	1221	982	7	0
+Tagan	951	2287	5	0
+Sedel’nikovo	2945	308	0	1
+Okoneshnikovo	840	77	6	1
+Muromtsevo	2369	250	6	1
+Kyshtovka	2556	1630	6	0
+Kupino	367	2307	6	0
+Chistoozërnoye	711	1582	6	0
+Chany	1312	1760	6	0
+Bagan	99	2667	6	0

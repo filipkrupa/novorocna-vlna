@@ -1,0 +1,1061 @@
+Auvergne-Rhône-Alpes	Cataluña	Occitanie	Provence-Alpes-Côte d'Azur
+Valveralla	161	37	0	1
+Vilopriu	100	0	4	1
+Vila-sacra	266	18	0	1
+Vila-robau	165	8	0	1
+Vilanova de la Muga	281	43	0	1
+Vilamaniscle	375	68	4	1
+Vilamacolum	196	57	4	1
+Vilajuïga	325	93	5	1
+Vilaüt	297	111	0	1
+Viladamat	133	76	0	1
+Vilacolum	194	37	0	1
+Verges	63	46	5	1
+Ventalló	149	26	4	1
+Valldeviá	122	2	0	1
+Ultramort	36	35	4	1
+Ullastret	0	67	0	1
+Ullà	50	108	5	1
+Torroella de Montgrí	43	127	6	1
+Torroella de Fluvià	175	40	4	1
+Sobrestany	79	120	0	1
+Serra de Daró	29	72	4	1
+la Selva de Mar	324	187	0	1
+Sant Tomàs de Fluvià	182	9	0	1
+Sant Pere Pescador	188	82	0	1
+Saldet	171	63	0	1
+Rupià	17	17	4	1
+Roses	262	177	7	1
+Riumors	227	42	4	1
+Rabós	379	28	4	1
+el Port de la Selva	337	205	5	1
+Portbou	426	158	5	1
+Peralada	308	9	0	1
+Pelacalç	145	71	0	1
+Pedret	306	83	0	1
+Pau	316	116	4	1
+Parlavà	22	32	0	1
+Palol	272	15	0	1
+Palau-saverdera	308	147	0	1
+Palau-borrell	132	44	0	1
+Montjoi	251	227	0	1
+Montiró	155	70	0	1
+Mollet de Peralada	360	0	4	1
+Molinàs	407	105	0	1
+Marzà	311	68	0	1
+Marenyà	92	48	0	1
+Llabià	19	87	0	1
+Llançà	362	152	6	1
+la Vall de Santa Creu	335	167	0	1
+la Tallada d'Empordà	80	56	0	1
+Les Olives	100	17	0	1
+l'Escala	126	133	6	1
+Jafre	73	11	4	1
+Gualta	30	103	4	1
+Garriguella	344	65	5	1
+Garrigoles	100	33	0	1
+Fortià	243	39	4	1
+Fontanilles	11	108	0	1
+Fonalleras	22	51	0	1
+Foixà	36	0	4	1
+l'Estartit	53	198	5	1
+Espolla	391	1	4	1
+Empuriabrava	247	121	6	1
+Delfià	356	32	0	1
+Colera	404	152	4	1
+Castelló d'Empúries	257	74	6	1
+Casavells	0	33	0	1
+Cadaqués	289	277	5	1
+Bellcaire d'Empordà	80	95	0	1
+Valleta	353	109	0	1
+l'Armentera	172	74	5	1
+Albons	104	84	4	1
+Grifeu	382	154	0	1
+les Costes	340	25	0	1
+la Rovellada	412	162	0	1
+Garbet	395	152	0	1
+Portlligat	294	286	0	1
+sa Perafita	299	237	0	1
+Cap de Bol	351	181	0	1
+Santa Isabel	349	177	0	1
+Bellavista	307	156	0	1
+Mas Isaac	313	137	0	1
+les Torroelles	289	125	0	1
+els Olivars	318	128	0	1
+Montperdut	344	99	0	1
+Canyelles	333	112	0	1
+Pujolar	347	125	0	1
+Pla d'en Satlle	323	98	0	1
+Urb.Club de Golf Peralada	320	28	0	1
+Masos de Morassac	333	1	0	1
+el Puig Barutell	295	34	0	1
+la Salanca	289	14	0	1
+Sant Joan Sescloses	278	72	0	1
+Montmajor	285	83	0	1
+l'Estanyol	294	79	0	1
+Vallgornera	305	34	0	1
+Santa Margarida	267	143	0	1
+Baseia	210	6	0	1
+la Bomba	209	34	0	1
+Palol	168	13	0	1
+l'Arbre Sec	161	45	0	1
+els Masos de Ventalló	150	22	0	1
+Mas Gros	145	65	0	1
+Bon Relax	183	92	0	1
+el Riuet	143	115	0	1
+Sant Martí d'Empúries	140	118	0	1
+Cinc Claus	137	100	0	1
+la Coma	135	113	0	1
+Empúries	132	121	0	1
+la Coixinera	233	23	0	1
+Tor	89	67	0	1
+Canet de la Tallada	52	67	0	1
+Matajudaica	5	44	0	1
+Mas Pinell	9	194	0	1
+La Torre Vella	58	160	0	1
+Les Dunes	47	160	0	1
+Volx	1878	2841	5	3
+Vogüé	2551	1414	5	0
+Viviers	2483	1689	5	0
+Vitrolles	1460	2249	7	3
+Visan	2315	1950	5	3
+Viols-le-Fort	1743	704	5	2
+Violès	2162	1955	5	3
+Vinsobres	2333	2062	5	0
+Vinon-sur-Verdon	1725	2812	5	3
+Vinassan	1204	75	5	2
+Villevieille	1788	1098	5	2
+Villeveyrac	1501	606	5	2
+Villetelle	1732	1137	5	2
+Villes-sur-Auzon	2057	2234	5	3
+Villeneuve-lès-Maguelone	1532	860	6	2
+Villeneuve-lès-Béziers	1315	280	5	2
+Villeneuve-lès-Avignon	1968	1793	6	2
+Villeneuve-de-Berg	2557	1502	5	0
+Villeneuve	1894	2863	5	3
+Villelaure	1711	2434	5	3
+Villefort	2440	932	4	2
+Villedieu	2999	64	4	0
+Villedieu	2284	2035	4	3
+Villars	1923	2406	4	3
+Viens	1895	2565	4	3
+Vic-la-Gardiole	1491	797	5	2
+Vias	1312	418	6	2
+Vialas	2334	896	4	2
+Vézénobres	2053	1136	5	2
+Veyras	2735	1563	5	0
+Veynes	2534	2823	5	3
+Vestric-et-Candiac	1741	1259	5	2
+Vesseaux	2652	1440	5	0
+Vers-Pont-du-Gard	1967	1533	5	2
+Verquières	1840	1919	5	3
+Vernoux-en-Vivarais	2896	1645	5	0
+Vernègues	1686	2172	5	3
+Vergèze	1744	1220	6	2
+Vérargues	1716	1100	4	2
+Venterol	2389	2101	4	0
+Ventavon	2371	2906	4	3
+Ventabren	1538	2295	6	3
+Venelles	1599	2480	6	3
+Vénéjan	2197	1657	5	2
+Vendres	1270	224	5	2
+Vendémian	1582	561	5	2
+Vendargues	1658	970	6	2
+Venasque	1996	2147	5	3
+Velleron	1957	2029	5	3
+Velaux	1528	2257	6	3
+Vedène	1977	1904	6	3
+Vauvert	1694	1276	6	2
+Vauvenargues	1555	2599	5	3
+Vaunaveys-la-Rochette	2767	2033	4	0
+Varages	1597	2960	5	3
+Vals-les-Bains	2666	1366	6	0
+Valros	1420	366	5	2
+Valréas	2385	1991	6	3
+Valras-Plage	1248	290	6	2
+Vallon-Pont-d'Arc	2407	1394	5	0
+Valleraugue	2081	642	5	2
+Vallabrègues	1853	1627	5	2
+Valflaunès	1801	872	5	2
+Valergues	1668	1061	5	2
+Valensole	1838	2984	5	3
+Valence	2926	1910	7	0
+Valaurie	2424	1811	4	0
+Vaison-la-Romaine	2239	2075	6	3
+Vailhauquès	1672	718	5	2
+Vacqueyras	2138	1983	5	3
+Uzès	2013	1420	6	2
+Upie	2803	1977	5	0
+Uchaux	2217	1800	5	3
+Uchaud	1757	1269	5	2
+Tulette	2287	1931	5	0
+Trets	1448	2683	6	3
+Tresques	2107	1587	5	2
+Travaillan	2183	1901	4	3
+Tourves	1408	2924	5	3
+Tourbes	1446	378	5	2
+Toulon	1124	2928	8	3
+Toulaud	2898	1816	5	0
+Tornac	2023	997	5	2
+Thueyts	2676	1221	5	0
+Théziers	1900	1621	5	2
+Thézan-lès-Béziers	1422	169	5	2
+Teyran	1685	929	6	2
+Tavel	2012	1700	5	2
+Taulignan	2444	1971	5	0
+Tarascon	1806	1660	6	3
+Taillades	1838	2090	5	3
+Suze-la-Rousse	2288	1842	5	0
+Sussargues	1712	1003	5	2
+Sumène	1981	716	5	2
+Soyons	2889	1850	5	0
+Souvignargues	1813	1123	4	2
+Soubès	1768	347	5	2
+Sorgues	2010	1874	6	3
+Sommières	1785	1090	6	2
+Solignac-sur-Loire	2968	886	5	0
+Six-Fours-les-Plages	1092	2825	7	3
+Sisteron	2190	2946	6	3
+Sinard	2945	2658	4	0
+Simiane-la-Rotonde	1981	2563	4	3
+Simiane-Collongue	1431	2435	6	3
+Sigoyer	2478	2976	4	3
+Signes	1291	2863	5	3
+Sévérac-le-Château	2322	71	5	2
+Sète	1403	693	7	2
+Servian	1427	302	6	2
+Serres	2428	2715	5	3
+Sernhac	1911	1552	5	2
+Sérignan-du-Comtat	2189	1844	5	3
+Sérignan	1279	277	6	2
+Septèmes-les-Vallons	1398	2366	6	3
+Sénas	1744	2078	6	3
+Séguret	2206	2023	5	3
+Saze	1941	1682	5	2
+Savasse	2604	1777	5	0
+Sauzet	2604	1821	5	0
+Sauzet	1961	1211	4	2
+Sauvian	1293	258	6	2
+Sauveterre	2023	1793	5	2
+Sauve	1942	949	5	2
+Saussines	1762	1056	5	2
+Sausset-les-Pins	1331	2104	6	3
+Saussan	1572	775	5	2
+Saumane-de-Vaucluse	1936	2106	5	3
+Sault	2090	2408	5	3
+Saulce-sur-Rhône	2704	1801	5	0
+Saugues	2960	547	5	0
+Saturargues	1723	1113	4	2
+Sarrians	2083	1971	6	3
+Saou	2646	2063	4	0
+Sanary-sur-Mer	1120	2802	6	3
+Salon-de-Provence	1642	2095	7	3
+Salindres	2172	1158	5	2
+Salavas	2394	1379	4	0
+Saint-Zacharie	1385	2708	6	3
+Saint-Vincent-de-Barrès	2662	1709	4	0
+Saint-Vincent-de-Barbeyrargues	1707	878	4	2
+Saint-Victor-la-Coste	2062	1642	5	2
+Saint-Victoret	1420	2234	6	3
+Saint-Victor-de-Malcap	2248	1221	4	2
+Saint-Urcize	2697	4	4	0
+Saint-Thibéry	1396	418	5	2
+Saint-Symphorien-sous-Chomérac	2719	1704	5	0
+Saint-Siffret	2017	1466	5	2
+Saint-Sernin	2571	1392	5	0
+Saint-Sériès	1732	1106	4	2
+Saint-Savournin	1408	2527	5	3
+Saint-Sauveur-de-Montagut	2821	1580	5	0
+Saint-Sauveur-de-Cruzières	2300	1254	4	0
+Saint-Saturnin-lès-Avignon	1955	1925	6	3
+Saint-Saturnin-lès-Apt	1933	2383	5	3
+Saint-Romain-en-Viennois	2258	2109	5	3
+Saint-Romain-de-Lerps	2979	1797	4	0
+Saint-Restitut	2324	1793	5	0
+Saint-Rémy-de-Provence	1788	1832	6	3
+Saint-Remèze	2392	1502	4	0
+Saint-Quentin-la-Poterie	2045	1441	5	2
+Saint-Privat-des-Vieux	2144	1129	6	2
+Saint-Privat	2629	1415	5	0
+Saint-Priest	2716	1546	5	0
+Saint-Pons-de-Mauchiens	1513	514	4	2
+Saint-Pierreville	2816	1487	4	0
+Saint-Péray	2949	1845	6	0
+Saint-Paul-Trois-Châteaux	2346	1764	6	0
+Saint-Paul-lès-Durance	1685	2708	5	3
+Saint-Paul-les-Fonts	2082	1614	4	2
+Saint-Paul-le-Jeune	2340	1154	5	0
+Saint-Paul-et-Valmalle	1627	676	5	2
+Saint-Paulet-de-Caisson	2263	1597	5	2
+Saint-Pargoire	1528	520	5	2
+Saint-Nazaire-de-Pézan	1644	1120	4	2
+Saint-Nazaire	2198	1624	5	2
+Saint-Mitre-les-Remparts	1455	2014	6	3
+Saint-Michel-l'Observatoire	1910	2716	5	3
+Saint-Maximin-la-Sainte-Baume	1448	2861	6	3
+Saint-Maximin	1994	1451	4	2
+Saint-Maurice-sur-Eygues	2300	2011	4	0
+Saint-Maurice-de-Cazevieille	2031	1233	4	2
+Saint-Mathieu-de-Tréviers	1769	858	6	2
+Saint-Martin-de-Valgalgues	2163	1082	6	2
+Saint-Martin-de-Valamas	2937	1369	5	0
+Saint-Martin-de-Londres	1791	731	5	2
+Saint-Martin-de-la-Brasque	1770	2537	4	3
+Saint-Martin-de-Crau	1640	1813	6	3
+Saint-Martin-de-Castillon	1860	2512	4	3
+Saint-Marc-Jaumegarde	1547	2523	5	3
+Saint-Marcel-lès-Valence	2971	1953	6	0
+Saint-Marcel-lès-Sauzet	2598	1805	5	0
+Saint-Marcel-de-Careiret	2143	1488	4	2
+Saint-Marcel-d'Ardèche	2327	1618	5	0
+Saint-Mandrier-sur-Mer	1078	2929	6	3
+Saint-Mamert-du-Gard	1888	1189	5	2
+Saint-Maime	1904	2792	4	3
+Saint-Laurent-la-Vernède	2106	1458	4	2
+Saint-Laurent-du-Pape	2823	1767	5	0
+Saint-Laurent-des-Arbres	2055	1700	5	2
+Saint-Lager-Bressac	2692	1710	4	0
+Saint-Just-d'Ardèche	2304	1611	5	0
+Saint-Just	1658	1115	5	2
+Saint-Julien-en-Saint-Alban	2754	1697	5	0
+Saint-Julien-du-Serre	2657	1411	5	0
+Saint-Julien-les-Rosiers	2174	1108	5	2
+Saint-Julien-de-Peyrolas	2288	1565	5	2
+Saint-Julien-de-Cassagnas	2212	1198	4	2
+Saint-Julien	1691	2907	5	3
+Saint-Jean-le-Centenier	2591	1535	4	0
+Saint-Jean-du-Gard	2105	886	5	2
+Saint-Jean-du-Bruel	2023	360	4	2
+Saint-Jean-de-Védas	1578	826	6	2
+Saint-Jean-de-Valériscle	2233	1142	5	2
+Saint-Jean-de-Maruéjols-et-Avéjan	2257	1293	5	2
+Saint-Jean-de-Fos	1701	551	5	2
+Saint-Jean-de-Cornies	1745	1002	4	2
+Saint-Honoré	2943	2816	5	0
+Saint-Hippolyte-du-Fort	1966	856	5	2
+Saint-Hilaire-de-Brethmas	2081	1125	6	2
+Saint-Gilles	1677	1430	6	2
+Saint-Gervasy	1878	1468	5	2
+Saint-Gervais-sur-Roubion	2582	1888	5	0
+Saint-Gervais-sur-Mare	1654	42	5	2
+Saint-Gervais	2185	1574	5	2
+Saint-Germain-du-Teil	2478	172	5	2
+Saint-Germain	2555	1450	4	0
+Saint-Georges-les-Bains	2861	1809	5	0
+Saint-Geniès-de-Fontedit	1469	179	5	2
+Saint-Geniès-des-Mourgues	1698	1036	5	2
+Saint-Geniès-de-Malgoirès	1946	1216	5	2
+Saint-Geniès-de-Comolas	2065	1722	5	2
+Saint-Gély-du-Fesc	1693	806	6	2
+Saint-Front	2976	1143	4	0
+Saint-Fortunat-sur-Eyrieux	2830	1676	4	0
+Saint-Florent-sur-Auzonnet	2242	1112	5	2
+Saint-Félix-de-Lodez	1663	459	5	2
+Sainte-Tulle	1786	2765	5	3
+Saint-Étienne-Vallée-Française	2167	841	4	2
+Saint-Étienne-les-Orgues	2045	2780	5	3
+Le Dévoluy	2694	2941	4	3
+Saint-Étienne-du-Valdonnez	2456	562	4	2
+Saint-Étienne-du-Grès	1780	1725	5	3
+Saint-Étienne-des-Sorts	2188	1706	4	2
+Saint-Étienne-de-Fontbellon	2601	1386	5	0
+Saintes-Maries-de-la-Mer	1452	1429	5	3
+Sainte-Marie-Plage	725	38	6	2
+Sainte-Enimie	2366	411	4	2
+Sainte-Croix-de-Quintillargues	1773	909	4	2
+Sainte-Cécile-les-Vignes	2245	1886	5	3
+Saint-Drézéry	1732	978	5	2
+Saint-Dionisy	1805	1228	4	2
+Saint-Didier-sous-Aubenas	2607	1415	5	0
+Saint-Didier	2004	2111	5	3
+Saint-Cyr-sur-Mer	1180	2701	6	3
+Saint-Cyprien-Plage	632	33	6	2
+Saint-Côme-et-Maruéjols	1826	1203	4	2
+Saint-Clément-de-Rivière	1683	833	6	2
+Saint-Christophe-sur-Dolaizon	2996	820	5	0
+Saint-Christol-les-Alès	2084	1077	6	2
+Saint-Christol	2029	2492	5	3
+Saint-Christol	1728	1080	5	2
+Saint-Chély-d'Apcher	2803	276	6	2
+Saint-Chaptes	1972	1278	5	2
+Saint-Chamas	1550	2035	6	3
+Saint-Cannat	1621	2298	6	3
+Saint-Brès	1667	1029	5	2
+Saint-Bonnet-du-Gard	1927	1544	4	2
+Saint-Bauzille-de-Putois	1896	736	5	2
+Saint-Bauzille-de-Montmel	1770	955	5	2
+Saint-Bauzille-de-la-Sylve	1617	546	5	2
+Saint-Barthélemy	3000	2629	5	0
+Saint-Aunès	1641	966	5	2
+Saint-André-de-Sangonis	1650	503	6	2
+Saint-André-de-Majencoules	2028	674	4	2
+Saint-André-de-Cruzières	2315	1217	4	0
+Saint-Andiol	1835	1945	5	3
+Saint-Ambroix	2261	1198	5	2
+Saint-Alexandre	2228	1622	5	2
+Saint-Alban-sur-Limagnole	2781	388	5	2
+Saillans	2695	2183	5	0
+Saignon	1863	2428	5	3
+Sagriès	1980	1420	5	2
+Sabran	2151	1548	5	2
+Sablet	2193	2006	5	3
+Rustrel	1924	2485	4	3
+Ruoms	2453	1342	5	0
+Rousson	2197	1145	5	2
+Roussillon	1902	2293	5	3
+Rousset	1483	2620	6	3
+Roujan	1505	311	5	2
+Rougiers	1392	2851	5	3
+Rosières	2483	1258	5	0
+Rosans	2393	2471	4	3
+Roquevaire	1350	2604	6	3
+Roquemaure	2052	1778	6	2
+Roquefort-la-Bédoule	1249	2590	6	3
+Roquebrun	1501	30	4	2
+Rompon	2775	1733	5	0
+Rognonas	1900	1804	6	3
+Rognes	1664	2347	6	3
+Rognac	1488	2234	6	3
+Rodilhan	1827	1431	5	2
+Rochemaure	2587	1704	5	0
+Rochegude	2244	1827	5	0
+Rochefort-Samson	2971	2151	5	0
+Rochefort-du-Gard	1975	1690	6	2
+Robion	1847	2110	6	3
+Robiac-Rochessadoule	2267	1133	5	2
+Roaix	2246	2017	4	3
+Rivière-sur-Tarn	2188	130	5	2
+Rimeize	2765	324	4	2
+Rieutort-de-Randon	2634	478	4	2
+Richerenches	2360	1912	4	3
+Ribiers	2231	2857	5	3
+Ribaute-les-Tavernes	2037	1080	5	2
+Rians	1607	2757	6	3
+Revest-du-Bion	2083	2548	4	3
+Restinclières	1723	1037	5	2
+Remoulins	1940	1566	5	2
+Reillanne	1879	2659	5	3
+Redessan	1831	1496	5	2
+Rasteau	2231	1987	5	3
+Quissac	1911	1001	5	2
+Puyvert	1760	2341	4	3
+Puy-Saint-Martin	2629	1973	4	0
+Puyméras	2271	2128	4	3
+Puyloubier	1525	2676	5	3
+Pujaut	2005	1775	6	2
+Puisserguier	1368	41	5	2
+Puissalicon	1458	236	5	2
+Puimisson	1440	207	5	2
+Puget	1755	2269	4	3
+Privas	2735	1599	6	0
+Prades-le-Lez	1699	865	6	2
+Prades	2638	1314	5	0
+Pradelles	2770	882	4	0
+Pouzols	1618	513	4	2
+Pouzolles	1484	280	5	2
+Poussan	1489	671	6	2
+Pourrières	1506	2735	6	3
+Pourcieux	1471	2785	5	3
+Poulx	1909	1417	6	2
+Portvendres	518	106	6	2
+Port-Saint-Louis-du-Rhône	1388	1804	6	3
+Port-La Nouvelle	1018	50	6	2
+Portiragnes	1305	335	5	2
+Portes-lès-Valence	2876	1874	6	0
+Port-de-Bouc	1407	1981	6	3
+Pont-Saint-Esprit	2257	1648	6	2
+Pont-de-Labeaume	2667	1290	4	0
+Pompignan	1895	856	4	2
+Pomérols	1391	499	5	2
+Plan-de-Cuques	1348	2464	6	3
+Plan-d'Aups-Sainte-Baume	1333	2717	5	3
+Plaissan	1558	526	5	2
+Piolenc	2178	1762	6	3
+Pinet	1406	510	5	2
+Pignan	1584	759	6	2
+Pierrevert	1811	2750	5	3
+Pierrerue	1956	2833	4	3
+Pierrelatte	2375	1703	6	0
+Pierre-Châtel	2957	2775	5	0
+Piégros-la-Clastre	2681	2099	5	0
+Pézenas	1460	423	6	2
+Peyrus	2912	2104	4	0
+Peyruis	2029	2940	5	3
+Peyrolles-en-Provence	1645	2585	6	3
+Peypin	1385	2578	6	3
+Peynier	1448	2641	5	3
+Pertuis	1694	2503	7	3
+Pérols	1565	950	6	2
+Pernes-les-Fontaines	1998	2059	6	3
+Péret	1575	398	4	2
+Pélissanne	1633	2152	6	3
+Peipin	2138	2957	5	3
+Paulhan	1540	460	5	2
+Parignargues	1873	1208	4	2
+Paradou	1717	1786	5	3
+Palavas-les-Flots	1530	930	6	2
+Pailhès	1431	186	4	2
+Orsan	2132	1666	5	2
+Orgon	1791	2039	5	3
+Orange	2138	1810	7	3
+Oraison	1917	2918	6	3
+Oppède le Vieux	1828	2161	5	3
+Ollioules	1140	2848	6	3
+Nyons	2361	2141	6	0
+Noves	1877	1902	6	3
+Nizas	1513	408	4	2
+Nissan-lez-Enserune	1288	128	5	2
+Nîmes	1837	1358	8	2
+Ners	2027	1159	4	2
+Neffiès	1534	330	5	2
+Nébian	1606	431	5	2
+Nasbinals	2662	46	4	2
+Narbonne	1184	1	7	2
+Nant	2022	301	5	2
+Nans-les-Pins	1371	2782	5	3
+Nages-et-Solorgues	1791	1230	5	2
+Mus	1740	1201	5	2
+Murviel-lès-Montpellier	1605	737	5	2
+Murviel-lès-Béziers	1433	133	5	2
+Mudaison	1646	1039	5	2
+Moussac	1982	1229	5	2
+Mouriès	1690	1871	5	3
+Mornas	2202	1728	5	3
+Mormoiron	2068	2183	5	3
+Morières-lès-Avignon	1940	1901	6	3
+Montvendre	2871	2025	5	0
+Montségur-sur-Lauzon	2361	1855	5	0
+Montrodat	2551	329	5	2
+Montpezat-sous-Bauzon	2712	1207	4	0
+Montpezat	1852	1157	5	2
+Montpeyroux	1696	505	5	2
+Montpellier	1611	876	8	2
+Montoison	2796	1941	5	0
+Montmeyran	2834	1972	5	0
+Montfrin	1876	1593	5	2
+Montferrier-sur-Lez	1668	857	5	2
+Montfaucon	2074	1754	5	2
+Monteux	2036	1996	6	3
+Montélimar	2555	1755	7	0
+Montélier	2934	2031	5	0
+Montéléger	2853	1936	5	0
+Montboucher-sur-Jabron	2550	1802	5	0
+Montblanc	1396	367	5	2
+Montbazin	1517	697	5	2
+Montaud	1751	956	4	2
+Montarnaud	1649	698	5	2
+Montaren-et-Saint-Médiers	2029	1380	5	2
+Montagnac	1481	482	5	2
+Montady	1335	127	5	2
+Mons	2116	1172	5	2
+Monoblet	2001	887	4	2
+Monestier-de-Clermont	2919	2635	5	0
+Mondragon	2238	1713	5	3
+Mollégès	1807	1949	5	3
+Mollans-sur-Ouvèze	2237	2190	5	0
+Molières-sur-Cèze	2260	1159	5	2
+Molières-Cavaillac	1975	576	5	2
+Mison	2265	2840	5	3
+Mirmande	2699	1835	4	0
+Mireval	1509	802	5	2
+Miramas	1585	2003	7	3
+Mirabel-et-Blacons	2713	2108	5	0
+Mirabel-aux-Baronnies	2310	2100	5	0
+Mirabeau	1704	2656	5	3
+Mimet	1414	2506	6	3
+Millau	2100	78	7	2
+Milhaud	1790	1307	6	2
+Mialet	2111	943	4	2
+Mèze	1427	605	6	2
+Meysse	2610	1723	5	0
+Meyrueis	2179	429	5	2
+Meyreuil	1488	2496	6	3
+Meyras	2682	1267	5	0
+Meyrargues	1637	2527	5	3
+Meyrannes	2271	1168	5	2
+Meynes	1883	1561	5	2
+Mérindol	1755	2204	5	3
+Méounes-lès-Montrieux	1281	2970	5	3
+Mens	2816	2751	5	0
+Ménerbes	1832	2206	5	3
+Mende	2522	500	6	2
+Méjannes-lès-Alès	2101	1154	5	2
+Mazaugues	1348	2922	4	3
+Mazan	2057	2127	6	3
+Maussane-les-Alpilles	1722	1805	5	3
+Maureilhan	1358	120	5	2
+Mauguio	1617	1007	6	2
+Maubec	1844	2139	5	3
+Massillargues-Attuech	2015	1024	4	2
+Marvejols	2554	290	6	2
+Martigues	1407	2055	7	3
+Marsillargues	1665	1177	6	2
+Marseille	1297	2381	9	3
+Marseillan	1357	528	6	2
+Marsanne	2642	1875	5	0
+Marignane	1417	2215	7	3
+Mariac	2888	1373	5	0
+Marguerittes	1860	1445	6	2
+Marches	2975	2108	4	0
+Maraussan	1367	158	5	2
+Manosque	1829	2787	7	3
+Mane	1938	2767	5	3
+Manduel	1819	1472	6	2
+Mallemort	1732	2179	6	3
+Malissard	2900	1954	5	0
+Malemort-du-Comtat	2021	2160	5	3
+Malaucène	2174	2132	5	3
+Malataverne	2485	1753	5	0
+Maillane	1833	1782	5	3
+Magalas	1472	222	5	2
+Lyas	2757	1599	4	0
+Lussas	2612	1473	5	0
+Lunel-Viel	1679	1093	5	2
+Lunel	1678	1136	7	2
+Lunas	1708	194	5	2
+Luc-en-Diois	2615	2452	4	0
+Lourmarin	1764	2363	5	3
+Loupian	1450	613	5	2
+Loriol-sur-Drôme	2747	1817	6	0
+Loriol-du-Comtat	2077	2001	5	3
+Lodève	1732	320	6	2
+Livron-sur-Drôme	2777	1842	6	0
+L'Isle-sur-la-Sorgue	1920	2051	6	3
+Lirac	2036	1690	5	2
+Lignan-sur-Orb	1384	170	5	2
+Lieuran-lès-Béziers	1419	237	5	2
+Lézignan-la-Cèbe	1494	437	5	2
+Lézan	2013	1051	5	2
+Le Vigan	1991	606	0	2
+Leucate	911	29	5	2
+Le Thor	1929	1995	6	3
+Le Tholonet	1522	2511	5	3
+Le Teil	2545	1682	6	0
+Les Vans	2405	1132	5	0
+Les Salles-du-Gardon	2207	1035	5	2
+Lespignan	1274	172	5	2
+Les Pennes-Mirabeau	1410	2308	7	3
+Les Ollières-sur-Eyrieux	2804	1614	5	0
+Les Mées	2030	2976	5	3
+Les Matelles	1730	809	5	2
+Les Mages	2229	1166	5	2
+Les Granges-Gontardes	2417	1764	4	0
+Les Assions	2421	1174	4	0
+Les Angles	1955	1766	6	2
+Les Aires	1582	104	4	2
+Le Rove	1370	2251	6	3
+Le Revest-les-Eaux	1176	2927	6	3
+Le Puy-Sainte-Réparade	1664	2435	6	3
+Le Pouzin	2752	1748	5	0
+Le Poujol-sur-Orb	1580	60	5	2
+Le Pouget	1592	525	5	2
+Le Pontet	1961	1860	6	3
+Le Poët-Laval	2537	2015	5	0
+Le Monastier-sur-Gazeille	2933	1000	5	0
+Le Monastier-Pin-Moriès	2517	250	5	2
+Le Martinet	2254	1084	5	2
+Le Malzieu-Ville	2856	330	5	2
+Le Grau-du-Roi	1539	1136	6	2
+Lédignan	1989	1107	5	2
+Lédenon	1916	1510	5	2
+Le Crès	1648	939	6	2
+Le Collet-de-Dèze	2245	922	4	2
+Le Cheylard	2906	1424	6	0
+Le Chambon	2867	1283	3	0
+Le Castellet	1203	2777	6	3
+Le Cap d'Agde	1278	514	6	2
+Le Cailar	1676	1236	5	2
+Le Brignon	2935	880	4	0
+Le Bousquet-d'Orb	1693	166	5	2
+Le Bosc	1710	385	5	2
+Le Beausset	1198	2803	6	3
+Le Barroux	2136	2100	4	3
+Le Barcarès	788	37	6	2
+La Voulte-sur-Rhône	2800	1779	6	0
+Lavilledieu	2575	1453	5	0
+Lavérune	1586	806	5	2
+La Verdière	1639	2935	5	3
+Laval-Pradel	2207	1066	5	2
+La Valette-du-Var	1138	2983	7	3
+Laussonne	2970	1052	5	0
+Lauris	1747	2313	5	3
+Laurens	1523	197	5	2
+Laurac-en-Vivarais	2509	1290	5	0
+Laudun-l'Ardoise	2105	1657	6	2
+Lattes	1568	903	6	2
+La Tour-sur-Orb	1653	149	5	2
+Latour-Bas-Elne	607	2	5	2
+La Seyne-sur-Mer	1103	2878	7	3
+Lasalle	2046	852	5	2
+La Rouvière	1931	1235	4	2
+La Roque-d'Anthéron	1715	2310	6	3
+La Roquebrussanne	1340	2976	5	3
+Laroque	1922	724	5	2
+La Roche-des-Arnauds	2562	2955	5	3
+Largentière	2543	1293	5	0
+Laragne-Montéglin	2317	2817	5	3
+La Penne-sur-Huveaune	1282	2516	6	3
+Lapanouse	2337	31	5	2
+Lapalud	2308	1689	5	3
+Lansargues	1652	1072	5	2
+Langogne	2727	855	5	2
+Langlade	1805	1250	5	2
+Landos	2843	832	5	0
+Lançon-Provence	1593	2128	6	3
+La Mure	2901	2789	6	0
+La Motte-Saint-Martin	2951	2718	5	0
+La Motte-d'Aveillans	2960	2744	5	0
+Lambesc	1654	2262	6	3
+Lamastre	2987	1580	5	0
+Lamanon	1700	2089	5	3
+Lamalou-les-Bains	1598	80	5	2
+Lalevade-d'Ardèche	2648	1323	5	0
+La Laupie	2602	1846	4	0
+La Grande-Motte	1561	1085	6	2
+Lagorce	2448	1417	5	0
+Lagnes	1893	2115	5	3
+La Garde-Adhémar	2397	1758	5	0
+La Fare-les-Oliviers	1551	2194	6	3
+La Destrousse	1375	2606	5	3
+La Coucourde	2649	1783	5	0
+La Ciotat	1175	2604	7	3
+Lachapelle-sous-Aubenas	2564	1364	5	0
+La Chapelle-en-Vercors	2967	2418	5	0
+La Cavalerie	2010	158	5	2
+La Canourgue	2433	214	5	2
+La Calmette	1924	1263	5	2
+La Brillanne	1927	2891	5	3
+La Bouilladisse	1396	2593	6	3
+Lablachère	2464	1214	5	0
+La Bégude-de-Mazenc	2543	1934	5	0
+Labégude	2645	1369	5	0
+La Baume-de-Transit	2337	1866	5	0
+La Bâtie-Rolland	2554	1865	5	0
+La Bastidonne	1701	2567	5	3
+La Bastide-des-Jourdans	1785	2634	5	3
+La Barben	1630	2176	4	3
+Juvignac	1614	811	6	2
+Junas	1771	1121	5	2
+Joyeuse	2480	1238	5	0
+Jouques	1637	2637	5	3
+Jonquières-Saint-Vincent	1828	1563	5	2
+Jonquières	2116	1900	6	3
+Jonquerettes	1947	1933	5	3
+Jaujac	2637	1256	5	0
+Jacou	1661	912	6	2
+Istres	1513	1987	7	3
+Ispagnac	2371	535	5	2
+Hérépian	1594	114	5	2
+Guilherand-Granges	2933	1874	6	0
+Gruissan	1108	87	5	2
+Grospierres	2401	1289	4	0
+Grillon	2395	1930	5	3
+Grignan	2420	1908	5	0
+Gréoux-les-Bains	1758	2884	5	3
+Gréasque	1433	2544	6	3
+Graveson	1851	1774	5	3
+Grans	1609	2063	6	3
+Grane	2733	1922	5	0
+Grandrieu	2784	633	5	2
+Gallargues-le-Montueux	1717	1167	5	2
+Grambois	1762	2589	5	3
+Graissessac	1681	92	4	2
+Grabels	1648	801	6	2
+Goult	1863	2244	5	3
+Goudargues	2215	1466	5	2
+Gordes	1913	2199	5	3
+Ginasservis	1671	2849	5	3
+Gigondas	2164	2005	4	3
+Gignac-la-Nerthe	1393	2236	6	3
+Gignac	1652	551	6	2
+Gigean	1500	712	6	2
+Génolhac	2350	950	5	2
+Générargues	2082	983	4	2
+Générac	1728	1348	5	2
+Gémenos	1298	2628	6	3
+Gaujac	2079	1578	5	2
+Garrigues-Sainte-Eulalie	1983	1317	4	2
+Garons	1768	1428	6	2
+Gargas	1902	2358	5	3
+Gardanne	1455	2469	7	3
+Ganges	1934	708	6	2
+Galargues	1771	1022	4	2
+Gajan	1897	1215	4	2
+Gagnières	2307	1129	5	2
+Gabian	1513	272	5	2
+Fuveau	1456	2561	6	3
+Frontignan	1448	755	7	2
+Fourques	1694	1609	5	2
+Fournès	1929	1601	5	2
+Fos-sur-Mer	1438	1945	6	3
+Forcalquier	1959	2779	6	3
+Fontvieille	1728	1710	5	3
+Fontès	1540	379	5	2
+Fontaine-de-Vaucluse	1922	2127	4	3
+Florensac	1384	467	6	2
+Florac	2326	593	5	2
+Fleury	1231	137	5	2
+Flaviac	2748	1674	5	0
+Fabrègues	1551	776	6	2
+Eyragues	1841	1842	6	3
+Eyguières	1695	2031	6	3
+Eygalières	1761	1950	5	3
+Évenos	1164	2846	5	3
+Eurre	2758	1988	5	0
+Étoile-sur-Rhône	2839	1891	6	0
+Espondeilhan	1441	263	4	2
+Espeluche	2517	1821	5	0
+Entrechaux	2218	2138	5	3
+Entraigues-sur-la-Sorgue	2003	1927	6	3
+Ensuès-la-Redonne	1355	2204	6	3
+Éguilles	1569	2356	6	3
+Durfort-et-Saint-Martin-de-Sossenac	1990	955	4	2
+Donzère	2442	1711	6	0
+Domessargues	1977	1169	4	2
+Domazan	1930	1650	5	2
+Haut Divajeu	2704	2017	4	0
+Dions	1931	1297	4	2
+Dieulefit	2526	2062	5	0
+Die	2754	2370	6	0
+Désaignes	2995	1517	5	0
+Deaux	2068	1150	4	2
+Dauphin	1898	2782	5	3
+Cussac-sur-Loire	2988	884	5	0
+Cuges-les-Pins	1276	2700	6	3
+Cucuron	1773	2439	5	3
+Cruviers-Lascours	2004	1204	4	2
+Cruis	2062	2836	4	3
+Cruas	2657	1763	5	0
+Crest	2726	2015	6	0
+Creissels	2086	62	5	2
+Creissan	1375	11	5	2
+Coux	2735	1621	5	0
+Courthézon	2088	1884	6	3
+Coursan	1234	57	6	2
+Cournonterral	1559	720	6	2
+Cournonsec	1549	706	5	2
+Coudoux	1558	2249	5	3
+Coucouron	2803	971	5	0
+Coubon	2997	918	5	0
+Costaros	2895	850	4	0
+Cornillon-Confoux	1563	2072	5	3
+Cornillon	2225	1489	5	2
+Corneilhan	1400	192	5	2
+Cornas	2964	1848	5	0
+Corconne	1872	940	4	2
+Corbières-en-Provence	1761	2751	5	3
+Connaux	2091	1594	5	2
+Congénies	1778	1160	5	2
+Comps	1853	1606	5	2
+Compeyre	2161	102	4	2
+Combaillaux	1677	766	5	2
+Colombiers	1313	140	5	2
+Collioure	525	82	5	2
+Collias	1954	1477	5	2
+Codolet	2126	1702	4	2
+Codognan	1732	1220	5	2
+Cliousclat	2717	1832	4	0
+Cléon-d'Andran	2611	1935	5	0
+Claret	1862	905	5	2
+Clarensac	1825	1220	5	2
+Clapiers	1658	889	6	2
+Chusclan	2149	1683	5	2
+Chomérac	2708	1662	5	0
+Chirac	2523	267	5	2
+Cheval-Blanc	1802	2062	6	3
+Chaudes-Aigues	2855	4	5	0
+Châtillon-en-Diois	2692	2475	4	0
+Châteaurenard	1882	1855	6	3
+Châteauneuf-les-Martigues	1384	2164	6	3
+Châteauneuf-le-Rouge	1489	2569	5	3
+Châteauneuf-du-Rhône	2489	1717	5	0
+Châteauneuf-du-Pape	2056	1832	5	3
+Châteauneuf-de-Randon	2641	675	4	2
+Châteauneuf-de-Gadagne	1927	1945	5	3
+Châteaudouble	2899	2093	4	0
+Chastel-Nouvel	2559	502	4	2
+Chassiers	2551	1297	5	0
+Charpey	2938	2094	5	0
+Charols	2590	1952	4	0
+Charmes-sur-Rhône	2864	1835	5	0
+Charleval	1719	2245	5	3
+Chanac	2466	343	5	2
+Chamborigaud	2302	977	5	2
+Chambonas	2417	1129	4	0
+Chamaret	2397	1881	4	0
+Chabrillan	2723	1940	4	0
+Chabeuil	2898	2014	6	0
+Ceyreste	1214	2629	6	3
+Cessenon-sur-Orb	1450	52	5	2
+Cers	1323	305	5	2
+Céreste	1856	2587	5	3
+Cervera de la Marenda	441	165	5	2
+Cendras	2150	1067	5	2
+Cazouls-lès-Béziers	1392	101	6	2
+Cazilhac	1924	701	5	2
+Cayres	2925	807	4	0
+Cavillargues	2115	1522	4	2
+Caveirac	1824	1267	5	2
+Cavaillon	1831	2036	7	3
+Caux	1508	368	5	2
+Causses-et-Veyran	1474	86	4	2
+Caumont-sur-Durance	1894	1947	6	3
+Castries	1680	982	6	2
+Castillon-du-Gard	1970	1554	5	2
+Castelnau-le-Lez	1636	901	6	2
+Castelnau-de-Guers	1435	438	5	2
+Cassis	1216	2539	6	3
+Carsan	2237	1594	4	2
+Carry-le-Rouet	1331	2152	6	3
+Carpentras	2055	2048	7	3
+Caromb	2111	2107	5	3
+Cardet	2026	1080	4	2
+Capestang	1329	45	5	2
+Canet-en-Roussillon	700	17	6	2
+Candillargues	1620	1068	5	2
+Camaret-sur-Aigues	2164	1873	6	3
+Calvisson	1787	1196	6	2
+Caissargues	1796	1378	6	2
+Cairanne	2233	1933	5	3
+Cadolive	1397	2545	5	3
+Caderousse	2103	1757	5	3
+Cadenet	1735	2373	6	3
+Cabriès	1441	2379	6	3
+Cabrières	1904	1472	5	2
+Cabannes	1860	1952	6	3
+Burzet	2740	1244	4	0
+Buis-les-Baronnies	2276	2272	5	0
+Brue-Auriac	1529	2943	5	3
+Brouzet-lès-Alès	2137	1246	4	2
+Brissac	1879	702	4	2
+Brignon	1989	1213	4	2
+Bras	1472	2955	5	3
+Branoux-les-Taillades	2221	990	5	2
+Bouzigues	1448	658	5	2
+Bourg-Saint-Andéol	2373	1644	6	0
+Bourg-lès-Valence	2947	1895	7	0
+Bourdeaux	2586	2136	4	0
+Boulbon	1862	1694	5	3
+Boujan-sur-Libron	1371	247	5	2
+Bouillargues	1800	1428	6	2
+Boucoiran	1995	1186	4	2
+Bouchet	2299	1874	5	0
+Bouc-Bel-Air	1452	2413	6	3
+Bonnieux	1824	2308	5	3
+Bollène	2281	1749	6	3
+Boissières	1775	1234	4	2
+Boisset	2048	1009	5	2
+Boisseron	1758	1080	5	2
+Boffres	2921	1703	4	0
+Blauzac	1963	1367	5	2
+Bezouce	1882	1490	5	2
+Béziers	1341	214	7	2
+Bessèges	2292	1100	5	2
+Bessan	1361	422	6	2
+Bésayes	2966	2076	5	0
+Berrias-et-Casteljau	2367	1200	4	0
+Berre-l'Étang	1478	2170	6	3
+Bernis	1766	1286	5	2
+Bellegarde	1754	1514	6	2
+Belgentier	1245	2999	5	3
+Belcodène	1426	2589	5	3
+Bédoin	2124	2180	5	3
+Bédarrides	2040	1898	6	3
+Bédarieux	1616	159	6	2
+Beauvoisin	1719	1323	5	2
+Beauvallon	2856	1908	5	0
+Beauregard	2997	2187	4	0
+Beaurecueil	1512	2546	4	3
+Beaumont-lès-Valence	2862	1943	6	0
+Beaumont-de-Pertuis	1737	2690	5	3
+Beaumes-de-Venise	2122	2031	5	3
+Beaulieu	1729	1022	5	2
+Beauchastel	2826	1803	5	0
+Beaucaire	1808	1644	6	2
+Bassan	1411	253	5	2
+Barjac	2504	410	4	2
+Barjac	2308	1348	5	2
+Barbières	2958	2139	4	0
+Barbentane	1899	1748	6	3
+Banyuls de la Marenda	484	129	6	2
+Banon	2038	2628	5	3
+Gubby Town	2367	1156	4	0
+Bandol	1142	2747	6	3
+Banassac	2436	200	5	2
+Balsièges	2481	458	4	2
+Balaruc-le-Vieux	1461	685	5	2
+Balaruc-les-Bains	1442	678	6	2
+Baix	2712	1764	5	0
+Baillargues	1661	1013	6	2
+Bagnols-sur-Cèze	2163	1620	7	2
+Bagard	2073	1051	5	2
+Badaroux	2537	549	5	2
+Avignon	1948	1809	7	3
+Avèze	1972	600	5	2
+Autignac	1499	169	5	2
+Aurons	1665	2157	4	3
+Auriol	1372	2634	6	3
+Aureille	1708	1947	5	3
+Aumont-Aubrac	2722	284	5	2
+Aujargues	1790	1122	5	2
+Aubord	1757	1313	5	2
+Aubignosc	2130	2969	4	3
+Aubignan	2100	2025	6	3
+Aubenas	2620	1390	6	0
+Aubais	1755	1147	5	2
+Aubagne	1293	2571	7	3
+Assas	1703	900	5	2
+Aspres-sur-Buëch	2522	2753	5	3
+Aspiran	1566	450	5	2
+Arsac-en-Velay	2991	943	5	0
+Arpaillargues-et-Aureillac	2001	1372	5	2
+Armissan	1188	97	5	2
+Arles	1677	1630	7	3
+Argelliers	1698	673	5	2
+Argeles	547	23	6	2
+Aramon	1891	1681	6	2
+Apt	1876	2396	6	3
+Aouste-sur-Sye	2718	2054	5	0
+Antraigues-sur-Volane	2718	1358	4	0
+Ansouis	1738	2464	5	3
+Aniane	1686	586	5	2
+Anduze	2055	985	5	2
+Ancône	2581	1727	5	0
+Althen-des-Paluds	2004	1959	5	3
+Allex	2768	1898	5	0
+Alleins	1704	2162	5	3
+Allègre-les-Fumades	2200	1245	4	2
+Allauch	1336	2482	7	3
+Allan	2497	1791	5	0
+Alixan	2974	2029	5	0
+Alissas	2713	1629	5	0
+Alignan-du-Vent	1470	341	5	2
+Alès	2125	1081	7	2
+Alboussière	2944	1729	5	0
+Alba-la-Romaine	2555	1598	5	0
+Aix-en-Provence	1528	2450	8	3
+Aimargues	1685	1208	6	2
+Aigues-Vives	1740	1180	5	2
+Aigues-Mortes	1567	1191	6	2
+Aguessac	2157	98	5	2
+Agde	1311	476	7	2
+Adissan	1535	428	5	2
+Abeilhan	1450	295	5	2
+Carnoux-en-Provence	1256	2564	6	3
+Condorcet	2407	2199	0	0
+Marseille 01	1298	2384	7	3
+Marseille 02	1297	2370	7	3
+Marseille 03	1303	2376	7	3
+Marseille 04	1302	2401	7	3
+Marseille 05	1296	2401	7	3
+Marseille 06	1288	2379	7	3
+Marseille 07	1283	2360	7	3
+Marseille 08	1271	2382	7	3
+Marseille 10	1279	2415	7	3
+Marseille 09	1254	2406	7	3
+Marseille 11	1291	2438	7	3
+Marseille 12	1296	2436	7	3
+Marseille 13	1319	2408	7	3
+Marseille 14	1344	2380	7	3
+Marseille 15	1372	2354	7	3
+Marseille 16	1360	2334	6	3

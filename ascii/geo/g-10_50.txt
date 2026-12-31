@@ -1,0 +1,80 @@
+New South Wales	Queensland
+Wyreema	2344	1855	5	1
+Woodhill	2100	2967	5	1
+Westbrook	2383	1867	6	1
+Warwick	1781	2034	6	1
+Warialda	456	575	5	0
+Wamuran	2961	2865	5	1
+Toowoomba	2439	1954	8	1
+Toogoolawah	2913	2376	5	1
+Tingha	44	1212	5	0
+Tenterfield	951	2020	6	0
+Tara	2724	457	5	1
+Summerholm	2383	2450	4	1
+Stanthorpe	1346	1934	6	1
+South Grafton	292	2926	6	0
+Southbrook	2317	1717	4	1
+Samson Vale	2733	2850	4	1
+Plainland	2433	2417	5	1
+Pittsworth	2284	1634	5	1
+Peak Crossing	2216	2726	5	1
+Oakey	2567	1721	6	1
+Nobby	2138	1901	4	1
+Narangba	2797	2959	7	1
+Murphys Creek	2536	2055	4	1
+Mitchell	317	2117	4	0
+Minden	2440	2545	5	1
+Millmerran	2121	1271	5	1
+Lowood	2534	2576	6	1
+Laidley	2367	2393	5	1
+Kyogle	1377	2997	5	0
+Kleinton	2567	1950	5	1
+Kingsthorpe	2524	1814	5	1
+Killarney	1667	2294	5	1
+Kalbar	2058	2624	5	1
+Ipswich	2377	2761	5	1
+Inverell	226	1112	6	0
+Inglewood	1584	1081	5	1
+Helidon	2447	2124	5	1
+Hatton Vale	2433	2467	5	1
+Harrisville	2189	2665	4	1
+Greenmount	2214	1901	4	1
+Grantham	2421	2202	4	1
+Grafton	319	2934	6	0
+Gowrie Junction	2517	1883	5	1
+Goondiwindi	1453	305	6	1
+Glenore Grove	2467	2400	5	1
+Glen Innes	265	1738	6	0
+Gleneagle	2067	2983	5	1
+Gilgai	147	1118	4	0
+Gatton	2441	2276	6	1
+Forest Hill	2407	2356	5	1
+Fernvale	2545	2653	5	1
+Esk	2761	2422	5	1
+Emmaville	556	1598	4	0
+Elimbah	2983	2950	6	1
+Dugandan	1979	2671	4	1
+Delungra	346	830	4	0
+Dayboro	2804	2823	5	1
+Dalby	2818	1262	6	1
+Crows Nest	2740	2052	5	1
+Coutts Crossing	174	2892	5	0
+Coominya	2610	2501	5	1
+Clifton	2066	1907	5	1
+Cambooya	2285	1860	5	1
+Cabarlah	2567	2000	5	1
+Brightview	2500	2483	5	1
+Boonah	2003	2681	5	1
+Boggabilla	1395	359	5	0
+Bingara	131	572	5	0
+Beaudesert	2013	2997	6	1
+Ashford	678	1093	4	0
+Aratula	2017	2533	4	1
+Allora	1965	1981	5	1
+Kooralbyn	1920	2840	5	1
+Goombungee	2693	1851	5	1
+Waterview Heights	302	2839	5	0
+Withcott	2446	2024	5	1
+Carrolls Creek	1177	2103	0	0
+Rosenthal Heights	1760	2013	5	1
+Figtree	1544	2892	6	0

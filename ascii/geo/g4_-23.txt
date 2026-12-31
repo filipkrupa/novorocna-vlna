@@ -1,0 +1,14 @@
+	Bonaire
+Kralendijk	150	733	6	1
+Dorp Tera Kora	137	740	5	1
+Dorp Rincon	238	669	5	1
+Dorp Nikiboko	144	739	5	1
+Dorp Antriol	166	730	6	1
+Belnem	123	713	5	1
+Willemstad	122	114	8	0
+Sint Michiel Liber	150	17	6	0
+Santa Rosa	117	117	6	0
+Brievengat	150	100	6	0
+St. Michiel	143	5	6	0
+Grote Berg	192	2	5	0
+Bandariba	93	169	7	0

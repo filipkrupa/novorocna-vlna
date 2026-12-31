@@ -1,0 +1,4 @@
+Medina Region	Red Sea
+Hala'ib	1223	647	7	1
+Badr Ḩunayn	2783	2790	7	0
+Gebeit	67	317	6	1

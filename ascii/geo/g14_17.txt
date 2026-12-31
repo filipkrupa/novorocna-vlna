@@ -1,0 +1,11 @@
+Mangystau
+Zhetybay	1589	1103	6	0
+Zhanaozen	1341	1862	8	0
+Taūshyq	2347	349	5	0
+Shetpe	2139	1153	6	0
+Say-Otes	2328	2532	5	0
+Munayshy	1500	1097	6	0
+Mangistau	1691	322	7	0
+Kuryk	1180	681	6	0
+Aktau	1661	174	8	0
+Umirzak	1598	241	5	0

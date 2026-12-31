@@ -1,0 +1,17 @@
+Arica y Parinacota Region	Tacna	Tarapacá
+Putre	2802	2439	5	0
+Pozo Almonte	744	2214	6	2
+Pica	509	2669	6	2
+Matilla	486	2638	4	2
+La Tirana	664	2343	5	2
+Iquique	787	1850	8	2
+Huara	1004	2228	5	2
+Cuya	1839	1820	4	0
+Chanavayita	295	1811	4	2
+Camiña	1687	2574	5	2
+Camarones	1990	2133	4	0
+Arica	2524	1699	8	0
+Alto Hospicio	731	1895	8	2
+Baquedano	861	2246	4	2
+Tacna	2985	1746	8	1
+Los Palos	2714	1561	0	1

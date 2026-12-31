@@ -1,0 +1,599 @@
+Greater Poland	Kujawsko-Pomorskie	Lesser Poland	Liberecký kraj	Lower Silesia	Lubusz	Opole Voivodeship	Pomerania	Silesia	West Pomerania
+Ves	17	29	0	3
+Háj	11	91	0	3
+Habartice	19	65	4	3
+Dolní Oldřiš	8	152	0	3
+Černousy	4	50	4	3
+Boleslav	6	30	0	3
+Zwierzyń	1832	568	5	5
+Żukowice	673	983	5	4
+Żółtnica	2674	1809	4	9
+Żnin	1850	2720	6	1
+Żmigród	467	1906	6	4
+Złotów	2363	2041	6	0
+Złotoryja	126	920	6	4
+Złotniki	1494	1845	5	0
+Złocieniec	2533	1011	6	9
+Zielona Góra	935	506	8	5
+Zgorzelec	149	8	7	4
+Żerniki Wrocławskie	33	2057	5	4
+Żerniki	123	1920	6	4
+Żerków	1069	2563	5	0
+Zduny	646	2377	6	0
+Zbąszynek	1243	817	6	5
+Zbąszyń	1251	925	6	0
+Zawonia	316	2198	5	4
+Zawidów	25	62	6	8
+Żary	642	137	7	5
+Zaniemyśl	1156	2162	5	0
+Zakrzewo	2412	2155	5	0
+Zakrzewo	1394	1725	4	0
+Zakrzew	924	2537	5	0
+Zagrodno	191	865	5	4
+Zagórów	1168	2896	5	0
+Żagań	618	315	7	5
+Zabór	952	717	5	5
+Wysoka	2181	2084	5	0
+Wysoka	1777	38	4	5
+Wyrzysk	2153	2268	6	0
+Wymiarki	511	82	5	5
+Wschowa	807	1317	6	5
+Września	1325	2565	7	0
+Wronki	1711	1380	6	0
+Wrocław	103	2030	9	4
+Wolsztyn	1116	1117	6	0
+Wołów	337	1644	6	4
+Włoszakowice	928	1365	5	0
+Wleń	16	675	5	4
+Witkowo	1440	2773	6	0
+Witaszyce	942	2562	6	0
+Wioska	1200	1250	4	0
+Wiórek	1304	1908	5	0
+Wińsko	470	1614	5	4
+Wilkowo	1255	468	5	5
+Wilkowice	885	1534	5	0
+Wilków	102	2663	5	6
+Wilków	92	928	5	4
+Wijewo	916	1186	5	0
+Wierzchowo	2460	1100	5	9
+Wierzbno	638	2668	4	0
+Wielichowo	1116	1352	5	0
+Wieleń	1895	1171	6	0
+Więcbork	2354	2491	6	1
+Węgorzyno	2541	560	5	9
+Węgliniec	288	229	5	4
+Wawrów	1748	297	5	5
+Wąsosz	562	1691	5	4
+Warta Bolesławiecka	232	668	5	4
+Wapno	1908	2475	5	0
+Wałcz	2278	1471	7	9
+Wągrowiec	1808	2200	7	0
+Wądroże Wielkie	117	1332	4	4
+Uraz	250	1851	5	4
+Ujście	2053	1732	6	0
+Udanin	37	1455	5	4
+Tyniec Mały	19	1920	5	4
+Tychowo	2928	1258	5	9
+Twardogóra	365	2469	6	4
+Tuczno	2194	1154	5	9
+Tuchola	2588	2859	6	1
+Trzemeszno	1561	2823	6	0
+Trzebnica	311	2063	6	4
+Trzebiszewo	1628	400	4	5
+Trzebiechów	1021	736	5	5
+Trzcinna	1882	11	4	9
+Trzciel	1365	873	5	5
+Trzcianka	2041	1456	6	0
+Torzym	1313	82	5	5
+Tomice	1067	2738	4	0
+Tarnowo Podgórne	1466	1663	6	0
+Tarnówka	2342	1853	5	0
+Szymanowo	605	1893	4	0
+Szydłowo	2162	1612	5	0
+Szubin	2010	2740	6	1
+Szprotawa	566	537	6	5
+Szlichtyngowa	712	1244	5	5
+Szczodre	195	2183	4	4
+Szczepanów	198	1611	5	4
+Szczecinek	2708	1699	7	9
+Szczaniec	1269	682	5	5
+Szamotuły	1612	1578	6	0
+Szamocin	2028	2127	6	0
+Sypniewo	2468	1606	5	0
+Sypniewo	2370	2327	5	1
+Syców	308	2720	6	4
+Święta Katarzyna	26	2115	5	4
+Świerzawa	14	895	5	4
+Świebodzin	1248	534	7	5
+Święciechowa	855	1498	5	0
+Świdwin	2775	777	6	9
+Świdnica	888	390	5	5
+Swarzynice	1001	752	4	5
+Swarzędz	1413	2085	7	0
+Sułów	500	2168	5	4
+Sulmierzyce	606	2531	5	0
+Sułkowice	790	2041	4	0
+Borne Sulinowo	2577	1534	6	9
+Sulików	76	68	5	4
+Sulęcin	1444	117	6	2
+Sulechów	1084	625	6	5
+Suchy Las	1473	1877	6	0
+Suchań	2280	325	5	9
+Strzelce Krajeńskie	1877	530	6	5
+Strzelce	66	2861	5	6
+Strzałkowo	1307	2818	6	0
+Stęszew	1284	1701	6	0
+Stargard	2337	50	7	9
+Stare Polichno	1719	430	4	5
+Stare Kurowo	1857	677	5	5
+Stara Dąbrowa	2422	144	4	9
+Środa Wielkopolska	1228	2276	7	0
+Środa Śląska	164	1595	6	4
+Śrem	1089	2015	7	0
+Sośno	2389	2687	5	1
+Sośnie	473	2634	5	0
+Sośnica	861	2681	4	0
+Solniki Wielkie	164	2473	4	4
+Solec	1107	2329	4	0
+Sokolniki	1252	2707	4	0
+Sobótka	780	2859	5	0
+Smolec	73	1882	5	4
+Śmiłowo	2136	1921	5	0
+Śmigiel	1013	1527	6	0
+Słupia Wiełka	1218	2220	4	0
+Słupia Kapitulna	608	1959	5	0
+Słupca	1287	2872	6	0
+Ślesin	2165	2703	5	1
+Sławoborze	2890	707	5	9
+Sława	876	1072	6	5
+Skwierzyna	1599	507	6	5
+Skrzatusz	2204	1582	4	0
+Skoki	1672	2161	6	0
+Skąpe	1153	458	4	5
+Skalmierzyce	701	2963	5	0
+Sitno	2658	1665	5	9
+Sieroszewice	633	2972	5	0
+Sieraków	1651	1080	6	0
+Sieniawa Żarska	640	60	5	5
+Sieniawa	1363	378	5	5
+Siekierczyn	122	194	5	4
+Siedlisko	1986	1386	5	0
+Siedlisko	769	814	5	5
+Siedlec	1138	1003	5	0
+Siedlec	794	2126	4	0
+Siechnice	34	2147	6	4
+Sicienko	2204	2801	5	1
+Serby	685	1112	5	4
+Sępólno Krajeńskie	2452	2532	6	1
+Sędziszowa	26	876	4	4
+Ścinawa	416	1425	6	4
+Sarbinowo	1851	2667	4	1
+Santok	1738	410	5	5
+Sadki	2160	2449	5	1
+Rzeczenica	2758	2108	5	7
+Rymań	2944	529	5	9
+Rydzyna	787	1668	5	0
+Ryczywół	1813	1831	5	0
+Rychtal	145	2851	5	0
+Rybno	1610	2288	5	0
+Rudna	510	1264	5	4
+Rozdrażew	782	2505	5	0
+Rokietnica	1512	1746	5	0
+Rogoźno	1752	1990	6	0
+Rogowo	1724	2651	5	1
+Rogalinek	1249	1900	5	0
+Rogalin	1235	1938	5	0
+Resko	2773	406	6	9
+Recz	2260	547	5	9
+Rawicz	609	1859	7	0
+Ratowice	33	2272	5	4
+Raszków	718	2726	5	0
+Rakoniewice	1139	1273	5	0
+Radowo Małe	2666	448	5	9
+Raciąż	2662	2787	5	1
+Rąbino	2866	945	5	9
+Pyzdry	1171	2690	5	0
+Puszczykowo	1286	1849	6	0
+Pszczew	1477	782	5	5
+Psary	187	2032	5	4
+Przytoczna	1578	679	5	5
+Przygodzice	592	2824	5	0
+Przybysławice	706	2713	5	0
+Przyborów	800	769	5	5
+Przemków	525	794	6	4
+Przemęt	1008	1301	5	0
+Przelewice	2104	76	5	9
+Przechlewo	2798	2252	5	7
+Prusice	371	1960	5	4
+Prochowice	273	1365	6	4
+Poznań	1407	1930	9	0
+Powidz	1414	2919	5	0
+Poniec	763	1809	5	0
+Polkowice	504	1073	7	4
+Połczyn-Zdrój	2764	1096	6	9
+Połajewo	1799	1733	5	0
+Pogorzela	822	2230	5	0
+Krążkowo	800	1067	4	5
+Pobiedziska	1478	2288	6	0
+Pniewy	1509	1257	6	0
+Płoty	2802	267	6	9
+Ploty	986	414	5	5
+Plewiska	1367	1810	6	0
+Pleszew	896	2785	6	0
+Platerówka	60	172	4	4
+Pisarzowice	145	231	5	4
+Piła	2151	1738	7	0
+Pietrzykowice	55	1880	4	4
+Pieńsk	249	47	6	4
+Pielgrzymka	116	814	5	4
+Piaski	885	2073	5	0
+Perzów	276	2810	5	0
+Pępowo	766	2127	5	0
+Pełczyce	2044	304	5	9
+Pecna	1183	1800	5	0
+Paszowice	11	1153	5	4
+Pamiątkowo	1553	1681	5	0
+Pakosław	1435	1247	5	0
+Pakosław	614	2058	5	0
+Otyń	848	711	5	5
+Ostrzeszów	426	2934	6	0
+Ostrów Wielkopolski	655	2807	7	0
+Ostrowite	2633	2668	4	7
+Ostroróg	1626	1450	5	0
+Osina	2605	12	5	9
+Osiek nad Notecią	2120	2291	6	0
+Osiek	367	1234	5	4
+Osiecznica	1077	50	5	5
+Osiecznica	327	421	5	4
+Osieczna	904	1679	5	0
+Opalenica	1309	1413	6	0
+Ołtaszyn	62	2029	6	4
+Olszyna	67	372	6	4
+Olszanica	207	800	5	4
+Oleśnica	213	2390	7	4
+Kołaczkowo	1217	2624	5	0
+Okonek	2536	1852	6	0
+Odolanów	574	2674	6	0
+Ochla	879	471	5	5
+Obrzycko	1703	1528	5	0
+Oborniki Śląskie	301	1915	6	4
+Oborniki	1647	1814	6	0
+Obora	418	1137	5	4
+Objezierze	1605	1763	5	0
+Nowy Tomyśl	1319	1128	6	0
+Nowogrodziec	195	399	6	4
+Nowogródek Pomorski	1911	29	4	9
+Nowogród Bobrzański	799	235	6	5
+Nowogard	2674	116	6	9
+Nowe Skalmierzyce	710	2993	6	0
+Nowe Miasto nad Wartą	1090	2411	5	0
+Nowe Miasteczko	691	732	5	5
+Nowa Sól	803	717	7	5
+Nochowo	1073	1978	5	0
+Niwiska	821	391	5	5
+Niegosławice	588	713	5	5
+Niechlów	689	1368	5	4
+Niechanowo	1465	2678	5	0
+Nekla	1365	2413	5	0
+Namysłów	76	2723	6	6
+Nakło nad Notecią	2142	2602	7	1
+Mysłowice	2894	634	4	9
+Murowana Goślina	1575	2009	6	0
+Mrozów	188	1788	5	4
+Mrocza	2243	2604	6	1
+Moszczanka	719	2738	4	0
+Mostkowo	1993	57	5	9
+Mosina	1245	1847	6	0
+Mogilno	1658	2956	6	1
+Mirosławiec	2341	1088	5	9
+Minkowice Oławskie	19	2462	5	4
+Miłoszyce	50	2313	5	4
+Miłosław	1203	2490	5	0
+Miłocice	46	2483	4	4
+Miłkowice	256	1072	5	4
+Milicz	528	2271	6	4
+Mikstat	532	2974	5	0
+Mieścisko	1744	2332	5	0
+Mierczyce	93	1314	4	4
+Mieleszyn	1669	2498	5	0
+Miękinia	188	1736	5	4
+Miejska Górka	656	1958	5	0
+Międzyrzecz	1445	578	6	5
+Międzylesie	1145	383	5	5
+Międzychód	1599	897	6	0
+Międzybórz	396	2666	5	4
+Miedzichowo	1376	959	4	0
+Miechów	257	2779	4	0
+Miasteczko Krajeńskie	2098	2005	5	0
+Męcinka	74	1097	5	4
+Maszewo	2496	62	5	9
+Maślice	158	1927	6	4
+Marianowo	2383	266	5	9
+Margonin	1973	2095	5	0
+Małomice	556	450	5	5
+Małkowice	77	1823	4	4
+Malczyce	220	1494	5	4
+Lwówek Śląski	111	586	6	4
+Lwówek	1448	1181	5	0
+Lutynia	135	1784	5	4
+Lutom	1626	1142	4	0
+Łupowo	1702	121	5	5
+Lubrza	1304	443	5	5
+Łubowo	2586	1392	5	9
+Łubowo	1512	2453	5	0
+Luboń	1347	1893	7	0
+Lubomierz	13	510	5	4
+Lubniewice	1516	250	5	5
+Lubiń	965	1898	5	0
+Lubin	401	1201	7	4
+Lubięcin	890	877	5	5
+Lubasz	1852	1523	5	0
+Lubań	120	288	7	4
+Łowyń	1501	909	4	0
+Łobżenica	2262	2256	5	0
+Łobez	2639	621	6	9
+Lisowice	288	1347	5	4
+Lisewo	1083	2694	4	0
+Lipno	917	1567	5	0
+Lipnica	2996	2407	5	7
+Lipnica	1571	1480	5	0
+Lipka	2496	2251	5	0
+Lipa Piotrowska	174	1994	6	4
+Leszno	840	1575	7	0
+Leśna	24	264	6	4
+Legnickie Pole	144	1242	5	4
+Legnica	210	1162	8	4
+Lędyczek	2537	1962	4	0
+Łęczyca	1308	1875	5	0
+Łaziska	240	608	4	4
+Łagów	1334	298	5	5
+Łagów	158	44	5	4
+Lądek	1209	2930	5	0
+Łabiszyn	1952	2920	6	1
+Kwilcz	1555	1086	5	0
+Kuślin	1364	1315	4	0
+Kunice	222	1248	5	4
+Książ Wielkopolski	1062	2240	5	0
+Krzyż Wielkopolski	1881	1011	6	0
+Krzywiń	963	1820	5	0
+Krzywa	283	812	4	4
+Krzykosy	1110	2374	5	0
+Krzeszyce	1583	7	5	5
+Krzemieniewo	859	1834	6	0
+Krzęcin	2082	490	5	9
+Krotoszyn	1848	2956	4	1
+Krotoszyn	699	2437	7	0
+Krotoszyce	147	1046	4	4
+Krosno Odrzańskie	1055	99	6	5
+Krosno	1224	1833	5	0
+Krośnice	476	2359	5	4
+Krosinko	1234	1814	5	0
+Królikowo	1960	2624	4	1
+Krobia	774	1982	6	0
+Krajenka	2298	1991	5	0
+Kożuchów	746	595	6	5
+Koźmin Wielkopolski	827	2454	6	0
+Kotlin	919	2648	5	0
+Kotla	745	1036	5	4
+Kostrzyn	1398	2228	6	0
+Kostomłoty	46	1611	5	4
+Kościan	1088	1649	7	0
+Korytnica	770	2710	4	0
+Koronowo	2314	2937	6	1
+Kórnik	1248	2089	6	0
+Konotop	932	904	5	5
+Konin Żagański	546	197	4	5
+Konarzyny	2823	2379	4	7
+Konary	657	2042	5	0
+Konary	41	1391	4	4
+Komorniki	1339	1811	6	0
+Kolsko	961	960	5	5
+Kołaczkowo	2034	2784	5	1
+Koczała	2904	2065	5	7
+Kobylnica	1446	2076	5	0
+Kobylin	716	2227	5	0
+Kobyla Góra	379	2838	5	0
+Kłodawa	1786	215	5	5
+Kłobuczyn	616	931	4	4
+Kleszczewo	1334	2172	4	0
+Klenica	992	784	5	5
+Kłecko	1632	2431	5	0
+Kiszkowo	1589	2266	5	0
+Kije	1099	541	5	5
+Kiełczów	140	2178	5	4
+Kęsowo	2559	2716	5	1
+Kępno	278	2989	6	0
+Kcynia	1992	2488	6	1
+Kaźmierz	1513	1584	5	0
+Kąty Wrocławskie	31	1768	6	4
+Karsin	2908	2921	5	7
+Kargowa	1071	861	5	5
+Kamień Krajeński	2534	2520	5	1
+Kamieniec Wrocławski	72	2182	5	4
+Kamieniec	1166	1462	5	0
+Kamienica	2479	2811	4	1
+Kalisz Pomorski	2299	906	6	9
+Kaczory	2103	1882	5	0
+Kaczeniec	825	341	4	5
+Jutrosin	650	2170	5	0
+Jenin	1696	98	5	5
+Jemielno	524	1543	0	4
+Jędrzychowice	185	16	4	4
+Jawor	51	1193	7	4
+Jastrowie	2420	1818	6	0
+Jasień	751	14	6	5
+Jarocin	973	2503	7	0
+Jaraczewo	969	2297	5	0
+Janowiec Wielkopolski	1756	2490	6	1
+Janków Przygodzki	598	2788	5	0
+Jabłonna	1206	1207	5	0
+Ińsko	2436	550	5	9
+Iłowa	501	200	6	5
+Idzikowice	146	2695	5	6
+Grzmiąca	2837	1435	5	9
+Gryfów Śląski	31	420	6	4
+Gryfice	2916	200	6	9
+Gromadka	361	765	5	4
+Grodzisk Wielkopolski	1228	1365	6	0
+Grębocice	599	1167	5	4
+Granowo	1222	1529	5	0
+Gralewo	1750	385	5	5
+Grabowo Królewskie	1241	2621	4	0
+Gozdnica	436	99	5	5
+Gostyń	882	2012	7	0
+Gostycyn	2490	2810	5	1
+Gorzyce Wielkie	637	2730	5	0
+Gorzów Wielkopolski	1734	225	8	5
+Góra	666	1535	6	4
+Gołuchów	850	2931	5	0
+Golina Wielka	700	1784	5	0
+Golina	915	2483	5	0
+Gołańcz	1943	2300	5	0
+Gniezno	1535	2583	7	0
+Głogów	664	1084	7	4
+Glisno	1476	242	5	5
+Gizałki	1043	2769	4	0
+Gaworzyce	628	882	5	4
+Gąsawa	1768	2756	5	1
+Garki	538	2643	4	0
+Gajków	60	2187	4	4
+Dziadowa Kłoda	235	2709	5	4
+Dychów	986	61	4	5
+Duszniki	1447	1406	5	0
+Drezdenko	1838	831	6	5
+Drawsko Pomorskie	2531	810	6	9
+Drawsko	1854	1031	5	0
+Drawno	2220	759	5	9
+Dopiewo	1357	1676	5	0
+Dominowo	1292	2358	4	0
+Domaszowice	43	2889	5	6
+Domasław	11	1956	5	4
+Dolsk	982	2063	5	0
+Dolice	2191	203	5	9
+Dobrzyca	867	2603	5	0
+Dobrzany	2359	429	5	9
+Dobroszyce	268	2342	5	4
+Dobra	2586	310	5	9
+Dobieszczyzna	1027	2673	5	0
+Dobiegniew	1969	754	5	5
+Długołęka	179	2191	5	4
+Deszczno	1670	320	5	5
+Debrzno	2538	2236	6	7
+Dębno Polskie	586	1880	4	0
+Daszewice	1300	1957	5	0
+Damasławek	1840	2501	5	0
+Dąbrowa	1747	2943	5	1
+Dąbie	1011	152	4	5
+Czyżówek	509	161	4	5
+Człuchów	2667	2359	6	7
+Człopa	2089	1121	5	9
+Czerwonak	1465	1982	6	0
+Czerwieńsk	1013	423	6	5
+Czersk	2796	2976	6	7
+Czerniejewo	1426	2489	5	0
+Czernica	46	2245	5	4
+Czermin	950	2750	5	0
+Czempiń	1144	1764	6	0
+Czarnków	1902	1564	6	0
+Czarne	2684	1938	6	7
+Czapury	1317	1913	5	0
+Czaplinek	2558	1233	6	9
+Cigacice	1036	613	5	5
+Cieszków	631	2357	5	4
+Cielętniki	298	2208	4	4
+Ciechów	132	1568	5	4
+Chrzypsko Wielkie	1628	1229	5	0
+Chróścina	744	1540	4	4
+Choszczno	2169	421	6	9
+Chojnów	274	937	6	4
+Chojno	626	2009	5	0
+Chojnice	2696	2557	7	7
+Chodzież	1995	1920	7	0
+Chocz	976	2870	5	0
+Chociwel	2467	333	5	9
+Chocianów	419	902	6	4
+Bytom Odrzański	731	824	6	5
+Bytnica	1151	169	5	5
+Buk	1355	1520	6	0
+Budzyń	1890	1988	6	0
+Wielki Buczek	134	2966	4	0
+Brzeżno	2699	792	5	9
+Brzeźnica	714	393	5	5
+Brzeg Dolny	273	1708	6	4
+Brusy	2884	2718	6	7
+Brojce	2957	360	5	9
+Brójce	1317	674	5	5
+Brody	1439	1295	5	0
+Brody	1061	434	5	5
+Brodnica	1141	1891	5	0
+Brenno	923	1215	5	0
+Bralin	286	2903	5	0
+Borek Wielkopolski	917	2241	5	0
+Bolesławiec	264	570	7	4
+Bojanowo Stare	993	1584	5	0
+Bojanowo	707	1748	5	0
+Bojadła	953	810	5	5
+Bogdaniec	1689	71	5	5
+Bobrowniki	865	732	4	5
+Bobrowice	949	91	5	5
+Bobolice	2955	1589	6	9
+Bledzew	1517	414	5	5
+Bierzwnik	2036	665	5	9
+Bierutów	124	2546	6	4
+Bielawy	769	938	5	5
+Bielany Wrocławskie	36	1968	5	4
+Biały Bór	2897	1835	5	9
+Białośliwie	2105	2125	5	0
+Białe Błota	2095	2916	6	1
+Barwice	2745	1355	6	9
+Barlinek	1995	219	6	9
+Barcin	1866	2946	6	1
+Baczyna	1755	115	5	5
+Babimost	1165	828	6	5
+Jelcz Laskowice	21	2316	6	4
+Jerzmanowa	596	1045	4	4
+Radwanice	571	948	5	4
+Wisznia Mała	248	2045	4	4
+Baranowo	1435	1786	5	0
+Broniszewice	967	2816	5	0
+Wilczyce	129	2155	5	4
+Dobrzykowice	94	2192	5	4
+Mirków	161	2170	5	4
+Radwanice	54	2109	5	4
+Brzyskorzystewko	1892	2692	5	1
+Gajowice	96	2002	7	4
+Gądów-Popowice Południowe	127	1970	7	4
+Grabiszyn-Grabiszynek	94	1982	6	4
+Jerzmanowo-Jarnołtów-Strachowice-Osiniec	123	1863	5	4
+Kuźniki	125	1951	6	4
+Muchobór Mały	109	1969	6	4
+Muchobór Wielki	97	1945	6	4
+Nowy Dwór	115	1956	6	4
+Pilczyce-Kozanów-Popowice Północne	131	1977	7	4
+Bieńkowice	51	2094	4	4
+Borek	84	2009	6	4
+Gaj	80	2040	6	4
+Huby	89	2041	6	4
+Jagodno	52	2059	6	4
+Krzyki-Partynice	64	2002	7	4
+Księże	75	2086	6	4
+Osiedle Powstańców Śląskich	93	2021	7	4
+Przedmieście Oławskie	102	2048	7	4
+Tarnogaj	82	2063	6	4
+Karłowice-Różanka	137	2043	7	4
+Kleczków	128	2028	6	4
+Osobowice-Rędzin	167	1983	5	4
+Polanowice-Poświętne-Ligota	160	2039	6	4
+Psie Pole Zawidawie	148	2114	7	4
+Świniary	196	1980	5	4
+Przedmieście Świdnickie	101	2035	6	4
+Szczepin	116	2010	6	4
+Biskupin-Sępolno-Dąbie-Bartoszowice	108	2091	7	4
+Nadodrze	125	2031	7	4
+Ołbin	121	2053	7	4
+Plac Grunwaldzki	112	2060	6	4
+Zacisze-Zalesie-Szczytniki	114	2074	6	4
+Stare Miasto	110	2037	6	4
+Kowale	132	2101	5	4
+Gądki	1312	2047	4	0
+Malta	1604	29	0	5

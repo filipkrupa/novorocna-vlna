@@ -1,0 +1,900 @@
+Apulia	Basilicate	Calabria	Campania	Molise
+Zumpano	311	1293	4	2
+Villapiana	846	1455	5	2
+Viggianello	972	1085	4	1
+Verzino	313	1856	5	2
+Verbicaro	761	907	5	2
+Vaccarizzo Albanese	585	1433	5	2
+Umbriatico	353	1918	4	2
+Trenta	285	1321	5	2
+Trebisacce	871	1534	6	2
+Tortora	941	805	4	2
+Torretta	454	2036	5	2
+Campora San Giovanni	68	1096	5	2
+Torre Melissa	310	2107	5	2
+Torano Castello	504	1161	5	2
+Terravecchia	466	1946	5	2
+Terranova da Sibari	655	1340	6	2
+Terranova di Pollino	978	1296	5	1
+Taverna	22	1581	5	2
+Tarsia	623	1273	5	2
+Surdo	328	1201	5	2
+Strongoli	266	2054	6	2
+Spezzano Piccolo	290	1342	5	2
+Spezzano della Sila	300	1339	5	2
+Spezzano Albanese	669	1309	6	2
+Soveria Mannelli	78	1377	5	2
+Sorbo San Basile	19	1569	4	2
+Sibari	747	1455	5	2
+Sersale	10	1730	6	2
+Serrastretta	13	1416	5	2
+Serra Pedace	279	1346	5	2
+Serra d'Aiello	90	1126	4	2
+Scarcelli	400	1017	5	2
+Scandale	123	1962	5	2
+Scalea	806	796	6	2
+Scala Coeli	448	1887	5	2
+Savelli	313	1776	5	2
+Sartano	512	1179	5	2
+Saracena	779	1159	5	2
+San Vincenzo la Costa	365	1151	4	2
+Santo Stefano di Rogliano	192	1321	5	2
+Sant'Ippolito	267	1294	4	2
+Santa Sofia d'Epiro	546	1328	5	2
+Santa Severina	148	1911	5	2
+Santa Maria le Grotte	477	1142	4	2
+Sant'Agata di Esaro	622	983	5	2
+Santa Domenica Talao	819	854	5	2
+Santa Caterina Albanese	586	1070	4	2
+San Sosti	659	1030	5	2
+San Pietro in Guarano	342	1313	5	2
+San Pietro in Amantea	137	1112	4	2
+San Pietro Apostolo	4	1468	5	2
+San Nicola dell'Alto	291	1972	5	2
+San Nicola Arcella	843	786	5	2
+San Mauro Marchesato	106	1926	5	2
+San Martino di Finita	490	1110	4	2
+San Marco Argentano	557	1125	5	2
+San Mango d'Aquino	60	1192	5	2
+San Lucido	310	1053	6	2
+San Lorenzo del Vallo	667	1299	5	2
+San Lorenzo Bellizzi	889	1330	4	2
+San Giovanni in Fiore	254	1697	6	2
+San Giorgio Albanese	582	1453	5	2
+Sangineto	606	915	4	2
+San Giacomo	525	1464	4	2
+San Giacomo	500	1114	4	2
+San Fili	340	1144	5	2
+San Donato di Ninea	712	1047	4	2
+San Demetrio Corone	570	1361	5	2
+San Cosmo Albanese	584	1415	4	2
+San Biase	224	1091	4	2
+San Benedetto Ullano	427	1124	4	2
+San Basile	810	1163	5	2
+Rovito	306	1317	5	2
+Rotonda	952	1039	5	1
+Rota Greca	467	1114	5	2
+Rossano Stazione	599	1635	7	2
+Rossano	576	1634	6	2
+Roseto Capo Spulico	986	1604	4	2
+Rose	399	1294	5	2
+Rogliano	178	1317	6	2
+Roggiano Gravina	618	1162	6	2
+Rocca di Neto	183	2008	6	2
+Roccabernarda	133	1861	5	2
+Rende	332	1180	5	2
+Quattromiglia	345	1238	7	2
+Praia a Mare	894	784	6	2
+Platania	6	1322	5	2
+Plataci	900	1433	5	2
+Pietrapaola	487	1816	4	2
+Pietrafitta	261	1339	5	2
+Piane Crati	235	1323	5	2
+Petronà	44	1758	5	2
+Petilia Policastro	113	1782	6	2
+Pedivigliano	110	1305	4	2
+Pedali	995	1060	5	1
+Pedace-Perito	276	1336	5	2
+Paterno Calabro	228	1265	5	2
+Parenti	161	1411	5	2
+Papasidero	872	906	4	2
+Papanice	71	2027	5	2
+Paola	363	1037	6	2
+Panettieri	60	1454	4	2
+Paludi	529	1680	5	2
+Pallagorio	308	1908	5	2
+Pagliarelle	140	1751	5	2
+Orsomarso	799	907	5	2
+Nocera Terinese	35	1167	5	2
+Motta Santa Lucia	91	1293	4	2
+Mottafollone	648	1065	5	2
+Mormanno	893	992	5	2
+Morano Calabro	841	1138	5	2
+Montalto Uffugo	403	1155	5	2
+Mongrassano	526	1112	4	2
+Mirto	601	1774	6	2
+Mesoraca	79	1788	6	2
+Mendicino	263	1195	5	2
+Melissa	310	2030	5	2
+Massa	984	745	4	1
+Marzi	171	1307	5	2
+Martirano Lombardo	75	1232	4	2
+Martirano	81	1248	4	2
+Marina di Schiavonea	650	1533	6	2
+Marina di Fuscaldo	424	1007	5	2
+Marina di Camerota	1004	367	5	3
+Marcedusa	27	1836	4	2
+Maratea	999	715	5	1
+Marano Principato	298	1174	5	2
+Marano Marchesato	313	1174	5	2
+Mangone	204	1333	4	2
+Mandatoriccio	467	1834	5	2
+Malvito	601	1053	4	2
+Malito	158	1247	4	2
+Maierà	717	850	4	2
+Magisano	13	1628	5	2
+Luzzi	448	1287	5	2
+Lungro	738	1126	5	2
+Longobucco	448	1610	5	2
+Longobardi	211	1075	4	2
+Laurignano	279	1242	5	2
+Lattarico	451	1127	5	2
+Lappano	320	1311	4	2
+Laino Castello-Nuovo Centro	936	977	4	2
+Laino Borgo	954	973	5	2
+Lago	171	1148	5	2
+Aprigliano	242	1340	5	2
+Guardia Piemontese	466	1000	4	2
+Grisolia	725	856	5	2
+Grimaldi	141	1235	5	2
+Fuscaldo	414	1028	5	2
+Frascineto	834	1264	5	2
+Francavilla Marittima	816	1395	5	2
+Fiumefreddo Bruzio	236	1071	4	2
+Firmo	722	1163	5	2
+Falerna	3	1172	5	2
+Falconara Albanese	275	1088	4	2
+Fagnano Castello	572	1063	5	2
+Doria	730	1356	5	2
+Donnici Superiore	248	1304	4	2
+Donnici Inferiore	250	1293	5	2
+Domanico	217	1207	4	2
+Diamante	681	822	5	2
+Destro	489	1694	4	2
+Decollatura	46	1358	5	2
+Cutro	35	1987	6	2
+Crucoli	427	2003	5	2
+Crotone	81	2128	7	2
+Crosia	568	1771	4	2
+Cropalati	517	1727	5	2
+Cotronei	159	1777	6	2
+Cosenza	299	1253	7	2
+Corigliano Calabro	596	1519	6	2
+Colosimi	119	1399	4	2
+Cleto	90	1158	4	2
+Civita	828	1313	5	2
+Cittadella del Capo	559	876	5	2
+Cirò Marina	369	2125	6	2
+Cirò	383	2064	5	2
+Cirella	714	810	5	2
+Cicala	22	1486	5	2
+Cetraro	517	942	5	2
+Cerzeto	508	1116	4	2
+Cervicati	542	1127	4	2
+Cerva	24	1745	5	2
+Cerisano	277	1177	5	2
+Cerenzia	246	1788	5	2
+Cerchiara di Calabria	860	1384	5	2
+Cellara	218	1335	4	2
+Celico	310	1340	5	2
+Castrovillari	816	1202	7	2
+Castroregio	992	1478	4	2
+Castrolibero	310	1195	4	2
+Castiglione Cosentino	353	1288	5	2
+Castelluccio Inferiore	1002	981	5	1
+Castagna	55	1437	4	2
+Cassano All'Ionio	781	1327	6	2
+Casole Bruzio	284	1332	5	2
+Casino Vecchiarello	517	1833	6	2
+Casabona	250	1954	5	2
+Carpanzano	148	1305	4	2
+Carolei	255	1220	5	2
+Carlopoli	54	1455	5	2
+Cariati	496	1955	6	2
+Carfizzi	308	1974	5	2
+Dipignano	239	1252	5	2
+Campana	414	1822	5	2
+Camigliatello Silano	341	1441	5	2
+Caloveto	507	1761	5	2
+Calopezzati	561	1802	4	2
+Caccuri	226	1778	5	2
+Buonvicino	689	884	4	2
+Bonifati	586	902	4	2
+Bocchigliero	419	1751	5	2
+Bisignano	507	1281	6	2
+Bianchi	101	1410	4	2
+Belvedere Marittimo	619	862	6	2
+Belvedere Spinello	207	1892	5	2
+Belsito	177	1287	4	2
+Belmonte Calabro	164	1082	4	2
+Andali	13	1769	5	2
+Amica	601	1667	5	2
+Amendolara	952	1583	5	2
+Amantea	127	1075	6	2
+Altomonte	699	1130	5	2
+Altilia	130	1253	4	2
+Alessandria del Carretto	959	1380	4	2
+Albidona	923	1472	5	2
+Albi	25	1597	5	2
+Aieta	928	823	4	2
+Aiello Calabro	118	1165	5	2
+Acri	496	1386	6	2
+Acquappesa	496	954	4	2
+Acquaformosa	723	1091	5	2
+Zungoli	2128	203	5	3
+Zapponeta	2457	956	5	0
+Volturino	2477	124	5	0
+Volturara Appula	2496	52	4	0
+Villanova del Battista	2119	158	5	3
+Villammare	1077	594	5	3
+Villamaina	1971	89	5	3
+Villa Littorio	1366	337	4	3
+Villa Castelli	1583	2475	6	0
+Viggiano	1342	900	5	1
+Vietri di Potenza	1600	508	5	1
+Vieste	2882	1171	6	0
+Vico del Gargano	2897	957	6	0
+Vibonati	1099	584	5	3
+Venosa	1963	813	6	1
+Veglie	1335	2962	6	0
+Valva	1739	268	5	3
+Valsinni	1171	1444	5	1
+Vallo della Lucania	1228	266	6	3
+Valle dell'Angelo	1344	368	4	3
+Vallata	2040	254	5	3
+Valenzano	2044	1885	6	0
+Vaglio Basilicata	1666	914	5	1
+Ururi	2815	16	5	4
+Uggiano Montefusco	1386	2605	5	0
+Tursi	1247	1471	6	1
+Turi	1917	2020	6	0
+Troia	2364	317	6	0
+Trivigno	1580	989	4	1
+Trinitapoli	2357	1089	6	0
+Triggiano	2065	1925	7	0
+Triggianello	1925	2169	4	0
+Tricarico	1615	1143	6	1
+Trevico	2048	233	4	3
+Trentinara	1400	115	5	3
+Trecchina	1026	776	5	1
+Trani	2277	1410	7	0
+Tramutola	1319	788	5	1
+Tortorella	1142	606	4	3
+Torricella	1355	2498	5	0
+Torre Santa Susanna	1468	2739	6	0
+Torre Orsaia	1133	473	5	3
+Torremaggiore	2689	294	6	0
+Torre a Mare	2083	2000	6	0
+Torraca	1111	636	4	3
+Toritto	1998	1679	6	0
+Torella dei Lombardi	1937	108	5	3
+Torchiara	1322	54	4	3
+Tolve	1694	1016	5	1
+Tito	1584	676	6	1
+Terlizzi	2129	1545	7	0
+Teora	1853	253	5	3
+Teggiano-Macchiaroli	1379	540	5	3
+Teana	1126	1153	4	1
+Taranto	1464	2247	8	0
+Sturno	2022	112	5	3
+Stornarella	2256	730	6	0
+Stornara	2287	770	6	0
+Stio	1310	252	4	3
+Stigliano	1402	1230	6	1
+Stella Cilento	1232	93	4	3
+Statte	1529	2201	6	0
+Spinoso	1269	967	5	1
+Spinazzola	1964	1091	6	0
+Sicignano degli Alburni	1559	306	5	3
+Sessa Cilento	1259	76	4	3
+Serre	1583	186	5	3
+Serramezzana	1245	32	4	3
+Serracapriola	2809	161	5	0
+Senise	1146	1289	6	1
+Senerchia	1741	205	4	3
+Scario	1062	474	5	3
+Scanzano Jonico	1251	1698	6	1
+Scampitella	2093	300	5	3
+Savoia di Lucania	1569	551	4	1
+Savignano Irpino	2227	179	5	3
+Sava	1402	2553	6	0
+Satriano di Lucania	1543	640	5	1
+Sasso di Castalda	1485	676	4	1
+Sassano	1340	566	5	3
+Sarconi	1248	888	5	1
+Sapri	1075	632	6	3
+Sanza	1244	554	5	3
+San Vito dei Normanni	1656	2708	6	0
+Santo Spirito	2167	1750	5	0
+Santomenna	1807	326	4	3
+Santeramo in Colle	1792	1759	7	0
+Sant'Arsenio	1471	484	5	3
+Sant'Arcangelo	1249	1270	5	1
+Sant'Angelo le Fratte	1545	562	5	1
+Sant'Angelo dei Lombardi	1929	175	5	3
+Sant'Angelo A Fasanella	1457	341	4	3
+Sant'Andrea di Conza	1845	370	5	3
+Santa Marina	1105	542	4	3
+Santa Lucia	1846	2291	4	0
+Sant'Agata di Puglia	2151	380	5	0
+Santa Barbara	1179	258	4	3
+San Sossio Baronia	2071	201	5	3
+San Severo	2686	381	7	0
+San Severino Lucano	1020	1139	5	1
+San Rufo	1435	464	4	3
+San Pietro Vernotico	1489	2998	6	0
+San Pietro al Tanagro	1455	487	5	3
+San Paolo di Civitate	2739	261	6	0
+San Paolo Albanese	1036	1335	4	1
+San Pancrazio Salentino	1418	2834	6	0
+San Nicola Baronia	2058	200	4	3
+San Nicandro Garganico	2838	565	6	0
+Sannicandro di Bari	2000	1797	6	0
+San Michele Salentino	1632	2633	6	0
+San Mauro la Bruca	1122	291	4	3
+San Mauro Forte	1483	1252	5	1
+San Mauro Cilento	1226	45	4	3
+San Marzano di San Giuseppe	1455	2504	6	0
+San Martino in Pensilis	2878	18	6	4
+San Martino d'Agri	1239	1052	4	1
+San Marco la Catola	2525	6	5	0
+San Marco in Lamis	2712	638	6	0
+San Gregorio Magno	1660	399	5	3
+San Giovanni Rotondo	2706	728	7	0
+San Giovanni A Piro	1051	446	5	3
+San Giorgio Lucano	1111	1389	5	1
+San Giorgio Ionico	1458	2380	6	0
+San Ferdinando di Puglia	2303	1070	6	0
+San Fele	1816	540	5	1
+San Donaci	1449	2923	6	0
+San Costantino Albanese	1037	1305	4	1
+San Chirico Raparo	1192	1076	5	1
+San Chirico Nuovo	1678	1079	5	1
+San Bartolomeo in Galdo	2416	17	6	3
+Sammichele di Bari	1887	1949	6	0
+Salvitelle	1591	458	4	3
+Salitto-Valle	1674	22	5	3
+Salice Salentino	1385	2961	6	0
+Salento	1249	189	5	3
+Salandra	1527	1320	5	1
+Sala Consilina	1401	591	6	3
+Sacco	1377	378	4	3
+Ruvo di Puglia	2118	1484	7	0
+Ruvo del Monte	1850	542	5	1
+Rutino	1301	73	4	3
+Rutigliano	2010	2006	6	0
+Ruoti	1717	684	5	1
+Rotondella	1171	1525	5	1
+Rotello	2748	6	5	4
+Roseto Valfortore	2375	98	5	0
+Roscigno	1400	346	5	3
+Scalo Romagnano al Monte	1610	448	2	3
+Rofrano	1213	428	5	3
+Rodi Garganico	2927	882	5	0
+Rocchetta Sant'Antonio	2103	460	5	0
+Rocca San Felice	1950	167	4	3
+Roccanova	1212	1204	5	1
+Rocca Imperiale	1110	1578	5	2
+Roccagloriosa	1106	436	5	3
+Roccaforzata	1437	2390	5	0
+Roccadaspide	1423	191	5	3
+Rivello	1078	758	5	1
+Ripacandida	1913	726	5	1
+Rionero in Vulture	1923	671	6	1
+Rignano Garganico	2679	588	5	0
+Ricigliano	1668	478	5	3
+Rapone	1847	498	4	1
+Rapolla	1975	672	6	1
+Quasano	1967	1574	4	0
+Putignano	1851	2122	7	0
+Pulsano	1381	2356	6	0
+Prignano Cilento	1333	67	5	3
+Potenza	1642	808	7	1
+Postiglione	1559	232	5	3
+Portocannone	2914	8	5	4
+Pomarico	1528	1527	6	1
+Pollica	1191	57	4	3
+Polla	1514	497	6	3
+Polignano a Mare	1992	2221	6	0
+Policoro	1213	1678	6	1
+Policastro Bussentino	1075	522	5	3
+Poggio Imperiale	2825	367	5	0
+Poderia	1094	383	5	3
+Pisticci	1390	1559	6	1
+Pisciotta	1109	235	5	3
+Pignola	1574	783	5	1
+Pietrapertosa	1517	1062	5	1
+Pietramontecorvino	2542	129	5	0
+Pietragalla	1746	874	5	1
+Picerno	1640	642	5	1
+Piaggine	1345	378	5	3
+Pezze di Greco	1810	2413	6	0
+Petina	1532	373	5	3
+Pescopagano	1835	399	5	1
+Peschici	2945	1016	5	0
+Pertosa	1543	450	4	3
+Perito	1299	147	4	3
+Perdifumo	1267	17	4	3
+Paternopoli	1973	32	5	3
+Paterno	1375	735	5	1
+Passo di Mirabella-Pianopantano	2055	16	5	3
+Panni	2221	276	5	0
+Palomonte	1663	292	4	3
+Palombaio	2070	1610	5	0
+Palo del Colle	2056	1703	7	0
+Palinuro	1037	288	5	3
+Palese	2150	1767	6	0
+Palazzo San Gervasio	1932	981	6	1
+Palagiano	1578	2038	6	0
+Palagianello	1609	1978	6	0
+Padula	1339	656	5	3
+Ottati	1463	315	4	3
+Ostuni	1729	2577	7	0
+Orta Nova	2329	710	6	0
+Orsara di Puglia	2282	268	5	0
+Orria	1300	171	4	3
+Oriolo	1053	1447	5	2
+Oria	1500	2643	6	0
+Ordona	2315	628	5	0
+Oppido Lucano	1762	988	5	1
+Omignano Scalo	1250	133	4	3
+Omignano	1249	84	4	3
+Oliveto Lucano	1536	1185	4	1
+Oliveto Citra	1690	233	5	3
+Olevano sul Tusciano	1657	23	6	3
+Ogliastro Cilento	1351	46	5	3
+Nusco	1888	92	5	3
+Novi Velia	1223	286	5	3
+Nova Siri	1148	1540	5	1
+Noicattaro	2034	1990	7	0
+Noepoli	1087	1328	5	1
+Noci	1794	2127	6	0
+Nocara	1099	1482	4	2
+Nemoli	1068	800	4	1
+Muro Lucano	1754	488	5	1
+Mottola	1639	2034	6	0
+Motta Montecorvino	2507	114	5	0
+Morra de Sanctis	1929	243	4	3
+Morigerati	1141	555	4	3
+Monticelli	1650	17	5	3
+Monteverde	1999	534	5	3
+Montescaglioso	1550	1665	6	1
+Monte Sant'Angelo	2705	961	6	0
+Montesano sulla Marcellana	1276	704	5	3
+Monte San Giacomo	1344	542	5	3
+Monteparano	1443	2413	5	0
+Montemurro	1298	992	5	1
+Montemilone	2027	967	5	1
+Montemesola	1568	2337	6	0
+Monteleone di Puglia	2167	258	5	0
+Monteiasi	1500	2383	6	0
+Montegiordano	1043	1534	5	2
+Monteforte Cilento	1365	195	4	3
+Montefalcone di Val Fortore	2324	9	5	3
+Montecalvo Irpino	2196	34	5	3
+Montano Antilia	1163	363	5	3
+Montalbano Jonico	1286	1570	6	1
+Montaguto	2249	248	4	3
+Monopoli	1949	2297	7	0
+Moliterno	1244	865	5	1
+Molfetta	2200	1599	7	0
+Mola di Bari	2060	2090	7	0
+Moio della Civitella-Pellare	1247	269	5	3
+Modugno	2084	1783	7	0
+Missanello	1283	1166	4	1
+Mirabella Eclano	2045	0	5	3
+Minervino Murge	2083	1079	6	0
+Miglionico	1568	1500	5	1
+Metaponto	1371	1811	4	1
+Mesagne	1559	2808	7	0
+Melito Irpino	2103	52	5	3
+Melfi	1996	656	6	1
+Mattinata	2711	1051	6	0
+Matera	1666	1605	7	1
+Massafra	1586	2116	7	0
+Maschito	1909	829	5	1
+Maruggio	1321	2571	6	0
+Martina Franca	1704	2338	7	0
+La Martella	1663	1536	5	1
+Marsicovetere	1376	826	4	1
+Marsico Nuovo	1424	735	5	1
+Mariotto	2050	1561	5	0
+Margherita di Savoia	2372	1153	6	0
+Manfredonia	2631	919	7	0
+Manduria	1399	2637	7	0
+Magliano Vetere	1347	237	4	3
+Lustra	1288	68	4	3
+Lucera	2505	339	7	0
+Loseto	2042	1849	6	0
+Locorotondo	1757	2324	6	0
+Lizzano	1393	2446	6	0
+Lioni	1881	183	6	3
+Licusati	1054	364	5	3
+Leverano	1289	2997	6	0
+Lesina	2861	353	6	0
+Leporano	1382	2334	5	0
+Lentiscosa	1022	383	5	3
+Laviano	1786	308	5	3
+Lavello	2048	789	6	1
+Laurito	1169	407	5	3
+Laurino	1339	338	5	3
+Lauria	1047	838	6	1
+Laurenzana	1459	971	5	1
+Laureana Cilento	1301	39	4	3
+Latronico	1089	1009	5	1
+Latiano	1551	2719	6	0
+Laterza	1629	1799	6	0
+Lagonegro	1128	762	6	1
+Coreggia	1807	2263	5	0
+Lacedonia	2050	422	5	3
+Ischitella	2904	899	5	0
+Irsina	1750	1238	6	1
+Impalata	1871	2281	4	0
+Guardia Perticara	1362	1098	4	1
+Guardia Lombardi	1952	209	4	3
+Guagnano	1401	2949	6	0
+Grumo Appula	2011	1708	6	0
+Grumento Nova	1283	889	5	1
+Grottole	1603	1378	5	1
+Grottaminarda	2070	59	6	3
+Grottaglie	1537	2437	7	0
+Greci	2252	169	4	3
+Gravina in Puglia	1817	1419	7	0
+Grassano	1635	1278	6	1
+Gorgoglione	1395	1145	5	1
+Giungano	1395	108	4	3
+Giovinazzo	2185	1671	6	0
+Gioia del Colle	1800	1923	7	0
+Gioi	1290	218	4	3
+Marina di Ginosa	1428	1880	6	0
+Ginosa	1577	1757	6	0
+Ginestra degli Schiavoni	2280	44	4	3
+Ginestra	1931	735	4	1
+Gesualdo	2006	73	5	3
+Genzano di Lucania	1846	1031	6	1
+Garaguso	1549	1228	5	1
+Gallipoli	1056	2991	6	0
+Gallicchio	1292	1136	5	1
+Futani	1152	324	5	3
+Frigento	2011	100	4	3
+Francavilla in Sinni	1081	1204	5	1
+Francavilla Fontana	1531	2585	7	0
+Fragagnano	1430	2476	6	0
+Foria	1093	323	4	3
+Forenza	1860	855	5	1
+Fontanarosa	2018	21	5	3
+Foggia	2458	552	8	0
+Flumeri	2076	151	5	3
+Filiano	1810	710	5	1
+Ferrandina	1501	1453	6	1
+Fasano	1836	2360	7	0
+Fasana	1250	139	5	3
+Fardella	1114	1170	4	1
+Faggiano	1416	2389	5	0
+Faeto	2325	160	4	0
+Erchie	1436	2736	6	0
+Episcopia	1075	1098	5	1
+Eboli	1617	57	7	3
+Deliceto	2223	384	5	0
+Cuccaro Vetere	1164	307	4	3
+Crispiano	1604	2233	6	0
+Craco-Sant'Angelo	1380	1437	3	1
+Cozzana	1920	2223	5	0
+Corleto Perticara	1382	1039	5	1
+Corleto Monforte	1438	380	4	3
+Corato	2152	1411	7	0
+Copersito	1315	63	5	3
+Nuova Conza della Campania	1859	336	4	3
+Conversano	1968	2113	7	0
+Contursi Terme	1650	242	5	3
+Controne	1510	204	4	3
+Colobraro	1188	1425	5	1
+Colliano	1723	290	5	3
+Cisternino	1743	2426	6	0
+Cirigliano	1394	1172	4	1
+Cicerale	1344	130	4	3
+Chieuti	2845	167	5	0
+Chiaromonte	1123	1214	5	1
+Porto Cesareo	1262	2899	6	0
+Cersosimo	1047	1351	4	1
+Cerignola	2265	896	7	0
+Ceraso	1194	256	4	3
+Centola	1070	312	5	3
+Cellino San Marco	1471	2964	6	0
+Celle di San Vito	2326	181	4	0
+Celle di Bulgheria	1095	403	5	3
+Cellamare	2020	1927	6	0
+Ceglie Messapica	1646	2517	6	0
+Ceglie del Campo	2050	1867	6	0
+Castronuovo di Sant'Andrea	1189	1186	4	1
+Castelsaraceno	1162	993	5	1
+Castel San Lorenzo	1420	225	5	3
+Castelnuovo di Conza	1821	319	5	3
+Castelnuovo della Daunia	2581	118	5	0
+Castelnuovo Cilento	1218	178	4	3
+Castelmezzano	1528	1046	5	1
+Castelluccio Valmaggiore	2343	199	5	0
+Castelluccio Superiore	1010	972	4	1
+Castellaneta	1628	1933	6	0
+Castellana	1886	2165	6	0
+Lagopesole	1803	734	5	1
+Castelgrande	1786	431	5	1
+Castelfranco in Miscano	2301	86	5	3
+Castelfranci	1931	43	5	3
+Castelcivita	1494	234	5	3
+Castel Baronia	2048	189	5	3
+Cassano delle Murge	1891	1765	6	0
+Caselle in Pittari	1173	543	5	3
+Casamassima	1957	1921	6	0
+Casal Velino	1190	111	4	3
+Casalvecchio di Puglia	2595	110	5	0
+Casalnuovo Monterotaro	2619	104	5	0
+Casaletto Spartano	1151	621	4	3
+Casalbuono	1214	687	5	3
+Casalbore	2234	8	5	3
+Carpino	2844	857	6	0
+Carovigno	1706	2658	6	0
+Carosino	1465	2399	6	0
+Carife	2027	210	5	3
+Cardile	1270	244	4	3
+Carbone	1142	1088	4	1
+Carbonara di Bari	2067	1867	7	0
+Carapelle	2364	694	6	0
+Capurso	2046	1922	6	0
+Caposele	1816	223	5	3
+Capitello	1077	550	4	3
+Capaccio	1424	80	5	3
+Canosa di Puglia	2220	1068	7	0
+Cannalonga	1245	293	5	3
+Canna	1095	1504	5	2
+Candela	2136	515	5	0
+Cancellara	1731	925	5	1
+Campora	1305	292	4	3
+Campomarino	2957	35	6	4
+Campomaggiore	1566	1073	5	1
+Campagna	1667	106	5	3
+Camerota	1033	370	5	3
+Calvera	1149	1144	4	1
+Calvello	1475	851	5	1
+Calitri	1926	404	6	3
+Calciano	1588	1192	4	1
+Calabritto	1783	223	5	3
+Cairano	1896	371	4	3
+Cagnano Varano	2828	772	6	0
+Caggiano	1562	496	5	3
+Buonabitacolo	1269	621	5	3
+Buccino	1637	381	5	3
+Brindisi Montagna	1610	940	4	1
+Brindisi	1632	2936	7	0
+Bovino	2249	339	5	0
+Borgo Celano	2704	657	4	0
+Bonito	2099	1	5	3
+Bitritto	2043	1827	6	0
+Bitonto	2110	1691	7	0
+Bitetto	2041	1748	6	0
+Bisceglie	2243	1501	7	0
+Bisaccia	2009	377	5	3
+Biccari	2397	196	5	0
+Bernalda	1413	1689	6	1
+Bellosguardo	1422	312	5	3
+Bella	1761	541	5	1
+Barletta	2314	1282	7	0
+Barile	1943	672	5	1
+Bari	2121	1870	8	0
+Baragiano	1680	594	4	1
+Banzi	1861	1010	5	1
+Balvano	1650	513	5	1
+Villa Baldassarri	1416	2965	5	0
+Bagnoli Irpino	1831	72	5	3
+San Cataldo	1742	665	5	1
+Avigliano	1733	720	6	1
+Avetrana	1351	2733	6	0
+Auletta	1561	423	5	3
+Atena Lucana	1455	556	5	3
+Atella	1879	652	5	1
+Ascoli Satriano	2204	566	6	0
+Ascea	1141	186	5	3
+Armento	1307	1066	4	1
+Ariano Irpino-Martiri	2160	106	6	3
+Arenabianca	1296	691	4	3
+Aquilonia	1987	475	5	3
+Aquara	1444	254	5	3
+Apricena	2786	444	6	0
+Anzi	1517	925	5	1
+Anzano di Puglia	2122	287	5	0
+Andria	2231	1298	7	0
+Andretta-Mattinella	1937	325	5	3
+Altavilla Silentina	1530	132	5	3
+Altamura	1827	1550	7	0
+Aliano	1314	1230	5	1
+Alfano	1177	425	5	3
+Alberona	2432	123	5	0
+Alberobello	1784	2236	6	0
+Albano di Lucania	1586	1037	5	1
+Albanella	1479	115	5	3
+Adelfia	2003	1872	6	0
+Acquaviva delle Fonti	1897	1843	7	0
+Acquavena	1084	446	4	3
+Acquavella	1209	118	4	3
+Acerno	1738	57	5	3
+Acerenza	1794	938	5	1
+Acciaroli	1181	27	4	3
+Accettura	1491	1158	5	1
+Accadia	2158	331	5	0
+Abriola	1507	813	5	1
+San Giorgio	1771	798	5	1
+Calvisi	127	1306	4	2
+Conflenti	72	1285	4	2
+Cassano Irpino	1870	26	4	3
+Castelluccio dei Sauri	2305	476	5	0
+Binetto	2023	1710	5	0
+Poggiorsini	1914	1256	5	0
+Brienza	1478	629	5	1
+Figline Vegliaturo	225	1330	5	2
+Santa Maria del Cedro	746	836	5	2
+Belcastro	18	1786	5	2
+Castelsilano	269	1767	5	2
+Ispani	1087	558	3	3
+Montella	1844	18	6	3
+Vallesaccarda	2063	252	4	3
+Felitto	1374	243	5	3
+Castellaneta Marina	1468	1937	5	0
+Savelletri	1875	2409	4	0
+Nova Siri Scalo	1132	1636	6	1
+San Pietro Piturno	1867	2085	5	0
+Speziale	1791	2458	4	0
+Montalbano	1778	2482	5	0
+Tuturano	1545	2948	5	0
+Marconia	1364	1688	6	1
+Arcavacata	358	1208	5	2
+Marina di Casal Velino	1177	122	5	3
+San Paolo	2125	1793	7	0
+Paolo VI	1522	2274	6	0
+Andreotta	307	1218	6	2
+Quadrivio	1625	104	6	3
+Tivolille Pasquali-Merenzata	280	1207	6	2
+Capaccio Scalo	1455	9	6	3
+San Brancato	1258	1257	6	1
+Parco Scizzo-Parchitello	2075	1993	5	0
+Villa d'Agri	1354	828	5	1
+Taverna	430	1231	5	2
+Prato Perillo	1397	525	5	3
+Lamie di Olimpie-Selva	1817	2335	5	0
+Settimo	392	1240	5	2
+Zona 179	2003	619	5	1
+Fabrizio	639	1557	5	2
+Bivio Santa Cecilia	1522	0	5	3
+Marcellina	766	823	5	2
+Nocera Scalo	16	1120	5	2
+Materdomini	1656	2959	5	0
+Matinella	1502	67	5	3
+Santo Stefano	347	1199	5	2
+Stazione Montalto-Coretto	407	1243	5	2
+Tronca	246	2106	5	2
+Ariano	1657	25	5	3
+Lamie	2034	1876	5	0
+Cavoni-Ginestreto	452	1263	5	2
+Rettifilo-Vannullo	1451	28	5	3
+Monti d'Arena-Bosco Caggione	1355	2364	5	0
+Vadue	281	1229	5	2
+La Rosa	1607	2952	5	0
+Marina	939	1606	5	2
+Lido	1191	1707	5	1
+Cantinella	665	1449	5	2
+Foresta	99	1813	5	2
+Rosario	291	1231	5	2
+Capirro	2254	1422	5	0
+Casalini	1738	2471	5	0
+San Nico	669	1432	5	2
+Marina	1034	1599	5	2
+Piragineti	610	1574	5	2
+Cerrelli	1529	105	5	3
+Magnano	1055	1055	5	1
+Cafasso-Borgo Nuovo	1438	11	5	3
+Salicuneta	1200	174	5	3
+Velina	1202	160	5	3
+Ortomatera	325	1214	5	2
+Varco Notar Ercole	1347	597	5	3
+Salerni	388	1229	5	2
+Madonna Pozzo Guacito	1808	2451	5	0
+Farina IV	41	2110	5	2
+Puglietta	1650	153	5	3
+Camigliano	546	1852	5	2
+Apollinara	701	1417	5	2
+Borgo Carillia	1533	62	5	3
+Scalo Ferroviario	246	1060	5	2
+Sant'Antonio d'Ascula	1882	2339	5	0
+Superga	2058	1931	5	0
+San Filippo-Battendieri	505	971	5	2
+Redipiano	353	1316	5	2
+San Pietro In Bevagna	1309	2678	5	0
+Contrada Sant'Anna Iv	0	2070	5	2
+Villapiana Scalo	790	1479	5	2
+Alcanterini	1874	2179	5	0
+Gorgofreddo	1886	2263	5	0
+Madonna del Pantano	1567	770	4	1
+Antonelli	1896	2235	4	0
+Fontanesi-Santa Lucia	301	1191	4	2
+Possidente	1782	774	4	1
+Marina	164	1066	4	2
+Santa Venere	1411	12	4	3
+Amendola	343	1137	4	2
+Corica	85	1088	4	2
+Pagliara	1997	126	4	3
+Arente	383	1263	4	2
+Pantano	2436	554	4	0
+Foresta	564	1497	4	2
+Cucco-Riviere	701	816	4	2
+Morelli Catena Sottana	281	1284	4	2
+Auricarro	2042	1684	4	0
+Piani	1819	229	4	3
+Craco Peschiera	1359	1496	4	1
+Lido Azzurro	1517	2138	4	0
+Materdomini	1818	236	4	3
+Casello dei Morti	597	1117	4	2
+Silla	1361	587	4	3
+Magorno	1276	744	4	3
+Cappelluccia	1749	799	4	1
+Casaburi	1040	302	4	3
+Pertina	516	1441	4	2
+San Giacomo-Marinella	574	1822	4	2
+Pianetti	430	1193	4	2
+Tempa la Mandra	1293	667	4	3
+Contessa	440	1216	4	2
+Scalo Ferroviario	607	1207	4	2
+Laise	629	870	4	2
+Montesano Scalo	1281	658	4	3
+Padula	339	1270	4	2
+Serra Miceli	306	1201	4	2
+Parco Principi	1980	1908	4	0
+Trafinello I	54	2105	4	2
+Serra	1604	692	4	1
+Capitano	357	1271	4	2
+San Pietro	2060	1919	4	0
+Chimento	560	1460	4	2
+Tardiano	1254	748	4	3
+Mattine	1386	25	4	3
+Betlemme	1673	2941	4	0
+Scaro-Reggio-Scornavacca-Vardano	228	1061	4	2
+S.Maria Fiumicello	1032	842	4	1
+Scalera	1859	719	4	1
+Prato Comune	1277	687	4	3
+Ponte Barizzo	1493	18	4	3
+Macchia	506	1423	4	2
+Fontana Vaglio	1416	489	4	3
+Torremezzo di Falconara	269	1058	4	2
+Vallegianno	199	1305	4	2
+Cessuta	1254	783	4	3
+Borgo Fra' Diavolo	1886	1725	4	0
+Parco di Guerra	1577	2150	4	0
+Centro Urbano	1820	320	4	3
+Bucita	348	1132	4	2
+Santa Lucia-Santa Maria la Nova	1630	80	4	3
+Ariola	1628	435	4	3
+Corigliano Scalo	627	1514	6	2
+Scalo di Baragiano	1695	575	5	1
+Marina	463	981	5	2
+Borgata Marina	971	1621	5	2
+Bivio Acquavella-Ponte	1202	145	5	3
+Marina di Santa Maria del Cedro	754	807	5	2
+Santa Maria di Settimo	376	1202	4	2
+Sangineto Lido	587	867	4	2
+Stazione di Fasano	1847	2382	4	0
+Pisticci Scalo	1421	1549	4	1
+Villapiana Lido	812	1488	5	2
+Rocca Imperiale Marina	1100	1613	5	2
+Bisaccia Nuova	2010	355	5	3
+Leporano Marina	1379	2310	6	0
+Tortora Marina	923	769	6	2
+Cetraro Marina	517	935	6	2
+San Giorgio	2094	1972	5	0

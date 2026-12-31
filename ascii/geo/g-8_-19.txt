@@ -1,0 +1,41 @@
+Amambay Department	Concepción	Mato Grosso do Sul	San Pedro Department
+Glória de Dourados	1584	2770	0	2
+Tacuru	367	1984	6	2
+Rio Brilhante	2198	2454	7	2
+Ponta Porã	1464	1274	7	2
+Paranhos	107	1569	6	2
+Nioaque	2865	1170	6	2
+Coronel Sapucaia	727	1469	0	2
+Naviraí	935	2809	7	2
+Maracaju	2386	1832	7	2
+Laguna Carapã	1454	1850	6	2
+Juti	1139	2397	6	2
+Jateí	1518	2697	5	2
+Jardim	2520	862	7	2
+Itaporã	1921	2211	7	2
+Iguatemi	320	2439	6	2
+Guia Lopes da Laguna	2542	886	6	2
+Eldorado	213	2716	6	2
+Dourados	1779	2194	8	2
+Costa Rica	583	2350	6	2
+Caarapó	1366	2178	7	2
+Bonito	2879	518	7	2
+Bela Vista	1892	467	7	2
+Amambai	896	1774	7	2
+Antônio João	1809	1053	6	2
+Aral Moreira	1066	1365	6	2
+Deodápolis	1724	2835	6	2
+Douradina	1960	2387	6	2
+Fátima do Sul	1626	2486	7	2
+Itaquiraí	526	2815	7	2
+Japorã	109	2596	6	2
+Nova Alvorada do Sul	2534	2616	7	2
+Sete Quedas	30	1964	6	2
+Vicentina	1591	2564	6	2
+Yby Yaú	1034	459	7	1
+Tacuatí	542	263	5	3
+Pedro Juan Caballero	1451	1261	7	0
+Colonia Nueva Germania	89	299	5	3
+Lima	115	521	6	3
+Capitán Bado	733	1461	6	0
+Bella Vista	1878	485	6	0

@@ -1,0 +1,9 @@
+Komi	Yamalo-Nenets
+Zapolyarnyy	1496	733	6	0
+Yeletskiy	1046	1214	5	0
+Vorkuta	1509	1067	7	0
+Vorgashor	1584	794	6	0
+Tsementnozavodskiy	1628	1090	5	0
+Sovetskiy	1483	1417	5	0
+Promyshlennyy	1583	917	5	0
+Kharp	801	2808	6	1

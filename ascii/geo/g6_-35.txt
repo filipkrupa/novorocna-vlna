@@ -1,0 +1,864 @@
+Colima	Guanajuato	Guerrero	Jalisco	Michoacán	Nayarit
+Cihuatlán	1237	435	7	3
+Los Fresnos	2414	2923	4	3
+San Martín de Zula	2409	2272	5	3
+Nuevo Zirosto	1549	2652	5	4
+Zirimondiro	1351	2656	5	4
+Zirimbo	1302	2682	5	4
+Zapotlanejo	2623	1932	7	3
+Zapotlán del Rey	2466	2074	5	3
+Zapotitlán de Vadillo	1549	1189	5	3
+Zapotitán de Hidalgo	2325	1521	5	3
+Zapotiltic	1627	1582	7	3
+El Zapotillo	1634	559	5	3
+Zapopan	2721	1613	9	3
+Zamora de Hidalgo	1984	2714	8	4
+Zacualpan	1364	1177	5	0
+Zacoalco de Torres	2226	1430	6	3
+Zacatula	7	2822	5	2
+Zacán	1565	2712	5	4
+Yurécuaro	2340	2718	7	4
+Vista Hermosa de Negrete	2273	2526	6	4
+Vista Hermosa	1693	1660	5	3
+Villa Victoria	758	1631	5	4
+Villa Morelos	2056	1854	4	3
+Villamar	2020	2404	5	4
+Villa Emiliano Zapata	2166	2008	5	3
+Villa de García Márquez	2431	2505	5	3
+Ciudad de Villa de Álvarez	1267	1262	8	0
+Villa Corona	2416	1336	6	3
+Vicente Guerrero	1074	2458	5	4
+Verdía	2159	1491	5	3
+San Pedro Cahro	2115	2347	6	4
+San Gabriel	1748	1233	6	3
+Venustiano Carranza	1011	890	5	0
+Veinte de Noviembre	1068	2752	4	4
+Valle de Juárez	1932	2056	6	3
+Valle de Guadalupe	1910	2862	4	4
+El Valenciano	2149	2543	5	4
+Uspero	1014	2733	5	4
+Usmajac	1875	1459	6	3
+Uruapan	1417	2942	8	4
+Uringüitiro	1290	2579	5	4
+Urén	1845	2894	5	4
+Unión de Tula	1956	732	6	3
+Unión de Guadalupe	1910	1549	5	3
+Ucácuaro	2154	2760	5	4
+Tuxpan	1556	1624	7	3
+Tuxcueca	2154	1814	5	3
+Tuxcacuesco	1698	1016	5	3
+Tumbiscatío de Ruiz	525	2625	5	4
+Trejos	2793	1806	5	3
+Trapiche de Abra	2540	1180	5	3
+Tototlán	2542	2209	6	3
+San Martín Totolán	1986	2320	5	4
+Tonila	1434	1483	5	3
+Tonaya	1786	1029	5	3
+Tonalá	2623	1758	8	3
+Tolimán	1601	1085	5	3
+Tocumbo	1703	2479	5	4
+Tlazazalca	1972	2944	5	4
+Tlaquepaque	2641	1707	9	3
+Tlajomulco de Zúñiga	2474	1553	7	3
+Tizapán el Alto	2159	1955	6	3
+Tingüindín	1739	2518	6	4
+Tinaja de Vargas	2208	2705	4	4
+Tierras Blancas	1947	2839	4	4
+Texcalame	2455	928	4	3
+Teutlán	1576	1087	4	3
+Teuchitlán	2685	1151	6	3
+Tequila	2882	1164	7	3
+Tequesquitlán	1387	481	5	3
+Tepuzhuacán	2876	481	5	5
+Teponahuasco	2908	1961	5	3
+El Tepeguaje	2171	1786	4	3
+Tepec	1990	1358	5	3
+Tepatitlán de Morelos	2817	2237	7	3
+Tepantla	2187	670	4	3
+Tepalcatepec	1187	2153	6	4
+Teocuitatlán de Corona	2092	1622	6	3
+Tengüecho	1838	2657	5	4
+Tenamaxtlán	2217	836	6	3
+Telonzo	1970	2551	5	4
+Telcruz	1476	875	5	3
+Tecualtitán	2425	1972	5	3
+Tecomatlán	2616	2090	5	3
+Tecomates	1550	515	5	3
+Tecomatán	2114	2504	5	4
+Tecomán	916	1123	7	0
+Tecolotlán	2201	952	6	3
+Tecolapa	1019	1169	5	0
+Techaluta de Montenegro	2072	1449	5	3
+Tecalitlán	1472	1693	6	3
+Tazumbos	1294	2355	5	3
+Tarimoro	2239	2665	4	4
+Tarecuato	1844	2535	6	4
+Tapeixtles	1069	717	0	0
+Tapalpa	1946	1241	6	3
+Tanhuato de Guerrero	2285	2672	6	4
+Tangancícuaro de Arista	1887	2793	6	4
+Tancítaro	1337	2637	6	4
+Tanaquillo	1846	2902	5	4
+Tanaco	1739	2920	5	4
+Tamazulita	2203	1030	5	3
+Tamazula de Gordiano	1680	1749	6	3
+Tamándaro	1949	2715	5	4
+Tamacuas (El Ranchito)	33	2821	4	2
+Talpa de Allende	2381	178	6	3
+Tala	2653	1299	7	3
+Tacuro (Santa María Tacuro)	1857	2949	5	4
+Tacotlán	2818	1811	4	3
+Tacátzcuaro	1731	2453	5	4
+Surcua	8	2920	5	2
+Suchitlán	1375	1290	6	0
+Soyatlán del Oro	2302	719	5	3
+Sicuicho	1662	2667	5	4
+Sayula	1884	1399	7	3
+San Vicente	2428	2345	5	3
+San Vicente	1649	1749	5	3
+Santo Tomás	2996	885	5	3
+Santo Tomás	1845	2914	5	4
+Santiaguito (Santiaguito de Velázquez)	2725	2763	5	3
+Santiaguito	2780	1276	5	3
+Santiago Tangamandapio	1956	2565	6	4
+Santiago de Pinos	2806	168	4	3
+Santa Teresa	2916	1108	5	3
+Santa Teresa	2325	1217	5	3
+Santa Rosalía	2817	914	5	3
+Santa Rosa	2415	1765	5	3
+Santa Rita	2442	2610	5	3
+Santa Rita	1012	906	4	0
+Santa María del Valle	2879	2620	6	3
+Santa María	2401	1148	4	3
+Santa Lucía	2364	2629	5	3
+Santa Inés	1712	2451	4	4
+Santa Elena	2468	2503	5	3
+Santa Elena de la Cruz	2394	2659	5	3
+Santa Cruz el Grande	2375	2136	5	3
+Santa Cruz del Valle	2533	1567	6	3
+Santa Cruz del Astillero	2747	1357	5	3
+Santa Cruz de la Soledad	2317	1841	5	3
+Santa Cruz de las Flores	2481	1497	6	3
+Santa Cruz de las Flores	2394	1051	5	3
+Santa Cruz de Bárcenas	2669	999	5	3
+Santa Clara de Zula	2407	2281	4	3
+Santa Clara de Valladares	1639	2509	6	4
+Santa Catarina	1289	2608	5	4
+Santa Anita	2550	1556	7	3
+Santa Ana Zirosto	1535	2677	5	4
+Santa Ana Pacueco	2347	2984	6	1
+Santa Ana Amatlán	1161	2460	6	4
+San Sebastián del Oeste	2762	147	4	3
+San Sebastián	1572	2519	5	4
+San Ramón	2354	2544	5	3
+San Pedro Tesistán	2228	1586	5	3
+San Pedro Itzicán	2317	2046	6	3
+San Pedro de Ruíz	2287	2429	5	3
+San Pedro	2818	938	5	3
+San Patricio	1225	296	6	3
+San Nicolás de Ibarra	2330	1870	5	3
+San Nicolás	2560	892	5	3
+San Nicolás	2468	1182	5	3
+San Miguel Zapotitlán	2391	2006	5	3
+San Miguel de la Paz	2371	2337	5	3
+San Miguel	1679	272	4	3
+San Martín Hidalgo	2435	1071	6	3
+San Martín de las Cañas	2946	1143	5	3
+San Marcos	2793	803	5	3
+San Marcos	2319	1466	5	3
+San Marcos	1446	1494	5	3
+San Luis Soyatlán	2197	1694	5	3
+San Luis del Agua Caliente	2382	2176	5	3
+San Lucas Evangelista	2408	1638	5	3
+San Lorenzo	1527	2890	6	4
+San Juan Tecomatlán	2328	1899	5	3
+San Juanico	1845	2323	4	4
+San Juan Espanatica	1497	1598	5	3
+San Juan de los Plátanos	1136	2561	5	4
+San Juan de los Arcos	2605	1281	5	3
+San Juan del Monte	2916	1874	4	3
+San Juan Cosalá	2288	1659	6	3
+San José del Valle	2469	2408	5	3
+San José del Rincón	1766	1142	4	3
+La Puerta de Guamúchil	2327	2458	4	3
+San José del Castillo	2512	1763	7	3
+San José del Carmen	1464	1235	5	3
+Moras	2326	2407	5	3
+San José de las Flores	2648	2033	5	3
+San José de la Paz	2550	2941	5	3
+San José de Gracia	2675	2430	6	3
+San José de Gracia	2097	1560	5	3
+San José Casas Caídas	2421	2559	5	3
+San Joaquín Zorrillos	2621	1983	5	3
+San Jerónimo	2399	2661	4	3
+San Jacinto	2397	1942	5	3
+San Isidro Mazatepec	2522	1387	5	3
+San Isidro	1739	2702	5	4
+San Isidro	2572	2285	5	3
+San Ignacio Cerro Gordo	2743	2463	6	3
+San Gregorio	2195	2450	5	4
+San Francisco Peribán	1556	2601	5	4
+San Francisco de Rivas	2341	2428	5	3
+San Francisco	1716	1806	5	3
+San Felipe de Híjar	2901	278	5	3
+San Felipe de los Herreros	1617	2819	5	4
+San Cristóbal Zapotitlán	2225	1628	5	3
+San Clemente	2084	749	5	3
+San Buenaventura	1014	840	4	0
+San Benito	1707	2679	5	4
+San Antonio la Labor	1029	2698	5	4
+San Antonio Guaracha	1946	2443	5	4
+San Antonio de los Vázquez	2817	1854	5	3
+San Antonio de Fernández	2552	2382	5	3
+San Antonio de Rivas	2350	2572	5	3
+San Antonio	1967	1292	4	3
+San Antonio	1795	1113	4	3
+San Andrés Ixtlán	1820	1530	6	3
+San Andrés	2924	911	5	3
+San Andrés	2338	2253	4	3
+San Agustín	2634	2285	4	3
+San Agustín	2286	2367	5	3
+Zalamea	2313	2490	5	3
+Sahuayo de Morelos	2057	2284	7	4
+Romero de Torres	2025	2747	5	4
+Romero de Guzmán	2030	2742	5	4
+Río Marabasco	1229	471	4	0
+Rincón Grande	2218	2827	5	4
+Rincón de San Andrés	2066	2251	4	4
+Rincón de López	1054	1067	5	0
+Rincón del Mezquite	2094	2581	4	4
+Rancho Viejo del Refugio	2451	2361	4	3
+Rancho Nuevo	1309	2295	4	3
+Ramblas Chico	2620	2190	4	3
+Quitupan	1927	2127	5	3
+Purificación	1717	395	6	3
+Purépero de Echáiz	1910	2993	7	4
+San Antonio Puerta de la Vega	2591	1102	5	3
+Punta del Agua	1094	2332	5	4
+Pueblo Viejo	2126	2392	5	4
+La Providencia	2303	2371	5	3
+Presa del Rosario	1067	2591	5	4
+San José de los Pozos	2350	1430	5	3
+Potrerillos	2338	1622	5	3
+El Portezuelo	2600	954	4	3
+Portezuelo	2414	2482	5	3
+Portes Gil	2658	1062	5	3
+Poncitlán	2381	2076	6	3
+Pomacuarán	1621	2897	5	4
+Plan de Ayala	1542	2512	4	4
+Pizándaro	1109	2458	5	4
+Pihuamo	1250	1617	6	3
+Piedra Pesada	1550	523	5	3
+Piscila	1159	1298	5	0
+Peribán de Ramos	1520	2585	6	4
+Pegueros	2953	2332	6	3
+Paticajo	1302	847	4	0
+Paso de Ganado	1720	1790	4	3
+Paso de Piedra	1977	2046	4	3
+Paso de Hidalgo (Paso de Álamos)	2273	2455	5	4
+Pareo	1333	2548	5	4
+Paredones	2258	2935	4	4
+Las Paredes	1772	753	5	3
+Parácuaro	1147	2781	6	4
+Paracho de Verduzco	1648	2952	7	4
+El Paracho	2108	2477	5	4
+Pamatácuaro	1692	2655	5	4
+Palos Altos	2872	1847	5	3
+Palo Alto	2164	2075	5	4
+Los Palillos	1541	2463	4	4
+Pajacuarán	2117	2436	6	4
+Otatlán	2441	2196	5	3
+Santa María de Ostula	503	1523	5	4
+San José de Gracia	1990	1979	6	4
+Ojo de Rana	2048	2107	5	4
+Ojo de Agua de Latillas	2669	2305	4	3
+Ojo de Agua	2102	2242	5	4
+Ojo de Agua	1996	2802	4	4
+Ocumicho	1797	2778	5	4
+Ocotlán	2351	2232	7	3
+Ocotillo	1333	1351	4	0
+Los Ocotes	2423	149	4	3
+Oconahua	2742	835	5	3
+Nurio	1656	2871	6	4
+Nuevo San Juan Parangaricutiro	1418	2869	6	4
+Nuevo México	2756	1557	7	3
+Nueva Italia de Ruiz	1025	2907	7	4
+Nextipac	2767	1474	6	3
+Las Navajas	2532	1320	5	3
+Monteleón	2309	2791	5	4
+Mixtlán	2440	591	5	3
+Mismaloya	2160	1885	5	3
+Mirandillas	2507	2599	4	3
+Mirandillas	2312	2834	4	4
+Minatitlán	1367	933	6	0
+Capilla de Milpillas	2664	2157	5	3
+Milpillas	2501	2466	5	3
+La Milpilla	2139	1599	4	3
+Mezquitán	1821	665	5	3
+Mezcala	2953	2154	5	3
+Mezcala	2336	1982	6	3
+Mazamitla	1916	1980	6	3
+Matatlán	2710	1851	5	3
+Mascuala	2769	1723	5	3
+Mascota	2525	215	6	3
+Maruata	272	1645	4	4
+Margaritas	2453	2526	5	3
+Manzanillo	1117	658	8	0
+Santa María del Oro	1586	2091	0	3
+Magdalena	2907	1023	6	3
+Madrid	1084	1130	6	0
+Los Volcanes	2325	461	5	3
+Los Tepames	1094	1377	5	0
+Los Reyes de Salgado	1589	2527	7	4
+Los Reyes (Zorrillos)	982	937	4	0
+Los Remedios	1977	2321	5	4
+Los Pocitos	2538	1062	5	3
+Los Pilares	2326	2627	5	4
+Los Nogales	1857	2843	5	4
+Mezquites	2916	456	4	5
+Los Limones	1601	2470	5	4
+Los Hucuares	1898	2504	5	4
+Los Hornos	1094	2573	4	4
+Los Guerrero	2442	1102	5	3
+Los Guayabos	2401	2403	4	3
+Los Guajes	2260	2857	5	4
+Los Guajes	2086	975	4	3
+Los Espinos	1986	1262	4	3
+Los Charcos	2266	2592	5	4
+Los Cerritos	2479	2227	4	3
+Los Bancos	1183	2793	5	4
+Los Asmoles	1120	1227	4	0
+Lombardía	1158	2949	6	4
+Loma Blanca	1079	2202	4	4
+Lo Arado	1621	466	5	3
+Llano Grande	2036	126	5	3
+La Zarzamora	1703	2586	5	4
+San Diego	1889	2167	5	3
+La Yerbabuena	1996	2985	4	4
+La Villita	2586	828	4	3
+La Villita	2541	1377	4	3
+La Venta del Astillero	2727	1454	6	3
+La Vega	2584	1141	5	3
+La Unión del Cuatro	2530	1630	6	3
+La Tinaja	1725	2597	4	4
+Las Zarquillas	2045	2476	4	4
+Las Trojes	2334	1671	4	3
+La Soledad	2226	2790	5	4
+Las Lagunillas	1716	711	5	3
+Las Fuentes	2159	2781	4	4
+Las Estacas	1911	2465	4	4
+General Francisco Villa	744	2750	5	4
+Las Cieneguitas	2247	2756	5	4
+La Sauceda	2453	1193	5	3
+El Cerro de la Sauceda	2094	2658	5	4
+La Ribera	2348	2721	6	3
+La Rinconada	2043	2712	6	4
+Quesería	1386	1426	6	0
+Quesera de Cortés	2398	2980	5	1
+La Quemada	2972	952	5	3
+La Purísima	1492	1670	4	3
+La Punta	2569	1791	6	3
+La Primavera	2725	1436	5	3
+La Piedad de Cabadas	2341	2977	7	4
+La Paz de Ordaz	2345	2469	5	3
+La Paz	2541	1948	5	3
+La Palma	2148	2238	6	4
+La Palma	1603	2662	4	4
+La Noria	2455	2154	5	3
+La Noria	2374	2677	5	3
+La Noria	2192	2904	4	4
+La Mesa (El Fresnito)	1622	1483	5	3
+La Mazata	2880	911	5	3
+La Manzanilla de la Paz	2005	1846	5	3
+La Manzanilla	1281	212	5	3
+La Luz	2152	2515	5	4
+La Loma	2578	1886	4	3
+La Laja	2586	474	5	3
+La Laja	2580	1878	5	3
+La Ladera	1998	2819	5	4
+La Joya	2847	1021	5	3
+La Isla	2488	2651	5	3
+La Huerta	1484	358	6	3
+La Huerta	1099	2713	4	4
+La Higuera	1423	1591	5	3
+La Garita	1775	1878	5	3
+La Estrella	1220	1541	4	3
+La Estanzuela	2478	1141	4	3
+La Estanzuela	2119	2631	5	4
+La Estancita	2737	1002	4	3
+La Estancia de Ayones	2882	915	5	3
+La Estancia de Amezcua	2007	2753	5	4
+La Estancia	1213	2819	5	4
+La Esperanza	2879	1978	4	3
+La Esperanza	2055	2589	5	4
+La Esperanza	1171	1136	4	0
+La Cuestita	2064	2510	5	4
+Cucarachas	2482	2441	4	3
+La Concepción	2351	2670	5	3
+La Colonia	2428	2070	4	3
+Cofradía de Duendes	2233	995	4	3
+La Ciénega	1837	861	5	3
+Chila	2461	2030	5	3
+La Central	1142	562	5	0
+La Cantera	1864	2592	6	4
+La Calerilla	2565	1590	5	3
+La Calera	2451	1747	5	3
+La Caja	1370	1201	4	0
+Labor de Solís	2568	1014	5	3
+Labor de Medina	2477	1071	5	3
+La Basilia	1462	2935	4	4
+Barra de Navidad	1208	319	6	3
+La Barca	2290	2458	7	3
+Puente Grande	2568	1844	6	3
+La Magdalena	2187	2338	5	4
+La Angostura	2196	2558	5	4
+San Simón	2989	990	4	3
+Jucutácato	1377	2920	5	4
+Juchitlán	2084	902	5	3
+Pueblo Juárez (La Magdalena)	1167	1069	5	0
+Juan Gil Preciado	2373	1272	5	3
+Juanacatlán	2509	1832	6	3
+Juanacatlán	2191	746	5	3
+Juanacatlán	2032	1315	5	3
+Allende	2721	2916	5	3
+Jocotepec	2286	1571	6	3
+Jiquilpan de Juárez	1992	2282	7	4
+Jiquilpan	1780	1223	5	3
+Jilotlán de los Dolores	1371	1981	5	3
+Jesús María	2607	2780	6	3
+Jayamitla	2591	822	4	3
+Jamay	2295	2291	6	3
+Jaluco	1230	315	5	3
+Jalipa	1121	731	5	0
+Jacona de Plancarte	1956	2694	7	4
+Ixtlán de los Hervores	2168	2606	6	4
+Ixtlahuacán del Río	2864	1761	6	3
+Ixtlahuacán de los Membrillos	2349	1808	6	3
+Ixtlahuacán	1001	1263	5	0
+Ipazoltic	2435	1012	4	3
+Ibarra	2230	2377	5	4
+Huejotitán	2354	1511	5	3
+Huecato	1750	2858	5	4
+Huaxtla	2732	1338	5	3
+Huáscato	2480	2753	5	3
+Huáncito	1849	2932	5	4
+Guadalupe de Lerma	2341	2639	5	3
+Guadalajara	2677	1653	9	3
+Guachinango	2576	618	5	3
+Gómez Farías	1921	2838	5	4
+San Sebastián del Sur	1794	1526	0	3
+General Andrés Figueroa	2300	1393	5	3
+Francisco Villa	1386	31	5	3
+Francisco Sarabia (Cerrito Pelón)	2031	2298	5	4
+La Plaza del Limón	2134	2568	5	4
+Ferrería de Tula	2065	1269	4	3
+Felipe Carrillo Puerto	1161	2293	6	4
+Etzatlán	2767	921	6	3
+Etúcuaro	1892	2869	5	4
+Estipac	2362	1277	5	3
+La Estanzuela	2669	1174	5	3
+Estación Nueva Italia	1066	2913	5	4
+Emiliano Zapata	1992	2386	5	4
+Emiliano Zapata	1385	34	5	3
+El Volantín	2055	1895	4	3
+El Vado	2609	1843	4	3
+El Trapiche	1278	1338	5	0
+El Terrero	1052	2350	5	4
+El Tequesquite	2301	2712	5	4
+El Tepehuaje	2070	2602	5	4
+El Sauz	2479	2200	4	3
+El Salto	2519	1818	7	3
+El Salto	2333	500	7	3
+El Salitre	2551	1901	5	3
+El Salitre	2509	1143	5	3
+El Salitre	2167	2625	4	4
+El Sabino	2002	2059	5	4
+El Rosario	2891	532	5	5
+El Rodeo	2409	1820	5	3
+El Rodeo	1840	1564	5	3
+El Rincón	1667	1598	5	3
+El Refugio	2727	2102	5	3
+El Refugio	2672	1262	6	3
+El Refugio	2279	2767	5	4
+El Recreo	1109	2584	5	4
+El Platanal	2064	2422	5	4
+El Plan	2418	1393	5	3
+El Paso Real	1605	1041	4	3
+El Naranjo	1129	584	5	0
+El Nacimiento	2540	2451	5	3
+El Molino	2388	1465	5	3
+El Mirto	2356	2456	4	3
+Mezquite Grande	2362	2794	4	3
+El Mentidero	1770	707	5	3
+El Maluco	2461	2697	5	3
+El Loreto Occidental	2343	2530	5	3
+El Llano de los Vela	3000	1085	4	3
+El Llano	2031	2622	5	4
+El Limón	2147	2589	5	4
+El Limón	1825	846	5	3
+El Jazmín	1653	1290	5	3
+El Habillal	7	2628	5	4
+El Huaco	1067	2943	5	4
+El Grullo	1807	784	7	3
+El Gobernador	2390	2544	5	3
+Los Fresnos	1318	2580	5	4
+El Fortín	2179	2401	5	4
+El Colongo	2104	2629	5	4
+El Colomo	1060	743	6	0
+Colesio	2147	2699	5	4
+El Chico	1563	443	5	3
+El Chico	1341	711	4	3
+El Chante	1718	799	5	3
+El Capulín	2228	2510	5	4
+El Ceñidor	1002	2810	5	4
+El Caulote	1124	2869	4	4
+El Castillo	2369	2785	4	3
+El Carmen	2654	1089	5	3
+El Carmen	2407	2580	5	3
+La Purísima	2701	1968	5	3
+El Cabezón	2496	1049	5	3
+El Arenal	2776	1306	6	3
+El Amarillo	2631	1106	4	3
+El Alvareño	2302	2561	5	4
+El Aguacate	1226	357	5	3
+El Agua Caliente	2494	2540	4	3
+Ejutla	1906	838	5	3
+Ecuandureo	2162	2805	6	4
+División del Norte	1081	2388	5	4
+Dieciocho de Marzo	1231	2294	5	4
+Degollado	2467	2850	6	3
+Cuzalapa	1497	684	5	3
+San Miguel Cuyutlán	2417	1611	6	3
+Cuyacapan	1968	1476	5	3
+Cuxpala	2560	1356	5	3
+Cuquío	2928	1976	6	3
+Camucuato	2175	2570	4	4
+Cumuato	2257	2410	5	4
+Cumuatillo	2149	2378	5	4
+Cuitzeo (La Estancia)	2343	2216	6	3
+Cuisillos	2609	1224	5	3
+Cuexcomatitlán	2428	1638	5	3
+Cuautla	2201	593	5	3
+Cuautitlán	1452	642	5	3
+Cuauhtémoc	1329	1398	6	0
+Cruz Vieja	2495	1427	4	3
+El Crucero de Santa María	2383	1139	5	3
+Coyula	2661	1772	7	3
+Cotija de la Paz	1810	2298	6	4
+Corona	1526	2551	5	4
+El Corcovado	1846	715	5	3
+Coquimatlán	1204	1189	6	0
+Copala	1611	1231	5	3
+Condémbaro	1293	2697	5	4
+Concepción de Buenos Aires	1978	1739	6	3
+Comala	1324	1239	6	0
+Colotitlán	2096	847	4	3
+Colima	1245	1287	8	0
+Cojumatlán de Régules	2118	2149	6	4
+Coina Grande	2524	2258	4	3
+Cofradía de Suchitlán	1410	1298	5	0
+Cofradía	2473	1442	5	3
+Cofradía	1433	1450	6	0
+Cocula	2365	1178	7	3
+Cocucho	1694	2810	5	4
+Corupo	1609	2765	5	4
+Coatlancillo	1894	1035	4	3
+Coalcomán de Vázquez Pallares	777	1840	6	4
+Augusto Gómez Villanueva	1021	997	5	0
+Coahuayana Viejo	752	1332	5	4
+Ciudad Guzmán	1704	1536	8	3
+Citala	2105	1738	5	3
+Churintzio	2151	2934	5	4
+Churintzio	1973	2535	4	4
+Chiquilistlán	2200	1183	5	3
+Chiquilistlán	2088	1140	6	3
+Chiquihuitillo	1009	2655	4	4
+Chilchota	1847	2882	6	4
+Chiapa	1337	1347	5	0
+Cherato	1630	2648	4	4
+Chavinda	2007	2540	6	4
+El Chavarín	1201	441	5	0
+Charapendo	1265	2934	5	4
+Charapan	1650	2748	6	4
+Chaparaco	1960	2740	5	4
+Chapala	2292	1810	7	3
+Chandiablo	1199	661	4	0
+Chacala	1327	717	5	3
+Santa Fe	2527	1915	5	3
+Cerro de Ortega	750	1281	6	0
+Cerrito de Cotijarán	2011	2358	4	4
+Cerrito Colorado	2007	2472	4	4
+Cenobio Moreno	1096	2497	5	4
+Los Cedros	2390	1767	5	3
+Los Cedros	1284	761	4	0
+Castro Urdiales	2597	1181	5	3
+La Resolana	1604	566	6	3
+Carrozas	2485	2267	5	3
+Carapan	1860	2962	6	4
+Capulín	2478	1731	6	3
+Capilla de Guadalupe	2827	2409	6	3
+Capácuaro	1547	2948	6	4
+Cóndiro	2406	2451	5	3
+Canales	2405	2382	5	3
+Camotlán de Miraflores	1220	765	5	0
+Santa Cruz de Camotlán	2958	329	4	5
+Camichines	2500	1200	5	3
+Caltzontzin	1429	2994	6	4
+Caleras	996	1121	5	0
+Cajititlán	2431	1691	6	3
+Cacaluta	2167	1516	4	3
+Buenos Aires	2581	969	4	3
+Buenos Aires	2384	2824	4	3
+Buenos Aires	1075	2819	5	4
+Buenavista Tomatlán	1211	2412	6	4
+Buenavista	2568	1148	5	3
+Buenavista	2453	1479	5	3
+Buenavista	2385	1785	5	3
+Buenavista	2336	1252	5	3
+Buenavista	1251	1389	5	0
+Briseñas de Matamoros	2269	2438	6	4
+Betania	2581	2620	5	3
+Benito Juárez	2284	1399	4	3
+Bellavista	2434	1363	6	3
+Barranca de Santa Clara	2255	1344	5	3
+Ayutla	2129	653	6	3
+Ayuquila	1840	729	5	3
+Ayotitlán	2220	1056	5	3
+Ayotitlán	1470	815	4	3
+Ayotlán	2529	2672	6	3
+Autlán de Navarro	1772	634	7	3
+Atoyac	2009	1483	6	3
+Atotonilquillo	2392	1876	6	3
+Atotonilco el Bajo	2352	1325	5	3
+Atotonilco el Alto	2551	2492	7	3
+Atequiza	2395	1861	6	3
+Atenquique	1530	1560	5	3
+Atenguillo	2415	507	5	3
+Atengo	2275	762	5	3
+Atemajac de Brizuela	2141	1272	6	3
+Atapan	1650	2575	5	4
+Atacheo de Regalado	2062	2813	5	4
+Atacco	1927	1257	5	3
+Arteaga	357	2709	6	4
+Ciudad de Armería	937	1035	6	0
+Ario de Rayón	2026	2653	6	4
+Aranza	1663	2976	5	4
+Arandín	1401	2879	5	4
+Arandas	2706	2655	7	3
+Aquiles Serdán	2004	2784	5	4
+Aquila	599	1496	5	4
+Apúndaro	1351	2573	4	4
+Apo	1426	2590	5	4
+Apatzingán	1089	2643	8	4
+Apango	1780	1291	4	3
+Antúnez	1016	2794	6	4
+Antonio Escobedo	2800	983	6	3
+San Juanito de Escobedo	2798	998	6	3
+Angahuan	1548	2775	6	4
+Ameca	2548	954	7	3
+Amatlán de Cañas	2808	595	5	5
+Amatitán	2834	1270	6	3
+Amacueca	2012	1400	5	3
+Alzada	1259	1471	4	0
+Alista	1634	1211	5	3
+Alcaraces	1365	1424	5	0
+Ajijic	2300	1739	6	3
+Ahuisculco	2568	1298	5	3
+Ahuirán	1666	2927	5	4
+Ahuatlán	2418	2112	5	3
+Ahualulco de Mercado	2701	1025	6	3
+Ahuacapán	1673	677	5	3
+Aguililla	737	2211	6	4
+Agua Escondida	2511	1913	4	3
+Acatlán de Juárez	2422	1409	6	3
+Acatic	2781	2089	6	3
+Acalpican de Morelos	19	2660	5	4
+Acachuén	1848	2908	5	4
+Abadiano (Los Bajos)	1998	2139	5	4
+Las Guásimas (Las Borregas)	1116	1275	4	0
+El Cuenqueño	2327	2543	5	4
+Zopoco	1841	2924	5	4
+Cuatro Caminos	988	2897	5	4
+El Letrero	962	2891	5	4
+Gámbara	932	2887	5	4
+Los Pozos	905	2800	4	4
+El Cháuz	892	2959	5	4
+Los Ciriancitos	688	2997	4	4
+Las Yeguas	906	2723	5	4
+Cancita	945	2704	5	4
+Naranjo de Chila	921	2379	4	4
+Dos Aguas	808	2074	4	4
+Zapotán	709	1402	4	4
+Coahuayana de Hidalgo	704	1337	6	4
+La Placita de Morelos	532	1412	5	4
+La Ticla	455	1445	4	4
+Colola	297	1589	4	4
+Chucutitán	24	2534	4	4
+Bordonal	6	2688	4	4
+La Mira	37	2674	6	4
+Las Guacamayas	19	2790	7	4
+Los Coyotes	116	2718	4	4
+Palmillas	1352	1449	5	0
+El Chanal	1295	1294	5	0
+Francisco Villa	1108	742	5	0
+Cuyutlán	919	930	5	0
+Cofradía de Juárez	961	1044	6	0
+Colonia Ladislao Moreno	900	1087	4	0
+Cofradía de Morelos	868	1164	5	0
+Taixtan	1045	2082	5	4
+San Juan De Los Platanos	1137	2561	5	4
+Zapopan2	2717	1600	5	3
+Hacienda Santa Fe	2518	1619	7	3
+Las Pintitas	2564	1698	7	3
+Lomas del Sur	2492	1582	7	3
+Real del Valle (El Paraíso) [Fraccionamiento]	2546	1630	6	3
+Centro de Readaptación Social	2554	1806	6	3
+La Tijera	2582	1559	6	3
+Lomas de San Agustín	2528	1532	6	3
+Villas de la Hacienda [Fraccionamiento]	2531	1617	6	3
+Valle Dorado Inn	2524	1638	6	3
+Buenos Aires	24	2714	6	4
+Galaxia Bonito Jalisco	2505	1795	6	3
+Antúnez (Morelos)	1013	2796	6	4
+La Alameda	2495	1752	6	3
+Rancho Alegre [Fraccionamiento]	2474	1742	6	3
+Los Olivos	2439	1762	6	3
+Los Ruiseñores	2711	1309	6	3
+Colinas del Roble	2504	1602	6	3
+Galaxia la Noria	2457	1581	6	3
+San Francisco de Asís	2597	2436	6	3
+Palomar	2593	1539	6	3
+Paseo del Prado	2564	1611	6	3
+Hacienda los Fresnos	2519	1607	6	3
+Campestre las Palomas [Fraccionamiento]	2818	1548	6	3
+Ichán	1858	2946	6	4
+Vistas del Maguey [Fraccionamiento]	2528	2477	6	3
+San Esteban (San Miguel Tateposco)	2799	1626	5	3
+Toreo Bajo (El Toreo Bajo)	1445	2996	5	4
+Santa Rosa (Santa Bárbara)	1383	2964	5	4
+Jardines de San Sebastián	2519	1578	5	3
+Atecucario de la Constitución (Atecuario)	2064	2761	5	4
+Fraccionamiento San Miguel	2071	2313	5	4
+Paseo Puente Viejo	2569	1809	5	3
+Fraccionamiento Ex-Hacienda el Refugio	1951	2744	5	4
+Rinconada la Loma [Fraccionamiento]	2454	1781	5	3
+Colonia las Malvinas (Colonia Antorcha)	1878	2774	5	4
+Cherán Atzicuirín (Cheranástico)	1700	2984	5	4
+Mismaloya (Fraccionamiento Pedregal de Santa Mar	2607	1829	5	3
+La Roca	2513	1574	5	3
+Cima del Sol (Fraccionamiento Cima del Sol)	2469	1583	5	3
+Bonifacio Moreno (El Aguaje)	992	2289	5	4
+El Romereño (INFONAVIT)	2381	2051	5	3
+Altus Bosques	2568	1627	5	3
+Campo Real	2787	1557	5	3
+Río Grande	2344	2994	5	4
+Paseo de las Cañadas	2621	1802	5	3
+Fraccionamiento Monte Olivo	1985	2749	5	4
+Hacienda Vieja del Castillo (Castillo Viejo)	2540	1756	5	3
+Jardines del Edén	2532	1637	5	3
+Emiliano Zapata (El Ranchito)	1244	281	5	3
+La Cuchilla (Extramuros de Tesistán)	2780	1538	5	3
+El Muey	2503	1779	5	3
+Tierras Coloradas	2729	2139	5	3
+Soyatlán de Afuera	1691	1717	5	3
+El Sauz de Abajo	2075	2732	5	4
+Villa de los Niños	2407	1458	5	3
+Valle de los Girasoles [Fraccionamiento]	2427	1801	5	3
+Gildardo Magaña (Los Ángeles)	1549	2541	5	4
+San Isidro	2791	1649	5	3
+Lázaro Cárdenas	2946	1978	5	3
+La Higuerita (Colonia San Rafael)	1619	2516	5	4
+Santa Cruz de la Loma (Tepetates)	2488	1450	5	3
+Puerta del Llano	2785	1539	5	3
+Colonia Guadalupana	2567	1781	5	3
+Cupuán del Río	778	2812	5	4
+Fraccionamiento Colinas Universidad	2018	2263	5	4
+Barranca de Otates (Barranca de Otatán)	2268	1335	5	3
+Ojo de Agua de Morán	2595	2470	5	3
+Paseos del Valle [Fraccionamiento]	2522	1667	5	3
+Ciudad Guzmán [CERESO]	1652	1500	5	3
+El Cortijo	2469	1578	5	3
+Joconoxtle (La Tuna)	2452	2324	5	3
+La Mezquitera	2558	1888	5	3
+Los Olivos	1208	2138	5	3
+Las Primaveras [Invernadero]	1695	1167	5	3
+Nuevo Refugio de Afuera (Nuevo Refugio)	2549	2293	5	3
+El Arroyo Colorado	1349	2944	5	4
+El Mirador	2576	1727	5	3
+Fraccionamiento Girasoles	1051	2683	5	4
+Benito Juárez de Peña Colorada (El Poblado)	1362	908	5	0
+El Pozo Santo (Crucero del Tule)	1326	1614	5	3
+Nuevo Cuyutlán	1020	882	5	0
+Las Juntas (La Floreña)	1055	776	5	0
+Cutzato (Cuisato)	1366	2865	5	4
+El Refugio	2527	1711	5	3
+Los Dolores	2804	2469	5	3
+Colonia Niños Héroes	2038	2286	5	4
+Villa Doctor Gómez (Las Lomas)	1430	2340	5	3
+Pueblos de la Barranca (El Maestranzo)	2585	1863	5	3
+Acueducto [Fraccionamiento]	1479	1682	5	3
+Rancho Contento	2712	1522	5	3
+Rinconada de los Vázquez [Fraccionamiento]	2713	2628	5	3
+Nuevo Capirio	864	2881	5	4
+Los Freseros (Los Sabinos)	2423	1817	5	3
+El Garcero	1056	769	5	0
+Apazulco (Miguel Hidalgo Viejo)	1370	121	5	3
+Pinar de la Venta	2719	1476	5	3
+Residencias el Prado (Jardines del Prado)	2685	1781	5	3
+Lomas de Santa Anita (Colinas de Santa Anita)	2501	1506	5	3
+Tasinaxtla (La Cañada)	1580	1701	5	3
+Callejones	1668	1737	5	3
+Puerta de Alambre (Ayacuato)	1024	2551	5	4
+Colonia Pinal Villa	1238	306	5	3
+Epeche Chico (Penche Chico)	1939	1980	5	3
+Canindo	1940	2756	5	4
+La Zapotera	2306	2102	4	3
+Cañada de San Ignacio	2552	2647	4	3
+San José de Gracia (San José Ocumicho)	1822	2773	4	4
+Choritiro	1370	2607	4	4
+Nuevo Valle (Ex-Hacienda del Valle)	2471	2412	4	3
+Las Palmas	2562	2516	4	3
+Puerta del Sol [Fraccionamiento]	2431	1763	4	3
+Los Robles	2602	2766	4	3
+Fraccionamiento 18 de Marzo	2004	2280	4	4
+Bellas Fuentes (Nuevo Centro)	743	2994	4	4
+Colonia Veinte de Noviembre (El Camalote)	767	1368	4	4
+Colonia Linda Vista	1988	2755	4	4
+La Palma (La Angostura)	2570	2577	4	3
+Los Amiales	2614	1769	4	3
+El Coahuayote (El Arco)	1610	1644	4	3
+La Loma (Loma de Enmedio)	2798	2261	4	3
+El Tule	2717	2559	4	3
+Puente de la Vía	8	2748	4	4
+San Pedro Toxín	1590	1032	4	3
+San Pedro Naranjestil	299	1867	4	4
+Araparícuaro (Aparícuaro)	1328	2716	4	4
+El Medineño	2867	1221	4	3
+Chalpicote	2310	2084	4	3
+La Trinidad	2675	2519	4	3
+Villanueva (Villa Nueva)	2323	2644	4	4
+Nuevo Israel	2698	1733	4	3
+Colonia Primero de Mayo (La Beatilla)	1981	2758	4	4
+La Arbolada Plus	2537	1636	4	3
+Sendero Real	2528	1648	4	3
+El Cacalote	1844	719	4	3
+Santa Rosa (Real Tulipanes) [Fraccionamiento]	2573	1624	4	3
+San Joaquín	2483	2500	4	3
+El Rebalsito de Apazulco	1306	113	4	3
+Agua Zarca	1241	2639	4	4
+Chaniro (Xhaniro)	1706	2564	4	4
+La Fortuna [Fraccionamiento]	2485	1604	4	3
+El Ranchito (San Isidro)	2601	1216	4	3
+Rancho Nuevo (Joyas del Pedregal)	1969	2646	4	4
+Las Crucitas	900	2766	4	4
+Los Magueyes (Fraccionamiento el Sereno)	2571	1562	4	3
+Coyamel (El Coyame)	1498	477	4	3
+El Cerrito de Catipuato (Cerrito de Ortiz)	2031	2718	4	4
+Colonia Cuisillos (Huaxtla de Orendain)	2724	1345	4	3
+Buenavistilla (La Garita)	1088	2372	4	4
+Colonia Cuauhtémoc	2017	2278	4	4
+Razo del Órgano (Veintiuno de Mayo)	1041	2486	4	4
+Los Colonos	1943	1226	4	3
+Urengüitiro (San Martín)	1750	2696	4	4
+El Guayabito	1950	2556	0	4
+Minatitlán	1387	951	6	0

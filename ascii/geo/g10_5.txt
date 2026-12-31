@@ -1,0 +1,4 @@
+Misratah	Surt
+Sirte	1209	1589	8	1
+Misratah	2375	93	8	0
+Qasr Abu Hadi	1059	1659	6	1

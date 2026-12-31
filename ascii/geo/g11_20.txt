@@ -1,0 +1,28 @@
+Herat	Mary	Razavi Khorasan
+Kuhsān	1654	1198	6	0
+Zindah Jān	1343	1747	6	0
+Tīr Pul	1594	1269	6	0
+Shīnḏanḏ	303	2147	7	0
+Rabāţ-e Sangī-ye Pā’īn	1800	2139	0	0
+Qarah Bāgh	1940	1776	6	0
+Kushk	296	1952	6	0
+Kushk-e Kuhnah	1871	2548	0	0
+Karukh	1481	2586	6	0
+Herāt	1348	2200	9	0
+Guz̄arah	1212	2212	0	0
+Ghōriyān	1345	1493	0	0
+Eslam Qaleh	1667	1067	6	0
+Injīl	1302	2246	0	0
+Chahār Burj	1245	2192	6	0
+Adraskan	646	2270	0	0
+Shahrak-e Bākharz	1992	317	0	2
+Torbat-e Jām	2244	623	8	2
+Tāybād	1740	776	7	2
+Sangān	1399	258	6	2
+Noşratābād	1919	457	5	2
+Naşrābād	2418	316	6	2
+Mashhad Rīzeh	1792	505	6	2
+Khvāf	1572	144	7	2
+Serhetçi	2291	2395	5	1
+Serhetabat	2280	2344	6	1
+Tagtabazar	2955	2917	6	1

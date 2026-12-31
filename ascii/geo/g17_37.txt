@@ -1,0 +1,15 @@
+Buryatiya Republic	Zabaykalskiy (Transbaikal) Kray
+Yablonovo	841	1757	5	1
+Ulety	356	1484	6	1
+Sosnovo-Ozërskoye	1523	538	6	0
+Smolenka	1141	2507	5	1
+Novokruchininskiy	771	2800	6	1
+Mogzon	742	969	6	1
+Makkaveyevo	753	2941	6	1
+Kurort-Darasun	202	2714	5	1
+Drovyanaya	580	2045	5	1
+Domna	894	2152	6	1
+Darasun	659	2974	6	1
+Chita	1043	2492	8	1
+Atamanovka	929	2644	6	1
+Gornyi	548	2039	6	1

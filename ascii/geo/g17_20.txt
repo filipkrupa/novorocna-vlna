@@ -1,0 +1,19 @@
+Chelyabinsk	Kostanay
+Zhitikara	1190	1199	7	1
+Tobol	1694	2591	6	1
+Ayat	1836	2521	5	1
+Qashar	2368	2868	6	1
+Denisovka	1448	1749	6	1
+Lisakovsk	1545	2499	7	1
+Qarabalyq	2750	2058	6	1
+Qamysty	964	1786	0	1
+Fyodorov	2638	2697	6	1
+Ayatskiy	1862	1526	5	1
+Velikopetrovka	2250	486	5	0
+Varna	2380	973	6	0
+Tarutino	2798	1026	5	0
+Parizh	2297	100	5	0
+Kartaly	2060	641	7	0
+Chesma	2809	649	6	0
+Bredy	1420	337	6	0
+Lokomotivnyy	2045	616	6	0

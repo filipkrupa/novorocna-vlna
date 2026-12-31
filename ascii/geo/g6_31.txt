@@ -1,0 +1,25 @@
+Ayeyarwady	Bago Region	Magway	Mandalay Region	Rakhine
+Zigon	336	2621	6	1
+Yenangyaung	2465	1871	8	2
+Thayetmyo	1321	2183	7	2
+Taungup	856	1241	7	4
+Taungdwingyi	2006	2545	7	2
+Sane	1216	732	6	4
+Thandwe	465	1366	8	4
+Pyay	820	2216	8	1
+Paungde	492	2506	7	1
+Ngapali	437	1322	6	4
+Nattalin	430	2553	6	1
+Mrauk U	2590	191	7	4
+Myanaung	287	2320	7	0
+Minbu	2181	1876	7	2
+Meiktila	2878	2858	8	3
+Manaung	855	729	7	4
+Magway	2150	1932	7	2
+Kyeintali	6	1490	7	4
+Kyaukpyu	1428	551	8	4
+Kyaukpadaung	2842	2127	7	3
+Chauk	2899	1818	7	2
+Ann	1795	1048	8	4
+Myaydo	1368	2215	7	2
+No (1) Ward	467	1361	5	4

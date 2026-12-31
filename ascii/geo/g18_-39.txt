@@ -1,0 +1,8 @@
+Alberta
+Barrhead	133	2598	6	0
+Fox Creek	400	198	5	0
+High Prairie	1433	514	5	0
+McLennan	1700	97	4	0
+Slave Lake	1283	2231	6	0
+Swan Hills	717	1598	5	0
+Whitecourt	150	1315	6	0

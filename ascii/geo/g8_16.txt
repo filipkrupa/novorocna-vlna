@@ -1,0 +1,45 @@
+Al-Shahaniya	Baladiyat ar Rayyan	Eastern Province	Manama	Muharraq	Northern	Southern Governorate
+Sitrah	2155	2621	7	3
+Sār	2194	2482	6	5
+Sanābis	2227	2551	6	3
+Madīnat ‘Īsá	2174	2548	7	6
+Jidd Ḩafş	2219	2548	7	3
+Madīnat Ḩamad	2115	2507	8	5
+Dār Kulayb	2069	2504	7	6
+Az Zallāq	2047	2486	6	6
+Al Muharraq	2257	2612	8	4
+Manama	2228	2586	8	3
+Al Ḩadd	2246	2654	6	4
+Ar Rifā‘	2130	2555	8	6
+Umm Bāb	1214	2807	5	1
+Dukhān	1425	2782	6	0
+Abū Samrah	744	2832	5	1
+Umm as Sāhik	2654	1916	6	2
+At Tūbī	2558	1992	6	2
+Tārūt	2573	2040	7	2
+Sayhāt	2483	2048	7	2
+Şafwá	2650	1955	7	2
+Ras Tanura	2707	2067	7	2
+Raḩīmah	2708	2062	7	2
+Julayjilah	1500	1600	6	2
+Abqaiq	1934	1669	7	2
+Dhahran	2289	2114	7	2
+Aţ Ţaraf	1362	1728	7	2
+‘Inak	2520	2027	7	2
+Udhailiyah	1141	1300	5	2
+Al Qurayn	1483	1600	6	2
+Al Qaţīf	2565	2009	7	2
+Al Qārah	1417	1667	6	2
+Al Muţayrifī	1479	1558	6	2
+Al Munayzilah	1383	1667	6	2
+Al Mubarraz	1408	1590	8	2
+Al Markaz	1400	1733	6	2
+Khobar	2279	2208	8	2
+Al Jubayl	1400	1650	6	2
+Al Jafr	1377	1722	6	2
+Al Hufūf	1365	1588	8	2
+Al Baţţālīyah	1433	1633	6	2
+Al ‘Awwāmīyah	2591	1980	7	2
+Al Awjām	2563	1943	6	2
+Dammam	2434	2103	9	2
+Al Ju‘aymah	2750	1905	6	2

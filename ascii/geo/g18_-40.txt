@@ -1,0 +1,18 @@
+Alberta
+Beaverlodge	1217	564	5	0
+Berwyn	2150	2264	4	0
+Clairmont	1267	1214	5	0
+Fairview	2067	1614	5	0
+Falher	1733	2797	5	0
+Grande Prairie	1167	1197	7	0
+Grimshaw	2183	2397	5	0
+Hythe	1327	442	5	0
+Manning	2922	2369	5	0
+Peace River	2237	2708	6	0
+Rycroft	1750	1281	4	0
+Sexsmith	1350	1214	5	0
+Spirit River	1783	1164	5	0
+Valleyview	1067	2714	5	0
+Wembley	1150	864	5	0
+Westlake	1222	1196	5	0
+Wedgewood	1122	1227	5	0

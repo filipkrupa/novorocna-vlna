@@ -1,0 +1,102 @@
+Artibonite	Centre	Grand'Anse	Guantánamo Province	Holguín Province	Inagua	Nippes	Nord	Nord-Est	Nord-Ouest	Ouest	Sud	Sud-Est
+Matthew Town	2950	1327	4	5
+San Antonio del Sur	2057	190	0	3
+Palenque	2365	30	0	3
+Moa	2658	49	7	4
+Maisí	2247	848	7	3
+La Máquina	2191	773	0	3
+Baracoa	2348	503	7	3
+Verrettes	1050	2534	7	0
+Trou du Nord	1617	2976	6	8
+Torbeck	163	1191	5	11
+Tiburon	326	604	5	11
+Thomazeau	653	2906	7	10
+Terre Neuve	1599	2219	5	0
+Sources Chaudes	484	713	6	2
+Saint-Raphaël	1439	2801	7	7
+Saint-Michel de l'Atalaye	1371	2665	7	0
+Saint-Marc	1111	2299	8	0
+Saint-Louis du Sud	262	1454	5	11
+Saint-Louis du Nord	1934	2279	6	9
+Saint-Jean du Sud	76	1187	4	11
+Roche-à-Bateau	182	997	5	11
+Ranquitte	1413	2919	5	7
+Quartier Morin	1697	2843	5	7
+Port-Margot	1752	2570	5	7
+Port-de-Paix	1940	2170	8	9
+Port-au-Prince	543	2661	9	10
+Port-à-Piment	250	903	6	11
+Plaisance	1598	2530	6	7
+Plaine du Nord	1677	2730	5	7
+Pilate	1667	2448	6	7
+Pignon	1336	2883	6	7
+Petit Trou de Nippes	525	1492	5	6
+Tigwav	431	2135	8	10
+Petite Rivière de Nippes	476	1765	5	6
+Petite Anse	1630	1845	5	9
+Pétionville	512	2715	8	10
+Moron	560	742	5	2
+Môle Saint-Nicolas	1808	1622	5	9
+Mirebalais	835	2895	6	1
+Miragoâne	446	1910	7	6
+Milot	1608	2787	6	7
+Marmelade	1517	2639	5	0
+Marigot	232	2677	5	12
+Mayisad	1176	2860	6	1
+Limonade	1670	2876	6	7
+Lenbe	1706	2597	7	7
+Les Irois	405	547	5	2
+Les Anglais	305	780	6	11
+Léogâne	511	2367	8	10
+Borgne	1845	2477	6	7
+L'Asile	384	1586	5	6
+Kenscoff	448	2716	7	10
+Jérémie	650	883	7	2
+Jean-Rabel	1854	1809	6	9
+Jacmel	236	2463	8	12
+Hinche	1141	2988	6	1
+Gros Morne	1671	2322	6	0
+Gressier	541	2473	7	10
+Grangwav	426	2230	7	10
+Grande Saline	1265	2231	5	0
+Grande Rivière du Nord	1577	2831	6	7
+Gonaïves	1448	2311	7	0
+Fond des Blancs	278	1873	5	11
+Fond Bassin Bleu	1794	2201	5	9
+Ennery	1483	2515	5	0
+Dondon	1527	2757	6	7
+Dessalines	1262	2484	8	0
+Désarmes	993	2609	6	0
+Delmas	545	2700	8	10
+Dame-Marie	561	578	6	2
+Croix-des-Bouquets	577	2774	8	10
+Kotdefè	189	1997	5	12
+Koto	206	960	5	11
+Corail	568	1111	5	2
+Chardonnière	275	834	6	11
+Chantal	202	1110	5	11
+Chambellan	550	687	5	2
+Cayes-Jacmel	231	2605	5	12
+Les Cayes	192	1251	8	11
+Cavaillon	300	1345	5	11
+Caracol	1693	2983	5	8
+Cap-Haïtien	1759	2802	8	7
+Camp Perrin	326	1133	5	11
+Cabaret	736	2581	6	10
+Bombardopolis	1691	1662	5	9
+Belle-Anse	238	2934	5	12
+Baradères	483	1361	5	6
+Baie de Henne	1663	1791	5	9
+Bahon	1470	2885	5	7
+Arcahaie	1817	2083	6	9
+Arcahaie	770	2488	8	10
+Aquin	280	1606	6	11
+Anse Rouge	1634	1945	6	0
+Anse-à-Veau	501	1655	5	2
+Anse à Galets	834	2134	6	10
+Acul du Nord	1681	2680	5	7
+Les Abricots	649	692	5	2
+Cité Soleil	580	2662	8	10
+Ti Port-de-Paix	1933	2167	7	9
+Carrefour	533	2600	8	10
+Sassier	583	882	6	2

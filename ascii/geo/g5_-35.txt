@@ -1,0 +1,7 @@
+Guerrero	Michoacán
+San Francisco	2975	2869	4	0
+Petacalco	2981	2891	5	0
+La Orilla	2996	2773	7	1
+El Naranjito	2988	2843	5	0
+Playa Azul	2983	2650	5	1
+Ciudad Lázaro Cárdenas	2963	2801	8	1

@@ -1,0 +1,41 @@
+Papua	Southwest Papua	West Papua
+Windesi	574	2215	0	2
+Warganusa Satu	236	1639	0	2
+Tomu	783	971	0	2
+Tembuni	1048	1419	0	2
+Teminabuan	1558	14	7	1
+Saukorem	2435	1153	0	1
+Sarebe	452	1828	0	2
+Sausapor	2500	86	0	1
+Rasiei	183	2529	0	2
+Ransiki	1492	2171	6	2
+Raduria	61	334	0	2
+Oransbari	1656	2259	0	2
+Manokwari	2137	2064	8	2
+Kumurkek	1743	500	0	1
+Kokas Kota	299	438	0	2
+Kameri	2018	2805	0	0
+Serkos	875	167	0	1
+Fakfak	75	298	6	0
+Dulanpokpok	73	272	0	2
+Bintuni	890	1525	7	2
+Irarututiga	463	1442	0	2
+Ayamaru	1726	193	0	1
+Aitinyo	1688	345	0	1
+Warmare	1886	1936	0	2
+Kebar	2153	1146	0	1
+Merdey	1410	1295	0	2
+Wasior	358	2488	0	2
+Aifat	1834	501	0	1
+Ullong	1629	1913	0	2
+Fef	2191	432	5	1
+Patipi Pasir	288	128	0	2
+Kramongmongga	240	381	0	2
+Onimsari	133	992	0	2
+Weriagar	729	891	0	2
+Moskona Barat	1370	956	0	2
+Meyado	1093	1152	0	2
+Jagiro	1178	1047	0	2
+Kucir	1021	1407	0	2
+Masyeta	1450	1239	0	2
+Biscoop	1409	1299	0	2

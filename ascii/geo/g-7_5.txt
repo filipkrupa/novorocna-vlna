@@ -1,0 +1,11 @@
+Kunene Region	Oshikoto Region	Otjozondjupa Region
+Tsumeb	1752	2713	7	1
+Tsintsabis	2231	2963	6	1
+Outjo	893	1154	6	0
+Otjiwarongo	536	1648	7	2
+Otavi	1362	2340	6	2
+Oshivelo	2380	2167	5	1
+Omuthiya	2635	1581	6	1
+Okakarara	412	2459	6	2
+Kalkfeld	113	1190	5	2
+Fransfontein	788	15	4	0

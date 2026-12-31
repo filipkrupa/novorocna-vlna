@@ -1,0 +1,10 @@
+Catamarca	Salta
+Santa María	305	2952	6	0
+San José	198	2933	6	0
+San Antonio de los Cobres	2779	2680	6	1
+Molinos	1561	2706	5	1
+Las Mojarras	328	2941	5	0
+La Poma	2277	2799	0	1
+Cachi	1879	2837	5	1
+Antofagasta de la Sierra	940	1594	5	0
+Chañar Punco	275	2928	5	0

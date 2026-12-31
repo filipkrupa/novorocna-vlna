@@ -1,0 +1,10 @@
+Novosibirsk Oblast
+Zdvinsk	705	670	6	0
+Ubinskoye	1307	1682	6	0
+Severnoye	2350	365	6	0
+Kuybyshev	1448	319	7	0
+Kochki	332	2493	6	0
+Kargat	1193	2283	6	0
+Dovol’noye	495	1668	6	0
+Chulym	1090	2970	6	0
+Barabinsk	1351	359	7	0

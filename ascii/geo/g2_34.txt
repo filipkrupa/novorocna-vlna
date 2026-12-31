@@ -1,0 +1,18 @@
+Ca Mau	Kelantan	Narathiwat
+Tumpat	198	171	6	1
+Pengkalan Chepa	175	288	6	1
+Wakaf Baharu	117	200	6	1
+Pasir Mas	49	140	8	1
+Kota Bharu	124	243	9	1
+Peringat	33	283	7	1
+Kampong Tanjong Chat	150	250	6	1
+Kampong Kadok	0	250	6	1
+Kampong Cherang Hangus	33	350	5	1
+Kampong Chap	50	350	5	1
+Kampung Lemal	30	141	0	1
+Kampung Wakaf Sku	116	242	5	1
+Kampung Wakaf Stan	80	290	6	1
+Tak Bai	259	55	6	2
+Cái Đôi Vàm	2857	2812	7	0
+Năm Căn	2759	2993	7	0
+Hưng Mỹ	2900	2983	7	0

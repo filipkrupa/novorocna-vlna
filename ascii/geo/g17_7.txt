@@ -1,0 +1,569 @@
+Brest	Grodnenskaya	Lublin	Mazovia	Podlasie	Warmia-Masuria	Świętokrzyskie	Волинська область
+Zhorany	360	2979	0	7
+Zapillya	259	2988	0	7
+Zamlynnya	130	2966	0	7
+Zalissia	497	2734	0	7
+Zabuzh’ye	360	2692	0	7
+Yankovtsy	217	2850	0	7
+Yagodin	200	2917	0	7
+Vysots’k	101	2894	0	7
+Volya Ostrovetska	283	2883	0	7
+Volchkov Perevoz	190	2797	0	7
+Terekhy	118	2887	0	7
+Світязь	482	2859	5	7
+Stolyns’ki Smolyary	386	2782	0	7
+Soltysy	350	2667	0	7
+Sokil	300	2914	0	7
+Smolyary-Svityaz’ki	418	2790	4	7
+Шатськ	499	2936	6	7
+Savoshi	217	2950	0	7
+Samiylychi	393	2922	0	7
+Rymachi	192	2909	0	7
+Rostan’	599	2709	0	7
+Rohovi Smolyary	343	2803	0	7
+Рівне	236	2816	0	7
+Rakovets	133	2900	0	7
+Pul’mo	514	2782	0	7
+Pulemets’	544	2713	0	7
+Polozheve	431	2942	0	7
+Pishcha	609	2822	5	7
+Pereshpa	597	2654	0	7
+Perekurka	292	2846	0	7
+Полапи	307	2952	0	7
+Ostriv”ya	555	2792	0	7
+Ostrovki	267	2883	0	7
+Opalin	283	2700	0	7
+Vilshanka	481	2692	0	7
+Murava	67	2983	0	7
+Mel’nyky	547	2936	0	7
+Lokutky	360	2727	0	7
+Lysnyaky	238	2953	0	7
+Krasnyi Bir	621	2648	0	7
+Krasnovolya	229	2985	0	7
+Коцюри	199	2981	0	7
+Koshary	497	2673	0	7
+Kladniv	33	2953	0	7
+Khryps’k	640	2730	0	7
+Khomychi	397	2903	0	7
+Гуща	273	2752	0	7
+Hupaly	377	2872	0	7
+Grabovo	438	2698	0	7
+Horokhovyshche	332	2746	0	7
+Holiadyn	405	2819	0	7
+Bystraki	50	2917	0	7
+Budnyky	336	2770	0	7
+Борове	267	2834	0	7
+Bindyuga	83	2917	0	7
+Berezhtsi	168	2872	0	7
+Adamchuky	416	2715	0	7
+Kamianka	575	2746	0	7
+Zatyshshia	581	2859	0	7
+Гаївка	560	2911	4	7
+Pidmanove	468	2811	0	7
+Omelne	455	2882	0	7
+Verbivka	346	2744	0	7
+Zaozerne	371	2939	0	7
+Pryrichchya	119	2901	0	7
+Starovoytove	200	2832	0	7
+Babatsi	177	2983	0	7
+Mylovan’	245	2774	0	7
+Vyshnivka	288	2716	0	7
+Pidlissya	313	2697	0	7
+Novouhruz’ke	320	2673	0	7
+Piskorów	237	2787	0	7
+Zabuże Siedliska	307	2649	0	7
+Indura	2461	2882	5	1
+Znamenka	882	2655	5	0
+Vysokaye	1371	2371	6	0
+Sopotskin	2832	2656	5	1
+Skoki	1155	2633	5	0
+Kamyanyuki	1558	2805	5	0
+Kamenets	1400	2810	6	0
+Hrodna	2676	2829	8	1
+Damachava	744	2605	5	0
+Charnawchytsy	1219	2740	5	0
+Brest	1109	2717	8	0
+Korobchicy	2612	2748	5	1
+Prędocin	148	327	4	3
+Żyrzyn	499	1092	5	2
+Zwoleń	355	588	6	3
+Żmudź	18	2676	4	2
+Złotoria	2178	1931	5	4
+Zielonka	1304	160	6	3
+Żelechów	811	897	6	3
+Zbuczyn	1090	1438	5	3
+Zbójna	2243	788	5	4
+Zatory	1599	183	5	3
+Zaręby Kościelne	1757	1124	4	3
+Zambrów	1986	1243	7	4
+Zalesie Górne	1028	37	5	3
+Zalesie	1037	2364	0	2
+Zakrzew	441	1	4	3
+Zabrodzie	1510	418	4	3
+Zabłudów	2014	2338	5	4
+Ząbki	1293	105	7	3
+Żabieniec	1059	48	5	3
+Żabia Wola	120	1515	5	2
+Wyszków	1593	458	7	3
+Wyszki	1841	1981	0	4
+Wysokie Mazowieckie	1917	1517	6	4
+Wydminy	2982	1032	5	5
+Wołomin	1340	242	7	3
+Wólka	265	1638	4	2
+Wola Uhruska	321	2626	5	2
+Wola Sernicka	450	1684	5	2
+Wola Rębkowska	902	558	5	3
+Wola Idzikowska	97	1984	5	2
+Wojcieszków	769	1316	5	2
+Wojciechów	235	1246	5	2
+Wohyń	756	1786	5	2
+Wodynie	1040	956	4	3
+Włodawa	550	2550	6	2
+Wizna	2195	1382	5	4
+Wisznice	789	2208	5	2
+Wiśniew	1258	725	4	3
+Wiśniew	1073	1294	5	3
+Wilków	262	878	4	2
+Wilkołaz	15	1350	5	2
+Wilga	852	378	5	3
+Wilanów	1163	87	6	3
+Wierzbno	1310	859	4	3
+Wierzbica	249	83	6	3
+Wierzbica	25	1109	4	2
+Wieliczki	2985	1562	5	5
+Wielgolas	1032	732	5	3
+Wielgie	242	496	4	3
+Wiązowna	1171	291	5	3
+Wesoła	1255	224	7	3
+Węgrów	1400	1016	6	3
+Wąwolnica	295	1147	5	2
+Wawer	1197	178	7	3
+Wąsosz	2522	1319	5	4
+Wasilków	2199	2208	6	4
+Wąsewo	1874	673	5	3
+Warsaw	1230	12	9	3
+Warka	784	191	6	3
+Wąchock	74	12	5	6
+Uścimów Stary	470	1955	4	2
+Urszulin	394	2195	5	2
+Ułęż	592	1107	5	2
+Tykocin	2206	1775	5	4
+Turośń Kościelna	2015	2055	4	4
+Tuczna	880	2425	0	2
+Trzebieszów	990	1555	5	2
+Trzcianne	2346	1683	4	4
+Troszyn	2031	731	4	3
+Trojanów	692	811	4	3
+Trawniki	136	1998	5	2
+Trablice	352	129	5	3
+Trąbki	948	599	5	3
+Tłuszcz	1431	436	6	3
+Terespol	1075	2616	6	2
+Tczów	326	447	4	3
+Tarłów	2	715	5	6
+Targówek	1292	48	8	3
+Szumowo	1919	1084	5	4
+Szudziałowo	2299	2655	4	4
+Sztabin	2682	2098	5	4
+Szerszenie	1398	1956	6	4
+Szepietowo	1870	1544	5	4
+Szelków	1835	218	4	3
+Szczuczyn	2563	1285	5	4
+Sypniewo	2006	307	4	3
+Świętajno	2567	215	5	5
+Świerże	217	2735	5	2
+Świdnik	219	1696	7	2
+Suraż	1949	1957	5	4
+Supraśl	2205	2339	6	4
+Sułkowice	923	89	5	3
+Sulejówek	1252	269	6	3
+Suchożebry	1259	1253	4	3
+Suchowola	2578	2106	5	4
+Strzyżowice	48	1440	4	2
+Stromiec	647	92	5	3
+Strachówka	1427	635	4	3
+Stoczek Łukowski	961	971	5	2
+Stoczek	1543	900	5	3
+Stężyca	582	771	5	2
+Sterdyń	1580	1294	5	3
+Stawiski	2380	1155	5	4
+Platerów	1303	1820	5	3
+Stare Juchy	2922	1174	5	5
+Starachowice	37	71	7	6
+Stanisławów Pierwszy	1375	52	5	3
+Stanisławów	1289	548	5	3
+Stanin	870	1202	5	2
+Śródmieście	1229	16	7	3
+Spiczyn	341	1754	4	2
+Sosnówka	751	2338	4	2
+Sosnowica	521	2092	4	2
+Sorkwity	2846	140	5	5
+Somianka	1561	293	4	3
+Solec Nad Wisłą	136	766	5	3
+Sokoły	1993	1701	5	4
+Sokołów Podlaski	1407	1253	6	3
+Sokółka	2407	2502	6	4
+Sobolew	737	663	5	3
+Sobienie Jeziory	933	303	4	3
+Śniadowo	2039	991	5	4
+Słupno	1384	156	5	3
+Sławno	387	12	4	3
+Sławatycze	763	2555	5	2
+Skórzec	1107	1131	5	3
+Skaryszew	311	252	6	3
+Sienno	88	483	5	3
+Siennica	1092	619	5	3
+Siemień	629	1772	4	2
+Siemiatycze	1427	1862	6	4
+Siedliszcze	281	2637	5	2
+Siedliszcze	195	2164	5	2
+Siedlce	1168	1290	7	3
+Sidra	2552	2450	5	4
+Serokomla	701	1332	5	2
+Serock	1510	69	6	3
+Serniki	437	1659	4	2
+Sawin	274	2434	5	2
+Sarnów	857	1302	5	2
+Sarnaki	1315	1890	5	3
+Sadowne	1641	846	5	3
+Sabnie	1501	1307	4	3
+Rzewnie	1835	337	4	3
+Rzekuń	2048	621	5	3
+Rzeczyca	962	1749	5	2
+Rzeczniów	128	440	4	3
+Rzeczków	267	60	4	3
+Rząśnik	1713	368	5	3
+Ryn	2938	546	5	5
+Ryki	626	933	6	2
+Ryczywół	691	422	5	3
+Rybno	1569	408	4	3
+Rybczewice	29	1851	5	2
+Rutki	2091	1435	0	4
+Rudka	1724	1727	5	4
+Ruciane-Nida	2642	540	6	5
+Rozogi	2485	362	5	5
+Siennica Różana	1	2323	5	2
+Różan	1888	391	5	3
+Rossosz	858	2137	0	2
+Rokitno	1121	2295	5	2
+Rogów	198	9	5	3
+Repki	1386	1391	5	3
+Rembertów	1261	164	7	3
+Rejowiec Fabryczny	114	2247	6	2
+Rejowiec	91	2282	5	2
+Rębków	876	554	5	3
+Rajgród	2731	1705	5	4
+Radzyń Podlaski	783	1617	6	2
+Radzymin	1416	184	6	3
+Radziłów	2410	1410	5	4
+Radom	403	147	8	3
+Raczki	2987	1785	5	4
+Pułtusk	1703	83	6	3
+Puławy	417	969	7	2
+Puchaczów	310	1974	5	2
+Psary	1714	191	4	3
+Przytoczno	620	1271	5	2
+Przyłęk	309	747	4	3
+Przybysławice	369	1281	5	2
+Przesmyki	1268	1584	4	3
+Prostki	2699	1432	5	5
+Poświętne	1330	421	4	3
+Poniatowa	180	1131	6	2
+Policzna	455	627	5	3
+Pokrzywnica	1621	19	4	3
+Pokrówka	95	2463	5	2
+Pogorzel	1114	587	4	3
+Podlesie Duże	629	154	4	3
+Podedwórze	688	2200	4	2
+Płoniawy-Bramura	1978	72	4	3
+Piszczac	981	2377	5	2
+Pisz	2627	813	6	5
+Pionki	476	450	7	3
+Pilawa	959	531	6	3
+Piecki	2758	339	5	5
+Piątnica	2197	1096	5	4
+Piaski	139	1849	5	2
+Piaseczno	1081	24	7	3
+Perlejewo	1567	1565	0	4
+Pawłów	147	2212	5	2
+Parysów	976	680	5	3
+Parczew	640	1901	6	2
+Paprotnia	1301	1468	4	3
+Paprotnia	631	662	4	2
+Pałecznica	483	1673	5	2
+Pakosław	192	176	5	3
+Ożarów	294	1300	4	2
+Otwock	1106	261	7	3
+Ostrów Mazowiecka	1802	895	7	3
+Ostrów Lubelski	494	1853	5	2
+Ostrówek	1553	760	5	3
+Ostrówek	581	1612	4	2
+Ostrołęka	2086	576	7	3
+Osieck	967	419	5	3
+Orzysz	2810	948	6	5
+Orla	1705	2332	5	4
+Opole Lubelskie	148	969	6	2
+Olszewo Borki	2068	536	5	3
+Olszanka	32	2020	4	2
+Obryte	1716	249	5	3
+Nurzec-Stacja	1462	2086	5	4
+Nur	1668	1322	5	3
+Nowy Dwór	2632	2544	5	4
+Nowogród	2227	882	5	4
+Nowodwór	639	1102	4	2
+Nieporęt	1432	32	5	3
+Niemce	362	1639	5	2
+Niedźwiada	544	1691	5	2
+Niedrzwica Duża	115	1389	6	2
+Narewka	1833	2763	5	4
+Narew	1914	2520	5	4
+Nałęczów	286	1215	6	2
+Myszyniec	2381	350	5	3
+Mysiadło	1102	19	5	3
+Mrozy	1166	803	5	3
+Mrągowo	2864	305	7	5
+Moszczanka	600	966	4	2
+Mordy	1212	1517	5	3
+Mońki	2405	1798	6	4
+Mokotów	1193	35	8	3
+Mokobody	1265	1112	5	3
+Młynarze	1954	411	4	3
+Mirzec	135	57	5	6
+Mirów Stary	186	43	5	3
+Mirów	197	33	0	3
+Mińsk Mazowiecki	1179	573	7	3
+Miłki	2943	883	4	5
+Milejów	232	1924	5	2
+Milejczyce	1520	2132	5	4
+Milanów	704	1888	5	2
+Mikołajki	2803	570	6	5
+Miętne	921	575	5	3
+Mielnik	1332	2044	5	4
+Międzyrzec Podlaski	986	1782	6	2
+Miedzna	1468	1089	5	3
+Michów	526	1314	5	2
+Michałowo	2035	2610	5	4
+Miastkowo	2151	815	5	4
+Miastków Kościelny	884	825	4	3
+Mełgiew	225	1784	5	2
+Mazowszany	339	136	4	3
+Markuszów	375	1258	5	2
+Marki	1321	105	7	3
+Mały Płock	2304	1028	5	4
+Małkinia Górna	1692	1028	6	3
+Maków Mazowiecki	1865	101	6	3
+Maków	346	253	5	3
+Magnuszew	765	380	5	3
+Maciejowice	692	553	5	3
+Jeziorzany	602	1277	5	2
+Łyse	2364	565	5	3
+Łuków	929	1380	7	2
+Ludwinów	348	95	4	3
+Ludwin	346	1906	6	2
+Łucka	436	1636	5	2
+Lublin	251	1570	8	2
+Lubartów	460	1610	7	2
+Łosice	1211	1718	6	3
+Łopiennik Górny	41	2018	4	2
+Łomża	2178	1059	7	4
+Łomazy	904	2177	5	2
+Łochów	1531	682	6	3
+Liw	1375	968	0	3
+Lipsko	160	649	6	3
+Lipsk	2733	2402	5	4
+Nowe Lipiny	1358	271	5	3
+Leśna Podlaska	1133	2028	5	2
+Lelis	2182	558	4	3
+Łęczna	301	1881	7	2
+Łaziska	142	879	4	2
+Latowicz	1026	808	5	3
+Łaskarzew	790	591	6	3
+Łapy	1991	1884	6	4
+Łagów	367	751	4	3
+Kuźnica	2511	2650	5	4
+Kurów	389	1186	5	2
+Krzywda	795	1200	5	2
+Krynki	2264	2773	5	4
+Królewiec	1205	557	4	3
+Krasnosielc	2034	157	5	3
+Krasne	415	1957	4	2
+Krasne	133	2190	4	2
+Kozubszczyzna	223	1427	5	2
+Kozłówka	449	1497	5	2
+Kozienice	583	548	6	3
+Kowala	325	70	5	3
+Kotuń	1176	1068	5	3
+Kostry	696	1915	4	2
+Kostomłoty	976	2656	5	2
+Kosów Lacki	1595	1147	5	3
+Korytnica	1414	849	5	3
+Korycin	2445	2091	4	4
+Korczew	1353	1613	5	3
+Konstantynów	1207	2085	5	2
+Konstancin-Jeziorna	1094	118	6	3
+Końskowola	409	1052	5	2
+Konopnica	228	1461	5	2
+Komarówka Podlaska	803	1944	5	2
+Dorohusk-Osada	171	2793	5	2
+Kolno	2411	929	6	4
+Kołbiel	1064	482	5	3
+Kodeń	912	2603	5	2
+Kock	640	1444	5	2
+Kobylnica	646	577	4	3
+Kobyłka	1340	196	6	3
+Knyszyn	2314	1920	5	4
+Klukowo	1777	1507	4	4
+Kłoczew	721	965	5	2
+Kleszczele	1573	2325	5	4
+Klembów	1407	332	5	3
+Kazimierz Dolny	319	955	5	2
+Kazanów	276	467	4	3
+Kawęczyn	713	1001	4	2
+Karczmiska	230	982	5	2
+Karczew	1077	250	6	3
+Kamionka	472	1463	5	2
+Kamień	96	2585	5	2
+Kałuszyn	1207	808	5	3
+Kalinowo	2874	1672	5	5
+Kąkolewnica Wschodnia	905	1707	4	2
+Kadzidło	2234	465	6	3
+Józefów	1137	236	6	3
+Józefów nad Wisłą	42	830	5	2
+Józefosław	1100	46	6	3
+Jedwabne	2286	1304	5	4
+Jednorożec	2141	52	5	3
+Jedlnia-Letnisko	431	335	5	3
+Jedlińsk	514	116	5	3
+Jaświły	2480	1949	4	4
+Jastrzębia	497	237	5	3
+Jastków	304	1435	4	2
+Jasiorówka	1548	705	5	3
+Jasionówka	2395	2038	5	4
+Jasienica	1414	412	5	3
+Janów Podlaski	1194	2212	5	2
+Janowo	2352	918	4	4
+Janowiec	324	889	5	2
+Janów	2467	2231	0	4
+Janików	571	582	4	3
+Jakubowice Murowane	270	1634	4	2
+Jakubów	1220	680	4	3
+Jadów	1478	632	5	3
+Jabłonna Lacka	1477	1442	5	3
+Jabłonna	89	1594	5	2
+Jabłoń Dąbrowa	1910	1697	6	4
+Jabłoń	725	2087	5	2
+Iłża	163	240	6	3
+Huszlew	1138	1834	4	2
+Hańsk	413	2399	5	2
+Hanna	719	2504	5	2
+Halinów	1229	355	5	3
+Hajnówka	1743	2581	7	4
+Grudki	2095	2668	6	4
+Grodzisk	1584	1738	4	4
+Grębków	1269	910	4	3
+Grajewo	2647	1455	7	4
+Grabowo	2466	1154	5	4
+Stare Grabie	1370	319	4	3
+Gózd	378	379	5	3
+Goworowo	1901	556	5	3
+Górzno	847	709	4	3
+Góra Kalwaria	977	215	6	3
+Goniądz	2490	1736	5	4
+Gniewoszów	474	813	4	3
+Głowaczów	623	318	5	3
+Garwolin	897	615	6	3
+Garbów	355	1329	5	2
+Garbatka-Letnisko	483	611	5	3
+Gać	2080	1246	5	4
+Firlej	559	1508	5	2
+Fajsławice	96	1963	5	2
+Ełk	2828	1365	7	5
+Elizówka	295	1580	5	2
+Dziadkowice	1564	1917	0	4
+Dys	316	1585	5	2
+Duczki	1363	290	5	3
+Dubienka	49	2893	5	2
+Drohiczyn	1400	1659	5	4
+Drelów	912	1872	5	2
+Dorohusk	155	2803	4	2
+Domanice	1037	1176	4	3
+Dobrzyniewo Duże	2200	2011	5	4
+Dobre	1321	679	5	3
+Długosiodło	1760	592	5	3
+Dębowa Kłoda	594	2006	4	2
+Dęblin	559	848	6	2
+Dębe Wielkie	1200	443	5	3
+Dąbrówka	1484	298	4	3
+Dąbrowa Białostocka	2654	2348	6	4
+Czyżew	1798	1312	5	4
+Czyże	1771	2423	4	4
+Czerwonka	1893	215	4	3
+Czerwin	1949	758	4	3
+Czersk	959	231	4	3
+Czeremcha	1517	2350	5	4
+Czemierniki	673	1639	5	2
+Czarnów	1056	98	4	3
+Czarnocin	2214	1077	4	4
+Czarnia	2356	195	4	3
+Czarna Białostocka	2305	2281	6	4
+Czarna	1368	226	4	3
+Cyców	299	2141	5	2
+Ciepielów	248	575	5	3
+Ciecierzyn	320	1607	5	2
+Ciechanowiec	1678	1498	6	4
+Chynów	904	82	4	3
+Chyliczki	1085	70	4	3
+Chylice	1078	63	5	3
+Choroszcz	2143	1989	6	4
+Chodel	112	1133	5	2
+Chełm	143	2472	7	2
+Ceranów	1631	1228	5	3
+Celestynów	1061	391	6	3
+Cegłów	1148	737	5	3
+Bystrzyca	774	1314	4	2
+Bychawa	16	1533	6	2
+Brzozowa Gać	398	1179	4	2
+Brzeźnica Bychawska	528	1751	4	2
+Brok	1699	857	5	3
+Brody	25	221	5	6
+Brańszczyk	1629	587	5	3
+Brańsk	1744	1838	6	4
+Borzechów	93	1284	4	2
+Borowie	949	766	4	3
+Borki	722	1521	5	2
+Boguty-Pianki	1717	1415	5	3
+Boćki	1652	2045	5	4
+Bobrowniki	549	933	4	2
+Bielsk Podlaski	1765	2186	7	4
+Bielawa	1109	132	5	3
+Bielany	1342	1249	4	3
+Białystok	2133	2164	8	4
+Białowieża	1700	2867	5	4
+Białobrzegi	1442	53	5	3
+Biała Podlaska	1032	2117	7	2
+Biała Piska	2612	1063	6	5
+Bełżyce	174	1280	6	2
+Bargłów Kościelny	2774	1823	5	4
+Baranowo	2826	447	4	5
+Baranowo	2176	298	5	3
+Baranów	558	1136	5	2
+Baniocha	1017	140	6	3
+Bałtów	490	1023	4	2
+Bałtów	18	544	5	6
+Augustówka	986	496	5	3
+Augustów	2843	1980	7	4
+Andrzejewo	1831	1203	5	3
+Adamów	743	1264	5	2
+Adamów	19	149	5	6
+Abramów	456	1315	4	2
+Ursynów	1151	50	8	3
+Praga Północ	1254	35	7	3
+Praga Południe	1244	85	8	3
+Nowa Iwiczna	1092	4	4	3
+Ostrówek	1389	367	5	3
+Podebłocie	640	744	5	3
+Sulbiny Górne	873	632	5	3
+Ruda-Huta	237	2595	5	2
+Rutki-Kossaki	2089	1440	5	4
+Chotcza	240	777	4	3
+Krzczonów	7	1711	5	2

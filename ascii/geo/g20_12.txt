@@ -1,0 +1,8 @@
+Arkhangelskaya	Karelia	Vologda Oblast
+Zubovo	318	971	5	2
+Vytegra	1006	448	6	2
+Shal’skiy	1797	17	5	1
+Pudozh	1804	528	6	1
+Lipin Bor	263	1978	6	2
+Kargopol’	1504	2949	6	0
+Belozërsk	29	1808	6	2

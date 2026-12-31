@@ -1,0 +1,668 @@
+Chiapas	Oaxaca	Tabasco	Veracruz
+Yerba Santa	1351	1646	4	1
+Santa María Xadani	1362	982	6	1
+Villaflores	1234	2730	7	0
+Villa Corzo	1185	2732	6	0
+Villa Alta	2599	1244	5	3
+Unión Hidalgo	1472	1170	6	1
+Tuxtla	1754	2884	9	0
+Tres Picos	882	2471	6	0
+Tomate Río Manso	2733	128	4	3
+Texistepec	2895	1183	6	3
+Tenejapa	2893	1131	4	3
+Tectuapan	2447	2840	5	0
+Tecpatán	2135	2690	6	0
+Tatahuicapá	2551	359	5	1
+Tapilula	2249	2983	6	0
+Tapalapa	2191	2896	5	0
+Sunuapa	2492	2756	0	0
+Suchiapa	1625	2901	6	0
+Solosuchiapa	2429	2968	5	0
+Soconusco	2963	1119	6	3
+Xochiapa	2664	265	0	3
+Sayula de Alemán	2882	1040	6	3
+Santo Domingo Zanatepec	1483	1652	6	1
+Santo Domingo Tehuantepec	1325	759	7	1
+Santo Domingo Petapa	1818	860	6	1
+Santo Domingo Chihuitán	1592	837	5	1
+Zacatepec	2160	85	5	1
+Santiago Laollaga	1585	795	5	1
+Santiago Lachiguiri	1686	468	5	1
+Santiago Jocotepec	2536	56	4	1
+Santiago Ixcuintepec	1935	378	5	1
+Santiago Choápam	2361	78	5	1
+Santiago Atitlán	2104	54	4	1
+Santiago Astata	987	324	5	1
+Santa María Totolapilla	1602	375	5	1
+Santa María Petapa	1820	881	5	1
+Santa María Guenagati	1739	646	5	1
+Santa María Ecatepec	1285	119	4	1
+Santa María del Mar	1221	1143	5	1
+Santa María Nativitas Coatlán	1859	470	4	1
+Santa María Alotepec	2094	145	5	1
+Santa María	992	297	5	1
+Margarita Huitepec	1939	331	5	1
+Santa Gertrudis Miramar	1064	607	5	1
+Santa Cruz Bamba y Garrapatero	1031	576	5	1
+Santa Cruz	2809	2837	4	0
+Santa Cruz Tepate Abajo	2799	2963	4	0
+Santa Ana	2055	914	5	1
+San Pedro Tapanatepec	1371	1807	6	1
+San Pedro Ocotepec	1956	153	5	1
+San Pedro Mártir	2979	1391	6	3
+San Pedro Huilotepec	1245	849	5	1
+San Pedro Huamelula	1029	332	5	1
+San Pedro Chimaltepec	1996	340	5	1
+San Pedro Buenavista	1083	2883	6	0
+San Miguel Tenango	1267	407	4	1
+San Miguel Quetzaltepec	1976	238	6	1
+San Miguel Ecatepec	1260	245	5	1
+San Miguel Chimalapa	1714	1252	5	1
+San Mateo del Mar	1211	1018	6	1
+Plan de San Luis	2300	1018	5	1
+San Lucas Camotlán	1945	286	5	1
+San Juan Otzolotepec	2288	406	5	1
+San Juan Mazatlán	2030	554	5	1
+San Juan Juquila Mixes	1936	82	5	1
+San Juan Jaltepec	2353	338	5	1
+San Juan Guichicovi	1962	906	6	1
+San Juan Evangelista	2886	860	6	3
+San Juan Cotzocón	2164	217	5	1
+San José del Carmen	2869	1915	5	3
+San José de las Flores	2350	601	5	1
+San Jerónimo	2985	299	4	3
+San Francisco del Mar Viejo	1232	1367	6	1
+San Fernando	1871	2793	6	0
+San Dionisio del Mar	1324	1242	5	1
+San Cristóbal	2809	1460	4	3
+San Cristóbal	1445	468	5	1
+San Carlos	2681	1293	4	3
+San Bartolo Yautepec	1430	26	4	1
+Salina Cruz	1175	806	7	1
+Juan Rodríguez Clara	2993	599	6	3
+Río Seco	936	248	4	1
+Colonia Rincón Viejo	1887	953	6	1
+Rincón Moreno	1229	686	5	1
+Reforma de Pineda	1401	1542	5	1
+Reforma	2859	2846	7	0
+Rayón	2201	2989	6	0
+Santiago Quiavicuzas	1863	282	5	1
+Puerto Arista	934	2191	5	0
+Playa Vicente	2831	188	6	3
+Pijijiapan	686	2791	7	0
+Pichucalco	2510	2884	6	0
+San Matías Petacaltepec	1174	112	4	1
+Pantepec	2188	2950	5	0
+Palomares	2138	938	6	1
+Palo Dulce	2436	920	4	3
+Ostuacán	2407	2664	5	0
+Oluta	2930	1103	6	3
+Ojo de Agua	2980	715	4	3
+Ocozocoautla de Espinosa	1761	2626	7	0
+Ocotepec	2226	2836	6	0
+Osumacinta	1936	2910	5	0
+Niltepec	1564	1386	5	1
+Viejo Nicapa	2424	2789	4	0
+Nejapa de Madero	1606	22	5	1
+Morro de Mazatán	1097	621	5	1
+Ejido Monte Verde	2669	860	4	3
+Monterrey	1061	2631	5	0
+Moloacán	2985	1653	5	3
+Mixtán	2911	140	4	1
+Santa María Mixtequilla	1376	740	5	1
+Tenochtitlán	1456	2638	4	0
+San Juan Metaltepec	2176	88	5	1
+Medias Aguas	2668	972	5	3
+Mecatepec	2889	2476	5	2
+Matías Romero Avendaño	1877	962	6	1
+El Marcial	2980	317	4	3
+Magdalena Tlacotepec	1504	798	5	1
+Magdalena Tequisistlán	1399	397	6	1
+Luis Gil Pérez	2876	2928	6	2
+Almagres	2808	1082	5	3
+Las Lomas	2952	1438	5	3
+Loma Alta	2979	366	4	3
+Limonta	2893	1382	4	3
+La Lima	2926	840	5	3
+La Ventosa	1552	1052	6	1
+La Venta	1571	1182	5	1
+La Trinidad	2440	451	4	1
+Modelo Dos Ríos	2396	1235	4	3
+Las Choapas	2912	1904	7	3
+Las Ánimas	2915	1431	4	3
+La Polka	957	2337	5	0
+La Laguna	1002	2194	5	0
+Rómulo Calzada (La Herradura)	2342	2447	5	0
+Lachixova	2317	34	4	1
+Heroica Ciudad de Juchitán de Zaragoza	1434	978	7	1
+Colonia Juárez	1210	973	5	1
+Jiquipilas	1668	2353	6	0
+Jesús Carranza	2435	974	6	3
+San Francisco Jayacaxtepec	2222	25	5	1
+Jáltipan de Morelos	2965	1286	7	3
+Jaltepec de Candoyoc	2354	586	5	1
+Ixtepec	1561	896	7	1
+Ixtapangajoya	2498	2998	5	0
+Ixtacomitán	2431	2903	6	0
+San Francisco Ixhuatan	1351	1516	6	1
+Ixhuatán	2293	2992	5	0
+Huimanguillo	2835	2611	7	2
+Huazantlán del Río	1218	871	5	1
+Hidalgotitlán	2771	1353	6	3
+Nuevo Juan del Grijalva	2427	2628	5	0
+Espinal de Morelos	1709	2572	4	0
+El Espinal	1486	960	6	1
+Rosario	2089	2757	4	0
+El Juile	2743	1011	5	3
+El Espinal	1369	1896	6	1
+El Carmelo	1932	2879	5	0
+Cucuyulapa	2991	2744	6	2
+Cruz del Milagro	2908	989	5	3
+Cosoleacaque	2999	1364	7	3
+Copoya	1712	2879	6	0
+Copainalá	2093	2789	6	0
+San Pedro Comitancillo	1491	842	6	1
+Coapilla	2130	2841	5	0
+Nueva Coapa (Estación Echegaray)	625	2834	4	0
+Coacotla	2936	1336	6	3
+Cintalapa de Figueroa	1684	2282	7	0
+Chontalpa	2665	2519	6	2
+Chivela	1714	1003	4	1
+Chilapa del Carmen	2783	194	5	3
+Chicoasén	1968	2894	5	0
+Chicoacán	2763	2518	4	2
+Chicapa de Castro	1437	1179	5	1
+Chiapa de Corzo	1707	2988	7	0
+Garrido Canaval	2074	2973	4	0
+Chapultenango	2340	2870	5	0
+Chahuites	1288	1805	6	1
+Chahuite	1300	1817	6	1
+Casas Viejas	2987	742	5	3
+Cabeza de Toro	937	2217	5	0
+Buenavista	1821	937	4	1
+Boca del Monte	2062	984	4	1
+Berriozábal	1799	2728	7	0
+Benito Juárez	1428	2678	5	0
+San Pedro Ayacaxtepec	2119	120	4	1
+Asunción Tlacolulita	1300	273	4	1
+Asunción Ixtaltepec	1503	940	6	1
+Asunción Cacalotepec	2035	44	5	1
+Arroyo Zacate	2727	203	4	3
+Arenal Santa Ana	2790	229	5	3
+Angostura	2857	709	5	3
+Achotal de Moreno	2737	866	5	3
+Acayucan	2950	1086	7	3
+Abasolo del Valle	2783	454	5	3
+Arroyo Limón	2900	38	5	1
+San Felipe	2840	69	4	1
+La Carlota	2843	124	4	1
+San José Río Manzo	2670	121	5	1
+San Juan del Río	2493	240	5	1
+Santiago Jalahui	2455	229	4	1
+Montenegro la Lana	2593	135	5	1
+Santo Domingo Latani	2372	99	4	1
+Santa María Puxmetacán	2269	377	5	1
+Santiago Malacatepec	2016	392	5	1
+Cerro Moneda	2014	81	4	1
+Lealtad de Muñoz	2875	301	5	3
+Santa Teresa	2694	327	5	3
+Boca del Monte	2614	269	5	3
+Huanacastal	1474	1533	5	1
+Álvaro Obregón	1298	916	5	1
+Santa Rosa	1317	901	5	1
+Cerro Grande	1273	1466	4	1
+Los Corazones	1210	1926	5	1
+Pesquería Rancho Salinas	1206	1743	4	1
+Tapanalá	966	274	5	1
+Las Conchas	1663	1285	5	1
+El Porvenir	1649	1215	4	1
+Lázaro Cárdenas	1728	1140	5	1
+Guadalupe	1740	457	4	1
+Guigovelaga	1880	544	4	1
+El Barrio de la Soledad	1803	888	5	1
+Niza Conejo	1810	933	4	1
+El Bajío	1889	965	5	1
+Chivixhuyo	1811	1036	5	1
+Barreña	1936	1038	4	1
+Río Pachiñe	1969	935	5	1
+Mogoñé Viejo	2006	974	5	1
+El Chocolate	1932	911	5	1
+Loma Santa Cruz	1989	676	4	1
+La Soledad	2867	124	5	1
+Río Chiquito	2620	63	5	1
+Dolores Hidalgo	2486	515	4	1
+Francisco Villa	2474	545	5	1
+María Lombardo de Caso	2449	572	6	1
+San Felipe Cihualtepec	2478	632	5	1
+Arroyo Peña Amarilla	2539	740	4	1
+Emiliano Zapata	2485	791	4	1
+El Paraíso	2516	857	5	3
+La Nueva Raza	2451	836	4	3
+Benito Juárez	2446	801	4	1
+El Porvenir	2474	744	5	1
+Nuevo Cerro Mojarra	2446	671	4	1
+Arroyo Carrizal	2448	562	4	1
+Chinantequilla	2309	2	4	1
+Santiago Yaveo	2335	301	4	1
+Constitución Mexicana	2341	627	5	1
+Los Ángeles	2395	835	5	1
+Donaji	2230	947	5	1
+La Mixtequita	2201	788	5	1
+Tierra Negra	2217	559	4	1
+Santiago Tutla	2194	627	5	1
+Monte Águila	2132	749	4	1
+El Zarzal	2013	963	5	1
+Paso Real de Sarabia	2074	953	5	1
+Cuauhtémoc	2101	1115	5	1
+Tolosita	2202	949	5	1
+La Esmeralda	2165	1212	4	1
+Cal y Mayor	1962	1984	4	1
+Encinal Colorado	2010	893	5	1
+Santa María Jalapa del Marqués	1440	556	6	1
+Santa Rita (Santa Rita del Mar)	1282	1476	4	1
+Rincón de Juárez	1281	1645	5	1
+Zacatal	1940	797	5	1
+Santa Cruz Ocotal	1981	177	5	1
+Guadalupe Victoria	1896	150	5	1
+Asunción Acatlán	1895	51	4	1
+La Soledad Salinas	1662	0	5	1
+Santa María Zapotitlán	1128	148	5	1
+Guadalupe Victoria	1016	112	5	1
+El Coyul	915	190	5	1
+Barra de la Cruz	841	29	5	1
+Santa Ana Tavela	1655	89	5	1
+La Blanca	1595	1307	5	1
+General Pascual Fentes	1435	1737	5	1
+Heroica Villa de San Blas Atempa	1326	773	6	1
+Puente Madera	1373	818	4	1
+Huamúchil	1369	1331	5	1
+San Francisco del Mar	1340	1485	6	1
+Cumuapa 1ra. Sección	2985	2862	5	2
+Tres Bocas 1ra. Sección	2932	2126	5	2
+Zanapa 1ra. Sección	2957	2155	5	2
+Huapacal 1ra. Sección	2927	2234	5	2
+Huapacal 2da. Sección	2901	2228	5	2
+Francisco Martínez Gaytán	2770	2188	5	2
+Paso de la Mina 3ra. Sección	2963	2334	5	2
+Paso de la Mina 1ra. Sección	2920	2264	5	2
+Tecominoacán	2920	2437	5	2
+Tierra Colorada 1ra. Sección	2891	2314	4	2
+Manuel Sánchez Mármol	2756	2275	4	2
+Arroyo Hondo Abejonal	2977	2590	5	2
+Ocuapan	2854	2511	5	2
+Libertad	2834	2582	5	2
+Chicoacán (Ampliación)	2756	2547	4	2
+Benito Juárez	2663	2300	4	2
+Economía	2628	2400	4	2
+Francisco J. Santamaría 1ra. Sección	2602	2479	4	2
+Andrés Quintana Roo	2708	2989	5	2
+Hermenegildo Galeana	2691	2998	5	2
+Juan Aldama	2609	2972	5	2
+Rafael Pascacio Gamboa	2918	2732	5	0
+Nuevo Volcán Chichonal	2773	2890	5	0
+Pueblo Juárez	2643	2840	5	0
+San Manuel	2652	2616	5	2
+Juárez	2607	2807	6	0
+Nuevo Nicapa	2635	2928	5	0
+Plutarco Elías Calles	2615	2604	4	0
+Río Negro	2334	2899	4	0
+El Carrizal	2162	2923	5	0
+La Nueva	2051	2834	4	0
+Benito Juárez	2141	2750	5	0
+Catedral de Chiapas	2441	2703	5	0
+Nuevo Xochimilco	2454	2631	5	0
+Plan de Ayala	2474	2512	5	0
+San Miguel la Sardina	2294	2647	5	0
+Emiliano Zapata	2218	2657	5	0
+Adolfo López Mateos	2216	2521	5	0
+Francisco I. Madero	2213	2610	5	0
+Luis Espinoza	2150	2578	5	0
+Ignacio Zaragoza	2058	2649	5	0
+General Francisco Villa	2001	2539	5	0
+Esperanza de los Pobres	2310	2516	4	0
+Angel Albino Corzo	2219	2378	4	0
+Juan de Grijalva	2059	2483	4	0
+Adolfo López Mateos	1879	2287	4	0
+Tehuacán	1595	2038	4	0
+José María Pino Suárez	1506	2261	5	0
+Cuauhtémoc	1550	2284	5	0
+Pomposo Castellanos	1590	2133	5	0
+Lázaro Cárdenas	1604	2209	5	0
+Abelardo L. Rodríguez	1668	2199	5	0
+Emiliano Zapata	1727	2190	5	0
+Triunfo de Madero	1773	2228	5	0
+Francisco I. Madero	1804	2242	5	0
+Alfonso Moguel	1668	2494	5	0
+Vicente Guerrero	1660	2417	5	0
+Sinaloa	1598	2373	4	0
+Cristóbal Colón	1573	2412	5	0
+Hermenegildo Galeana	1577	2641	5	0
+Ignacio Zaragoza (El Morro)	1599	2649	5	0
+Guadalupe Victoria	1627	2665	5	0
+Las Maravillas	1960	2680	5	0
+Efraín A. Gutiérrez	1882	2703	4	0
+Miguel Hidalgo	1866	2763	5	0
+Vicente Guerrero	1852	2782	4	0
+Viva Cárdenas	1836	2807	5	0
+Vicente Guerrero	1680	2739	5	0
+Emiliano Zapata	1683	2779	5	0
+La Palma	1517	2883	4	0
+Pacú	1636	2866	5	0
+El Jobo	1704	2894	6	0
+Benito Juárez	1883	2811	5	0
+Monterrey	1920	2758	4	0
+Cuauhtémoc	1930	2779	4	0
+Gabriel Esquinca	1941	2824	5	0
+San Antonio Zaragoza	1919	2966	5	0
+Venustiano Carranza	1896	2995	5	0
+Salvador Urbina	1635	2998	5	0
+Galecio Narcia	1588	2979	5	0
+Francisco Sarabia	1556	2995	5	0
+Palenque de los Pinos	1484	2896	4	0
+El Parral	1371	2996	6	0
+Villa Hidalgo	1305	2845	5	0
+Dieciséis de Septiembre	1297	2825	5	0
+Revolución Mexicana	1171	2925	6	0
+Manuel Ávila Camacho	1146	2983	5	0
+Santiago	1139	2985	4	0
+Emiliano Zapata	1162	2738	5	0
+Cuauhtémoc	1314	2790	5	0
+Ignacio Zaragoza	1372	2866	5	0
+Roblada Grande	1489	2805	5	0
+Jesús María Garza	1397	2706	6	0
+Calzada Larga	1351	2685	5	0
+Francisco Villa	1214	2663	5	0
+Úrsulo Galván	1280	2585	5	0
+Doctor Domingo Chanona	1346	2583	5	0
+Joaquín Miguel Gutiérrez	1370	2634	5	0
+Unión y Progreso	1478	2678	5	0
+Nuevo México	1469	2562	5	0
+Cristóbal Obregón	1432	2543	6	0
+Libertad Melchor Ocampo	1374	2525	5	0
+Agrónomos Mexicanos	1350	2470	5	0
+Nueva Palestina	1493	2366	5	0
+Luis Espinosa	1465	2414	4	0
+Unión Agrarista	1476	2321	5	0
+El Triunfo	1464	2248	5	0
+Julián Grajales	1429	2286	5	0
+Baja California	1433	2205	5	0
+Los Ángeles	1269	2361	5	0
+Tierra y Libertad	1237	2296	4	0
+Tonalá	1092	2248	7	0
+Tierra y Libertad	1379	2139	5	0
+Tiltepec	1394	2130	5	0
+Villamorelos	1480	2072	5	0
+Lázaro Cárdenas	1288	2022	5	0
+Nicolás Bravo	1268	2085	5	0
+Arriaga	1236	2100	7	0
+Azteca	1218	2054	5	0
+Durango	1138	2127	4	0
+Ignacio Ramírez	1111	2127	5	0
+Huizachal	1051	2200	5	0
+El Congreso	1050	2210	4	0
+Noyola	1039	2233	5	0
+San Luqueño	1013	2154	5	0
+Paredón	1051	2133	6	0
+Punta Flor	1103	2022	5	0
+La Línea	1131	1964	5	0
+La Gloria	1149	1907	5	0
+Emiliano Zapata	1172	1936	5	0
+Doctor Belisario Domínguez (La Barra)	889	2296	5	0
+Pueblo Nuevo (San Cayetano)	853	2345	5	0
+Manuel Ávila Camacho (Ponte Duro)	810	2411	5	0
+El Manguito	759	2472	5	0
+Tamaulipas	772	2593	5	0
+La Central	726	2701	5	0
+San Isidro	744	2647	5	0
+Guanajuato	648	2843	4	0
+El Palmarcito	497	2786	5	0
+Plan de Ayala	661	2963	4	0
+Progreso	600	2855	5	0
+El Carmen	576	2871	5	0
+Las Brisas	517	2883	5	0
+Hermenegildo Galeana	553	2993	5	0
+La Esperanza	451	2837	5	0
+El Encanto	2994	1878	5	3
+Tlacuilolapan	2978	1737	5	3
+El Jagüey	2967	1434	5	3
+Zaragoza	2958	1358	6	3
+Monte Alto	2899	1374	4	3
+La Victoria	2864	1359	4	3
+Las Lomas de Tacamichapan	2866	1292	5	3
+Hipólito Landeros (Zacatal)	2960	1186	4	3
+Francisco I. Madero	2951	1152	4	3
+Colonia Lealtad	2963	1097	5	3
+Congregación Hidalgo	2938	1029	5	3
+Dehesa	2942	1002	5	3
+Totoloche	2908	470	4	3
+Nuevo San Martín	2580	477	5	1
+Nuevo Ixcatlán	2641	562	6	1
+Estación Juanita	2809	782	6	3
+Huayacanes	2916	721	5	3
+Vista Hermosa	2924	939	5	3
+La Cerquilla	2908	945	5	3
+Bellaco	2787	819	5	3
+Campo Nuevo	2702	928	5	3
+Aguilera	2811	985	5	3
+Venustiano Carranza (Peña Blanca)	2642	1246	5	3
+San Lorenzo Tenochtitlán	2755	1240	5	3
+Licenciado Gabriel Ramos Millán	2597	1250	4	3
+El Tepache	2501	1179	4	3
+Gustavo Díaz Ordaz	2684	1670	5	3
+Nuevo Atoyac	2657	1596	5	3
+La Breña	2499	1612	5	3
+Fernando López Arias	2548	1710	5	3
+Adalberto Tejeda	2580	1770	4	3
+Graciano Sánchez	2503	2097	4	3
+Ignacio López Rayón	2500	2143	4	3
+La Horqueta (Poblado Doce)	2210	1798	5	3
+Helio García Alfaro	2260	1712	5	3
+Nueva Esperanza	2497	1837	5	3
+Las Carolinas	2328	1564	4	3
+La Chinantla	2277	1551	0	3
+La Laguna	2271	1498	5	3
+Niños Héroes	2435	1500	5	3
+Nuevo Cantón	2324	1473	5	3
+Poblado Cinco	2273	1449	5	3
+Paso del Moral	2236	1401	4	3
+Hermanos Cedillo	2253	1387	5	3
+Vicente Guerrero	2496	1281	5	3
+Veinticuatro	2242	1179	4	3
+Cuichapa	2939	1720	6	3
+Raudales Malpaso	2188	2394	6	0
+Anacleto Canabal 2da. Sección	2976	2976	6	2
+C-32 (Licenciado Francisco Trujillo Gurría)	2968	2499	6	2
+C-41 (Licenciado Carlos A. Madrazo)	2923	2552	5	2
+Los Tigres (San Marcos)	2891	651	5	3
+Francisco Sarabia	1946	2987	5	0
+Poblado 10	2277	1548	5	3
+Jardínes del Grijalva	1728	2965	5	0
+Poblado C-33 20 de Noviembre	2968	2435	5	2
+El Progreso	1877	2778	5	0
+Colonia Progreso	1801	920	5	1
+Fraccionamiento los Prados	2978	1361	5	3
+Santa María Chimalapa	1906	1317	5	1
+Suchilapan del Río	2386	1012	5	3
+Llano Suchiapa	1866	946	5	1
+La Noria	1254	779	5	1
+Cereso 14 (El Amate)	1595	2197	5	0
+El Carmen (El Limón)	2891	2835	5	0
+El Copalar	1877	2786	5	0
+Francisco I. Madero	1874	2783	5	0
+La Candelaria	2218	67	5	1
+Habanero 1ra. Sección (Venustiano Carranza)	2968	2672	5	2
+Nueva Tenochtitlán (Rizo de Oro)	1476	1919	5	0
+Fraccionamiento Santa Cruz	2972	1105	5	3
+Joaquín Miguel Gutiérrez (Margaritas)	550	2907	5	0
+Las Flechas	1700	2974	5	0
+La Península	2943	2639	5	2
+Francisco Rueda	2829	2066	5	2
+El Palmar (San Gabriel)	1846	2984	5	0
+Ángel Albino Corzo (Guadalupe)	2126	2725	5	0
+Estación Mogoñé	1995	963	5	1
+Benito Juárez (La Playita)	2932	2635	5	2
+San Pablo Huacano	2196	2793	5	0
+Mérida	1567	2183	5	0
+Paso de la Mina 2da. Sección (Barrial)	2953	2309	5	2
+Ignacio Zaragoza	2536	106	5	1
+San Francisco Jaconá	2263	2968	5	0
+San Isidro las Banderas	2230	2940	5	0
+Pablo L. Sidar	2900	2971	5	2
+Quintana Roo	1607	2438	5	0
+Piedra Blanca	1989	987	5	1
+Buenavista (Matasanos)	2108	2933	5	0
+San Lorenzo	2583	223	5	1
+Colonia Jordán	1389	798	5	1
+La Independencia (Las Pilas)	1677	2751	5	0
+Santiago Ixtaltepec	1688	1094	5	1
+El Triunfo 1ra. Sección (Cardona)	2608	2767	5	0
+Álvaro Obregón	1844	2807	5	0
+Nuevo Naranjo	2154	2567	5	0
+Luis Espinoza	2032	2973	5	0
+San Benito Encinal	2987	89	5	1
+La Nueva Era	2699	192	5	3
+Miguel Hidalgo	2906	2882	5	0
+La Esperanza (El Zapotal)	449	2836	5	0
+Colonia San Luis	1380	759	5	1
+El Dorado	2883	2632	5	2
+Caobanal 1ra. Sección (Mezcalapa)	2649	2605	5	2
+Napana	2512	2899	5	0
+Miguel Hidalgo (Zacalapa)	2132	2789	5	0
+Rosendo Salazar	1468	1999	5	0
+Marín (Rampa de Panuncio)	2989	2795	5	2
+Cirilo Vázquez Lagunes	2987	1082	5	3
+La Caudalosa	2821	933	5	3
+Villahermosa (Reymundo Enríquez)	1721	2743	5	0
+Platanar Abajo 1ra. Sección (La Crimea)	2593	2675	5	0
+José María Morelos y Pavón	2074	2868	5	0
+20 de Noviembre (El Morro)	1290	1519	5	1
+Ribera Cupía (La Mesa)	1669	2983	5	0
+Los Fresnos	2236	659	5	1
+Colonia Luis Donaldo Colosio	2993	1389	5	3
+Miguel Hidalgo y Costilla	2268	2552	5	0
+Felipe Ángeles	2310	2161	5	3
+Boca del Río	1207	839	5	1
+Fraccionamiento 25 de Enero	1256	818	5	1
+Rancho Nuevo	2911	920	5	3
+Paredón 3ra. Sección	2694	2625	5	2
+El Hato	2996	1039	5	3
+Miguel Alemán Valdez (Jericó)	542	2983	5	0
+Arroyo Colorado (Cruz Verde)	2539	307	5	3
+El Progreso (Chintul)	2239	2418	5	0
+Gilberto Flores Muñoz	2682	2479	5	2
+Campamento General Emiliano Zapata	2293	2437	5	0
+Marín	2996	2811	5	2
+San José Maspac	2296	2689	5	0
+Paso de San Jacobo	2651	116	5	1
+Colonia Cuauhtémoc	1190	880	5	1
+Juan Sabines Gutiérrez	2236	2582	5	0
+Nuevo Progreso	2138	950	5	1
+Plan de Arroyo	2246	1389	5	3
+Distrito Federal	1590	2973	5	0
+El Triunfo	2217	2946	5	0
+Arroyo Blanco	2540	138	5	1
+Licenciado Luis Echeverría Álvarez (Playa Santa)	2316	2338	5	3
+La Esperanza	2104	2079	5	1
+Rancho el Llano	1415	845	4	1
+Lindavista	2473	2521	4	0
+Ciudad Maya	1739	2684	4	0
+Santos Degollado	2343	2448	4	0
+Las Pimientas	1950	2542	4	0
+Bajío 1ra. Sección A (Perifércio Sur)	2985	2645	4	2
+Doctor Belisario Domínguez	2604	2850	4	0
+Chimalapa 2da. Sección	2411	2369	4	2
+El Súchil	2512	973	4	3
+La Esperanza	2522	235	4	1
+Jacinto Tirado	1716	2224	4	0
+Llano Grande	2103	2875	4	0
+Fraccionamiento Loma Azul	1795	904	4	1
+Vicente Guerrero	1001	2251	4	0
+San Eligio	2974	2883	4	2
+Nueva Tabasqueña	2523	2001	4	3
+Vicente Guerrero	2291	2791	4	0
+Miguel Hidalgo Número Dos (Veinte de Noviembre)	951	2190	4	0
+Campeche	2181	2726	4	0
+Josefa Ortiz de Domínguez (La Esmeralda)	994	2277	4	0
+El Limoncito	2884	2666	4	0
+Nuevo Mezcalapa	1973	2552	4	0
+Hidalgo Norte	1880	948	4	1
+La Libertad	1790	2790	4	0
+Cupasmí	1674	2993	4	0
+Rivera el Viejo Carmen	2285	2726	4	0
+Xochimilco (Reymundo Enríquez)	2389	2696	4	0
+La Concepción	2856	1651	4	3
+La Victoria	2884	243	4	3
+Miguel Hidalgo	1561	2343	4	0
+Allende 1ra. Sección	2720	2651	4	0
+El Triunfo 2da. Sección	2582	2733	4	0
+Triunfo Agrarista	1855	2929	4	0
+Los Naranjos 1ra. Sección (Campechito)	2930	2635	4	2
+Amatán	2276	2316	4	3
+San Pedro Evangelista	2183	739	4	1
+El Paraíso	2764	2769	4	0
+González 1ra. Sección (Punta Brava)	2977	2972	4	2
+Xambao (Colonia Revolución)	1966	7	4	1
+Paso del Águila	2546	361	4	1
+San Pedro Acatlán Grande	2050	480	4	1
+San Nicolás	1059	2192	4	0
+San Francisco la Paz	2097	1871	4	1
+Sección 10 de Azucareros	2954	2637	4	2
+Cahuapan (Anexo Niños Héroes)	2453	1448	4	3
+Vicente Guerrero	2132	2940	4	0
+Nueva Esperanza	1213	2711	4	0
+Mariano Matamoros Segunda Sección	2545	2888	4	0
+Huanacastal	1145	2167	4	0
+San Francisco Ocotal	2216	2850	4	0
+Villahermosa	1017	2181	4	0
+Vicente Guerrero	2886	2861	4	0
+San Miguel 2da. Sección	2906	2827	4	0
+Adolfo Ruiz Cortines	2295	2608	4	0
+Huapaque 1ra. Sección (Huapacón)	2747	2742	4	0
+Platanar Arriba 1ra. Sección A (La Florida)	2554	2703	4	0
+Linda Vista	2022	4	4	1
+José María Morelos y Pavón	2571	2477	4	2
+Colorado (Benito Juárez)	2644	2976	4	2
+Julián Grajales (San Antonio)	2124	2738	4	0
+Libertad Campesina	1879	2967	4	0
+Monte Horeb	2344	2996	4	0
+Chiapas Nuevo	1455	2173	4	0
+La Luz	2819	2595	4	2
+Jorge L. Tamayo (Poblado Dos)	2246	1349	4	3
+José María Pino Suárez 1ra. Sección	2748	2349	4	2
+Los Naranjos 2da. Sección	2876	2617	4	2
+Aguapinole (Cuapinole)	2972	887	4	3
+San Miguel	1861	571	4	1
+Estancia de Morelos	2051	111	4	1
+Loma Bonita	2609	917	4	3
+Ejido Guadalupe Victoria	2644	911	4	3
+Nuevo Poblado el Hato	2937	1031	4	3
+El Portillo	1869	2778	4	0
+Arroyo de Piedra	2573	152	4	1
+Coapiloloyita	2425	998	4	3
+Guadalupe Victoria	2322	2839	4	0
+El Porvenir	2181	2608	4	0
+El Macayal	2651	1345	4	3
+Esperanza Arroyo la Gloria	2965	24	4	1
+Ach'Lum Tierra Nueva	2009	2477	4	0
+Emiliano Zapata	2459	2900	4	0
+San Andrés Carrizal	2216	2857	4	0
+Villa Hermosa	1210	876	4	1
+Llano Largo	1021	2204	4	0
+Charis	1296	905	4	1
+Pueblo Nuevo Ojo de Agua	2894	82	4	1
+San Antonio Poyono	2216	2799	4	0
+Adolfo López Mateos	466	2991	4	0
+Democrática Chiapaneca	1087	2220	4	0
+Emilio Carranza (Salinas)	2805	1443	4	3
+Guelaguechi	1120	704	4	1
+Tomatillo	2701	224	4	3
+Chapopoapan	2922	914	4	3
+Nuevo México	2208	2420	4	0
+Naranjo	2288	2779	4	0
+Colonia Santita	1170	782	4	1
+Nuevo San Juan Chamula	1899	2485	4	0
+El Portillo	1458	2740	4	0
+Pedregal Moctezuma 2da. Sección (Leyva)	2635	2373	4	2
+Piedra Parada	1828	2563	4	0
+El Nigromante	2765	243	5	3
+Guigubá	1798	910	5	1

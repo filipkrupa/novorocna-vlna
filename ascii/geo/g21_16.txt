@@ -1,0 +1,4 @@
+Komi
+Usogorsk	411	687	6	0
+Mezhdurechensk	246	553	5	0
+Koslan	460	897	5	0

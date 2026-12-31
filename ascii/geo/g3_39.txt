@@ -1,0 +1,49 @@
+Mimaropa
+Tumarbong	1377	2458	5	0
+Tiniguiban	2357	2505	5	0
+Taytay	1818	2499	6	0
+Tagusao	192	814	5	0
+Tagburos	829	1732	6	0
+Tabon	239	995	6	0
+San Vicente	1530	2254	6	0
+San Jose	801	1757	6	0
+Roxas	1322	2345	6	0
+Magsaysay	386	1513	6	0
+Quezon	241	1031	6	0
+Punang	17	1049	5	0
+Puerto Princesa	739	1735	8	0
+Port Barton	1476	2247	6	0
+Plaridel	379	1502	5	0
+Panitian	97	1086	6	0
+Pancol	1871	2416	5	0
+Panacan	246	1408	6	0
+Osmeña	1521	2926	6	0
+New Agutaya	1561	2308	5	0
+Narra	269	1404	7	0
+Maoyon	1006	1897	5	0
+San Miguel	2492	2870	5	0
+Limanancong	1989	2359	6	0
+Labog	56	1049	5	0
+Isugod	341	1120	5	0
+Irahuan	808	1692	6	0
+Inagauan	549	1647	5	0
+Guinlo	1801	2438	5	0
+Eraan	63	702	6	0
+El Nido	2186	2396	7	0
+Dumaran	1525	2767	0	0
+Casian	2035	2714	5	0
+Caruray	1309	2013	6	0
+Caramay	1181	2236	5	0
+Calauag	1668	2570	6	0
+Calatugas	169	1224	6	0
+Burirao	200	1100	5	0
+Bunog	140	782	5	0
+Bato	1825	2471	5	0
+Baheli	1014	1773	5	0
+Bacungan	911	1702	6	0
+Aramawayan	342	1162	5	0
+Aramayuan	170	1187	5	0
+Araceli	1553	2991	5	0
+Apurawan	599	1349	5	0
+Alemanguan	1612	2327	5	0
+Aborlan	434	1549	6	0

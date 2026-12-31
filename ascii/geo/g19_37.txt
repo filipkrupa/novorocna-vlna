@@ -1,0 +1,8 @@
+Irkutsk Oblast	Sakha
+Vitimskiy	1224	2263	5	0
+Vitim	2443	1570	6	1
+Sogdiondon	694	1160	4	0
+Peleduy	2629	1741	6	1
+Mama	1310	1904	6	0
+Lugovskiy	1061	1893	4	0
+Gorno-Chuyskiy	643	722	4	0

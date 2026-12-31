@@ -1,0 +1,13 @@
+Bolívar	Delta Amacuro	Monagas
+Uracoa	2994	648	0	2
+Upata	2016	594	8	0
+Tumeremo	1299	1495	7	0
+Guasipati	1477	1103	7	0
+El Palmer	2033	1117	0	0
+El Palmar	2011	1093	0	0
+El Dorado	716	1363	6	0
+El Callao	1347	1173	0	0
+Curiapo	2581	2002	0	1
+Ciudad Guayana	2351	359	9	0
+Barrancas	2699	803	7	2
+Sierra Imataca	2394	546	0	1

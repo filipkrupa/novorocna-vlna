@@ -1,0 +1,4 @@
+Atyrau Oblisi	Mangystau
+Qulsary	1953	20	7	0
+Beyneu	317	1200	6	1
+Biikzhal	1795	718	5	0

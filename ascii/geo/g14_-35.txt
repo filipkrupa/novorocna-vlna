@@ -1,0 +1,48 @@
+Nebraska	South Dakota	Wyoming
+Alliance	102	2128	6	0
+Chadron	829	2000	6	0
+Crawford	683	1587	5	0
+Gordon	805	2797	5	0
+Harrison	687	1117	4	0
+Hay Springs	684	2310	4	0
+Hemingford	322	1927	5	0
+Rushville	718	2536	5	0
+Ashland Heights	2130	1875	5	1
+Belle Fourche	2671	1148	6	1
+Blackhawk	2151	1692	5	1
+Box Elder	2112	1932	6	1
+Colonial Pine Hills	2008	1685	5	1
+Custer	1767	1401	5	1
+Deadwood	2377	1270	5	1
+Edgemont	1301	1173	5	1
+Green Valley	2036	1889	5	1
+Hill City	1932	1425	5	1
+Hot Springs	1432	1526	5	1
+Johnson Siding	2085	1562	4	1
+Kyle	1425	2823	5	1
+Lead	2352	1235	5	1
+New Underwood	2093	2164	4	1
+Newell	2715	1579	4	1
+North Spearfish	2507	1108	5	1
+Oglala	1189	2260	5	1
+Piedmont	2232	1611	5	1
+Pine Ridge	1026	2444	5	1
+Porcupine	1240	2669	5	1
+Rapid City	2081	1769	7	1
+Rapid Valley	2062	1854	6	1
+Spearfish	2491	1141	6	1
+Sturgis	2410	1491	6	1
+Wall	1992	2758	5	1
+Whitewood	2461	1361	5	1
+Guernsey	270	258	5	2
+Lusk	762	548	5	2
+Moorcroft	2263	50	5	2
+Newcastle	1855	795	5	2
+Pine Haven	2358	189	4	2
+Sundance	2406	624	5	2
+Torrington	62	816	6	2
+Upton	2100	372	5	2
+Wheatland	54	47	5	2
+Summerset	2190	1656	5	1
+Ellsworth Air Force Base	2144	1925	6	1
+Manderson-White Horse Creek	1235	2509	4	1

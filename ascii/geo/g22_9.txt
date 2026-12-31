@@ -1,0 +1,9 @@
+Lapland
+Savukoski	1293	1158	5	0
+Salla	833	1667	5	0
+Pyhäjärvi	1070	218	6	0
+Posio	109	1172	5	0
+Pelkosenniemi	1111	511	5	0
+Kemijärvi	713	431	6	0
+Ivalo	2660	539	6	0
+Inari	2906	29	6	0

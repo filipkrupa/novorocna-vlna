@@ -1,0 +1,9 @@
+	Laayoune-Sakia El Hamra
+Lemsid	2539	1161	5	0
+Hasi Gueleita	995	2663	4	0
+Boujdour	2131	515	7	0
+Bu Craa	2354	2216	5	0
+Agti el Ghazi	2416	816	4	0
+Oum Dreyga	101	1704	5	0
+Jraifia	912	179	5	0
+Gueltat Zemmour	1143	2628	6	1

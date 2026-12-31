@@ -1,0 +1,198 @@
+Bimini	East Grand Bahama	Florida	Freeport	North Andros	West Grand Bahama
+West End	2687	2023	6	5
+San Andros	1067	2950	6	4
+Lucaya	2533	2333	7	3
+High Rock	2627	2718	6	1
+Freeport	2533	2300	7	3
+Eight Mile Rock	2517	2217	6	5
+Alice Town	1728	1703	5	0
+Aberdeen	2551	851	5	2
+Allapattah	1815	776	7	2
+Andover	1968	787	6	2
+Atlantis	2591	899	5	2
+Aventura	1956	861	7	2
+Bal Harbour	1892	873	5	2
+Bay Harbor Islands	1888	869	6	2
+Belle Glade	2685	332	6	2
+Belle Glade Camp	2658	317	5	2
+Biscayne Park	1883	819	5	2
+Boca Del Mar	2345	853	7	2
+Boca Pointe	2333	841	6	2
+Boca Raton	2359	917	7	2
+Boynton Beach	2525	934	7	2
+Briny Breezes	2508	949	4	2
+Broadview Park	2100	791	6	2
+Broward Estates	2126	807	6	2
+Brownsville	1822	759	6	2
+Bunche Park	1921	763	6	2
+Carol City	1941	754	7	2
+Clewiston	2754	66	6	2
+Coconut Creek	2252	821	7	2
+Coconut Grove	1713	743	7	2
+Cooper City	2057	728	7	2
+Coral Gables	1721	732	7	2
+Coral Springs	2271	729	8	2
+Coral Terrace	1746	695	7	2
+Country Walk	1634	568	6	2
+Country Club	1948	683	7	2
+Cutler	1615	689	6	2
+Cutler Ridge	1581	653	7	2
+Dania Beach	2052	856	7	2
+Davie	2063	767	8	2
+Deerfield Beach	2318	900	7	2
+Delray Beach	2461	927	7	2
+Doral	1820	645	7	2
+Duck Key	771	88	4	2
+East Perrine	1609	661	6	2
+El Portal	1855	807	5	2
+Flagami	1762	684	7	2
+Florida City	1448	521	6	2
+Fort Lauderdale	2122	857	8	2
+Fountainebleau	1773	652	7	2
+Gladeview	1839	764	6	2
+Glenvar Heights	1708	674	6	2
+Golden Beach	1965	878	5	2
+Golden Glades	1912	800	7	2
+Goulds	1563	618	6	2
+Greenacres City	2624	875	7	2
+Gulf Stream	2494	945	5	2
+Gun Club Estates	2675	893	5	2
+Hallandale Beach	1981	852	7	2
+Harlem	2738	49	5	2
+Haverhill	2691	880	5	2
+Hialeah	1858	722	8	2
+Hialeah Gardens	1865	675	7	2
+Highland Beach	2400	934	6	2
+Hillsboro Beach	2294	921	5	2
+Hollywood	2011	851	8	2
+Homestead	1469	522	7	2
+Hypoluxo	2566	947	5	2
+Islamorada	924	372	6	2
+Isle of Normandy	1853	865	6	2
+Ives Estates	1962	823	7	2
+Juno Beach	2880	947	5	2
+Juno Ridge	2848	938	4	2
+Jupiter	2934	906	7	2
+Kendale Lakes	1708	593	7	2
+Kendall	1679	683	7	2
+Kendall Green	2254	876	5	2
+Key Biscayne	1694	837	6	2
+Key Largo	1087	553	6	2
+Kings Point	2445	860	6	2
+Lake Belvedere Estates	2689	867	5	2
+Lake Clarke Shores	2645	924	5	2
+Lake Lucerne	1965	759	6	2
+Lake Park	2800	934	6	2
+Lake Worth Beach	2617	928	7	2
+Lake Worth Corridor	2616	899	7	2
+Lakes by the Bay	1572	675	6	2
+Lantana	2587	948	6	2
+Lauderdale Lakes	2166	792	7	2
+Lauderdale-by-the-Sea	2192	904	6	2
+Lauderhill	2140	787	7	2
+Leisure City	1495	571	7	2
+Lighthouse Point	2276	913	6	2
+Limestone Creek	2943	859	5	2
+Loxahatchee Groves	2684	720	5	2
+Mangonia Park	2760	926	5	2
+Margate	2245	794	7	2
+Medley	1841	674	5	2
+Melrose Park	2113	807	6	2
+Miami	1774	806	8	2
+Miami Beach	1791	870	7	2
+Miami Gardens	1942	754	8	2
+Miami Lakes	1909	691	7	2
+Miami Shores	1863	807	6	2
+Miami Springs	1822	710	6	2
+Miramar	1987	768	8	2
+Naranja	1518	577	6	2
+Norland	1949	788	7	2
+North Andrews Gardens	2191	856	6	2
+North Bay Village	1846	846	6	2
+North Key Largo	1267	677	5	2
+North Lauderdale	2217	774	7	2
+North Miami	1890	813	7	2
+North Miami Beach	1933	837	7	2
+North Palm Beach	2818	918	6	2
+Oakland Park	2172	868	7	2
+Ocean Ridge	2527	952	5	2
+Ojus	1948	849	6	2
+Olympia Heights	1727	645	6	2
+Opa-locka	1902	750	6	2
+Pahokee	2820	335	6	2
+Palm Aire	2206	808	5	2
+Palm Beach	2706	964	6	2
+Palm Beach Gardens	2823	861	7	2
+Palm Beach Shores	2778	964	5	2
+Palm Springs	2636	904	7	2
+Palm Springs North	1935	666	6	2
+Palmetto Bay	1622	675	7	2
+Palmetto Estates	1621	638	6	2
+Parkland	2310	763	7	2
+Pembroke Park	1988	825	6	2
+Pembroke Pines	2003	776	8	2
+Pine Island Ridge	2095	726	6	2
+Pinecrest	1667	692	7	2
+Pinewood	1869	783	6	2
+Plantation	2134	768	7	2
+Plantation	976	448	5	2
+Pompano Beach	2238	875	8	2
+Pompano Beach Highlands	2283	893	6	2
+Princeton	1538	591	7	2
+Richmond Heights	1631	631	6	2
+Richmond West	1610	570	7	2
+Riviera Beach	2775	942	7	2
+Rock Island	2155	823	5	2
+Royal Palm Beach	2708	769	7	2
+Royal Palm Estates	2681	867	5	2
+Schall Circle	2716	885	5	2
+Scott Lake	1941	768	6	2
+Sea Ranch Lakes	2203	906	4	2
+Seminole Manor	2584	900	5	2
+South Bay	2664	284	6	2
+South Miami	1708	707	6	2
+South Miami Heights	1598	619	7	2
+South Palm Beach	2589	961	5	2
+Southwest Ranches	2059	663	6	2
+Stacey Street	2698	876	5	2
+Sunny Isles Beach	1951	877	7	2
+Sunrise	2134	887	7	2
+Sunset	1706	648	6	2
+Sunshine Ranches	2046	671	5	2
+Surfside	1878	874	6	2
+Sweetwater	1763	627	7	2
+Tamarac	2213	750	7	2
+Tamiami	1759	602	7	2
+Tavernier	1012	485	5	2
+Tedder	2284	878	5	2
+Tequesta	2959	912	6	2
+Terra Mar	2216	905	5	2
+The Crossings	1671	599	7	2
+The Hammocks	1671	555	7	2
+Three Lakes	1642	602	6	2
+Twin Lakes	2181	840	5	2
+University Park	1746	632	7	2
+Villages of Oriole	2462	847	6	2
+Virginia Gardens	1810	698	5	2
+Washington Park	2133	819	5	2
+Wellington	2659	759	7	2
+West Gate	2703	902	6	2
+West Little River	1857	763	7	2
+West Miami	1757	704	6	2
+West Palm Beach	2715	947	8	2
+West Park	1985	801	6	2
+West Perrine	1606	637	6	2
+Westchester	1755	673	7	2
+Weston	2100	600	7	2
+Westview	1882	758	6	2
+Westwood Lake	1729	627	6	2
+Wilton Manors	2160	861	6	2
+Cutler Bay	1578	662	7	2
+Little Havana	1768	767	7	2
+Boulevard Gardens	2123	820	5	2
+Franklin Park	2134	824	5	2
+Roosevelt Gardens	2141	820	5	2
+Estates of Fort Lauderdale (historical)	2052	821	5	2
+Sandalfoot Cove	2339	813	6	2
+Kendall West	1706	561	7	2
+The Acreage	2794	733	7	2

@@ -100,6 +100,13 @@ export const CITIES = [
 ];
 function c2(k) { k.box(.32, .36, .06, { b: .07, c: STONE, f: LIT, win: .7 }); k.poly([[.14, .13], [.14, .2], [.36, .2], [.4, .16], [.5, .13]], LIT, STONE); k.wins(.15, .13, .2, .06, '#000', .9); }
 
+export function distance(i, lat, lon) { const r = Math.PI / 180, [, a, o] = CITIES[i]; return 12742 * Math.asin(Math.sqrt(Math.sin((a - lat) * r / 2) ** 2 + Math.cos(a * r) * Math.cos(lat * r) * Math.sin((o - lon) * r / 2) ** 2)); }
+/** A place without a skyline of its own: always the same for the same name, bigger for bigger places. */
+export function drawVillage(ctx, name, size) {
+  let h = 7; for (const ch of name) h = Math.imul(h, 31) + ch.codePointAt(0) | 0; const r = rng(h), k = kit(ctx, r); ctx.lineJoin = 'round';
+  if (r() < .6) { k.mount(r() * .3 - .1, .8 + r() * .5, .16 + r() * .16, '#6f8f7a'); k.mount(.7 + r() * .4, .8 + r() * .5, .14 + r() * .18, '#6f8f7a'); } k.fill(.05 + size * .006, .035 + size * .005, { gable: size > 6 ? .4 : .92 }); if (size < 6) { k.trees(-.6, .08); k.trees(.9, 1.6); }
+  k.church(.36 + r() * .28, 1.15 + r() * .35, r() < .5 ? {} : { rc: ROOF, rf: '#3a1f1a' }); if (size > 3) k.tower(.14 + r() * .1, .04, .13 + r() * .05, .05); if (size > 5) { k.box(.78, .14, .13, { c: STONE, f: LIT }); k.dome(.78, .08, .13); } if (size > 6) k.scraper(.9, .06, .2);
+}
 export function nearest(lat, lon) { const r = Math.PI / 180; let best = 0, bd = 9; CITIES.forEach(([, a, o], i) => { const h = Math.sin((a - lat) * r / 2) ** 2 + Math.cos(a * r) * Math.cos(lat * r) * Math.sin((o - lon) * r / 2) ** 2; if (h < bd) { bd = h; best = i; } }); return best; }
 /** First guess without any permission: only the time zone of the device. */
 export function byZone() { let z = ''; try { z = Intl.DateTimeFormat().resolvedOptions().timeZone; } catch (e) { /* default */ } z = { 'Europe/Kiev': 'Europe/Kyiv', 'Asia/Calcutta': 'Asia/Kolkata' }[z] || z; let i = CITIES.findIndex(c => c[3] === z); if (i < 0) { const off = -new Date().getTimezoneOffset(); i = CITIES.findIndex(c => offset(c[3]) === off); } return i < 0 ? 0 : i; }

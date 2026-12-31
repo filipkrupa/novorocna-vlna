@@ -1,0 +1,51 @@
+Federal District	Goiás	Minas Gerais
+Vazante	13	1092	7	2
+Urucuia	1867	2258	6	2
+Unaí	1642	1094	7	2
+Sobradinho	2353	207	7	0
+São Romão	1631	2931	6	2
+Planaltina	2547	386	8	1
+Paranoá	2224	219	7	0
+Paracatu	778	1125	7	2
+Núcleo Bandeirante	2129	31	7	0
+Luziânia	1747	50	8	1
+João Pinheiro	258	1828	7	2
+Guarda-Mor	229	902	6	2
+Guará	2190	28	8	0
+Bonfinópolis de Minas	1434	2013	6	2
+Formosa	2463	666	8	1
+Cristalina	1232	385	7	1
+Santa Fé de Minas	1305	2587	5	2
+Campo Alegre de Goiás	367	222	6	1
+Cabeceiras	2199	1073	6	1
+Buritis	2382	1577	7	2
+Brasília	2220	70	9	0
+Arinos	2083	1894	6	2
+Cabeceira Grande	1970	909	6	2
+Chapada Gaúcha	2694	2382	6	2
+Dom Bosco	1348	1729	5	2
+Lagoa Grande	165	1486	6	2
+Natalândia	1496	1507	5	2
+Pintópolis	1941	2844	6	2
+Ponto Chique	1369	2934	6	2
+Riachinho	1770	2008	6	2
+Uruana de Minas	1936	1746	5	2
+Valparaíso de Goiás	1934	21	8	1
+Vila Boa	2962	941	6	1
+Brasilândia de Minas	990	1991	6	2
+Varjão	2290	123	6	0
+Fercal	2409	117	6	0
+Planaltina	2382	351	8	0
+Candangolândia	2148	53	6	0
+Lago Sul	2154	116	7	0
+Setor de Indústria e Abastecimiento	2193	42	6	0
+Itapoã	2251	231	7	0
+Lago Norte	2261	143	7	0
+Jardim Botânico	2135	185	7	0
+Sobradinho II	2366	165	7	0
+Setor Complementar de Indústria e Abastecimento	2218	12	7	0
+Park Way	2091	59	7	0
+Cruzeiro	2209	63	7	0
+Cidade Ocidental	1890	67	7	1
+São Sebastião	2097	224	7	0
+Plano Piloto	2206	117	8	0

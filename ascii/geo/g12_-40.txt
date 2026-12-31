@@ -1,0 +1,101 @@
+California	Nevada
+Ahwahnee	1365	274	5	0
+Armona	316	292	6	0
+Auberry	1081	515	5	0
+Bass Lake	1325	434	4	0
+Big Pine	1165	1710	5	0
+Bishop	1364	1605	6	0
+Bootjack	1465	113	5	0
+Bridgeport	2256	769	4	0
+Calwa	711	242	5	0
+Caruthers	543	167	5	0
+Clovis	825	297	8	0
+Coarsegold	1262	299	5	0
+Corcoran	98	440	7	0
+Cutler	523	713	6	0
+Del Rey	659	406	5	0
+Dinuba	543	613	7	0
+East Porterville	57	1024	6	0
+Easton	650	209	5	0
+Exeter	296	858	6	0
+Farmersville	298	793	6	0
+Fowler	631	322	6	0
+Fresno	748	228	9	0
+Friant	988	288	4	0
+Goshen	351	580	5	0
+Hanford	327	354	7	0
+Home Garden	303	364	5	0
+Independence	803	1800	4	0
+Ivanhoe	387	782	6	0
+June Lake	1780	925	4	0
+Kettleman City	8	38	5	0
+Kingsburg	514	446	6	0
+Lanare	431	69	4	0
+Laton	433	313	5	0
+Lemoore	301	217	7	0
+Lindsay	203	912	6	0
+London	476	557	5	0
+Lone Pine	606	1935	5	0
+Lucerne	381	336	5	0
+Malaga	684	266	5	0
+Mammoth Lakes	1649	1028	6	0
+Mariposa	1485	34	5	0
+Midpines	1544	80	5	0
+Minkler	724	542	5	0
+Oakhurst	1328	351	5	0
+Orange Cove	624	686	6	0
+Orosi	545	713	6	0
+Parlier	612	473	6	0
+Plainview	144	866	5	0
+Porterville	65	983	7	0
+Reedley	596	550	7	0
+Riverdale	431	140	5	0
+Rolling Hills	903	202	5	0
+Sanger	708	444	7	0
+Selma	571	388	7	0
+Shaver Lake	1104	682	4	0
+South Lake Tahoe	2933	16	7	0
+Springville	130	1182	5	0
+Yokuts Valley	740	753	5	0
+Stratford	189	177	5	0
+Strathmore	146	939	5	0
+Sultana	546	660	5	0
+Tarpey Village	793	299	6	0
+Tipton	59	688	5	0
+Traver	455	515	4	0
+Tulare	208	653	7	0
+Visalia	330	708	8	0
+Walker	2515	523	5	0
+West Park	710	149	5	0
+Woodlake	414	901	6	0
+Woodville	94	801	5	0
+Yosemite Lakes	1191	227	6	0
+Gardnerville	2941	250	6	1
+Gardnerville Ranchos	2888	259	6	1
+Goldfield	1709	2764	4	1
+Hawthorne	2525	1375	5	1
+Kingsbury	2977	93	5	1
+Minden	2954	234	5	1
+Schurz	2951	1189	4	1
+Smith	2800	673	5	1
+Stateline	2962	60	5	1
+Tonopah	2067	2770	5	1
+Yerington	2986	837	5	1
+Three Rivers	439	1095	5	0
+West Bishop	1361	1545	5	0
+Bonadelle Ranchos-Madera Ranchos	985	125	6	0
+Lemoore Station	263	95	6	0
+Dixon Lane-Meadow Creek	1386	1585	5	0
+Smith Valley	2784	656	5	1
+Poplar-Cotton Center	56	851	5	0
+Wilkerson	1279	1612	4	0
+Yosemite Valley	1741	422	5	0
+Old Fig Garden	799	195	6	0
+Carter Springs	2862	359	4	1
+East Valley	2943	301	5	1
+Fish Springs	2954	349	4	1
+Topaz Ranch Estates	2736	499	5	1
+East Tulare Villa	204	718	5	0
+Linnell Camp	309	777	5	0
+Matheny	171	648	5	0
+Patterson Tract	380	704	5	0

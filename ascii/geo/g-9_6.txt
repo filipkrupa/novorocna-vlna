@@ -1,0 +1,10 @@
+	Hardap Region	Karas Region	Northern Cape
+Bokspits	105	2692	4	0
+Tses	1115	125	5	2
+Stampriet	2655	405	5	1
+Koës	1069	1128	5	2
+Keetmanshoop	423	134	7	2
+Gochas	2142	801	5	1
+Aroab	203	1653	5	2
+Aranos	2859	1118	6	1
+Philandersbron	188	2095	5	3

@@ -1,0 +1,6 @@
+Sanaag	Togdheer	Woqooyi Galbeed
+Oodweyne	409	64	6	1
+Garadag	488	1867	6	0
+Ceerigaabo	1616	2368	7	0
+Burao	522	534	7	1
+Berbera	1440	14	8	2

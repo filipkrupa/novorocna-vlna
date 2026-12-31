@@ -1,0 +1,52 @@
+Bago Region	Chiang Mai	Kayah State	Kayin State	Lamphun	Mae Hong Son	Mandalay Region	Nay Pyi Taw	Shan State
+Yedashe	1156	346	7	0
+Yawnghwe	2660	934	8	8
+Yamethin	2432	139	7	6
+Taungoo	943	434	8	0
+Taunggyi	2789	1038	8	8
+Pyu	481	437	7	0
+Pyinmana	1738	207	7	7
+Pyawbwe	2592	52	7	6
+Pèkon	1868	1007	6	8
+Papun	62	1442	5	3
+Pangtara	2943	663	6	8
+Nyaungshwe	2661	934	5	6
+Nansang	2892	1717	7	8
+Loikaw	1678	1210	6	2
+Lewe	1636	110	7	7
+Kalaw	2635	565	7	8
+Ingaung	2699	767	5	8
+Indein	2461	841	4	8
+Inbawhkon	2446	896	6	8
+Heho	2723	823	7	8
+Bawhan	1868	832	6	8
+Aungban	2661	635	7	8
+Nay Pyi Taw	1745	130	9	7
+Dimawso	1550	1156	6	2
+Ban Huai I Huak	79	2035	0	5
+Mae Taeng	1117	2942	0	1
+Wiang Haeng	1557	2642	0	1
+San Pa Tong	628	2896	6	1
+Samoeng	848	2732	0	1
+Pa Sang	526	2939	6	4
+Pai	1362	2440	5	1
+Mae La Noi	382	1944	0	5
+Mae Hong Son	1300	1969	6	5
+Mae Chaem	499	2365	0	1
+Khun Yuam	830	1933	0	5
+Hot	193	2610	0	1
+Hang Dong	687	2919	6	1
+Chom Thong	417	2674	6	1
+Chiang Mai	790	2985	8	1
+Chiang Dao	1365	2965	0	1
+Wiang Nuea	1380	2446	5	5
+Ban Mueang Pon	742	1928	5	5
+Ban Hong	331	2819	0	4
+Doi Lo	461	2778	0	1
+Ban Aen Mai	38	2627	5	1
+Sop Pong	1519	2260	0	5
+Wiang Nong Long	420	2750	0	4
+Mae Wang	616	2773	0	1
+Chaem Luang	1032	2288	0	1
+Ban Pa Pae	284	2057	0	5
+Mae Hi	1343	2450	0	5

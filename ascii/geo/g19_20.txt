@@ -1,0 +1,51 @@
+Sverdlovsk Oblast
+Zyryanovskiy	733	1700	5	0
+Zaykovo	561	2757	6	0
+Vostochnyy	1800	1814	6	0
+Vorontsovka	2658	238	5	0
+Volchansk	2938	81	6	0
+Verkhotur’ye	1863	806	6	0
+Verkhnyaya Sinyachikha	976	1667	6	0
+Verkhnyaya Salda	1045	551	7	0
+Verkh-Neyvinskiy	270	138	6	0
+Tsementnyy	469	154	6	0
+Tavatuy	152	209	4	0
+Sos’va	2177	1856	6	0
+Serov	2597	586	7	0
+Rudnichnyy	2701	288	6	0
+Rezh	371	1404	7	0
+Reftinskiy	90	1677	6	0
+Petrokamenskoye	716	648	5	0
+Novoasbest	742	288	5	0
+Novaya Lyalya	2052	593	6	0
+Nizhnyaya Sinyachikha	949	1771	4	0
+Nizhnyaya Salda	1078	720	6	0
+Nikolo-Pavlovskoye	783	58	6	0
+Neyvo-Shaytanskiy	729	1250	5	0
+Neyvo-Rudyanka	344	134	5	0
+Nev’yansk	492	214	7	0
+Monetnyy	47	879	6	0
+Malysheva	119	1403	6	0
+Losinyy	139	1067	5	0
+Lobva	2185	518	6	0
+Krasnoural’sk	1364	41	7	0
+Krasnoturinsk	2767	209	7	0
+Krasnogvardeyskiy	379	2320	6	0
+Klyuchevsk	122	941	5	0
+Kirovgrad	431	62	7	0
+Kedrovoye	158	570	5	0
+Karpuninskiy	1717	1799	4	0
+Karpinsk	2768	6	7	0
+Kalinovo	132	146	5	0
+Izumrud	79	1399	5	0
+Gari	2431	2350	5	0
+Bulanash	278	1996	6	0
+Kvashninskoye	95	2686	4	0
+Ayat’	34	233	5	0
+Asbestovskiy	756	1397	5	0
+Asbest	8	1463	7	0
+Artëmovskiy	354	1871	7	0
+Aramashevo	608	1729	4	0
+Alapayevsk	850	1694	7	0
+Novoural’sk	255	91	7	0
+Svobodnyy	1040	396	6	0

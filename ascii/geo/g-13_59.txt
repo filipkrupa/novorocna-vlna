@@ -1,0 +1,13 @@
+Bay of Plenty	Gisborne
+Wainui	311	1070	5	1
+Waimana	850	83	4	0
+Tolaga Bay	633	1300	5	1
+Tokomaru	867	1300	5	1
+Tiniroto	233	567	5	1
+Te Karaka	533	867	4	1
+Taneatua	933	17	5	0
+Ruatoria	1117	1333	5	1
+Ohope Beach	1025	76	5	0
+Hicks Bay	1400	1300	5	1
+Gisborne	347	1004	7	1
+Opotiki	991	287	6	0

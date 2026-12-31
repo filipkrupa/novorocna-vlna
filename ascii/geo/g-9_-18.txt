@@ -1,0 +1,219 @@
+Misiones	Paraná	Santa Catarina
+San Antonio	940	264	5	0
+Bernardo de Irigoyen	745	353	6	0
+Dos Hermanas	707	244	5	0
+Xaxim	38	1465	7	2
+Xanxerê	123	1596	7	2
+Vitorino	735	1219	6	1
+Virmond	1619	1801	6	1
+Modelo	223	946	6	2
+Verê	1119	1092	6	1
+União da Vitória	770	2914	7	1
+Turvo	1957	2470	6	1
+Três Barras do Paraná	1578	817	6	1
+Toledo	2286	257	8	1
+Sulina	1298	1278	5	1
+Foz do Jordão	1263	1882	6	1
+Saudades	76	997	6	2
+São Miguel d'Oeste	275	482	7	2
+São Lourenço do Oeste	641	1149	7	2
+São José do Cedro	545	506	6	2
+São Jorge d'Oeste	1294	1082	6	1
+São João	1172	1275	6	1
+São Domingos	442	1468	6	2
+Santo Antônio do Sudoeste	926	275	7	1
+Santa Tereza do Oeste	1947	383	6	1
+Nova Santa Rosa	2533	46	6	1
+Salto Veloso	93	2594	6	2
+Salgado Filho	830	639	6	1
+Roncador	2404	1726	6	1
+Romelândia	324	686	6	2
+Rio das Antas	101	2926	6	2
+Rio Bonito do Iguaçu	1509	1474	6	1
+Reserva do Iguaçu	1163	1973	6	1
+Renascença	842	1031	6	1
+Realeza	1231	468	6	1
+Quilombo	274	1279	6	2
+Quatro Pontes	2425	23	6	1
+Porto Vitória	839	2768	5	1
+Porto União	762	2922	7	2
+Ponte Serrada	128	1984	6	2
+Pitanga	2243	2239	7	1
+Pinhão	1304	2340	7	1
+Pinhalzinho	152	1008	7	2
+Janiópolis	2857	1222	6	1
+Pérola d'Oeste	1175	259	6	1
+Pato Branco	771	1329	7	1
+Paraíso	386	328	6	2
+Palotina	2716	160	7	1
+Palmital	2107	1797	6	1
+Palmas	516	2009	7	1
+Ouro Verde	306	1688	5	2
+Ouro Verde do Oeste	2227	96	6	1
+Maripá	2582	170	6	1
+Nova Laranjeiras	1693	1459	6	1
+Nova Aurora	2474	743	6	1
+Moreira Sales	2950	990	6	1
+Matos Costa	527	2852	5	2
+Matelândia	1760	18	6	1
+Marquinho	1887	1746	6	1
+Marmeleiro	851	974	6	1
+Mariópolis	645	1441	6	1
+Mariluz	2998	854	6	1
+Marema	198	1375	5	2
+Maravilha	239	828	7	2
+Manoel Ribas	2484	2332	6	1
+Mangueirinha	1059	1824	6	1
+Mamborê	2681	1470	6	1
+Macieira	144	2622	5	2
+Luiziana	2714	1724	6	1
+Laranjeiras do Sul	1592	1584	7	1
+Laranjal	2113	1531	6	1
+Lajeado Grande	142	1433	5	2
+Juranda	2580	1157	6	1
+Jupiá	602	1272	5	2
+Jardim Alegre	2821	2308	6	1
+Ivaiporã	2752	2315	7	1
+Itapejara d’Oeste	1034	1184	6	1
+Iretama	2576	1894	6	1
+Iraceminha	177	726	6	2
+Ipuaçu	369	1545	6	2
+Iporã do Oeste	12	465	0	2
+Iporã	2997	296	6	1
+Inácio Martins	1429	2921	6	1
+Guarujá do Sul	615	474	0	2
+Lunardelli	2922	2258	6	1
+Guarapuava	1610	2535	8	1
+Guaraniaçu	1899	1122	6	1
+Guaraciaba	401	482	6	2
+Grandes Rios	2854	2494	6	1
+Goioxim	1805	2008	6	1
+Goioerê	2815	972	7	1
+General Carneiro	573	2684	6	1
+Galvão	545	1314	5	2
+Francisco Beltrão	919	945	8	1
+Francisco Alves	2934	152	6	1
+Faxinal dos Guedes	147	1740	6	2
+Faxinal	3000	2681	6	1
+Farol	2900	1377	5	1
+Espigão Alto do Iguaçu	1575	1160	6	1
+Dois Vizinhos	1266	943	7	1
+Dionísio Cerqueira	745	360	6	2
+Diamante do Sul	1957	1320	5	1
+Descanso	174	498	6	2
+Cunha Porã	106	832	6	2
+Cruz Machado	983	2653	6	1
+Candói	1429	1949	6	1
+Coronel Vivida	1020	1432	7	1
+Passos Maia	220	1939	6	2
+Coronel Martins	488	1331	5	2
+Coronel Freitas	91	1297	6	2
+Corbélia	2201	693	6	1
+Clevelândia	595	1649	6	1
+Chopinzinho	1144	1477	6	1
+Céu Azul	1853	151	6	1
+Catanduvas	1797	843	6	1
+Cascavel	2044	545	8	1
+Capanema	1328	191	6	1
+Cantagalo	1626	1874	6	1
+Cândido de Abreu	2433	2667	6	1
+Quedas do Iguaçu	1547	1095	7	1
+Campo Mourão	2957	1621	8	1
+Campo Erê	606	922	6	2
+Campo Bonito	1969	1008	6	1
+Campina da Lagoa	2408	1201	6	1
+Campina do Simão	1892	2192	6	1
+Calmon	400	2903	5	2
+Cafelândia	2382	680	6	1
+Caçador	225	2985	7	2
+Bom Sucesso do Sul	925	1166	5	1
+Bom Jesus do Sul	807	400	6	1
+Bom Jesus	266	1606	5	2
+Boa Ventura de São Roque	2119	2455	6	1
+Bituruna	839	2447	6	1
+Barracão	746	367	6	1
+Barbosa Ferraz	2970	1988	6	1
+Bandeirante	231	362	5	2
+Arroio Trinta	67	2661	5	2
+Anchieta	466	669	6	2
+Ampére	1085	527	7	1
+Alto Piquiri	2972	559	6	1
+Água Doce	2	2444	6	2
+Abelardo Luz	435	1672	6	2
+Pranchita	980	260	6	1
+Águas Frias	120	1141	5	2
+Altamira do Paraná	2203	1287	5	1
+Iguatu	2283	916	5	1
+Arapuã	2684	2213	5	1
+Ariranha do Ivaí	2614	2415	5	1
+Assis Chateaubriand	2580	479	7	1
+Barra Bonita	346	560	5	2
+Bela Vista da Caroba	1119	335	6	1
+Belmonte	159	424	5	2
+Boa Esperança	2758	1211	6	1
+Boa Esperança do Iguaçu	1364	788	5	1
+Boa Vista da Aparecida	1564	592	6	1
+Bom Jesus do Oeste	310	902	5	2
+Braganey	2184	878	6	1
+Brasilândia do Sul	2803	475	5	1
+Capitão Leônidas Marques	1521	386	6	1
+Cordilheira Alta	16	1397	6	2
+Coronel Domingos Soares	772	1968	6	1
+Corumbataí do Sul	2899	1880	6	1
+Cruzeiro do Iguaçu	1384	872	6	1
+Cunhataí	31	907	5	2
+Enéas Marques	1058	836	6	1
+Entre Rios	276	1439	5	2
+Flor da Serra do Sul	740	696	6	1
+Flor do Sertão	223	653	5	2
+Formosa do Oeste	2707	688	6	1
+Formosa do Sul	353	1206	5	2
+Godoy Moreira	2807	2077	5	1
+Honório Serpa	859	1613	6	1
+Ibema	1881	993	6	1
+Anahy	2356	865	5	1
+Iracema do Oeste	2572	645	5	1
+Irati	344	1108	5	2
+Jardinópolis	278	1140	5	2
+Jesuítas	2615	612	6	1
+Lidianópolis	2891	2347	6	1
+Lindoeste	1740	424	6	1
+Manfrinópolis	856	689	5	1
+Mato Rico	2295	1854	5	1
+Nova Cantu	2327	1431	6	1
+Nova Erechim	98	1094	6	2
+Nova Esperança do Sudoeste	1093	737	6	1
+Nova Itaberaba	60	1188	6	2
+Nova Prata do Iguaçu	1367	653	6	1
+Nova Tebas	2562	2055	6	1
+Novo Horizonte	556	1166	5	2
+Palma Sola	652	722	6	2
+Pinhal de São Bento	970	517	5	1
+Planalto	1284	234	6	1
+Porto Barreiro	1453	1592	5	1
+Princesa	558	402	5	2
+Quarto Centenário	2721	924	6	1
+Rancho Alegre d'Oeste	2693	1046	5	1
+Rio Branco do Ivaí	2676	2688	6	1
+Saltinho	391	944	5	2
+Salto do Lontra	1216	691	6	1
+Santa Helena	62	381	5	2
+Santa Izabel do Oeste	1179	516	6	1
+Santa Lúcia	1593	434	5	1
+Santa Maria do Oeste	2061	2129	6	1
+Santa Terezinha do Progresso	381	798	5	2
+Santiago do Sul	361	1315	5	2
+São Bernardino	530	1036	5	2
+São Miguel da Boa Vista	310	749	5	2
+São Pedro do Iguaçu	2064	145	6	1
+Saudade do Iguaçu	1306	1381	6	1
+Serra Alta	271	958	5	2
+Sul Brasil	264	1035	5	2
+Tigrinhos	312	842	5	2
+Tunápolis	31	361	6	2
+Tupãssi	2412	488	6	1
+Ubiratã	2455	1012	7	1
+União do Oeste	239	1145	5	2
+Vargeão	136	1845	5	2
+Vera Cruz do Oeste	1942	123	6	1
+Rosário do Ivaí	2744	2751	6	1

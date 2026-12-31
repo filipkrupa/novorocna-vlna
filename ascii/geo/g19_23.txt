@@ -1,0 +1,4 @@
+Omsk Oblast	Tyumen Oblast
+Vagay	934	14	6	1
+Ust’-Ishim	693	2166	6	0
+Turtas	1939	134	6	1

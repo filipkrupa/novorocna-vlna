@@ -1,0 +1,38 @@
+Bauchi	Diffa	Jigawa State	Yobe State	Zinder Region
+Mirriah	1707	150	7	4
+Gouré	1983	1270	7	4
+Goudoumaria	1711	2188	6	1
+Dungas	1062	343	6	4
+Damagaram Takèr	2138	484	6	4
+Taura	227	283	0	2
+Sule Tankarkar	667	228	0	2
+Ringim	151	162	6	2
+Nguru	877	1455	8	3
+Miga	239	714	0	2
+Machina	1136	1049	6	3
+Mallammaduri	564	957	6	2
+Maigatari	808	445	0	2
+Kumagunnam	1155	1635	6	3
+Kiri Kasamma	693	1255	0	2
+Auyo	333	939	0	2
+Kafin Hausa	239	911	6	2
+Kaugama	474	737	0	2
+Katagum	285	1350	6	0
+Jakusko	371	1774	0	3
+Jajimaji	899	1807	0	3
+Jahun	76	628	0	2
+Hadejia	453	1041	8	2
+Gwio Kura	675	2067	6	3
+Guri	728	1420	0	2
+Gumel	627	388	7	2
+Gorgoram	640	1704	6	3
+Geidam	894	2926	7	3
+Gashua	874	2041	8	3
+Garki	435	190	0	2
+Gamawa	134	1538	6	0
+Gagarawa	408	529	6	2
+Malam Madori	565	881	0	2
+Dapchi	495	2500	6	3
+Birniwa	791	1236	6	2
+Babura	773	15	6	2
+Babban Gida	155	2771	0	3

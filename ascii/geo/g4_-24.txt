@@ -1,0 +1,16 @@
+
+Tanki Leendert	539	1980	7	0
+San Nicolas	436	2093	6	0
+Santa Cruz	510	2019	6	0
+Savaneta	450	2062	6	0
+Pos Chiquito	465	2038	6	0
+Paradera	535	1993	6	0
+Oranjestad	524	1973	7	0
+Noord	566	1968	7	0
+Butucu	472	2086	6	0
+Malmok	601	1949	6	0
+Sabana Westpunt	370	2846	5	0
+Dorp Soto	277	2888	5	0
+Barber	290	2926	5	0
+Bandabou	272	2935	6	0
+Tera Kora	224	2971	6	0

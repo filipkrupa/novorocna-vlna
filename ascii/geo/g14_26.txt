@@ -1,0 +1,29 @@
+Almaty Region	Issyk-Kul	Xinjiang	Zhetysu Region
+Shuiding	2051	2875	0	2
+Qarasu	2203	2416	7	2
+Huiyuan	1957	2850	0	2
+Ayxin Siri	1760	2745	0	2
+Qong Bora	1545	2999	0	2
+Huocheng	2053	2872	8	2
+Tyup	728	365	6	1
+Ak-Suu	499	527	6	1
+Tegizchil	565	421	5	1
+Kyzyl-Suu	342	6	6	1
+Karakol	490	392	7	1
+Birbash	527	360	5	1
+Akbulun	626	822	5	1
+Ak-Bulung	767	226	5	1
+Bozbulun	578	370	5	1
+Akbulek	615	819	5	1
+Zyndan	643	870	5	1
+Atameken	2213	2206	6	3
+Shelek	1596	257	7	0
+Zharkent	2166	2007	7	3
+Narynkol	726	2175	6	0
+Balpyk Bi	2901	229	6	3
+Khorgos	2223	2385	5	3
+Karabulak	2909	490	7	3
+Kegen	1015	1226	6	0
+Altynemel	2336	448	5	3
+Chundzha	1538	1466	0	0
+Tekeli	2861	773	0	3

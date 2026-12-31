@@ -1,0 +1,11 @@
+'Asir Region	Al Bahah Region	Jazan Region	Mecca Region
+Baljurashi	1859	2557	7	1
+Al Mindak	2159	2283	6	1
+Al Līth	2148	1272	7	3
+Al Bahah	2013	2468	7	1
+Al ‘Aqīq	2650	2417	6	1
+Al ‘Aqīq	2274	2664	6	1
+Al Majāridah	1132	2924	6	0
+Sabt Alalayah	1577	2964	8	0
+Bariq	930	2930	7	0
+Dhahabān	100	2616	6	2

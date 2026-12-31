@@ -1,0 +1,237 @@
+Assam	Chittagong	Dhaka Division	Meghalaya	Mizoram	Mymensingh Division	Samdrup Jongkhar	Sarpang District	Sylhet Division	Tripura	Zhemgang District
+Sylhet	899	1872	8	8
+Sunāmganj	1069	1402	7	8
+Netrakona	884	729	7	5
+Purbadhala	941	600	0	5
+Mymensingh	756	406	8	5
+Muktāgācha	765	257	7	5
+Mirzāpur	103	98	7	2
+Maulavi Bāzār	489	1771	7	8
+Habiganj	380	1413	7	8
+Gafargaon	432	558	7	5
+Chhātak	1039	1670	7	8
+Bhairab Bāzār	52	976	8	2
+Baniachang	519	1358	7	8
+Bājitpur	216	950	7	2
+Ajmiriganj	557	1242	6	8
+Shyampur	665	1202	5	5
+Surjya Narayanpur	118	521	6	2
+Shāhbāzpur Town	53	1172	7	1
+Sāphāisri	115	574	5	2
+Sakhipur	320	169	7	2
+Rāynanda	105	579	5	2
+Rāutkona	108	549	5	2
+Pābur	88	542	6	2
+Nagar Naluākot	156	773	8	2
+Krishnapur	691	1223	5	5
+Khudādia	99	568	6	2
+Kardania	90	567	5	2
+Junia	111	572	5	2
+Jāmirdia	294	395	7	5
+Jahedpur	833	1650	5	8
+Habirbāri	317	400	7	5
+Dasyu Nārāyanpur	135	544	5	2
+Chouhāt	23	76	6	2
+Chārbaria	100	583	4	2
+Bārun	80	561	6	2
+Barajona	87	576	5	2
+Bānār Hāola	110	565	6	2
+Ballabhpur	670	1143	5	5
+Ashuganj City	40	1012	8	1
+Ādampur	650	1136	4	5
+Sherpur	1019	18	8	5
+Kishorganj	439	783	7	2
+Srimangal	307	1730	7	8
+Srīpur	200	473	8	2
+Kapasia	114	561	6	2
+Kaliakair	70	222	8	2
+Kutubpur	681	1206	5	5
+Kalyanpur	684	1214	5	5
+Muslimpur	675	1202	5	5
+Zaherpur	682	1180	5	5
+Nazirpur	661	1216	5	5
+Muradpur	647	1200	5	5
+Beri Daulatpur	674	1190	4	5
+Sarpang	2864	267	6	7
+Geylegphug	2868	488	6	7
+Panbang	2867	983	5	10
+Nganglam	2783	1250	4	6
+Daifam	2900	2100	4	6
+Bhangtar	2817	1717	4	6
+Samdrup Jongkhar	2801	1505	6	6
+Umsning	1736	1888	6	3
+Udalguri	2754	2102	6	0
+Tura	1514	202	7	3
+Tezpur	2633	2800	7	0
+Sorbhog	2486	886	6	0
+Soalkuchi	2168	1571	6	0
+Silchar	827	2798	8	0
+Shillong	1569	1883	8	3
+Sapatgrām	2337	124	6	0
+Rangia	2449	1614	7	0
+Rangāpāra	2838	2669	6	0
+Rahā	2233	2517	6	0
+Palāsbāri	2124	1540	6	0
+Nagaon	2350	2667	8	0
+North Guwāhāti	2197	1720	6	0
+Nongstoin	1517	1265	7	3
+Nongpoh	1902	1877	6	3
+Nalbāri	2439	1440	7	0
+Maroa	2351	1451	6	0
+Mangaldai	2442	2030	7	0
+Mairang	1562	1636	6	3
+Lāla	554	2616	6	0
+Lakhipur	2030	306	6	0
+Kolasib	224	2679	7	4
+Kokrajhar	2401	273	7	0
+Khowai	80	1600	7	9
+Khārupatia	2518	2147	6	0
+Karīmganj	869	2355	7	0
+Kamalpur	196	1834	6	9
+Kālāigaon	2574	1976	6	0
+Kailāshahar	332	2004	7	9
+Jowai	1436	2191	7	3
+Jogīghopa	2226	572	5	0
+Jamunāmukh	2101	2743	6	0
+Howli	2422	980	6	0
+Hojāi	2003	2856	7	0
+Hājo	2245	1525	6	0
+Hailākāndi	684	2561	7	0
+Goālpāra	2177	626	7	0
+Guwahati	2184	1746	9	0
+Fatikrāi	183	2018	6	9
+Dispur	2136	1801	6	0
+Dhing	2468	2473	7	0
+Dhekiajuli	2704	2478	7	0
+Dharmaragar	349	2131	6	9
+Dharmanagar	367	2167	7	9
+Darlawn	13	2924	6	4
+Cherrapunjee	1301	1696	6	3
+Chāpar	2273	446	7	0
+Chāngsāri	2264	1684	6	0
+Bongaigaon	2477	558	7	0
+Bilāsipāra	2233	234	7	0
+Bijni	2496	703	6	0
+Bāsugaon	2467	420	6	0
+Barpeta	2323	1006	7	0
+Bangaon	2417	1333	6	0
+Bāghamāra	1190	648	6	3
+Badarpur	869	2596	6	0
+Amingaon	2185	1679	6	0
+Abhayāpuri	2323	685	6	0
+Barpeta Road	2503	969	7	0
+Morigaon	2249	2348	7	0
+Williamnagar	1495	617	7	3
+Nongthymmai	1564	1906	7	3
+Murhāri	179	1823	6	9
+Shella	1179	1640	7	3
+Rengte	481	2759	6	0
+Bhairabi	195	2545	6	0
+Kawnpur	48	2676	6	4
+Salakati	2444	364	6	0
+Dharapur	2150	1642	6	0
+Laitumkhrah	1571	1898	7	3
+Majirgaon	2135	1568	6	0
+Doboka	2116	2864	6	0
+Dudpatil I	911	2790	6	0
+Nongumlong	1564	1831	6	3
+Mushalpur	2579	1426	0	0
+Udiana	2461	1606	6	0
+Tihu	2476	1267	6	0
+Tangla	2657	1914	6	0
+Sarthebari	2363	1223	6	0
+Resubelpara	1904	607	7	3
+Pathsala	2511	1180	6	0
+Donkamokam	1933	2707	6	0
+Dimaruguri	2345	2715	6	0
+Kumarghat	160	2033	6	9
+Nahira	2109	1470	6	0
+Khliehriat	1358	2366	0	3
+Hamren	1934	2617	0	0
+Pipalibari	2377	1336	6	0
+Azara	2124	1612	6	0
+Mawlai-Mawïong	1623	1882	7	3
+Mawpat	1599	1925	6	3
+Hamren	1847	2574	6	0
+Zawlnuam	135	2332	6	4
+Kanchanpur	36	2200	6	9
+Panisagar	255	2149	6	9
+Lanka	1929	2949	7	0
+Anand Nagar	2224	227	5	0
+Hindustan Paper Corporation Ltd. Township	861	2601	5	0
+Digaru Gaon	2156	1987	6	0
+Nakhula Grant	2122	2210	6	0
+Thekashu Pt-I	1984	779	6	0
+Garal	2139	1607	6	0
+Sanpara	2039	1513	6	0
+Tupkhana Pt I	856	2761	6	0
+Majarkuri	2273	1496	6	0
+Damara Patpara	1939	787	6	0
+Rupiabathan	2405	1343	6	0
+Mosli Pt I	860	2477	6	0
+Chandrapur Baghicha	2238	1929	6	0
+Niz-Bahjani	2381	1416	6	0
+Uttar Krishnapur Pt III	776	2792	6	0
+Digheli	2440	1456	6	0
+Barua Bari Gaon	2118	1966	6	0
+Kharijapikon	2033	667	6	0
+Kakaya	2364	1343	6	0
+Tegheria	2129	2219	6	0
+Thekashu Pt.-II	1982	788	6	0
+No.2 Goreswar	2531	1725	6	0
+Niz Katigorah Pt III	877	2570	6	0
+Chalantapara Pt IV	2262	585	6	0
+Parlli Part	2099	1540	6	0
+Uttar Athiabari	2523	962	6	0
+Katirail T.E.	909	2580	6	0
+Kanakpur I	795	2806	6	0
+Pub - Dhaniram Pather	2014	2872	6	0
+Silchar Part-X	817	2814	6	0
+Chota Haibor	2331	2694	6	0
+Bali Koria	2439	1422	6	0
+Jalah	2238	1720	6	0
+Sarpara	2095	1518	6	0
+Takhlibilar Pathar	2500	935	6	0
+Uttar Krishnapur Part-I	791	2793	6	0
+Tarapur VII	813	2782	6	0
+Batarashi	869	2335	6	0
+Upar Hali	2103	1509	6	0
+Mairabari Town	2454	2423	6	0
+Asudubi	2023	666	6	0
+Kanisail Pt I	855	2370	6	0
+Kochpara	2089	1532	6	0
+Bamun Sualkuchi	2168	1582	6	0
+Irongmara	689	2742	6	0
+Barika Chuburi	2636	2809	6	0
+Nidanpur Pt-II	2023	304	6	0
+Ambicapur Pt VI	783	2789	6	0
+Rupahi Town	2420	2746	6	0
+Sarbhog	2489	884	6	0
+Majgaon	2652	2791	6	0
+Chatibor Gaon	2518	523	6	0
+Bohari	2254	1139	6	0
+Borpukhuri	2016	2845	6	0
+Dahali	2097	1498	6	0
+Belsor	2382	1352	6	0
+Tarapur Pt VI	852	2767	6	0
+Badarpur Railway Town	871	2570	6	0
+Durga Nagar Part-V	881	2882	6	0
+Kanakpur Part-II	800	2804	6	0
+Bhalukdubi	2157	613	6	0
+Golaghatia Basti	1992	2864	6	0
+Bhuragaon Rev. Town	2404	2239	6	0
+Kahi Kuchi	2101	1599	6	0
+Khaira Bari	2511	969	6	0
+Morongial	2333	2684	6	0
+Kampur Town	2160	2659	6	0
+Umrangso	1512	2738	6	0
+Gutlong Gaon	2653	2816	6	0
+Gerimari Chapori	2428	2025	6	0
+Chapra	870	2558	6	0
+Ambicapur Pt VIII	821	2775	6	0
+Salpara Molandubi Pt.-I	2028	673	6	0
+Gobindapur	2163	593	6	0
+Ambikapur Part-X	799	2792	6	0
+New Bongaigaon Railway Colony	2477	536	6	0
+Niz-Hajo	2249	1524	6	0
+Jagiroad	2120	2198	6	0

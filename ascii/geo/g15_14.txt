@@ -1,0 +1,46 @@
+Kalmykiya Republic	Rostov	Stavropol Kray	Volgograd Oblast
+Zimovniki	2146	470	6	1
+Zavetnoye	2119	1889	6	1
+Yelizavetinskoye	7	1349	5	2
+Yashalta	1338	273	6	0
+Vysotskoye	25	906	5	2
+Volochayevskiy	1544	652	5	1
+Volgodonsk	2511	153	8	1
+Tsimlyansk	2648	93	6	1
+Trunovskoye	488	136	6	2
+Troitskoye	1413	2258	6	0
+Svetlograd	327	856	7	2
+Sukhaya Buyvola	153	996	5	2
+Spitsevka	123	513	5	2
+Ketchenery	2308	2524	6	0
+Sotnikovskoye	4	1777	6	2
+Mikhaylovsk	131	27	7	2
+Sadovoye	2774	2511	6	0
+Romanovskaya	2543	22	6	1
+Remontnoye	1561	1649	6	1
+Priyutnoye	1101	1511	6	0
+Pelagiada	206	24	6	2
+Ovoshchi	366	1323	5	2
+Orlovskiy	1874	52	7	1
+Oktyabr’skiy	2970	1647	0	3
+Malyye Derbety	2955	2681	6	0
+Letnyaya Stavka	428	1444	6	2
+Krasnoyarskaya	2650	44	6	1
+Krasnoarmeyskiy	2011	207	5	1
+Kotel’nikovo	2630	1142	7	3
+Konstantinovskoye	299	637	6	2
+Kevsala	798	690	5	2
+Ipatovo	718	906	7	2
+Iki Burul	823	2646	5	0
+Gofitskoye	79	1046	6	2
+Elista	1308	2255	8	0
+Dubovskoye	2410	766	6	1
+Divnoye	910	1349	6	2
+Burlatskoye	56	1635	5	2
+Blagodatnoye	400	587	6	2
+Blagodarnyy	98	1436	7	2
+Beshpagir	22	381	6	2
+Arzgir	374	2220	6	2
+Arshan’	1273	2220	5	0
+Aleksandriya	95	1246	6	2
+Krasnoyarskaya	2496	186	6	1

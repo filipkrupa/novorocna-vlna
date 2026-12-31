@@ -1,0 +1,40 @@
+Colorado	New Mexico	Oklahoma	Texas
+Avondale	2237	649	4	0
+Beulah Valley	2072	34	4	0
+Blende	2246	431	5	0
+Cheyenne Wells	2821	2647	5	0
+Colorado City	1945	165	5	0
+Colorado Springs	2834	179	8	0
+Eads	2481	2218	4	0
+Ellicott	2838	613	5	0
+Fort Carson	2737	211	6	0
+Fountain	2682	299	7	0
+Fowler	2129	977	5	0
+Holly	2052	2877	5	0
+La Junta	1985	1456	6	0
+Lamar	2087	2379	6	0
+Las Animas	2067	1777	5	0
+Manitou Springs	2860	83	6	0
+North La Junta	1997	1468	4	0
+Ordway	2218	1244	5	0
+Pueblo	2254	391	8	0
+Pueblo West	2350	277	7	0
+Rocky Ford	2053	1280	6	0
+Salt Creek	2238	413	4	0
+Springfield	1408	2386	5	0
+Stratmoor	2774	220	6	0
+Swink	2014	1372	4	0
+Trinidad	1169	499	6	0
+Walsenburg	1624	220	5	0
+Walsh	1386	2722	4	0
+Cimarron	511	84	5	1
+Clayton	452	1816	5	1
+Raton	903	561	6	1
+Springer	361	405	5	1
+Boise City	729	2487	5	2
+Cactus	52	2998	5	3
+Dalhart	59	2487	6	3
+Stratford	336	2928	5	3
+Texline	378	1976	4	3
+Air Force Academy	2994	136	6	0
+Security-Widefield	2747	286	7	0

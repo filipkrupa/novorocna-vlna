@@ -1,0 +1,31 @@
+Nebraska	South Dakota
+Ainsworth	550	2137	5	0
+Bassett	586	2462	4	0
+Springview	824	2251	4	0
+Stuart	599	2857	4	0
+Burke	1182	2708	4	1
+Chamberlain	1811	2669	5	1
+Fort Thompson	2069	2562	5	1
+Gregory	1232	2570	5	1
+Highmore	2521	2558	5	1
+Kennebec	1904	2138	4	1
+Lower Brule	2079	2418	4	1
+Winner	1377	2141	5	1
+Hyannis	1	238	4	0
+Mullen	43	957	4	0
+Valentine	873	1449	5	0
+Antelope	1303	1371	5	1
+Fort Pierre	2354	1626	5	1
+Kadoka	1834	490	4	1
+Martin	1172	267	5	1
+Mission	1306	1342	5	1
+Murdo	1888	1287	4	1
+Onida	2708	1940	4	1
+Parmelee	1323	973	4	1
+Philip	2039	335	5	1
+Pierre	2368	1649	6	1
+Presho	1910	1941	4	1
+Rosebud	1233	1147	5	1
+Saint Francis	1144	1095	4	1
+Wanblee	1569	340	5	1
+White River	1568	1255	4	1

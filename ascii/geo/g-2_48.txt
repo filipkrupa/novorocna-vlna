@@ -1,0 +1,7 @@
+East Sepik Province	Jiwaka Province	Madang Province	Western Highlands Province
+Mount Hagen	143	231	7	3
+Minj	92	692	0	1
+Madang	778	1787	7	2
+Kurumul	145	631	0	1
+Angoram Village	1948	73	0	0
+Rauna	264	288	0	3

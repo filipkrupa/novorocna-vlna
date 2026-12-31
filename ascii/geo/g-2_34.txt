@@ -1,0 +1,76 @@
+Bengkulu	Lampung	South Sumatra
+Ketapang	1287	2800	0	1
+Terawas	2947	815	0	2
+Tebing Tinggi	2416	1077	0	2
+Tanjungsakti	1832	1069	0	2
+Tanjungraja	2663	2775	0	2
+Tanjung Lubuk	2473	2759	0	2
+Tanjungagung	2063	1805	7	2
+Talang Ubi	2734	1825	0	2
+Tais	1925	577	0	0
+Suban Jeriji	2254	1964	0	2
+Sungairotan	2898	2278	0	2
+Simpang	1551	2192	0	2
+Pulaupinang	2109	1520	0	2
+Pulauberingin	1500	1637	0	2
+Pringsewu	642	2974	0	1
+Prabumulih	2566	2231	8	2
+Peninjawan	2131	2382	0	2
+Pengandonan	1946	1877	0	2
+Pedamaran	2512	2838	0	2
+Pakuan Agung	1335	2963	0	1
+Pagar Alam	1975	1247	7	2
+Padangulaktanding	2625	800	0	0
+Padangguci	1411	1144	0	0
+Negararatu	1344	2736	0	1
+Muarapinang	2150	1053	0	2
+Muarakuang	2334	2567	0	2
+Muara Enim	2351	1771	0	2
+Muara Dua	1468	2074	0	2
+Muara Beliti	2751	1034	0	2
+Masmambang	1836	700	0	0
+Masat	1619	954	0	0
+Martapura	1681	2347	0	2
+Manna	1535	904	0	0
+Lubuklinggau	2706	861	8	2
+Liwa	964	2076	0	1
+Lais	2471	50	0	0
+Lahat	2215	1543	7	2
+Krui	809	1932	0	1
+Kotabumi	1175	2882	7	1
+Kotaagung	506	2622	0	1
+Kotaagung	1931	1432	0	2
+Kenali	1008	2193	0	1
+Padangtepung	2246	794	0	2
+Kayu Agung	2608	2831	0	2
+Kasui	1284	2450	0	1
+Kepahiang	2354	571	0	0
+Indralaya	2748	2676	7	2
+Gunungmenang	2820	2033	0	2
+Gunungmegang Dalam	2550	1870	0	2
+Glumbang	2761	2437	0	2
+Curup	2530	521	7	0
+Cempaka	2268	2668	0	2
+Bunga Mas	2299	1369	0	2
+Bukitkemuning	1140	2574	0	1
+Bintuhan	1206	1348	0	0
+Biha	670	2029	0	1
+Bengkulu	2200	266	8	0
+Blambangan Umpu	1497	2519	0	1
+Baturaja	1871	2167	8	2
+Banding Agung	1191	1924	0	2
+Argamakmur	2577	189	0	0
+Sukoharjo Satu	699	2983	0	1
+Kuripan	965	1764	0	1
+Kalirejo	774	2961	0	1
+Pulaupanggung	682	2742	0	1
+Bara Datu	1256	2496	0	1
+Pasar Banjit	1201	2483	0	1
+Kurungannyawa	1762	2465	0	2
+Oganlima	1133	2703	0	1
+Umbulan Kapiak	1166	2529	0	1
+Tanjung Lubuk	2640	2843	0	2
+Negeriagung	2233	1652	0	2
+Kota Agung	497	2645	0	1
+Tubei	2881	200	0	0
+Karang Tinggi	2250	422	0	0

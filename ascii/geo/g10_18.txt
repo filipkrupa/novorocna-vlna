@@ -1,0 +1,41 @@
+Kerman	Yazd Province
+Ashkez̄ar	1997	209	6	1
+Zārach	1991	232	6	1
+Zarand	813	2564	7	0
+Zangīābād	410	2917	6	0
+Yazd	1897	367	8	1
+Herāt	54	373	6	1
+Taft	1744	203	6	1
+Sharīfābād	2309	28	5	1
+Shamsī	2099	110	5	1
+Shahr-e Bābak	116	1119	7	0
+Sha‘abjereh	1047	2207	5	0
+Sar Āsīab-e Shesh	534	2960	5	0
+Şadrābād	2067	104	5	1
+Roknābād	2196	55	5	1
+Rāvar	1266	2805	7	0
+Raḩīmābād	593	2802	5	0
+Rafsanjān	407	1994	8	0
+Mobārakeh	1624	1438	5	1
+Meybod	2250	17	7	1
+Mahrīz	1584	443	7	1
+Marvast	478	212	6	1
+Reẕvānshahr	2021	197	5	1
+Kūhbanān	1410	2283	6	0
+Khavīrak	1800	508	5	1
+Khātūnābād	8	1421	6	0
+Kāz̧emābād	567	2845	6	0
+Hūtak	578	2930	5	0
+Havāvarjān	316	205	5	1
+Fahraj	1763	579	5	1
+Ekhtīārābād	327	2920	6	0
+Ebrāhīmābād	2102	95	5	1
+Chatrūd	604	2910	6	0
+Bahābād	1873	2023	6	1
+Bāghīn	182	2803	6	0
+Bāfq	1604	1402	7	1
+Ardakān	2310	17	7	1
+Anār	871	1270	6	0
+Shahrak-e Pābedānā	1134	2398	6	0
+Rūḩābād	806	2521	6	0
+Chāh Akramī	1864	403	6	1

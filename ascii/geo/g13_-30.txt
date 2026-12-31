@@ -1,0 +1,580 @@
+Illinois	Indiana
+Altamont	62	1252	5	0
+Arcola	685	1694	5	0
+Argenta	982	1177	5	0
+Arthur	715	1528	5	0
+Ashmore	533	1978	5	0
+Assumption	520	951	5	0
+Athens	961	276	5	0
+Atwood	799	1538	5	0
+Auburn	592	254	6	0
+Bement	922	1428	5	0
+Benld	93	196	5	0
+Bethany	646	1262	5	0
+Blue Mound	701	877	5	0
+Bunker Hill	43	48	5	0
+Carlinville	280	118	6	0
+Casey	299	2007	5	0
+Cerro Gordo	891	1272	5	0
+Chapin	881	1226	4	0
+Charleston	496	1824	7	0
+Chatham	676	295	6	0
+Chrisman	804	2326	5	0
+Coffeen	89	609	4	0
+Cowden	248	1138	4	0
+Dalton City	712	1195	4	0
+Decatur	840	1045	7	0
+Dieterich	62	1620	4	0
+Divernon	566	343	5	0
+Edinburg	657	610	5	0
+Effingham	120	1457	6	0
+Farmersville	443	348	4	0
+Findlay	523	1246	4	0
+Forsyth	933	1049	5	0
+Georgetown	975	2364	5	0
+Gillespie	130	180	5	0
+Girard	446	219	5	0
+Grandview	816	381	5	0
+Greenup	248	1837	5	0
+Harristown	854	916	5	0
+Hillsboro	161	505	6	0
+Hutsonville	109	2344	4	0
+Illiopolis	854	758	5	0
+Jerome	768	319	5	0
+Kansas	553	2061	5	0
+Kincaid	589	585	5	0
+Leland Grove	777	321	5	0
+Litchfield	175	346	6	0
+Loami	676	153	5	0
+Long Creek	812	1152	5	0
+Lovington	716	1367	5	0
+Macon	713	1003	5	0
+Marshall	391	2306	6	0
+Martinsville	336	2118	5	0
+Mattoon	483	1627	6	0
+Mechanicsburg	809	603	4	0
+Morrisonville	420	544	5	0
+Mount Olive	72	273	5	0
+Mount Zion	771	1126	6	0
+Moweaqua	625	981	5	0
+Neoga	319	1547	5	0
+New Berlin	725	89	5	0
+Newman	799	2014	5	0
+Niantic	854	834	4	0
+Nokomis	301	715	5	0
+Oakland	654	1974	5	0
+Oblong	2	2091	5	0
+Oreana	939	1134	5	0
+Palestine	4	2387	5	0
+Palmyra	435	4	4	0
+Pana	389	920	6	0
+Paris	611	2304	6	0
+Pawnee	592	420	5	0
+Pesotum	915	1727	4	0
+Pleasant Plains	873	79	5	0
+Ramsey	144	891	5	0
+Raymond	319	428	5	0
+Ridge Farm	896	2348	5	0
+Riverton	844	460	5	0
+Robinson	5	2261	6	0
+Rochester	749	468	6	0
+Saint Elmo	27	1152	5	0
+Schram City	164	536	4	0
+Shelbyville	406	1210	6	0
+Sherman	894	395	6	0
+Sidell	910	2179	4	0
+Southern View	757	346	5	0
+Spaulding	866	460	5	0
+Springfield	802	356	8	0
+Staunton	12	209	6	0
+Stewardson	263	1370	4	0
+Stonington	640	807	5	0
+Sullivan	599	1392	6	0
+Taylor Springs	131	508	4	0
+Taylorville	549	705	6	0
+Teutopolis	133	1528	5	0
+Thayer	538	237	4	0
+Toledo	274	1756	5	0
+Tolono	986	1741	5	0
+Tower Hill	388	1039	4	0
+Tuscola	799	1717	6	0
+Villa Grove	863	1838	5	0
+Virden	501	232	5	0
+Warrensburg	933	938	5	0
+Watson	25	1430	5	0
+Waverly	592	47	5	0
+Westfield	456	2004	4	0
+Williamsville	954	451	5	0
+Wilsonville	71	144	4	0
+Windsor	441	1405	5	0
+Witt	256	652	5	0
+Brazil	524	2875	6	1
+Cayuga	949	2540	5	1
+Clay City	277	2887	5	1
+Clinton	657	2602	6	1
+Dana	808	2505	4	1
+Dugger	70	2739	5	1
+Fairview Park	680	2582	5	1
+Farmersburg	249	2618	5	1
+Greenville	141	2698	4	1
+Harmony	537	2894	4	1
+Hymera	186	2698	5	1
+Jasonville	163	2801	5	1
+Knightsville	526	2887	5	1
+Linton	35	2834	6	1
+Middlebury	264	2881	5	1
+Montezuma	793	2629	5	1
+Newport	884	2591	4	1
+North Terre Haute	528	2640	6	1
+Rockport	881	2721	5	1
+Rockville	763	2771	5	1
+Rosedale	623	2717	4	1
+Saint Bernice	709	2479	4	1
+Saint Mary-of-the-Woods	511	2533	5	1
+Seelyville	492	2733	5	1
+Shelburn	178	2606	5	1
+Staunton	488	2811	4	1
+Sullivan	95	2594	6	1
+Tecumseh	563	2578	4	1
+Terre Haute	467	2586	7	1
+West Terre Haute	465	2550	5	1
+Deer Park	2295	964	5	0
+Glendale Heights	2915	1935	7	0
+Addison	2932	2011	7	0
+Alsip	2669	2261	7	0
+Amboy	2714	671	5	0
+Annawan	2397	95	5	0
+Aroma Park	2080	2189	4	0
+Ashkum	1880	2045	5	0
+Ashton	2866	779	5	0
+Atlanta	1259	767	5	0
+Aurora	2761	1680	8	0
+Bartlett	2995	1814	7	0
+Bartonville	1650	348	6	0
+Batavia	2850	1687	7	0
+Bedford Park	2763	2200	4	0
+Beecher	2341	2379	6	0
+Bellevue	1684	320	5	0
+Bellwood	2881	2117	7	0
+Bensenville	2955	2060	6	0
+Berkeley	2889	2097	6	0
+Berwyn	2851	2206	7	0
+Big Rock	2764	1453	5	0
+Bismarck	1264	2392	4	0
+Bloomingdale	2958	1919	7	0
+Bloomington	1484	1006	7	0
+Blue Island	2657	2320	7	0
+Bolingbrook	2699	1932	7	0
+Boulder Hill	2713	1664	6	0
+Bourbonnais	2154	2112	6	0
+Braceville	2227	1735	5	0
+Bradford	2177	342	5	0
+Bradley	2142	2139	6	0
+Braidwood	2265	1788	6	0
+Bridgeview	2750	2196	6	0
+Brimfield	1839	114	5	0
+Broadview	2864	2147	6	0
+Brookfield	2824	2148	6	0
+Buckley	1597	1962	4	0
+Buda	2326	321	4	0
+Burbank	2734	2221	7	0
+Burnham	2639	2443	6	0
+Burr Ridge	2749	2082	6	0
+Calumet City	2616	2471	7	0
+Calumet Park	2663	2339	6	0
+Carlock	1582	868	4	0
+Carol Stream	2913	1865	7	0
+Carthage	2919	686	5	0
+Catlin	1065	2298	5	0
+Central City	2238	1718	5	0
+Champaign	1116	1757	7	0
+Channahon	2429	1771	6	0
+Chatsworth	1754	1708	5	0
+Chebanse	2003	2092	5	0
+Chenoa	1742	1280	5	0
+Chicago	2850	2350	9	0
+Chicago Heights	2506	2364	7	0
+Chicago Ridge	2701	2221	6	0
+Chillicothe	1922	514	6	0
+Cicero	2846	2246	7	0
+Cissna Park	1565	2107	5	0
+Clarendon Hills	2798	2045	6	0
+Clifton	1935	2066	5	0
+Clinton	1154	1035	6	0
+Coal City	2288	1714	6	0
+Colfax	1567	1384	5	0
+Como	2766	233	4	0
+Cortland	2920	1311	6	0
+Country Club Hills	2568	2280	6	0
+Countryside	2783	2122	6	0
+Crescent City	1770	2141	4	0
+Crest Hill	2555	1901	7	0
+Creston	2931	1035	4	0
+Crestwood	2645	2258	6	0
+Crete	2444	2369	6	0
+Creve Coeur	1647	409	6	0
+Crystal Lawns	2570	1842	5	0
+Cullom	1878	1731	4	0
+Dalzell	2358	824	4	0
+Danforth	1820	2022	4	0
+Danvers	1529	823	5	0
+Danville	1124	2370	7	0
+Darien	2752	2026	7	0
+Dayton	2385	1206	4	0
+DeKalb	2929	1250	7	0
+Deer Creek	1630	667	4	0
+Delavan	1373	453	5	0
+Depue	2324	693	5	0
+Diamond	2289	1748	5	0
+Dixmoor	2632	2339	5	0
+Dixon	2839	520	6	0
+Dolton	2639	2393	7	0
+Downers Grove	2809	1989	7	0
+Downs	1397	1129	5	0
+Dunlap	1862	321	5	0
+Dwight	2094	1575	6	0
+Earlville	2589	1078	5	0
+East Hazel Crest	2574	2354	5	0
+East Peoria	1666	420	7	0
+El Paso	1739	984	5	0
+Elburn	2892	1528	6	0
+Elmhurst	2899	2060	7	0
+Elmwood	1778	34	5	0
+Elmwood Park	2921	2191	7	0
+Elwood	2404	1888	5	0
+Essex	2177	1814	5	0
+Eureka	1721	727	6	0
+Evergreen Park	2721	2298	7	0
+Fairbury	1747	1485	5	0
+Fairmont	2556	1941	5	0
+Fairmount	1046	2169	4	0
+Farmer City	1243	1357	5	0
+Farmington	2945	1684	5	0
+Fisher	1315	1650	5	0
+Flanagan	1878	1139	5	0
+Flossmoor	2543	2315	6	0
+Ford Heights	2506	2408	5	0
+Forest Park	2879	2186	6	0
+Forest View	2809	2207	4	0
+Forrest	1752	1589	5	0
+Frankfort	2496	2151	6	0
+Frankfort Square	2519	2197	6	0
+Franklin Grove	2842	700	5	0
+Franklin Park	2935	2134	6	0
+Gardner	2186	1690	5	0
+Geneva	2888	1695	7	0
+Germantown Hills	1766	532	5	0
+Gibson City	1458	1615	5	0
+Gifford	1306	1979	5	0
+Gilman	1767	2008	5	0
+Glasford	1573	187	5	0
+Glen Ellyn	2878	1933	7	0
+Glenwood	2543	2398	6	0
+Godley	2237	1756	4	0
+Goodfield	1630	725	5	0
+Goodings Grove	2629	2069	6	0
+Grand Ridge	2237	1169	4	0
+Grant Park	2241	2354	5	0
+Granville	2261	772	5	0
+Green Valley	1408	357	4	0
+Greenview	1083	262	5	0
+Gridley	1743	1119	5	0
+Hanna City	1692	205	5	0
+Hanover Park	2999	1855	7	0
+Harvey	2610	2353	7	0
+Harwood Heights	2967	2192	6	0
+Hazel Crest	2572	2306	6	0
+Hennepin	2254	658	4	0
+Henry	2111	644	5	0
+Herscher	2049	1902	5	0
+Heyworth	1313	1026	5	0
+Hickory Hills	2726	2175	6	0
+Hillcrest	2951	935	5	0
+Hillside	2878	2097	6	0
+Hinckley	2769	1359	5	0
+Hinsdale	2801	2063	6	0
+Hodgkins	2769	2142	5	0
+Homer	1035	2042	5	0
+Homer Glen	2600	2062	7	0
+Hometown	2734	2269	6	0
+Homewood	2557	2334	7	0
+Hoopeston	1467	2332	6	0
+Hopedale	1421	585	5	0
+Hopkins Park	2063	2375	4	0
+Hudson	1606	1013	5	0
+Indian Head Park	2770	2098	6	0
+Ingalls Park	2523	1957	5	0
+Itasca	2975	1993	6	0
+Joliet	2525	1917	8	0
+Justice	2744	2162	6	0
+Kankakee	2120	2139	7	0
+Kewanee	2246	75	6	0
+La Grange	2805	2131	6	0
+La Grange Park	2835	2138	6	0
+La Moille	2532	720	4	0
+La Salle	2333	908	6	0
+Lacon	2025	589	5	0
+Ladd	2383	781	5	0
+Lake of the Woods	1206	1631	5	0
+Lakewood Shores	2282	1855	5	0
+Lansing	2565	2461	7	0
+Le Roy	1352	1236	5	0
+Leland	2613	1200	5	0
+Lemont	2674	1998	6	0
+Lexington	1641	1217	5	0
+Lily Lake	2949	1522	5	0
+Lincoln	1148	635	6	0
+Lisle	2801	1925	7	0
+Lockport	2589	1942	7	0
+Lombard	2880	1992	7	0
+Lost Nation	2911	633	4	0
+Lyndon	2718	74	4	0
+Lynwood	2526	2461	6	0
+Lynwood	2684	1606	6	0
+Lyons	2813	2182	6	0
+Mackinaw	1537	642	5	0
+Mahomet	1195	1596	6	0
+Malta	2930	1139	5	0
+Manhattan	2423	2014	6	0
+Manito	1426	221	5	0
+Mansfield	1211	1494	5	0
+Manteno	2251	2169	6	0
+Maple Park	2908	1401	5	0
+Mark	2264	750	4	0
+Markham	2594	2305	6	0
+Maroa	1036	1043	5	0
+Marquette Heights	1618	400	5	0
+Marseilles	2331	1292	6	0
+Mason City	1202	302	5	0
+Matteson	2504	2287	6	0
+Maywood	2879	2157	7	0
+Mazon	2241	1580	5	0
+McLean	1314	830	5	0
+Medinah	2981	1949	5	0
+Melrose Park	2901	2143	7	0
+Mendota	2547	882	6	0
+Merrionette Park	2684	2300	5	0
+Metamora	1791	639	6	0
+Midlothian	2625	2282	6	0
+Milford	1628	2304	5	0
+Milledgeville	2963	225	5	0
+Millington	2563	1402	4	0
+Minier	1434	687	5	0
+Minonk	1904	965	5	0
+Minooka	2455	1738	6	0
+Mokena	2526	2111	7	0
+Momence	2167	2337	5	0
+Monee	2420	2258	6	0
+Montgomery	2731	1654	7	0
+Monticello	1028	1427	6	0
+Morris	2357	1579	6	0
+Morrison	2810	35	6	0
+Morton	1613	541	6	0
+Mount Pulaski	1011	718	5	0
+Naperville	2786	1853	8	0
+New Lenox	2512	2034	7	0
+Newark	2537	1417	5	0
+Normal	1514	1009	7	0
+Norridge	2963	2173	6	0
+North Aurora	2806	1673	6	0
+North Pekin	1615	378	5	0
+North Peoria	1718	416	8	0
+North Riverside	2843	2177	6	0
+Northlake	2917	2104	6	0
+Oak Brook	2833	2071	6	0
+Oak Forest	2603	2256	7	0
+Oak Lawn	2711	2242	7	0
+Oak Park	2885	2216	7	0
+Oakbrook Terrace	2850	2035	5	0
+Oakwood	1116	2222	5	0
+Odell	2004	1475	5	0
+Ogden	1114	2044	5	0
+Oglesby	2295	940	5	0
+Olympia Fields	2513	2326	6	0
+Onarga	1715	1994	5	0
+Orland Hills	2585	2157	6	0
+Orland Park	2630	2146	7	0
+Oswego	2683	1649	7	0
+Ottawa	2346	1157	6	0
+Palmyra	2852	422	5	0
+Palos Heights	2668	2204	6	0
+Palos Hills	2697	2183	6	0
+Palos Park	2667	2170	6	0
+Park Forest	2491	2326	7	0
+Paw Paw	2689	1019	5	0
+Paxton	1460	1905	6	0
+Pekin	1568	359	7	0
+Peoria	1694	411	8	0
+Peoria Heights	1747	426	6	0
+Peotone	2332	2215	6	0
+Peru	2328	871	6	0
+Petersburg	1012	152	5	0
+Philo	1007	1842	5	0
+Phoenix	2611	2365	5	0
+Piper City	1757	1809	5	0
+Plainfield	2627	1796	7	0
+Plano	2663	1463	6	0
+Pleasant Hill	1613	1253	5	0
+Polo	2986	421	5	0
+Pontiac	1881	1370	6	0
+Posen	2632	2319	6	0
+Potomac	1305	2199	5	0
+Preston Heights	2492	1918	5	0
+Princeton	2368	535	6	0
+Princeville	1930	242	5	0
+Prophetstown	2671	64	5	0
+Rankin	1465	2104	4	0
+Rantoul	1308	1844	6	0
+Richmond	1361	631	5	0
+Richton Park	2484	2297	6	0
+River Forest	2898	2186	6	0
+River Grove	2926	2164	6	0
+Riverdale	2633	2367	6	0
+Riverside	2835	2177	6	0
+Roanoke	1796	803	5	0
+Robbins	2644	2296	6	0
+Rochelle	2924	931	6	0
+Rock Falls	2780	311	6	0
+Rockdale	2506	1885	5	0
+Rome	1883	497	5	0
+Romeoville	2648	1910	7	0
+Roselle	2985	1920	7	0
+Rosemont	2995	2115	6	0
+Rossville	1379	2331	5	0
+Saint Anne	2025	2286	5	0
+St. Charles	2914	1691	7	0
+Saint Joseph	1112	1958	6	0
+San Jose	1306	397	4	0
+Sandwich	2646	1378	6	0
+Sauk Village	2488	2432	6	0
+Savoy	1055	1748	6	0
+Saybrook	1427	1474	4	0
+Schiller Park	2956	2129	6	0
+Seneca	2311	1390	5	0
+Shabbona	2768	1123	5	0
+Sheffield	2358	263	5	0
+Sheldon	1769	2436	5	0
+Sheridan	2530	1320	5	0
+Shorewood	2520	1798	6	0
+Sidney	1025	1927	5	0
+Somonauk	2634	1319	5	0
+South Chicago Heights	2481	2362	6	0
+South Elgin	2994	1708	7	0
+South Holland	2601	2393	7	0
+South Pekin	1494	348	5	0
+South Wilmington	2173	1723	4	0
+Spring Valley	2328	800	6	0
+Stanford	1435	782	4	0
+Steger	2470	2364	6	0
+Sterling	2789	304	6	0
+Stickney	2821	2217	6	0
+Stone Park	2906	2116	6	0
+Streator	2121	1165	6	0
+Sugar Grove	2761	1556	6	0
+Summit	2788	2190	6	0
+Sun River Terrace	2127	2264	4	0
+Sycamore	2989	1313	6	0
+Tampico	2630	214	5	0
+Thomasboro	1242	1816	5	0
+Thornton	2568	2392	5	0
+Tilton	1095	2352	5	0
+Tinley Park	2573	2216	7	0
+Tiskilwa	2292	494	5	0
+Toluca	2002	867	5	0
+Tonica	2216	933	5	0
+Toulon	2094	135	5	0
+Tremont	1528	507	5	0
+Twin Grove	1493	920	5	0
+Urbana	1111	1793	7	0
+Utica	2341	990	5	0
+Villa Park	2890	2011	7	0
+Walnut	2557	407	5	0
+Wapella	1220	1038	4	0
+Warrenville	2818	1827	6	0
+Wasco	2938	1595	7	0
+Washburn	1919	709	5	0
+Washington	1704	593	6	0
+Waterman	2772	1226	5	0
+Watseka	1776	2264	6	0
+Wayne	2951	1758	5	0
+Wenona	2053	950	5	0
+West Chicago	2885	1796	7	0
+West Peoria	1693	372	6	0
+Westchester	2851	2118	6	0
+Western Springs	2810	2099	6	0
+Westmont	2796	2024	7	0
+Westville	1042	2361	5	0
+Wheaton	2866	1893	7	0
+Willow Springs	2741	2140	6	0
+Willowbrook	2770	2064	6	0
+Willowbrook	2458	2464	5	0
+Wilmington	2308	1853	6	0
+Winfield	2862	1839	6	0
+Wood Dale	2963	2021	6	0
+Woodridge	2747	1950	7	0
+Worth	2690	2203	6	0
+Wyanet	2365	416	5	0
+Wyoming	2062	227	5	0
+Yorkville	2641	1553	6	0
+Aberdeen	2439	2889	5	1
+Attica	1294	2751	5	1
+Boswell	1521	2622	5	1
+Brook	1866	2636	5	1
+Burns Harbor	2626	2867	5	1
+Cedar Lake	2365	2559	6	1
+Chesterton	2611	2936	6	1
+Covington	1142	2605	5	1
+Crown Point	2417	2635	7	1
+DeMotte	2195	2801	6	1
+Dyer	2494	2478	6	1
+East Chicago	2639	2545	7	1
+Fowler	1617	2679	5	1
+Gary	2593	2654	7	1
+Goodland	1763	2706	5	1
+Griffith	2528	2576	6	1
+Hammond	2583	2500	7	1
+Hebron	2319	2800	5	1
+Highland	2554	2548	7	1
+Hillsboro	1109	2814	4	1
+Hobart	2532	2745	7	1
+Kentland	1770	2555	5	1
+Kouts	2317	2974	5	1
+Lake Dalecarlia	2331	2605	5	1
+Lake Station	2575	2761	6	1
+Lake Village	2138	2551	5	1
+Lakes of the Four Seasons	2410	2787	6	1
+Lowell	2291	2579	6	1
+Merrillville	2483	2667	7	1
+Morocco	1946	2547	5	1
+Munster	2564	2487	7	1
+New Chicago	2558	2726	5	1
+Ogden Dunes	2623	2808	5	1
+Otterbein	1491	2904	5	1
+Oxford	1520	2752	5	1
+Portage	2576	2824	7	1
+Porter	2616	2926	6	1
+Remington	1761	2849	5	1
+Rensselaer	1937	2849	6	1
+Roselawn	2162	2716	6	1
+Saint John	2450	2530	6	1
+Schererville	2479	2545	7	1
+Shelby	2195	2652	4	1
+South Haven	2542	2863	6	1
+Valparaiso	2473	2939	7	1
+Veedersburg	1113	2737	5	1
+Waynetown	1088	2940	5	1
+West Lebanon	1270	2613	4	1
+Westpoint	1345	2957	4	1
+Wheatfield	2193	2944	5	1
+Whiting	2680	2506	6	1
+Williamsport	1288	2706	5	1
+Winfield	2405	2725	6	1
+Wolcott	1758	2958	5	1
+Village of Campton Hills	2937	1603	6	0
+Shorewood Forest	2463	2855	5	1
+Limestone	2132	2032	5	0
+Lake Holiday	2613	1328	6	0
+Prestbury	2783	1582	5	0
+Lake Camelot	1631	258	5	0
+Heritage Lake	1547	674	5	0
+Lake Petersburg	984	138	5	0

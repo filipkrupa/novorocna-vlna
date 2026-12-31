@@ -1,0 +1,67 @@
+Central Ethiopia Regional State	Oromiya	Sidama Region	South Ethiopia Regional State	South West Ethiopia Peoples' Region
+Ziway	1933	2717	7	1
+Yirga Ch’efē	167	2200	7	3
+Yirga ‘Alem	750	2417	7	2
+Wendo	600	2417	7	2
+Wenago	317	2267	7	3
+Welk’īt’ē	2283	1783	7	0
+Waka	1067	1167	7	4
+Tulu Bolo	2667	2217	7	1
+Tarch’a Sodo	1151	1172	7	4
+Suntu	2100	950	7	1
+Shonē	1133	1950	7	0
+Shashamane	1200	2600	8	1
+Sebeta	2917	2617	8	1
+Mek’ī	2150	2817	7	1
+Leku	873	2444	7	2
+Kuyera	1300	2650	7	1
+K’olīto	1317	2083	7	0
+Kofelē	1067	2783	7	1
+Kele	83	2033	7	1
+Jimma	1673	834	8	1
+Insēno	2067	2467	7	0
+Hosa’ina	1550	1854	8	0
+Hāgere Selam	483	2517	6	2
+Hāgere Hiywet	2983	1850	7	1
+Hadero	1200	1667	7	0
+Waliso	2534	1965	7	1
+Gīmbīcho	1450	1633	7	0
+Gasuba	717	1567	7	3
+Felege Neway	300	883	7	3
+Duramē	1233	1883	7	0
+Dīla	417	2317	8	3
+Dēra	2400	2850	7	1
+Bishoftu	2752	2978	8	1
+Ciro	1833	2233	7	0
+Ch’iko	583	2333	7	2
+Ch’ench’a	250	1567	7	3
+Butajīra	2117	2367	7	0
+Bonga	1289	242	7	4
+Bodītī	967	1867	7	3
+Bale Hawassa	919	1529	7	3
+Bedēsa	833	2083	7	3
+Bedelē	2456	353	7	1
+Awasa	1062	2476	8	2
+Āreka	1067	1700	7	3
+Arba Minch	33	1550	8	3
+‘Alem T’ēna	2300	2950	7	1
+Āgaro	1850	650	7	1
+Sodo	860	1762	8	3
+Arsi Negele	1355	2675	7	1
+Guder	2971	1761	7	1
+Shinshicho	1206	1778	7	0
+Worabe	1853	2185	7	0
+Damboya	1348	1951	7	0
+Dimtu	930	2125	7	3
+Badessa	877	1936	7	3
+Bombe	1138	1582	6	3
+Gununo	925	1653	7	3
+Halale	752	1342	0	3
+Baqulo Sanyo	831	1621	0	3
+Lasho	785	1473	0	3
+Tebela	706	1770	6	3
+Paracho	662	1838	0	3
+Hobicha Bada	765	1875	0	3
+Shanto	1024	1861	6	3
+Bitana	966	2034	0	3
+Selamber	478	1462	0	3

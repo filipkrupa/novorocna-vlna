@@ -1,0 +1,92 @@
+Arizona	Chihuahua	New Mexico	Sonora
+Villa Hidalgo	162	1679	5	3
+Miguel Hidalgo	1146	355	4	3
+Pancho Villa	802	2355	5	1
+Tres Álamos	825	2702	4	1
+El Tasicuri	665	68	4	3
+San Ignacio	697	78	5	3
+Ojo de Agua	33	1211	4	3
+Santa Cruz	1233	404	5	3
+Nacozari Viejo	400	1350	6	3
+Nacozari de García	375	1312	6	3
+Naco	1326	1054	6	3
+Magdalena de Kino	627	38	7	3
+Los Hoyos	124	1218	5	3
+Colonia Juárez	309	2924	5	1
+Janos	889	2807	5	1
+Imuris	790	154	6	3
+Huachinera	210	2041	5	3
+Nogales	1309	58	8	3
+Fronteras	897	1440	5	3
+Fernández Leal	850	2715	5	1
+Esqueda	727	1412	6	3
+Monte Verde	913	2286	5	1
+Cucurpe	331	295	4	3
+Cíbuta	1061	102	4	3
+Cananea	984	702	7	3
+Campo Carretero	771	145	5	3
+Bavispe	480	2059	4	3
+Banámichi	8	785	5	3
+Bacoachi	630	1033	5	3
+Bacerac	356	2069	5	3
+Arizpe	337	834	5	3
+Agua Prieta	1322	1457	7	3
+La Mesa	1160	26	5	3
+Centro de Readaptación Social Nuevo	1184	32	5	3
+El Crucero	773	128	4	3
+La Estación	777	128	4	3
+Francisco Miguel Cárdenas Valdez (Mascareñas)	1275	206	4	3
+York	2911	1805	4	0
+Bisbee	1448	1072	6	0
+Cactus Flat	2758	1284	5	0
+Casas Adobes	2323	5	7	0
+Catalina	2506	79	6	0
+Catalina Foothills	2298	81	7	0
+Central	2868	1207	4	0
+Corona de Tucson	1965	224	6	0
+Douglas	1345	1455	6	0
+Dudleyville	2919	271	5	0
+Duncan	2721	1895	5	0
+East Sahuarita	1943	72	5	0
+Green Valley	1854	6	7	0
+Huachuca City	1628	666	5	0
+Littletown	2130	127	5	0
+Mammoth	2723	359	5	0
+Mescal	1990	565	5	0
+Miracle Valley	1379	847	4	0
+Naco	1335	1052	5	0
+Nogales	1340	66	7	0
+Oracle	2611	229	5	0
+Oro Valley	2391	34	7	0
+Patagonia	1540	244	5	0
+Pima	2897	1172	5	0
+Pimaco Two	1951	547	4	0
+Pirtleville	1357	1436	5	0
+Rio Rico	1471	24	6	0
+Safford	2834	1292	6	0
+Sahuarita	1958	44	7	0
+Saint David	1904	786	5	0
+San Jose	2820	1408	4	0
+San Manuel	2600	369	5	0
+Sierra Vista	1555	696	7	0
+Sonoita	1680	343	5	0
+South Tucson	2200	32	6	0
+Summit	2067	49	6	0
+Swift Trail Junction	2730	1286	5	0
+Tanque Verde	2252	263	6	0
+Thatcher	2849	1241	6	0
+Tombstone	1713	932	5	0
+Tucson	2222	74	9	0
+Vail	2048	288	6	0
+Whetstone	1693	650	5	0
+Willcox	2253	1168	5	0
+Arenas Valley	2780	2808	5	2
+Bayard	2762	2869	5	2
+Hurley	2699	2868	5	2
+Lordsburg	2350	2291	5	2
+Santa Clara	2780	2850	5	2
+Silver City	2770	2720	6	2
+Tyrone	2710	2698	4	2
+Benson	1968	705	6	0
+Saddlebrooke	2539	99	6	0
+Sierra Vista Southeast	1454	784	6	0

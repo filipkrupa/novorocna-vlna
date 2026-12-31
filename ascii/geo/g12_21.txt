@@ -1,0 +1,33 @@
+Faryab	Jowzjan	Lebap	Qashqadaryo	Sar-e Pol Province
+Shibirghān	668	2753	7	1
+Şayād	135	2830	0	4
+Sar-e Pul	215	2932	7	4
+Qurghān	919	2065	0	0
+Khwājah Dū Kōh	829	2624	0	1
+Chahār Bāgh	1001	2224	0	0
+Khamyāb	1528	2758	0	1
+Fayẕābād	291	1862	0	0
+Dowlatābād	433	1921	0	0
+Andkhoy	953	2124	7	0
+Qaram Qōl	830	2043	0	0
+Tallymerjen	2157	2503	5	2
+Saýat	2784	880	6	2
+Mekan	2273	1579	5	2
+Hojambaz	2116	2003	6	2
+Halaç	2072	1879	7	2
+Kerkiçi	1851	2243	6	2
+Kerki	1841	2206	7	2
+Karabekaul	2485	1151	6	2
+Dostluk	1745	2338	6	2
+Burdalyk	2453	1375	6	2
+Astanababa	1902	2125	6	2
+Gyzylgaýa	2796	917	6	2
+Döwletli	2011	2568	6	2
+Zynhary	2110	1745	5	2
+Nishon Tumani	2694	2675	6	3
+Mug‘lon Shahar	2919	2412	0	3
+Qarshi	2861	2789	8	3
+Yangi Mirishkor	2851	2278	0	3
+Beshkent	2821	2653	6	3
+Beshkent Shahri	2811	2642	0	3
+Yangi-Nishon Shahri	2645	2690	0	3

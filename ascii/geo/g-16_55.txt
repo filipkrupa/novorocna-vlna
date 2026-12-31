@@ -1,0 +1,3 @@
+Southland
+Tuatapere	1867	2683	4	0
+Te Anau	2583	2717	5	0

@@ -1,0 +1,8 @@
+Arno Atoll	Aur Atoll	Majuro Atoll	Maloelap Atoll	Mili Atoll
+Majuro	1090	380	7	2
+Taroa	2706	227	0	3
+Laura	1147	37	5	2
+Aur	2150	169	4	1
+Arno	1067	554	5	0
+Mili	82	735	5	4
+Dalap-Uliga-Dorrit	1087	377	7	2

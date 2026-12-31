@@ -1,0 +1,18 @@
+Central Province	Copperbelt	Haut-Katanga
+Mokambo	2572	1347	7	2
+Ndola	2041	1637	9	1
+Mumbwa	17	62	7	0
+Mufulira	2450	1241	8	1
+Mpongwe	1491	1155	7	1
+Mkushi	1380	2394	7	0
+Luanshya	1863	1417	8	1
+Kitwe	2198	1213	9	1
+Kapiri Mposhi	1029	1670	7	0
+Kalulushi	2158	1095	8	1
+Kabwe	553	1446	8	0
+Ibenga	1633	1433	6	1
+Chingola	2471	884	8	1
+Chililabombwe	2635	823	8	1
+Chibombo	343	1071	6	0
+Chambishi	2368	1054	7	1
+Mapalo	2063	1672	7	1

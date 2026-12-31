@@ -1,0 +1,11 @@
+Karelia	North Karelia
+Lieksa	317	17	6	1
+Yushkozero	1751	2108	5	0
+Sukkozero	170	2344	5	0
+Pyaozerskiy	2769	1089	5	0
+Muyezerskiy	958	1987	6	0
+Ledmozero	1254	2028	5	0
+Kostomuksha	1571	577	7	0
+Kalevala	2199	1190	6	0
+Gimoly	40	2316	4	0
+Borovoy	1612	2250	5	0

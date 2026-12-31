@@ -1,0 +1,22 @@
+Arkhangelskaya	Kirov Oblast	Vologda Oblast
+Vychegodskiy	1247	1898	6	0
+Verkhnyaya Toyma	2237	4	6	0
+Velikiy Ustyug	762	1314	7	2
+Udimskiy	1142	914	5	0
+Sol’vychegodsk	1330	1916	5	0
+Shipitsyno	1281	1521	6	0
+Privodino	1076	1502	5	0
+Podosinovets	276	2072	6	1
+Pinyug	251	2784	5	1
+Luza	626	2264	6	1
+Lal’sk	741	2586	6	1
+Krasnoborsk	1558	934	6	0
+Krasavino	962	1483	6	2
+Kotlas	1257	1654	7	0
+Koryazhma	1312	2148	7	0
+Khristoforovo	899	2253	5	1
+Kharitonovo	1401	2498	5	0
+Il’insko-Podomskoye	1120	2976	5	0
+Dvinskoy	2152	118	5	0
+Dem’yanovo	351	2084	6	1
+Cheremushskiy	1273	2264	5	0

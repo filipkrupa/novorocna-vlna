@@ -1,0 +1,6 @@
+California
+Bodega Bay	2333	2952	5	0
+Cloverdale	2805	2983	6	0
+Hopland	2973	2884	5	0
+Monte Rio	2465	2991	5	0
+Sea Ranch	2715	2546	5	0

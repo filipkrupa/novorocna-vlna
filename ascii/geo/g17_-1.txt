@@ -1,0 +1,2829 @@
+England	Wales
+Zeals	86	688	4	0
+Yoxall	1767	1209	5	0
+Youlgreave	2174	1310	5	0
+York	2958	1917	8	0
+Yelvertoft	1373	1878	5	0
+Yeadon	2864	1313	7	0
+Yazor	1117	133	0	0
+Yaxley	1518	2741	6	0
+Yatton Keynell	486	807	5	0
+Yatton	967	467	0	0
+Yatton	388	176	6	0
+Yate	541	582	7	0
+Yarnton	804	1689	5	0
+Yardley Hastings	1206	2265	5	0
+Wymondham	1760	2259	4	0
+Wymeswold	1805	1887	5	0
+Wybunbury	2045	548	5	0
+Wroxall	1338	1331	5	0
+Wroughton	524	1204	6	0
+Wrington	362	237	5	0
+Wrexham	2047	9	7	1
+Wrestlingworth	1110	2837	4	0
+Wrea Green	2777	84	5	0
+Wrawby	2567	2538	5	0
+Wragby	2283	2700	5	0
+Wotton-under-Edge	632	655	6	0
+Worton	316	959	4	0
+Wortley	2483	1467	0	0
+Worminghall	770	1926	4	0
+Worlaby	2611	2533	4	0
+Worksop	2302	1876	7	0
+Worcester Park	380	2756	6	0
+Worcester	1189	780	8	0
+Royal Wootton Bassett	542	1096	6	0
+Wootton	2630	2647	4	0
+Wootton	1095	2465	6	0
+Woore	1977	598	4	0
+Woolton	2374	130	6	0
+Woolley	2613	1485	4	0
+Woolaston	699	412	5	0
+Wookey	210	308	5	0
+Woodstock	849	1649	5	0
+Woodsetts	2348	1828	5	0
+Woodplumpton	2807	241	4	0
+Woodley	450	2117	0	0
+Woodhall Spa	2152	2785	6	0
+Wood Green	600	2883	7	0
+Woodford	1382	2419	5	0
+Woodford	117	1167	0	0
+Woodcote	1733	667	5	0
+Woodborough	339	1160	4	0
+Wooburn	579	2307	6	0
+Wombwell	2522	1603	6	0
+Wombourne	1533	817	6	0
+Wolvey	1486	1631	5	0
+Wolverhampton	1585	877	8	0
+Wolston	1377	1605	5	0
+Wollaston	1258	2330	5	0
+Wold Newton	2450	2867	0	0
+Woldingham	285	2966	5	0
+Wokingham	411	2164	7	0
+Woking	319	2441	8	0
+Woburn Sands	1016	2350	6	0
+Woburn	989	2381	5	0
+Wittering	1607	2560	5	0
+Witney	784	1515	7	0
+Witley	150	2352	6	0
+Withington	1717	400	0	0
+Withington	1100	367	0	0
+Wistow	1412	2878	4	0
+Wisborough Green	23	2494	5	0
+Wirksworth	2082	1426	6	0
+Winwick	2433	400	5	0
+Winthorpe	2100	2217	4	0
+Winterton	2655	2401	6	0
+Winteringham	2687	2408	5	0
+Winterbourne Stoke	167	1102	0	0
+Winterbourne	446	1653	5	0
+Winster	2142	1357	4	0
+Winslow	943	2119	6	0
+Winsford	2191	476	7	0
+Winnersh	427	2120	0	0
+Wingrave	865	2258	5	0
+Wingfield	313	740	0	0
+Wingerworth	2202	1566	6	0
+Wing	1618	2317	0	0
+Wing	895	2280	5	0
+Winford	383	339	5	0
+Windsor	483	2400	7	0
+Windlesham	365	2345	6	0
+Winchester	65	1681	7	0
+Winchcombe	954	1036	6	0
+Wincanton	57	594	6	0
+Wilton	79	1138	5	0
+Wilstead	1081	2551	5	0
+Wilsford	300	1150	0	0
+Wilsden	2821	1140	6	0
+Wilmslow	2328	769	7	0
+Wilmcote	1221	1235	5	0
+Willoughby on the Wolds	1822	1945	4	0
+Willington	1134	2628	5	0
+Willingham	2350	2317	5	0
+Willesden	533	2767	7	0
+Willerby	2761	2558	0	0
+Willenhall	1585	941	7	0
+Willaston	2295	3	5	0
+Willaston	2067	517	5	0
+Wilden	1183	2604	0	0
+Wilberfoss	2949	2111	5	0
+Wilbarston	1486	2197	5	0
+Wigston Magna	1581	1908	7	0
+Wigmore	1315	142	5	0
+Wigginton	783	2361	5	0
+Wigan	2543	363	8	0
+Widnes	2362	266	7	0
+Wickwar	594	600	5	0
+Wickham	443	1568	5	0
+Wick	453	576	5	0
+Whyteleafe	308	2916	5	0
+Whitworth	2656	823	6	0
+Whitwell	2283	1783	6	0
+Whitton	2700	2367	0	0
+Whittlesey	1558	2870	6	0
+Whittlebury	1090	2008	4	0
+Whittington	1674	1239	5	0
+White Waltham	492	2228	4	0
+Whiteparish	10	1351	5	0
+Whitefield	2550	700	7	0
+Whitchurch	1967	317	6	0
+Whitchurch	882	2162	5	0
+Whitchurch	850	350	0	0
+Whitchurch	406	437	0	0
+Whiston	2409	1685	0	0
+Whetstone	1567	1817	6	0
+Wheldrake	2896	2037	5	0
+Wheaton Aston	1711	779	5	0
+Wheatley	747	1861	6	0
+Wheathampstead	811	2706	6	0
+Whaplode	1799	2964	5	0
+Whalley	2822	593	6	0
+Whaley Bridge	2330	1017	6	0
+Whaddon	1101	2966	0	0
+Whaddon	1000	2172	4	0
+Weyhill	219	1450	4	0
+Weybridge	372	2540	7	0
+Wetherby	2928	1613	6	0
+Westwood	335	720	5	0
+West Wickham	367	2983	6	0
+West Stockwith	2443	2186	4	0
+West Pennard	141	353	4	0
+Westonzoyland	109	72	5	0
+Weston upon Trent	1848	1599	5	0
+Weston Underwood	1146	2261	0	0
+Weston under Penyard	908	463	4	0
+Weston Turville	792	2242	5	0
+Weston-super-Mare	346	23	7	0
+Weston on the Green	864	1771	4	0
+Westoning	981	2503	5	0
+Weston	2067	600	5	0
+West Molesey	400	2620	6	0
+City of Westminster	498	2864	8	0
+West Meon	12	1912	5	0
+Westhoughton	2549	475	7	0
+West Horsley	260	2544	5	0
+Westhead	2563	156	5	0
+West Hallam	1971	1642	6	0
+West Haddon	1342	1922	5	0
+West Felton	1825	26	5	0
+Westerleigh	516	566	4	0
+West Drayton	500	2533	6	0
+West Derby	2433	90	6	0
+Westcott	224	2628	5	0
+West Clandon	261	2497	6	0
+West Byfleet	338	2494	6	0
+West Butterwick	2542	2258	5	0
+Westbury	1679	46	4	0
+Westbury	260	812	6	0
+Westbury-sub-Mendip	236	283	5	0
+West Bromwich	1519	1006	8	0
+West Bridgford	1930	1875	7	0
+Weobley	1160	125	5	0
+Wentworth	2478	1585	4	0
+Wendover	762	2260	6	0
+Wembley	552	2703	7	0
+Wem	1858	282	6	0
+Welwyn Garden City	802	2793	7	0
+Welwyn	833	2786	5	0
+Welton	2732	2448	0	0
+Wells	208	351	6	0
+Wellow	324	626	4	0
+Wellington	1700	483	7	0
+Wellington	1129	258	0	0
+Wellingborough	1303	2306	7	0
+Wellesbourne Mountford	1192	1390	6	0
+Wellesbourne	1197	1409	6	0
+Welland	1058	701	5	0
+Welford	1417	1941	5	0
+Welford	457	1589	0	0
+Welbourn	2076	2441	4	0
+Weeton	2822	61	4	0
+Weedon Bec	1230	1916	5	0
+Wednesfield	1596	915	7	0
+Wednesbury	1551	976	7	0
+Wedmore	227	188	5	0
+Weaverham	2260	427	6	0
+Wawne	2817	2652	5	0
+Waverton	2167	200	0	0
+Wavendon	1025	2326	0	0
+Watton at Stone	858	2886	5	0
+Watton	2933	2550	6	0
+Watlington	643	1996	5	0
+Wath upon Dearne	2503	1654	6	0
+Watford	655	2604	8	0
+Water Orton	1516	1260	5	0
+Washingborough	2224	2525	6	0
+Warwick	1283	1417	7	0
+Warton	2750	107	5	0
+Warsop	2214	1849	6	0
+Warrington	2393	420	8	0
+Warrington	1184	2312	0	0
+Warnham	91	2652	5	0
+Warmley	460	522	5	0
+Warminster	204	821	6	0
+Warlingham	310	2942	6	0
+Wargrave	501	2134	6	0
+Warfield	442	2272	0	0
+Ware	811	2971	6	0
+Wardle	2650	867	6	0
+Wardington	1114	1715	4	0
+Warboys	1404	2921	6	0
+Warborough	639	1863	5	0
+Wantage	588	1574	6	0
+Wansford	1579	2580	4	0
+Wandsworth	458	2792	0	0
+Wanborough	543	1302	5	0
+Walton upon Trent	1759	1325	5	0
+Walton-on-Thames	387	2587	7	0
+Walton	1478	1875	4	0
+Walthamstow	591	2979	8	0
+Waltham St Lawrence	485	2193	4	0
+Waltham on the Wolds	1817	2192	5	0
+Waltham Cross	686	2964	6	0
+Waltham Abbey	687	2996	7	0
+Waltham	2517	2900	6	0
+Walsden	2694	900	5	0
+Walsall	1585	1016	8	0
+Wallington	364	2846	7	0
+Wallingford	600	1875	6	0
+Walkington	2819	2510	5	0
+Walkern	919	2872	5	0
+Walkeringham	2426	2156	4	0
+Walkden	2517	600	7	0
+Walgrave	1340	2175	5	0
+Walford	883	400	0	0
+Wales	2341	1718	6	0
+Walcott	2095	2687	4	0
+Wakefield	2683	1502	8	0
+Wadworth	2467	1857	5	0
+Waddington	2890	585	5	0
+Waddington	2167	2467	6	0
+Waddingham	2453	2480	4	0
+Waddesdon	847	2079	5	0
+Wacton	1217	433	0	0
+Vernham Dean	307	1488	4	0
+Uxbridge	549	2518	7	0
+Uttoxeter	1898	1135	6	0
+Usk	703	97	5	1
+Urmston	2449	646	7	0
+Urchfont	312	1057	5	0
+Upton upon Severn	1063	782	5	0
+Upton Scudamore	230	807	4	0
+Upton	2615	1713	6	0
+Upton	1591	2631	0	0
+Uppingham	1588	2277	6	0
+Upper Poppleton	2979	1848	5	0
+Upper Langwith	2229	1793	5	0
+Upper Heyford	936	1745	5	0
+Undy	575	185	6	1
+Ulrome	2992	2770	4	0
+Ulley	2382	1698	0	0
+Ullesthorpe	1484	1747	5	0
+Ulleskelf	2854	1787	4	0
+Uley	684	694	5	0
+Ulceby	2617	2667	5	0
+Ufford	1624	2616	0	0
+Uffington	603	1440	5	0
+Tytherington	593	520	4	0
+Tyldesley	2514	532	7	0
+Tyberton	1045	96	0	0
+Twyford	475	2140	6	0
+Twickenham	445	2662	0	0
+Tuxford	2230	2107	5	0
+Turvey	1163	2375	5	0
+Turners Hill	103	2915	5	0
+Turnastone	1024	52	0	0
+Trowbridge	319	791	7	0
+Tring	795	2342	6	0
+Treeton	2386	1648	5	0
+Trafford Park	2469	688	5	0
+Towcester	1134	2009	6	0
+Tottington	2613	659	6	0
+Totternhoe	886	2427	5	0
+Totteridge	633	2800	6	0
+Tottenham	604	2932	8	0
+Toton	1908	1742	6	0
+Tong	1667	700	0	0
+Toft	1187	2988	4	0
+Todwick	2354	1743	5	0
+Todmorden	2714	903	6	0
+Toddington	949	2467	6	0
+Tiverton	2133	333	0	0
+Titchmarsh	1407	2502	4	0
+Tisbury	63	919	5	0
+Tipton	1530	932	7	0
+Tinwell	1646	2485	0	0
+Tingewick	990	1952	5	0
+Timsbury	324	521	5	0
+Timperley	2400	667	6	0
+Timberland	2112	2671	4	0
+Tilston	2057	191	4	0
+Tilstock	1936	316	5	0
+Tilehurst	456	1956	0	0
+Tideswell	2278	1227	5	0
+Tickton	2862	2617	5	0
+Ticknall	1812	1522	4	0
+Tickhill	2432	1891	6	0
+Tickencote	1675	2463	0	0
+Tibshelf	2144	1659	6	0
+Tibberton	1778	527	4	0
+Thurleigh	1215	2536	4	0
+Thurlby	1739	2621	5	0
+Thurcaston	1692	1841	5	0
+Thundridge	836	2965	4	0
+Thruxton	1000	183	0	0
+Thrapston	1397	2461	6	0
+Thorpe	406	2464	6	0
+Thorp Arch	2916	1680	5	0
+Thornton Heath	399	2901	6	0
+Thornton	2900	2150	0	0
+Thornton	2790	1148	6	0
+Thornton	2500	0	0	0
+Thornton	1665	1687	5	0
+Thornhaugh	1593	2576	0	0
+Thorngumbald	2721	2828	5	0
+Thorney	1621	2892	5	0
+Thorner	2861	1573	5	0
+Thorne	2611	2037	6	0
+Thornbury	1233	450	0	0
+Thornbury	609	480	6	0
+Thornborough	997	2082	4	0
+Thimbleby	2213	2856	0	0
+Theale	437	1923	5	0
+Thatcham	404	1740	7	0
+Thames Ditton	390	2661	6	0
+Thame	748	2024	6	0
+Tewkesbury	992	840	7	0
+Tewin	817	2844	5	0
+Tetsworth	710	1994	4	0
+Tetney	2492	2979	5	0
+Tetbury	639	838	6	0
+Tenbury Wells	1311	404	6	0
+Tempsford	1171	2704	4	0
+Teddington	422	2669	6	0
+Tattenhall	2122	233	5	0
+Tarvin	2197	235	5	0
+Tarporley	2159	331	5	0
+Tarleton	2680	170	6	0
+Taplow	533	2313	5	0
+Tansley	2132	1481	5	0
+Tamworth	1634	1304	7	0
+Tadworth	292	2764	6	0
+Tadmarton	1038	1569	4	0
+Tadley	350	1872	6	0
+Tadcaster	2883	1737	6	0
+Tackley	881	1693	5	0
+Sywell	1299	2203	5	0
+Syston	1683	1933	6	0
+Syresham	1068	1918	4	0
+Swinton	2500	650	7	0
+Swinford	1410	1835	4	0
+Swineshead	1945	2841	5	0
+Swineshead	1280	2550	0	0
+Swinefleet	2691	2165	5	0
+Swindon	924	902	0	0
+Swindon	558	1219	8	0
+Swillington	2768	1582	5	0
+Swavesey	1302	2995	5	0
+Swallowfield	379	2042	0	0
+Swadlincote	1774	1443	7	0
+Sutton upon Derwent	2913	2075	4	0
+Sutton Scotney	154	1663	5	0
+Sutton on Trent	2184	2189	5	0
+Sutton in Ashfield	2125	1739	7	0
+Sutton Courtenay	641	1723	5	0
+Sutton Coldfield	1567	1183	8	0
+Sutton Bonington	1821	1750	5	0
+Sutton Benger	507	920	5	0
+Sutton	1100	317	0	0
+Sutton	1111	2786	0	0
+Sutton	350	2800	8	0
+Sutterton	1903	2908	5	0
+Sunninghill	401	2344	6	0
+Sunningdale	399	2371	0	0
+Sunk Island	2652	2916	0	0
+Sunbury-on-Thames	404	2582	7	0
+Sudbury	555	2676	6	0
+Sudbrooke	2267	2550	5	0
+Styrrup	2409	1911	5	0
+Studley	1270	1108	6	0
+Stroud	750	800	7	0
+Stretton	2333	433	0	0
+Stretford	2450	683	7	0
+Streetly	1583	1117	6	0
+Street	125	260	6	0
+Streatley	946	2556	4	0
+Streatley	523	1851	5	0
+Streatham	429	2868	7	0
+Stratton-on-the-Fosse	253	508	5	0
+Stratford-upon-Avon	1192	1293	7	0
+Stratfield Mortimer	373	1965	5	0
+Stow on the Wold	930	1276	5	0
+Stourport-on-Severn	1340	720	7	0
+Stourbridge	1456	857	7	0
+Stotfold	1016	2768	6	0
+Stony Stratford	1057	2147	0	0
+Stoney Stanton	1548	1721	6	0
+Stonesfield	851	1570	5	0
+Stonehouse	750	717	6	0
+Stone	1906	846	6	0
+Stone	1367	800	5	0
+Stone	802	2130	5	0
+Stondon	1002	2681	0	0
+Stoke upon Tern	1850	467	0	0
+Stoke Prior	1300	920	5	0
+Stoke Poges	544	2411	6	0
+Stoke-on-Trent	2004	815	8	0
+Stokenchurch	658	2103	6	0
+Stoke Hammond	957	2281	5	0
+Stoke Goldington	1131	2222	4	0
+Stoke Golding	1571	1589	5	0
+Stoke Gifford	517	459	6	0
+Stoke	2250	133	0	0
+Stockton	1272	1639	5	0
+Stocksbridge	2482	1406	6	0
+Stockport	2410	842	8	0
+Stockbridge	114	1512	5	0
+Stilton	1488	2711	5	0
+Stewkley	927	2236	5	0
+Stevington	1168	2445	4	0
+Steventon	625	1679	5	0
+Stevenage	902	2797	7	0
+Steppingley	1008	2471	0	0
+Stepney	517	2957	6	0
+Steeton	2883	1050	6	0
+Steeple Morden	1066	2875	5	0
+Steeple Claydon	936	2017	5	0
+Steeple Aston	927	1689	5	0
+Steeple Ashton	310	865	5	0
+Steep	23	2058	5	0
+Staveley	2267	1650	7	0
+Stathern	1872	2145	5	0
+Stapleford	1917	1733	6	0
+Stapleford	117	1100	0	0
+Stanwick	1332	2437	5	0
+Stanwell	454	2522	6	0
+Stanton Harcourt	749	1598	4	0
+Stanmore	617	2683	6	0
+Stanion	1475	2345	5	0
+Stanford in the Vale	640	1493	5	0
+Standon	1917	717	5	0
+Standlake	727	1576	5	0
+Stanbridge	909	2402	5	0
+Stamford Bridge	2989	2085	5	0
+Stamford	1650	2517	7	0
+Stalybridge	2484	941	7	0
+Stallingborough	2587	2815	5	0
+Stainton	2433	1833	0	0
+Stainforth	2600	1967	6	0
+Staines	431	2494	7	0
+Stainburn	2933	1383	5	0
+Stainborough	2526	1482	0	0
+Stagsden	1130	2433	4	0
+Stafford	1805	884	7	0
+Stadhampton	681	1869	4	0
+Sproatley	2794	2809	5	0
+Spratton	1324	2046	5	0
+Spofforth	2954	1552	5	0
+Speke	2341	159	7	0
+Spaldwick	1342	2656	4	0
+Spalding	1787	2849	7	0
+Sowerby Bridge	2709	1091	6	0
+South Witham	1765	2372	5	0
+South Wingfield	2096	1560	5	0
+Southwick	297	768	5	0
+Southwell	2078	2045	6	0
+Southwater	24	2648	6	0
+Tidworth	231	1337	6	0
+Southowram	2710	1168	5	0
+Southorpe	1611	2595	0	0
+South Nutfield	17	2867	5	0
+South Mimms	696	2767	5	0
+South Milford	2777	1754	5	0
+South Luffenham	1609	2388	4	0
+South Littleton	1114	1110	5	0
+South Kelsey	2470	2569	4	0
+Southill	1064	2676	0	0
+Southgate	617	2900	6	0
+South Ferriby	2676	2495	4	0
+South Elmsall	2597	1720	6	0
+South Collingham	2133	2233	5	0
+South Cerney	673	1069	5	0
+South Cave	2770	2399	6	0
+Southam	1253	1612	6	0
+Southall	509	2629	7	0
+Sonning	474	2088	5	0
+Somerton	954	1724	6	0
+Somerby	1687	2150	4	0
+Solihull	1414	1219	8	0
+Snitterfield	1237	1309	5	0
+Snaith	2691	1971	5	0
+Smethwick	1493	1033	7	0
+Smalley	1999	1605	5	0
+Slough	509	2405	8	0
+Slinfold	72	2593	5	0
+Slimbridge	731	621	5	0
+Sleaford	1998	2591	6	0
+Skipton	2961	983	6	0
+Skipsea	2977	2779	4	0
+Skidby	2789	2539	5	0
+Skelton	2725	2158	6	0
+Skelmersdale	2550	227	7	0
+Skelmanthorpe	2591	1348	6	0
+Skellingthorpe	2235	2381	5	0
+Siston	474	550	4	0
+Simpson	1017	2300	0	0
+Silverstone	1092	1974	5	0
+Silsoe	1009	2575	5	0
+Silsden	2914	1062	6	0
+Silkstone	2548	1436	5	0
+Sileby	1733	1892	6	0
+Silchester	354	1899	5	0
+Siddington	2233	767	0	0
+Shurdington	863	879	5	0
+Shrivenham	599	1345	6	0
+Shrewton	192	1097	5	0
+Shrewsbury	1710	248	7	0
+Shotwick	2239	9	0	0
+Shobdon	1251	117	4	0
+Shirley	1970	1324	4	0
+Shirley	378	2950	6	0
+Shirland	2122	1595	5	0
+Shirebrook	2203	1787	6	0
+Shipton under Wychwood	860	1402	5	0
+Shiptonthorpe	2879	2294	4	0
+Shipston on Stour	1061	1372	6	0
+Shipley	2833	1233	7	0
+Shiplake	501	2097	4	0
+Shipham	314	200	5	0
+Shinfield	405	2055	0	0
+Shillington	993	2640	5	0
+Shifnal	1670	628	6	0
+Shevington	2572	307	6	0
+Sherston	572	787	5	0
+Sherington	1112	2300	5	0
+Shere	221	2534	4	0
+Sherburn in Elmet	2795	1753	6	0
+Sherborne St John	297	1886	5	0
+Shepton Mallet	190	453	6	0
+Shepshed	1766	1710	6	0
+Shepperton	395	2551	6	0
+Shepley	2583	1283	6	0
+Shepherds Bush	505	2779	7	0
+Shenstone	1638	1159	5	0
+Shenley Church End	1025	2210	0	0
+Shenley	691	2719	6	0
+Shelley	2600	1317	6	0
+Shefford	1039	2666	6	0
+Sheffield	2383	1534	9	0
+Shawbury	1791	338	5	0
+Shaw	2567	917	5	0
+Sharpness	720	522	5	0
+Sharnford	1521	1705	5	0
+Sharnbrook	1226	2456	5	0
+Shareshill	1656	919	5	0
+Shardlow	1870	1637	4	0
+Shapwick	140	167	4	0
+Shalford	212	2430	0	0
+Shalbourne	364	1449	4	0
+Shafton	2593	1591	0	0
+Shaftesbury	5	807	6	0
+Send	289	2473	6	0
+Semington	345	852	5	0
+Sellack	950	367	0	0
+Selby	2783	1933	7	0
+Selborne	95	2060	4	0
+Seisdon	1551	763	5	0
+Seend	348	915	4	0
+Sedgeberrow	1046	1034	5	0
+Seaton Ross	2861	2187	4	0
+Seaton	1575	2332	4	0
+Seale	224	2279	0	0
+Seagrave	1751	1915	4	0
+Scunthorpe	2579	2346	7	0
+Scotter	2497	2326	5	0
+Scothern	2284	2548	5	0
+Scopwick	2109	2599	5	0
+Scholes	2823	1572	5	0
+Scawby	2538	2459	5	0
+Scarcroft	2867	1550	5	0
+Scalby	2767	2283	6	0
+Saxton	2826	1722	4	0
+Saxilby	2267	2337	6	0
+Sawtry	1440	2716	6	0
+Saughall	2226	44	5	0
+Sarratt	685	2506	5	0
+Sapcote	1537	1721	5	0
+Sandy	1129	2711	6	0
+Sandridge	781	2695	5	0
+Sandhurst	347	2213	7	0
+Sandford	332	169	5	0
+Sanderstead	336	2922	6	0
+Sandbach	2145	637	6	0
+Saltford	401	541	6	0
+Saltaire	2833	1217	6	0
+Salisbury	69	1204	7	0
+Salfords	204	2831	6	0
+Salford Priors	1158	1109	4	0
+Salford	2488	710	8	0
+Sale	2425	676	7	0
+Saint Neots	1217	2733	7	0
+Saint Ives	1333	2923	6	0
+St Helens	2450	267	8	0
+St Albans	750	2667	7	0
+Saddleworth	2548	995	7	0
+Sabden	2834	663	5	0
+Ryton on Dunsmore	1367	1567	5	0
+Ryton	1617	650	6	0
+Ryhill	2622	1589	6	0
+Ryhall	1686	2532	5	0
+Ruyton-XI-Towns	1796	97	5	0
+Rusper	121	2721	4	0
+Ruskington	2045	2613	6	0
+Rushden	1289	2398	7	0
+Rushall	283	1183	0	0
+Runcorn	2342	269	7	0
+Ruislip	573	2577	7	0
+Rugeley	1759	1063	7	0
+Rugby	1371	1736	7	0
+Rufforth	2955	1807	4	0
+Rufford	2634	183	5	0
+Rudgwick	87	2548	5	0
+Ruddington	1893	1850	6	0
+Royton	2565	877	7	0
+Royston	2600	1550	6	0
+Royston	1048	2976	6	0
+Roxton	1178	2684	4	0
+Rowlstone	933	83	0	0
+Rowley Regis	1483	956	5	0
+Rowde	363	969	5	0
+Rothwell	1417	2200	6	0
+Rothley	1709	1863	6	0
+Rotherwick	303	2029	4	0
+Rotherham	2430	1643	8	0
+Rotherfield Peppard	531	2022	5	0
+Ross on Wye	917	433	6	0
+Rossington	2479	1938	0	0
+Rossett	2109	55	5	1
+Ropsley	1897	2474	4	0
+Roos	2753	2955	5	0
+Romsley	1450	683	0	0
+Romsley	1420	943	5	0
+Rode Heath	2114	708	5	0
+Rode	284	719	5	0
+Rochdale	2618	845	7	0
+Roade	1158	2103	5	0
+Rishton	2768	586	6	0
+Riseley	1252	2521	5	0
+Ripponden	2674	1058	6	0
+Rippingale	1839	2630	5	0
+Ripley	2033	1600	7	0
+Ripley	299	2508	5	0
+Ringway	2350	717	0	0
+Ringstead	1365	2445	5	0
+Rimswell	2741	2983	0	0
+Ridlington	1613	2244	0	0
+Ridgmont	1015	2421	4	0
+Ridge	689	2756	5	0
+Rickmansworth	639	2523	7	0
+Richmond	462	2694	7	0
+Riccall	2833	1943	5	0
+Ribchester	2814	468	5	0
+Repton	1840	1449	5	0
+Remenham	552	2109	0	0
+Reigate	237	2794	7	0
+Reepham	2233	2567	5	0
+Redwick	553	150	0	1
+Redlynch	99	573	5	0
+Redhill	240	2830	7	0
+Redditch	1306	1054	7	0
+Redbourne	2487	2464	4	0
+Redbourn	799	2604	6	0
+Reading	456	2029	8	0
+Rawtenstall	2701	716	7	0
+Rawmarsh	2461	1656	6	0
+Rawcliffe	2698	2037	5	0
+Ravenstone	1721	1594	5	0
+Ravenstone	1149	2241	0	0
+Raunds	1344	2463	6	0
+Ranskill	2383	1986	5	0
+Ramsey	1451	2891	6	0
+Ramsbury	444	1397	5	0
+Ramsbottom	2648	683	6	0
+Rake	43	2142	5	0
+Rainworth	2119	1881	6	0
+Rainhill	2416	234	6	0
+Rainford	2502	212	6	0
+Raglan	765	147	5	1
+Radstock	292	555	6	0
+Radley	687	1760	5	0
+Radlett	686	2681	6	0
+Radcliffe on Trent	1948	1961	6	0
+Quorndon	1745	1827	6	0
+Quenington	737	1209	4	0
+Queniborough	1706	1953	5	0
+Queensbury	2767	1151	6	0
+Queen Camel	19	423	4	0
+Quarndon	1965	1496	5	0
+Quainton	874	2083	5	0
+Quadring	1882	2817	5	0
+Pyrford	315	2490	6	0
+Puttenham	222	2330	4	0
+Purton	589	1126	5	0
+Purley	337	2888	7	0
+Puriton	169	28	5	0
+Pulloxhill	995	2547	4	0
+Pudsey	2795	1339	7	0
+Publow	379	456	0	0
+Priston	343	561	4	0
+Priors Marston	1214	1714	4	0
+Princes Risborough	725	2169	6	0
+Prestwich	2533	717	7	0
+Preston Candover	171	1866	4	0
+Preston	2763	295	8	0
+Preston	2757	2802	0	0
+Preston	1613	2286	0	0
+Prestbury	2283	850	5	0
+Prescot	2429	200	7	0
+Preesall	2918	34	6	0
+Prees	1897	336	5	0
+Poynton	2350	883	6	0
+Poulton-le-Fylde	2833	17	7	0
+Pott Shrigley	2310	916	0	0
+Potton	1129	2784	6	0
+Potterspury	1083	2103	5	0
+Potters Bar	694	2822	7	0
+Potterne	329	995	5	0
+Potsgrove	959	2382	0	0
+Portishead	482	230	7	0
+Poplar	511	2984	6	0
+Pool	2900	1383	5	0
+Ponthir	632	24	0	1
+Pontesbury	1648	110	5	0
+Pontefract	2691	1687	7	0
+Ponders End	645	2953	6	0
+Pollington	2671	1928	5	0
+Polesworth	1620	1390	6	0
+Pointon	1872	2657	4	0
+Podington	1254	2375	4	0
+Pocklington	2933	2219	6	0
+Pitton	82	1301	4	0
+Pitstone	828	2360	5	0
+Pitsford	1303	2102	4	0
+Pirton	971	2666	5	0
+Pirbright	291	2353	5	0
+Pinxton	2091	1682	6	0
+Pinner	594	2618	6	0
+Pinchbeck	1813	2837	6	0
+Pilton	165	413	4	0
+Pilsley	2150	1633	5	0
+Pilning	563	357	5	0
+Pickworth	1713	2467	0	0
+Pewsey	339	1235	5	0
+Petton	1833	167	0	0
+Petersfield	5	2066	6	0
+Peterchurch	1042	44	5	0
+Peterborough	1574	2752	8	0
+Pertenhall	1279	2586	0	0
+Pershore	1112	924	6	0
+Peover Superior	2250	650	0	0
+Peopleton	1153	909	4	0
+Pensford	371	453	5	0
+Penley	1953	130	4	1
+Penkridge	1726	884	6	0
+Penistone	2526	1370	6	0
+Pencoyd	933	300	0	0
+Pelsall	1629	1033	6	0
+Pebworth	1120	1188	5	0
+Peakirk	1646	2727	0	0
+Pavenham	1189	2448	4	0
+Paulton	305	500	6	0
+Paull	2720	2767	0	0
+Paulerspury	1103	2050	4	0
+Pattishall	1183	1979	4	0
+Pattingham	1589	735	5	0
+Patrington	2684	2987	5	0
+Partington	2419	572	6	0
+Park Street	717	2667	5	0
+Parbold	2591	230	6	0
+Papworth Everard	1249	2882	5	0
+Pannal	2960	1464	5	0
+Pangbourne	484	1915	6	0
+Palmers Green	618	2890	6	0
+Painswick	786	804	5	0
+Pailton	1433	1691	4	0
+Padiham	2802	685	6	0
+Padbury	971	2047	5	0
+Packington	1729	1534	5	0
+Oxton	2055	1937	4	0
+Oxted	257	2994	6	0
+Oxshott	332	2644	6	0
+Oxford	752	1744	8	0
+Oxenhope	2812	1048	5	0
+Owston Ferry	2494	2220	5	0
+Owslebury	9	1733	5	0
+Over Wallop	146	1405	5	0
+Overton	1967	67	5	1
+Overton	244	1738	5	0
+Over	2183	450	5	0
+Oundle	1481	2533	6	0
+Oughtibridge	2436	1461	6	0
+Ottringham	2701	2921	4	0
+Ottershaw	363	2472	5	0
+Otley	2906	1306	6	0
+Othery	81	119	4	0
+Ossett	2680	1420	7	0
+Orwell	1136	2989	5	0
+Ormskirk	2567	118	7	0
+Orleton	1300	250	4	0
+Orgreave	2383	1633	0	0
+Ombersley	1271	771	4	0
+Olveston	580	422	5	0
+Olney	1153	2298	6	0
+Old Windsor	458	2413	6	0
+Old Sarum	102	1215	5	0
+Oldham	2541	882	8	0
+Oldbury	1500	983	6	0
+Odiham	254	2061	5	0
+Odell	1209	2411	0	0
+Ocle Pychard	1117	400	0	0
+Ockley	147	2636	4	0
+Oaksey	641	983	4	0
+Oakley	1169	2474	5	0
+Oakley	804	1927	5	0
+Oakhill	224	474	5	0
+Oakham	1667	2267	6	0
+Oakengates	1695	550	6	0
+Oadby	1606	1916	7	0
+Nutfield	245	2857	5	0
+Nunney	207	621	5	0
+Nuneaton	1523	1535	7	0
+Nuffield	579	1965	5	0
+Notton	2613	1528	4	0
+Nottingham	1954	1850	8	0
+Norton St Philip	302	675	4	0
+Norton Canes	1671	1037	6	0
+Norton	2633	1817	6	0
+Norton	559	835	0	0
+North Wraxall	473	737	0	0
+Northwood	612	2575	6	0
+Northwich	2259	480	7	0
+North Wheatley	2362	2144	4	0
+North Waltham	212	1804	5	0
+North Thoresby	2467	2944	5	0
+North Scarle	2193	2271	4	0
+Northorpe	2463	2347	5	0
+Northolt	549	2632	7	0
+North Newbald	2817	2383	5	0
+North Muskham	2120	2189	5	0
+North Marston	899	2123	5	0
+North Luffenham	1621	2380	4	0
+North Leigh	814	1559	5	0
+Northleach	830	1163	5	0
+North Kilworth	1444	1904	4	0
+North Kelsey	2503	2575	5	0
+North Ferriby	2721	2495	6	0
+North Elmsall	2609	1718	0	0
+North Curry	23	28	5	0
+North Crawley	1093	2351	5	0
+North Collingham	2150	2250	5	0
+Northchurch	769	2409	5	0
+North Cave	2780	2350	5	0
+North Cadbury	43	477	4	0
+North Bradley	295	795	0	0
+Northborough	1659	2702	5	0
+Northaw	703	2852	4	0
+Northampton	1250	2117	8	0
+Normanton	2700	1583	0	0
+Normandy	258	2325	5	0
+Norbury	1533	50	0	0
+Nocton	2164	2581	5	0
+Newtown Limford	1683	1771	4	0
+Newton Solney	1829	1417	4	0
+Newton Regis	1666	1412	4	0
+Newton Longville	976	2234	5	0
+Newton-le-Willows	2450	400	7	0
+Newport Pagnell	1087	2278	6	0
+Newport	2763	2300	5	0
+Newport	1767	623	6	0
+Newport	588	2	8	1
+New Mills	2366	1000	6	0
+New Holland	2700	2639	5	0
+Newent	934	592	6	0
+Newdigate	167	2709	5	0
+Newcastle under Lyme	2000	767	8	0
+Newbury	401	1675	7	0
+Newborough	1639	2777	0	0
+Newbold Verdon	1630	1658	5	0
+Newbold on Stour	1115	1359	4	0
+New Barnet	650	2825	6	0
+Newark on Trent	2067	2183	7	0
+New Alresford	86	1830	6	0
+Nettleton	2485	2669	4	0
+Nettleton	502	737	0	0
+Nettleham	2266	2511	5	0
+Nettlebed	575	2010	5	0
+Netherton	1483	917	5	0
+Nether Poppleton	2988	1849	5	0
+Netheravon	236	1209	5	0
+Nelson	2833	800	7	0
+Needingworth	1331	2969	5	0
+Navenby	2107	2475	5	0
+Nassington	1553	2566	5	0
+Nash	549	54	0	1
+Naseby	1394	2011	4	0
+Narborough	1578	1790	6	0
+Napton on the Hill	1249	1682	5	0
+Nantwich	2069	479	6	0
+Nailsworth	694	780	6	0
+Nailsea	432	242	7	0
+Mytholmroyd	2731	1017	6	0
+Mytchett	288	2274	6	0
+Mursley	950	2188	4	0
+Much Wenlock	1596	443	5	0
+Much Birch	971	277	0	0
+Mountsorrel	1717	1850	6	0
+Moulton Chapel	1747	2917	5	0
+Moulsoe	1069	2327	0	0
+Mouldsworth	2233	267	4	0
+Motcombe	29	784	5	0
+Mossley	2515	965	6	0
+Moss	2617	1900	4	0
+Morley	2740	1401	7	0
+Moreton on Lugg	1107	278	5	0
+Moreton in Marsh	990	1297	5	0
+Morden	398	2802	7	0
+Morcott	1597	2363	4	0
+Monxton	198	1447	4	0
+Monmouth	813	286	6	1
+Monk Fryston	2762	1762	5	0
+Mollington	2229	78	4	0
+Moira	1737	1465	5	0
+Moccas	1077	55	0	0
+Mobberley	2317	683	5	0
+Mitchel Troy	787	263	0	1
+Mitcheldean	864	510	5	0
+Mitcham	403	2832	7	0
+Misterton	2445	2150	5	0
+Misson	2448	2034	5	0
+Mirfield	2673	1304	6	0
+Minster Lovell	793	1452	5	0
+Minsterley	1640	72	5	0
+Minety	617	1050	5	0
+Minchinhampton	707	815	5	0
+Milton Keynes	1042	2244	8	0
+Milton Ernest	1193	2489	5	0
+Milton Bryan	950	2417	0	0
+Milston	206	1231	0	0
+Milnrow	2611	887	6	0
+Millington	2950	2267	0	0
+Millbrook	1039	2476	3	0
+Milford	173	2350	6	0
+Mildenhall	426	1300	4	0
+Midsomer Norton	286	514	6	0
+Middlezoy	91	107	5	0
+Middle Winterslow	93	1345	5	0
+Middlewich	2193	556	6	0
+Middleton on the Wolds	2933	2439	5	0
+Middleton	2550	800	7	0
+Middlestown	2651	1402	5	0
+Middle Rasen	2387	2638	5	0
+Mickle Trafford	2221	168	5	0
+Mickleton	1092	1234	5	0
+Mickleham	265	2673	4	0
+Michelmersh	32	1495	5	0
+Mexborough	2494	1708	6	0
+Methley	2729	1597	5	0
+Metheringham	2140	2596	5	0
+Messingham	2528	2346	5	0
+Merstham	260	2843	6	0
+Meriden	1438	1356	5	0
+Mere	2332	591	0	0
+Mere	89	733	5	0
+Meppershall	1017	2660	5	0
+Menston	2890	1256	6	0
+Melton Mowbray	1766	2113	7	0
+Meltham	2593	1151	6	0
+Mells	240	609	4	0
+Melling	2483	83	0	0
+Melksham	373	860	7	0
+Melbourne	2888	2141	5	0
+Melbourne	1822	1575	6	0
+Measham	1706	1494	6	0
+Mayfield	2000	1233	5	0
+Maulden	1031	2530	5	0
+Matlock	2138	1444	6	0
+Martin	2125	2673	4	0
+Marsworth	822	2334	5	0
+Marstow	870	348	0	0
+Marston Moretaine	1064	2451	6	0
+Marston Magna	0	417	4	0
+Marston	2267	500	0	0
+Marston	781	1755	5	0
+Marsh Gibbon	903	1939	5	0
+Marshfield	462	680	5	0
+Marsden	2600	1083	6	0
+Marr	2543	1779	4	0
+Marple	2395	937	6	0
+Marlow	569	2226	6	0
+Marlborough	420	1271	6	0
+Markyate	838	2537	5	0
+Markfield	1687	1725	6	0
+Market Weighton	2863	2335	6	0
+Market Warsop	2205	1847	6	0
+Market Rasen	2388	2662	6	0
+Market Overton	1738	2314	4	0
+Market Lavington	288	1023	5	0
+Market Harborough	1478	2079	7	0
+Market Drayton	1905	510	6	0
+Market Deeping	1677	2684	6	0
+Market Bosworth	1624	1598	5	0
+Mark	227	110	5	0
+Marholm	1605	2692	0	0
+Mareham le Fen	2132	2910	5	0
+Marchwiel	2024	39	5	1
+Marchington	1875	1198	4	0
+Marcham	668	1657	5	0
+Mappleton	2877	2863	0	0
+Manton	2514	2406	0	0
+Manton	1632	2300	4	0
+Mansfield Woodhouse	2165	1806	6	0
+Mansfield	2133	1800	8	0
+Mangotsfield	488	496	7	0
+Manchester	2481	763	9	0
+Maltby	2417	1800	6	0
+Malpas	2017	233	5	0
+Malmesbury	582	903	6	0
+Maidenhead	523	2280	7	0
+Magor	579	169	6	1
+Maghull	2516	59	7	0
+Madley	1046	149	4	0
+Madeley	2000	667	6	0
+Madeley	1633	567	0	0
+Macclesfield	2260	874	7	0
+Lyonshall	1198	25	4	0
+Lyneham	517	1033	6	0
+Lympsham	284	46	4	0
+Lymm	2381	522	6	0
+Lydney	726	474	6	0
+Lydiard Tregoze	550	1150	0	0
+Lydiard Millicent	571	1137	5	0
+Lydham	1515	20	0	0
+Lydbrook	838	422	5	0
+Lutterworth	1456	1798	6	0
+Luton	880	2583	8	0
+Luston	1264	246	4	0
+Lund	2919	2478	4	0
+Lugwardine	1066	342	5	0
+Ludlow	1374	287	6	0
+Ludgershall	256	1378	6	0
+Luddenden Foot	2719	1054	5	0
+Luckington	554	758	4	0
+Lubenham	1480	2036	5	0
+Loxwood	78	2481	5	0
+Lower Kingswood	270	2788	5	0
+Lower Bullingham	1033	300	0	0
+Lower Brailes	1050	1458	5	0
+Lowdham	2012	1995	5	0
+Low Bradley	2932	1004	5	0
+Low Ackworth	2650	1677	5	0
+Louth	2367	2996	6	0
+Loughton	1433	433	7	0
+Loughton	1030	2214	0	0
+Loughborough	1767	1800	7	0
+Loudwater	611	2298	6	0
+Longworth	691	1562	4	0
+Long Wittenham	641	1788	5	0
+Longwick	736	2143	5	0
+Long Whatton	1806	1715	5	0
+Longtown	950	17	5	0
+Longton	1983	867	7	0
+Long Sutton	220	2057	6	0
+Long Riston	2865	2711	5	0
+Longridge	2832	400	6	0
+Longnor	1600	250	0	0
+Long Lawford	1382	1693	5	0
+Long Itchington	1284	1608	5	0
+Longhope	867	550	5	0
+Long Eaton	1899	1729	7	0
+Long Ditton	384	2680	6	0
+Longdendale	2467	1000	6	0
+Longcross	377	2411	5	0
+Long Crendon	773	2003	5	0
+Long Compton	993	1418	5	0
+Long Clawson	1837	2071	5	0
+Long Buckby	1303	1919	6	0
+Long Bennington	1993	2242	5	0
+Long Ashton	430	339	6	0
+London Colney	725	2704	6	0
+City of London	513	2908	6	0
+London	509	2874	9	0
+Londesborough	2883	2317	0	0
+Lofthouse	2729	1503	7	0
+Loddington	1397	2198	4	0
+Lockington	2914	2514	4	0
+Locking	333	86	5	0
+Llanwern	589	86	0	1
+Llanveynoe	967	0	0	0
+Llanvaches	621	182	0	1
+Llanrothal	867	233	0	0
+Llangwm	696	170	0	1
+Llangybi	666	92	4	1
+Llandogo	734	311	4	1
+Llancillo	917	67	0	0
+Llanbadoc	695	96	0	1
+Llanarth	783	100	0	1
+Liversedge	2705	1307	7	0
+Liverpool	2411	22	8	0
+Little Wymondley	933	2764	5	0
+Little Weighton	2790	2493	5	0
+Little Paxton	1250	2742	5	0
+Little Marlow	584	2260	5	0
+Little Lever	2563	622	6	0
+Little Hulton	2533	583	6	0
+Little Houghton	2546	1640	0	0
+Little Gaddesden	810	2438	4	0
+Little Eaton	1970	1540	5	0
+Littleborough	2644	904	6	0
+Little Bookham	281	2609	6	0
+Little Barford	1199	2727	0	0
+Little Amwell	783	2967	5	0
+Litlington	1067	2912	5	0
+Litherland	2470	2	7	0
+Liss	43	2108	6	0
+Liphook	77	2197	6	0
+Linton	925	503	0	0
+Linthwaite	2624	1150	6	0
+Lingfield	177	2984	6	0
+Lingen	1300	67	0	0
+Lincoln	2227	2462	8	0
+Limpley Stoke	345	686	5	0
+Lilleshall	1734	597	5	0
+Lidlington	1042	2441	5	0
+Lichfield	1682	1175	7	0
+Leyton	560	2992	6	0
+Leyland	2698	312	7	0
+Leverstock Green	748	2567	6	0
+Leven	2890	2682	5	0
+Letcombe Regis	577	1548	4	0
+Leominster	1226	255	6	0
+Leintwardine	1362	124	4	0
+Leighton Buzzard	917	2342	7	0
+Leigh	2496	480	7	0
+Leigh	1177	684	0	0
+Leigh	617	1100	0	0
+Leicester	1639	1868	8	0
+Lees	2538	927	6	0
+Leek Wootton	1318	1421	5	0
+Leek	2104	978	7	0
+Leeds	2796	1452	9	0
+Lee	731	2300	4	0
+Ledston	2753	1656	0	0
+Ledsham	2763	1691	4	0
+Ledsham	2267	33	0	0
+Ledbury	1036	574	6	0
+Leconfield	2877	2543	5	0
+Lechlade	694	1309	5	0
+Leavesden Green	695	2593	6	0
+Leatherhead	297	2666	7	0
+Leasingham	2026	2574	5	0
+Royal Leamington Spa	1285	1480	7	0
+Leafield	835	1456	5	0
+Lea	900	500	0	0
+Lea	575	937	4	0
+Laxton	2720	2197	0	0
+Lavendon	1173	2339	5	0
+Laughton en le Morthen	2388	1777	5	0
+Lathbury	1099	2279	0	0
+Lark Hill	200	1183	5	0
+Langtoft	1698	2660	5	0
+Langport	38	172	5	0
+Langho	2802	549	5	0
+Langham	1692	2246	5	0
+Langford	1055	2728	5	0
+Lambourn	508	1469	5	0
+Lambley	2002	1937	5	0
+Lacock	415	878	4	0
+Laceby	2541	2832	5	0
+Knutsford	2303	625	6	0
+Knowsley	2454	146	0	0
+Knowle	1383	1267	6	0
+Knottingley	2708	1744	6	0
+Knebworth	867	2816	6	0
+Kiveton Park	2341	1745	6	0
+Kislingbury	1230	2021	5	0
+Kirton in Lindsey	2475	2404	5	0
+Kirton	1928	2940	5	0
+Kirtlington	873	1725	5	0
+Kirk Smeaton	2644	1782	4	0
+Kirk Sandall	2562	1931	6	0
+Kirk Ireton	2048	1397	4	0
+Kirkhamgate	2702	1448	5	0
+Kirkham	2782	128	6	0
+Kirk Ella	2754	2545	0	0
+Kirkby in Ashfield	2100	1756	7	0
+Kirkby	2481	108	7	0
+Kirkburton	2610	1297	6	0
+Kirdford	30	2450	5	0
+Kirby Muxloe	1630	1772	6	0
+Kippax	2767	1629	6	0
+Kinvere	1450	767	6	0
+Kintbury	400	1551	5	0
+Kinsham	1283	67	0	0
+Kinoulton	1871	2008	5	0
+Kinnersley	1133	50	0	0
+Kington	1200	983	5	0
+Kings Worthy	89	1702	6	0
+Kingswood	626	633	5	0
+Kingswood	453	492	7	0
+Kingswood	295	2786	6	0
+Kingswinford	1498	831	7	0
+Kingston upon Hull	2745	2665	8	0
+Kingston Seymour	398	139	4	0
+Kingstone	1017	167	0	0
+Kingston Bagpuize	681	1580	5	0
+Kings Sutton	1023	1724	5	0
+Kingsley	2267	333	5	0
+Kingsley	2017	1017	4	0
+Kingsley	138	2122	0	0
+Kings Langley	714	2550	6	0
+Kingsland	1249	185	4	0
+Kingsclere	325	1757	5	0
+Kingsbury	1561	1321	6	0
+Kingham	915	1378	4	0
+Kineton	1156	1489	5	0
+Kimpton	851	2700	5	0
+Kimbolton	1297	2611	5	0
+Kimbolton	1250	300	0	0
+Kimberley	1983	1733	6	0
+Kilsby	1334	1825	5	0
+Kilpin	2733	2166	0	0
+Kilmington	127	673	0	0
+Killamarsh	2324	1683	6	0
+Kilburn	2006	1561	6	0
+Kidsgrove	2087	762	7	0
+Kidlington	822	1711	6	0
+Kidderminster	1388	750	7	0
+Kibworth Harcourt	1544	2005	6	0
+Keynsham	414	502	7	0
+Keyingham	2710	2887	5	0
+Kew	482	2713	6	0
+Ketton	1628	2445	5	0
+Kettering	1398	2274	7	0
+Keresley	1452	1467	5	0
+Kensworth	852	2496	5	0
+Kensington	501	2808	0	0
+Kenn	417	150	0	0
+Kenley	1600	367	0	0
+Kenley	326	2899	6	0
+Kenilworth	1350	1417	7	0
+Kempston	1116	2500	7	0
+Kempsey	1139	782	5	0
+Kemble	675	980	5	0
+Kelsall	2208	288	5	0
+Kelbrook	2898	849	4	0
+Keighley	2868	1093	7	0
+Kegworth	1835	1720	5	0
+Keele	2004	713	6	0
+Keelby	2576	2753	5	0
+Kearsley	2533	617	6	0
+Keadby	2593	2260	5	0
+Jordans	615	2408	4	0
+Ivinghoe	836	2370	5	0
+Iver	500	2500	6	0
+Islip	824	1763	4	0
+Islington	536	2897	8	0
+Isleworth	475	2658	7	0
+Isham	1357	2297	5	0
+Irthlingborough	1327	2389	6	0
+Ironbridge	1628	515	5	0
+Iron Acton	549	539	4	0
+Irlam	2443	577	7	0
+Irchester	1281	2355	6	0
+Ipstones	2047	1030	5	0
+Inkberrow	1213	1019	5	0
+Ince-in-Makerfield	2533	383	6	0
+Ince	2283	167	0	0
+Immingham	2614	2784	6	0
+Ilmington	1089	1309	4	0
+Ilkley	2924	1177	6	0
+Ilkeston	1971	1690	7	0
+Ilchester	6	320	5	0
+Ickenham	564	2556	6	0
+Ibstock	1686	1600	6	0
+Hyde	2451	921	7	0
+Huyton	2411	161	7	0
+Hutton	2967	2567	4	0
+Hutton	324	70	0	0
+Husbands Bosworth	1452	1944	5	0
+Hurstbourne Tarrant	276	1547	4	0
+Hurst	458	2148	5	0
+Hurley	546	2191	0	0
+Huntspill	206	13	5	0
+Huntley	872	599	5	0
+Huntingdon	1330	2813	7	0
+Hungerford	415	1484	6	0
+Humbleton	2783	2850	0	0
+Humberstone	1647	1914	6	0
+Humberston	2530	2975	6	0
+Humber	1200	333	0	0
+Hullavington	538	848	5	0
+Huish	371	1207	0	0
+Huddersfield	2649	1216	8	0
+Hucknall	2033	1800	7	0
+Hoyland Nether	2500	1550	6	0
+Howden	2746	2130	6	0
+Hounslow	468	2639	7	0
+Houghton Regis	904	2479	0	0
+Houghton on the Hill	1627	2005	5	0
+Houghton Conquest	1062	2522	5	0
+Hotham	2796	2357	4	0
+Hose	1857	2096	4	0
+Horwich	2601	450	6	0
+Horton	558	648	4	0
+Horton	473	2458	5	0
+Horsted Keynes	37	2972	5	0
+Horsham	63	2672	7	0
+Horsforth	2843	1362	7	0
+Hornsey	588	2878	6	0
+Hornsea	2910	2832	6	0
+Horncastle	2208	2883	6	0
+Horley	174	2841	7	0
+Horbury	2661	1440	6	0
+Hopwood	1371	1042	5	0
+Hope under Dinmore	1183	283	0	0
+Hope	2350	1250	5	0
+Hook Norton	996	1517	5	0
+Hook	2721	2151	0	0
+Hook	368	2694	6	0
+Hook	284	2040	6	0
+Holton le Clay	2505	2937	5	0
+Holtby	2979	2027	4	0
+Holt	2067	117	0	1
+Holt	356	803	5	0
+Holmwood	180	2678	5	0
+Holmfirth	2570	1212	5	0
+Holmesfield	2295	1482	5	0
+Holmes Chapel	2201	643	6	0
+Holme	1476	2755	4	0
+Holmbury St Mary	187	2590	4	0
+Hollinwood	2517	867	6	0
+Holcombe	247	528	5	0
+Holborn	518	2880	6	0
+Holbeach Clough	1825	2989	5	0
+Hoghton	2735	412	4	0
+Hoddesdon	761	2989	7	0
+Hockliffe	931	2413	5	0
+Hitchin	949	2715	7	0
+Hinton Charterhouse	324	672	0	0
+Hinton	490	615	5	0
+Hinstock	1837	542	5	0
+Hindon	92	874	4	0
+Hindley	2533	417	7	0
+Hindhead	114	2266	6	0
+Hinckley	1539	1624	7	0
+Hilton	1279	2888	5	0
+Hillingdon	533	2547	6	0
+Hill	651	484	0	0
+High Wycombe	629	2251	8	0
+Highworth	631	1289	6	0
+Highley	1449	617	5	0
+High Legh	2351	546	5	0
+Highgate	566	2841	6	0
+High Ercall	1754	398	4	0
+Highcoems	339	1624	5	0
+Highbury	550	2900	7	0
+Highbridge	217	17	6	0
+Higham on the Hill	1556	1564	5	0
+Higham Ferrers	1306	2407	6	0
+Hibaldstow	2511	2479	5	0
+Heytesbury	182	893	4	0
+Heston	484	2624	7	0
+Hessle	2725	2562	0	0
+Heslington	2946	1951	0	0
+Hertford	796	2921	7	0
+Hermitage	455	1732	5	0
+Hereford	1057	285	7	0
+Henton	205	273	4	0
+Hensall	2703	1893	5	0
+Henlow	1030	2714	6	0
+Henley-on-Thames	533	2100	6	0
+Henley in Arden	1290	1222	5	0
+Hendon	600	2783	0	0
+Hemsworth	2613	1646	6	0
+Hemingford Grey	1318	2900	5	0
+Hemingford Abbots	1323	2881	4	0
+Hemingbrough	2769	2023	5	0
+Hemel Hempstead	754	2550	7	0
+Helsby	2274	231	6	0
+Helpston	1632	2653	5	0
+Helpringham	1951	2694	5	0
+Helmdon	1090	1856	5	0
+Heighington	2212	2541	6	0
+Hedon	2740	2803	6	0
+Hedgerley	571	2396	5	0
+Heckmondwike	2706	1323	6	0
+Heckington	1982	2701	6	0
+Hebden Bridge	2741	987	6	0
+Heather	1693	1576	5	0
+Heath and Reach	945	2343	5	0
+Heanor	2014	1646	7	0
+Healing	2581	2838	5	0
+Heage	2050	1553	5	0
+Hazel Grove	2383	883	7	0
+Hayton	2900	2250	4	0
+Haynes	1066	2601	5	0
+Hayfield	2379	1055	5	0
+Hayes	516	2577	7	0
+Haydock	2467	318	6	0
+Haxey	2489	2160	5	0
+Haworth	2829	1052	6	0
+Haughton	1783	800	5	0
+Hatton	1300	1367	5	0
+Hathersage	2330	1346	5	0
+Hathern	1795	1744	5	0
+Hatfield	2578	2001	0	0
+Hatfield	763	2776	7	0
+Hatch End	608	2626	6	0
+Haslingden	2703	676	6	0
+Haslemere	90	2292	6	0
+Harwell	599	1708	5	0
+Harvington	1141	1077	5	0
+Hartwell	1146	2146	5	0
+Hartshill	1548	1478	6	0
+Hartpury	924	707	4	0
+Hartley Wintney	304	2100	6	0
+Hartlebury	1333	767	5	0
+Harthill	2317	1733	5	0
+Harthill	2083	250	0	0
+Hartford	2245	449	0	0
+Harrow Weald	611	2663	6	0
+Harrow on the Hill	571	2666	6	0
+Harrow	578	2668	8	0
+Harrold	1201	2390	5	0
+Harrogate	2991	1463	7	0
+Harpole	1242	2011	5	0
+Harpenden	817	2643	7	0
+Harmston	2148	2452	4	0
+Harlington	963	2508	5	0
+Harley	1600	400	0	0
+Harlesden	538	2750	6	0
+Harlaxton	1884	2312	5	0
+Harefield	603	2515	6	0
+Hardingstone	1214	2114	6	0
+Harby	1873	2104	5	0
+Harbury	1235	1543	5	0
+Hapton	2783	683	5	0
+Hanworth	433	2617	7	0
+Hanwell	1091	1632	0	0
+Hanslope	1114	2173	5	0
+Hannington	633	1250	0	0
+Hankerton	614	955	0	0
+Handcross	54	2799	5	0
+Hampton in Arden	1425	1297	5	0
+Hampton	1467	617	4	0
+Hampton	413	2633	7	0
+Hampstead Norreys	484	1760	4	0
+Hammersmith	494	2771	0	0
+Hambleton	2767	1833	5	0
+Halton	2317	300	5	0
+Halsham	2730	2926	0	0
+Hallow	1223	745	5	0
+Hallaton	1561	2163	4	0
+Halifax	2717	1150	7	0
+Halewood	2360	169	7	0
+Halesowen	1449	951	7	0
+Hale	2333	200	5	0
+Hail Weston	1245	2706	4	0
+Haigh	2600	417	0	0
+Hagley	1426	872	6	0
+Hadley	1700	517	6	0
+Haddenham	773	2074	6	0
+Hackney	550	2950	0	0
+Hackleton	1188	2177	5	0
+Habrough	2608	2734	4	0
+Gunness	2591	2272	5	0
+Guiseley	2876	1288	7	0
+Guilsborough	1351	1990	4	0
+Guildford	235	2426	7	0
+Guilden Morden	1081	2867	5	0
+Grove	610	1578	6	0
+Grosmont	917	133	0	1
+Gringley on the Hill	2408	2107	4	0
+Grimston	1790	2013	5	0
+Grimsby	2565	2924	7	0
+Gresford	2085	29	6	1
+Grendon Underwood	883	1983	4	0
+Grendon	1234	2286	4	0
+Greetham	1721	2369	4	0
+Greenford	529	2645	7	0
+Great Wyrley	1663	989	6	0
+Greatworth	1077	1804	4	0
+Great Witley	1293	635	4	0
+Great Stukeley	1357	2789	5	0
+Great Staughton	1268	2659	5	0
+Great Somerford	544	948	4	0
+Great Shefford	475	1550	5	0
+Great Sankey	2392	360	7	0
+Great Rollright	976	1471	4	0
+Great Paxton	1261	2772	5	0
+Great Offley	928	2664	5	0
+Great Ness	1764	108	0	0
+Great Munden	900	2961	0	0
+Great Missenden	704	2292	6	0
+Great Milton	720	1910	4	0
+Great Malvern	1112	675	7	0
+Great Longstone	2242	1298	5	0
+Great Kimble	747	2190	4	0
+Great Houghton	2554	1650	5	0
+Great Horwood	974	2119	5	0
+Great Haseley	712	1926	4	0
+Great Harwood	2785	591	6	0
+Great Hanwood	1683	183	5	0
+Great Gransden	1185	2854	5	0
+Great Gonerby	1935	2333	6	0
+Great Glen	1575	1965	5	0
+Great Eccleston	2853	130	5	0
+Great Dalby	1723	2100	4	0
+Great Coates	2571	2861	0	0
+Great Brickhill	966	2312	5	0
+Great Bookham	279	2626	6	0
+Great Bedwyn	380	1398	5	0
+Great Barrow	2211	205	4	0
+Great Barford	1158	2648	5	0
+Great Amwell	790	2983	5	0
+Gravenhurst	1008	2619	0	0
+Grantham	1911	2358	7	0
+Goxhill	2676	2662	5	0
+Gotham	1868	1794	5	0
+Gosberton	1869	2839	5	0
+Goring	523	1867	6	0
+Goostrey	2227	661	5	0
+Goosnargh	2822	330	5	0
+Goole	2703	2123	7	0
+Goodworth Clatford	178	1516	4	0
+Goldcliff	542	82	0	1
+Golborne	2477	403	7	0
+Godstone	248	2931	5	0
+Godmanchester	1319	2825	6	0
+Godalming	186	2385	7	0
+Gnosall	1786	745	6	0
+Glusburn	2900	1000	6	0
+Gloucester	866	757	8	0
+Glossop	2443	1051	6	0
+Glooston	1555	2104	0	0
+Glinton	1639	2704	5	0
+Glentham	2400	2505	4	0
+Glen Parva	1585	1829	6	0
+Glenfield	1647	1805	6	0
+Glazebury	2471	502	5	0
+Glastonbury	147	279	6	0
+Gisburn	2935	737	4	0
+Gilmorton	1487	1840	5	0
+Gillingham	38	724	6	0
+Gildersome	2761	1369	0	0
+Gilberdyke	2753	2261	5	0
+Gedney Hill	1684	2980	5	0
+Gedling	1976	1921	6	0
+Geddington	1438	2310	5	0
+Gayhurst	1114	2237	0	0
+Gawsworth	2232	830	4	0
+Gawcott	981	1990	5	0
+Garswood	2489	328	6	0
+Garston	2333	100	7	0
+Garston	689	2605	6	0
+Garstang	2901	226	6	0
+Garsington	716	1839	5	0
+Gargrave	2984	895	5	0
+Garforth	2792	1619	6	0
+Gamlingay	1156	2807	5	0
+Galgate	2994	208	5	0
+Gainsborough	2383	2233	7	0
+Fylde	2833	83	7	0
+Fyfield	417	1217	0	0
+Fulwood	2350	1450	6	0
+Fulstow	2456	2996	4	0
+Full Sutton	2989	2132	5	0
+Fulham	480	2801	7	0
+Fulford	2933	1933	0	0
+Fulford	1938	928	4	0
+Frome	228	678	7	0
+Frodsham	2295	273	6	0
+Fritwell	960	1767	5	0
+Fringford	953	1877	4	0
+Frimley	317	2255	6	0
+Friern Barnet	613	2841	6	0
+Freshford	339	697	0	0
+Freckleton	2754	135	6	0
+Frampton on Severn	771	636	5	0
+Fownhope	1008	385	5	0
+Fovant	56	1008	4	0
+Four Marks	107	1951	6	0
+Foulridge	2876	831	5	0
+Ford	1717	131	4	0
+Folksworth	1495	2687	5	0
+Folkingham	1889	2593	5	0
+Flore	1236	1943	5	0
+Flockton	2630	1361	5	0
+Flitwick	1003	2505	6	0
+Fleet	283	2167	7	0
+Flax Bourton	421	295	4	0
+Flamstead	820	2563	5	0
+Fladbury	1114	992	4	0
+Fivehead	2	79	4	0
+Fitzwilliam	2633	1623	6	0
+Finningley	2487	2009	5	0
+Finedon	1339	2350	6	0
+Findern	1870	1456	5	0
+Finchley	601	2805	7	0
+Finchampstead	361	2143	5	0
+Fillongley	1483	1413	4	0
+Ferrybridge	2711	1721	5	0
+Fernhurst	49	2282	5	0
+Fernhill Heath	1230	803	5	0
+Fenwick	2639	1902	0	0
+Fenstanton	1299	2933	5	0
+Fenny Compton	1167	1608	5	0
+Felton	389	317	5	0
+Feltham	446	2586	7	0
+Felbridge	139	2959	0	0
+Featherstone	2677	1644	6	0
+Fazeley	1614	1302	6	0
+Fazakerley	2461	71	6	0
+Farrington Gurney	298	471	5	0
+Farnworth	2550	600	7	0
+Farnsfield	2102	1967	5	0
+Farnham Royal	542	2384	6	0
+Farnham	214	2199	7	0
+Farndon	2084	125	0	0
+Farndon	2050	2150	5	0
+Farnborough	1143	1631	5	0
+Farnborough	533	1633	3	0
+Farnborough	294	2244	7	0
+Farmborough	344	512	5	0
+Faringdon	656	1413	6	0
+Falfield	637	539	0	0
+Fairford	708	1219	5	0
+Eyton upon the Weald Moors	1733	483	0	0
+Eyton	1250	250	0	0
+Eynsham	781	1625	6	0
+Eye	1608	2808	5	0
+Eyam	2286	1322	5	0
+Exton	1691	2365	4	0
+Exhall	1465	1519	5	0
+Ewyas Harold	954	107	5	0
+Ewhurst	154	2557	5	0
+Ewerby	2011	2668	4	0
+Evington	1600	1933	6	0
+Evesham	1092	1051	7	0
+Evesbatch	1133	550	0	0
+Everton	1146	2754	4	0
+Eversholt	987	2440	4	0
+Evercreech	148	494	5	0
+Euxton	2670	324	6	0
+Etwall	1884	1400	5	0
+Etton	2878	2487	4	0
+Eton	488	2391	5	0
+Essendon	763	2845	4	0
+Essendine	1702	2548	4	0
+Esher	370	2633	7	0
+Escrick	2880	1957	5	0
+Erlestoke	285	946	0	0
+Epworth	2526	2176	6	0
+Epsom	331	2730	7	0
+Enstone	915	1546	5	0
+Enfield Lock	671	2973	6	0
+Enfield Town	651	2915	8	0
+Endon	2077	887	5	0
+Enderby	1588	1794	6	0
+Empingham	1667	2404	5	0
+Emley	2614	1369	5	0
+Embsay	2977	1007	5	0
+Emberton	1137	2293	4	0
+Elvington	2921	2065	5	0
+Elton	2267	183	0	0
+Elton	1531	2605	4	0
+Elton	1333	200	0	0
+Elsworth	1255	2928	4	0
+Elswick	2838	119	5	0
+Elstree	640	2703	5	0
+Elstow	1107	2535	0	0
+Elston	2024	2131	4	0
+Elstead	185	2295	5	0
+Elmesthorpe	1561	1689	4	0
+Ellington	1333	2701	4	0
+Ellesmere Port Town	2279	99	7	0
+Ellesmere	1908	102	5	0
+Ellesborough	753	2210	4	0
+Ellerton	2850	2067	4	0
+Ellerker	2753	2396	4	0
+Elland	2685	1161	6	0
+Elkesley	2273	2029	5	0
+Elford	1691	1279	4	0
+Egham	432	2448	7	0
+Egginton	1850	1395	4	0
+Edworth	1056	2783	0	0
+Edwinstowe	2195	1936	6	0
+Edmonton	626	2942	7	0
+Edmondthorpe	1750	2274	4	0
+Edith Weston	1638	2368	5	0
+Edington	276	894	5	0
+Edingale	1707	1311	4	0
+Edgworth	2646	606	5	0
+Edgware	613	2725	6	0
+Edgmond	1774	590	5	0
+Edgcott	892	1990	5	0
+Edenfield	2667	695	5	0
+Eckington	1067	883	5	0
+Eccleston	2642	278	6	0
+Eccleston	2450	217	0	0
+Eccleston	2150	117	0	0
+Eccleshall	1858	750	5	0
+Eccles	2483	667	7	0
+Eaton Socon	1218	2711	6	0
+Eaton Bray	877	2408	6	0
+Eaton	2183	800	0	0
+Eaton	1853	2183	4	0
+Ettington	1138	1393	5	0
+Eastwood	2000	1700	6	0
+East Stour	8	715	4	0
+Eastrington	2760	2207	5	0
+Retford	2322	2057	7	0
+Easton on the Hill	1627	2494	5	0
+Eastoft	2636	2215	4	0
+East Molesey	399	2651	6	0
+East Markham	2252	2106	5	0
+East Leake	1830	1819	6	0
+East Ilsley	527	1709	4	0
+East Horsley	274	2568	6	0
+East Harptree	301	378	4	0
+East Hanney	634	1605	5	0
+East Halton	2663	2720	4	0
+East Haddon	1307	1976	4	0
+East Grinstead	124	2994	7	0
+East Garston	489	1521	4	0
+East Dean	40	1391	5	0
+East Challow	589	1549	5	0
+East Bridgford	1980	2034	5	0
+Earls Barton	1266	2248	6	0
+Earley	441	2076	0	0
+Eardington	1514	588	4	0
+Earby	2915	857	6	0
+Ealing	512	2698	0	0
+Eagle	2195	2311	5	0
+Dymock	979	560	4	0
+Dursley	681	647	6	0
+Durrington	199	1228	0	0
+Durnford	133	1183	0	0
+Dunswell	2801	2629	5	0
+Dunston	2153	2588	5	0
+Dunstable	886	2477	7	0
+Dunnington	2950	2750	5	0
+Dunholme	2301	2535	6	0
+Dunham on the Hill	2250	207	4	0
+Dunford Bridge	2518	1236	4	0
+Dundry	399	360	4	0
+Dunchurch	1338	1709	5	0
+Dumbleton	1022	1024	4	0
+Dukinfield	2475	912	7	0
+Duffield	1986	1511	6	0
+Dudley	1500	917	8	0
+Duddon	2177	269	4	0
+Ducklington	768	1516	5	0
+Drybrook	855	483	5	0
+Droylsden	2480	855	7	0
+Dronfield	2302	1525	7	0
+Droitwich	1267	850	7	0
+Drighlington	2756	1336	0	0
+Draycott	256	249	5	0
+Downton	1367	167	0	0
+Downside	310	2588	6	0
+Down Ampney	673	1143	4	0
+Doveridge	1905	1175	5	0
+Dove Holes	2298	1112	5	0
+Dorstone	1067	0	4	0
+Dorrington	1622	226	4	0
+Dorridge	1373	1247	6	0
+Dorking	232	2666	6	0
+Donnington	1000	583	0	0
+Donisthorpe	1724	1462	5	0
+Donington	1905	2795	5	0
+Doncaster	2523	1869	8	0
+Dodworth	2543	1472	6	0
+Dodleston	2145	44	4	0
+Ditton Priors	1499	422	5	0
+Disley	2359	962	5	0
+Diseworth	1816	1669	4	0
+Dinton	83	1017	4	0
+Dinnington	2367	1800	7	0
+Dinmore	1150	250	0	0
+Dingle	2379	40	6	0
+Diggle	2567	1003	5	0
+Digby	2080	2608	4	0
+Didcot	609	1758	7	0
+Deysbrook	2433	117	6	0
+Dewsbury	2691	1371	7	0
+Devizes	351	1006	6	0
+Desford	1626	1706	5	0
+Desborough	1442	2179	6	0
+Derrington	1801	837	4	0
+Derby	1923	1523	8	0
+Denton	2457	882	7	0
+Denholme	2802	1105	5	0
+Denham	567	2500	5	0
+Denby Dale	2572	1341	5	0
+Delph	2567	983	5	0
+Deighton	2900	1950	0	0
+Defford	1087	878	4	0
+Deepcut	305	2290	5	0
+Deddington	981	1679	5	0
+Deanshanger	1050	2113	6	0
+Daventry	1257	1839	7	0
+Datchworth	851	2840	5	0
+Datchet	484	2421	6	0
+Darwen	2698	535	7	0
+Darton	2587	1473	7	0
+Darrington	2676	1731	5	0
+Darlaston	1567	967	5	0
+Darfield	2534	1624	6	0
+Daresbury	2342	365	6	0
+Curry Rivel	23	132	5	0
+Cullingworth	2824	1103	5	0
+Culcheth	2451	479	6	0
+Cuffley	708	2888	6	0
+Cudworth	2571	1584	6	0
+Cuddington	2245	381	5	0
+Cuddington	794	2069	4	0
+Cuddesdon	723	1867	4	0
+Cuckfield	11	2859	5	0
+Crudwell	633	930	4	0
+Croydon	383	2900	8	0
+Croxton Kerrial	1855	2239	4	0
+Croxton	2596	2652	0	0
+Croxley Green	633	2550	6	0
+Crowthorne	370	2208	7	0
+Crowle	2608	2167	6	0
+Crowland	1676	2832	6	0
+Crow Hill	940	477	4	0
+Croughton	998	1795	5	0
+Croston	2662	225	5	0
+Cropwell Bishop	1915	2015	5	0
+Cropredy	1117	1682	4	0
+Crondall	233	2137	5	0
+Cromford	2108	1440	5	0
+Crofton	2656	1570	6	0
+Croft	2433	450	5	0
+Croft	1557	1754	5	0
+Crigglestone	2642	1471	0	0
+Cricklewood	557	2785	7	0
+Cricklade	641	1143	6	0
+Crick	1348	1863	5	0
+Crewe	2098	558	7	0
+Creswell	2263	1780	6	0
+Cressage	1634	395	4	0
+Credenhill	1084	192	5	0
+Crawley	113	2817	8	0
+Craven Arms	1443	164	5	0
+Cranwell	2037	2538	5	0
+Cranleigh	142	2516	6	0
+Cranford	477	2587	6	0
+Cranfield	1069	2391	6	0
+Cowley	732	1794	6	0
+Cowbit	1745	2870	5	0
+Coventry	1407	1488	8	0
+Cove	295	2209	6	0
+Countesthorpe	1554	1855	6	0
+Coulsdon	320	2859	7	0
+Cottingham	2781	2585	0	0
+Cottingham	1502	2245	5	0
+Cottesmore	1714	2337	5	0
+Coton in the Elms	1733	1363	5	0
+Cotgrave	1909	1962	6	0
+Cossington	159	80	4	0
+Cosgrove	1075	2152	4	0
+Cosby	1551	1806	6	0
+Corston	385	560	4	0
+Corsley	219	754	0	0
+Corsham	434	816	6	0
+Corse	959	694	5	0
+Corringham	2410	2308	4	0
+Cornholme	2732	861	5	0
+Corby	1496	2311	7	0
+Coppull	2625	341	6	0
+Copmanthorpe	2914	1858	5	0
+Cople	1123	2611	5	0
+Cookham	559	2292	6	0
+Cononley	2918	983	5	0
+Conisbrough	2482	1768	6	0
+Coningsby	2106	2824	6	0
+Congresbury	371	190	5	0
+Congleton	2163	787	7	0
+Condover	1648	250	5	0
+Compton Martin	311	345	4	0
+Compton Dando	379	486	0	0
+Compton	516	1745	5	0
+Compton	24	1663	5	0
+Colwich	1788	1018	5	0
+Colsterworth	1807	2379	5	0
+Colne	2857	831	7	0
+Colnbrook	484	2479	6	0
+Colmworth	1217	2622	0	0
+Collyweston	1614	2470	4	0
+Collington	1250	483	0	0
+Collingham	2912	1588	5	0
+Collingbourne Kingston	301	1341	4	0
+Collingbourne Ducis	285	1347	5	0
+Colerne	438	737	5	0
+Coleford	795	386	6	0
+Cold Ashton	451	639	0	0
+Cold Ash	424	1735	5	0
+Cogenhoe	1238	2216	5	0
+Codsall	1630	799	6	0
+Codicote	851	2763	6	0
+Codford	150	950	0	0
+Coddington	2083	183	0	0
+Cockshutt	1857	162	5	0
+Cobham	330	2589	6	0
+Coates	708	966	5	0
+Coalville	1722	1630	7	0
+Clutton	329	457	5	0
+Clowne	2274	1736	6	0
+Clophill	1027	2576	5	0
+Clive	1813	277	4	0
+Clitheroe	2867	600	6	0
+Clipston	1428	2046	4	0
+Clipsham	1736	2435	0	0
+Clifton upon Teme	1252	578	4	0
+Clifton Campville	1695	1372	4	0
+Clifton	1040	2699	0	0
+Clevedon	442	142	7	0
+Cleobury Mortimer	1379	518	5	0
+Cleeve Prior	1143	1124	4	0
+Cleethorpes	2560	2968	7	0
+Cleckheaton	2724	1287	7	0
+Clayton West	2595	1389	6	0
+Clayton le Moors	2767	617	6	0
+Clayton	2767	1183	0	0
+Claypole	2031	2266	5	0
+Claydon	1148	1667	6	0
+Claybrooke Magna	1493	1723	4	0
+Claverley	1538	694	4	0
+Claverdon	1279	1287	5	0
+Clarborough	2345	2096	5	0
+Clapham	1161	2505	6	0
+Clanfield	716	1411	5	0
+Cirencester	719	1029	7	0
+Cinderford	824	501	6	0
+Church Stretton	1538	199	5	0
+Churchill	343	217	5	0
+Honeybourne	1095	1169	5	0
+Church Fenton	2826	1781	5	0
+Churchdown	877	829	6	0
+Church	2752	609	6	0
+Christian Malford	510	945	4	0
+Chorleywood	655	2486	6	0
+Chorley	2650	383	7	0
+Cholsey	573	1846	5	0
+Chobham	348	2394	5	0
+Chipstead	315	2833	5	0
+Chipping Warden	1135	1727	4	0
+Chipping Sodbury	538	606	6	0
+Chipping Norton	941	1455	6	0
+Chipping Campden	1050	1223	5	0
+Chipping	2883	417	4	0
+Chippenham	460	875	7	0
+Chinnor	702	2088	6	0
+Chinley	2340	1061	5	0
+Chilworth	216	2469	5	0
+Chilwell	1912	1764	6	0
+Chilton Foliat	432	1461	4	0
+Chilmark	92	956	4	0
+Childwall	2397	103	6	0
+Childswickham	1047	1106	5	0
+Childrey	584	1520	4	0
+Chilcompton	264	495	5	0
+Chilbolton	159	1564	5	0
+Chieveley	462	1684	5	0
+Chiddingfold	119	2377	5	0
+Chicksands	1046	2636	5	0
+Chicklade	109	873	0	0
+Chicheley	1103	2314	0	0
+Chew Stoke	354	367	5	0
+Chew Magna	366	390	5	0
+Chetwynd	1783	600	0	0
+Cheswardine	1865	582	4	0
+Chesterton	887	1815	5	0
+Chesterfield	2250	1583	8	0
+Chester	2190	108	7	0
+Chessington	362	2696	7	0
+Cheshunt	700	2970	7	0
+Chesham	700	2400	7	0
+Chertsey	388	2492	6	0
+Cherry Burton	2867	2500	5	0
+Cherhill	430	1049	4	0
+Chepstow	641	323	6	1
+Cheltenham	900	920	8	0
+Chelford	2271	717	5	0
+Chedworth	801	1077	5	0
+Cheddleton	2069	958	5	0
+Cheddington	848	2336	5	0
+Cheddar	275	223	6	0
+Chearsley	790	2038	4	0
+Cheadle Hulme	2376	810	7	0
+Cheadle	1983	1017	6	0
+Chatburn	2892	645	5	0
+Chasetown	1672	1075	6	0
+Charlwood	156	2774	5	0
+Charlton Kings	884	958	6	0
+Charlton	599	944	0	0
+Charlesworth	2433	1007	5	0
+Charlbury	873	1518	5	0
+Charfield	627	593	5	0
+Chapeltown	2465	1528	7	0
+Chapel en le Frith	2324	1087	6	0
+Chalgrove	665	1924	5	0
+Chalford	726	849	6	0
+Chalfont Saint Peter	609	2444	7	0
+Chalfont St Giles	632	2430	6	0
+Chadlington	895	1475	5	0
+Chaddesden	1930	1566	6	0
+Chacombe	1090	1717	4	0
+Caythorpe	2017	2400	5	0
+Caxton	1206	2907	4	0
+Cawthorne	2567	1427	5	0
+Cawood	2833	1870	5	0
+Catterall	2880	235	5	0
+Catford	445	2980	7	0
+Caterham	282	2921	7	0
+Castor	1573	2654	5	0
+Castlethorpe	1092	2165	0	0
+Castleford	2726	1637	7	0
+Castle Donington	1843	1658	6	0
+Castle Cary	90	486	5	0
+Cassington	790	1650	5	0
+Carterton	759	1406	6	0
+Carshalton	368	2832	7	0
+Carrington	2433	617	0	0
+Carlton le Moorland	2112	2355	4	0
+Carlton	1188	2393	5	0
+Carlby	1714	2554	4	0
+Cardington	1550	267	0	0
+Cardington	1117	2587	4	0
+Carcroft	2583	1824	6	0
+Capel	149	2676	5	0
+Cantley	2500	1950	0	0
+Cannock	1690	969	7	0
+Campsall	2619	1820	5	0
+Camerton	316	544	0	0
+Camberley	337	2257	7	0
+Calverton	2037	1917	6	0
+Calverton	1041	2150	0	0
+Calne	439	994	6	0
+Callow	1017	267	0	0
+Caldicot	587	243	6	1
+Caistor	2497	2685	5	0
+Caerwent	611	231	5	1
+Caerleon	610	46	6	1
+Caddington	866	2543	5	0
+Byfleet	340	2527	0	0
+Byfield	1175	1754	5	0
+Buxton	2257	1090	7	0
+Butleigh	101	315	4	0
+Butcombe	352	302	0	0
+Bushey	643	2639	7	0
+Bury	2600	700	7	0
+Burtonwood	2429	341	5	0
+Burton upon Trent	1807	1357	8	0
+Burton upon Stather	2649	2315	5	0
+Burton Pidsea	2763	2893	5	0
+Burton on the Wolds	1786	1870	5	0
+Burton Latimer	1364	2321	6	0
+Burton Joyce	1988	1966	6	0
+Burton Constable	2817	2800	0	0
+Burton	2267	2433	6	0
+Burstwick	2732	2860	5	0
+Burscough	2596	160	6	0
+Burrington	1350	183	0	0
+Burrington	329	251	4	0
+Burringham	2574	2260	5	0
+Burntwood	1681	1072	7	0
+Burnley	2800	767	8	0
+Burnham-on-Sea	239	2	7	0
+Burnham	535	2334	6	0
+Burley in Wharfedale	2910	1242	6	0
+Burley	1685	2304	0	0
+Burghclere	349	1676	4	0
+Burford	809	1364	5	0
+Burbage	352	1329	5	0
+Buntingford	946	2982	6	0
+Bunbury	2116	348	5	0
+Bulkington	324	916	4	0
+Bulford	189	1240	6	0
+Bugbrooke	1210	1987	5	0
+Bucknell	1360	49	4	0
+Buckland	678	1494	4	0
+Buckingham	1000	2012	6	0
+Buckden	1294	2751	5	0
+Bubwith	2819	2080	5	0
+Bubbenhall	1348	1533	4	0
+Bruton	112	547	5	0
+Broxbourne	747	2981	6	0
+Brownhills	1633	1067	6	0
+Broughton Gifford	372	824	5	0
+Broughton Astley	1528	1782	6	0
+Broughton	2567	2450	6	0
+Broughton	2163	7	6	1
+Broughton	1373	2225	5	0
+Broughton	1050	2306	0	0
+Brough	2729	2428	7	0
+Broseley	1613	517	6	0
+Broomfleet	2733	2333	0	0
+Brooke	1643	2254	0	0
+Bromyard	1190	491	6	0
+Bromsgrove	1336	940	7	0
+Bromham	1145	2471	6	0
+Bromfield	1383	233	0	0
+Bromborough	2349	21	6	0
+Brockley	400	233	4	0
+Brockhampton	983	417	0	0
+Broadway	1038	1139	5	0
+Broad Hinton	489	1152	4	0
+Broad Chalke	27	1052	4	0
+Broad Blunsdon	613	1221	5	0
+Brixworth	1329	2096	6	0
+Bristol	455	403	8	0
+Brinscall	2689	428	5	0
+Brinklow	1411	1636	5	0
+Brimscombe	720	814	5	0
+Brimfield	1307	304	5	0
+Brill	817	1950	5	0
+Brigstock	1458	2392	5	0
+Brighouse	2703	1216	7	0
+Brigg	2552	2508	6	0
+Brierley Hill	1482	879	7	0
+Brierfield	2825	766	6	0
+Bridgnorth	1537	580	6	0
+Brewood	1677	826	5	0
+Brent Knoll	252	43	5	0
+Brentford	486	2692	6	0
+Bremhill	457	970	0	0
+Breedon on the Hill	1802	1597	4	0
+Bredon	1030	883	5	0
+Bredbury	2417	883	6	0
+Bream	748	423	5	0
+Breadsall	1954	1549	5	0
+Brayton	2765	1911	5	0
+Bray	503	2312	0	0
+Braunstone	1618	1821	6	0
+Braunston	1290	1797	5	0
+Bratton	271	876	5	0
+Brassington	2085	1344	4	0
+Brantingham	2752	2423	0	0
+Brant Broughton	2078	2367	5	0
+Branston	2195	2525	6	0
+Bransford	1172	698	0	0
+Brandon	1384	1600	6	0
+Brandesburton	2911	2699	5	0
+Bramshall	1895	1089	4	0
+Brampton	1320	2780	6	0
+Bramley	2417	1733	0	0
+Bramley	327	1941	6	0
+Bramley	195	2441	6	0
+Bramhope	2885	1384	5	0
+Bramham	2881	1645	5	0
+Bramhall	2358	835	6	0
+Bramcote	1933	1750	6	0
+Braithwell	2447	1798	5	0
+Brailsford	1970	1378	5	0
+Bradwell	1049	2212	0	0
+Bradley	2550	2867	0	0
+Bradley	1758	821	4	0
+Bradford on Avon	348	749	6	0
+Bradford	2794	1248	8	0
+Bradfield	2417	1400	0	0
+Bradfield	449	1869	5	0
+Bracknell	414	2249	7	0
+Brackley	1033	1850	6	0
+Bozeat	1223	2327	5	0
+Box	415	754	0	0
+Bower Chalke	0	1033	0	0
+Bowdon	2376	635	6	0
+Bow Brickhill	1003	2319	4	0
+Bovingdon	723	2463	6	0
+Bourton on the Water	886	1245	5	0
+Bourton	74	672	5	0
+Bourne End	576	2287	6	0
+Bourne	1767	2617	6	0
+Bourn	1192	2936	4	0
+Boughton	2200	2017	6	0
+Bottesford	2550	2350	0	0
+Bottesford	1941	2199	5	0
+Boston Spa	2904	1655	6	0
+Boston	1976	2973	7	0
+Borrowash	1907	1616	6	0
+Borehamwood	655	2722	7	0
+Boreham	199	834	5	0
+Bonsall	2121	1415	5	0
+Bonby	2625	2515	4	0
+Bolton upon Dearne	2517	1683	6	0
+Bolton	2583	567	8	0
+Bolsover	2228	1708	6	0
+Bollington	2294	890	6	0
+Bodenham	1150	317	0	0
+Blyton	2444	2282	5	0
+Blyth	2379	1938	5	0
+Blunham	1147	2678	5	0
+Bloxwich	1618	996	7	0
+Bloxham	1020	1627	5	0
+Blockley	1012	1237	5	0
+Blisworth	1175	2059	5	0
+Blindley Heath	193	2949	5	0
+Blidworth	2098	1883	6	0
+Blewbury	569	1767	5	0
+Bletchley	993	2265	7	0
+Bletchingley	241	2900	5	0
+Bletchingdon	855	1728	4	0
+Bledington	903	1355	4	0
+Bleasby	2039	2065	5	0
+Bleadon	309	53	5	0
+Blakesley	1147	1912	4	0
+Blakemere	1065	66	0	0
+Blagdon	327	283	5	0
+Bladon	829	1649	5	0
+Blackwell	2117	1667	5	0
+Blackrod	2592	420	6	0
+Blackburn	2750	517	8	0
+Blaby	1576	1836	6	0
+Bitton	425	540	4	0
+Bisley	752	859	5	0
+Bishton	582	122	0	1
+Bishop Wilton	2986	2215	4	0
+Bishopthorpe	2919	1901	5	0
+Bishopstrow	193	845	0	0
+Bishopstone	551	1353	4	0
+Bishopstone	30	1097	0	0
+Bishops Cleeve	947	937	6	0
+Bishop Burton	2846	2502	4	0
+Bishampton	1162	983	4	0
+Bisham	561	2222	0	0
+Birstall	1667	1883	6	0
+Birmingham	1481	1100	9	0
+Birdwell	2514	1521	5	0
+Bircotes	2419	1951	6	0
+Bingley	2849	1161	6	0
+Bingham	1950	2041	6	0
+Binfield	432	2212	0	0
+Binbrook	2429	2819	5	0
+Bilston	1566	926	6	0
+Bilsthorpe	2140	1966	5	0
+Billingshurst	23	2546	6	0
+Billinghay	2080	2723	5	0
+Billinge	2498	292	6	0
+Billingborough	1894	2658	5	0
+Billesdon	1619	2059	5	0
+Biggleswade	1087	2735	6	0
+Bierton	831	2213	5	0
+Bidford-on-Avon	1170	1140	6	0
+Biddulph	2117	824	6	0
+Biddestone	461	802	4	0
+Biddenham	1138	2493	0	0
+Bicton	1728	184	4	0
+Bickley	2033	300	0	0
+Bickershaw	2514	431	5	0
+Bicker	1922	2820	5	0
+Bickenhill	1440	1275	0	0
+Bicester	900	1846	7	0
+Bewdley	1376	682	6	0
+Beverley	2846	2577	7	0
+Betley	2034	631	5	0
+Betchworth	234	2733	5	0
+Berrington	1650	300	0	0
+Berkswell	1409	1358	0	0
+Berkhamsted	760	2435	7	0
+Berkeley	691	541	5	0
+Beoley	1324	1104	5	0
+Bentworth	157	1949	4	0
+Bentley	2533	1850	7	0
+Benson	621	1890	6	0
+Benington	896	2890	4	0
+Belton	2550	2183	5	0
+Belton	1783	1662	5	0
+Belper	2023	1519	7	0
+Belgrave	1650	1883	6	0
+Belbroughton	1392	881	5	0
+Beighton	2333	1667	6	0
+Beeston	2117	317	0	0
+Beenham	416	1852	5	0
+Beeford	2970	2711	5	0
+Bedworth	1479	1531	7	0
+Bedford	1135	2534	8	0
+Beckington	264	713	5	0
+Beckingham	2400	2167	5	0
+Beckenham	409	2975	7	0
+Bearley	1244	1262	5	0
+Beaconsfield	612	2353	6	0
+Bayston Hill	1675	238	6	0
+Baydon	500	1403	4	0
+Bawtry	2431	1981	6	0
+Battlesden	948	2404	0	0
+Batley	2703	1366	7	0
+Bathford	400	698	0	0
+Bath	375	638	8	0
+Baston	1713	2648	5	0
+Bassingham	2129	2362	5	0
+Bassingbourn	1078	2946	5	0
+Baslow	2248	1378	5	0
+Basingstoke	262	1913	8	0
+Old Basing	267	1967	6	0
+Upper Basildon	482	1859	5	0
+Basford	1967	1817	6	0
+Baschurch	1788	147	5	0
+Barton upon Humber	2689	2556	6	0
+Barton under Needwood	1763	1276	6	0
+Barton Stacey	167	1622	5	0
+Barton-le-Clay	966	2573	6	0
+Barston	1400	1304	0	0
+Barrow upon Soar	1752	1854	6	0
+Barrow upon Humber	2675	2619	5	0
+Barrowford	2846	782	6	0
+Barrowden	1590	2398	4	0
+Barrowby	1916	2309	5	0
+Barnt Green	1359	993	6	0
+Barnsley	2550	1517	7	0
+Barnoldswick	2917	813	6	0
+Barnetby le Wold	2575	2594	5	0
+Barnet	650	2800	7	0
+Barnes	474	2752	7	0
+Barnburgh	2524	1727	5	0
+Barnack	1632	2592	5	0
+Barmby on the Marsh	2749	2044	4	0
+Barlow	2750	1978	5	0
+Barlestone	1647	1630	5	0
+Barlborough	2288	1712	5	0
+Barlaston	1942	829	5	0
+Barkisland	2676	1082	5	0
+Barkham	398	2124	0	0
+Barford St Michael	991	1635	4	0
+Barford St Martin	83	1078	4	0
+Bardsey	2885	1555	5	0
+Bardney	2210	2676	5	0
+Barby	1328	1795	5	0
+Banwell	329	131	5	0
+Banstead	322	2793	7	0
+Banks	2683	83	5	0
+Banbury	1063	1658	7	0
+Bampton	726	1455	5	0
+Bamford	2348	1311	5	0
+Baltonsborough	112	345	4	0
+Balham	450	2849	6	0
+Baldock	988	2812	6	0
+Balcombe	57	2866	5	0
+Bakewell	2213	1325	6	0
+Bainton	2950	2467	0	0
+Baildon	2847	1212	6	0
+Bagworth	1673	1657	5	0
+Bagshot	361	2312	6	0
+Badsworth	2629	1699	4	0
+Badsey	1088	1101	5	0
+Badby	1229	1817	4	0
+Bacup	2703	799	6	0
+Bacton	983	83	0	0
+Aynho	995	1748	4	0
+Aylestone	1604	1854	6	0
+Aylesbury	817	2185	7	0
+Axbridge	285	179	5	0
+Awsworth	1989	1716	5	0
+Avening	680	831	5	0
+Avebury	417	1133	0	0
+Austrey	1657	1433	5	0
+Audley	2050	700	6	0
+Audlem	1990	493	5	0
+Auckley	2504	1978	5	0
+Atworth	392	807	5	0
+Atwick	2940	2811	0	0
+Attleborough	1513	1545	6	0
+Atherton	2524	506	7	0
+Atherstone	1575	1453	6	0
+Astwood Bank	1260	1062	5	0
+Astwood	1100	2400	0	0
+Astwick	1032	2769	0	0
+Aston Clinton	800	2275	6	0
+Aston	725	1492	5	0
+Astley	1767	300	0	0
+Aspley Guise	1012	2367	0	0
+Aslockton	1953	2103	5	0
+Askham Richard	2925	1815	0	0
+Askern	2616	1848	6	0
+Ashwell	1713	2280	0	0
+Ashwell	1039	2846	5	0
+Ash Vale	264	2277	6	0
+Ashton-under-Lyne	2489	901	7	0
+Ashton under Hill	1041	995	5	0
+Ashton Keynes	645	1068	5	0
+Ashton in Makerfield	2483	350	7	0
+Ashtead	309	2700	6	0
+Ashover	2166	1521	4	0
+Ashley	2350	667	0	0
+Ashleworth	929	725	4	0
+Ashford	432	2542	7	0
+Ashcott	129	190	5	0
+Ashby-de-la-Zouch	1746	1527	6	0
+Ashbury	564	1381	4	0
+Ashbourne	2017	1267	6	0
+Ash	1950	350	5	0
+Ascott under Wychwood	867	1435	4	0
+Ascot	411	2325	6	0
+Arnold	2000	1867	7	0
+Armthorpe	2535	1947	6	0
+Armitage	1742	1117	6	0
+Arlington	759	1164	4	0
+Arlesey	1007	2734	6	0
+Ardingly	49	2923	5	0
+Appley Bridge	2578	279	6	0
+Appleton	2352	428	0	0
+Appleton	710	1639	5	0
+Appleshaw	237	1435	4	0
+Appleby Magna	1682	1466	5	0
+Appleby	2622	2434	4	0
+Anstey	1674	1812	6	0
+Ansty	36	936	0	0
+Andoversford	875	1031	4	0
+Andover	211	1506	7	0
+Ancaster	1983	2464	5	0
+Ampthill	1027	2504	7	0
+Ampney Crucis	714	1095	4	0
+Amesbury	175	1219	6	0
+Amersham	667	2383	7	0
+Ambrosden	871	1879	5	0
+Alvington	704	425	4	0
+Alveston	588	469	5	0
+Alveley	1457	646	5	0
+Alvechurch	1352	1035	5	0
+Altrincham	2388	652	7	0
+Alton	149	2025	7	0
+Alsager	2096	694	6	0
+Alrewas	1733	1250	5	0
+Almondsbury	554	429	5	0
+Allington	1953	2274	4	0
+Allington	150	1300	0	0
+Alfreton	2098	1616	7	0
+Aldridge	1605	1083	7	0
+Aldford	2128	132	4	0
+Aldershot	248	2236	7	0
+Alderley Edge	2304	762	6	0
+Alderbury	44	1266	5	0
+Aldbury	802	2398	4	0
+Aldbrough	2829	2885	5	0
+Aldbourne	481	1382	5	0
+Alconbury	1369	2740	5	0
+Alcester	1217	1133	6	0
+Albury	220	2498	4	0
+Albrighton	1636	720	6	0
+Akeley	1034	2030	4	0
+Airmyn	2721	2100	5	0
+Adwick le Street	2571	1815	7	0
+Adlington	2613	393	6	0
+Addlestone	371	2506	6	0
+Addingham	2945	1116	6	0
+Adderbury	1017	1688	5	0
+Acton Trussell	1761	903	5	0
+Acton Burnell	1614	305	4	0
+Acton	509	2724	7	0
+Accrington	2754	641	7	0
+Abram	2509	407	6	0
+Abingdon	671	1717	7	0
+Aberford	2826	1658	5	0
+Abbotts Ann	190	1468	5	0
+Abbots Langley	706	2582	6	0
+Abbots Bromley	1817	1123	5	0
+Abbey Dore	967	100	0	0
+Rogiet	589	221	5	1
+Parc Seymour	622	143	5	1
+Eastington	747	674	5	0
+Hawkesbury Upton	580	681	5	0
+Whitley	395	836	5	0
+Blackford	226	152	5	0
+Woolavington	165	62	5	0
+East Huntspill	202	60	5	0
+Kewstoke	365	41	0	0
+East Brent	264	65	4	0
+Pucklechurch	486	566	5	0
+Peasedown Saint John	317	576	6	0
+Severn Beach	560	337	5	0
+Easton-in-Gordano	476	300	6	0
+Bishop Sutton	334	405	5	0
+Croscombe	197	411	4	0
+Chapmanslade	229	751	4	0
+Stockton	145	968	0	0
+Boyton	155	929	0	0
+Sutton Veny	178	850	5	0
+Marston	311	950	0	0
+Neston	412	799	6	0
+Kington Langley	489	883	5	0
+Camden Town	541	2857	7	0
+Camberwell	474	2906	0	0
+Telford	1677	551	8	0
+Walton	2925	1673	0	0
+Clifford	2895	1654	0	0
+East Keswick	2894	1548	5	0
+Shadwell	2855	1527	5	0
+Fairburn	2744	1716	5	0
+Barlby	2800	1959	6	0
+Blackmoorfoot	2614	1144	6	0
+Meltham Mills	2594	1160	6	0
+Camblesforth	2727	1980	5	0
+Sharlston	2670	1587	6	0
+Kennington	488	2894	6	0
+Moor Park	630	2566	6	0
+North Watford	681	2606	7	0
+Cameley	316	439	5	0
+Copthorne	139	2883	6	0
+Yateley	343	2170	7	0
+Oakmere	2220	359	0	0
+Didsbury	2417	769	6	0
+Hellaby	2423	1759	5	0
+Langstone	606	88	0	1
+Tintern	697	319	5	1
+George Green	522	2444	5	0
+Kellington	2718	1834	5	0
+Thrussington	1736	1959	4	0
+Virginia Water	403	2433	5	0
+Churt	136	2225	5	0
+Wychbold	1290	884	5	0
+Gerrards Cross	586	2445	7	0
+Maidenbower	108	2847	6	0
+Furnace Green	107	2831	6	0
+Broadfield	97	2793	6	0
+Bewbush	103	2777	6	0
+Gossops Green	111	2783	6	0
+Langley Green	128	2802	6	0
+Hale	2378	667	6	0
+Childer Thornton	2293	26	4	0
+Boars Hill	716	1707	4	0
+Clerkenwell	524	2890	6	0
+Belsize Park	548	2828	6	0
+Chalk Farm	543	2850	7	0
+King's Cross	531	2877	6	0
+Barnsbury	541	2883	6	0
+Little Chalfont	668	2430	6	0
+Amersham on the Hill	675	2393	6	0
+Shadwell	511	2943	6	0
+Tolworth	380	2719	6	0
+Kingston upon Thames	413	2703	6	0
+Hinchley Wood	375	2662	5	0
+South Croydon	362	2906	7	0
+Surbiton	391	2702	7	0
+Failsworth	2505	834	7	0
+Radcliffe	2562	675	7	0
+Wimbledon Park	435	2801	6	0
+Stoke St Michael	221	518	5	0
+Clayton-le-Woods	2697	332	6	0
+Binfield Heath	501	2074	4	0
+Stockton on the Forest	2996	1998	5	0
+Billington	2816	576	5	0
+Brixton Hill	452	2877	6	0
+Nether Heyford	1221	1965	5	0
+Featherstone	1645	907	6	0
+Belmont	1043	258	5	0
+Calcot	441	1949	6	0
+Earl Shilton	1577	1685	7	0
+St. Georges	362	102	0	0
+Edingworth	275	77	4	0
+Carden	2072	203	0	0
+Lostock	2579	497	5	0
+Bay Horse	2969	224	5	0
+Adlington	2320	863	5	0
+Winterbourne	523	496	0	0
+Charvil	476	2114	5	0
+Essington	1629	942	6	0
+Bordon	114	2138	7	0
+Knaphill	320	2384	6	0
+Lytham St Annes	2743	3	7	0
+Curdworth	1534	1263	5	0
+Chorlton	2050	595	4	0
+Scissett	2590	1376	5	0
+Hoole	2200	123	5	0
+Knowl Hill	507	2182	5	0
+Peaslake	192	2553	5	0
+Catcliffe	2393	1638	5	0
+Walton	2649	1534	0	0
+Hadley Wood	667	2830	7	0
+Greenhill	583	2661	6	0
+Crystal Palace	419	2921	6	0
+Grappenhall	2372	453	6	0
+Muswell Hill	591	2858	7	0
+Whiston	2420	211	6	0
+Mottram St. Andrew	2306	819	0	0
+Barnwood	864	799	5	0
+Chapel Allerton	2829	1462	6	0
+Greenfield	1003	2534	5	0
+Byram	2724	1739	5	0
+Winscombe	318	168	6	0
+Chiseldon	516	1268	5	0
+Donnington	951	1279	6	0
+Babworth	2318	2024	5	0
+Appleton Thorn	2350	455	5	0
+Guilden Sutton	2208	170	5	0
+Blacon	2208	75	6	0
+Chelmsley Wood	1478	1262	6	0
+Donington le Heath	1708	1622	6	0
+Clapham Junction	464	2832	6	0
+Crawley Down	121	2923	6	0
+Gotherington	965	945	5	0
+Latton	659	1129	4	0
+Ruardean	855	449	5	0
+Balsall Common	1392	1350	6	0
+Eton Wick	497	2366	5	0
+Chalgrave	935	2464	5	0
+Chalton	928	2499	4	0
+Husborne Crawley	1016	2389	4	0
+Stewartby	1070	2485	5	0
+Kempston Hardwick	1090	2501	7	0
+Sidlow	205	2796	4	0
+Drayton Parslow	949	2220	4	0
+Dorchester on Thames	647	1833	5	0
+Eversley	354	2111	5	0
+Harmondsworth	488	2522	5	0
+Kingston Blount	689	2068	4	0
+Murton	2966	1989	4	0
+Burpham	260	2456	6	0
+Lightwater	348	2329	6	0
+Fetcham	289	2644	6	0
+Lower Earley	427	2080	7	0
+Iver Heath	536	2482	6	0
+Askham Bryan	2929	1839	4	0
+Bartley Green	1435	1003	7	0
+Grimethorpe	2577	1623	6	0
+West Ealing	514	2677	6	0
+Apsley	736	2532	5	0
+Seer Green	618	2394	5	0
+Golders Green	576	2800	6	0
+Maxey	1658	2666	4	0
+Cross Hills	2906	1015	6	0
+Netherseal	1715	1423	4	0
+North Duffield	2826	2036	5	0
+Earlsfield	444	2815	6	0
+Failand	440	311	4	0
+Far Forest	1371	599	4	0
+Callow Hill	1359	627	5	0
+Knotty Ash	2416	104	6	0
+Old Swan	2414	91	6	0
+Hopwas	1642	1258	4	0
+Cotton End	1096	2583	5	0
+Dudswell	777	2399	4	0
+St Mary Bourne	254	1597	4	0
+Bracebridge Heath	2196	2466	6	0
+Glapwell	2189	1717	5	0
+Wickhamford	1072	1099	5	0
+Asfordby	1763	2041	5	0
+Letchworth Garden City	979	2773	7	0
+Cradley Heath	1472	918	6	0
+Stockton Heath	2371	426	6	0
+Maple Cross	625	2492	5	0
+Rossendale	2685	723	7	0
+High Peak	2368	1155	7	0
+Hope Valley	2348	1255	5	0
+Water Eaton	987	2278	6	0
+Harringay	582	2900	6	0
+Sonning Common	519	2022	6	0
+Osterley	480	2646	6	0
+Lower Broadheath	1214	723	5	0
+Hanley Swan	1084	726	4	0
+Apperley	953	798	4	0
+Hinton	1168	1782	5	0
+Cambourne	1221	2930	6	0
+Cotheridge	1192	687	0	0
+Ealing Broadway	516	2699	0	0
+Moreton Jeffries	1136	420	0	0
+Norbiton	412	2716	6	0
+Frilford	671	1636	0	0
+Anna Valley	193	1493	5	0
+Tickenham	443	197	4	0
+Frieth	605	2148	4	0
+Hampton Wick	420	2685	6	0
+Bradley	2012	1331	0	0
+Stanton Drew	367	414	0	0
+Rushmoor	158	2248	5	0
+Rodsley	1960	1300	0	0
+Yeldersley	1989	1338	0	0
+Greenham	387	1689	0	0
+Uckington	923	875	0	0
+Shipton	867	1056	0	0
+Milland	31	2196	4	0
+Lindford	119	2153	0	0
+Bridge Sollers	1077	139	0	0
+Wimpole	1131	2966	0	0
+Westhumble	255	2665	4	0
+Headley	281	2723	5	0
+Mayford	296	2425	5	0
+Frimley Green	306	2267	6	0
+Sheerwater	336	2466	5	0
+Tidbury Green	1381	1144	0	0
+Dickens Heath	1386	1161	6	0
+Earlswood	1366	1167	5	0
+Cheswick Green	1380	1186	0	0
+Wormley	136	2353	5	0
+Alfold Crossways	108	2485	4	0
+Barns Green	33	2604	5	0
+Headstone	593	2655	6	0
+Wood Street Village	251	2363	5	0
+Fairlands	262	2379	5	0
+Stratton	734	1020	5	0
+Twigworth	901	777	5	0
+Brookenby	2441	2807	4	0
+Hockley Heath	1353	1222	5	0
+Fleckney	1535	1954	6	0
+Ickford	761	1939	4	0
+Aston-on-Trent	1862	1614	5	0
+Ravenshead	2087	1840	6	0
+Houghton	1333	2879	5	0
+Upper Gravenhurst	1011	2621	4	0
+Holywell Green	2674	1133	5	0
+Keyworth	1871	1910	6	0
+Ailsworth	1576	2650	0	0
+Aylburton	715	447	4	0
+Monkton Farleigh	388	719	0	0
+Netherley	2391	161	6	0
+Welham Green	735	2779	5	0
+Great Haywood	1808	1000	5	0
+Bedmond	721	2589	4	0
+Hyde Heath	693	2346	5	0
+Chesham Bois	708	2386	5	0
+Mossley Hill	2377	87	6	0
+Allerton	2367	106	6	0
+Groby	1659	1776	6	0
+Ratby	1650	1759	6	0
+Chadderton	2545	860	7	0
+Brockley	464	2963	6	0
+Ladywell	455	2978	6	0
+Crofton Park	451	2966	6	0
+East Sheen	463	2732	6	0
+Mortlake	469	2733	6	0
+Coven	1656	865	5	0
+Grayshott	111	2249	5	0
+Thurlaston	1587	1741	5	0
+Huncote	1573	1764	5	0
+Ashley Green	737	2413	4	0
+Brookmans Park	720	2798	6	0
+Evenley	1005	1855	4	0
+Cragg vale	2706	1001	4	0
+West Ilsley	540	1676	4	0
+Holbeck	2784	1432	6	0
+Burngreave	2393	1542	7	0
+Archway	567	2866	8	0
+Castle Vale	1519	1203	6	0
+King's Clipstone	2177	1899	5	0
+Sinfin	1882	1513	6	0
+Hardwick Village	2274	1957	5	0
+New Basford	1973	1834	6	0
+Chaddleworth	493	1596	0	0
+Gateacre	2383	139	6	0
+Bricket Wood	707	2633	6	0
+Tunstall	2058	789	6	0
+Corby Glen	1813	2482	5	0
+Rastrick	2692	1212	6	0
+Saint Andrews Quay	2727	2624	3	0
+Basford, Stoke-on-Trent	2016	788	6	0
+Cranoe	1549	2119	0	0
+Wooburn Green	588	2321	6	0
+Flackwell Heath	598	2294	6	0
+Rowledge	185	2176	5	0
+Wexham Street	543	2427	4	0
+Chiswell Green	728	2640	6	0
+Rucklers Lane	726	2540	4	0
+Ley Hill	708	2431	4	0
+How Wood	719	2649	5	0
+Frogmore	718	2665	5	0
+Ivington	1205	227	5	0
+Leicester Forest East	1625	1782	6	0
+South Harefield	590	2520	5	0
+Denshaw	2590	961	4	0
+New Denham	554	2511	5	0
+Dobcross	2556	987	5	0
+Uppermill	2549	995	6	0
+Millhouse Green	2525	1328	5	0
+Upper Denby	2561	1342	4	0
+Upper Cumberworth	2575	1307	5	0
+Littlethorpe	1568	1798	5	0
+New Mill	2575	1250	6	0
+North Anston	2355	1777	6	0
+Hale Barns	2369	687	6	0
+Batchworth	634	2536	6	0
+Mill End	639	2499	6	0
+Holywell	647	2575	6	0
+Woodside	694	2598	6	0
+Meriden	683	2619	6	0
+Carpenders Park	629	2617	6	0
+Upton Lea	518	2423	6	0
+Britwell	536	2372	6	0
+Furze Platt	540	2263	6	0
+Pinkneys Green	533	2239	6	0
+Bennetts End	743	2551	6	0
+Nash Mills	724	2553	6	0
+Marshalswick	765	2691	6	0
+Jersey Farm	770	2704	5	0
+Shelsley Walsh	1264	591	0	0
+Scar Top	2832	989	4	0
+Primrose Place	1561	2891	6	0
+Oakwood	1943	1569	6	0

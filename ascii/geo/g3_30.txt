@@ -1,0 +1,5 @@
+Andaman and Nicobar
+Port Blair	2666	2746	8	0
+Bamboo Flat	2700	2717	6	0
+Prothrapur	2618	2724	6	0
+Garacharma	2614	2704	6	0

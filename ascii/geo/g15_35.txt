@@ -1,0 +1,26 @@
+Central Aimak	Middle Govĭ	Ulaanbaatar
+Ulaanjirem	50	567	0	1
+Ulaanhad	2950	553	0	0
+Ulan Bator	2908	1883	9	2
+Tsant	1183	1717	0	1
+Tsagaan-Ovoo	507	756	0	1
+Tavin	1392	735	0	1
+Suugaant	533	2045	0	1
+Rashaant	300	1200	0	1
+Nalayh	2767	2283	7	2
+Mandalgovi	763	1271	6	1
+Maanĭt	2250	2533	0	0
+Lün	2867	250	0	0
+Haraat	1417	2650	0	1
+Hajuu-Us	1050	2490	0	1
+Dzuunmod	2707	1953	6	0
+Dzogsool	1800	2150	0	0
+Bayantöhöm	1917	50	0	0
+Bayanbaraat	1867	1250	0	0
+Arhust	2794	2883	0	0
+Argatay	767	2983	0	1
+Argalant	2942	896	5	0
+Amardalay	1126	1374	0	1
+Altanbulag	2700	1400	0	0
+Höshigiyn-Ar	2557	1963	0	0
+Zuunmod	2707	1953	6	0

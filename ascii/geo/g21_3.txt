@@ -1,0 +1,47 @@
+Nordland	Trøndelag
+Verdal	793	2482	6	1
+Trondheim	430	1395	8	1
+Tanem	317	1450	5	1
+Straumen	872	2296	5	1
+Stjørdalshalsen	468	1926	6	1
+Steinkjer	1015	2495	6	1
+Sparbu	919	2433	4	1
+Skogn	704	2193	5	1
+Skaun	251	1052	5	1
+Skage	1467	2756	4	1
+Rørvik	1862	2237	5	1
+Rindal	55	212	4	1
+Ranemsletta	1494	2949	4	1
+Orkanger	307	850	6	1
+Namsos	1466	2496	6	1
+Meråker	414	2743	5	1
+Melhus	286	1278	6	1
+Malvik	433	1683	6	1
+Malm	1075	2224	5	1
+Lundamo	152	1286	5	1
+Løkken Verk	126	705	5	1
+Levanger	746	2300	7	1
+Leknes	2100	2700	0	1
+Lauvsnes	1501	1894	4	1
+Kyrksæterøra	291	89	5	1
+Krokstadøra	401	501	0	1
+Kolvereid	1865	2605	5	1
+Hovin	106	1224	4	1
+Hommelvik	411	1794	6	1
+Hell	446	1901	5	1
+Hegra	464	2115	4	1
+Gladstad	2677	2962	4	0
+Brekstad	687	665	5	1
+Botngård	765	809	5	1
+Bangsund	1392	2397	5	1
+Aas	50	2650	0	1
+Årnes	961	1226	0	1
+Å i Åfjord	961	1225	5	1
+Stjørdal	468	1918	6	1
+Frosta	589	1742	5	1
+Rissa	584	960	0	1
+Steinsdalen	1299	1513	0	1
+Støren	39	1285	0	1
+Børsa	327	1069	0	1
+Klæbu	298	1483	0	1
+Mebonden	230	2031	0	1

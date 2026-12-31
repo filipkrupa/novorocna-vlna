@@ -1,0 +1,47 @@
+Banten	Jakarta	Lampung
+Terbanggi Besar	1121	218	7	2
+Bandar Lampung	571	261	9	2
+Kubangkepuh	101	1028	0	0
+Surabaya	1329	726	0	2
+Sukadana	936	549	0	2
+Sekampung	867	436	0	2
+Panjang	524	320	0	2
+Pangarengan	43	1073	0	0
+Panaragan	1522	81	0	2
+Padangcermin	399	139	0	2
+Natar	691	193	0	2
+Metro	887	307	8	2
+Menggala	1529	252	0	2
+Lontar	30	1305	0	0
+Labuhanmaringgai	649	810	0	2
+Kedaton	616	260	0	2
+Kalianda	262	592	0	2
+Jepara	831	704	0	2
+Jabung	537	668	0	2
+Gunung Sugih	1025	214	0	2
+Gedong Tataan	617	96	0	2
+Bojonegara	30	1096	0	0
+Bangunrejo	860	37	0	2
+Punggur	959	277	0	2
+Pekalongan	917	359	0	2
+Batanghari	859	375	0	2
+Langgen	17	1306	0	0
+Pulau Untung Jawa	22	1707	5	1
+Pakuncen	46	1071	0	0
+Curug	19	1019	0	0
+Bandaragung	708	693	0	2
+Gadingrejo	628	62	0	2
+Palas	348	680	0	2
+Sidorejo	415	524	0	2
+Pasuruan	254	677	0	2
+Penengahan	229	697	0	2
+Timurjaya	186	1285	0	0
+Kedondong	537	1	0	2
+Pulau Pramuka	254	1614	0	1
+Wiralaga Mulya	2157	494	0	2
+Pulau Kelapa	346	1569	6	1
+Pulau Harapan	347	1579	5	1
+Pulau Panggang	262	1601	6	1
+Pulau Tidung	202	1498	6	1
+Bangunrejo	892	77	0	2
+Swastika Buana	1202	511	5	2

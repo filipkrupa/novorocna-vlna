@@ -1,0 +1,95 @@
+	Boa Vista	Maio	Praia	Ribeira Grande de Santiago	Sal	Santa Catarina	Santa Cruz	São Domingos	São Filipe	São Lourenço dos Órgãos	São Miguel	São Salvador do Mundo	Tarrafal
+Vila do Maio	138	788	6	2
+Tarrafal	279	248	6	13
+São Domingos	24	438	5	8
+Santa Maria	1598	1095	6	5
+Santa Cruz	134	441	6	7
+Sal Rei	1176	1083	6	1
+Rui Vaz	35	400	5	3
+Ribeirão Chiqueiro	6	476	5	8
+Ribeira da Prata	229	255	5	13
+Ribeira da Barca	137	241	5	6
+Rabil	1130	1113	5	1
+Praia Baixo	59	528	5	8
+Rincão	61	235	5	6
+Picos	84	368	5	12
+Palmeira	1758	1017	5	5
+Achada Monte	235	356	5	11
+Fundura	168	304	5	6
+Figueira das Naus	182	268	5	6
+Calheta	230	786	5	2
+Calheta de São Miguel	186	408	6	11
+Assomada	100	317	7	6
+João Teves	67	411	4	10
+Pedra Badejo	137	469	6	7
+Espargos	1755	1055	7	5
+Cancelo	149	433	5	7
+Ponta Verde	199	400	5	9
+Boa Entrada	115	332	5	6
+Veneza	193	403	5	11
+Pico Leao	44	348	4	4
+Gil Bispo	109	340	5	6
+Cha de Tanque	92	298	5	6
+Ribeirao Manuel	108	295	5	6
+Achada Leitão	97	382	5	12
+Nhagar	105	327	5	0
+Achada Lem	139	322	5	6
+Terra Boa	1792	1048	4	5
+Estância de Baixo	1138	1125	4	1
+Chão Bom	256	261	6	13
+Terra Branca	133	446	4	7
+Espinho Branco	208	365	5	11
+Achada Tenda	248	340	5	13
+Pilão Cão	197	368	5	11
+Tagarra	163	381	4	11
+Rocha Lama	128	469	4	7
+Salinas	134	468	5	7
+João Dias	151	332	4	6
+Saltos de Cima	139	358	4	6
+Achada Abaixo	152	438	4	7
+Cutelo Gomes	163	353	4	11
+Ponta da Achada	133	460	5	7
+Achada Laje	166	424	4	7
+Palha Carga	72	302	5	6
+Achada Fazenda	119	481	5	7
+Pinha de Engenho	79	336	4	6
+Milho Branco	27	479	4	8
+Achada Igreja	80	371	5	12
+Chã da Silva	115	448	5	7
+Fonte Lima	89	341	5	6
+Achada Gomes	102	320	4	6
+Bolanha	97	339	4	6
+Matinho	103	421	4	7
+Praia Formosa	39	486	5	8
+Bombardeiro	85	322	5	6
+Achada Galego	93	317	5	6
+Renque de Purga	81	475	5	7
+Cumbem	91	331	5	6
+Picos Acima	75	354	5	12
+Aboboreiro	84	352	4	12
+Água de Gato	35	418	5	8
+Junco	82	347	4	12
+Bel Bel	147	418	4	7
+Principal	203	327	5	11
+Leitão Grande	83	370	5	12
+Pedra Barro	99	327	4	6
+Cutelo	109	325	4	6
+Fontes Almeida	1	448	5	8
+Achada Tossa	130	304	5	6
+Cruz Grande	130	328	5	6
+Fonteana	115	323	5	6
+Mancholy	133	314	5	6
+Mato Gege	70	326	4	6
+Centro (Cidade)	96	334	4	6
+Achada Riba	92	334	5	6
+Monte Negro	64	482	4	7
+Ribeira Seca	102	467	4	7
+Achada Fatima	139	465	5	7
+Cutelinho	138	471	5	11
+Porto Baixo	140	471	4	7
+Zona Tenda	136	460	5	7
+Fontona	144	787	4	2
+Bom Sossego	1177	1082	5	1
+Santa Maria Centro	1599	1096	5	5
+São Paulo	1602	1097	5	5
+Hortelã de Baixo	1758	1061	5	5

@@ -325,19 +325,19 @@ function pack(out, x0, x1, y0, y1, box) {
 /* ───────── public: photo ───────── */
 // bitmap: ImageBitmap | canvas | img. opts.cut = {data:Uint8Array, w, h} alpha mask of the person (top row first, covers the whole picture) or null.
 export function imagePoints(bitmap, n, opts = {}) {
-  const box = opts.box || [.86, 1.1], cut = opts.cut && opts.cut.data && opts.cut.w > 0 ? opts.cut : null, bw = bitmap.width || bitmap.videoWidth || 1, bh = bitmap.height || bitmap.videoHeight || 1; n = Math.max(1, n | 0);
+  const box = opts.box || [.86, 1.1], whole = !!opts.whole, cut = !whole && opts.cut && opts.cut.data && opts.cut.w > 0 ? opts.cut : null, bw = bitmap.width || bitmap.videoWidth || 1, bh = bitmap.height || bitmap.videoHeight || 1; n = Math.max(1, n | 0);
   // crop: the person, or the middle 4:5
   let rx = 0, ry = 0, rw = bw, rh = bh, has = false, focus = null;
   if (cut) { let x0 = cut.w, x1 = 0, y0 = cut.h, y1 = 0, c = 0; for (let y = 0; y < cut.h; y++) for (let x = 0; x < cut.w; x++) if (cut.data[y * cut.w + x] > 140) { c++; if (x < x0) x0 = x; if (x > x1) x1 = x; if (y < y0) y0 = y; if (y > y1) y1 = y; }
     if (c > cut.w * cut.h * .03) { has = true; const px = (x1 - x0) * .05 + 1, py = (y1 - y0) * .05 + 1; x0 = Math.max(0, x0 - px); y0 = Math.max(0, y0 - py); x1 = Math.min(cut.w, x1 + 1 + px); y1 = Math.min(cut.h, y1 + 1 + py); rx = x0 / cut.w * bw; ry = y0 / cut.h * bh; rw = (x1 - x0) / cut.w * bw; rh = (y1 - y0) / cut.h * bh; if (rh > rw * 1.45) rh = rw * 1.45; } }
-  if (opts.face && opts.face.length === 4) {      // [x, y, w, h] 0..1, y down: head and shoulders fill the picture, so a face gets enough lights
+  if (!whole && opts.face && opts.face.length === 4) {      // [x, y, w, h] 0..1, y down: head and shoulders fill the picture, so a face gets enough lights
     const [fx, fy, fw, fh] = opts.face.map(Number); if (fw > .02 && fh > .02 && fw <= 1 && fh <= 1) { const cx = (fx + fw / 2) * bw, W = Math.min(bw, fw * bw * 1.6), H = Math.min(bh, fh * bh * 1.6); rx = clamp(cx - W / 2, 0, bw - W); ry = clamp((fy - fh * .38) * bh, 0, bh - H); rw = W; rh = H; focus = [(cx - rx) / rw, ((fy + fh / 2) * bh - ry) / rh, fw * bw / rw * .62, fh * bh / rh * .66]; }
-  } else if (!has) { if (rw > rh * 1.05) { rx = (bw - rh * 1.05) / 2; rw = rh * 1.05; } else if (rh > rw * 1.35) { ry = (rh - rw * 1.35) * .4; rh = rw * 1.35; } }
+  } else if (!has && !whole) { if (rw > rh * 1.05) { rx = (bw - rh * 1.05) / 2; rw = rh * 1.05; } else if (rh > rw * 1.35) { ry = (rh - rw * 1.35) * .4; rh = rw * 1.35; } }
   const T = 260, k = T / Math.max(rw, rh), w = Math.max(24, Math.round(rw * k)), h = Math.max(24, Math.round(rh * k)), c = canvas(w, h), g = ctx2d(c); g.imageSmoothingQuality = 'high'; g.drawImage(bitmap, rx, ry, rw, rh, 0, 0, w, h);
   const d = g.getImageData(0, 0, w, h).data, N = w * h, L = new Float32Array(N), A = new Float32Array(N);
   for (let y = 0; y < h; y++) for (let x = 0; x < w; x++) { const i = y * w + x; L[i] = Math.sqrt((.3 * d[i * 4] ** 2 + .59 * d[i * 4 + 1] ** 2 + .11 * d[i * 4 + 2] ** 2)) / 255; let a = d[i * 4 + 3] / 255;
     if (has) { const u = clamp((rx + (x + .5) / w * rw) / bw * cut.w - .5, 0, cut.w - 1.001), v = clamp((ry + (y + .5) / h * rh) / bh * cut.h - .5, 0, cut.h - 1.001), X = u | 0, Y = v | 0, fx = u - X, fy = v - Y, q = Y * cut.w + X, D0 = cut.data; const e = (D0[q] * (1 - fx) + (D0[q + 1] || 0) * fx) * (1 - fy) + ((D0[q + cut.w] || 0) * (1 - fx) + (D0[q + cut.w + 1] || 0) * fx) * fy; a *= smooth(105, 150, e); a *= 1 - smooth(.86, 1, y / h) * (ry + rh < bh * .999 ? 1 : .75); }
-    else { const u = (x + .5) / w * 2 - 1, v = (y + .5) / h * 2 - 1; a *= 1 - smooth(.8, 1.02, Math.pow(Math.abs(u) ** 3 + Math.abs(v) ** 3, 1 / 3)); }
+    else if (!whole) { const u = (x + .5) / w * 2 - 1, v = (y + .5) / h * 2 - 1; a *= 1 - smooth(.8, 1.02, Math.pow(Math.abs(u) ** 3 + Math.abs(v) ** 3, 1 / 3)); }
     A[i] = a; }
   const F = new Float32Array(N).fill(1); if (focus) for (let y = 0; y < h; y++) for (let x = 0; x < w; x++) F[y * w + x] = 1 - smooth(.85, 1.5, Math.hypot(((x + .5) / w - focus[0]) / focus[2], ((y + .5) / h - focus[1]) / focus[3]));   // 1 in the face, 0 far from it
   const fw0 = f => f[2] / .62;

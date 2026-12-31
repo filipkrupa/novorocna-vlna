@@ -1,0 +1,8 @@
+Scotland
+Stornoway	1209	2614	6	0
+Sandwick	1204	2643	4	0
+Portree	413	2806	5	0
+Isle of Lewis	1219	2612	6	0
+Isle of North Uist	606	1660	5	0
+Isle of South Uist	246	1667	5	0
+Benbecula	447	1657	5	0

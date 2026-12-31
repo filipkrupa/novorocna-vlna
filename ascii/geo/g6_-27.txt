@@ -1,0 +1,26 @@
+	Hanover	Sister Island	Westmoreland
+Whithorn	264	2967	6	3
+Savanna-la-Mar	219	2867	6	3
+Sandy Bay	449	2927	6	1
+Petersfield	262	2929	5	3
+Orange Bay	367	2692	5	1
+Negril	268	2652	6	3
+Lucea	451	2826	6	1
+Little London	248	2784	6	3
+Grange Hill	311	2816	6	3
+Frome	294	2845	5	3
+Cascade	397	2897	5	1
+Bluefields	166	2973	5	3
+Barbican	450	2899	6	1
+Watering Place	1737	1222	5	0
+Tibbetts Turn	1733	1216	5	0
+The Moorings	1733	1217	5	2
+Spot Bay	1754	1254	5	0
+Molusca Heights	1732	1213	5	0
+Half Way Ground	1721	1178	5	0
+Frenchman’s Fort	1694	1121	4	2
+Foster Land	1744	1264	5	0
+Creek	1744	1234	5	0
+Battle Ground	1738	1239	5	0
+Banksville	1701	1152	5	2
+Little Cayman	1661	890	0	2

@@ -1,0 +1,203 @@
+	Ammochostos	Beirut	Bekaa	Keryneia	Larnaka	Latakia	Limassol	Mount Lebanon	Nabatieh	Nicosia	North Lebanon	Northern District	Quneitra	Rif-dimashq	South Governorate	Tartus
+Protaras	2013	1058	7	1
+Zýgi	1729	338	4	5
+Aigialoúsa	2535	1189	5	1
+Germasógeia	1721	84	6	7
+Géri	2106	420	6	10
+Xylotymbou	2016	743	5	5
+Xylofágou	1977	849	6	5
+Tséri	2073	323	6	10
+Voróklini	1981	656	5	5
+Troúlloi	2033	616	5	5
+Tríkomo	2286	892	6	1
+Tersefánou	1854	547	5	5
+Stróvolos	2149	334	7	10
+Siá	1955	390	4	10
+Rizokárpaso	2597	1379	6	1
+Pyrgos	1742	183	5	7
+Pýla	2005	689	5	5
+Psimolofou	2062	263	5	10
+Psevdás	1945	461	5	5
+Potámi	2104	30	4	10
+Frénaros	2041	922	5	1
+Perivólia	1829	583	5	5
+Peristeróna	2129	79	5	10
+Pérgamos	2042	708	6	5
+Péra	2033	254	5	10
+Parekklisha	1746	158	5	7
+Paralímni	2039	982	6	1
+Páno Léfkara	1817	283	5	5
+Páno Defterá	2078	266	5	10
+Palodeia	1745	6	5	7
+Oroúnta	2101	94	4	10
+Ormidhia	1992	777	6	5
+Nicosia	2173	354	8	10
+Mouttagiáka	1720	101	5	7
+Mosfilotí	1953	425	5	5
+Mitseró	2043	124	5	10
+Meneou	1861	593	5	5
+Mazotós	1804	489	5	5
+Mathiátis	1963	336	4	10
+Maróni	1757	357	4	5
+Mámmari	2176	204	5	10
+Lythrodóntas	1951	298	5	10
+Lýmpia	1999	462	5	10
+Livádia	1955	627	6	5
+Liopétri	2009	893	6	1
+Limassol	1684	38	8	7
+Leonárisso	2469	1139	5	1
+Lefkónoiko	2260	732	5	1
+Larnaca	1922	628	7	5
+Lápithos	2338	174	6	4
+Kyrenia	2336	317	7	4
+Kórnos	1922	396	5	5
+Kofínou	1824	391	5	5
+Kokkinotrimithiá	2153	200	6	10
+Klírou	2020	178	5	10
+Kíti	1849	575	6	5
+Choirokoitía	1797	335	4	5
+Káto Lakatámeia	2118	325	7	10
+Káto Defterá	2085	276	5	10
+Kálo Chorió	1929	536	5	5
+Kalavasos	1758	308	4	5
+Famagusta	2125	941	7	1
+Aglantziá	2154	396	7	10
+Episkopeió	2043	246	4	10
+Égkomi	2163	883	7	1
+Dhromolaxia	1876	587	6	5
+Derýneia	2065	961	6	1
+Dáli	2023	422	6	10
+Ágios Týchon	1726	139	5	5
+Ágios Dométios	2173	340	6	10
+Ayia Napa	1982	1002	6	1
+Avgórou	2036	839	6	1
+Áchna	2055	784	5	1
+Athíenou	2062	542	6	5
+Astromerítis	2141	38	5	10
+Ergátes	2054	243	5	10
+Aradíppou	1948	588	7	5
+Aredioú	2048	196	5	10
+Anafotída	1824	464	4	5
+Alethrikó	1861	494	5	5
+Alámpra	1989	399	5	10
+Acherítou	2100	862	5	1
+Akáki	2133	129	5	10
+Agrós	1918	18	5	7
+Méniko	2109	145	5	10
+Dhekelia	1984	734	6	0
+Majdal Shams	270	2772	6	12
+‘Ein Qunīya	238	2731	5	12
+Ghajar	271	2623	5	12
+Tsuri’el	7	2314	5	12
+Yuval	246	2597	4	12
+Yiftaẖ	129	2552	4	12
+Yesud HaMa‘ala	59	2608	5	12
+Ya‘ara	68	2187	5	12
+maalot Tarshīhā	17	2267	7	12
+Kfar H̱oshen	12	2438	5	12
+Shlomi	72	2145	6	12
+She’ar Yashuv	230	2648	4	12
+Shamir	166	2660	5	12
+Sde Neẖemya	188	2624	5	12
+Sde Eli‘ezer	46	2565	5	12
+Sa‘ar	30	2109	5	12
+Riẖaniya	49	2488	5	12
+Qiryat Shmona	212	2570	7	12
+Ne’ot Mordekhay	160	2597	4	12
+Nahariyya	9	2098	7	12
+Mishmar HaYarden	5	2600	5	12
+Mi‘ilyā	28	2256	5	12
+Metula	279	2579	5	12
+Me‘ona	16	2261	5	12
+Matsuva	64	2158	5	12
+Ma‘yan Barukh	241	2608	5	12
+Lahavot HaBashan	141	2647	5	12
+Kerem Ben Zimra	38	2468	4	12
+Kfar Szold	195	2658	5	12
+Kfar Rosh HaNiqra	86	2116	5	12
+Kfar Gil‘adi	242	2575	4	12
+Kfar Blum	172	2610	5	12
+Kabri	21	2150	5	12
+Jīsh	22	2447	5	12
+Ḥurfeish	18	2348	6	12
+H̱ulata	51	2609	4	12
+H̱anita	87	2174	5	12
+HaGoshrim	221	2623	5	12
+Gesher HaZiv	40	2112	5	12
+Fassūta	49	2309	5	12
+‘En Ya‘aqov	10	2231	5	12
+Elon	63	2220	5	12
+Dan	240	2653	5	12
+Dalton	17	2489	5	12
+Dafna	230	2638	5	12
+Betset	71	2135	4	12
+Bet Hillel	209	2607	5	12
+Ben ‘Ammi	7	2126	5	12
+Ayyelet HaShaẖar	23	2577	5	12
+‘Avdon	48	2180	4	12
+‘Amir	179	2621	4	12
+Mārom Golan	132	2777	4	12
+Snir	242	2678	4	12
+‘Aramsha	87	2227	5	12
+Or HaGanuz	5	2447	4	12
+Neve Ziv	27	2184	5	12
+Zghartā	1397	2895	0	11
+Zahlé	847	2902	7	3
+Tripoli	1434	2844	8	11
+Tyre	273	2194	8	15
+Srîfa	281	2396	6	15
+Sidon	558	2371	8	15
+Qâna	209	2299	6	15
+Marjayoun	360	2591	0	9
+Kfar Shouba	328	2693	5	9
+Kfar Kila	277	2552	6	9
+Jounieh	981	2618	7	8
+Joubb Jannîne	627	2784	0	3
+Byblos	1121	2648	7	8
+Jezzine	542	2584	0	15
+Hasbaya	398	2685	0	9
+Hrajel	1017	2792	6	8
+Habboûch	408	2482	7	9
+Fadous	1228	2656	5	11
+Bent Jbaïl	119	2433	0	9
+Bhamdoûn el Mhatta	809	2660	6	8
+Bhamdoun	795	2651	5	8
+Beït ed Dîne	694	2581	0	8
+Beirut	893	2502	9	2
+Baabda	834	2544	6	8
+Aaïtanît	561	2670	6	3
+Ain Ebel	110	2403	5	9
+Sarafand	449	2299	6	15
+En Nâqoûra	118	2140	7	15
+Nabatîyé et Tahta	379	2484	8	9
+Aanjar	728	2931	5	3
+Amioûn	1300	2809	0	11
+Aalma ech Chaab	105	2182	5	15
+Jdaidet el Matn	891	2566	0	8
+Ghazieh	517	2369	7	15
+Batroûn	1255	2658	6	11
+Aley	805	2600	8	8
+Aajaltoûn	965	2683	6	8
+Râchaïya el Ouadi	501	2844	0	3
+Tebnine	194	2410	6	9
+Ţarţūs	1889	2887	8	16
+Qasţal Ma‘āf	2824	2952	0	6
+Mazra‘at Bayt Jinn	328	2921	0	14
+Mas‘adah	232	2756	0	13
+Khān Arnabah	184	2892	0	13
+Kassab	2926	2990	0	6
+Judaydat Yābūs	655	2973	5	14
+Jablah	2362	2928	7	6
+Jabā	163	2926	6	13
+Burj Islām	2674	2803	7	6
+Buq‘ātā	201	2779	6	13
+Ar Rawḑah	2072	2914	0	16
+Bāniyās	2182	2949	7	16
+‘Ayn al Bayḑā	2656	2889	0	6
+As Sawdā	1982	2944	0	16
+Arwād	1856	2859	0	16
+Al Qunayţirah	126	2825	7	13
+Latakia	2531	2791	9	6
+Al Hinādī	2513	2874	0	6
+Al Ḩamīdīyah	1715	2952	0	16
+Al Bahlūlīyah	2637	2960	0	6

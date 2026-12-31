@@ -1,18 +1,20 @@
 // app.js — PF 2027, the ASCII edition: one scene, twelve magics, everything printed as characters.
 // World units: x 0…1 across the 9:16 clip, y down from its top edge (0…1.778). Layers: sky → sparks → title → city → water → toys.
 import { createRenderer, SX, SY, MONO } from './render.js';
-import { CITIES, drawCity, nearest, byZone, offset, rng } from './city.js';
+import { CITIES, drawCity, drawVillage, distance, nearest, byZone, offset, rng } from './city.js';
 import { T, LANGS, greeting } from './text.js';
+import { placeAt } from './place.js';
 import { createAudio } from '../js/core/audio.js';
 import { createClip } from '../js/core/clip.js';
 import { createMic } from '../js/core/mic.js';
-import { cleanText, textPoints, imagePoints, pages } from '../js/core/shape.js';
+import { cleanText as clean, graphemes, textPoints, imagePoints } from '../js/core/shape.js';
 import { shareFile, downloadFile, canShare, shareLink, canShareLink, copy } from '../js/core/share.js';
 import { b64, unb64, crc8 } from '../js/core/link.js';
 import { SIGNATURE } from '../js/contract.js';
 
 // a gift made in the AR mode belongs there
 if (/^#[sfmgzk]/.test(location.hash)) location.replace('ar/' + location.search + location.hash);
+const MAX = 120, cleanText = s => clean(s, MAX);
 const $ = id => document.getElementById(id), TAU = Math.PI * 2, R = Math.random, CH = 16 / 9, WL = 1.455, SKY = .72;
 const clamp = (x, a = 0, b = 1) => x < a ? a : x > b ? b : x, mix = (a, b, t) => a + (b - a) * t, ease = t => 1 - (1 - t) ** 3, inout = t => t * t * (3 - 2 * t), pick = a => a[R() * a.length | 0];
 const store = { get(k) { try { return localStorage.getItem('pf-ascii-' + k); } catch (e) { return null; } }, set(k, v) { try { localStorage.setItem('pf-ascii-' + k, v); } catch (e) { /* private window */ } } };
@@ -35,8 +37,11 @@ function resize() {
   const W = Math.round(w * dpr), H = Math.round(h * dpr); U = cw * dpr; OX = (W - U) / 2; OY = (H - U * CH) / 2; P.resize(W, H, Math.max(5, Math.round(U / dense)));
   for (const l of [fx, town, head]) { l.c.width = P.pic.width; l.c.height = P.pic.height; } paintTown(); said = ''; overlay();
 }
-function paintTown() { const c = town.g; px(c); c.clearRect(0, 0, town.c.width, town.c.height); world(c, WL); drawCity(c, city); }
-function setCity(i, keep = true) { city = clamp(i | 0, 0, CITIES.length - 1); reveal = 0; if (keep) store.set('city', CITIES[city][0]); paintTown(); }
+function paintTown() { const c = town.g; px(c); c.clearRect(0, 0, town.c.width, town.c.height); world(c, WL); if (place?.own) drawVillage(c, place.name, place.pop); else drawCity(c, city); }
+// The place found by GPS (never an address) and how much of it is shown: 0 village or town, 1 region, 2 both, 3 nothing.
+let place = null, shows = clamp(+(store.get('shows') ?? (lang === 'uk' ? 1 : 0)) | 0, 0, 3);   // in Ukraine only the region by default
+const label = () => shows === 3 ? '' : !place ? CITIES[city][0] : shows === 1 ? place.region || place.name : shows === 2 && place.region && place.region !== place.name ? `${place.name} · ${place.region}` : place.name;
+function setCity(i, keep = true) { place = null; city = clamp(i | 0, 0, CITIES.length - 1); reveal = 0; if (keep) store.set('city', CITIES[city][0]); paintTown(); }
 
 /* ───────── big letters and the text layer ───────── */
 function big(c, s, x, y, size, fill, font = '900 1000px "Arial Black", "Helvetica Neue", Roboto, Arial, sans-serif', fit = 9) { c.save(); world(c); c.translate(x, y); c.scale(size / 1000, size / 1000); c.font = font; c.textAlign = 'center'; c.textBaseline = 'middle'; const w = c.measureText(s).width * size / 1000; if (w > fit) c.scale(fit / w, fit / w); c.fillStyle = fill; c.fillText(s, 0, 0); c.restore(); }
@@ -50,16 +55,18 @@ function title(dt) {
   c.globalCompositeOperation = 'destination-out'; for (let i = 0; k < 1 && i < 24; i++) { const at = (i * 7 % 24) / 24; if (k < at * .9 + .1) { c.fillStyle = '#000'; c.fillRect(i / 24, y - .2, 1 / 24 + .002, .4); } }
   px(g); g.globalAlpha = 1; g.drawImage(head.c, 0, 0);
 }
-let said = '', extra = '';
+let said = '', extra = '', litWas = 0, litAt = 0;
 const pad = n => String(n).padStart(2, '0');
 const targetOf = i => Date.UTC(2027, 0, 1) - offset(CITIES[i][3], new Date(Date.UTC(2026, 11, 31, 12))) * 60000;
 let target = 0;
 function clockText(ms, plain) { if (ms <= 0) return t.year; const s = Math.ceil(ms / 1000), d = s / 86400 | 0, h = pad(s / 3600 % 24 | 0) + ':' + pad(s / 60 % 60 | 0) + ':' + pad(s % 60); const n = d === 1 ? 0 : d > 1 && d < 5 ? 1 : 2; return (d ? d + ' ' + t.days[n] + ' ' : '') + h + (plain ? '' : ' ' + t.left); }
 function overlay() {
-  const s = [clockText(target - Date.now()), CITIES[city][0], extra, live, lang, P.over.width].join('|'); if (s === said) return; said = s;
+  const lit = show?.chars ? show.chars.reduce((a, q) => a + q.on, 0) : 0; if (lit !== litWas && time > litAt) { litAt = time + .07; litWas = lit; } else if (!lit) litWas = 0;
+  const s = [clockText(target - Date.now()), litWas, label(), extra, live, lang, P.over.width].join('|'); if (s === said) return; said = s;
   const c = P.og, k = P.over.width / canvas.width, u = U * k; c.setTransform(1, 0, 0, 1, 0, 0); c.clearRect(0, 0, P.over.width, P.over.height); c.textAlign = 'center'; c.textBaseline = 'middle'; c.shadowColor = '#000'; c.shadowBlur = u * .012;
   const put = (x, y, z, col, w = 600) => { let f = u * z; c.font = `${w} ${f}px ${MONO}`; const m = c.measureText(x).width; if (m > u * .94) { f *= u * .94 / m; c.font = `${w} ${f}px ${MONO}`; } c.fillStyle = col; c.fillText(x, OX * k + u / 2, OY * k + u * y); };
-  const [n, la, lo] = CITIES[city]; put(SIGNATURE, CH * .9, .028, '#fff8e6', 600); put(`${n.toUpperCase()} ${Math.abs(la).toFixed(2)}${la < 0 ? 'S' : 'N'} ${Math.abs(lo).toFixed(2)}${lo < 0 ? 'W' : 'E'}`, 1.542, .024, '#aeb8d4'); put(clockText(target - Date.now()), .475, .036, '#ffd45e'); if (extra) put(extra, .53, .036, '#fff');
+  put(SIGNATURE, CH * .9, .028, '#fff8e6', 600); if (label()) put(label().toLocaleUpperCase(lang), 1.542, .027, '#aeb8d4'); put(clockText(target - Date.now()), .475, .036, '#ffd45e'); if (extra) put(extra, .53, .036, '#fff');
+  if (litWas) { c.font = `700 ${u * show.size}px ${MONO}`; for (const q of show.chars) if (q.on) { c.fillStyle = q.col; c.fillText(q.g, OX * k + u * q.x, OY * k + u * q.y); } }
   P.overlay();
 }
 
@@ -97,9 +104,9 @@ function moveSparks(dt) {
 /* ───────── pictures in the sky: written by fireworks or by drones ───────── */
 let show = null, queue = [], shown = null;
 const INK = { fire: [[255, 212, 94], [255, 138, 92], [255, 111, 174]], drone: [[125, 220, 255], [240, 246, 255], [255, 212, 94]] };
-function form(pts, style, hold) {
+function form(pts, style, hold, cy = SKY) {
   const n = pts.pts.length / 2, dots = [], S = pts.scale, groups = clamp(Math.round(n / 160), 3, 6);
-  for (let i = 0; i < n; i++) { const x = .5 + pts.pts[i * 2] * S, y = SKY - pts.pts[i * 2 + 1] * S; dots.push({ tx: x, ty: y, x: 0, y: 0, a: 0, col: `rgb(${pts.col[i * 3]},${pts.col[i * 3 + 1]},${pts.col[i * 3 + 2]})`, ph: R() * TAU, k: clamp(Math.floor((x - .5 + S / 2) / S * groups), 0, groups - 1), d: 0, fx: 0, fy: 0, T: 1 }); }
+  for (let i = 0; i < n; i++) { const x = .5 + pts.pts[i * 2] * S, y = cy - pts.pts[i * 2 + 1] * S; dots.push({ tx: x, ty: y, x: 0, y: 0, a: 0, col: `rgb(${pts.col[i * 3]},${pts.col[i * 3 + 1]},${pts.col[i * 3 + 2]})`, ph: R() * TAU, k: clamp(Math.floor((x - .5 + S / 2) / S * groups), 0, groups - 1), d: 0, fx: 0, fy: 0, T: 1, ch: pts.ch ? pts.ch[i] : -1 }); }
   const s = { dots, style, t: 0, hold, out: 0 };
   if (style === 'fire' && !soft()) for (let j = 0; j < groups; j++) { const mine = dots.filter(d => d.k === j); if (!mine.length) continue; const cx = mine.reduce((a, d) => a + d.tx, 0) / mine.length, cy = mine.reduce((a, d) => a + d.ty, 0) / mine.length; mine.forEach(d => { d.d = 1e9; }); setTimeout(() => { if (show !== s) return; rocket(cx, cy, { time: .8, done: (x, y) => { mine.forEach(d => { d.d = s.t; d.fx = x; d.fy = y; d.T = .7 + R() * .7; }); burst(x, y, { n: 36, power: .8, kind: 'peony' }); } }); }, j * 260); }
   else { dots.sort((a, b) => a.tx - b.tx).forEach((d, i) => { const left = i < n / 2; d.fx = left ? -.12 - R() * .1 : 1.12 + R() * .1; d.fy = WL - .15 - R() * .3; d.d = .1 + (left ? i : n - i) / n * 1.8 + R() * .2; d.T = 2 + R() * .5; }); audio.whoosh({ sec: 2.4, gain: .5 }); audio.whoosh({ sec: 2.4, gain: .4, delay: 1 }); }
@@ -110,18 +117,35 @@ function stepShow(dt) {
   const s = show; s.t += dt; const c = g, ready = s.t > 4 + s.hold;
   if (ready && !s.out) { s.out = s.t; if (s.style === 'fire' && !queue.length) for (const d of s.dots) if (d.a) spark(d.x, d.y, (R() - .5) * .16, -.05 - R() * .12, d.col, 1.2 + R(), { r: .006 }); audio.whoosh({ sec: 1.2, gain: .3 }); }
   world(c); c.globalCompositeOperation = 'source-over'; world(fx.g); let gone = true;
+  // the whole photograph develops behind the lights, nothing cut off
+  if (s.pic) { const p = s.pic, a = clamp((s.t - 2.2) / 1.6) * (s.out ? clamp(1 - (s.t - s.out) * 1.4) : 1); if (a > 0) { c.globalAlpha = a; c.fillStyle = '#000'; c.fillRect(.5 - p.w / 2 - .012, p.cy - p.h / 2 - .012, p.w + .024, p.h + .024); c.drawImage(p.c, .5 - p.w / 2, p.cy - p.h / 2, p.w, p.h); c.globalAlpha = 1; } s.veil = a; }
+  if (s.chars && s.out) for (const q of s.chars) q.on = false;
   for (const d of s.dots) {
     const k = (s.t - d.d) / d.T; if (k <= 0) { gone = false; continue; } let x, y, a = 1; const e = s.style === 'fire' && !soft() ? ease(clamp(k)) : inout(clamp(k));
     x = mix(d.fx, d.tx, e); y = mix(d.fy, d.ty, e); if (s.style !== 'fire' || soft()) y -= Math.sin(clamp(k) * Math.PI) * .12; else y -= Math.sin(clamp(k) * Math.PI) * .03; d.a = 1; d.x = x; d.y = y;
     if (s.out) { const q = s.t - s.out; if (s.style === 'fire') a = clamp(1 - q * 2.5); else { const v = Math.max(0, q - (d.ph / TAU) * .8); y -= v * v * .35; x += (d.tx - .5) * v * v * .6; a = clamp(1.6 - v * .8); d.y = y; } if (a > 0 && y > -.3) gone = false; else continue; } else gone = false;
-    a *= .82 + .18 * Math.sin(time * 5 + d.ph); if (k < 1 && s.style === 'fire' && R() < .5) { fx.g.fillStyle = d.col; fx.g.fillRect(x - .003, y - .003, .006, .006); }
+    if (d.ch >= 0 && k >= 1 && !s.out) { s.chars[d.ch].on = true; continue; } if (s.veil) a *= 1 - s.veil; a *= .82 + .18 * Math.sin(time * 5 + d.ph); if (k < 1 && s.style === 'fire' && R() < .5) { fx.g.fillStyle = d.col; fx.g.fillRect(x - .003, y - .003, .006, .006); }
     c.globalAlpha = a; c.fillStyle = d.col; c.fillRect(x - .0052, y - .0058, .0104, .0116);
   }
   c.globalAlpha = 1; if (s.out && gone) { show = null; if (!queue.length && s.last) s.last(); }
 }
-const N = 1500;
-function sayInSky(text, style, last) { clearSky(); const list = pages(cleanText(text), N, 60); list.forEach((p, i) => queue.push(() => { const s = form(textPoints(p, N, { box: [.88, .4], gap: .0085, ink: INK[style], style: 'fill', seed: 7 }), style, list.length > 1 ? 2.6 : 6); s.last = i === list.length - 1 ? last : null; return s; })); shown = { text, style }; }
-function drawInSky(pic, style, last) { clearSky(); queue.push(() => { const s = form(imagePoints(pic, 2600, { box: [.8, .62], gap: .0075 }), style, 7); s.last = last; return s; }); }
+/** A long message is set in real type, line by line, so that every letter stays readable. */
+function typeset(text) {
+  const words = text.split(' ').flatMap(w => { const g = graphemes(w), o = []; for (let i = 0; i < g.length; i += 22) o.push(g.slice(i, i + 22)); return o; }), wide = g => /\p{Extended_Pictographic}|\p{Regional_Indicator}/u.test(g) ? 2 : 1, len = w => w.reduce((a, g) => a + wide(g), 0); let best = null;
+  for (let cols = 12; cols <= 26; cols++) { const lines = []; let cur = [], n = 0; for (const w of words) { const l = len(w); if (cur.length && n + 1 + l > cols) { lines.push(cur); cur = []; n = 0; } if (cur.length) { cur.push(' '); n++; } cur.push(...w); n += l; } if (cur.length) lines.push(cur); const long = Math.max(...lines.map(len)), size = Math.min(.9 / (long * .6), .42 / (lines.length * 1.2)); if (!best || size > best.size) best = { size, lines }; }
+  const chars = [], pts = [], col = [], ch = [], ink = INK.fire; best.lines.forEach((l, j) => { let x = -len(l) / 2; const y = (j - (best.lines.length - 1) / 2) * best.size * 1.2; for (const g of l) { const w = wide(g), cx = (x + w / 2) * best.size * .6; x += w; if (g === ' ') continue; const f = clamp(cx / .9 + .5) * 1.99, a = ink[f | 0], b = ink[(f | 0) + 1], c = a.map((v, i) => Math.round(mix(v, b[i], f % 1))); for (let q = 0; q < 6; q++) { pts.push(cx + (R() - .5) * best.size * .4, -y - .035 + (R() - .5) * best.size * .6); col.push(...c); ch.push(chars.length); } chars.push({ g, x: .5 + cx, y: SKY + .035 + y, col: `rgb(${c.map(v => Math.round(mix(v, 255, .35)))})`, on: false }); } });
+  return { pts, col, ch, chars, size: best.size, scale: 1 };
+}
+function sayInSky(text, style, last) { clearSky(); const s0 = cleanText(text), n = graphemes(s0).length; if (!n) return; queue.push(() => { const p = n > 26 ? typeset(s0) : textPoints(s0, n > 16 ? 2600 : 1600, { box: [.9, .46], gap: n > 16 ? .0072 : .0085, ink: INK[style], style: 'fill', seed: 7, max: MAX }), s = form(p, style, 6 + n * .07); s.chars = p.chars; s.size = p.size; s.last = last; return s; }); shown = { text, style }; }
+/** Characters show light, not colour: stretch the tones and lift local contrast, so faces and edges stay visible. */
+function develop(c) {
+  const w = c.width, h = c.height, q = c.getContext('2d'), im = q.getImageData(0, 0, w, h), d = im.data, n = w * h, L = new Float32Array(n), hist = new Uint32Array(256), sw = 14, sh = Math.max(2, Math.round(14 * h / w)), sum = new Float32Array(sw * sh), cnt = new Float32Array(sw * sh);
+  for (let i = 0; i < n; i++) { L[i] = .3 * d[i * 4] + .59 * d[i * 4 + 1] + .11 * d[i * 4 + 2]; hist[L[i] | 0]++; const b = (Math.floor(i / w) * sh / h | 0) * sw + ((i % w) * sw / w | 0); sum[b] += L[i]; cnt[b]++; }
+  let lo = 0, hi = 255, a = 0; while (lo < 200 && (a += hist[lo]) < n * .03) lo++; a = 0; while (hi > lo + 30 && (a += hist[hi]) < n * .03) hi--;
+  for (let i = 0; i < n; i++) { const x = clamp((i % w + .5) * sw / w - .5, 0, sw - 1.001), y = clamp((Math.floor(i / w) + .5) * sh / h - .5, 0, sh - 1.001), X = x | 0, Y = y | 0, fx = x - X, fy = y - Y, m = b => sum[b] / cnt[b], k = Y * sw + X, avg = mix(mix(m(k), m(k + 1), fx), mix(m(k + sw), m(k + sw + 1), fx), fy), v = clamp((L[i] - lo) / (hi - lo)), o = clamp(.52 * v + .24 + (L[i] - avg) / 255 * 2.1, .05, 1) ** 1.35, z = o * 255 / Math.max(12, L[i]); d[i * 4] = d[i * 4] * z; d[i * 4 + 1] = d[i * 4 + 1] * z; d[i * 4 + 2] = d[i * 4 + 2] * z; }
+  q.putImageData(im, 0, 0);
+}
+function drawInSky(pic, style, last) { clearSky(); const k = Math.min(1, 640 / Math.max(pic.width, pic.height)), c = document.createElement('canvas'); c.width = Math.max(1, Math.round(pic.width * k)); c.height = Math.max(1, Math.round(pic.height * k)); c.getContext('2d').drawImage(pic, 0, 0, c.width, c.height); develop(c); queue.push(() => { const box = [.9, .72], cy = .88, z = Math.min(box[0] / c.width, box[1] / c.height), s = form(imagePoints(c, 1800, { box, gap: .0085, whole: true }), style, 8, cy); s.pic = { c, w: c.width * z, h: c.height * z, cy }; s.last = last; return s; }); }
 function clearSky() { queue = []; if (show) { for (const d of show.dots) if (d.a && R() < .3) spark(d.x, d.y, (R() - .5) * .1, R() * .1, d.col, .8); show = null; } }
 
 /* ───────── gifts in links: #a + version, style, city, text, checksum ───────── */
@@ -177,11 +201,12 @@ function closeSheet() { $('sheet').hidden = true; $('sheet').replaceChildren(); 
 function menuSheet() {
   sheet(t.menu, el('ol', {}, ...t.m.map(([a, b], i) => el('li', {}, el('button', { on: () => play(i) }, el('i', {}, pad(i + 1)), el('b', {}, a), el('small', {}, b))))),
     el('div', { className: 'row' }, el('button', { on: () => { P.tint = (P.tint + 1) % 4; store.set('tint', P.tint); } }, t.colour), el('button', { on: () => { dense = { 80: 104, 104: 60, 60: 80 }[dense] || 80; store.set('dense', dense); resize(); } }, t.size), el('button', { on: () => citySheet(false) }, t.city)),
-    langRow(), el('p', { className: 'dim' }, t.privacy), ...(framed ? [] : [el('div', { className: 'row' }, el('button', { on: toAR, className: 'hot' }, t.full))]));
+    placeRow(), langRow(), el('p', { className: 'dim' }, t.privacy + ' ' + t.geo), ...(framed ? [] : [el('div', { className: 'row' }, el('button', { on: toAR, className: 'hot' }, t.full))]));
 }
+function placeRow() { const b = el('button', { on: () => { shows = (shows + 1) % 4; store.set('shows', shows); name(); } }), name = () => { b.textContent = `${t.place}: ${t.placeModes[shows]}`; }; name(); return el('div', { className: 'row' }, b, el('button', { on: () => { closeSheet(); find(); } }, 'GPS')); }
 const langRow = () => el('div', { className: 'row' }, ...LANGS.map(l => el('button', { on: () => { setLang(l); if (!$('sheet').hidden) { closeSheet(); menuSheet(); } }, 'aria-pressed': String(l === lang) }, l === 'uk' ? 'UA' : l.toUpperCase())));
 function writeSheet(first, style = shown?.style || 'fire') {
-  const box = el('textarea', { rows: 3, maxLength: 120, value: first, placeholder: t.write, 'aria-label': t.write, enterKeyHint: 'send' }), kinds = [['fire', t.fire], ['drone', t.drone]].map(([k, n]) => el('button', { on: () => { style = k; mark(); } }, n)), mark = () => kinds.forEach((b, i) => b.setAttribute('aria-pressed', String((i ? 'drone' : 'fire') === style)));
+  const box = el('textarea', { rows: 3, maxLength: MAX, value: first, placeholder: t.write, 'aria-label': t.write, enterKeyHint: 'send' }), kinds = [['fire', t.fire], ['drone', t.drone]].map(([k, n]) => el('button', { on: () => { style = k; mark(); } }, n)), mark = () => kinds.forEach((b, i) => b.setAttribute('aria-pressed', String((i ? 'drone' : 'fire') === style)));
   const go = () => { const s = cleanText(box.value); if (!s) { box.focus(); return; } closeSheet(); leave(); sayInSky(s, style, null); offer(s, style); }; mark(); box.onkeydown = e => { if (e.key === 'Enter' && !e.shiftKey) { e.preventDefault(); go(); } };
   sheet(t.m[first ? 3 : 0][0], box, el('div', { className: 'row' }, ...kinds), el('div', { className: 'row' }, el('button', { on: () => { box.value = greeting(lang); } }, t.gen), el('button', { on: () => { $('file').onchange = async e => { const f = e.target.files[0]; e.target.value = ''; if (!f) return; try { const b = await createImageBitmap(f); closeSheet(); leave(); drawInSky(b, style, null); actions([]); } catch (x) { toast('?'); } }; $('file').click(); } }, t.pic)), el('button', { on: go, className: 'hot' }, t.send));
 }
@@ -190,7 +215,9 @@ function citySheet(midnight) {
   const now = Date.now(), list = CITIES.map((c, i) => ({ c, i, ms: targetOf(i) - now })); if (midnight) list.sort((a, b) => (a.ms <= 0) - (b.ms <= 0) || (a.ms > 0 ? a.ms - b.ms : b.ms - a.ms)); else list.sort((a, b) => a.c[0].localeCompare(b.c[0], lang));
   sheet(midnight ? t.m[11][0] : t.pick, ...(midnight ? [] : [el('button', { on: () => { closeSheet(); find(); } }, t.near)]), el('ol', { className: 'cities' }, ...list.map(({ c, i, ms }) => el('li', {}, el('button', { on: () => { closeSheet(); setCity(i, !midnight); target = targetOf(i); if (live) { burst(.3, .8); setTimeout(() => burst(.7, .75), 300); } else begin(); } }, el('b', {}, c[0]), el('small', {}, ms <= 0 ? t.was : clockText(ms, true)))))));
 }
-function find() { return new Promise(ok => { if (!navigator.geolocation) { toast(t.locNo); return ok(false); } navigator.geolocation.getCurrentPosition(p => { setCity(nearest(p.coords.latitude, p.coords.longitude)); target = targetOf(city); ok(true); }, () => { toast(t.locNo); ok(false); }, { maximumAge: 6e5, timeout: 9000, enableHighAccuracy: false }); }); }
+function find() { return new Promise(ok => { if (!navigator.geolocation) { toast(t.locNo); return ok(false); } navigator.geolocation.getCurrentPosition(async p => {
+  const { latitude: la, longitude: lo } = p.coords, i = nearest(la, lo), km = distance(i, la, lo); setCity(i); target = new Date(2027, 0, 1).getTime(); let q = null; try { q = await placeAt(la, lo); } catch (e) { /* offline: the nearest big city stays */ }
+  if (q) { place = { name: km < 6 && q.pop > 6 ? CITIES[i][0] : q.name, region: q.region, pop: q.pop, own: km > 28 }; if (shows === 3) { shows = lang === 'uk' ? 1 : 0; store.set('shows', shows); } if (place.own) { reveal = 0; paintTown(); } } ok(true); }, () => { toast(t.locNo); ok(false); }, { maximumAge: 6e5, timeout: 9000, enableHighAccuracy: false }); }); }
 function setLang(l) { lang = l; t = T[l]; store.set('lang', l); words(); audio.setCalm(soft()); if (live) music(); if (cur >= 0) hint(t.h[cur]); }
 const music = () => { if (audio.music.playing) audio.music.stop(.6); audio.music.start(lang === 'uk' ? 'shchedryk' : 'night'); audio.music.intensity(.45); };
 let gift = readLink();
@@ -241,11 +268,11 @@ function frame(now) {
   stepShow(dt); if (cur >= 0) { TOYS[cur].step?.(dt); if (cur >= 0) TOYS[cur].draw?.(); }
   if (live && left < 10 && left > 0) big(g, String(Math.ceil(left)), .5, .82, .5 * (1 + .25 * (left % 1)), '#fff3c4');
   // quiet space under the small print
-  world(g); g.globalAlpha = .9; g.fillStyle = '#000'; g.fillRect(.34, CH * .9 - .024, .32, .048); g.fillRect(.17, 1.522, .66, .04); g.fillRect(.18, .449, .64, extra ? .108 : .052); g.globalAlpha = 1;
+  world(g); g.globalAlpha = .9; g.fillStyle = '#000'; g.fillRect(.34, CH * .9 - .024, .32, .048); if (label()) g.fillRect(.17, 1.522, .66, .04); g.fillRect(.18, .449, .64, extra ? .108 : .052); g.globalAlpha = 1;
   overlay(); P.draw(time); clip.frame(); if (clip.full && clip.state === 'recording') stopRec();
   if (self.__a) { self.__a.frames++; }
 }
 P.tint = clamp(+(store.get('tint') || 0) | 0, 0, 3); const saved = CITIES.findIndex(c => c[0] === store.get('city')); city = gift ? gift.city : saved >= 0 ? saved : byZone(); target = targetOf(city);
-if (query.has('dev')) self.__a = { frames: 0, play, setCity: i => { setCity(i); target = targetOf(i); }, sayInSky, burst, T: TOYS, get show() { return show; }, get cur() { return cur; }, makeLink, nearest, CITIES, get slow() { return slow; } };
+if (query.has('dev')) self.__a = { frames: 0, play, setCity: i => { setCity(i); target = targetOf(i); }, sayInSky, burst, T: TOYS, get show() { return show; }, get cur() { return cur; }, makeLink, nearest, CITIES, get slow() { return slow; }, get place() { return place; } };
 if (!framed && !query.has('dev') && 'serviceWorker' in navigator && isSecureContext) navigator.serviceWorker.register(new URL('../sw.js', import.meta.url)).catch(() => {});
 let rz = 0; addEventListener('resize', () => { clearTimeout(rz); rz = setTimeout(resize, 80); }); words(); resize(); requestAnimationFrame(frame);

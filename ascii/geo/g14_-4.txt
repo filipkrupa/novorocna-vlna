@@ -1,0 +1,331 @@
+Galicia
+Zapatal	644	2989	0	0
+Vistavós	850	2963	0	0
+Viseo	1045	2753	0	0
+Viqueira	1154	2990	0	0
+Vimianzo	1110	2966	0	0
+Villastose	1049	2842	0	0
+Villarmid	1042	2822	0	0
+Vilela	1023	2752	0	0
+Vilaseco	1072	2935	0	0
+Vilariño	1067	2800	2	0
+Vilariño	928	2995	0	0
+Vilarcovo	937	2940	0	0
+Vilarbello de Suxo	1078	2878	0	0
+Vilar	1128	2876	0	0
+Vilar	933	2783	0	0
+Vilar	917	2983	0	0
+Vilar	883	2937	0	0
+Vilar	855	2909	0	0
+Vilar	817	2907	0	0
+Vilar	706	2991	0	0
+Vilanova	1042	2989	0	0
+Viján	541	2986	0	0
+Ventín	782	2922	0	0
+Valiña	1117	2953	0	0
+Tufiones	1119	2871	0	0
+Trasufre	1025	2858	0	0
+Traba	1183	2967	0	0
+Touzas	1003	2978	0	0
+Touriñán	1038	2729	0	0
+Torea	836	2963	0	0
+Toba de Arriba	967	2783	2	0
+Toba de Abajo	967	2783	0	0
+Toba	964	2802	0	0
+Teira	587	2934	0	0
+Tedín	977	2761	0	0
+Tarrío	696	2989	0	0
+Tarrío	673	2976	0	0
+Tajes	776	2916	0	0
+Suevos	874	2999	0	0
+Subeiro	1049	2992	0	0
+Sorna	1035	2824	0	0
+Son	967	2800	0	0
+Porto do Son	725	2995	6	0
+Sofán	805	2886	0	0
+Sobrido	596	2998	0	0
+Sixto	1039	2985	0	0
+Sinagoga	1007	2813	0	0
+Sestayo	817	2933	0	0
+Serres	788	2928	0	0
+Serantes	1083	2800	3	0
+Seráns	609	2948	0	0
+Senra	1017	2867	0	0
+Señoráns	1152	2998	0	0
+Sendón	1095	2844	0	0
+Senande	1040	2854	0	0
+Sembra	964	2780	0	0
+Sardiñeiro de Abaixo	940	2761	0	0
+Sardiñeiro	950	2750	0	0
+San Tirso	1024	2790	0	0
+Santa Marina	1183	2873	0	0
+Santa Marina	1046	2808	0	0
+Santa Uxía	922	2895	2	0
+Santa Cristina	1085	2921	0	0
+Santa Comba	1021	2977	0	0
+Sansobre	1101	2973	0	0
+San Martiño de Arriba	919	2727	0	0
+San Julián	828	2972	0	0
+Sanfins	1076	2959	0	0
+San Crimenzo	936	2895	0	0
+Salgueiros	1020	2824	0	0
+Sábade	1024	2894	0	0
+Ruibo	983	2766	0	0
+Romar	1047	2923	0	0
+Roalo	1069	2954	0	0
+Risamonde	1067	2800	2	0
+Ríotorto	1094	2872	0	0
+Rías	1139	2811	0	0
+Rens	1155	2993	0	0
+Regoelle	1009	2972	0	0
+Redonda	923	2795	0	0
+Reboredo	1119	2995	0	0
+Reboredo	900	2908	0	0
+Raso	950	2834	0	0
+Rasamonde	1096	2965	0	0
+Quintáns	1084	2848	0	0
+Quilmas	873	2860	0	0
+Quenxe	933	2800	0	0
+Queiruga	678	2980	0	0
+Queiroso	1033	2733	2	0
+Puerto	1150	2883	0	0
+Ponte Olveira	967	2967	0	0
+Prado	1046	2789	0	0
+Pozo Negro	650	2967	2	0
+Portugalete	784	2934	0	0
+Porcar	1000	2779	2	0
+Piñeiros	1073	2969	0	0
+Piñeiros	849	2911	0	0
+Pereiriña	997	2791	0	0
+Penedo	1148	2956	0	0
+Penas	697	2990	0	0
+Pedrouzo	1150	2848	0	0
+Pedriña	1038	2897	0	0
+Pedreira	1082	2888	0	0
+Pedrafigueira	833	2910	0	0
+Pedra do Frade	1075	2916	0	0
+Pazo	803	2885	0	0
+Pasarela	1146	2952	0	0
+Pasantes	1111	2954	0	0
+Pardiñas	1094	2859	0	0
+Paradela	999	2934	0	0
+Pando	817	2967	3	0
+Panchés	856	2866	0	0
+Pajareiras	864	2954	0	0
+Padrís	970	2747	0	0
+Padreiro de Abajo	1045	2962	0	0
+Ozón	1084	2843	0	0
+Outeiro	1027	2985	0	0
+Oruxo	1083	2783	0	0
+Olveiroa	967	2960	0	0
+Olveira	987	2967	0	0
+Olveira	597	2963	0	0
+Oliveira	933	2800	0	0
+Ogas	1097	2952	0	0
+Nosa Señora do O	1097	2847	0	0
+Nóutigos	829	2919	0	0
+Nemiña	1021	2728	0	0
+Nande	1183	2983	0	0
+Muros	776	2940	6	0
+Muro	617	2983	0	0
+Muiños	583	2983	0	0
+Mugia	1104	2782	6	0
+Mouzo	1123	2887	0	0
+Mourín	1142	2812	0	0
+Morquintián	1047	2768	0	0
+Morpeguite	1054	2819	0	0
+Mórdomo	1181	2946	0	0
+Morancelle de Arriba	1000	2817	0	0
+Morancelle de Abajo	1000	2817	0	0
+Moraime	1082	2792	0	0
+Montevixán	533	2983	0	0
+Montesiños	1029	2818	0	0
+Montecelos	1116	2893	0	0
+Molinos	1083	2811	0	0
+Miñóns	945	2871	0	0
+Miñarzo	799	2867	0	0
+Merejo	1099	2822	0	0
+Matío	1180	2978	0	0
+Manlle	1017	2971	0	0
+Manda	888	2987	0	0
+Mallou	808	2903	0	0
+Mallas	935	2743	0	0
+Magro	1152	2941	0	0
+Maceiras	811	2896	0	0
+Lucín	974	2967	0	0
+Louro	761	2916	0	0
+Lourido	1082	2772	0	0
+Louredo	856	2927	0	0
+Lobelos	981	2820	0	0
+Loalo	1023	2759	0	0
+Lires	998	2755	0	0
+Lira	799	2873	0	0
+Liboi	533	2967	0	0
+Lestón de Arriba	820	2971	0	0
+Lestón de Abajo	817	2974	0	0
+Leis	1116	2845	0	0
+Lazo	1170	2881	0	0
+Lavandeira	1065	2950	0	0
+A Toxa	1116	2953	0	0
+Las Bouzas	898	2992	0	0
+Lariño	777	2884	0	0
+Lamastredo	1162	2854	0	0
+Lagoa	989	2777	0	0
+Laxe	1220	2994	5	0
+Lagarteira	965	2808	0	0
+Labejo	1080	2815	0	0
+A Ameixenda	933	2833	0	0
+Jurarantes	1079	2788	0	0
+Xuño	633	2967	0	0
+Xestosa	957	2911	0	0
+Javiña	1145	2850	0	0
+O Pindo	895	2866	4	0
+Isla de Sálvora	471	2996	0	0
+Irroa	1124	2962	0	0
+Insua	905	2732	0	0
+Hospital	984	2924	0	0
+Gures	917	2853	0	0
+Grixa	1049	2847	0	0
+Grijoa	1040	2920	0	0
+Graña	535	2971	0	0
+Gosende	873	2947	0	0
+Goltar	681	2983	0	0
+Xinzo	900	2928	0	0
+Gian	929	2907	0	0
+Gándara	1151	2847	0	0
+Gándara	767	2917	0	0
+Fumiñeo	1068	2836	0	0
+Frije	1011	2769	0	0
+Freán	840	2912	0	0
+Fornís	892	2984	0	0
+Fondo	814	2953	0	0
+Fisterra	905	2737	6	0
+Filgueira	968	2893	0	0
+Figueiras de Abaixo	1093	2789	0	0
+Figueiroa	991	2885	0	0
+Figueiroa	973	2883	0	0
+Figueira	908	2943	0	0
+Figaredo	1150	2917	3	0
+Fieiro	910	2899	0	0
+Fadibón	946	2841	0	0
+O Ézaro	911	2869	4	0
+Estorde	945	2786	0	0
+Esparrelle	650	2983	3	0
+Enxilde	921	2906	0	0
+O Pindo	893	2867	0	0
+Duio	933	2717	0	0
+Duio	933	2733	0	0
+Dumbría	1008	2887	6	0
+Dor	1138	2863	0	0
+Devesa	1100	2905	0	0
+Denle	937	2717	0	0
+Curra	903	2921	0	0
+Curra	866	2863	0	0
+Cuño	1067	2750	2	0
+Cubelo	874	2940	0	0
+Crucero	1146	2843	0	0
+Covas	943	2895	0	0
+Couso	520	2963	0	0
+Coucieiro	1037	2832	0	0
+Corzón	960	2997	0	0
+Corrubedo	867	2995	0	0
+Corrubedo	574	2927	0	0
+Cornido	868	2909	0	0
+Cornes	843	2964	0	0
+Corcubión	944	2807	5	0
+Colúns	953	2968	0	0
+Coiro	894	2994	0	0
+Codesos	1003	2821	0	0
+Cives de Arriba	933	2972	0	0
+Cives de Abajo	935	2973	0	0
+Cibrán	1051	2867	0	0
+Choupana	935	2984	0	0
+Chorente	1096	2797	0	0
+Cheo	1008	2894	0	0
+Cernado	1183	2967	3	0
+Cereijo	1133	2883	0	0
+Cerbán	1063	2952	0	0
+Cee	955	2812	6	0
+Cebráns	1077	2835	0	0
+Castro	928	2721	0	0
+Castrelo	1067	2950	0	0
+Castrelo	938	2922	0	0
+Castelo	1074	2860	0	0
+Casais	1115	2963	0	0
+Carreira	549	2994	0	0
+Carnota	855	2908	0	0
+Carnota	823	2911	6	0
+Carnés	1115	2888	0	0
+Carboal	964	2853	0	0
+Carballosa	618	2988	0	0
+Carballido	633	2967	0	0
+Carantoña	1137	2907	0	0
+Canosa	987	2752	0	0
+Canedó	846	2916	0	0
+Campos	1039	2721	0	0
+Campelo	956	2941	0	0
+Camelle	1184	2908	0	0
+Cambeda	1094	2954	0	0
+Camariñas	1131	2818	6	0
+Calo	1135	2953	0	0
+Calo	1032	2861	0	0
+Caldebarcos	849	2874	0	0
+Caberta	1020	2817	0	0
+Cabanude	900	2917	0	0
+Cabaleriza	973	2774	0	0
+Caamaño	654	2970	0	0
+Busto	969	2865	0	0
+Busto	964	2996	0	0
+Bustelo	1010	2844	0	0
+Buria e Camariñas	1133	2817	0	0
+Buxantes	967	2883	0	0
+Buxán	1010	2882	0	0
+Buxán	956	2732	0	0
+Buiturón	1017	2805	0	0
+Bretal	593	2975	0	0
+Brens	950	2817	0	0
+Brea	1155	2863	0	0
+Braño	1146	2904	0	0
+Brañas Verdes	1176	2861	0	0
+Bouza	1070	2915	0	0
+Boudañeira	1037	2930	0	0
+Bouciñas	583	2983	3	0
+Bornalle	801	2985	0	0
+Boaño	1191	2967	0	0
+Boallo	1065	2905	0	0
+Berroxe	945	2834	0	0
+Berdoyas	1057	2915	0	0
+Berdeogas	1033	2883	0	0
+Beba	913	2994	0	0
+Basoñas	615	2959	0	0
+Baroña	698	2979	0	0
+Bardullas	1033	2782	0	0
+Baño	790	2941	0	0
+Baíñas	1029	2982	0	0
+Badernado	798	2937	0	0
+Arou	1184	2891	0	0
+Armear	1073	2814	0	0
+Arcos	914	2910	0	0
+Aplazadoiro	1164	2993	0	0
+Anseán	964	2910	0	0
+Añobres	1062	2820	0	0
+A Amarela	933	2767	0	0
+Alboreda	617	2967	0	0
+Albarellos	1022	2918	0	0
+Agrodosío	1044	2848	0	0
+Agranzón	1068	2865	0	0
+Agar	1029	2845	0	0
+Adraño	880	2930	0	0
+Aboy	1050	2767	0	0
+Abelleira	804	2981	0	0
+Abeleiras	967	2967	0	0
+Arrueiro	1195	2988	0	0
+Campo das Cortes	769	2944	0	0
+Miraflores	778	2936	0	0
+A Virxe Do Camiño	783	2935	0	0
+San Francisco	760	2928	0	0
+Aguiño	527	2984	0	0
+Cabazas	1035	2992	0	0
+Bribes	1121	2956	0	0
+San Martiño de Ozón	1085	2833	0	0
+O Allo	1139	2874	0	0

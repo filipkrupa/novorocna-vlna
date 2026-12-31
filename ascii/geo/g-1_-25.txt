@@ -1,0 +1,6 @@
+Amazonas Department	Loreto	Putumayo Department
+Puerto Leguízamo	2807	218	7	2
+La Chorrera	1557	2211	4	0
+San Antonio del Estrecho	550	2331	6	1
+Soplín Vargas	2627	324	4	1
+Santa Mercedes	1211	1588	4	1

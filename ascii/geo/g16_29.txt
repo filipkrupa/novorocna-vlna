@@ -1,0 +1,19 @@
+Altai	Bayan-Ölgii Province	Republic of Tyva	Xinjiang
+Qongkur	122	112	6	3
+Hom	565	421	5	3
+Uujim	900	2617	0	1
+Ölgii	968	2963	7	1
+Höshööt	948	2144	0	1
+Chihertey	303	2516	0	1
+Buyant	580	2547	0	1
+Buga	950	2983	0	1
+Bilüü	1044	2438	0	1
+Ulagan	2631	959	5	0
+Tebeler	1914	1794	5	0
+Tashanta	1716	2194	5	0
+Kyzyl-Khaya	2050	2878	6	2
+Жана-Аул	1850	1917	5	0
+Kosh-Agach	1993	1676	6	0
+Chibit	2317	517	4	0
+Belyashi	1709	423	5	0
+Aktash	2313	602	5	0

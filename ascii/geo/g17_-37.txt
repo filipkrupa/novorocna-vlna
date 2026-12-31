@@ -1,0 +1,16 @@
+Alberta	Saskatchewan
+Battleford	1735	2691	6	1
+Elk Point	2900	98	5	0
+Eston	150	2249	5	1
+Kerrobert	917	1865	5	1
+Kindersley	467	1832	6	1
+Lloydminster	2272	977	7	0
+Macklin	1333	1065	5	1
+North Battleford	1780	2703	7	1
+Provost	1350	732	5	0
+Rosetown	550	2999	5	1
+St. Walburg	2635	1797	4	1
+Unity	1450	1832	5	1
+Vermilion	2354	142	6	0
+Wainwright	1835	147	6	0
+Wilkie	1417	2299	5	1

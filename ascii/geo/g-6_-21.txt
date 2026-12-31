@@ -1,0 +1,13 @@
+Santa Cruz Department
+Urubichá	2607	53	5	0
+San Julian	217	133	6	0
+San Ignacio de Velasco	1622	2035	7	0
+Puerto Pailas	332	210	5	0
+Paurito	119	59	5	0
+Pailón	336	282	6	0
+Okinawa Número Uno	767	183	6	0
+Cotoca	250	166	0	0
+Concepción	1567	2100	6	0
+San Julian	194	105	0	0
+Puearto Pailas	337	188	0	0
+Okinawa Uno	781	105	6	0

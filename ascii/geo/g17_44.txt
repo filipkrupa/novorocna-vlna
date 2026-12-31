@@ -1,0 +1,8 @@
+Amur Oblast	Khabarovsk
+Zlatoustovsk	1968	1599	5	0
+Tokur	2138	891	5	0
+Sofiysk	1256	1993	4	1
+Koboldo	1964	731	4	0
+Ekimchan	2069	940	5	0
+Chegdomyn	131	1002	6	1
+Novyy Urgal	71	602	6	1

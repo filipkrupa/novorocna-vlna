@@ -1,0 +1,103 @@
+Ayeyarwady	Bago Region	Rakhine	Yangon
+Zi Byu Gon	1737	2917	6	3
+Zalun	2479	2559	7	0
+Yoe Gwa	1958	2964	5	3
+Yae Twin Kone	2117	2913	5	3
+Nyaungdon	2045	2640	7	0
+Wakema	1603	2183	7	0
+Twen Te Wa	1666	2859	6	3
+Twante	1708	2934	7	3
+Thon Gwa	1420	2993	5	3
+Tha Wun Taw	1761	2936	6	3
+Tharyarwady	2654	2788	7	1
+Tha Byu San	1521	2994	5	3
+Tha Bawt Chaung	2085	2932	5	3
+Ta Hlaing Hmi	2127	2798	6	3
+Taikkyi	2314	2963	7	3
+Taik Gyi	1454	2905	5	3
+Ta Ge Hle	1746	2988	5	3
+Sha Bwa	1609	2938	5	3
+San Kin Gyi	2056	2866	5	3
+Sar Hpyu Su	1853	2946	6	3
+Pya Tha Taik	1643	2918	6	3
+Pyapon	1285	2679	7	0
+Hpoe Nat Pay	2062	2835	5	3
+Pok Pa	1470	2895	5	3
+Nyaung Gon	1542	2904	5	3
+Ne Byaw	2028	2874	5	3
+Myaungmya	1599	1921	7	0
+Mawlamyinegyunn	1377	2265	7	0
+Ma Wun	1848	2982	5	3
+Maubin	1731	2654	7	0
+Man Ga leik	1482	2965	5	3
+Letpandan	2787	2751	7	1
+Labutta	1149	1759	7	0
+Kyonpyaw	2301	2198	7	0
+Kya Man	2198	2803	5	3
+Kyaiklat	1445	2724	7	0
+Kon Wet Chaung	1689	2921	5	3
+Khat Hti Ya Ywar Thit	1885	2846	6	3
+Ka Pin Gyi	1614	2831	6	3
+Ka Lok	1674	2923	6	3
+Ingabu	2812	2270	7	0
+Hmaw Daw	1485	2893	5	3
+Hle Seik	2244	2882	5	3
+Hinthada	2649	2457	8	0
+Gwa	2594	1580	7	2
+Dawbon	1516	2603	7	0
+Daunt Gyi	2001	2884	5	3
+Bogale	1294	2397	7	0
+Baw Lel	2160	2789	5	3
+Pathein	1779	1732	8	0
+Ale Gyaung	1589	2868	5	3
+A Dun	1712	2852	5	3
+Htantabin	2133	2917	6	3
+Wa Gauk Taw	1431	2952	5	3
+Taw Kha Yan Lay	1423	2921	6	3
+Hsu Ka Lat	1454	2959	5	3
+Hti Pha	1512	2954	5	3
+Wa Thin Kha	1498	2905	5	3
+Ta Lok Taw	1582	2917	5	3
+Ta Gu Pon	1571	2967	5	3
+Pyin Ka Do	1576	2909	5	3
+Nat Yae Twin	1608	2969	5	3
+Ma Se Zeik	1532	2922	6	3
+Kyon La Ta	1431	2876	5	3
+Kha Laung Ywa Ma	1602	2905	5	3
+Kan Yin Ngu	1615	2928	5	3
+Hnget Aw San	1561	2969	5	3
+Auk Kyaung	1508	2847	5	3
+Ma Ngay Su	1934	2902	5	3
+Yae Paw Thaung	2233	2850	4	3
+Than Pu Yar Khon	1941	2956	5	3
+Pet Inn Ka Lay	1982	2930	5	3
+Ne Tha Mein	2037	2821	5	3
+Me Pa Li	2211	2823	5	3
+Htein Hnit Pin	1967	2991	6	3
+Chaung Nyi Ah Ko	2010	2956	5	3
+Ah Twin Yae Kyaw	1597	2890	5	3
+Yae Twin Kone	1818	2960	5	3
+Tet Thit	1870	2980	5	3
+Ta Loke Htaw	1709	2961	5	3
+Ta Gun Daing	1745	2880	5	3
+Shwe Hle Gyaung	1661	2861	6	3
+Kywe Da Yut	1890	2927	5	3
+Kyun Bet	1648	2852	6	3
+Kyi Seik	1855	2987	4	3
+Kyaung Su	1559	2855	5	3
+Ah Ka La	1894	2866	5	3
+Htein Ta Pin	1861	2964	5	3
+Kan Beit	1725	2994	6	3
+Ka Tha Paung	1912	2895	5	3
+Ka Li Htaw	1779	2993	5	3
+Ka Don	1619	2915	5	3
+Htaw Tho	1700	2978	6	3
+Hnget Pyaw San	1648	2946	5	3
+Ga Yet La Mi	1635	2854	5	3
+Ah Shey Ah Yoe Taung	1631	2969	6	3
+Pa Thi	1677	2875	5	3
+Tu Chaung Gyi	1816	2874	5	3
+Yangon Rubber Chan	1681	2939	5	3
+Pay Kone	1417	2999	5	3
+Tha Meit	1464	2870	5	3
+La Mu Tan Gyi	2031	2960	5	3

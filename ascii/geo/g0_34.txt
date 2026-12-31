@@ -1,0 +1,220 @@
+	Johor	Melaka	Negeri Sembilan	Pahang	Riau	Riau Islands
+Urung	784	1483	0	6
+Teluk Dalam	533	1266	0	5
+Tanjung Pinang	917	2458	8	6
+Tanjungbatu	659	1462	0	6
+Tanjung Balai	1000	1422	7	6
+Siak Sri Indrapura	793	51	0	5
+Selat Panjang	994	708	0	5
+Sekupang	1127	1927	0	6
+Sawang	737	1356	0	6
+Pangkalan Bunut	298	146	0	5
+Moro	754	1708	0	6
+Khairiahmandah	21	1498	0	5
+Bengkalis	1467	133	0	5
+Belakangpadang	1150	1892	0	6
+Meral	995	1394	0	6
+Batam	1149	2025	9	5
+Pasirpanjang	1126	1350	0	6
+Tebing	1032	1421	0	6
+Senayang	38	2654	0	6
+Bandar Seri Bentan	1054	2480	0	6
+Parit Sulung	1976	883	7	1
+Parit Jawa	1958	640	6	1
+Tongkang Pechah	1920	956	6	1
+Batu Pahat	1855	933	8	1
+Semerah	1884	783	5	1
+Ayer Hitam	1915	1181	6	1
+Parit Raja	1868	1112	6	1
+Layang Layang	1815	1478	6	1
+Simpang Renggam	1825	1311	7	1
+Senggarang	1751	1049	5	1
+Rengit	1681	1148	6	1
+Pekan Nenas	1510	1514	7	1
+Ayer Baloi	1592	1333	5	1
+Pontian Besar	1506	1382	7	1
+Pontian Kechil	1487	1390	5	1
+Kukup	1323	1443	5	1
+Kampung Pasir Gudang Baru	1473	1878	8	1
+Pasir Gudang	1462	1905	9	1
+Kampung Larkin Lama	1502	1744	8	1
+Mawai	1868	1957	5	1
+Kampung Sedenak	1711	1528	7	1
+Kota Tinggi	1738	1900	7	1
+Kampung Seelong	1630	1696	5	1
+Taman Senai	1601	1642	7	1
+Kulai	1656	1603	7	1
+Kampung Kangkar Pulai	1559	1586	5	1
+Kempas	1549	1697	7	1
+Pelentong	1524	1824	9	1
+Masai	1491	1879	8	1
+Johor Bahru	1466	1758	9	1
+Tampoi	1498	1704	5	1
+Gelang Patah	1448	1587	7	1
+Kangkar Sedili Kecil	1750	2150	5	1
+Pengerang	1365	2112	6	1
+Paloh	2190	1196	6	1
+Kluang	2030	1317	8	1
+Niyor	2094	1281	6	1
+Yong Peng	2014	1066	7	1
+Mersing	2431	1841	7	1
+Segamat	2515	816	7	1
+Tangkak	2267	545	7	1
+Gerisek	2210	710	7	1
+Pagoh	2150	770	7	1
+Bandar Sungai Mati	2147	566	5	1
+Muar	2044	569	8	1
+Bakri	2044	653	7	1
+Labis	2385	1021	7	1
+Bekok	2297	1130	6	1
+Chaah	2249	1048	6	1
+Lubok China	2454	70	5	2
+Tampin	2470	230	7	3
+Kampung Tebong	2438	327	5	2
+Nyalas	2434	471	5	2
+Alor Gajah	2380	209	7	2
+Durian Tunggal	2312	281	7	2
+Rembia	2328	210	6	2
+Kampung Ayer Keroh	2265	280	7	2
+Ayer Molek	2203	317	6	2
+Sungai Udang	2269	143	7	2
+Malacca	2196	240	9	2
+Teluk Mas	2165	322	6	2
+Kampung Umbai	2159	347	6	2
+Merlimau	2145	425	6	2
+Kuala Klawang	2940	70	5	3
+Simpang Pertang	2943	259	5	3
+Titi	2998	76	6	3
+Bahau	2808	405	7	3
+Kuala Pilah	2739	249	7	3
+Rembau	2590	91	7	3
+Gemencheh	2533	399	6	3
+Buloh Kasap	2554	764	6	1
+Batu Anam	2582	711	7	1
+Rompin	2708	505	7	3
+Gemas	2583	612	7	3
+Padang Endau	2656	1615	6	1
+Kuala Rompin	2817	1483	6	4
+Kampung Tekek	2815	2159	5	4
+Ulu Tiram	1600	1817	7	1
+Pulau Sebang	2455	233	6	2
+Kampung On Lok	2472	383	5	2
+Kuala Sungai Baru	2359	35	6	2
+Klebang Besar	2219	200	7	2
+Kelapa Sawit	1670	1533	6	1
+Kampung Kangkar Teberau	1532	1755	8	1
+Kampung Tanjung Minyak	2267	200	7	2
+Kampung Tanjung Keling	2227	172	6	2
+Kampung Simpang Renggam	1828	1300	6	1
+Kampung Selang	2350	876	7	1
+Kampung Ramuan China Kechil	2430	75	5	2
+Kampung Minyak Beku	1795	897	7	1
+Kampong Masjid Tanah	2350	117	7	2
+Kampung Machap Baru	2383	331	6	2
+Kampung Kerubong	2296	254	7	2
+Kampung Cheng	2264	218	6	2
+Kampung Bukit Beruang	2241	279	5	2
+Kampung Bukit Baharu	2215	285	7	2
+Kampung Batang Melaka Ulu	2459	414	5	2
+Kampung Baharu Paroi	2724	1	6	3
+Kampung Bagan	1848	859	6	1
+Kampung Ayer Molek	2214	328	6	2
+Bukit Rambai	2259	184	6	2
+Bukit Gambir	2211	655	7	1
+Machap	2386	291	6	2
+Kampung Bertam Ulu	2290	193	6	2
+Bemban	2268	375	6	2
+Pantai Belimbing	2344	257	6	2
+Kampung Batu Empat	1776	1874	7	1
+Batu Berendam	2249	246	7	2
+Bandar Tenggara	1870	1616	6	1
+Kemajuan Tanah Inas Utara dan Selatan	1773	1610	5	1
+Taman Mount Austin	1561	1782	6	1
+Johor Jaya	1539	1809	7	1
+Taman Permas Jaya	1511	1820	7	1
+Kampung Parit Belahan Tampok	1661	1194	5	1
+Kawasan Penempatan Ulu Sungai Benut	1754	1280	7	1
+Kawasan Penempatan Ulu Benut Tiga	1750	1277	7	1
+Kawasan Penempatan Ulu Benut Lima	1744	1321	7	1
+Kemajuan Tanah Bukit Besar	1770	1706	5	1
+Kemajuan Tanah Pasir Raja	1758	1674	5	1
+Kemajuan Tanah Bukit Ramon	1753	1726	5	1
+Kemajuan Tanah Ulu Tebrau	1636	1756	5	1
+Bandar Tun Razak	2903	888	7	4
+Bandar Penawar	1551	2226	6	1
+Taman Pelangi	2428	680	7	1
+Kemajuan Tanah Chemplak	2380	944	5	1
+Kemajuan Tanah Chemplak Barat	2388	934	5	1
+Kangkar Baru	1989	1083	6	1
+Kemajuan Tanah Bukit Aping Barat	1829	1990	5	1
+Kemajuan Tanah Bukit Aping Timur	1835	2021	5	1
+Kemajuan Tanah Simpang Waha	1762	2074	5	1
+Kemajuan Tanah Bukit Easter	1749	2078	5	1
+Kemajuan Tanah Lok Heng Barat	1722	2091	6	1
+Pekan Serkat	1303	1489	6	1
+Taman Universiti	1533	1615	7	1
+Kampung Jelutong Tengah	1471	1567	7	1
+Linggi	2486	10	5	3
+Iskandar Puteri	1393	1623	9	1
+Bukit Indah	1480	1660	7	1
+Forest City	1339	1589	6	1
+Perling	1481	1684	8	1
+Chaah Bahru	2099	1022	6	1
+Mukim Pulai	1533	1667	8	1
+Penyabong	1631	2147	5	1
+Mukim Tioman	2782	2170	5	1
+Felda Gugusan Adela	1479	2177	6	1
+FELDA Maokil	2296	968	6	1
+Setia Tropika	1546	1718	7	1
+Horizon Hills	1458	1646	6	1
+Bandar Putra Kulai	1650	1627	7	1
+Taman Scientex	1512	1917	7	1
+Bandar Seri Alam	1504	1875	8	1
+FELDA Semenchu	1569	2100	5	1
+FELDA Taib Andak	1734	1645	5	1
+Tanjong Pagar	1283	1833	4	0
+Yio Chu Kang	1391	1851	7	0
+Yew Tee	1397	1747	7	0
+West Coast Village	1317	1750	6	0
+Ulu Bedok	1333	1933	8	0
+Sungai Simpang	1438	1827	7	0
+Singapore	1290	1850	9	0
+Sembawang Estate	1451	1829	8	0
+Punggol	1414	1907	8	0
+Matilda Estate	1399	1903	7	0
+Marsiling	1433	1774	7	0
+Lam San Village	1377	1731	5	0
+Keat Hong Village	1378	1744	7	0
+Kampong Ubi	1317	1900	6	0
+Kampong Pasir Ris	1378	1932	8	0
+Kampong Loyang	1378	1959	6	0
+Kampong Java Teban	1333	1733	6	0
+Chia Keng	1360	1892	4	0
+Changi Village	1390	1987	5	0
+Bukit Timah	1328	1791	7	0
+Bukit Mandai Village	1412	1757	5	0
+Boon Lay	1311	1694	7	0
+Jurong East	1329	1740	7	0
+Jurong Town	1334	1723	8	0
+Jurong West	1350	1723	8	0
+MacPherson	1327	1884	7	0
+Yishun New Town	1433	1831	8	0
+Woodlands	1438	1789	8	0
+Marine Parade	1303	1908	7	0
+Ang Mo Kio New Town	1380	1840	8	0
+Bukit Panjang New Town	1380	1765	8	0
+Bedok New Town	1326	1942	8	0
+Queenstown Estate	1294	1802	8	0
+Choa Chu Kang New Town	1382	1750	8	0
+Novena	1317	1844	7	0
+Eunos	1323	1898	7	0
+Orchard	1303	1835	5	0
+Newton	1309	1838	6	0
+Sengkang New Town	1392	1894	8	0
+HarbourFront	1265	1820	5	0
+River Valley	1296	1836	6	0
+Rochor	1304	1852	6	0
+Dairy Farm	1366	1774	6	0
+Nature Reserve	1373	1776	6	0
+Anak Bukit	1341	1773	7	0
+Teck Whye	1380	1752	7	0

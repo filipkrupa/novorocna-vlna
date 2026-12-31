@@ -1,0 +1,83 @@
+Razavi Khorasan	South Khorasan Province
+Sar Ḩowẕak	2264	1377	5	0
+Naşrābād	2250	1266	5	0
+Moḩammadābād	2267	1281	4	0
+Mazdeh	2265	1267	5	0
+Mīrābād	2182	1333	5	0
+Aliabad-e Keshmar	2292	1100	4	0
+Kārīzak	2277	1229	4	0
+Bezanjerd	2225	1271	5	0
+Deh Now	2250	1304	6	0
+Zendeh Jān	2253	1406	5	0
+Shāhīk	702	2191	4	1
+Khalīlābād	1791	2851	5	0
+Aḩmadābād	1771	2904	5	0
+Eslāmīyeh	1046	1220	6	1
+Shotor Khosb	2267	2289	4	0
+Sar Kārīz	2339	2219	4	0
+Ḩājjī Yār	2258	2241	5	0
+Umī	2236	2214	4	0
+Nez̧āmīyeh	2601	2260	4	0
+Federd	2268	2261	5	0
+Zūl	612	2117	5	1
+Torbat-e Ḩeydarīyeh	2274	2219	8	0
+Talābād	2173	1425	4	0
+Solţānābād	2639	2194	5	0
+Sheshtamad	2960	767	5	0
+Şenowbar	2419	2132	5	0
+Sedeh	1829	2890	6	0
+Sarāyān	860	1522	6	1
+Sāq	2097	2898	6	0
+Salmān	1794	2849	5	0
+Sālārī	2874	1858	5	0
+Salāmī	1744	2976	6	0
+Rūshnāvand	1467	1912	5	0
+Roshtkhvār	1975	2625	6	0
+Qā’en	727	2184	7	1
+Nūq	1293	1159	5	0
+Nīg	543	2095	4	1
+Naşrābād	1817	2825	5	0
+Nīmbelūk	914	1931	6	1
+Marāgheh	2829	2633	8	0
+Malekābād	2140	2393	5	0
+Kondor	2212	1152	6	0
+Khānkūk	1031	1110	5	1
+Khalīlābād	2254	1286	6	0
+Kasrīneh	2258	1400	5	0
+Kāshmar	2238	1466	8	0
+Kārīzak-e Nāgahānī	2307	2393	5	0
+Kākhk	1148	1646	6	0
+Jābūz	2234	1083	5	0
+Gonābād	1353	1684	7	0
+Gerīmenj	896	1901	5	1
+Feyẕābād	2019	1783	0	0
+Ferdows	1019	1172	7	1
+Farīmān	2707	2850	7	0
+Fārdaq	1903	2721	4	0
+‘Abbāsābād-e Farāmūshān	2056	2470	5	0
+Mazra‘eh-ye Esfīān	981	1704	4	1
+Esfeden	646	2777	5	1
+Esfeshād	759	2277	5	1
+Dowlatābād	2282	2520	0	0
+Dorūneh	2178	415	5	0
+Deyhūk	294	519	5	1
+Deheshk	913	1840	5	1
+Chamanābād	1829	2802	5	0
+Bīland	1392	1701	6	0
+Bīhūd	775	1860	5	1
+Bīdokht	1347	1757	6	0
+Beytābāj	1053	1690	4	1
+Bahābād	1327	1718	5	0
+Bosţāq	753	1542	5	1
+Bāsfar	2092	2419	6	0
+Bardaskan	2262	971	7	0
+Bajestān	1516	1184	0	0
+Baghdādeh	772	1317	5	1
+Āyask	887	1382	6	1
+Arghā	2236	1219	5	0
+Aḩmadābād	2143	2307	5	0
+‘Abdolābād	2068	1796	6	0
+Forūtaqeh	2214	1510	5	0
+Ḩājjīābād	605	2993	0	1
+Boshrūyeh	868	429	6	1
+Moḩammadābād	2108	2340	6	0

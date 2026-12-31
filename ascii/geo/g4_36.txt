@@ -1,0 +1,61 @@
+Dak Lak	Gia Lai	Khanh Hoa	Lam Dong	Quang Ngai
+Vĩnh Thạnh	2109	784	0	1
+Vạn Giã	692	1221	0	2
+Vân Canh	1619	998	0	1
+Tuy Phước	1827	1167	0	1
+Tuy Hòa	1095	1321	8	0
+Tu Bông	767	1300	7	2
+Sông Cầu	1456	1223	7	0
+Qui Nhon	1776	1224	9	1
+Pleiku	1983	0	8	1
+Phú Túc	1197	690	6	1
+Phú Phong	1910	919	0	1
+Phước An	713	301	7	0
+Phù Mỹ	2172	1049	0	1
+Phù Cát	2003	1058	0	1
+Ninh Hòa	492	1125	8	2
+Nha Trang	245	1194	9	2
+Mộ Đức	2955	886	0	4
+Minh Long	2932	703	0	4
+Liên Sơn	411	177	6	0
+Lạc Dương	4	419	0	3
+Kon Tum	2355	8	8	4
+Hoài Ân	2364	965	0	1
+Đức Phổ	2814	959	8	4
+Đồng Xuân	1377	1108	0	0
+Diên Khánh	255	1093	0	2
+Củng Sơn	1050	979	0	0
+Chí Thạnh	1308	1215	0	0
+Buôn Tur	500	17	6	0
+Buôn Trấp	485	30	7	0
+Buôn Ma Thuột	667	38	8	0
+Buôn Hồ	952	296	8	0
+Ea Pốc	778	71	6	0
+Bồng Sơn	2429	1016	0	1
+Ba Tơ	2764	732	0	4
+Ea Hiao	1207	316	6	0
+An Nhơn	1886	1108	8	1
+An Lão	2612	890	0	1
+An Khê	1950	655	7	1
+An Bá	2983	850	5	4
+Ea H'Leo	1199	194	6	0
+Đắk Rve	2507	247	0	4
+Măng Đen	2601	291	6	4
+Đăk Đoa	1995	112	0	1
+K Bang	2145	599	0	1
+Kông Chro	1775	526	0	1
+Ia Pa	1534	455	0	1
+A Yun Pa	1400	435	7	1
+Chư Sê	1692	80	0	1
+Kon Dơng	2039	250	0	1
+Hai Riêng	979	897	0	0
+Ea Drăng	1204	210	7	0
+Krông Năng	952	344	0	0
+Quảng Phú	820	77	7	0
+Ea Kar	808	449	6	0
+Krông Kmar	505	333	0	0
+M’Đrăk	746	743	0	0
+Khánh Vĩnh	284	905	0	2
+Tô Hạp	6	949	0	2
+Cam Lâm	54	1160	0	2
+Vạn Thạnh	671	1404	6	2

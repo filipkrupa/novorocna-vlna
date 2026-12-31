@@ -1,0 +1,24 @@
+Aqmola	Karaganda
+Karagandy	1802	1102	8	1
+Zharyk	857	836	5	1
+Arshaly	2831	180	0	0
+Verkhniye Kayrakty	683	1283	5	1
+Botaqara	2059	1715	0	1
+Tokarevka	2116	1160	6	1
+Temirtau	2052	955	8	1
+Shakhtinsk	1707	593	7	1
+Shakhan	1820	654	6	1
+Saran	1802	832	7	1
+Osakarovka	2563	573	6	1
+Novodolinskiy	1706	708	6	1
+Kyzylzhar	1982	608	5	1
+Kushoky	2231	1401	6	1
+Koktal	1650	1517	5	1
+Dolinka	1677	678	6	1
+Aktau	2235	1067	6	1
+Aqadyr	260	859	6	1
+Aktogay	316	2983	0	1
+Aktau	33	833	6	1
+Aktas	1780	961	6	1
+Aksu-Ayuly	768	1673	6	1
+Abay	1635	865	7	1

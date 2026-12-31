@@ -1,0 +1,217 @@
+Amazonas	Ancash	Cajamarca Department	Huánuco Department	La Libertad	Loreto	San Martín Department	Ucayali
+Yuracmarca	262	96	0	1
+Yupán	385	31	4	1
+Yumbatos	2680	1702	5	6
+Yorongos	2860	856	0	6
+Yauya	9	709	6	1
+Yanac	382	136	4	1
+Vista Alegre	2849	699	4	0
+Umbe	377	465	4	1
+Ucuncha	1867	117	0	4
+Uchumarca	1953	194	0	4
+Uchiza	541	1537	6	6
+Tres Unidos	2193	1771	0	6
+Totora	2508	527	3	0
+Tocache	812	1480	7	6
+Tingo de Saposoa	1906	1358	4	6
+Tingo	2628	88	4	0
+Tayabamba	723	704	0	4
+Taurija	691	578	0	4
+Tarapoto	2499	1634	0	6
+Tabalosos	2650	1317	6	6
+Sucre	38	157	4	1
+Soritor	2861	896	6	6
+Soloco	2738	256	4	0
+Sitabamba	977	268	5	4
+Sihuas	433	383	0	1
+Shucushuyacu	2983	2150	0	5
+Shapaja	2420	1737	0	6
+Shanao	2589	1406	0	6
+Shamboyacu	1977	1867	0	6
+Sauce	2309	1785	0	6
+Sartimbamba	1300	259	4	4
+Sarín	1088	95	5	4
+Saposoa	2066	1228	6	6
+Santa Rosa	2548	545	0	0
+Santa Rosa	2317	1383	0	6
+San Rafael	1970	1525	0	6
+San Pedro de Chonta	344	1125	4	3
+San Pablo	2192	1427	5	6
+San Martín	2489	1260	0	6
+Sisa	2389	1307	6	6
+San Antonio	2633	1650	0	6
+Samán	2861	2958	4	5
+Sacanche	1931	1285	0	6
+Rumisapa	2551	1528	0	6
+Roque	2600	1200	0	6
+Rioja	2943	833	7	6
+Quinuabamba	303	601	0	1
+Quinjalca	2908	322	4	0
+Quiches	605	509	4	1
+Puerto Rico	2008	1581	0	6
+Pucacaca	2148	1658	0	6
+Posic	2986	836	0	6
+Pomabamba	167	533	6	1
+Piscoyacu	2020	1232	0	6
+Pinra	75	985	0	3
+Pilluana	2222	1709	4	6
+Picota	2080	1669	6	6
+Pías	1128	453	4	4
+Pelejo	2783	2183	0	6
+Parobamba	304	570	4	1
+Pampas	805	104	0	1
+Pampa Hermosa	1800	2700	0	5
+Pallasca	747	1	0	1
+Paclas	2938	23	4	0
+Pachiza	1703	1228	0	6
+Orellana	2100	2833	0	5
+Omia	2532	604	4	0
+Olto	2898	41	4	0
+Olleros	2951	354	3	0
+Nuevo Lima	1900	1528	0	6
+Navarro	2667	2250	4	6
+Moyobamba	2966	1026	7	6
+Morales	2520	1615	0	6
+Montevideo	2382	177	4	0
+Monte Bello	2835	2833	4	5
+Mollepata	807	42	4	4
+Milpuc	2506	565	4	0
+Mendoza	2606	518	0	0
+Mayas	730	338	4	1
+Maino	2663	120	4	0
+Magdalena	2627	98	4	0
+Luya	2836	55	0	0
+Lucma	81	589	4	1
+Lonya Chico	2771	45	4	0
+Longuita	2586	31	4	0
+Longotea	1933	83	0	4
+Longar	2615	454	5	0
+Lluchubamba	1478	29	0	2
+Llama	85	699	4	1
+Levanto	2692	101	4	0
+La Pampa	338	99	5	1
+Lamud	2863	46	0	0
+Lamas	2583	1467	6	6
+La Jalca	2514	185	0	0
+Lacabamba	740	102	4	1
+Juanjuí	1823	1272	7	6
+Juan Guerra	2417	1670	0	6
+Jepelacio	2883	1050	6	6
+Inguilpata	2759	43	4	0
+Inahuaya	1850	2717	0	5
+Huicungo	1681	1224	6	6
+Huaylillas	813	655	4	4
+Huaylas	128	107	4	1
+Huaripampa	48	185	4	1
+Huandoval	669	25	4	1
+Huancas	2826	135	5	0
+Huayllabamba	464	432	0	1
+Huallanca	182	138	4	1
+Huacrachuco	350	917	0	3
+Habana	2918	909	0	6
+Granada	2901	373	4	0
+Dos de Mayo	1816	943	5	6
+Cusco	1744	1524	0	6
+Cusca	487	135	4	1
+Curgos	1140	57	0	4
+Corongo	417	83	0	1
+Contamana	1667	2983	7	5
+Conchucos	731	148	0	1
+Colcamar	2699	28	0	0
+Churuja	2986	47	4	0
+Chuquibamba	2065	145	4	0
+Chugay	1218	132	0	4
+Chingalpa	661	402	0	1
+Chillia	875	485	0	4
+Chazuta	2429	1862	6	6
+Chachapoyas	2768	131	7	0
+Caspisapa	2043	1582	0	6
+Casca	145	602	4	1
+Calzada	2968	934	0	6
+Cacatachi	2537	1549	0	6
+Bellavista	1944	1409	6	6
+Barranquita	2733	1983	0	6
+Bambas	398	3	4	1
+Bambamarca	1559	305	5	4
+Aucayacu	69	1887	0	3
+Aricapampa	1194	280	5	4
+Alto Perillo	1921	2857	4	5
+Agua Blanca	2277	1304	0	6
+Aco	477	122	4	1
+Pólvora	1092	1329	5	6
+Sion	1334	1213	5	6
+Vaquería	1244	29	4	4
+Pallar Alto	1244	94	5	4
+Pallar Bajo	1243	101	4	4
+Querobal	1159	65	4	4
+Zapatero	2469	1509	5	6
+Cuñumbuqui	2489	1520	0	6
+Bello Horizonte	2471	1699	4	6
+Las Palmas	2473	1657	5	6
+Las Flores de Mamonaquihua	2337	1534	4	6
+Mamonaquihua	2342	1561	4	6
+Utcurarca	2337	1713	4	6
+Buenos Aires	2206	1673	5	6
+Duraznopampa	2407	192	4	0
+Dos de Mayo	2283	199	5	0
+San Vicente de Paúl	1995	77	5	4
+Cheto	2744	300	4	0
+Daguas	2773	259	3	0
+Mariscal Benavides	2613	496	5	0
+Cochamal	2594	417	3	0
+Huambo	2571	462	4	0
+La Soledad	972	526	5	4
+Parcoy	965	518	5	4
+Urpay	652	608	4	4
+Cóndor Cerro	586	514	4	1
+Ullulluco	544	573	4	1
+Challas	561	676	5	4
+Huancaspata	543	702	0	4
+Alto Perú	2701	902	5	6
+Nuevo Progreso	547	1676	0	3
+Pucayacu	250	1879	5	3
+Santa Cruz	446	1717	5	6
+Santa Rosa de Alto Yanajanca	345	1685	0	3
+La Morada	209	1751	4	3
+Leoncio Prado	2016	1741	4	6
+Ledoy	1871	1351	5	6
+Pajarillo	1821	1312	5	6
+Costa Rica	1729	1327	4	6
+Dos Unidos	1821	1487	4	6
+Shatoja	2472	1282	0	6
+Barranquita	2280	1405	4	6
+Pasaraya	2235	1185	0	6
+Tingo de Ponasa	2068	1748	4	6
+La Victoria	1865	1258	4	6
+Nauta	2345	1269	4	6
+Santa Cruz	2385	1273	5	6
+Huaja	2401	1262	5	6
+Nuevo Celedin	2414	1463	5	6
+Mariscal Castilla	2102	1738	4	6
+Shimbillo	2174	1660	4	6
+Canelos	1941	2888	4	5
+Bolívar	1846	297	0	4
+La Banda	2507	1658	7	6
+Tabaloslos	2614	1367	6	6
+San Jose De Sisa	2386	1307	6	6
+San Alejandro	171	2787	5	7
+San Roque de Cumbaza	2614	1564	5	6
+Alexander von Humboldt	172	2949	0	7
+Curimaná	566	2847	0	7
+Campanilla	1517	1350	0	6
+Huipoca	22	2553	0	7
+Pongo de Caynarachi	2669	1716	0	6
+Acobamba	674	418	0	1
+San Nicolás	24	811	0	1
+Santo Toribio	135	86	0	1
+Musga	94	661	0	1
+Pampachacra	98	754	0	1
+Sanachgan	194	721	0	1
+Huayllán	142	564	0	1
+Cashapampa	439	347	0	1
+Chullin	354	418	0	1
+Ragash	468	334	0	1
+Pinto Recodo	2621	1396	5	6
+Papaplaya	2791	2218	5	6
+Canchabamba	115	877	4	3
+San Buenaventura	233	814	4	3

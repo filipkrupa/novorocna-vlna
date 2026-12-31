@@ -1,0 +1,8 @@
+Cuvette	Ogooué-Ivindo	Sangha	Woleu-Ntem
+Souanké	2060	2132	6	2
+Sémbé	1648	2581	6	2
+Etoumbi	29	2906	6	0
+Ovan	311	182	6	1
+Minvoul	2152	132	6	3
+Mékambo	1007	1959	6	1
+Makokou	574	864	7	1

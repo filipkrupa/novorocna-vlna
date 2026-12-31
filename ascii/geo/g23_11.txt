@@ -1,0 +1,10 @@
+Murmansk
+Teribërka	161	2145	5	0
+Severomorsk	69	408	7	0
+Safonovo	60	295	6	0
+Roslyakovo	43	199	6	0
+Port-Vladimir	415	115	8	0
+Polyarnyy	203	437	6	0
+Lodeynoye	187	2117	5	0
+Gadzhiyevo	255	336	6	0
+Snezhnogorsk	193	253	6	0

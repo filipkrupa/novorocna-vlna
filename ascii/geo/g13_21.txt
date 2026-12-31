@@ -1,0 +1,39 @@
+Bukhara	Lebap	Navoiy Region	Qashqadaryo	Samarqand Region
+Farap	170	612	6	1
+Dänew	263	184	6	1
+Türkmenabat	73	579	8	1
+Çärjew	92	493	5	1
+Jondor Shaharchasi	742	1180	0	0
+Romitan Shahri	929	1379	6	0
+Po‘loti	34	2729	6	3
+Muborak	255	2153	7	3
+Koson	38	2585	7	3
+Qorovulbozor	501	1794	6	0
+Karakul’	533	833	7	0
+Qorako‘l Shahri	507	849	0	0
+Kogon	727	1555	7	0
+Galaosiyo Shahri	857	1446	6	0
+Bukhara	770	1431	8	0
+Olot Shahri	415	803	6	0
+Oqtosh Shahri	927	2930	0	4
+Oqtosh	921	2925	7	4
+Qorovulbozor Shahri	503	1811	0	0
+Koson Shahri	45	2591	0	3
+Muborak Shahri	258	2157	0	3
+Ziyodin Shaharchasi	1031	2666	0	4
+Yangirabot	1025	2961	6	2
+Yangibozor Qishlog’i	1038	1386	0	0
+Vobkent Shahri	1000	1502	6	0
+Tomdibuloq	2751	1617	0	2
+Shofirkon Shahri	1120	1501	7	0
+Nurota	1561	2689	7	2
+Navoiy	1084	2379	8	2
+Qiziltepa	1033	1850	6	2
+Konimex	1276	2145	0	2
+G’ijduvon Shahri	1102	1682	7	0
+Gazli	1131	457	6	0
+G‘ozg‘on	1591	2495	6	2
+Beshrabot	1198	2335	0	2
+Karmana Shahri	1138	2375	0	2
+Qiziltepa Shahri	1025	1829	0	2
+Nurota Shahri	1568	2679	0	2

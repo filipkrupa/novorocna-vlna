@@ -1,0 +1,359 @@
+Campeche	Corozal District	Orange Walk District	Quintana Roo	Yucatán
+Yo Creek	91	1354	5	2
+Xaibe	387	1566	5	1
+Trinidad	24	1313	4	2
+Trial Farm	101	1434	6	2
+Swasey Branch Barquedier	188	1528	4	1
+Sarteneja	353	1855	5	1
+San Victor	259	1424	5	1
+Santa Clara	294	1488	5	1
+San Pedro	338	1505	4	1
+San Pablo	211	1434	5	2
+San Narciso	304	1479	5	1
+San Lazaro	38	1337	5	2
+San Jose Palmar	62	1436	5	2
+San Jose	196	1429	5	2
+San Joaquin	353	1558	5	1
+San Fernando	321	1646	4	1
+San Estevan	154	1489	5	2
+San Antonio	402	1600	5	1
+San Andres	389	1591	5	1
+Ranchito	378	1590	5	1
+Progresso	231	1589	5	1
+Patchchacan	401	1528	5	1
+Paraiso	408	1606	5	1
+Orange Walk	81	1437	6	2
+Louisville	319	1490	5	1
+Little Belize	198	1592	5	1
+Libertad	308	1546	5	1
+Douglas	235	1399	4	2
+Cristo Rey	349	1505	5	1
+Corozal	394	1612	6	1
+Consejo	457	1699	4	1
+Concepcion	323	1526	5	1
+Chunox	298	1643	5	1
+Chan Pine Ridge	37	1417	4	2
+Chan Chen	433	1583	5	1
+Carmelita	13	1457	5	2
+Caledonia	227	1523	5	1
+Calcutta	362	1561	5	1
+Buena Vista	237	1473	4	1
+Neuland	52	1752	5	1
+Zavala	2609	884	4	4
+Yotholin	2328	546	5	4
+Yaxunah	2541	1324	4	4
+Yaxnic	2789	382	5	4
+Yaxcopoil	2745	278	5	4
+Yaxcabá	2547	1173	5	4
+Yalkoba	2792	1963	5	4
+Xul-Ha	551	1536	5	3
+Xul	2102	538	5	4
+Xtepén	2823	257	4	4
+X-pichil	1695	1623	5	3
+Xoy	2123	1029	4	4
+Xocempich	2771	1428	4	4
+Xocen	2598	1836	5	4
+Xocchel	2833	817	5	4
+X-yatil	1662	1556	5	3
+Xcupil	1666	140	5	0
+X-Cán	2857	2331	6	4
+Xaya	2296	813	5	4
+Xanabá	2836	986	5	4
+Valladolid	2688	1801	7	4
+Umán	2881	252	7	4
+Uayma	2717	1683	5	4
+Uayalceh de Peón	2693	405	5	4
+Tzucacab	2072	950	6	4
+Tuzik	1915	1840	4	3
+Tunkás	2902	1249	5	4
+Tulum	2212	2537	6	3
+Tres Garantías	193	1017	5	3
+Tixpéhual	2977	558	5	4
+Tixmehuac	2236	893	5	4
+Tixcuytun	2209	796	4	4
+Tixcacaltuyub	2493	1084	5	4
+Tixcacal Guardia	1859	1825	4	3
+Tixcacalcupul	2537	1730	5	4
+Tixcacal	2944	288	5	4
+Tipical	2407	657	5	4
+Tinum	2767	1608	5	4
+Timucuy	2810	485	6	4
+Tikuch	2703	1887	5	4
+Tiholop	2332	1311	5	4
+Ticum	2149	783	5	4
+Ticul	2399	465	7	4
+Ticopó	2889	560	5	4
+Ticimul	2881	316	5	4
+Ticimul	2598	1449	5	4
+Tibolón	2666	1060	5	4
+Teya	2936	480	4	4
+Tetiz	2963	66	6	4
+Tesoco	2722	1845	5	4
+Tepich Carrillo	2878	502	5	4
+Temozon	2804	1798	6	4
+Temozon Sur	2687	347	5	4
+Telchaquillo	2646	536	5	4
+Tekom	2602	1735	5	4
+Tekit	2536	666	6	4
+Tekik de Regil	2817	439	5	4
+Tecax	2205	715	7	4
+San Antonio Tedzidz	2835	25	5	4
+Tekoh	2744	526	6	4
+Teabo	2400	717	6	4
+Tahmek	2875	744	5	4
+Tahdziu	2205	1054	6	4
+Tahdzibichén	2885	402	5	4
+Tahdzibichen	2449	1169	5	4
+Tabi	2599	1102	4	4
+Sudzal	2872	1011	5	4
+Subteniente López	495	1609	5	3
+Subincancab	2738	418	5	4
+Sotuta	2597	992	6	4
+Sitilpech	2941	1043	5	4
+Seyé	2838	628	6	4
+Sergio Butrón Casas	514	1431	5	3
+Señor	1844	1865	5	3
+Santa Elena	2328	355	5	4
+Santa Cruz Palomeque	2881	345	5	4
+San José Oriente	2861	897	5	4
+San José Tzal	2823	339	5	4
+San Francisco Botes	114	1282	4	3
+San Antonio Chum	2879	141	5	4
+San Antonio Millet	2973	602	4	4
+Sanahcat	2771	786	5	4
+Samahil	2883	112	5	4
+Sahé	2922	538	4	4
+Sahcaba	2792	819	5	4
+Sacxán	466	1481	5	3
+Sacalum	2496	410	5	4
+Sabidos	357	1413	5	3
+Saban	2035	1461	5	3
+Reforma	814	1428	5	3
+Ramonal	419	1467	5	3
+Quintana Roo	2869	1369	5	4
+Pustunich	2369	488	5	4
+Pucté	232	1332	5	3
+Poxilá	2818	195	5	4
+Popola	2733	1763	6	4
+Polyuc	1609	1439	5	3
+Pocoboch	2975	1884	5	4
+Playa del Carmen	2627	2920	8	3
+Pixoy	2716	1737	5	4
+Piste	2700	1411	6	4
+Peto	2126	1077	7	4
+Petectunich	2843	524	4	4
+Pencuyut	2293	711	5	4
+Palmar	448	1470	5	3
+Oxkutzkab	2307	582	7	4
+Oxcum	2945	238	5	4
+Opichén	2552	143	6	4
+Oncán	2963	516	4	4
+Ucum	503	1482	5	3
+San Isidro Ochil	2637	658	5	4
+Nicolás Bravo	459	1072	6	3
+Muna	2488	286	6	4
+Molas	2816	370	5	4
+Miguel Hidalgo y Costilla	833	1656	4	3
+Mérida	2967	377	9	4
+Mayapan	2468	786	5	4
+Mani	2388	608	6	4
+Mama	2477	635	5	4
+Mahahual	716	2292	5	3
+Libre Unión	2707	1191	5	4
+Lepan	2713	503	5	4
+Laguna Guerrero	690	1733	4	3
+Kuchel	2850	102	5	4
+Kopomá	2649	100	5	4
+Komchén	1594	148	4	0
+Kinchil	2914	50	6	4
+Kimbila	2934	875	5	4
+Kaua	2621	1586	5	4
+Kantunil	2797	965	5	4
+Kancabdzonot	2510	1290	5	4
+Kanasín	2935	442	7	4
+Juan Sarabia	500	1520	5	3
+Izamal	2933	981	6	4
+Vicente Guerrero	1579	398	5	0
+Paseos de Itzincab	2916	302	6	4
+Ichmul	2163	1392	5	4
+Hunuku	2852	1911	5	4
+Huhi	2726	839	6	4
+Huay-Pix	517	1574	5	3
+Hopelchén	1747	156	6	0
+Homun	2739	715	6	4
+Holactun	2877	671	4	4
+Hoctun	2865	799	6	4
+Hocaba	2816	754	6	4
+Francisco Villa	478	1156	5	3
+Filomeno Mata	1859	1605	4	3
+Felipe Carrillo Puerto	1578	1955	7	3
+Euán	2997	659	5	4
+Ekpedz	2317	1570	5	4
+Ebtun	2664	1740	5	4
+Dzununcán	2865	347	5	4
+Dzula	1603	1584	5	3
+Dziuche	1897	1191	5	3
+Dzitnup	2648	1755	5	4
+Dzitás	2840	1472	5	4
+Dzibikak	2901	206	5	4
+Dzibalchén	1458	268	5	0
+Dzan	2390	532	6	4
+Cuzama	2742	683	5	4
+Cuncunul	2640	1704	5	4
+Cumpich	2186	29	5	0
+Cocoyol	164	1309	5	3
+Coba	2483	2261	5	3
+Citincabchen	2518	464	5	4
+Citilcum	2952	882	5	4
+Chunhuhub	1585	1408	6	3
+Chunchintok	1361	418	5	0
+Chocholá	2751	170	6	4
+Chochoh	2994	533	4	4
+San Pedro Chimay	2866	421	5	4
+Chikindzonot	2338	1513	5	4
+Chichimila	2632	1783	6	4
+Chichén-Itzá	2667	1433	6	4
+Chetumal	520	1696	8	3
+Chemax	2656	2063	6	4
+Chapab	2459	543	5	4
+Chan Cenote	2992	2215	5	4
+Chacsinkin	2172	983	5	4
+Cenotillo	2966	1395	5	4
+Catmis	1957	1050	5	4
+Caobas	445	895	5	3
+Cantamayec	2470	919	5	4
+Canicab	2860	568	5	4
+Kancabchén	1715	1138	5	3
+Calderitas	556	1745	6	3
+Calcehtok	2567	87	5	4
+Cacao	195	1305	5	3
+Cacalchen	2984	773	6	4
+Bolón	2850	168	5	4
+Bacalar	681	1607	6	3
+Allende	384	1445	5	3
+Akumal	2397	2686	5	3
+Akil	2265	653	6	4
+Acanceh	2813	547	6	4
+Abalá	2648	319	5	4
+Nohalal	2105	92	4	0
+Bolonchén de Rejón	2004	252	6	0
+Ich-Ek	1733	33	5	0
+Crucero San Luis	1700	11	4	0
+Becanchén	1651	128	5	0
+Ukum	1242	665	5	0
+Xmabén	1235	686	5	0
+Xpujil	503	604	6	0
+Zoh-Laguna	593	582	5	0
+Nohuayún	2976	32	5	4
+Ekmul	2965	651	5	4
+Popolnah	2994	2437	5	4
+Texan de Palomeque	2938	167	5	4
+Xmatkuil	2864	375	4	4
+San Antonio Tehuitz	2900	480	5	4
+Eknakán	2759	629	4	4
+Cuauhtémoc	2888	1001	4	4
+Holcá	2757	1072	5	4
+Yokdzonot	2710	1268	5	4
+Nacuche	2925	1704	5	4
+Kunche	2911	1697	5	4
+San Francisco Grande	2701	1527	5	4
+Dzalbay	2835	1947	4	4
+Tahmuy	2759	1858	5	4
+Uspibil	2769	1995	5	4
+Chechmil	2773	2035	4	4
+Xmuquel	2896	2162	5	4
+Kuxeb	2858	2130	5	4
+Xcopteil	2513	1418	5	4
+Tohopkú	2654	1537	4	4
+Tixhualactún	2644	1857	5	4
+Kanxoc	2616	1902	5	4
+Chulutan	2568	2037	4	4
+Emiliano Zapata	2227	533	5	4
+Kancab	2195	654	5	4
+Xohuayan	2188	617	5	4
+Chican	2339	842	4	4
+Kinil	2324	867	5	4
+Kimbila	2296	915	4	4
+Xcalak Dzonot	2440	1431	5	4
+Yaxhachen	2052	434	5	4
+Ek-Balam	2123	935	4	4
+Becanchén	1874	783	5	4
+El Ideal	2881	2456	5	3
+El Cedral	2951	2449	5	3
+San Francisco	2821	2496	5	3
+Leona Vicario	2990	2798	6	3
+Tihosuco	2196	1626	6	3
+Dzitox	2383	1913	5	3
+San Silverio	2360	1963	4	3
+Tepich	2242	1743	5	3
+San Juan de Dios	2417	2274	5	3
+Macario Gómez	2351	2424	4	3
+Zacalaca	2062	1404	5	3
+Bulukax	1963	1228	4	3
+X Cabil	2165	1536	5	3
+Huay Max	2042	1474	5	3
+Chun-Yah	2102	2074	5	3
+Chumpón	2002	2188	4	3
+Puerto Arturo	1659	933	4	3
+Othón P. Blanco	1620	995	4	3
+Santa Gertrudis	1800	1228	5	3
+San Diego	1845	1271	4	3
+La Presumida	1801	1246	5	3
+La Esperanza	1864	1415	4	3
+José María Morelos	1749	1291	6	3
+El Naranjal	1642	1216	4	3
+Chunhuás	1631	1790	4	3
+X-Hazil Sur	1392	1926	5	3
+Presidente Juárez	1328	1438	5	3
+Ignacio Manuel Altamirano	1289	1425	4	3
+Laguna Kaná	1503	1603	5	3
+Naranjal Poniente	1362	1540	5	3
+Santa María Poniente	1368	1593	5	3
+Vallehermoso	1185	1476	4	3
+Los Divorciados	1077	1544	5	3
+Yaxley	1769	1800	4	3
+Nuevo Becar	725	869	4	3
+Altos de Sevilla	852	1323	4	3
+San Pedro Peralta	701	1144	5	3
+Lázaro Cárdenas Segundo	701	1142	4	3
+Jesús González Ortega	487	1331	4	3
+Nachi Cocom	483	1249	5	3
+Carlos A. Madrazo	502	1475	5	3
+Luis Echeverría Álvarez	657	1782	5	3
+Jose Narciso Rovirosa	106	1274	5	3
+Álvaro Obregón	299	1349	5	3
+Puerto Aventuras	2501	2774	6	3
+San Román	795	1272	4	3
+Maya Balam	939	1600	5	3
+San Isidro la Laguna	811	1629	5	3
+Morocoy	603	1189	5	3
+Javier Rojo Gómez	274	1319	5	3
+Leona Vicario	2909	399	5	4
+Los Laureles	1488	6	5	0
+Ignacio Zaragoza	2882	2475	5	3
+Ciudad Chemuyil	2349	2647	4	3
+Nuevo Xcán	2869	2397	5	3
+El Tintal	2892	2534	5	3
+Santa Rosa Segundo	1978	1737	5	3
+Salamanca	674	1527	5	3
+Candelaria	1736	1041	5	3
+Chanchen Primero	2401	2032	5	3
+La Pantera	1141	1507	5	3
+Pedro Joaquín Coldwell	256	1339	5	3
+San Felipe Primero	1813	1167	4	3
+Miguel Alemán	914	907	4	3
+Francisco Uh May	2365	2410	4	3
+San Antonio Tzacalá	2750	346	4	4
+Ingeniero Ricardo Payro Jene (Polo Norte)	318	554	4	0
+Sabacché	2315	972	4	4
+Cocoyol	2791	2250	4	4
+Barceló Maya	2488	2754	4	3
+Betania	1638	1712	4	3
+Chan X-Cail	2357	1859	4	4
+Chan Santa Cruz	1368	1668	4	3
+Vicente Guerrero	2983	2508	4	3
+Timul	2310	1062	4	4
+Manuel Castilla Brito	359	558	4	0
+Cancabchén	1306	366	4	0
+San José Tipceh	2462	330	4	4
+Nuevo Conhuás	541	77	4	0

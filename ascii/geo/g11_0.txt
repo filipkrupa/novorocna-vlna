@@ -1,0 +1,36 @@
+Chlef	Djelfa	El Bayadh	Laghouat	Mascara	Medea	Mostaganem	Relizane	Saida	Tiaret	Tissemsilt
+Zemoura	2723	755	7	7
+Tissemsilt	2607	1811	7	10
+Tighenif	2417	330	7	4
+Tiaret	2371	1317	8	9
+Theniet el Had	2871	2028	7	10
+Lardjem	2749	1548	7	10
+Sougueur	2186	1496	7	9
+Aziz	2823	2452	6	5
+Saïda	1830	152	8	8
+Relizane	2737	556	8	7
+Oued Rhiou	2961	919	7	7
+Oued el Abtal	2456	688	7	4
+Mostaganem	2931	89	8	6
+Mohammadia	2589	69	7	4
+Mehdia daira de meghila	2431	1757	7	9
+Mascara	2397	140	8	4
+Laghouat	800	2865	8	3
+Ksar el Boukhari	2889	2749	7	5
+Ksar Chellala	2212	2319	7	9
+Djidiouia	2930	829	7	7
+Frenda	2065	1049	7	9
+El Idrissia	1445	2527	7	1
+El Bayadh	683	1019	7	2
+Charef	1621	2795	7	1
+Brezina	99	1261	6	2
+Bougzoul	2706	2846	6	5
+Ammi Moussa	2868	1111	7	7
+Aïn Oussera	2451	2906	7	1
+’Aïn el Hadjar	1758	145	6	8
+’Aïn Deheb	1842	1547	7	9
+Aflou	1113	2102	7	3
+Rouachdia	2709	731	5	7
+Smala	2717	754	6	7
+Djebilet Rosfa	1864	835	6	9
+Commune des Béni Bou Attab	2995	1618	0	0

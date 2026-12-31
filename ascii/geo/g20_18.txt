@@ -1,0 +1,6 @@
+Komi	Perm Krai
+Voyvozh	2892	963	6	0
+Troitsko-Pechorsk	2719	2172	6	0
+Nyrob	733	2720	6	1
+Gayny	304	324	6	1
+Cherdyn’	401	2480	6	1

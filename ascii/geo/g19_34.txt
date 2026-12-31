@@ -1,0 +1,6 @@
+Irkutsk Oblast
+Ust’-Ilimsk	989	706	0	0
+Zheleznodorozhnyy	905	778	6	0
+Ust’-Ilimsk	1001	662	8	0
+Rudnogorsk	264	1752	6	0
+Novaya Igirma	133	1911	6	0

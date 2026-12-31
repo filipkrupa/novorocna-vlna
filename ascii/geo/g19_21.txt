@@ -1,0 +1,21 @@
+Khanty-Mansia	Sverdlovsk Oblast	Tyumen Oblast
+Yushala	76	1260	6	1
+Tyumen	152	2527	9	2
+Turinskaya Sloboda	621	1383	6	1
+Turinsk	1046	696	6	1
+Tugulym	59	1647	6	1
+Troitskiy	60	748	6	1
+Tavda	1042	2272	7	1
+Talitsa	11	733	6	1
+Tabory	1520	1548	5	1
+Moskovskiy	111	2423	5	2
+Mezhdurechenskiy	2600	2933	6	0
+Irbit	669	71	7	1
+Chikcha	146	2978	5	2
+Borovskiy	41	2720	6	2
+Baykalovo	396	768	6	1
+Azanka	1040	1789	5	1
+Antipino	107	2758	6	2
+Yembayevo	151	2773	6	2
+Lesnoy	620	78	7	1
+Turayeva	153	2804	5	2

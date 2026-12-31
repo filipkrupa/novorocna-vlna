@@ -1,0 +1,4 @@
+Queensland
+Quilpie	387	269	4	0
+Charleville	595	2243	5	0
+Blackall	2577	1463	5	0

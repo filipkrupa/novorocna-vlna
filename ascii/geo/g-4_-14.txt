@@ -1,0 +1,78 @@
+Bahia	Pernambuco	Piauí
+Uauá	2159	2518	7	0
+Sobradinho	2528	1198	7	0
+Sobrado	2704	1181	6	0
+Petrolina	2601	1499	8	1
+Macururé	2832	2943	6	0
+Juazeiro	2588	1501	8	0
+Dom Inocêncio	2995	25	6	2
+Casa Nova	2826	1025	7	0
+Canudos	2103	2974	6	0
+Várzea Nova	744	1053	6	0
+Várzea do Poço	471	1680	6	0
+Várzea da Roça	393	1863	6	0
+Valente	588	2538	7	0
+Umburanas	1267	674	7	0
+Tapiramutá	153	1209	6	0
+Tanquinho	21	2896	6	0
+Serrolândia	584	1698	6	0
+Serrinha	336	2992	7	0
+Senhor do Bonfim	1539	1811	7	0
+Saúde	1059	1581	6	0
+São José do Jacuípe	496	1978	6	0
+Santaluz	744	2625	7	0
+Riachão do Jacuípe	193	2614	7	0
+Retirolândia	505	2574	6	0
+Quijingue	1248	2791	7	0
+Queimadas	1022	2374	7	0
+Ponto Novo	1137	1866	6	0
+Piritiba	270	1445	7	0
+Pintadas	188	2091	6	0
+Pindobaçu	1258	1639	7	0
+Pé de Serra	166	2388	6	0
+Ourolândia	1029	920	6	0
+Nordestina	1178	2573	6	0
+Mundo Novo	141	1528	7	0
+Mulungu do Morro	34	361	6	0
+Morro do Chapéu	451	842	7	0
+Monte Santo	1562	2667	7	0
+Mirangaba	1046	1424	6	0
+Miguel Calmon	571	1405	7	0
+Mairi	289	1851	6	0
+Lapão	617	168	7	0
+Laje	1816	1039	6	0
+Nova Fátima	392	2370	6	0
+Presidente Dutra	705	14	6	0
+Jaguarari	1736	1804	7	0
+Jacobina	819	1486	7	0
+Itiúba	1308	2146	7	0
+Antônio Gonçalves	1428	1724	6	0
+Irecê	696	144	7	0
+Ichu	251	2808	6	0
+Ibititá	453	23	6	0
+Gavião	529	2216	6	0
+São Gabriel	771	124	6	0
+Filadélfia	1257	1868	6	0
+Euclides da Cunha	1492	2984	7	0
+Conceição do Coité	436	2717	7	0
+Jussara	956	29	6	0
+Capim Grosso	619	1987	7	0
+Capela do Alto Alegre	332	2162	6	0
+Cansanção	1333	2501	7	0
+Candeal	192	2881	6	0
+Canarana	315	231	7	0
+João Dourado	655	337	7	0
+Campo Formoso	1492	1679	7	0
+Caldeirão Grande	980	1697	6	0
+Cafarnaum	306	532	6	0
+Caém	908	1565	6	0
+Bonito	31	734	6	0
+Barrocas	472	2924	6	0
+Barro Alto	239	88	6	0
+Baixa Grande	40	1832	6	0
+Andorinha	1655	2164	6	0
+América Dourada	545	564	6	0
+Quixabeira	588	1872	6	0
+São Domingos	534	2474	6	0
+Sento Sé	2254	115	7	0
+São José do Jacuípe	577	2115	0	0

@@ -1,0 +1,47 @@
+Arusha	Kajiado County	Kilimanjaro	Manyara	Taita Taveta	Tanga
+Wundanyi	2604	2357	6	4
+Voi	2604	2556	7	4
+Taveta	2601	1683	7	4
+Rombo	2954	1695	6	1
+Mwatate	2495	2377	6	4
+Maungu	2442	2749	6	4
+Usangi	2300	1667	7	2
+Usa River	2633	850	7	0
+Soni	1150	2367	6	5
+Same	1933	1733	7	2
+Poli	2639	818	6	0
+Pangani	575	2975	6	5
+Nkoaranga	2666	849	6	0
+Ndungu	1633	2050	6	2
+Naberera	1800	933	6	3
+Mwembe	1850	1850	6	2
+Mwanga	1200	2200	6	5
+Muheza	833	2783	7	5
+Moshi	2650	1333	8	2
+Monduli	2700	450	6	0
+Mlalo	1067	2933	6	5
+Mbuguni	2433	950	7	0
+Mazinde	1200	2217	7	5
+Matui	1200	2250	7	5
+Maramba	950	2617	7	5
+Makuyuni	1267	2100	6	5
+Makuyuni	2450	100	7	0
+Makanya	1633	1833	6	2
+Majengo	850	2983	6	5
+Magomeni	767	2117	6	5
+Lushoto	1217	2283	7	5
+Lembeni	2217	1617	6	2
+Kwakoa	2233	1717	6	2
+Korogwe	850	2483	7	5
+Kisiwani	1867	1950	6	2
+Kirya	2083	1483	6	3
+Kingori	2717	983	7	0
+Kihurio	1533	2067	6	2
+Kibaya	700	567	6	3
+Hedaru	1500	1900	7	2
+Handeni	567	2017	8	5
+Chanika	583	2017	7	5
+Boma la Ngombe	2667	1150	7	2
+Arusha	2633	683	9	0
+Merelani	2438	979	7	0
+Tarakea	2999	1564	6	2

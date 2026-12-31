@@ -1,0 +1,12 @@
+Northeast	Northwest	South
+Vík í Mýrdal	419	1990	5	2
+Sauðárkrókur	2746	1361	5	1
+Dalvík	2970	2471	5	0
+Akureyri	2684	2912	6	0
+Vestmannaeyjar	443	727	6	2
+Selfoss	933	3	6	2
+Hvolsvöllur	751	775	5	2
+Hvammstangi	2397	57	4	1
+Hella	835	599	5	2
+Blönduós	2659	719	5	1
+Flúðir	1134	677	5	2

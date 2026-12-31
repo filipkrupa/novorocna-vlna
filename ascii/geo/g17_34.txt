@@ -1,0 +1,47 @@
+Buryatiya Republic	Irkutsk Oblast
+Zima	2920	44	7	1
+Zhemchug	686	459	5	0
+Zalari	2559	509	6	1
+Rechka-Vydrino	487	2848	6	0
+Vydrino	463	2642	6	0
+Vvedenshchina	1207	1946	5	1
+Utulik	545	2053	5	1
+Ust’-Ordynskiy	1809	2747	6	1
+Usol’ye-Sibirskoye	1752	1645	7	1
+Urik	1461	2240	5	1
+Tyret’ Pervaya	2670	311	6	1
+Tel’ma	1698	1714	6	1
+Tayturka	1869	1461	6	1
+Novonukutskiy	2702	710	5	1
+Svirsk	2091	1343	6	1
+Smolenshchina	1256	2123	5	1
+Slyudyanka	662	1710	6	1
+Shelekhov	1216	2099	7	1
+Shamanka	1072	1824	5	1
+Pivovarikha	1271	2446	5	1
+Oyëk	1586	2456	5	1
+Osa	2385	1869	6	1
+Moty	1075	1900	4	1
+Mishelevka	1858	1172	6	1
+Mikhaylovka	1959	1285	6	1
+Meget	1415	2049	6	1
+Listvyanka	856	2861	5	1
+Kyren	682	140	6	0
+Kutulik	2353	786	6	1
+Kultuk	721	1696	6	1
+Kitoy	1600	1900	6	1
+Khomutovo	1466	2403	6	1
+Irkutsk	1296	2291	9	1
+Cheremkhovo	2147	1082	7	1
+Bol’shaya Rechka	954	2734	5	1
+Bokhan	2153	1770	6	1
+Baykal’sk	515	2140	6	1
+Baklashi	1225	2038	5	1
+Angarsk	1560	1914	8	1
+Chistyye Klyuchi	1177	1947	5	1
+Dzerzhinsk	1280	2387	5	1
+Markova	1207	2218	6	1
+Sredniy	1888	1490	6	1
+Belorechenskiy	1812	1524	6	1
+Novolisikha	1230	2450	4	1
+Pad’ Mel’nichnaya	1161	2380	5	1

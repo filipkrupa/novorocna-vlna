@@ -1,0 +1,4 @@
+Northern Cape	Western Cape
+Vredenburg	93	2990	7	1
+Paternoster	190	2891	5	1
+Garies	2438	2989	0	0

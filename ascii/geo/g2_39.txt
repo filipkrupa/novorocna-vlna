@@ -1,0 +1,19 @@
+Autonomous Region in Muslim Mindanao	Mimaropa
+Tarusan	2655	510	5	1
+Taganak	73	1312	5	0
+Tagbita	2713	350	5	1
+Saraza	2736	780	5	1
+Rio Tuba	2506	432	6	1
+Ransang	2960	583	5	1
+Pañgobilian	2801	859	6	1
+Panalingaan	2784	423	5	1
+Mainit	2844	818	5	1
+Iraray	2994	1051	5	1
+Ipilan	2843	903	6	1
+Conduaga	2862	489	6	1
+Mapun	975	1514	7	1
+Brookes Point	2772	837	7	1
+Batarasa	2673	628	6	1
+Barong Barong	2854	894	5	1
+Balabac	1984	49	6	1
+Jose Rizal	2877	504	7	1

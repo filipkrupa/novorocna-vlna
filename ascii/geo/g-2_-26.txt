@@ -1,0 +1,44 @@
+Amazonas	Loreto	San Martín Department
+Yurimaguas	98	1878	7	1
+Yuracyacu	69	773	0	2
+Yantaló	26	980	0	2
+Yambrasbamba	264	75	4	0
+Trompeteros	2186	2942	0	1
+Soledad	339	1425	4	1
+Santa Cruz	450	2200	0	1
+San Lorenzo	1183	1400	6	1
+San Carlos	33	67	4	0
+Puerto Galilea	1985	242	0	0
+Puerto América	1272	940	4	1
+Lagunas	773	2325	6	1
+Jeberos	717	1717	0	1
+Florida ( Pomacochas)	174	30	5	0
+Cuispes	83	67	4	0
+Chisquilla	117	267	0	0
+Borja	1532	456	4	1
+Barranca	1167	1324	6	1
+Arahuante	689	2275	5	1
+Charupa	994	2135	4	1
+Alianza Cristiana	2525	1566	4	1
+Nueva Vida	448	1307	5	1
+Alto Mayo	302	528	4	2
+Naranjos	257	503	0	2
+Bajo Naranjillo	185	617	0	2
+Angaiza	181	612	5	2
+Vista Alegre	175	605	4	2
+Nueva Santa Cruz	132	578	4	2
+Miraflores	90	631	4	2
+Segunda Jerusalén - Azunguillo	11	723	6	2
+Ucrania	54	718	5	2
+Nueva Cajamarca	59	692	0	2
+San Fernano	99	729	0	2
+Hatumplaya	148	762	4	2
+Buenos Aires	77	921	4	2
+Los Angeles	63	987	4	2
+La Florida	51	658	5	2
+Puerto Alegría	1675	785	4	1
+Atahualpa	1154	518	4	1
+Saramiriza	1434	584	0	1
+Pedro Ruiz Gallo	55	20	6	0
+Ullpayacu	1348	1412	0	1
+Balsapuerto	170	1440	0	1

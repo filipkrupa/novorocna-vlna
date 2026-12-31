@@ -1,0 +1,207 @@
+Bac Ninh	Cao Bằng Province	Guangxi	Hai Phong	Hanoi	Lạng Sơn Province	Phu Tho	Quảng Ninh	Thai Nguyen	Tuyen Quang	Yunnan
+Fusui	1639	2907	0	2
+Jingxi	2137	1413	0	2
+Xinhua	2643	653	0	10
+Tianzhou	2741	1913	0	2
+Tiandeng	2084	2139	0	2
+Daxin	1833	2196	0	2
+Shangsi	1156	2980	7	2
+Pingxiang	1097	1757	8	2
+Tiandong	2600	2123	0	2
+Napo Chengxiangzhen	2479	792	0	2
+Naliang	667	2867	7	2
+Pingguo	2333	2586	0	2
+Malu	650	2950	6	2
+Longzhou	1353	1845	0	2
+Long’an	2169	2692	0	2
+Dongxing	550	2967	8	2
+Debao	2323	1611	0	2
+Dahua	2738	2994	0	2
+Chengzhong	1135	2065	0	2
+Baise	2890	1627	9	2
+Baihecun	1113	2236	7	2
+Chongzuo	1382	2368	8	2
+Jiangzhou	1412	2342	0	2
+Youjiang	2904	1616	0	2
+Yên Viên	83	917	6	4
+Yên Phụ	33	833	7	4
+Thị Trấn Yên Minh	2118	142	6	9
+Yến Lạc	1237	1181	0	8
+Yên Lạc	236	573	0	6
+Nguyễn Du	17	850	6	4
+Trại Khoai	132	345	6	4
+Vĩnh Yên	309	605	8	6
+Vĩnh Tuy	0	883	7	4
+Tú Trưng	199	533	6	6
+Việt Yên	267	1133	8	0
+Việt Trì	323	402	8	6
+Văn Quan	865	1539	0	5
+Thành Phố Uông Bí	34	1770	7	7
+Tuyên Quang	824	214	8	9
+Trung Phụng	0	833	6	4
+Thị Trấn Trùng Khánh	1835	1525	6	1
+Long Bien	33	900	8	4
+Thị Trấn Tĩnh Túc	1654	885	6	1
+Thị Trấn Tiên Yên	331	2405	7	7
+Thụy Phương	83	783	6	4
+Thượng Cát	93	732	7	4
+Thuận Thanh	46	1079	8	0
+Thổ Tăng	255	489	6	6
+Thị Trấn Thất Khê	1255	1474	7	5
+Thanh Sơn	199	179	0	6
+Thái Nguyên	594	848	8	8
+Tây Tựu	73	730	7	4
+Tây Hồ	69	811	8	4
+Tây Đằng	198	422	6	4
+Tam Đảo	393	614	5	6
+Thị Trấn Tà Lùng	1498	1567	0	1
+Sơn Tây	141	507	8	4
+Sơn Dương	697	399	0	9
+Sà Phìn	2267	250	5	9
+Thị Trấn Quảng Uyên	1695	1442	0	1
+Từ Sơn	100	967	7	0
+Phủ Thông	1273	879	0	8
+Phú Thọ	400	222	7	6
+Phương Linh	467	99	5	6
+Phù Ninh	83	950	6	4
+Phú Đô	17	767	6	4
+Phúc Yên	237	705	8	6
+Thị Trấn Phố Bảng	2254	184	5	9
+Thị Trấn Ba Chẽ	272	2284	6	7
+Thị Trấn Nước Hai	1737	1152	7	1
+Nong Hạ	950	800	6	8
+Nhã Nam	450	1100	6	0
+Thị Trấn Nguyên Bình	1650	960	6	1
+Nghĩa Đô	50	800	7	4
+Vân Tùng	1431	997	6	8
+Thị Trấn Na Sầm	1056	1615	6	5
+Thị Trấn Na Dương	703	1956	7	5
+Móng Cái	525	2966	8	7
+Thị Trấn Mèo Vạc	2164	410	6	9
+Thị Trấn Mạo Khê	59	1593	7	7
+Mai Dịch	33	783	7	4
+Lương Bằng	648	29	5	6
+Lũng Cú	2361	316	6	9
+Lộc Bình	759	1923	6	5
+Liễu Giai	33	817	7	4
+Lạng Sơn	853	1761	8	5
+Lũng Hồ	1985	240	0	9
+Kép	400	1267	6	0
+Hữu Lũng	506	1345	0	5
+Hương Canh	279	647	0	6
+Hoang Cau	17	833	6	4
+Hanoi	24	841	9	4
+Thị Trấn Thanh Nhật	1687	1670	0	1
+Hạ Hòa	563	5	0	6
+Hạ Hiệu	1433	850	5	8
+Thị Trấn Đồng Văn	2278	363	6	9
+Thị Trấn Đông Triều	82	1514	8	7
+Đồng Mỏ	657	1578	0	5
+Thị Trấn Đông Khê	1429	1432	6	1
+Thị Trấn Đồng Đăng	951	1698	6	5
+Đoan Hùng	623	185	0	6
+Đình Lập	546	2098	0	5
+Thị Trấn Đình Cả	752	1075	6	8
+Dịch Vọng	33	800	7	4
+Đan Phượng	89	662	7	4
+Thị Trấn Đầm Hà	353	2597	7	7
+Thị Trấn Đại Từ	634	638	8	8
+Cổ Lóa	117	867	6	4
+Cổ Đô	280	364	7	4
+Chũ	374	1566	8	0
+Chợ Rã	1450	700	5	8
+Chợ Mới	884	773	5	8
+Chợ Chu	907	642	0	8
+Chí Linh	67	1317	8	3
+Cao Thượng	387	1129	6	0
+Cao Ký	983	850	5	8
+Cao Bằng	1666	1258	7	1
+Cẩm Phả Mines	17	2300	8	7
+Cẩm Phả	10	2273	8	7
+Thị Trấn Cái Rồng	71	2421	6	7
+Bố Hạ	450	1200	7	0
+Thị Trấn Bình Liêu	524	2398	6	7
+Bình Gia	961	1364	0	5
+Bích Chu	207	475	6	6
+Ba Vì	83	383	8	4
+Thị Trấn Bảo Lạc	1949	680	6	1
+Bắc Sơn	900	1321	0	5
+Bắc Ninh	186	1076	8	0
+Bắc Lũng	267	1383	6	0
+Bắc Giang	273	1195	8	0
+Bắc Kạn	1147	835	7	8
+An Châu	335	1849	0	0
+Thị Trấn Ba Hàng	415	873	6	8
+Ba Dinh	37	836	8	4
+Yên Lập	347	57	0	6
+Thanh Ba	499	141	0	6
+Sông Thao	421	134	0	6
+Xuân Trùng	58	284	6	6
+Hưng Hóa	255	295	0	6
+Phong Châu	407	312	0	6
+Phong Châu	239	432	6	4
+Thị Trấn Tân Yên	1066	34	6	9
+Tân Việt	1864	459	0	1
+Pác Miầu	1830	493	6	1
+Lập Thạch	415	461	0	6
+Gia Bình	59	1175	0	0
+Thứa	19	1200	0	0
+Chờ	195	955	0	0
+Hồ	63	1086	0	0
+Lim	144	1020	6	0
+Cung Kiệm	187	1161	7	0
+Cầu Gồ	477	1127	0	0
+Đồi Ngô	306	1387	0	0
+Neo	200	1247	0	0
+Bích Động	274	1101	0	0
+Thắng	355	983	0	0
+Bộc Bố	1612	667	6	8
+Bằng Lũng	1158	596	0	8
+Yên Phú	1732	371	0	9
+Thị Trấn Thông Nông	1784	983	0	1
+Thị Trấn Xuân Hoà	1902	1077	6	1
+Thị Trấn Hùng Quốc	1829	1323	0	1
+Thị Trấn Cao Lộc	866	1768	6	5
+Chi Lăng	574	1503	6	5
+Thị Trấn Vĩnh Lộc	1144	272	0	9
+Thị Trấn Na Hang	1349	382	6	9
+Quảng Hà	451	2756	0	7
+Trới	31	1991	0	7
+Đu	738	704	0	8
+Hương Sơn	460	978	0	8
+Chùa Hang	624	842	0	8
+Thanh Thủy	175	284	0	6
+Lâm Thao	320	292	0	6
+Mê Linh	158	739	0	4
+Vĩnh Tường	216	512	6	6
+Hợp Hòa	375	543	0	6
+Liên Quan	57	579	6	4
+Phúc Thọ	103	546	0	4
+Phùng	89	659	0	4
+Trôi	70	706	0	4
+Sóc Sơn	258	849	7	4
+Đông Anh	140	849	0	4
+Cầu Diễn	39	767	7	4
+Trâu Quỳ	20	937	7	4
+Cầu Giấy	32	801	8	4
+Đống Đa	13	825	8	4
+Hoàn Kiếm	29	851	8	4
+Hai Bà Trưng	13	848	8	4
+Tây Mỗ	2	746	7	4
+Gia Lâm	20	939	8	4
+Cửa Nam	21	852	7	4
+Quang Minh	189	773	7	4
+Ô Chợ Dừa	21	825	7	4
+Láng Thượng	24	804	7	4
+Bắc Từ Liêm	65	747	8	4
+Đường Lâm	153	471	6	4
+Vinhomes Smart City	5	740	7	4
+Vinhomes Royal City	3	815	7	4
+Long Cốc	118	60	5	6
+Thành phố Sông Công	477	841	8	8
+Yên Hòa	22	791	7	4
+Phổ Yên	420	890	8	8
+Đông Ngạc	81	774	7	4
+Giảng Võ	31	813	7	4
+Phúc Lợi	45	929	7	4
+Phú Thương	87	807	7	4

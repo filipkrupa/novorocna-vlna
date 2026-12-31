@@ -1,0 +1,6 @@
+Yap State
+Ifalik Village	1254	453	4	0
+Lamotrek	1491	2305	0	0
+Elato	1502	2166	0	0
+Faraulep	2588	508	0	0
+Ifalik	1250	445	0	0

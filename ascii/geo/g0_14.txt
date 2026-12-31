@@ -1,0 +1,12 @@
+Bay	Gedo	Lower Juba	Lower Shabeelle	Middle Juba
+Wanlaweyn	2618	2894	7	3
+Saacow	1628	441	6	4
+Qoryooley	1788	2530	7	3
+Marka	1716	2772	8	3
+Jilib	488	785	7	4
+Jamaame	70	745	7	2
+Dujuuma	1253	574	5	4
+Diinsoor	2408	977	7	0
+Buurhakaba	2803	2078	7	0
+Bu’aale	1083	583	6	4
+Baardheere	2345	276	7	1

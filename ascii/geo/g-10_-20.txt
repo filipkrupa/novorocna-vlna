@@ -1,0 +1,69 @@
+Chaco	Corrientes	Rio Grande do Sul	Santa Fe	Ñeembucú Department
+Yatayti Calle	972	1088	5	1
+Villa Ocampo	1513	646	6	3
+Tacuarendí	1587	740	5	3
+Santa Rosa	1734	1879	6	1
+Santa Lucía	1010	899	6	1
+San Roque	1426	1291	0	1
+San Miguel	2002	2413	6	1
+San Luis del Palmar	2492	1444	6	1
+San Lorenzo	1866	1233	7	1
+San Cosme	2629	1489	6	1
+Saladas	1745	1376	6	1
+Riachuelo	2418	1255	5	1
+Resistencia	2536	1013	8	0
+Reconquista	850	350	7	3
+Ramada Paso	2637	1700	5	1
+Puerto Vilelas	2489	1058	6	0
+Puerto Tirol	2626	911	6	0
+Presidencia de la Plaza	2998	155	6	0
+Perugorría	659	1392	6	1
+Pedro R. Fernández	1249	1345	5	1
+Paso de los Libres	287	2912	7	1
+Paso de la Patria	2683	1427	6	1
+Palmar Grande	2059	2099	5	1
+Nueve de Julio	1159	1170	5	1
+Nuestra Señora del Rosario de Caá Catí	2248	2378	6	1
+Mercedes	816	1925	7	1
+Mburucuyá	1955	1772	6	1
+Mariano I. Loza	623	1808	5	1
+Margarita Belén	2741	1028	6	0
+Malabrigo	652	31	6	3
+Makallé	2794	713	6	0
+Los Amores	1897	22	5	3
+Loreto	2232	2725	5	1
+Lomas de Vallejos	2262	2080	5	1
+La Verde	2871	625	5	0
+Las Toscas	1646	741	6	3
+Lapachito	2840	614	5	0
+La Leonesa	2962	1295	6	0
+La Escondida	2894	554	6	0
+Itatí	2731	1758	6	1
+Itá Ibaté	2574	2662	6	1
+Herlitzka	2434	1741	5	1
+Goya	860	737	7	1
+Gobernador Juan E. Martínez	1088	1064	5	1
+Fontana	2580	963	7	0
+Felipe Yofré	897	1659	5	1
+Empedrado	2048	1194	0	1
+Curuzú Cuatiá	209	1950	7	1
+Cruz de los Milagros	1164	994	5	1
+Cote Lai	2470	427	5	0
+Corrientes	2532	1166	8	1
+Concepción	1607	2113	6	1
+Colonia Carlos Pellegrini	1464	2827	5	1
+Colonia Benítez	2670	1054	5	0
+Chavarría	1045	1428	5	1
+Charadai	2345	137	5	0
+Bonpland	183	2570	5	1
+Berón de Astrada	2449	2470	0	1
+Bella Vista	1492	959	0	1
+Basail	2115	718	5	0
+Barranqueras	2519	1061	7	0
+Avellaneda	882	342	7	3
+Los Laureles	632	264	5	3
+Uruguaiana	245	2912	8	2
+Paso de Patria	2757	1456	5	4
+Laureles	2750	2541	4	4
+General José Eduvigis Díaz	2798	1631	5	4
+Cerrito	2658	2359	5	4

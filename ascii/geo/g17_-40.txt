@@ -1,0 +1,8 @@
+Alberta	British Columbia
+Big Eddy	0	1783	5	1
+Grande Cache	2883	864	5	0
+Hinton	2400	2414	6	0
+Jasper Park Lodge	1886	1944	6	0
+Valemount	1833	748	5	1
+Vavenby	583	283	4	1
+Jasper	1879	1920	6	0

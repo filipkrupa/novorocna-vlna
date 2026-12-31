@@ -1,0 +1,171 @@
+Banteay Meanchey	Battambang	Buriram	Chanthaburi	Kampong Cham	Kampong Chhnang	Kampong Thom	Nakhon Ratchasima	Pailin	Preah Vihear	Pursat	Sa Kaeo	Si Sa Ket	Siem Reap	Surin	Trat	Ubon Ratchathani	Ŏtâr Méanchey
+Varin	1869	1830	5	13
+Svay Chek	1805	962	0	0
+Sisophon	1586	974	7	0
+Siem Reap	1362	1861	8	13
+Damrei Slab	902	2693	5	6
+Pursat	539	1919	7	10
+Yeang Dangkum	1755	756	6	0
+Yeang	1550	1609	6	13
+Trapeang Chan	472	2410	6	5
+Tuek Kraham	2215	2947	6	9
+Phumĭ Tnaôt	947	2569	7	6
+Thma Puok	1940	1053	0	0
+Kampong Thkov	1600	1417	6	13
+Ta Loas	808	1460	0	1
+Samraong	2182	1518	6	17
+Sala Krau	956	609	0	8
+Phumĭ Rôméas	69	2524	5	5
+Ou Kanthor	697	2842	5	6
+Phumĭ Nĭpéch	922	2781	5	6
+Neang Sav	554	2494	5	6
+Lvea	1485	1714	5	13
+Koas Krala	756	1255	0	1
+Khnach Romeas	1264	950	6	1
+Kdol	239	2278	6	5
+Lech	416	2752	6	5
+Damnak Khchas	1496	1410	6	13
+Boeng Mealea	1471	2229	5	13
+Bavel	1251	878	0	1
+Banteay Srei	1596	1964	5	13
+Banan	940	1142	0	1
+Phum Ânlŭng Vĭl	1083	1235	6	1
+Anlong Run	1167	1025	6	1
+Anhchanh Rung	352	2426	6	5
+Phumĭ Ândong Snay	167	2669	6	5
+Ampil Pram Daeum	1260	770	6	1
+Banteay Ampil	2237	1129	6	17
+Ampil	2047	1546	5	17
+Aachar Leak	726	2894	6	6
+Tbeng Meanchey	1807	2980	7	9
+Ph’av	28	2965	6	4
+Paoy Paet	1658	564	7	0
+Pailin	849	609	6	8
+Moung Ruessei	775	1449	0	1
+Kuleaen	1821	2698	0	9
+Kampong Thom	711	2889	7	6
+Kampong Chhnang	250	2667	7	5
+Chŏng Kal	1955	1574	6	17
+Chhnok Tru	515	2451	6	5
+Battambang	1103	1198	8	1
+Pal Hal	1792	2979	0	9
+Anlong Veaeng	2232	2081	7	17
+Sampov Lun	1432	376	0	0
+Phnum Proek	1223	395	0	1
+Kamrieng	1088	491	0	1
+Andaeuk Haeb	859	972	6	1
+Samlout	617	859	0	1
+Ou Andoung	937	562	6	8
+Ou Bei Choan	1774	737	6	0
+Ou Chrov	1639	584	0	0
+Chouk Chey	1759	705	5	0
+Veal Veaeng	305	1102	0	10
+Anlong Reab	279	1017	6	10
+Ou Char	1107	1187	6	1
+Aek Phnum	1160	1231	0	1
+Bat Dambang	1263	1090	0	1
+Phnum Srok	1744	1339	0	0
+Kralanh	1605	1419	0	13
+Mongkol Borei	1541	1027	0	0
+Preah Netr Preah	1624	1182	0	0
+Kantueu Pir	932	1138	6	1
+Sangkae	1079	1245	0	1
+Phnum Kravanh	351	1769	0	10
+Srei Snam	1834	1513	0	13
+Anlong Thnaot	528	2200	6	10
+Soutr Nikom	1239	2138	0	13
+Trapeang Prasat	2187	2355	0	17
+Aekakpheap	2290	2120	5	17
+Kampong Leaeng	274	2727	0	5
+Damrei Choan Khla	693	2899	6	6
+Stueng Saen	711	2891	0	6
+Stoung	940	2571	0	6
+Sangkom Thmei	1581	2913	0	9
+Bakan	602	1786	0	10
+Angkor Thum	1483	1874	0	13
+Bakong	1347	1988	0	13
+Varin	1793	1761	0	13
+Chob Ta Trav	1626	1817	6	13
+Angkor Chum	1684	1648	0	13
+Ou Smach	2425	1696	6	17
+Baribour	438	2463	0	5
+Chi Kraeng	1122	2346	0	13
+Ou Svay	2326	2320	6	17
+Kuttasat	1587	763	6	0
+Nokor Pheas	1647	1734	5	13
+Prey Chan	1815	746	5	0
+Boeung Trakoun	1987	857	6	0
+Siao	2796	2670	0	12
+Phayu	2909	2391	0	12
+Non Suwan	2580	597	0	2
+Ban Huai Thalaeng	2983	650	6	7
+Huai Rat	2960	1189	0	2
+Prakhon Chai	2611	1079	0	2
+Watthana Nakhon	1743	318	0	11
+Wang Nam Yen	1505	181	6	11
+Wang Hin	2948	2231	0	12
+Trat	244	515	7	15
+Tha Mai	622	5	7	3
+Ta Phraya	2005	805	0	11
+Surin	2882	1494	7	14
+Soeng Sang	2426	461	6	7
+Si Rattana	2793	2469	0	12
+Si Khoraphum	2944	1797	0	14
+Sangkha	2636	1853	0	14
+Sa Kaeo	1814	72	7	11
+Prasat	2640	1404	0	14
+Prang Ku	2857	2040	0	12
+Prakhon Chai	2606	1121	6	2
+Pakham	2438	726	0	2
+Pong Nam Ron	905	264	6	3
+Phrai Bueng	2748	2363	6	12
+Pak Thong Chai	2723	25	0	7
+Non Kho	2917	2725	0	12
+Nong Ki	2687	538	6	2
+Nong Hong	2848	684	0	2
+Nong Bun Nak	2739	366	0	7
+Nang Rong	2638	791	7	2
+Nam Kliang	2927	2513	0	12
+Nakhon Ratchasima	2971	102	8	7
+Makham	673	196	0	3
+Lamduan	2722	1669	0	14
+Lahan Sai	2411	859	0	2
+Laem Sing	482	74	6	3
+Laem Ngop	171	395	6	15
+Krasang	2924	1304	0	2
+Khun Han	2617	2425	0	12
+Khu Khan	2714	2198	0	12
+Khon Buri	2525	246	6	7
+Khlung	455	222	6	3
+Khlong Hat	1451	299	0	11
+Khao Saming	354	434	7	15
+Kantharalak	2641	2650	7	12
+Huai Thalaeng	2997	647	0	7
+Chok Chai	2728	165	7	7
+Chanthaburi	610	104	7	3
+Buri Ram	2994	1104	7	2
+Bua Chet	2528	1946	0	14
+Bo Rai	573	537	6	15
+Ban Kruat	2423	1100	0	2
+Khok Sung	1839	622	0	11
+Khao Chakan	1653	88	0	11
+Kap Choeng	2475	1594	0	14
+Ban I Pat	543	305	6	3
+Chamni	2786	823	0	2
+Aranyaprathet	1693	501	7	11
+Phanom Dong Rak	2446	1305	0	14
+Ko Chang Tai	2	373	5	15
+Khao Khitchakut	805	115	0	3
+Soi Dao	1129	214	0	3
+Wang Sombun	1362	191	0	11
+Non Din Daeng	2314	748	0	2
+Pa Kham	2438	726	0	2
+Chaloem Phra Kiat	2558	925	0	2
+Phlapphla Chai	2730	1167	0	2
+Si Narong	2767	1874	0	14
+Phu Sing	2547	2132	0	12
+Thung Si Udom	2733	2909	0	16
+Nam Khun	2584	2925	0	16
+Benchalak	2796	2670	0	12
+Ko Chang	104	352	0	15
+Ko Chang	45	300	6	15

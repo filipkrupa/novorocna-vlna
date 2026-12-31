@@ -1,0 +1,24 @@
+Mato Grosso
+Nova Santa Helena	1151	1817	6	0
+Alta Floresta	2124	914	0	0
+Carlinda	2042	1168	6	0
+Cláudia	485	2109	6	0
+Colíder	1182	1549	7	0
+Marcelândia	911	2549	6	0
+Matupá	1831	2066	7	0
+Nova Canaã do Norte	1362	1291	6	0
+Nova Guarita	1687	1592	6	0
+Novo Mundo	2050	1802	6	0
+Paranaíta	2335	523	6	0
+Peixoto de Azevedo	1777	2020	7	0
+Sinop	136	1498	8	0
+Terra Nova do Norte	1483	1769	6	0
+União do Sul	467	2647	6	0
+Tabaporã	692	181	6	0
+Novo Mundo	2024	1822	0	0
+Santa Carmem	25	1721	6	0
+Terra Nova do Norte	1403	1883	0	0
+Itaúba	992	1758	6	0
+Guarantã do Norte	2049	2092	7	0
+Marcelândia	918	2482	0	0
+Peixoto de Azevedo	1756	2008	0	0

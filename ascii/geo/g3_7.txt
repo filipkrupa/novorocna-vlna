@@ -1,0 +1,4 @@
+Southern Darfur	Vakaga
+Birao	1285	1788	6	1
+Umm Dafog	1463	2317	6	0
+Rahad al Bardi	2300	2883	7	0

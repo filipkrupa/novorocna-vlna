@@ -1,0 +1,50 @@
+Idaho	Montana	Wyoming
+Aberdeen	944	1162	5	0
+American Falls	786	1146	6	0
+Ammon	1470	2033	6	0
+Arco	1637	700	5	0
+Ashton	2072	2552	5	0
+Blackfoot	1190	1655	6	0
+Burley	536	207	6	0
+Carey	1308	55	4	0
+Chubbuck	921	1534	6	0
+Conda	728	2468	7	0
+Downey	429	1876	4	0
+Driggs	1723	2889	5	0
+Dubois	2176	1769	4	0
+Fort Hall	1033	1562	5	0
+Franklin	14	2193	5	0
+Grace	576	2269	5	0
+Groveland	1220	1628	5	0
+Heyburn	559	236	5	0
+Idaho Falls	1467	1966	7	0
+Inkom	796	1746	5	0
+Iona	1526	2067	5	0
+Lincoln	1513	2036	5	0
+Malad City	192	1749	5	0
+McCammon	650	1807	5	0
+Menan	1721	2010	5	0
+Montpelier	322	2702	5	0
+Moreland	1223	1558	5	0
+Oakley	243	118	5	0
+Paris	227	2599	4	0
+Paul	608	217	5	0
+Pocatello	871	1554	7	0
+Preston	96	2123	6	0
+Rexburg	1826	2210	7	0
+Rigby	1672	2085	6	0
+Ririe	1632	2226	4	0
+Riverside	1197	1565	5	0
+Roberts	1720	1874	4	0
+Rupert	619	323	6	0
+Saint Anthony	1966	2318	5	0
+Shelley	1381	1877	6	0
+Soda Springs	654	2395	5	0
+Sugar City	1873	2252	5	0
+Teton	1887	2322	4	0
+Tyhee	952	1534	5	0
+Ucon	1596	2036	5	0
+Victor	1603	2889	5	0
+West Yellowstone	2662	2896	5	1
+Alpine	1164	2982	5	2
+Arbon Valley	885	1406	4	0

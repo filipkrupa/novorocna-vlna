@@ -1,0 +1,29 @@
+Montana	North Dakota	South Dakota
+Beach	1918	996	5	1
+Baker	1367	715	5	0
+Ekalaka	889	447	4	0
+Fairview	2856	955	5	0
+Glendive	2105	288	6	0
+Sidney	2717	844	6	0
+West Glendive	2111	250	5	0
+Wibaux	1985	812	4	0
+Amidon	1482	1678	2	1
+Belfield	1885	1800	5	1
+Bowman	1183	1605	5	1
+Dickinson	1879	2210	7	1
+Four Bears Village	2983	2421	4	1
+Hebron	1901	2955	4	1
+Hettinger	1001	2363	5	1
+Killdeer	2372	2246	5	1
+Mandaree	2729	2324	4	1
+Manning	2230	2230	3	1
+Medora	1914	1476	3	1
+Mott	1373	2673	5	1
+New England	1539	2132	4	1
+New Town	2981	2510	5	1
+Parshall	2953	2865	5	1
+Richardton	1884	2684	4	1
+Watford City	2802	1717	6	1
+Bison	520	2539	4	2
+Buffalo	584	1454	4	2
+Lemmon	941	2841	5	2

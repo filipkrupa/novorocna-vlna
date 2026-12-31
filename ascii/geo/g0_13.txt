@@ -1,0 +1,10 @@
+Garissa County	Lower Juba	Mandera County	Wajir County
+Wajir	1747	1057	7	3
+Tarbaj	2208	1118	5	3
+Mado Gashi	731	174	6	0
+Habaswein	1017	491	7	3
+Giriftu	2000	752	6	3
+El Wak	2809	1929	7	2
+Dadaab	52	1309	6	0
+Eldas	2492	567	6	3
+Dhobley	410	2010	6	1

@@ -1,0 +1,109 @@
+	Ariana Governorate	Ben Arous Governorate	Bizerte Governorate	Béja Governorate	Kef Governorate	Manouba	Nabeul Governorate	Sicily	Siliana Governorate	Sousse Governorate	Tunis Governorate	Zaghouan Governorate
+Pantelleria	828	2946	6	8
+Scauri	761	2986	5	8
+Zaouiet Medien	768	89	6	4
+Zaouiet Azmour	924	2008	6	7
+Zaouiat Djedidi	644	1574	6	7
+Zriba-Village	343	1249	6	12
+Zahānah	1040	1039	6	3
+Zaghouan	403	1143	7	12
+Oued Lill	834	1041	7	6
+Tourki	577	1516	5	7
+Tunis	819	1166	9	11
+Tinja	1160	761	7	3
+Tazarka	554	1839	6	7
+Testour	551	443	6	4
+Takelsa	783	1633	7	7
+Tabursuq	457	248	7	4
+Tebourba	829	839	7	6
+Soliman	696	1492	7	7
+Sukrah	877	1247	8	1
+Siliana	85	371	7	9
+Sidi Tabet	910	1042	6	1
+Sidi Bou Rouis	177	123	5	9
+Sidi Bou Said	869	1342	6	11
+Cheylus	557	1060	6	12
+Sejenane	1057	238	6	3
+La Sebala du Mornag	679	1292	7	2
+Rass el Djebel	1216	1125	7	3
+Rafrāf	1190	1184	6	3
+Radès	769	1275	7	2
+Robâa Ouled Yahia	94	567	6	9
+Grombalia	599	1500	7	7
+Korbous	817	1569	5	7
+Korba	579	1859	7	7
+Kélibia	848	2094	7	7
+Goubellat	542	663	6	4
+Carthage	861	1332	7	11
+El Fahs	374	907	7	12
+Galaat el Andeless	1063	1118	6	1
+Gafour	320	324	6	9
+Nabeul	456	1738	7	7
+Moghrane	421	1090	6	12
+Mateur	1040	666	7	3
+Mastouta	624	200	6	4
+Mégrine	769	1236	7	11
+Menzel Temime	782	1988	7	7
+Menzel Jemil	1236	914	7	3
+Menzel Heurr	728	1958	6	7
+Mennzel Bou Zelfa	683	1584	6	7
+Menzel Bourguiba	1154	786	7	3
+Menzel Abderhaman	1237	863	6	3
+Manouba	810	1096	7	6
+Medjez el Bab	650	612	7	4
+Harqalah	30	1509	6	10
+Hennchir Ksar Rhaleb	983	2050	6	7
+Hammam el Rhezez	875	2108	6	7
+Hammam-Lif	729	1342	7	2
+La Goulette	819	1306	7	11
+Rhar el Melah	1169	1191	6	3
+Fouchana	700	1168	7	2
+Douar Tindja	1167	750	6	3
+Douar Dahmani	1096	807	7	3
+Dar Chabanne	468	1752	7	7
+Bou Arkoub	539	1551	6	7
+Bou Ficha	300	1455	6	10
+Bou Arada	353	622	6	9
+Bir Challouf	450	1717	6	7
+Bir M’cherga	518	958	6	12
+Ben Arous	755	1222	7	2
+Le Bardo	811	1135	7	11
+Bizerte	1274	874	8	3
+Beni Khiar	469	1782	7	7
+Beni Khalled	650	1590	6	7
+Béja	726	182	7	4
+Sīdī Ḥusayn	756	1118	8	11
+Es Somaa	544	1781	6	7
+As Sars	76	21	6	5
+Slouguia	580	512	6	4
+Aryanah	860	1193	8	1
+Enfidha	135	1381	6	10
+La Mornaghia	759	1017	7	6
+La Mohammedia	674	1156	7	11
+El Mida	726	1855	6	7
+Al Matlīn	1245	1050	6	3
+La Marsa	878	1325	7	11
+El Maamoura	465	1806	6	7
+Khledia	646	1193	6	2
+Le Kram	836	1316	7	11
+Le Krib	328	136	6	9
+Jedeïda	831	924	7	6
+Djebibina	117	1100	6	12
+Djebel Abiod	976	78	6	4
+El Haouaria	1050	2014	6	7
+Hammamet	400	1617	8	7
+El Battan	804	844	6	6
+El Aroussa	383	450	5	9
+El Alia	1169	1035	6	3
+Douane	448	1756	7	7
+Nefza	1106	32	6	0
+Borj el Amri	713	882	6	6
+Ez Zahra	746	1308	7	2
+Borj Cedria	697	1387	7	2
+Rawad	895	1186	7	1
+Aousja	1141	1102	6	3
+El Mourouj	714	1210	8	2
+Maagoula	709	212	6	4
+Mnihla	848	1111	7	1
+Douar Hicher	827	1090	7	6
+Ettadhamen	832	1110	7	1

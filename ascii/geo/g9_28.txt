@@ -1,0 +1,39 @@
+Bagmati Province	Bihar	Gandaki Pradesh	Karnali Pradesh	Koshi	Madhesh	Tibet
+Zongga	2000	1250	0	6
+Zham	983	1983	0	6
+Zhadong	2650	167	0	6
+Chongdui	1150	1967	0	6
+Saga	2324	1226	6	6
+Camgyai	1000	2300	0	6
+Zuobude	1003	2303	0	6
+Rāmnagar	164	323	7	1
+Narkatiāganj	104	462	7	1
+Bagaha	99	90	8	1
+Rāmechhāp	326	2088	0	0
+Pātan	677	1314	8	0
+Panauti̇̄	584	1515	7	0
+Namche Bazaar	805	2711	5	4
+Nagarkot	715	1521	6	0
+Lobuche	948	2810	6	4
+Lamjung	1210	364	0	2
+Kodāri̇̄	962	1952	5	0
+Ki̇̄rtipur	679	1276	7	0
+Kathmandu	702	1321	9	0
+Hetauda	428	1032	8	0
+Dhulikhel	622	1543	6	0
+Chautārā	776	1713	7	0
+Chari̇̄koṭ	668	2052	7	0
+Birgañj	17	880	8	5
+Bharatpur	680	436	8	0
+Bhaktapur	673	1430	0	0
+Banepā	633	1522	7	0
+Besisahar	1231	377	6	3
+Pisang	1615	147	0	2
+Chame	1554	251	0	2
+Khudi	1282	359	0	2
+Panauti	585	1521	7	0
+Nawal	1648	103	0	2
+kankrabari Dovan	629	1459	6	0
+Madhyapur Thimi	681	1388	8	0
+Chapali̇̄ Bhaḍrakāli̇̄	782	1374	6	0
+Chhetrapa1	676	2117	5	0

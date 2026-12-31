@@ -1,0 +1,49 @@
+	Larnaka	Limassol	Nicosia	Pafos
+Ýpsonas	1688	2962	6	2
+Giólou	1924	2475	5	4
+Geroskípou (quarter)	1756	2449	0	4
+Tsáda	1839	2475	5	4
+Tróodos	1923	2880	0	2
+Trachóni	1658	2965	6	0
+Tími	1732	2516	5	4
+Tála	1836	2431	5	4
+Stroumpí	1888	2481	4	4
+Sotíra	1712	2863	6	2
+Pomós	2160	2546	4	4
+Pólis	2034	2425	5	4
+Polémi	1886	2507	5	4
+Pissoúri	1669	2701	5	2
+Pégeia	1884	2382	5	4
+Peléndri	1896	2968	5	2
+Paphos	1777	2425	7	4
+Páno Polemídia	1706	2993	6	2
+Pano Panagia	1920	2632	4	4
+Páno Kivídes	1757	2857	4	2
+Páchna	1779	2794	5	2
+Mórfou	2199	2993	7	3
+Mesógi	1815	2456	5	4
+Mesa Chorio	1809	2462	4	4
+Meládeia	1988	2507	2	4
+Lempa	1809	2408	4	4
+Léfka	2112	2850	6	3
+Kyperoúnta	1938	2976	5	2
+Kouklia	1710	2573	5	4
+Korákou	2041	2887	4	3
+Konia	1785	2459	5	4
+Kolossi	1669	2934	6	1
+Koloni	1749	2466	4	4
+Kissonerga	1823	2401	5	4
+Chlórakas	1798	2407	6	4
+Káto Pýrgos	2179	2686	5	3
+Káto Polemídia	1697	2993	7	2
+Kakopetriá	1988	2905	5	3
+Galáta	1997	2899	4	3
+Evrýchou	2041	2902	5	3
+Avdímou	1694	2763	4	2
+Erími	1678	2918	5	2
+Emba	1807	2424	6	4
+Argáka	2066	2492	5	4
+Anaríta	1741	2534	5	4
+Geroskipou	1761	2448	6	4
+Tsada - Tremithousa - Tala (Borders)	1834	2454	0	4
+Akrotiri	1601	2955	4	0

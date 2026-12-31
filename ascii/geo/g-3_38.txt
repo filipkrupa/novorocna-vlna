@@ -1,0 +1,924 @@
+Bali	East Java	West Nusa Tenggara
+Wongsorejo	1009	401	7	1
+Ubud	490	1265	7	0
+Tarebung	1906	272	0	1
+Toyapakeh	318	1488	0	0
+Tepas	283	2917	0	2
+Tembuku	548	1385	0	0
+Tegalalang	563	1279	0	0
+Tanjungluar	225	2518	0	2
+Tanjung	644	2156	0	2
+Tanglad	226	1583	0	0
+Tembayangan Barat	2117	1419	0	1
+Taliwang	255	2853	7	2
+Tabanan	459	1125	7	0
+Banjar Susut Kaja	563	1330	0	0
+Sumberanyar	1218	300	0	1
+Sukasada	860	1103	6	0
+Srono	600	267	7	1
+Situbondo	1294	10	9	1
+Singojuruh	683	233	7	1
+Singaraja	888	1088	8	0
+Sidemen	516	1445	0	0
+Seteluk	375	2867	0	2
+Banjar Seribatu	632	1344	0	0
+Sepit	258	2461	0	2
+Sepanjang Kidul	699	51	0	1
+Sepang	691	917	0	0
+Sempol	992	149	0	1
+Semiring	1370	22	0	1
+Sembalunlawang	636	2534	0	2
+Sembalunbumbung	615	2545	0	2
+Selong	350	2532	7	2
+Selebung	235	2482	0	2
+Selat	565	1475	0	0
+Sekongkang Bawah	34	2749	0	2
+Sapeken	1995	1706	0	1
+Sampalan	326	1559	0	0
+Sakra	317	2462	0	2
+Rosong Timur	1935	346	0	1
+Rarang Selatan	361	2394	0	2
+Ramban Wetan	1222	26	0	1
+Purwoharjo	499	222	0	1
+Praya	295	2270	7	2
+Banjar Pelaga	707	1225	0	0
+Penebel	579	1145	0	0
+Pecatu	168	1125	0	0
+Pemenang	596	2103	5	2
+Pesanggaran	430	100	0	1
+Panji	1275	100	7	1
+Padangbai	468	1507	5	0
+Negara	643	617	8	0
+Narmada	409	2202	0	2
+Muraloka	228	2879	0	2
+Munduk	731	1079	6	0
+Muncar	567	333	7	1
+Mujur	238	2355	0	2
+Mayong	756	963	0	0
+Mataram	417	2117	8	2
+Masbagik	378	2477	0	2
+Mangaran	1340	42	0	1
+Banjar Mambalkajanan	449	1223	0	0
+Labuan Lombok	500	2667	6	2
+Lembongan Kawan	310	1440	0	0
+Lembar	274	2074	6	2
+Lekong	465	2966	0	2
+Labuhanmapin	481	2940	0	2
+Labuhanlalar	185	2816	0	2
+Kute	108	2278	0	2
+Kuta	277	1172	7	0
+Banjar Kampungislamkusamba	437	1451	0	0
+Kubu	748	1567	0	0
+Kopang Satu	367	2352	0	2
+Klungkung	467	1400	8	0
+Ketupat	1854	497	0	1
+Ketowan	1217	131	0	1
+Kertosari	1246	202	0	1
+Kedunglo	1214	220	0	1
+Kediri	366	2151	0	2
+Kayuaru	2087	1558	0	1
+Amlapura	550	1617	7	0
+Karangharjo Kidul	688	48	0	1
+Kapongan	1309	62	0	1
+Kalipuro	831	359	0	1
+Dungkek	2022	95	0	1
+Jungkat Selatan	1862	526	0	1
+Jimbaran	209	1160	5	0
+Gumuk Tengah	1361	5	0	1
+Gitgit	812	1137	6	0
+Gilimanuk	828	434	0	0
+Gianyar	457	1327	0	0
+Gerung	317	2125	0	2
+Genteng	633	150	7	1
+Gayam	1836	331	0	1
+Gambiran Satu	606	146	7	1
+Denpasar	350	1217	9	0
+Dadapan	678	195	0	1
+Cermee	1223	49	0	1
+Banjar Bugbug	511	1594	0	0
+Bualu	204	1217	0	0
+Brakas	1848	614	0	1
+Belimbingdesa	593	1037	0	0
+Benoa	245	1218	7	0
+Bebandem	561	1561	0	0
+Bayan	731	2425	0	2
+Baturiti	675	1186	0	0
+Batur	746	1332	0	0
+Batumadeg Kaja	254	1507	0	0
+Banyuwangi	768	358	8	1
+Bantal	1209	231	0	1
+Banjar	810	968	7	0
+Bangli	546	1355	0	0
+Bagorejo	604	305	0	1
+Asembagus	1249	210	0	1
+Arjasa	2140	1285	0	1
+Banjar Angseri	642	1164	0	0
+Banjar Ambengan	831	1119	0	0
+Alasbuluh	990	407	0	1
+Banjar Yehsatang	607	803	0	0
+Belanting	695	2627	0	2
+Obelobel	735	2549	0	2
+Sanur	325	1261	6	0
+Saseel	1909	1766	0	1
+Girsereng	1993	28	0	1
+Sokarame	1916	286	0	1
+Kropoh	1868	552	0	1
+Taman	1925	42	0	1
+Glugur Krajan	1354	47	0	1
+Gebangan Krajan	1325	64	0	1
+Panji Kidul Krajan	1291	42	0	1
+Bercak	1224	61	0	1
+Kedungdowo	1248	149	0	1
+Selasaan	1297	100	0	1
+Pariyaan	1227	175	0	1
+Mojosari	1237	195	0	1
+Jangkar	1268	209	0	1
+Awar-Awar	1240	225	0	1
+Gili Air	642	2082	5	2
+Senggigi	508	2042	6	2
+Pasembon	492	157	0	1
+Selorejo	476	189	0	1
+Kedungrejo	486	173	0	1
+Sineporejo Krajan	467	156	0	1
+Curahjati	454	242	0	1
+Sumberkepoh	481	319	0	1
+Sumberluhur	487	282	0	1
+Jatimulyo	486	257	0	1
+Persen	469	325	0	1
+Kendalrejo	449	320	0	1
+Tegalsari	454	287	0	1
+Sumberasri	454	267	0	1
+Tegalharjo Krajan Tengah	697	32	0	1
+Purwojoyo	668	98	0	1
+Parangharjo Krajan	747	206	0	1
+Tambakbayan	734	236	0	1
+Wiyayu Barat	711	223	0	1
+Padang Krajan	708	242	0	1
+Cantuk Kidul	702	228	0	1
+Rukem	704	211	0	1
+Kopen	691	174	0	1
+Gendoh Krajan	696	210	0	1
+Pasinan Barat	685	237	0	1
+Gumirih Krajan	685	230	0	1
+Krajan	688	200	0	1
+Gambor Krajan	662	244	0	1
+Melikkrajan	652	228	0	1
+Payaman	644	250	0	1
+Semalang	634	221	0	1
+Genting Wetan Krajan	635	163	0	1
+Kopen	638	149	0	1
+Setail Krajan	635	135	0	1
+Sempu	682	152	0	1
+Plalangan	995	163	0	1
+Peneng	620	1194	0	0
+Tua	589	1181	0	0
+Empalan	605	1151	0	0
+Luwus	602	1196	0	0
+Banjar Buahan	605	1237	0	0
+Pangsan	585	1221	0	0
+Tuka	568	1198	0	0
+Pergan	573	1195	0	0
+Pohgending Kangin	568	1145	0	0
+Pohgending Kawan	564	1143	0	0
+Payangan Tengah	564	1167	0	0
+Petiga	564	1177	0	0
+Penatahan Kaja	564	1126	0	0
+Bayad	553	1242	0	0
+Pemijian	550	1219	0	0
+Baleagung	547	1132	0	0
+Bunutan	535	1248	0	0
+Dajanpeken	530	1184	0	0
+Buruan Tengah	542	1139	0	0
+Tembau	531	1168	0	0
+Wanasari Baleran	515	1135	0	0
+Kuwumkumambal	512	1170	0	0
+Kekeran	509	1178	0	0
+Brahmana	513	1210	0	0
+Pegongan	514	1227	0	0
+Basa	526	1168	0	0
+Tunjuk Selatan	524	1152	0	0
+Banjar Tengah	502	1194	0	0
+Pengembunan	505	1154	0	0
+Buahan Tengah	505	1150	0	0
+Beaung Tengah	578	1161	0	0
+Melinggih	569	1245	0	0
+Petang	604	1219	0	0
+Sukorejo	1040	1	0	1
+Tangkup	1067	372	0	1
+Tengah	737	1031	0	0
+Taman	741	1035	0	0
+Banjar Belok	714	1243	0	0
+Banjar Tohjiwo	673	1198	0	0
+Banjar Batunya	686	1187	0	0
+Banjar Apuan	631	1178	0	0
+Banjar Bangli	666	1177	0	0
+Banjar Senganan Kangin	631	1161	0	0
+Banjar Gunungbau	741	1279	0	0
+Banjar Tandangbuanasari	749	1330	0	0
+Banjar Pempatan	620	1418	0	0
+Banjar Besakih Kangin	620	1446	0	0
+Banjar Sebudi	591	1484	0	0
+Banjar Metra Tengah	593	1385	0	0
+Menanga	590	1421	0	0
+Banjar Karangsuung Kaja	581	1398	0	0
+Banjar Penida Kaja	567	1386	0	0
+Pringalot	573	1419	0	0
+Banjar Gede	574	1445	0	0
+Duda	558	1487	0	0
+Umasari Kauh	565	1463	0	0
+Banjar Jehem Kaja	562	1376	0	0
+Banjar Bangbang	553	1403	0	0
+Banjar Dalam	553	1493	0	0
+Sangkangunung	542	1434	0	0
+Banjar Kawan	536	1381	0	0
+Banjar Tengah	539	1396	0	0
+Banjar Pesaban Kawan	530	1403	0	0
+Banjar Sidakaria	534	1448	0	0
+Banjar Kaleran	519	1384	0	0
+Kangin	510	1389	0	0
+Banjar Tengah	506	1404	0	0
+Banjar Selat	502	1404	0	0
+Banjar Tangkup Anyar	503	1416	0	0
+Banjar Wangsian	505	1423	5	0
+Banjar Binyan	727	1264	0	0
+Banjar Ulian	724	1273	0	0
+Banjar Belancan	720	1309	0	0
+Banjar Manikliyu	721	1287	0	0
+Banjar Mengani	713	1255	0	0
+Banjar Lembean	709	1279	0	0
+Banjar Bayungcerik	703	1289	0	0
+Banjar Bunutin	699	1263	0	0
+Banjar Mangguh	692	1294	0	0
+Banjar Sekardadi	688	1349	0	0
+Banjar Bonyoh	690	1323	0	0
+Banjar Katung	690	1305	0	0
+Banjar Langgahan Kangin	686	1271	0	0
+Banjar Banua	676	1295	0	0
+Banjar Abuan	679	1313	0	0
+Banjar Sekaan	681	1330	0	0
+Banjar Pengotan	674	1362	0	0
+Banjar Kerta	662	1287	0	0
+Banjar Belanga	751	1267	0	0
+Banjar Negari	434	1377	0	0
+Banjar Gegelang	498	1481	0	0
+Banjar Pasek	491	1382	0	0
+Banjar Kaleran	488	1393	0	0
+Banjar Tihingan	468	1383	0	0
+Semarapura	465	1402	0	0
+Banjar Pekandelan	462	1399	0	0
+Banjar Umesalakan	446	1385	0	0
+Banjar Kawan	444	1397	0	0
+Banjar Pekandelan	484	1401	0	0
+Banjar Lebah	467	1406	0	0
+Banjar Kanginan	466	1416	0	0
+Banjar Jabon	461	1415	0	0
+Banjar Ulumsul	457	1417	0	0
+Banjar Nyamping	457	1423	0	0
+Tubanan	448	1408	0	0
+Banjar Pegatepan	446	1407	0	0
+Banjar Peken	444	1421	0	0
+Banjar Tojan Kelod	444	1402	0	0
+Banjar Kawan	429	1418	0	0
+Banjar Getakan	483	1375	0	0
+Banjar Tengah	462	1445	0	0
+Banjar Pancingan	440	1451	0	0
+Banjar Kawan	483	1452	0	0
+Banjar Kanginan	449	1461	0	0
+Banjar Kaler	485	1490	0	0
+Dawan	459	1442	0	0
+Tamansari Krajan	620	111	0	1
+Balokan	611	120	0	1
+Blokagung	560	104	0	1
+Barurejo	518	114	0	1
+Kluncing	810	230	0	1
+Pakel Krajan	803	229	0	1
+Plataran	780	198	0	1
+Songgon	765	204	0	1
+Songgon Krajan	763	206	0	1
+Sragikrajan	761	170	0	1
+Sumberagung	783	173	0	1
+Sumberarumkrajan	787	156	0	1
+Tirtopuro	819	357	0	1
+Krajanputuk	811	337	0	1
+Kelir Krajan	833	332	0	1
+Detik Satu	801	323	0	1
+Taman Suruh Krajan	804	299	0	1
+Licin Krajan	807	267	0	1
+Kampunganyar Krajan	826	283	0	1
+Banjar Krajan	794	270	0	1
+Jelun Krajan	785	279	0	1
+Gumuk Krajan	777	281	0	1
+Paspan Krajan	778	304	0	1
+Glagah Krajan	782	311	0	1
+Olehsari	784	319	0	1
+Olehsari Krajan	784	322	0	1
+Kemiren Krajan	795	320	0	1
+Kenjo Krajan	791	298	0	1
+Rejosari Krajan	770	332	0	1
+Gaplak	781	347	0	1
+Banjarsari Krajan	787	341	0	1
+Penataban Krajan Satu	793	356	0	1
+Giri Krajan	800	358	0	1
+Wirodayan	787	370	0	1
+Penganjuran Krajan	781	371	0	1
+Tukangkayu Krajan Selatan	777	370	0	1
+Cungking	783	354	0	1
+Sobo Krajan	768	361	0	1
+Kebalenan Krajan Satu	769	359	0	1
+Pakis Krajan	757	355	0	1
+Kepuh Wetan	751	357	0	1
+Kertosari	760	324	0	1
+Singotrunan Krajan	796	373	0	1
+Seririt	807	939	7	0
+Dajanrurung	799	890	0	0
+Umbanyar	805	918	0	0
+Purwa	813	929	0	0
+Tamansari	804	945	0	0
+Tangguwisia	802	947	0	0
+Kelodan	797	954	0	0
+Banjar Dawan	800	959	0	0
+Ambian	800	969	0	0
+Tampekan	798	973	0	0
+Pegayaman	816	987	0	0
+Pangkungparuk	785	887	0	0
+Yatnyaketi	763	930	0	0
+Kajanan	780	941	0	0
+Lebahseri	750	931	0	0
+Baleagung	751	931	0	0
+Kertanadi	766	950	0	0
+Bestala	754	978	0	0
+Banjarsari	755	987	0	0
+Dajanpura	782	996	0	0
+Banjar Trunyan	748	1425	0	0
+Banjar Kedisan	720	1381	0	0
+Banjar Buahan	713	1390	0	0
+Banjar Suter	693	1395	0	0
+Banjar Bias	683	1396	0	0
+Sengkerang Tiga	232	2374	0	2
+Rangah	218	2351	0	2
+Tamanbumigora	225	2307	0	2
+Ketara	211	2281	0	2
+Pengembur Dua	193	2263	0	2
+Tanakawu Dua	226	2268	0	2
+Teruwai	188	2338	0	2
+Pagutan	373	2284	0	2
+Barabali	374	2309	0	2
+Bodak	346	2310	0	2
+Montongbelok	369	2329	0	2
+Montonggamang	366	2371	0	2
+Darmaji	328	2336	0	2
+Barejulat	341	2252	0	2
+Semayan	281	2284	0	2
+Bagiktinggang	252	2304	0	2
+Majan	270	2312	0	2
+Beraim	293	2340	0	2
+Meringkik	184	2531	0	2
+Sukamulia	371	2513	0	2
+Gubuk Timuk	367	2504	0	2
+Bongkemalik	369	2528	0	2
+Muhajirin	354	2520	0	2
+Peresak Barat	342	2552	0	2
+Denggen Daya	334	2510	0	2
+Timba Timuk	335	2557	0	2
+Bebae	310	2551	0	2
+Gereneng	313	2512	0	2
+Paoqpampang	303	2570	0	2
+Lepak	295	2501	0	2
+Timukpeken	278	2526	0	2
+Mandikbatu	280	2505	0	2
+Gubuk Daya	475	2573	0	2
+Batubasong Lauk	472	2583	0	2
+Montonggedeng	461	2592	0	2
+Selaparang Timur	452	2601	0	2
+Dasanlian Lauk	449	2519	0	2
+Kembangkerang Lauk Timur	442	2538	0	2
+Jorong Lauk	433	2575	0	2
+Aikmel	432	2531	0	2
+Bagikkedok Lauk	428	2606	0	2
+Gubuk Daya	431	2624	0	2
+Karangranjong	418	2512	0	2
+Gelumpang	404	2525	0	2
+Anjani Barat	396	2506	0	2
+Gubuk Leuk	382	2608	0	2
+Tumbukebon	555	1624	0	0
+Banjar Tengah	501	1507	0	0
+Banjar Geriana Kangin	566	1501	0	0
+Banjar Wates Tengah	552	1501	0	0
+Ulakan	502	1513	0	0
+Banjar Jungutan	566	1537	0	0
+Banjar Tengah	554	1537	0	0
+Banjar Tengah	525	1537	0	0
+Banjar Kawan	511	1524	0	0
+Banjar Desa Tengah	560	1563	0	0
+Banjar Kelodan	531	1549	0	0
+Banjar Bau Kawan	620	1584	0	0
+Banjar Ababi	594	1585	0	0
+Banjar Budakeling	572	1572	0	0
+Bedugul	550	1593	7	0
+Banjar Beji	542	1582	0	0
+Banjar Pegeringsingan	524	1567	0	0
+Tistagede	621	1609	0	0
+Abang	613	1601	0	0
+Tiyingtali Kelod	589	1615	0	0
+Banjar Danginsema	550	1616	0	0
+Subagan	550	1606	0	0
+Banjar Genteng	544	1601	0	0
+Banjar Timbrah	523	1597	0	0
+Nusa Dua	200	1233	5	0
+Legian	296	1170	6	0
+Banjar Meliling Kawan	491	1082	0	0
+Banjar Delodrurung	500	1019	0	0
+Bajera	496	1026	0	0
+Banjar Baleagung	493	1035	0	0
+Banjar Bantasbaleagung	496	1069	0	0
+Banjar Batuaji Kaja	487	1110	0	0
+Banjar Sembunggede	491	1088	0	0
+Banjar Gablogan	489	1029	0	0
+Banjar Soka Kaja	476	1009	0	0
+Banjar Mambanggede	475	1063	0	0
+Banjar Mandung	482	1092	0	0
+Banjar Jambe Baleran	468	1125	0	0
+Banjar Tegalmengkeb Kaja	467	1034	0	0
+Banjar Kebon	460	1053	0	0
+Banjar Baturiti Kaja	459	1083	0	0
+Banjar Penyalin	467	1109	0	0
+Banjar Tegal Belodan	459	1119	0	0
+Banjar Pangkungkarung Kangin	456	1104	0	0
+Banjar Pekandelan	452	1080	0	0
+Banjar Dauhpangkung	455	1075	0	0
+Banjar Belumbang Tengah	451	1063	0	0
+Banjar Beraban Kangin	443	1042	0	0
+Banjar Tonja	448	1104	0	0
+Banjar Bongangede	442	1120	0	0
+Banjar Tibubiyu Kaja	441	1050	0	0
+Banjar Dukuh	427	1062	0	0
+Banjar Pejaten	424	1107	0	0
+Banjar Sengguan	420	1111	0	0
+Banjar Belatung	411	1122	0	0
+Banjar Bengkelgede	412	1094	0	0
+Banjar Pangkungtibah Selatan	406	1091	0	0
+Banjar Dauhrurung	405	1096	0	0
+Banjar Delodsema	402	1123	0	0
+Banjar Batanbuah	397	1105	0	0
+Banjar Pemangkalan	376	1200	0	0
+Banjar Batanyuh Kaja	492	1168	0	0
+Banjar Sayanbaleran	494	1180	0	0
+Banjar Badung Tengah	493	1199	0	0
+Banjar Teguan	494	1230	0	0
+Banjar Ulapan Satu	490	1214	0	0
+Banjar Tengahbelayu	486	1167	0	0
+Banjar Subamiabaleagung	486	1127	0	0
+Banjar Tuakilangbaleran	480	1129	0	0
+Banjar Kedua	482	1186	0	0
+Banjar Kertasari	378	1210	0	0
+Banjar Keraman	472	1212	0	0
+Banjar Cemenggon	461	1200	0	0
+Banjar Lebahsari	455	1175	0	0
+Banjar Banjaranyar	455	1144	0	0
+Banjar Paangkelod	376	1240	0	0
+Banjar Abiantuwung	442	1149	0	0
+Banjar Jumbayah	435	1165	0	0
+Banjar Puseh	435	1137	0	0
+Banjar Sedang	429	1239	0	0
+Banjar Desa	418	1240	0	0
+Banjar Parekan	424	1216	0	0
+Banjar Pekenjelodan	425	1178	0	0
+Banjar Danginpangkung	425	1165	0	0
+Banjar Mundeh	420	1139	0	0
+Banjar Laing	421	1133	0	0
+Banjar Dauh Peken	409	1143	0	0
+Banjar Cice	410	1171	0	0
+Banjar Bucu	414	1206	0	0
+Banjar Jabejero	401	1240	0	0
+Banjar Lalangpasek	402	1145	0	0
+Banjar Karangsuling	400	1195	0	0
+Banjar Kayangan	377	1230	0	0
+Banjar Gunungpande	384	1145	0	0
+Banjar Kerobokan	382	1128	0	0
+Banjar Kembangsari	490	1211	0	0
+Banjar Tebongkang	471	1244	0	0
+Banjar Serangan	457	1171	0	0
+Banjar Jagasatru	439	1139	0	0
+Karanglo	615	278	0	1
+Sumbersewu	598	327	0	1
+Kumendung Satu	617	333	0	1
+Rejoagung Satu	622	310	0	1
+Curahpacul Satu	543	290	0	1
+Kedungwringin Satu	546	335	0	1
+Wringinputih	524	334	0	1
+Sumberberas	524	319	0	1
+Kedungsumur	502	320	0	1
+Wringinanom Satu	511	288	0	1
+Siderejo	509	258	0	1
+Rumping	529	275	0	1
+Kedungrejo	560	320	0	1
+Denuma	585	1122	0	0
+Riang Tengah	507	1124	0	0
+Megati Kelod	502	1056	0	0
+Angkahgede	537	1016	0	0
+Laleng	552	1047	0	0
+Sukawati	509	1046	8	0
+Wanagiri	590	1056	0	0
+Dalangdesa	560	1081	0	0
+Apityeh	547	1071	0	0
+Carik	517	1077	0	0
+Delodpeken	508	1091	0	0
+Wongaya Kaja	610	1111	0	0
+Rejasa Kaja	539	1117	0	0
+Kesiutkawan Kaja	520	1109	0	0
+Selemadeg Kelod	504	1041	0	0
+Cungapmimbo	1221	288	0	1
+Jorowaru Daya	213	2481	0	2
+Pemongkong	155	2482	0	2
+Ganti Dua	231	2395	0	2
+Batugulung	204	2392	0	2
+Sagikmateng	172	2408	0	2
+Penimbung Barat	453	2135	0	2
+Mambalan	450	2128	0	2
+Dasangeria Selatan	444	2148	0	2
+Dumandesa	436	2149	0	2
+Kekeri	443	2128	0	2
+Sayang Lauq	431	2132	0	2
+Selagalas	419	2144	0	2
+Sindu	417	2135	0	2
+Karangkecicang	405	2131	0	2
+Karangparwa	397	2127	0	2
+Babakan Barat	398	2137	0	2
+Jejelok	388	2166	0	2
+Tanaktepong	404	2211	0	2
+Batukuta	397	2200	0	2
+Selat	418	2210	0	2
+Lingsar	427	2182	0	2
+Tanakbeak Daye	393	2203	0	2
+Sintung Timur	390	2222	0	2
+Sesaot Lauq	459	2245	0	2
+Bengkel Utara	384	2148	0	2
+Karangsubagan	593	2102	0	2
+Lendangtampel Daya	387	2287	0	2
+Kembangkerang Satu	403	2298	0	2
+Mantang	384	2314	0	2
+Selebung Satu	398	2323	0	2
+Pediti	412	2330	0	2
+Lilin Satu	381	2365	0	2
+Lendangara Satu	391	2372	0	2
+Peseng	420	2374	0	2
+Banjar Pasekan	367	1284	0	0
+Banjar Kertajiwa	360	1262	0	0
+Banjar Batanpoh	324	1258	0	0
+Banjar Taman	318	1256	0	0
+Banjar Medura	307	1253	0	0
+Banjar Cempaga	778	1010	0	0
+Banjar Tamansari	754	1002	0	0
+Banjar Bunutpanggang	834	1019	0	0
+Banjar Dauhpura	798	1023	0	0
+Banjar Pedawa	763	1026	0	0
+Banjar Banyualit	842	1039	0	0
+Banjar Kayuputih	817	1042	0	0
+Banjar Dauhmargi	863	1065	0	0
+Banjar Dharmasemedi	854	1060	0	0
+Banjar Anyar	849	1055	0	0
+Banjar Tegallinggah	844	1071	0	0
+Banjar Galiran	870	1074	0	0
+Banjar Selat	824	1066	0	0
+Banjar Tegalsari	874	1093	0	0
+Banjar Liligundi	872	1098	0	0
+Banjar Sambangan	854	1097	0	0
+Banjar Dauhpura	851	1086	0	0
+Banjar Beratan	868	1099	0	0
+Banjar Pondok	860	1125	0	0
+Banjar Padangbulia	842	1125	0	0
+Meraran	312	2849	0	2
+Seteluk Tengah	374	2864	0	2
+Seteluk Atas	372	2870	0	2
+Rempe	353	2866	0	2
+Airsuning	349	2855	0	2
+Bugis	258	2842	0	2
+Motong	257	2853	0	2
+Dalam	258	2849	0	2
+Sampir	258	2856	0	2
+Juranalas	477	2997	0	2
+Mapinkebak	450	2942	0	2
+Mapinrea	440	2946	0	2
+Luar	481	2993	0	2
+Dalam	485	2995	0	2
+Baru	477	2993	0	2
+Kalimango	478	2995	0	2
+Banjar Ponggang	611	1260	0	0
+Banjar Taro Kelod	615	1279	0	0
+Banjar Tiga	617	1353	0	0
+Banjar Kayubihi	603	1363	0	0
+Banjar Dujung Kaja	599	1289	0	0
+Banjar Bukian	593	1265	0	0
+Banjar Manukayaanyar	592	1312	0	0
+Sulahan	579	1348	0	0
+Banjar Kedisan Kelod	578	1292	0	0
+Banjar Kubu	572	1363	0	0
+Banjar Triwangsakelusa	559	1258	0	0
+Banjar Petak	555	1320	0	0
+Banjar Cempaga	556	1357	0	0
+Banjar Demulih	547	1341	0	0
+Banjar Triwangsakeliki	548	1262	0	0
+Banjar Sandinggianyar	537	1299	0	0
+Banjar Mulung	521	1311	0	0
+Banjar Petuludesa	513	1274	0	0
+Banjar Pesalakan	519	1302	0	0
+Banjar Abuan	537	1335	0	0
+Banjar Bebalang	528	1353	0	0
+Banjar Apuan Kaja	523	1330	0	0
+Banjar Madangan Kaja	525	1324	0	0
+Jeding	1083	145	0	1
+Karangkebon Timur	373	2138	0	2
+Karang Kuripan	365	2154	0	2
+Pendaleman	316	2240	0	2
+Batutulis	309	2214	0	2
+Blong Daye	307	2226	0	2
+Ampanlolat	280	2198	0	2
+Ranggagata	278	2185	0	2
+Karangdalam	262	2243	0	2
+Bangekdewa	252	2192	0	2
+Karang Daye	255	2241	0	2
+Permas	262	2208	0	2
+Tetebatu	447	2420	0	2
+Perian Selatan	436	2393	0	2
+Gubukjero Timuk	440	2479	0	2
+Keroak	430	2498	0	2
+Sepolong Timur	415	2454	0	2
+Kampungmasjid	402	2450	0	2
+Rempungtimur Utara	388	2499	0	2
+Danger Utara	388	2459	0	2
+Timba Lauk	379	2445	0	2
+Dayanpeken	408	2421	0	2
+Dalamdesa Selatan	406	2412	0	2
+Mujur	396	2401	0	2
+Tista	648	921	0	0
+Asahbadung	672	906	0	0
+Telaga	732	951	0	0
+Bongancina Kaja	666	949	0	0
+Puspajati	742	993	0	0
+Pelapuan	733	989	0	0
+Kanginan	713	982	0	0
+Bantiran	691	991	0	0
+Klau	664	988	0	0
+Munduktemu Kelod	656	969	0	0
+Subuk	713	976	0	0
+Titab	730	959	0	0
+Busungbiu	743	967	0	0
+Kauhan	733	972	0	0
+Tegalasih	684	945	0	0
+Banjar Kampungbugis	895	1087	0	0
+Banjar Kampungkajanan	893	1092	0	0
+Banjar Kaliuntu Satu	888	1082	0	0
+Banjar Kampunganyar	891	1086	0	0
+Banjar Tambaksari	898	1094	0	0
+Banjar Barunasari	896	1094	0	0
+Banjar Bali	890	1093	0	0
+Banjar Banyuning Barat	886	1102	0	0
+Banjar Peguyangan	881	1093	0	0
+Banjar Delodpeken	879	1096	0	0
+Banjar Sidayu	897	1120	0	0
+Curahkalak Tengah	1248	183	0	1
+Trigonco Tengah	1249	218	0	1
+Perante Utara	1245	217	0	1
+Perante Tengah	1241	220	0	1
+Randuagung	1234	236	0	1
+Bayeman	1204	128	0	1
+Tanjungpecinan Utara	1367	34	0	1
+Glugur Tengah	1351	46	0	1
+Tanjungsari Barat	1339	49	0	1
+Cempaka	1344	21	0	1
+Tokelan Utara	1316	46	0	1
+Panji Lor Krajan Satu	1304	42	0	1
+Aengceleng	1282	74	0	1
+Mimbaan Timur	1301	30	0	1
+Kotakan Selatan	1255	10	0	1
+Sliwungkrajan	1251	8	0	1
+Sukadana Selatan	372	2408	0	2
+Sikur	367	2446	0	2
+Paokmotong Utara	374	2459	0	2
+Mejelo Timur	362	2389	0	2
+Terara Utara	361	2413	0	2
+Montongbaan	364	2428	0	2
+Nyiurtebel	364	2499	0	2
+Laukrurung	361	2476	0	2
+Terara	359	2411	0	2
+Suradi Selatan	347	2416	0	2
+Setanggor	346	2481	0	2
+Pancoran	336	2488	0	2
+Kabar Utara	339	2476	0	2
+Lintek	337	2456	0	2
+Beson	326	2376	0	2
+Dalam Daya	320	2471	0	2
+Suwangi Utara	307	2444	0	2
+Montongtangi Timuk	313	2495	0	2
+Janapria	305	2401	0	2
+Gunungrajak	293	2463	0	2
+Sukarara Utara	290	2443	0	2
+Jembe Timur	285	2411	0	2
+Loangmaka	286	2393	0	2
+Bungtiang Barat	269	2484	0	2
+Montongtebolak	274	2464	0	2
+Lekor Barat	270	2435	0	2
+Beleka Satu	258	2403	0	2
+Tibulakasasak	577	1631	0	0
+Bungkulan	554	1642	0	0
+Akarakar	779	2343	0	2
+Banjar Kubu	746	1571	0	0
+Banjar Dukuh	718	1552	0	0
+Banjar Kangkaang	643	1612	0	0
+Banjar Buayang	655	1614	0	0
+Banjar Kelodan	658	1597	0	0
+Penggakrajeng	676	1618	0	0
+Biaslantang Kaler	664	1629	0	0
+Loloan	744	2439	0	2
+Lelongken	677	2497	0	2
+Karanggedang	777	2399	0	2
+Anyar	770	2425	0	2
+Dajan Tangluk	354	1239	0	0
+Karyadharma	296	1219	0	0
+Jabajero	272	1175	0	0
+Tuban	257	1172	7	0
+Kelanabian	248	1177	0	0
+Kangin	167	1127	0	0
+Klatakan	824	383	0	1
+Kebunjeruk	802	378	0	1
+Grobokan	795	379	0	1
+Sritanjung	793	377	0	1
+Ujung	786	382	0	1
+Kaliasin	780	378	0	1
+Possumur	958	420	0	1
+Kampungbaru	498	2664	0	2
+Pringgabaya	443	2632	0	2
+Delod Pangkung	619	635	0	0
+Banjar Dauhmarga	608	673	0	0
+Banjar Tegakgede	606	775	0	0
+Banjar Delodsetra	601	818	0	0
+Pekutatan	579	823	0	0
+Banjar Dangin Pangkung	573	839	0	0
+Banjar Asahduren	602	853	0	0
+Banjar Swastika	568	860	0	0
+Lokokrangan	745	2259	0	2
+Tanahsong Daya	649	2168	0	2
+Prawira	639	2144	0	2
+Todo	628	2182	0	2
+Santong	682	2287	0	2
+Montongkemong	509	2554	0	2
+Sambelia	621	2687	0	2
+Satria	647	627	0	0
+Loloan Timur	633	626	0	0
+Pamedilan	635	643	0	0
+Batuagung	641	643	0	0
+Banjar Sebual	634	657	0	0
+Baler Baleagung	627	671	0	0
+Grujugan	1222	6	0	1
+Klampokan Krajan Satu	1245	52	0	1
+Sumuranyar	1245	62	0	1
+Jatisari Satu	1236	102	0	1
+Coratatal	1220	78	0	1
+Suling Kulon	1210	37	0	1
+Ramban Kulon	1223	19	0	1
+Bandilan Krajan	1205	12	0	1
+Banyumas	1203	4	0	1
+Duwe	1126	1	0	1
+Kladi	1184	86	0	1
+Kepeg Satu	1162	71	0	1
+Besisora	142	2828	0	2
+Jelateng Timur	245	2085	0	2
+Tawun	247	2008	0	2
+Sukadana	773	1541	0	0
+Baturinggit Kaja	754	1563	0	0
+Gili Trawangan	651	2037	5	2
+Lovina	851	1040	6	0
+Rejoagung	438	60	0	1
+Sidorukun	410	119	0	1
+Sumberbening	461	110	0	1
+Sukorejo	495	114	0	1
+Mulyosari	440	90	0	1
+Batubulan	376	1262	7	0
+Menala	256	2856	0	2
+Gontar	489	2978	0	2
+Penunjak	255	2240	0	2
+Manggissari	626	895	0	0
+Pengkelakmas	266	2499	0	2
+Seraya	570	1658	0	0
+Tampes	765	2301	0	2
+Sekotong Tengah	222	2049	0	2
+Siliragung	443	112	0	1
+Banjar Sempidi	477	1206	0	0
+Pabean	350	1239	6	0
+Tegallinggah	344	1208	5	0
+Bangsring	942	417	0	1
+Partikan	2093	17	0	1
+Jerukporot	2060	1	0	1
+Sekolan	2053	38	0	1
+Kalerker	2082	37	0	1
+Samburat	2092	38	0	1
+Tekay	2092	31	0	1
+Karangkeng	2070	18	0	1
+Ares Tengah	2073	51	0	1
+Pandian	2070	59	0	1
+Bungin-Bungin	2062	82	0	1
+Tengah	2059	94	0	1
+Ares Tengah	2036	104	0	1
+Dungkek Laok	2023	85	0	1
+Budagan	2015	81	0	1
+Daja Lorong	2029	76	0	1
+Ginyang	2029	61	0	1
+Somorpenang	2005	61	0	1
+Patandun	2003	52	0	1
+Poja	2038	35	0	1
+Ngabungan	2043	27	0	1
+Ares Tengah	2049	6	0	1
+Jurangara	2027	15	0	1
+Petong	2027	25	0	1
+Polay	2004	1	0	1
+Galtek	1927	29	0	1
+Talaga	1896	41	0	1
+Talaga	1938	326	0	1
+Nonggunong	1927	349	0	1
+Tanamera	1923	337	0	1
+Daleman	1908	323	0	1
+Pocok	1902	364	0	1
+Kemuning	1907	335	0	1
+Klebu	1863	305	0	1
+Guder Lao	1860	327	0	1
+Kengkang	1863	343	0	1
+Koatas Lao	1857	360	0	1
+Prengbatu	1855	344	0	1
+Jambuir Timur	1847	330	0	1
+Rokoro	1839	343	0	1
+Pabungkon Daja	1845	393	0	1
+Alasmalang	1861	590	0	1
+Timurembung	1850	613	0	1
+Poteran	1848	600	0	1
+Karangnangka	1848	570	0	1
+Mandar	2145	1255	0	1
+Timurlorong	2138	1264	0	1
+Tampakdandang	2140	1263	0	1
+Gerelayang	2147	1262	0	1
+Sumbernangka Tengah	2147	1269	0	1
+Parse	2140	1271	0	1
+Duko Tengah	2143	1280	0	1
+Utarapasar	2145	1287	0	1
+Kettep	2139	1284	0	1
+Anyar	2142	1296	0	1
+Nyangkleng	2145	1293	0	1
+Pasarbaru	2140	1317	0	1
+Beting	2144	1311	0	1
+Pasar	2141	1319	0	1
+Wakaf	2165	1342	0	1
+Bantilan	2164	1374	0	1
+Batuputih Atas	2125	1370	0	1
+Larangan	2110	1316	0	1
+Kolla	2117	1349	0	1
+Tembang	2009	1266	0	1
+Baratsungai	2102	1434	0	1
+Pajannangger	2020	1397	0	1
+Mesjid	2019	1430	0	1
+Kajisara	2122	1507	0	1
+Susunan	1997	1675	0	1
+Toroh	1992	1540	0	1
+Sepanjang	1820	1785	0	1
+Yehpanas	854	654	0	0
+Banyupoh	852	694	0	0
+Penyabangan	835	728	0	0
+Madan	829	740	0	0
+Jungutbatu Kaja Dua	323	1448	0	0
+Sakti	294	1482	0	0
+Pondokkaha Kelod	264	1495	0	0
+Ped	326	1506	0	0
+Kutampi	326	1552	0	0
+Gelagah	293	1559	0	0
+Klumbu	282	1523	0	0
+Suana	272	1599	0	0
+Pejukutan	251	1586	0	0
+Tanjung	243	1534	0	0
+Sekartaji	199	1569	0	0
+Senayan	387	2850	0	2
+Mantar	384	2826	0	2
+Banjar Pande	487	1240	0	0
+Banjar Batur	400	1213	0	0
+Sumberan	600	268	0	1
+Banjar Dajanmargi	850	1124	0	0
+Banjar Ubud	524	1293	0	0
+Banjar Tengah	549	1290	0	0
+Banjar Kelodan	501	1368	0	0
+Karangbaru	379	2476	0	2
+Banjar Tegal	876	1089	0	0
+Banjar Kajanan	876	1123	0	0
+Wonokoyo Krajan	1286	84	0	1
+Curah Cotok Krajan	1283	64	0	1
+Gubuk Lauk	368	2451	0	2
+Banjar Mundukanggrek	622	743	0	0
+Banjar Tengah	634	667	0	0
+Munduk	630	678	0	0
+Liang	140	2829	0	2
+Mangaran Krajan	1338	42	0	1
+Battal Krajan	1253	41	0	1
+Mangupura	456	1170	0	0
+Jembrana Subdistrict	685	576	0	0
+Amlapura city	551	1606	7	0
+Banjar Kawan	537	1353	0	0
+Banjar Badung	418	1188	0	0
+Kelod	723	998	0	0
+Gubuk Lauk	352	2486	0	2
+Dalung	374	1170	7	0

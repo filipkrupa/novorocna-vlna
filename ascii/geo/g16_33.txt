@@ -1,0 +1,24 @@
+Arkhangai Province	Khövsgöl Province
+Tögöl	2683	233	0	1
+Orgil	587	351	0	1
+Mandal	1900	433	0	1
+Ider	773	874	0	1
+Erdenet	949	537	0	1
+Bayan	1433	600	0	1
+Horgo	160	876	0	0
+Uubulan	609	2934	0	0
+Tsengel	1478	1889	6	1
+Teel	46	1509	0	0
+Selenge	1433	2467	0	1
+Rashaant	1127	2428	0	1
+Öldziyt	528	2374	0	0
+Mörön	1634	1162	7	1
+Manhan	2121	1043	0	1
+Jargalant	1296	1257	0	1
+Hujirt	882	2240	0	0
+Undur Sume	2473	1928	0	1
+Eg-Uur	2109	2575	0	1
+Bulgan	2542	2514	0	1
+Bulag	1859	1627	0	1
+Bayantsagaan	732	1760	0	0
+Badrah	1618	2990	0	1

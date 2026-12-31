@@ -1,0 +1,5 @@
+Choiseul Province	Western Province
+Noro	777	1200	6	1
+Munda	672	1267	5	1
+Gizo	897	842	6	1
+Taro	2289	397	5	0

@@ -1,0 +1,12 @@
+Rondônia
+Vilhena	2259	2854	8	0
+Rolim de Moura do Guaporé	1917	723	7	0
+Pimenteiras do Oeste	1519	1953	0	0
+Parecis	2804	1399	6	0
+Alto Alegre dos Parecis	2872	1149	6	0
+Cabixi	1502	2446	6	0
+Cerejeiras	1811	2188	6	0
+Chupinguaia	2448	2100	6	0
+Colorado do Oeste	1883	2458	6	0
+Corumbiara	2038	2113	6	0
+Corumbiara	2001	2057	0	0

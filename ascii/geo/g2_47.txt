@@ -1,0 +1,3 @@
+Yap State
+Eauripik	687	2037	0	0
+Eauripik Village	684	2078	3	0

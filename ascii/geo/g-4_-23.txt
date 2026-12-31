@@ -1,0 +1,16 @@
+Acre	Beni Department	Pando	Rondônia
+Riberalta	990	2947	7	1
+Cobija	973	231	7	2
+Sena Madureira	2937	328	7	0
+Rio Branco	2025	1190	8	0
+Porto Acre	2412	1468	6	0
+Bujari	2169	1048	6	0
+Xapuri	1348	496	6	0
+Senador Guiomard	1850	1263	7	0
+Plácido de Castro	1665	1814	6	0
+Brasiléia	984	252	7	0
+Acrelândia	2172	2117	6	0
+Capixaba	1427	1324	6	0
+Epitaciolândia	971	259	6	0
+Extrema	2229	2644	6	3
+Acrelândia	1926	1945	0	0

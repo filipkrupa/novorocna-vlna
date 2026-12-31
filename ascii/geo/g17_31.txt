@@ -1,0 +1,14 @@
+Republic of Tyva
+Turan	1146	917	6	0
+Sukpak	646	1267	5	0
+Saryg-Sep	491	2561	6	0
+Kyzyl	711	1438	8	0
+Khovu-Aksy	133	713	5	0
+Kaa-Khem	694	1570	6	0
+Iyi-Tal	567	339	4	0
+El’-Bazhi	564	135	5	0
+Buren-Khem	651	2008	5	0
+Bay-Khaak	161	1464	5	0
+Bayan-Kol	580	553	5	0
+Balgazyn	0	2200	5	0
+Sug-Bazhy	656	1856	5	0

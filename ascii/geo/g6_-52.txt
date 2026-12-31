@@ -1,0 +1,42 @@
+Hawaii
+Kailua-Kona	1640	1	6	0
+Kalaoa	1729	18	6	0
+Kapaau	2234	198	5	0
+Kea‘au	1623	963	5	0
+Kealakekua	1521	77	5	0
+Kurtistown	1604	943	5	0
+Laupāhoehoe	1987	763	5	0
+Leilani Estates	1470	1082	5	0
+Mountain View	1556	892	6	0
+Naalehu	1068	420	5	0
+Nanawale Estates	1506	1088	5	0
+Orchidlands Estates	1561	985	5	0
+Pa‘auilo	2040	632	4	0
+Pāhala	1203	521	5	0
+Pāhoa	1494	1056	5	0
+Pāpa‘ikou	1787	907	5	0
+Pepeekeo	1834	893	5	0
+Puako	1970	163	5	0
+Volcano	1443	766	5	0
+Waikoloa	1939	211	6	0
+Waimea	2023	327	6	0
+Wainaku	1745	905	5	0
+Eden Roc	1490	897	5	0
+Fern Acres	1512	920	5	0
+Fern Forest	1466	864	5	0
+Hana	2758	10	5	0
+Hawaiian Beaches	1543	1084	6	0
+Hawaiian Acres	1538	948	5	0
+Hawaiian Paradise Park	1593	1027	6	0
+Hawaiian Ocean View	1069	235	6	0
+Hāwī	2241	166	5	0
+Hilo	1730	909	7	0
+Hōlualoa	1620	52	6	0
+Honalo	1546	68	5	0
+Honoka‘a	2079	533	5	0
+Honomu	1873	889	4	0
+Ainaloa	1527	1007	5	0
+Captain Cook	1497	78	5	0
+Honaunau-Napoopoo	1456	135	5	0
+Kahaluu-Keauhou	1572	38	5	0
+Discovery Harbor	1044	368	5	0

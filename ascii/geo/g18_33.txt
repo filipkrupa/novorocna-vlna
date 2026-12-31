@@ -1,0 +1,33 @@
+Irkutsk Oblast
+Shumskiy	832	133	5	0
+Sheberta	642	892	5	0
+Nizhneudinsk	907	34	7	0
+Lesogorsk	2046	514	6	0
+Khudoyelanskoye	704	630	5	0
+Chunskiy	2092	636	6	0
+Atagay	1103	388	5	0
+Yevdokimova	268	1660	4	0
+Yedogon	255	1239	5	0
+Vladimirovka	174	1309	5	0
+Vikhorevka	2121	2178	7	0
+Tulyushka	459	2171	5	0
+Tulun	568	1577	7	0
+Sheragul	462	1910	5	0
+Pokosnoye	1526	2054	5	0
+Perfilovo	411	1485	5	0
+Mugun	471	1248	5	0
+Kuytun	339	2508	6	0
+Kotik	651	1454	5	0
+Kimil’tey	134	2981	5	0
+Ilir	1225	1685	5	0
+Ikey	192	1081	5	0
+Guran	761	1644	5	0
+Gadaley	403	1741	5	0
+Burkhun	825	1823	5	0
+Budagovo	626	1131	5	0
+Badar	399	1594	5	0
+Afanas’yeva	640	1618	5	0
+Tselinnyye Zemli	698	1629	5	0
+Bratsk	2133	2614	8	0
+Voznesenskiy	897	103	5	0
+Algatuy	401	1255	5	0

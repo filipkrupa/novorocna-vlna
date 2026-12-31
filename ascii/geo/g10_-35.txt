@@ -1,0 +1,36 @@
+New Mexico	Texas
+Artesia	2842	597	6	0
+Atoka	2770	611	5	0
+Carlsbad	2421	771	7	0
+Eunice	2437	1841	5	0
+Hobbs	2703	1864	7	0
+Jal	2113	1806	5	0
+La Huerta	2443	779	5	0
+Loving	2286	904	5	0
+Lovington	2944	1651	6	0
+Alpine	359	1338	6	1
+Andrews	2319	2454	6	1
+Balmorhea	984	1255	4	1
+Crane	1397	2650	6	1
+Denver City	2965	2171	6	1
+Fort Davis	588	1105	5	1
+Fort Stockton	894	2121	6	1
+Gardendale	2020	2620	5	1
+Kermit	1858	1907	6	1
+Marfa	310	979	5	1
+McCamey	1136	2776	5	1
+Mentone	1705	1401	2	1
+Midland	1997	2922	8	1
+Monahans	1594	2107	6	1
+Odessa	1846	2632	8	1
+Pecos	1423	1507	6	1
+Sanderson	142	2606	5	1
+Seagraves	2944	2435	5	1
+Seminole	2719	2355	6	1
+Thorntonville	1583	2079	4	1
+Van Horn	1040	169	5	1
+West Odessa	1842	2501	7	1
+Wickett	1570	1999	4	1
+Wink	1751	1840	5	1
+Livingston Wheeler	2391	797	4	0
+McKinney Acres	2302	2471	5	1

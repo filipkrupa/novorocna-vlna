@@ -1,0 +1,5 @@
+Amazonas
+Tefé	2632	1279	7	0
+Tapauá	372	2817	6	0
+Coari	1915	2859	7	0
+Alvarães	2779	1196	6	0

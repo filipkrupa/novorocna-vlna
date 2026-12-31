@@ -1,0 +1,7 @@
+Malampa	Penama	Sanma
+Port-Olry	2958	2073	5	2
+Norsup	1935	2397	5	0
+Luganville	2480	2162	6	2
+Lakatoro	1900	2416	4	0
+Hog Harbour	2867	2100	5	2
+Saratamata	2714	2991	0	1

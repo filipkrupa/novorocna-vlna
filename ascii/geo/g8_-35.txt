@@ -1,0 +1,311 @@
+Chihuahua	Coahuila	Durango	Zacatecas
+Luis Moya	122	2100	5	3
+Emilio Carranza	103	1333	5	3
+San José de Morteros	346	2054	4	3
+Emiliano Zapata	1489	2056	5	1
+La Ventana	1327	1522	5	1
+Ignacio Zaragoza	1361	1857	4	1
+Mayrán	1673	2157	5	1
+San Esteban de Abajo	1708	2000	5	1
+Santa Fe	1567	1668	5	1
+El Cambio	1640	1671	6	1
+Jaboncillo	1747	1733	5	1
+La Florida	1769	1676	5	1
+Primero de Mayo	1818	1832	4	1
+La Fe	1848	1799	5	1
+Santa María	1868	1757	4	1
+La Coruña	1880	1702	5	1
+Covadonga	1924	1753	4	1
+Finisterre	1986	1781	4	1
+Independencia y Libertad	44	660	5	2
+Los Cuatillos	1095	1229	4	2
+General Lázaro Cárdenas	1294	1002	5	2
+Doctor Castillo del Valle	1006	58	4	2
+Miguel Negrete	1015	17	5	2
+El Pilar	1727	1637	4	2
+Jauja	1929	1626	5	2
+La Luz	1635	1389	5	2
+Seis de Octubre	1814	1425	5	2
+Ignacio Zaragoza	1136	1616	5	2
+Yerbanís	738	1159	4	2
+Las Virginias	1801	1728	5	1
+Francisco I. Madero	402	681	6	2
+Villa Juárez	1492	1406	6	2
+Villa Hidalgo	2251	86	4	2
+Villa Cárdenas	290	1895	4	3
+Viesca	1339	2195	5	1
+El Vergel	1638	1480	5	2
+Veracruz	20	1077	5	2
+Venustiano Carranza	1352	2043	6	1
+Venustiano Carranza	472	374	5	2
+Venecia	1780	1647	5	2
+Velardeña	1064	1264	5	2
+Veintidós de Febrero	1841	1377	5	2
+Veinte de Noviembre	1712	1671	5	1
+Vega Larga	1883	1800	4	1
+Santa Teresa de la Uña	1263	1017	4	2
+Tuitán	31	749	5	2
+Torreón	1544	1581	9	1
+Tlahualilo de Zaragoza	2107	1557	6	2
+Solima	1663	1725	5	1
+Sofía de Arriba	1940	1848	4	1
+Sapioris	1453	1284	5	2
+San Vicente de Chupaderos	118	286	5	2
+Santo Niño Aguanaval	1431	1721	5	1
+Pueblo de Santiago	866	1315	4	2
+Santa Mónica	1738	1801	4	1
+Veinte de Noviembre (Santa Lucía)	1789	1849	5	1
+José Guadalupe Aguilera (Santa Lucía)	454	291	5	2
+Santa Elena	1691	1970	5	1
+Santa Cruz Luján	1723	1641	5	2
+Santa Clara	475	1643	6	2
+Santa Catalina de Siena	575	858	4	2
+Santa Bárbara	1237	427	4	2
+Santa Ana del Pilar	1709	1691	5	1
+San Rafael de Abajo	1660	1991	4	1
+San Pedro del Gallo	1565	707	4	2
+San Pedro	1756	2016	7	1
+San Pedro	1433	1783	7	1
+San Pablo	1729	1925	4	1
+San Miguel	1699	2049	5	1
+Independencia San Martín (San Martín)	60	1915	4	3
+San Marcos	1667	1991	5	1
+San Marcos	296	1456	5	2
+San Luis del Cordero	1417	722	5	2
+San Lucas	191	1899	5	3
+San Lorenzo	1723	1847	5	1
+San Juan del Rio del Centauro del Norte	778	542	5	2
+San Juan de Guadalupe	632	2219	5	2
+San José de Viñedo	1649	1599	5	2
+San José de la Niña	1873	1782	5	1
+San José de Gracia	475	259	5	2
+San José de Bellavista	1869	1286	4	2
+San José de Zaragoza	1227	1532	5	2
+Luis Moya	549	1037	5	2
+San Ignacio	1736	1910	5	1
+San Francisco de Horizonte (Horizonte)	1937	1583	5	2
+San Francisco de Arriba	1750	1843	5	1
+San Felipe	1675	2024	5	1
+San Esteban de Egipto	1741	1667	4	1
+Bruno Martínez	519	349	5	2
+San Alberto	1825	1655	5	2
+Salamanca	1516	1302	4	2
+Rodeo	1179	439	6	2
+Ricardo Flores Magón	463	470	5	2
+San Jose de Reyes	440	1870	5	2
+Reforma	1720	1625	4	2
+Rancho Alegre	1503	1672	5	1
+Francisco Primo Verdad	904	544	4	2
+Primero de Mayo	28	651	4	2
+José María Pino Suárez (Providencia)	389	929	4	2
+Picardías	1324	1514	5	2
+José Guadalupe Rodríguez	319	920	5	2
+Peñón Blanco	792	966	6	2
+Pedro Vélez	241	1193	4	2
+Pedriceña	1116	1212	5	2
+Pastor Rovaix	1682	1490	5	2
+Paso Nacional	1264	981	5	2
+Paso del Águila	1623	1628	5	1
+Pasaje	928	1193	5	2
+Parras de la Fuente	1442	2822	7	1
+Pánuco de Coronado	539	672	5	2
+Pamplona	2103	1600	5	2
+Palo Blanco	1717	1478	4	2
+Oriente Aguanaval	900	1764	5	2
+Ojitos	309	1656	5	3
+Nuevo Mieleras	1440	1665	5	1
+Nuevo León	1719	1705	5	1
+Nogales	979	279	5	2
+Nicolás Bravo	391	257	5	2
+Nazas	1225	887	5	2
+Nazareno	1399	1580	6	2
+Navacoyán	51	452	4	2
+Narciso Mendoza	13	1034	5	2
+Morcillo	170	298	5	2
+Monterrey	1492	1374	5	2
+Monte Alegre	1619	1693	4	1
+Miguel Auza	294	1549	6	3
+Mieleras	1399	1733	5	1
+Matamoros	1527	1772	7	1
+General Martín López	460	250	5	2
+Martha	1790	1381	5	2
+Maravillas	1658	1659	5	1
+Mapimí	1834	1152	6	2
+Manila	1691	1460	4	2
+Ignacio López Rayón	217	1281	5	2
+Luchana	1790	1806	5	1
+Los Ángeles	1519	1438	5	2
+León Guzmán	1501	1341	5	2
+La Zarca	1835	258	4	2
+La Victoria	1864	1823	4	1
+La Tehua	1712	1574	4	2
+Las Piedras	1502	1420	4	2
+La Soledad	761	74	5	2
+Las Mercedes	1839	1703	5	1
+Las Mercedes	1039	1152	4	2
+Las Cuevas	1497	1451	5	2
+La Sauceda	523	250	4	2
+La Rosita	1412	1766	4	1
+Purísima	1679	1679	5	1
+La Purísima	247	1204	4	2
+La Popular	1679	1534	5	2
+La Pinta	1903	1736	5	1
+La Perla	1285	950	5	2
+La Partida	1591	1700	6	1
+La Palma	1609	1679	5	1
+La Ochoa	22	1084	4	2
+La Luz	1726	1756	5	1
+La Loma	1464	1327	6	2
+La Laguna	214	1817	5	3
+La Goma	1485	1312	5	2
+La Flor	1681	1631	5	2
+La Flor de Jimulco	1103	1668	4	1
+La Esperanza	1566	1720	5	1
+La Concha	1636	1622	6	1
+Labor de Guadalupe	164	405	5	2
+La Aurora	1749	1405	5	2
+Juan E. García	1492	1308	5	2
+Juan B. Ceballos	206	334	4	2
+Juan Aldama	467	852	4	2
+Juan Aldama	291	1607	6	3
+José María Patoni	878	553	4	2
+José Isabel Robles	642	1707	5	2
+Jiménez	1831	1643	5	2
+Jalisco	1217	1559	4	1
+Ignacio Zaragoza	1702	2024	4	1
+Ignacio Ramírez	507	913	5	2
+Ignacio Allende	475	1002	5	2
+Huitrón	1857	1652	5	2
+Hormiguero	1683	1658	5	1
+Hidalgo	1817	1716	5	1
+Hidalgo	1490	1860	6	1
+Héroe de Nacozari	19	617	4	2
+Guatimapé	807	80	5	2
+Guadalupe Victoria	447	877	6	2
+Villa Gregorio García	1753	1648	5	2
+Nuevo Graseros	1258	1257	5	2
+Granada	1641	1732	5	1
+Gómez Palacio	1569	1500	8	2
+Glorieta	1803	1648	4	2
+Gilita	1394	1800	5	1
+General Simón Bolívar	688	1774	5	2
+General Calixto Contreras	430	954	5	2
+Gabino Vázquez (San Luis)	1483	1935	5	1
+Francisco I. Madero	1773	1729	7	1
+Ricardo Flores Magón	1623	1646	4	1
+Florencia	1838	1691	5	1
+Felipe Carrillo Puerto	333	989	5	2
+Estación Noé	1717	1444	4	2
+Espíritu Santo	183	1749	5	3
+Esmeralda	1743	1569	5	2
+Esfuerzos Unidos	821	10	5	2
+Escuadrón Doscientos Uno	1675	1651	5	1
+Escalón	2751	658	4	0
+Emilio Carranza	1259	1055	5	2
+Emiliano Zapata	443	1111	5	2
+El Vergelito	1716	1563	5	2
+Valle de Eureka	1818	1603	4	2
+Transporte	1636	1458	5	2
+Seis de Enero	1520	1398	5	2
+El Retiro	1828	1870	5	1
+El Refugio	1432	1828	5	1
+El Rayo	1521	1392	5	2
+El Quemado	1710	1621	5	2
+El Progreso	640	162	4	2
+El Perú	1603	1657	5	1
+El Nuevo Porvenir	855	30	4	2
+El Nilo	1733	2057	5	1
+El Lucero	1879	1598	5	2
+Lequeitio	1846	1721	5	1
+El Estribo	1841	1898	5	1
+El Cuije	1696	1659	5	1
+San Antonio del Coyote	1697	1716	6	1
+El Consuelo	1571	1724	5	1
+El Castillo	1666	1575	4	2
+El Cariño	1632	1558	4	2
+El Barro	1835	1606	5	2
+Veintiocho de Agosto	1645	2889	4	1
+San Francisco del Progreso	1592	2829	4	1
+Victoria de Durango	20	342	9	2
+Dos de Abril	265	1068	4	2
+Donato Guerra	615	362	5	2
+Dolores Hidalgo	1	427	5	2
+Dolores	1722	1433	4	2
+Dinamita	1723	1341	5	2
+Diez de Octubre	729	363	5	2
+Diez de Abril	556	1520	4	2
+Cuencamé de Ceniceros	871	1303	6	2
+Cuauhtémoc	291	1191	5	2
+Cuatro Ciénegas de Carranza	2985	2936	6	1
+Corona	1584	1740	5	1
+Contreras	39	444	5	2
+Coneto de Comonfort	979	231	5	2
+Concordia	1780	1884	6	1
+Compuertas	1746	1697	5	1
+La Competencia	1672	1472	4	2
+Colonia Hidalgo	158	416	5	2
+Colón	1848	1732	5	1
+Lerdo	1536	1475	7	2
+Cinco de Mayo	101	427	5	2
+Cinco de Febrero	76	496	5	2
+Cieneguilla	51	949	5	2
+Ciénega Grande	760	467	4	2
+Ceballos	2524	870	6	2
+Caopas	783	2827	4	3
+Canatlán	527	226	6	2
+Estación Camacho	440	2627	5	3
+California	1761	1623	5	2
+Bucareli	1664	1465	4	2
+Brittingham	1758	1431	4	2
+Boquilla de las Perlas	1328	1711	5	1
+Bolívar	1776	1987	4	1
+Bermejillo	1888	1379	6	2
+Benito Juárez	1587	1768	4	1
+San José de Avino	524	703	5	2
+Atalaya	1654	1739	4	1
+Arturo Martínez Adame	1832	1615	5	2
+El Arenal	60	569	5	2
+Arcinas	1776	1591	5	2
+Apizolaya	814	2723	4	3
+Antonio Amaro	277	983	5	2
+Albia	1666	1638	5	1
+Alamito	1723	1696	5	1
+Abraham González	212	469	5	2
+Abasolo	1311	345	5	2
+Francisco Zarco	186	944	4	2
+Cinco de Mayo	384	1242	4	2
+Ramón Corona	186	1370	5	2
+General Juan José Ríos	326	1594	5	3
+Manantial de la Honda (Carboneras)	117	1423	4	3
+San Felipe	1693	1618	6	2
+El Huarache (El Guarache)	1520	1513	5	2
+Villa de Guadalupe	1514	1511	5	2
+Seis de Octubre (Santo Niño)	1764	1761	5	1
+El Porvenir (El Porvenir de Arriba)	1774	1675	5	1
+Tacubaya	1684	1931	5	1
+Álvaro Obregón	1514	1495	5	2
+Fraccionamiento la Noria	1557	1656	5	1
+Alejo González (Bilbao)	1822	1805	5	1
+Eureka de Media Luna (Eureka)	1799	1626	5	2
+Banco Nacional	1871	1643	5	2
+San Julio	1936	1579	5	2
+La Luz	1759	1469	5	2
+12 de Diciembre (Sombreretillo)	708	1426	5	2
+Colonia Anáhuac (Palo Blanco)	410	389	5	2
+Estación Viñedo	1662	1588	5	2
+Nazas (Las Lagartijas)	1630	1541	5	2
+Cieneguilla (Noria y Cieneguilla)	33	1903	5	3
+Tejabán del Esfuerzo (El Esfuerzo)	1291	1763	5	1
+General Ignacio Zaragoza	486	669	5	2
+Adolfo López Mateos (Aguinaldo)	544	511	4	2
+Las Palomas	1372	1664	4	1
+Emiliano Zapata (Albia)	1855	1823	4	1
+Dolores (La Borrega)	1593	1451	4	2
+Tejabán de la Rosita	1277	1797	4	1
+Las Isabeles	1497	1442	4	2
+Las Norias (Norias)	297	2301	4	3
+San Isidro	1367	1663	4	1
+Juan José Rojas	1512	1350	4	2
+Santa Clara	1809	1406	4	2
+Gregorio García (El Taconazo)	1299	1748	4	1
+San Jacinto	1480	1262	5	2

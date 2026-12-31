@@ -1,0 +1,12 @@
+Atacama	Coquimbo Region
+Vallenar	1424	1241	7	0
+Tierra Amarilla	2534	1737	6	0
+La Serena	94	750	8	1
+La Higuera	488	798	6	1
+Huasco	1534	777	6	0
+Freirina	1491	919	6	0
+Coquimbo	47	661	8	1
+Copiapó	2633	1668	8	0
+Caldera	2932	1181	6	0
+Alto del Carmen	1241	1513	6	0
+Vallenar	1484	1744	0	0

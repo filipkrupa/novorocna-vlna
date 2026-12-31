@@ -1,0 +1,339 @@
+Kentucky	North Carolina	Ohio	Tennessee	Virginia	West Virginia
+Racine	2971	2086	4	2
+Annville	1319	30	5	0
+Artemus	833	158	4	0
+Ashland	2478	1362	7	0
+Auxier	1737	1242	4	0
+Barbourville	866	111	5	0
+Beattyville	1572	293	5	0
+Bellefonte	2493	1310	5	0
+Betsy Layne	1551	1367	4	0
+Booneville	1476	325	3	0
+Camargo	1994	112	5	0
+Campton	1734	453	4	0
+Cannonsburg	2389	1297	5	0
+Catlettsburg	2405	1400	5	0
+Cawood	784	772	5	0
+Clay City	1859	81	5	0
+Coal Run Village	1513	1442	5	0
+Cumberland	978	1011	5	0
+Elkfork	1965	867	5	0
+Elkhorn City	1304	1649	5	0
+Evarts	866	810	5	0
+Flat Lick	829	230	5	0
+Flatwoods	2523	1283	6	0
+Fleming-Neon	1192	1294	5	0
+Flemingsburg	2422	266	5	0
+Frenchburg	1951	374	4	0
+Garrison	2606	827	5	0
+Grayson	2333	1052	6	0
+Greenup	2573	1170	5	0
+Harlan	843	678	5	0
+Hazard	1250	807	6	0
+Hindman	1336	1020	5	0
+Hyden	1161	627	4	0
+Inez	1866	1461	4	0
+Irvine	1701	26	5	0
+Jackson	1553	616	5	0
+Jeffersonville	1974	158	5	0
+Jenkins	1173	1369	5	0
+Louisa	2114	1397	5	0
+Loyall	852	646	4	0
+Lynch	966	1078	4	0
+Manchester	1154	238	5	0
+Martin	1573	1247	4	0
+Maysville	2641	256	6	0
+McKee	1430	2	5	0
+McRoberts	1208	1328	5	0
+Meads	2413	1291	8	0
+Middlesboro	608	283	6	0
+Morehead	2184	567	6	0
+Mount Sterling	2056	57	6	0
+Old Washington	2616	191	5	0
+Olive Hill	2300	826	5	0
+Owingsville	2145	236	5	0
+Paintsville	1815	1193	6	0
+Phelps	1513	1850	5	0
+Pikeville	1479	1481	6	0
+Pineville	762	305	5	0
+Pippa Passes	1335	1126	4	0
+Prestonsburg	1666	1228	5	0
+Raceland	2540	1272	5	0
+Ravenna	1685	47	4	0
+Russell	2517	1302	5	0
+Salyersville	1753	931	5	0
+Sandy Hook	2086	874	4	0
+South Wallins	815	589	5	0
+South Shore	2721	1042	5	0
+Stanton	1846	142	5	0
+Van Lear	1771	1242	5	0
+Vanceburg	2599	681	5	0
+West Liberty	1921	740	5	0
+Westwood	2483	1330	6	0
+Wheelwright	1333	1279	4	0
+Whitesburg	1118	1173	5	0
+Worthington	2548	1276	5	0
+Wurtland	2550	1222	5	0
+Bakersville	16	1841	4	1
+Banner Elk	163	2129	5	1
+Blowing Rock	135	2322	5	1
+Boone	217	2325	6	1
+Cricket	172	2806	5	1
+Fairplains	196	2856	5	1
+Foscoe	162	2234	5	1
+Hays	250	2884	5	1
+Jefferson	420	2527	5	1
+Millers Creek	189	2762	5	1
+Moravian Falls	97	2818	5	1
+Mulberry	240	2819	5	1
+Newland	87	2073	4	1
+North Wilkesboro	158	2852	6	1
+Sparta	505	2879	5	1
+West Jefferson	404	2507	5	1
+Wilkesboro	146	2839	5	1
+Aberdeen	2656	239	5	2
+Burlington	2407	1464	5	2
+Chesapeake	2428	1543	5	2
+Clarktown	2851	1089	5	2
+Coal Grove	2503	1353	5	2
+Franklin Furnace	2626	1153	5	2
+Gallipolis	2810	1798	5	2
+Georgetown	2865	96	6	2
+Hamersville	2918	17	4	2
+Ironton	2537	1317	6	2
+Lucasville	2880	1003	5	2
+Manchester	2688	391	5	2
+Minford	2859	1138	4	2
+New Boston	2752	1063	5	2
+Oak Hill	2894	1427	5	2
+Peebles	2949	594	5	2
+Portsmouth	2732	1002	7	2
+Proctorville	2437	1623	4	2
+Rio Grande	2880	1620	5	2
+Ripley	2746	155	5	2
+Rosemount	2786	1021	5	2
+Russellville	2866	213	4	2
+Sciotodale	2755	1131	5	2
+Seaman	2942	428	5	2
+South Point	2418	1414	6	2
+South Webster	2813	1273	5	2
+Syracuse	2998	2026	5	2
+West Portsmouth	2758	971	5	2
+West Union	2795	455	5	2
+Wheelersburg	2730	1145	6	2
+Winchester	2942	349	5	2
+Banner Hill	126	1585	5	3
+Bean Station	344	716	5	3
+Blaine	154	296	5	3
+Bloomingdale	585	1511	6	3
+Blountville	533	1673	5	3
+Bluff City	474	1739	5	3
+Bristol	595	1811	7	3
+Bulls Gap	257	914	5	3
+Central	326	1710	5	3
+Chuckey	216	1312	6	3
+Church Hill	522	1287	6	3
+Colonial Heights	485	1497	6	3
+Condon	181	206	5	3
+Dandridge	15	585	5	3
+Elizabethton	349	1789	6	3
+Erwin	145	1583	6	3
+Fairmount	585	1829	5	3
+Fall Branch	418	1376	5	3
+Gray	420	1523	5	3
+Greeneville	163	1169	6	3
+Harrogate	582	343	6	3
+Hunter	372	1841	5	3
+Jefferson City	122	508	6	3
+Johnson City	313	1647	7	3
+Jonesborough	294	1527	6	3
+Kingsport	548	1438	7	3
+Luttrell	200	258	5	3
+Mascot	61	254	5	3
+Maynardville	251	203	5	3
+Midway	300	1576	5	3
+Mooresburg	346	772	5	3
+Morristown	214	705	7	3
+Mosheim	190	1042	5	3
+Mount Carmel	545	1339	6	3
+Mountain City	475	2195	5	3
+New Market	104	447	5	3
+New Tazewell	443	400	5	3
+Oak Grove	412	1575	6	3
+Pine Crest	302	1687	5	3
+Roan Mountain	196	1930	5	3
+Rogersville	407	995	6	3
+Rutledge	281	485	5	3
+Sneedville	530	783	5	3
+Speedwell	459	128	6	3
+Spurgeon	440	1544	6	3
+Surgoinsville	471	1148	5	3
+Tazewell	454	431	5	3
+Telford	249	1455	5	3
+Tusculum	175	1241	5	3
+Unicoi	195	1650	5	3
+Walnut Hill	570	1743	5	3
+White Pine	108	713	5	3
+Abingdon	710	2023	6	4
+Adwolf	789	2418	5	4
+Appalachia	907	1218	5	4
+Atkins	867	2577	5	4
+Big Stone Gap	882	1253	6	4
+Bland	1102	2884	4	4
+Bluefield	1253	2729	6	4
+Bristol	596	1812	6	4
+Castlewood	890	1720	5	4
+Cedar Bluff	1088	2241	5	4
+Chilhowie	798	2318	5	4
+Claypool Hill	1063	2248	5	4
+Clintwood	1150	1544	5	4
+Coeburn	944	1536	5	4
+Damascus	634	2216	5	4
+Dante	978	1702	4	4
+Dryden	778	1058	5	4
+Emory	773	2164	5	4
+Gate City	638	1419	5	4
+Glade Spring	791	2229	5	4
+Gratton	1135	2586	5	4
+Grundy	1278	1901	5	4
+Honaker	1016	2026	5	4
+Jonesville	689	889	5	4
+Lebanon	901	1920	5	4
+Marion	835	2485	6	4
+Meadowview	760	2137	5	4
+Norton	933	1371	6	4
+Pennington Gap	758	973	5	4
+Pound	1124	1399	5	4
+Raven	1087	2145	5	4
+Richlands	1093	2206	6	4
+Riverview	935	1518	5	4
+Rose Hill	672	633	5	4
+Rural Retreat	894	2724	5	4
+Saint Paul	905	1689	5	4
+Saltville	882	2238	5	4
+Seven Mile Ford	810	2370	5	4
+Springville	1197	2597	5	4
+Sugar Grove	776	2588	5	4
+Tazewell	1115	2480	6	4
+Weber City	623	1438	5	4
+Wytheville	948	2915	6	4
+Accoville	1769	2163	4	5
+Alum Creek	2286	2189	5	5
+Ansted	2136	2900	5	5
+Athens	1422	2984	5	5
+Bancroft	2510	2160	4	5
+Barboursville	2410	1705	6	5
+Beaver	1748	2856	5	5
+Beckley	1778	2812	6	5
+Belle	2232	2462	5	5
+Big Chimney	2406	2464	4	5
+Bluefield	1270	2778	6	5
+Bluewell	1313	2740	5	5
+Bolt	1762	2588	4	5
+Boomer	2151	2713	4	5
+Bradley	1865	2806	5	5
+Brush Fork	1281	2744	5	5
+Buffalo	2618	2018	5	5
+Cedar Grove	2221	2572	5	5
+Ceredo	2396	1441	5	5
+Chapmanville	1974	1983	5	5
+Charleston	2350	2367	7	5
+Chattaroy	1703	1719	5	5
+Chelyan	2195	2509	5	5
+Chesapeake	2223	2464	5	5
+Clay	2460	2915	4	5
+Clendenin	2489	2652	5	5
+Coal City	1679	2790	5	5
+Coal Fork	2318	2479	5	5
+Crab Orchard	1741	2769	5	5
+Cross Lanes	2420	2209	6	5
+Culloden	2420	1945	5	5
+Daniels	1743	2876	5	5
+Danville	2081	2166	4	5
+Delbarton	1711	1816	4	5
+Dunbar	2361	2263	6	5
+East Bank	2218	2557	5	5
+Eleanor	2538	2068	5	5
+Elkview	2443	2520	5	5
+Fayetteville	2053	2896	5	5
+Fort Gay	2116	1404	4	5
+Gallipolis Ferry	2771	1801	5	5
+Gary	1364	2450	5	5
+Gauley Bridge	2168	2805	4	5
+Gilbert Creek	1576	2105	5	5
+Glasgow	2215	2575	5	5
+Grantsville	2923	2904	4	5
+Hamlin	2279	1897	5	5
+Harts	2031	1871	4	5
+Hilltop	1943	2849	4	5
+Holden	1824	1940	5	5
+Hometown	2533	2139	4	5
+Huntington	2419	1555	7	5
+Hurricane	2433	1980	6	5
+Jefferson	2375	2220	4	5
+Kenova	2399	1422	5	5
+Kistler	1756	2140	4	5
+Kopperston	1748	2430	4	5
+Lavalette	2323	1553	5	5
+Lesage	2506	1702	5	5
+Logan	1849	2007	5	5
+Mabscott	1771	2792	5	5
+MacArthur	1757	2785	5	5
+Madison	2067	2181	5	5
+Man	1740	2122	4	5
+Mallory	1731	2162	5	5
+Marmet	2245	2433	5	5
+Matheny	1665	2400	4	5
+McConnell	1826	2033	4	5
+Milton	2435	1868	5	5
+Montcalm	1354	2747	5	5
+Montgomery	2180	2672	5	5
+Mount Hope	1895	2836	5	5
+Mullens	1583	2620	5	5
+New Haven	2986	2027	5	5
+Nitro	2415	2156	6	5
+Oak Hill	1972	2851	6	5
+Oceana	1692	2376	5	5
+Omar	1756	2000	4	5
+Pea Ridge	2414	1680	6	5
+Piedmont	1451	2736	5	5
+Pinch	2409	2518	5	5
+Pineville	1583	2463	4	5
+Piney View	1836	2865	5	5
+Poca	2472	2186	5	5
+Point Pleasant	2845	1863	6	5
+Powellton	2099	2676	4	5
+Pratt	2210	2616	4	5
+Prichard	2240	1402	4	5
+Princeton	1366	2897	6	5
+Prosperity	1837	2798	5	5
+Rand	2283	2438	5	5
+Ravenswood	2948	2239	6	5
+Red Jacket	1648	1860	4	5
+Ripley	2819	2289	5	5
+Robinette	1785	2206	4	5
+Saint Albans	2386	2164	6	5
+Shady Spring	1706	2902	5	5
+Shrewsbury	2206	2528	4	5
+Sissonville	2528	2369	6	5
+Smithers	2181	2693	5	5
+Sophia	1708	2749	5	5
+South Charleston	2368	2300	6	5
+Spencer	2802	2649	5	5
+Stanaford	1816	2848	5	5
+Switzer	1793	2012	4	5
+Teays Valley	2450	2071	6	5
+Tornado	2343	2156	5	5
+Verdunville	1845	1945	4	5
+War	1301	2309	5	5
+Wayne	2221	1558	5	5
+Welch	1433	2415	5	5
+West Hamlin	2286	1804	5	5
+Williamson	1674	1723	5	5
+Winfield	2533	2107	5	5
+South Williamson	1672	1716	4	0
+Bruno	1691	2131	4	5
+Independence	622	2847	5	4
+Wise	976	1424	5	4
+Mount Gay-Shamrock	1839	1970	5	5
+Plainview	177	205	5	3

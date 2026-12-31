@@ -1,0 +1,164 @@
+Tamaulipas	Texas
+Guadalupe Victoria	82	767	5	0
+Allende	156	586	5	0
+Carvajal	508	1258	5	0
+División del Norte	801	959	4	0
+San Fernando	847	851	7	0
+La Loma	1231	1107	5	0
+Alfredo V. Bonfil	1206	1055	5	0
+Santa Apolonia	1644	1016	5	0
+La Venada	1790	1407	4	0
+Ensenada	1870	1132	4	0
+Presidente Cárdenas	1906	1202	4	0
+Ramírez	1951	1214	6	0
+El Control	1961	1188	5	0
+Alfredo V. Bonfil	1562	760	5	0
+Ciudad Gustavo Díaz Ordaz	2232	404	6	0
+Valle Hermoso	1673	1187	7	0
+Valadeces	2233	324	5	0
+Santander Jiménez	216	516	6	0
+Santa Adelaida	1853	1340	5	0
+San Nicolás	693	170	3	0
+San Germán	1216	1078	5	0
+San Carlos	583	57	5	0
+Ciudad Río Bravo	1985	910	7	0
+Reynosa	2080	715	9	0
+El Ranchito y Refugio	1841	1645	5	0
+Punta de Alambre	551	1265	5	0
+Nicolás Bravo	2	739	5	0
+Nuevo Progreso	2054	1049	6	0
+Nueva Villa de Padilla	48	99	6	0
+Nuevo Morelos	1	669	5	0
+Méndez	1118	413	5	0
+Heroica Matamoros	1880	1496	8	0
+Los Ángeles	2382	11	5	0
+La Gloria	1874	1379	4	0
+Carboneras	627	1283	5	0
+Hidalgo	2050	800	6	0
+Empalme	1898	1194	5	0
+El Realito	1665	1124	5	0
+El Moquetito	1492	1228	4	0
+El Galaneño	1761	1456	5	0
+El Longoreño	1834	1604	4	0
+Guadalupe	1926	1416	5	0
+Cruillas	755	463	5	0
+Comales	2181	81	5	0
+Cándido Aguilar	1479	1016	4	0
+Ciudad Camargo	2315	167	6	0
+Los Cavazos	2147	654	5	0
+Burgos	947	200	5	0
+Argüelles	2190	529	4	0
+Anáhuac	1777	1224	5	0
+Ignacio Manuel Altamirano	1887	1183	5	0
+Abasolo	59	626	6	0
+Emiliano Zapata (Ampliación San Germán)	1089	946	5	0
+Las Higuerillas	1262	1564	5	0
+El Barrancón del Tío Blas (El Barrancón)	1016	1283	5	0
+CEFERESO Número 3	1847	1367	5	0
+Vamos Tamaulipas	1987	778	5	0
+Guadalupe Victoria (El Norteño)	1297	1025	5	0
+La Lomita	1076	931	5	0
+Punta de Piedra	495	1256	4	0
+Ampliación Río Bravo	1940	873	4	0
+Brecha 124 con Vía de FFCC	1991	1031	4	0
+La Capilla	1377	1570	4	0
+Abram	2200	589	5	1
+Alamo	2184	877	6	1
+Alto Bonito	2308	360	4	1
+Alto Bonito Colonia	2304	360	4	1
+Alton	2287	687	6	1
+Alton North (historical)	2295	696	6	1
+Arroyo Colorado Estates Colonia	2189	1392	5	1
+B and E Colonia	2356	246	4	1
+Bixby	2152	1146	4	1
+Brownsville	1902	1503	8	1
+Cameron Park	1965	1523	6	1
+Cameron Park Colonia	1971	1522	6	1
+César Chávez	2303	885	5	1
+Citrus City	2326	615	5	1
+Combes	2249	1266	5	1
+Doffing	2275	614	6	1
+Donna	2170	948	6	1
+Doolittle	2353	883	5	1
+Edcouch	2294	1039	5	1
+Edinburg	2302	837	7	1
+Elsa	2293	1007	6	1
+Encantada-Ranchito-El Calaboz	2033	1367	5	1
+Escobares	2411	37	5	1
+Green Valley Farms	2122	1439	5	1
+Hargill	2443	986	5	1
+Harlingen	2191	1304	7	1
+Heidelberg	2197	1120	5	1
+Hidalgo	2100	737	6	1
+Indian Hills	2213	1084	5	1
+Indian Lake	2089	1498	4	1
+La Blanca	2293	962	5	1
+La Feria	2159	1176	6	1
+La Grulla	2270	353	5	1
+La Homa	2250	636	6	1
+La Joya	2247	519	6	1
+La Paloma	2046	1333	5	1
+La Puerta	2345	255	4	1
+La Tina Ranch	2219	1525	4	1
+La Villa	2299	1071	5	1
+Laguna Heights	2080	1741	5	1
+Laguna Vista	2101	1710	5	1
+Las Lomas	2365	225	5	1
+Lasara	2465	1089	5	1
+Laureles	2109	1506	5	1
+Linn	2560	878	5	1
+Llano Grande	2130	1032	5	1
+Lopezville	2238	840	6	1
+Los Fresnos	2072	1524	6	1
+Los Indios	2049	1255	5	1
+Lyford	2412	1210	5	1
+McAllen	2203	770	8	1
+Mercedes	2150	1086	6	1
+Midway North	2188	983	6	1
+Midway South	2157	980	5	1
+Mila Doce	2226	1041	6	1
+Mission	2216	675	7	1
+Monte Alto	2373	1028	5	1
+Muniz	2256	911	5	1
+Murillo Colonia	2256	887	6	1
+North Alamo	2217	871	5	1
+Nurillo	2267	879	6	1
+Olivarez	2228	1008	6	1
+Olmito	2022	1466	5	1
+Palm Valley	2202	1246	5	1
+Palmhurst	2258	682	5	1
+Palmview	2233	629	6	1
+Palmview South	2212	621	6	1
+Penitas	2231	555	6	1
+Perezville	2225	599	6	1
+Pharr	2195	816	7	1
+Port Isabel	2073	1791	6	1
+Primera	2226	1242	6	1
+Progreso	2092	1043	6	1
+Rancho Viejo	2040	1444	5	1
+Raymondville	2481	1217	6	1
+Reid Hope King	1922	1586	5	1
+Reid Hope King Colonia	1919	1586	5	1
+Rio Grande City	2380	180	6	1
+Rio Hondo	2235	1418	5	1
+San Benito	2133	1369	7	1
+San Carlos	2296	928	5	1
+San Juan	2189	845	7	1
+San Pedro	1982	1404	4	1
+San Perlita	2501	1360	4	1
+Santa Maria	2079	1151	5	1
+Santa Rosa	2257	1175	5	1
+Scissors	2140	946	5	1
+Sebastian	2343	1210	5	1
+Solis	2160	1160	4	1
+South Alamo	2157	891	5	1
+South Padre Island	2104	1835	5	1
+South Point	1869	1616	5	1
+Sullivan City	2278	436	6	1
+Villa Pancho	1884	1584	5	1
+Villa Verde	2132	1002	5	1
+Weslaco	2160	1009	7	1
+West Alto Bonito Colonia	2314	337	4	1
+West Sharyland	2272	660	5	1
+Garza-Salinas II	2352	240	5	1
+Las Palmas II	2202	1262	5	1

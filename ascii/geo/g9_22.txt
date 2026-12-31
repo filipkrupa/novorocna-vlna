@@ -1,0 +1,62 @@
+Balochistan	Sindh
+Pir Jo Goth	592	2618	7	1
+Khairpur Mir’s	529	2759	8	1
+Warah	448	1797	6	1
+Usta Muhammad	1177	2044	7	0
+Thul	1240	2775	7	1
+Tangwani	1279	2998	6	1
+Surab	1493	260	6	0
+Sukkur	703	2859	9	1
+Sohbatpur	1520	2543	6	0
+Sobhodero	305	2397	6	1
+Sita Road	33	1850	7	1
+Sibi	2543	1877	7	0
+Shikarpur	956	2638	8	1
+Shahdad Kot	847	1907	8	1
+Rustam	967	2804	6	1
+Rohri	692	2895	7	1
+Ratodero	802	2289	7	1
+Ranipur	287	2506	7	1
+Goth Radhan	198	1953	6	1
+Qubo Saeed Khan	874	1709	7	1
+Kambar	588	2001	7	1
+Nushki	2552	23	7	0
+Naudero	667	2361	7	1
+Nasirabad	381	1916	7	1
+Miro Khan	760	2092	6	1
+Mian Sahib	1153	2642	7	1
+Mehar	180	1821	7	1
+Mastung	2800	846	7	0
+Madeji	753	2452	6	1
+Mach	2864	1330	7	0
+Larkana	559	2212	8	1
+Lakhi	849	2700	6	1
+Kot Diji	342	2708	7	1
+Khuzdar	812	611	8	0
+Khairpur Nathan Shah	91	1735	7	1
+Garhi Khairo	1057	1979	8	1
+Kandiaro	59	2210	7	1
+Kalat	2027	594	7	0
+Dera Allahyar	1374	2351	0	0
+Jacobabad	1282	2438	8	1
+Hingorja	211	2416	7	1
+Garhiyasin	906	2512	6	1
+Goth Garelo	435	2076	6	1
+Gandava	1613	1486	0	0
+Gandakha	1011	1850	7	0
+Gambat	352	2522	7	1
+Goth Faridabad	458	2230	6	1
+Dokri	374	2097	8	1
+Dadhar	2475	1652	6	0
+Chak	858	2834	7	1
+Bozdar Wada	183	2636	6	1
+Bhag	2042	1824	6	0
+Bagarji	754	2759	6	1
+Goth Lashkar Khan Lashari	317	1709	5	1
+New Badah	342	2032	7	1
+Nao Mian Sahib	1154	2637	6	1
+Dera Murad Jamali	1547	2223	8	0
+Chowki Jamali	1019	1921	5	0
+Setharja Old	213	2469	7	1
+Muhammad Moryal Sahito Jo Goth	168	2403	5	1
+Dil Sher Brohi	1045	2071	5	1

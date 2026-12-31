@@ -1,0 +1,8 @@
+Chubut
+Trelew	1751	695	7	0
+Rawson	1700	894	7	0
+Puerto Pirámides	2428	1716	4	0
+Puerto Madryn	2232	962	7	0
+Gaiman	1709	502	6	0
+Dolavón	1693	293	5	0
+Camarones	202	290	5	0

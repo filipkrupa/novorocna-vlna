@@ -1,0 +1,14 @@
+Mecca Region	Medina Region
+Turabah	214	2633	7	0
+Rābigh	1799	35	7	0
+Makkah	427	826	9	0
+Mahd adh Dhahab	2500	1884	7	1
+Khulayş	1156	320	7	0
+Jeddah	490	186	9	0
+Ta’if	270	1416	9	0
+Al Jumūm	620	697	7	0
+Thuwal	1283	112	7	0
+Al Muwayh	1433	2758	6	0
+Al Hadā	359	1280	6	0
+Ash Shafā	73	1318	7	0
+King Abdullah City	1446	125	6	0

@@ -1,0 +1,7 @@
+Amapá
+Serra do Navio	896	1998	6	0
+Porto Grande	713	2587	7	0
+Macapá	39	2934	8	0
+Ferreira Gomes	858	2820	6	0
+Pedra Branca do Amapari	778	2056	6	0
+Portuário do Igarapé da Fortaleza	51	2874	6	0

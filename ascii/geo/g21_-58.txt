@@ -1,0 +1,4 @@
+Alaska	Chukotka
+Provideniya	1423	774	5	1
+Lorino	2503	2296	5	1
+Gambell	779	2265	4	0

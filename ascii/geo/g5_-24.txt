@@ -1,0 +1,5 @@
+Barahona Province	Pedernales Province
+Paraíso	2992	835	6	0
+Oviedo	2801	599	5	1
+Juancho	2858	707	5	1
+Enriquillo	2900	767	6	0

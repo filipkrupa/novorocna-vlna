@@ -1,0 +1,60 @@
+Bolikhamsai	Bueng Kan	Houaphan	Luang Prabang Province	Nghệ An Province	Nong Khai	Oudômxai	Sơn La Province	Thanh Hóa Province	Vientiane	Xaisomboun	Xiangkhoang
+Ban Xamtai	1990	2635	6	2
+Xam Nua	2416	2045	7	2
+Ban Sôp-Hao	2562	2448	5	2
+Pakkading	325	1994	5	0
+Ban Khangviang	1586	1301	5	11
+Ban Muang-Èt	2815	2004	5	2
+Ban Muanggnut	2403	1754	5	2
+Muang Xon	2461	1347	6	2
+Ban Xiang-Ngeun	1759	182	0	3
+Vang Vieng	924	448	7	9
+Muang Phônsavan	1449	1192	7	11
+Muang Phôn-Hông	495	415	6	9
+Pakxan	394	1661	7	0
+Muang Mok	910	2006	0	11
+Ban Pakla	2869	112	0	6
+Muang Kasi	1229	253	0	9
+Luang Prabang	1893	153	7	3
+Muang Khamkeut	226	2731	0	0
+Ban Hatxao	2571	611	5	3
+Borikhan	563	1727	6	0
+Ban Vangluang	572	1035	5	10
+Ban Vang-An	937	1682	4	10
+Ban Pahang	2723	2487	4	2
+Ban Nambak	2627	453	5	3
+Ban Nahin	243	2213	5	0
+Ban Lak Xao	194	2971	6	0
+Ban Khonxana	927	1701	4	10
+Viangxai	2407	2224	0	2
+Huameung	2149	1859	0	2
+Viengxay	2342	2345	0	2
+Xamtay	1945	2517	0	2
+Viengthong	2328	1409	0	2
+Ban Deer	2299	2608	4	2
+Ban Dansavan	441	560	5	9
+Mai	484	680	4	9
+Donesayoudoom	622	642	4	9
+Fao Rai	18	1304	0	5
+So Phisai	77	1443	0	1
+Sangkhom	64	274	6	5
+Phon Phisai	21	1077	0	5
+Phon Charoen	33	1167	6	5
+Pak Khat	306	1304	0	1
+Bueng Kan	363	1652	6	1
+Phon Charoen	31	1710	0	1
+Pakkhat	298	1307	0	5
+Phonphisai	21	1077	0	5
+Si Wilai	182	1748	0	1
+Rattanawapi	214	1180	0	5
+Bung Khla	302	1974	0	1
+Hòa Bình	1264	2472	0	4
+Kim Sơn	1604	2919	0	4
+Mường Lát	2529	2601	0	8
+Mộc Châu	2852	2622	0	7
+Mường Xén	1398	2152	0	4
+Con Cuông	1050	2881	0	4
+Quan Sơn	2259	2945	0	8
+Bản Na Hỷ	1564	2535	6	4
+Thái Hòa	920	2974	7	4
+Na Mèo	2292	2647	6	8

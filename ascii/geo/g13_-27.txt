@@ -1,0 +1,715 @@
+Maryland	Ohio	Pennsylvania	Virginia	West Virginia
+McCoole	446	2028	4	0
+Bel Air	573	2150	5	0
+Bowling Green	624	2196	5	0
+Bowmans Addition	692	2252	4	0
+Cresaptown	593	2167	6	0
+Cumberland	653	2237	7	0
+Eckhart Mines	653	2103	5	0
+Ellerslie	721	2226	4	0
+Finzel	715	2055	4	0
+Frostburg	658	2072	6	0
+Grantsville	695	1849	5	0
+Hancock	699	2820	5	0
+La Vale	656	2189	5	0
+Loch Lynn Heights	393	1627	4	0
+Lonaconing	566	2020	5	0
+Mount Savage	696	2120	5	0
+Mountain Lake Park	398	1618	5	0
+Oakland	408	1593	5	0
+Potomac Park	612	2194	5	0
+Rawlings	535	2117	4	0
+Westernport	485	1955	5	0
+Powhatan Point	860	185	5	1
+Sardis	623	87	4	1
+Shadyside	971	249	5	1
+Allison	989	1135	4	2
+Berlin	921	2042	5	2
+Bobtown	761	1019	5	2
+Confluence	813	1643	5	2
+Crucible	948	1035	5	2
+Dunbar	978	1386	5	2
+Dry Tavern	939	988	4	2
+East Uniontown	900	1302	5	2
+Fairchance	825	1246	5	2
+Fairdale	887	1032	5	2
+Farmington	807	1434	5	2
+Hopwood	877	1298	5	2
+Hyndman	823	2282	5	2
+Lemont Furnace	914	1330	5	2
+Luzerne	999	1037	5	2
+Masontown	847	1100	5	2
+Mather	935	926	5	2
+Meyersdale	814	1975	5	2
+Milford	953	1896	5	2
+Millsboro	987	1006	4	2
+Morrisville	895	838	5	2
+Mount Morris	733	932	5	2
+Nemacolin	878	1075	5	2
+New Salem	924	1164	4	2
+Oliver	919	1282	5	2
+Point Marion	739	1101	5	2
+Republic	963	1123	5	2
+Rockwood	916	1848	5	2
+Salisbury	753	1919	4	2
+Smithfield	803	1192	5	2
+Smock	998	1217	4	2
+South Connellsville	997	1414	5	2
+South Uniontown	893	1253	5	2
+Uniontown	900	1284	6	2
+Waynesburg	896	821	6	2
+Boyce	93	2941	4	3
+Middletown	28	2719	5	3
+Shawnee Land	191	2654	5	3
+Stephens City	83	2782	5	3
+Winchester	186	2837	7	3
+Anmoore	257	708	5	4
+Augusta	295	2362	6	4
+Barrackville	504	833	5	4
+Belington	25	1064	5	4
+Berkeley Springs	625	2775	5	4
+Bethlehem	392	719	5	4
+Bridgeport	286	744	6	4
+Brookhaven	612	1095	6	4
+Cameron	827	434	5	4
+Cassville	666	936	4	4
+Cheat Lake	672	1147	6	4
+Clarksburg	281	655	6	4
+Colfax	435	868	5	4
+Davis	129	1535	4	4
+Despard	289	694	5	4
+Enterprise	421	722	5	4
+Fairmont	485	857	6	4
+Fort Ashby	503	2231	5	4
+Glendale	949	246	5	4
+Grafton	341	981	6	4
+Grant Town	558	818	4	4
+Granville	646	1013	5	4
+Hepzibah	333	665	4	4
+Idamay	497	743	4	4
+Inwood	358	2960	5	4
+Keyser	441	2026	6	4
+Kingwood	472	1317	5	4
+Lumberport	374	652	5	4
+Mannington	531	657	5	4
+Maryland Junction	633	2216	5	4
+Masontown	552	1202	4	4
+McMechen	988	269	5	4
+Middlebourne	492	96	5	4
+Monongah	463	782	5	4
+Moorefield	62	2031	5	4
+Morgantown	630	1044	7	4
+Moundsville	920	257	6	4
+New Martinsville	645	142	6	4
+Nutter Fort	263	680	5	4
+Paden City	603	63	5	4
+Parsons	96	1319	5	4
+Paw Paw	549	847	4	4
+Pennsboro	285	32	5	4
+Philippi	152	960	5	4
+Piedmont	480	1952	5	4
+Pine Grove	566	321	4	4
+Pleasant Valley	455	858	5	4
+Reedsville	511	1202	4	4
+Ridgeley	641	2226	4	4
+Rivesville	530	883	5	4
+Romney	342	2243	5	4
+Rowlesburg	348	1329	4	4
+Salem	283	441	5	4
+Shinnston	396	700	5	4
+Sistersville	564	4	5	4
+Star City	658	1014	5	4
+Stonewood	251	688	5	4
+Terra Alta	446	1454	5	4
+Thomas	149	1502	4	4
+West Union	296	223	5	4
+Weston	38	533	6	4
+Westover	635	1030	6	4
+White Hall	421	817	4	4
+Wiley Ford	615	2225	5	4
+West Milford	201	596	4	4
+Carnegie	1409	917	6	2
+Adena	1219	127	5	1
+Andover	2607	428	5	1
+Ashtabula	2865	210	6	1
+Austinburg	2772	145	4	1
+Austintown	2102	235	7	1
+Bellaire	1016	258	6	1
+Beloit	1923	6	5	1
+Bergholz	1520	116	4	1
+Boardman	2024	337	7	1
+Bolindale	2207	222	5	1
+Bridgeport	1070	260	5	1
+Brilliant	1265	374	5	1
+Brookfield Center	2241	442	5	1
+Brookside	1071	239	4	1
+Cadiz	1273	3	5	1
+Calcutta	1673	424	6	1
+Campbell	2078	401	6	1
+Canfield	2025	239	6	1
+Churchill	2162	335	5	1
+Columbiana	1888	306	6	1
+Conneaut	2948	446	6	1
+Cortland	2330	275	6	1
+Craig Beach	2117	17	5	1
+Dillonvale	1196	225	4	1
+East Liverpool	1619	423	6	1
+East Palestine	1834	460	6	1
+Edgewood	2873	227	6	1
+Geneva	2805	52	6	1
+Geneva-on-the-Lake	2859	46	5	1
+Girard	2154	299	6	1
+Glenmoor	1666	377	5	1
+Hilltop	2164	263	4	1
+Hopedale	1325	99	5	1
+Howland Center	2251	255	6	1
+Hubbard	2156	431	6	1
+Jefferson	2739	230	5	1
+La Croft	1646	402	5	1
+Lansing	1076	210	4	1
+Leavittsburg	2248	123	5	1
+Leetonia	1877	245	5	1
+Lisbon	1772	232	5	1
+Lordstown	2166	142	5	1
+Lowellville	2035	464	5	1
+Martins Ferry	1096	275	6	1
+Masury	2211	462	5	1
+McDonald	2164	276	5	1
+McKinley Heights	2184	283	5	1
+Mineral Ridge	2140	231	6	1
+Mingo Junction	1322	390	5	1
+Morgandale	2266	217	5	1
+Neffs	1027	185	5	1
+New Middletown	1961	442	5	1
+New Waterford	1845	385	5	1
+Newton Falls	2188	22	6	1
+Niles	2183	235	6	1
+North Kingsville	2906	310	5	1
+Orwell	2535	132	5	1
+Poland	2024	385	5	1
+Roaming Shores	2643	177	5	1
+Rock Creek	2660	139	4	1
+Saint Clairsville	1081	100	6	1
+Salem	1901	143	6	1
+Salineville	1623	162	5	1
+Smithfield	1271	219	5	1
+South Canal	2177	13	5	1
+Steubenville	1370	366	6	1
+Struthers	2053	392	6	1
+Tiltonsville	1167	300	5	1
+Toronto	1464	399	6	1
+Washingtonville	1900	236	5	1
+Warren	2238	182	7	1
+Wellsville	1603	351	5	1
+West Hill	2233	481	5	1
+Wintersville	1375	296	6	1
+Wolfhurst	1069	216	5	1
+Yorkville	1155	290	5	1
+Youngstown	2100	350	7	1
+Acme	1127	1571	6	2
+Albion	2891	634	5	2
+Albion	1959	2053	5	2
+Aliquippa	1637	760	6	2
+Allenport	1098	1151	4	2
+Allison Park	1560	1041	7	2
+Altoona	1519	2605	7	2
+Ambridge	1589	775	6	2
+Apollo	1581	1434	5	2
+Arnold	1580	1233	6	2
+Aspinwall	1491	1095	5	2
+Austin	2631	2909	4	2
+Avalon	1501	932	6	2
+Avella	1275	539	5	2
+Avonmore	1529	1539	5	2
+Baden	1635	772	6	2
+Baidland	1195	1029	5	2
+Bairdford	1631	1119	4	2
+Bakerstown	1651	1064	5	2
+Baldwin	1338	1021	7	2
+Barnesboro	1663	2220	5	2
+Bear Rocks	1123	1538	5	2
+Beaver	1695	695	6	2
+Beaver Falls	1752	681	6	2
+Beaverdale	1322	2303	5	2
+Bedford	1019	2496	5	2
+Bell Acres	1590	834	5	2
+Belle Vernon	1125	1134	5	2
+Bellevue	1494	948	6	2
+Bellwood	1597	2667	5	2
+Belmont	1287	2111	5	2
+Ben Avon	1508	917	5	2
+Bentleyville	1117	992	5	2
+Bessemer	1975	506	5	2
+Bethel Park	1328	960	7	2
+Big Beaver	1825	637	5	2
+Big Run	1967	2122	4	2
+Black Lick	1472	1813	5	2
+Blairsville	1431	1739	5	2
+Blawnox	1493	1139	5	2
+Bloomfield	1461	1049	5	2
+Boston	1312	1177	4	2
+Boswell	1161	1971	5	2
+Brackenridge	1608	1259	5	2
+Braddock	1403	1132	5	2
+Braddock Hills	1417	1135	5	2
+Bradenville	1321	1660	4	2
+Bradford	2956	2356	6	2
+Bradford Woods	1638	918	5	2
+Brentwood	1371	1025	6	2
+Bridgeville	1356	890	6	2
+Bridgewater	1705	699	4	2
+Brockway	2249	2201	5	2
+Brookville	2161	1917	6	2
+Brownstown	1335	2062	4	2
+Brownsville	1024	1116	5	2
+Bruin	2055	1273	4	2
+Bryn Mawr	1304	913	6	2
+Burgettstown	1382	607	5	2
+Butler	1861	1105	6	2
+Cairnbrook	1119	2182	4	2
+California	1066	1108	6	2
+Calumet	1211	1515	5	2
+Cambridge Springs	2804	944	5	2
+Canadohta Lake	2814	1165	4	2
+Canonsburg	1263	813	6	2
+Carrolltown	1603	2291	5	2
+Castle Shannon	1365	978	6	2
+Centerville	1045	1024	5	2
+Central City	1111	2198	5	2
+Chalfant	1409	1161	5	2
+Charleroi	1138	1102	6	2
+Chester Hill	1890	2772	5	2
+Cheswick	1542	1201	5	2
+Chevy Chase Heights	1637	1856	5	2
+Chicora	1948	1257	5	2
+Churchill	1438	1157	5	2
+Clairton	1292	1118	6	2
+Clarion	2215	1615	6	2
+Clark	2286	572	4	2
+Claysburg	1297	2550	5	2
+Claysville	1118	590	5	2
+Clearfield	2027	2561	6	2
+Clymer	1668	1988	5	2
+Coalport	1748	2466	4	2
+Cochranton	2520	952	5	2
+Cokeburg	1101	933	4	2
+Collinsburg	1224	1232	5	2
+Columbus	2941	1418	5	2
+Colver	1543	2212	5	2
+Conemaugh	1326	2103	5	2
+Conneaut Lake	2603	695	4	2
+Conneautville	2758	632	5	2
+Connellsville	1018	1411	6	2
+Connoquenessing	1818	986	4	2
+Conway	1660	761	5	2
+Coraopolis	1518	833	6	2
+Corry	2920	1360	6	2
+Coudersport	2775	2979	5	2
+Crafton	1435	934	6	2
+Cranesville	2905	656	4	2
+Cresson	1460	2408	5	2
+Curtisville	1642	1149	5	2
+Curwensville	1976	2475	5	2
+Dale	1313	2096	5	2
+Davidsville	1227	2064	5	2
+Dayton	1880	1758	4	2
+Deemston	1026	970	4	2
+Delmont	1413	1430	5	2
+Derry	1334	1700	5	2
+Donora	1173	1142	6	2
+Dormont	1396	967	6	2
+Dravosburg	1351	1114	5	2
+DuBois	2119	2240	6	2
+Duncansville	1423	2566	5	2
+Duquesne	1381	1140	6	2
+Earlston	1006	2630	5	2
+East Brady	1986	1387	5	2
+East Butler	1878	1154	4	2
+East Conemaugh	1349	2116	5	2
+East Freedom	1358	2570	5	2
+East McKeesport	1383	1194	5	2
+East Pittsburgh	1396	1161	5	2
+East Rochester	1700	732	4	2
+East Vandergrift	1598	1439	4	2
+East Washington	1174	762	5	2
+Ebensburg	1485	2275	5	2
+Economy	1600	775	6	2
+Edgewood	1432	1119	5	2
+Edgeworth	1551	807	5	2
+Edinboro	2874	868	6	2
+Eighty Four	1182	867	4	2
+Eldred	2958	2615	5	2
+Elizabeth	1269	1110	5	2
+Elim	1298	2057	6	2
+Ellsworth	1112	983	5	2
+Ellport	1864	741	5	2
+Ellwood City	1862	714	6	2
+Emlenton	2177	1292	4	2
+Emporium	2511	2765	5	2
+Emsworth	1510	906	5	2
+Enlow	1454	767	5	2
+Etna	1504	1051	5	2
+Evans City	1769	937	5	2
+Everett	1011	2627	5	2
+Everson	1091	1412	5	2
+Export	1418	1374	5	2
+Fairfield	1013	929	4	2
+Fairhope	1114	1160	5	2
+Falls Creek	2145	2196	5	2
+Farrell	2212	503	6	2
+Fayette City	1100	1159	4	2
+Fellsburg	1183	1176	5	2
+Ferndale	1289	2085	5	2
+Fernway	1695	869	6	2
+Foot of Ten	1416	2545	4	2
+Ford City	1772	1470	5	2
+Forest Hills	1420	1150	6	2
+Foster Brook	2975	2383	5	2
+Fox Chapel	1513	1120	6	2
+Fox Run	1702	917	5	2
+Franklin	2398	1169	6	2
+Franklin Park	1583	912	6	2
+Fredericksburg	2646	823	5	2
+Freedom	1686	748	5	2
+Freeport	1674	1315	5	2
+Friedens	1050	2002	5	2
+Frizzleburg	2076	545	4	2
+Gallitzin	1482	2448	5	2
+Gastonville	1257	1004	5	2
+Geistown	1291	2131	5	2
+Gibsonia	1630	1031	5	2
+Glassport	1325	1108	6	2
+Glenshaw	1533	1032	6	2
+Grapeville	1325	1394	4	2
+Grassflat	2003	2886	4	2
+Grazierville	1654	2735	4	2
+Green Tree	1412	954	6	2
+Greenock	1312	1193	5	2
+Greenville	2404	609	6	2
+Greensburg	1301	1461	6	2
+Greenwood	1536	2642	5	2
+Grove City	2158	911	6	2
+Harmony	1801	873	5	2
+Harrisville	2137	991	5	2
+Harwick	1557	1195	5	2
+Hastings	1665	2288	5	2
+Hasson Heights	2449	1323	5	2
+Hawk Run	1924	2794	4	2
+Heilwood	1621	2085	4	2
+Heidelberg	1392	909	5	2
+Herminie	1263	1282	5	2
+Hermitage	2233	551	6	2
+Hickory	1299	691	5	2
+Hiller	1010	1099	5	2
+Hollidaysburg	1427	2611	6	2
+Homer City	1543	1838	5	2
+Homestead	1406	1088	5	2
+Hooversville	1147	2088	4	2
+Hostetter	1266	1602	5	2
+Houston	1246	789	5	2
+Houtzdale	1825	2649	5	2
+Huntingdon	1485	2990	6	2
+Hyde	2003	2537	5	2
+Hydetown	2653	1273	4	2
+Imperial	1450	755	5	2
+Indiana	1621	1847	6	2
+Industry	1645	584	5	2
+Ingram	1446	932	5	2
+Industry	1265	1208	5	2
+Irvona	1775	2447	4	2
+Irwin	1325	1299	6	2
+Jacksonville	1541	1718	4	2
+Jamestown	2485	562	4	2
+Jeannette	1328	1385	6	2
+Jefferson Hills	1291	1068	6	2
+Jennerstown	1160	1934	4	2
+Jerome	1209	2016	5	2
+Joffre	1379	640	4	2
+Johnsonburg	2491	2325	5	2
+Johnsonburg	1886	2122	5	2
+Johnstown	1327	2078	7	2
+Kane	2663	2189	5	2
+Kersey	2362	2404	5	2
+Kittanning	1816	1478	6	2
+Knox	2235	1463	5	2
+Koppel	1834	678	5	2
+Lakemont	1466	2608	5	2
+Langeloth	1365	586	4	2
+Latrobe	1321	1621	6	2
+Lawrence	1306	879	4	2
+Lawrenceville	1468	1039	4	2
+Lawson Heights	1292	1611	5	2
+Leechburg	1627	1394	5	2
+Leetsdale	1563	792	5	2
+Lenape Heights	1764	1479	5	2
+Level Green	1393	1280	6	2
+Lewis Run	2871	2339	4	2
+Liberty	1325	1144	5	2
+Ligonier	1243	1762	5	2
+Lilly	1426	2380	5	2
+Lincoln	1319	1145	5	2
+Linesville	2656	576	5	2
+Lorain	1299	2108	5	2
+Loretto	1503	2370	5	2
+Lower Burrell	1553	1243	6	2
+Loyalhanna	1323	1638	5	2
+Lucerne Mines	1559	1849	5	2
+Mammoth	1201	1537	4	2
+Manor	1334	1330	5	2
+Maple Glen	1016	1023	6	2
+Marianne	2246	1571	5	2
+Marienville	2469	1877	5	2
+Mars	1696	988	5	2
+Martinsburg	1311	2676	5	2
+Mayfield	1136	1402	5	2
+McConnellstown	1453	2918	5	2
+McDonald	1371	765	5	2
+McGovern	1229	784	5	2
+McKees Rocks	1466	934	6	2
+McKeesport	1348	1136	7	2
+McMurray	1278	916	6	2
+Meadow Lands	1219	779	5	2
+Meadowood	1842	1106	5	2
+Meadville	2641	849	6	2
+Mercer	2227	760	5	2
+Meridian	1848	1038	6	2
+Midland	1633	554	5	2
+Midland	1259	782	5	2
+Midway	1369	707	5	2
+Millvale	1480	1022	5	2
+Millville	2017	1699	5	2
+Millwood	1353	1722	4	2
+Monaca	1687	729	6	2
+Monessen	1148	1112	6	2
+Monongahela	1203	1074	6	2
+Monroeville	1421	1212	7	2
+Morrisdale	1949	2775	5	2
+Mount Jewett	2726	2362	5	2
+Mount Lebanon	1355	951	7	2
+Mount Oliver	1414	1012	5	2
+Mount Pleasant	1149	1459	6	2
+Munhall	1392	1100	6	2
+Mundys Corner	1445	2159	5	2
+Murrysville	1428	1302	7	2
+Muse	1293	800	5	2
+Nanty Glo	1472	2167	5	2
+Natrona Heights	1623	1270	6	2
+New Alexandria	1399	1578	4	2
+New Beaver	1876	629	5	2
+New Bedford	2097	495	5	2
+New Bethlehem	2002	1669	5	2
+New Brighton	1730	690	6	2
+New Castle	2004	653	7	2
+New Eagle	1208	1053	5	2
+New Florence	1380	1925	4	2
+New Kensington	1570	1235	6	2
+New Salem	1988	1756	4	2
+New Stanton	1219	1391	5	2
+New Wilmington	2122	667	5	2
+Newell	1076	1102	4	2
+Nixon	1783	1070	5	2
+Noblestown	1391	801	4	2
+North Apollo	1596	1444	5	2
+North Belle Vernon	1129	1132	5	2
+North Braddock	1399	1159	6	2
+North Charleroi	1151	1092	5	2
+North Irwin	1338	1287	5	2
+North Philipsburg	1908	2792	4	2
+North Versailles	1380	1191	6	2
+North Warren	2874	1848	5	2
+Northern Cambria	1659	2218	5	2
+Norvelt	1208	1502	5	2
+Oak Hills	1825	1087	5	2
+Oakdale	1398	814	5	2
+Oakland	1306	2112	5	2
+Oakland	1990	630	5	2
+Oakmont	1522	1158	6	2
+Oakwood	2011	620	5	2
+Ohioville	1679	505	5	2
+Oil City	2434	1294	6	2
+Oklahoma	1581	1426	5	2
+Oklahoma	2114	2267	5	2
+Orchard Hills	1586	1469	5	2
+Osborne	1532	831	4	2
+Osceola Mills	1850	2729	5	2
+Paint	1244	2151	5	2
+Paris	1404	487	5	2
+Parker	2096	1317	5	2
+Patterson Heights	1740	671	4	2
+Patton	1634	2350	5	2
+Pennsbury Village	1428	899	4	2
+Perryopolis	1087	1249	5	2
+Philipsburg	1896	2779	5	2
+Pitcairn	1403	1222	5	2
+Pittsburgh	1441	1004	8	2
+Pleasant Hills	1336	1039	6	2
+Pleasant View	1611	1426	5	2
+Pleasantville	2592	1421	5	2
+Plum	1500	1251	7	2
+Plymptonville	2046	2554	5	2
+Polk	2367	1071	5	2
+Port Matilda	1800	2946	4	2
+Port Allegany	2811	2720	5	2
+Port Vue	1336	1130	6	2
+Portage	1389	2328	5	2
+Prospect	1905	954	5	2
+Punxsutawney	1944	2029	6	2
+Rankin	1413	1121	5	2
+Rennerdale	1398	859	5	2
+Reservoir	1407	2620	0	2
+Revloc	1492	2236	4	2
+Reynolds Heights	2345	606	5	2
+Reynoldsville	2097	2111	5	2
+Ridgway	2420	2271	6	2
+Rimersburg	2041	1497	5	2
+Roaring Spring	1336	2609	5	2
+Robinson	1404	1861	4	2
+Rochester	1702	714	5	2
+Roscoe	1080	1134	5	2
+Rossiter	1895	2069	4	2
+Roulette	2780	2846	5	2
+Rowes Run	1010	1183	4	2
+Rural Valley	1799	1686	5	2
+Russell	2941	1865	5	2
+Russellton	1611	1163	5	2
+Saegertown	2719	852	5	2
+Saint Marys	2428	2439	6	2
+Salix	1300	2235	5	2
+Saltsburg	1486	1549	5	2
+Sandy	2108	2229	5	2
+Sandy Lake	2349	918	4	2
+Sankertown	1470	2408	4	2
+Saxonburg	1754	1190	5	2
+Saxton	1215	2756	4	2
+Scalp Level	1250	2151	5	2
+Scottdale	1100	1413	6	2
+Seneca	2379	1296	5	2
+Seven Fields	1692	937	5	2
+Sewickley	1536	816	6	2
+Sewickley Heights	1557	837	5	2
+Sewickley Hills	1582	863	5	2
+Sharon	2233	507	6	2
+Sharpsburg	1495	1074	5	2
+Sharpsville	2259	528	6	2
+Sheffield	2704	1964	5	2
+Shiloh	2042	2709	6	2
+Shinglehouse	2964	2809	5	2
+Sligo	2109	1510	4	2
+Slippery Rock	2064	944	5	2
+Slovan	1359	610	4	2
+Smethport	2811	2555	5	2
+Somerset	1008	1922	6	2
+South Fork	1367	2209	5	2
+South Greensburg	1278	1455	5	2
+South New Castle	1978	655	4	2
+Southmont	1311	2061	5	2
+Southwest Greensburg	1291	1453	5	2
+Spangler	1643	2227	5	2
+Speers	1125	1120	5	2
+Spring Hill	1376	2330	5	2
+Springdale	1541	1216	5	2
+Starbrick	2840	1795	4	2
+Star Junction	1063	1236	4	2
+Stockdale	1083	1152	4	2
+Stoneboro	2339	895	5	2
+Stormstown	1793	2983	5	2
+Strattanville	2202	1672	4	2
+Sturgeon	1385	789	5	2
+Sugar Grove	2983	1661	4	2
+Sugarcreek	2421	1119	6	2
+Summerville	2116	1813	4	2
+Sutersville	1236	1201	4	2
+Swissvale	1424	1117	6	2
+Sykesville	2050	2178	5	2
+Tarentum	1601	1240	6	2
+Thompsonville	1291	892	5	2
+Tidioute	2685	1597	4	2
+Tionesta	2495	1544	4	2
+Tipton	1636	2704	5	2
+Titusville	2627	1326	6	2
+Trafford	1386	1241	5	2
+Treasure Lake	2173	2284	6	2
+Troy	1915	2784	5	2
+Turtle Creek	1406	1175	6	2
+Tyrone	1671	2761	6	2
+Union City	2900	1155	5	2
+Unionville	1941	1038	5	2
+Upper Saint Clair	1336	917	6	2
+Valencia	1675	1010	4	2
+Vandergrift	1603	1435	6	2
+Verona	1506	1157	5	2
+Versailles	1316	1169	5	2
+Vinco	1405	2144	5	2
+Wall	1394	1214	4	2
+Wampum	1888	662	4	2
+Warren	2844	1855	6	2
+Washington	1174	754	6	2
+Waterford	2943	1016	5	2
+Waterford	1255	1832	5	2
+Weedville	2277	2508	4	2
+West Alexander	1105	492	4	2
+West Brownsville	1024	1109	5	2
+West Decatur	1928	2722	4	2
+West Elizabeth	1271	1101	4	2
+West Hills	1824	1457	5	2
+West Homestead	1394	1088	5	2
+West Kittanning	1810	1471	5	2
+West Leechburg	1622	1387	5	2
+West Mayfield	1780	662	5	2
+West Middlesex	2174	547	5	2
+West Mifflin	1363	1134	7	2
+West Newton	1210	1233	5	2
+West Pittsburg	1933	637	5	2
+West View	1522	966	6	2
+Westmont	1316	2048	6	2
+Wexford	1626	944	7	2
+Wheatland	2201	502	4	2
+Whitaker	1398	1110	5	2
+White Oak	1338	1191	6	2
+Whitehall	1361	1009	6	2
+Wilkinsburg	1442	1118	6	2
+Williamsburg	1462	2800	5	2
+Wilmerding	1391	1190	5	2
+Wilson	1310	1109	6	2
+Windber	1240	2165	6	2
+Wolfdale	1193	712	5	2
+Woodland Heights	2410	1288	5	2
+Worthington	1838	1368	4	2
+Youngsville	2852	1681	5	2
+Youngwood	1240	1423	5	2
+Yukon	1213	1317	4	2
+Zelienople	1795	863	5	2
+Benwood	1018	266	5	4
+Bethany	1206	443	5	4
+Bethlehem	1044	309	5	4
+Chester	1613	437	5	4
+Clearview	1141	312	4	4
+Follansbee	1328	404	5	4
+Hooverson Heights	1325	422	5	4
+New Cumberland	1497	393	5	4
+Newell	1618	396	5	4
+Triadelphia	1053	372	5	4
+Weirton	1419	410	6	4
+Weirton Heights	1408	461	7	4
+Wellsburg	1272	390	5	4
+West Liberty	1170	406	5	4
+Wheeling	1064	279	7	4
+Carpendale	633	2216	5	4
+Carnot-Moon	1519	783	6	2
+Cecil-Bishop	1318	807	5	2
+Conneaut Lakeshore	2627	690	5	2
+New Castle Northwest	2022	643	5	2
+Pymatuning Central	2585	520	5	2
+Homeacre-Lyndora	1872	1079	6	2
+Kennedy Township	1478	897	6	2
+Leith-Hatfield	877	1269	5	2
+Lynnwood-Pricedale	1131	1149	5	2
+Shanor-Northvue	1910	1084	6	2
+South Park Township	1299	1006	6	2
+Wickerham Manor-Fisher	1177	1093	5	2
+Champion Heights	2290	154	6	1
+Vienna Center	2234	347	4	1
+Kinsman Center	2453	416	4	1
+Lake Arthur Estates	1961	846	4	2
+Lake Latonka	2290	819	5	2
+Cranberry Township	1685	893	7	2

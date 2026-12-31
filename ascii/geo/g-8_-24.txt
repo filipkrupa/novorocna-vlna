@@ -1,0 +1,7 @@
+Antofagasta
+Tocopilla	1908	1802	7	0
+Sierra Gorda	1109	2680	5	0
+María Elena	1656	2338	6	0
+Mejillones	900	1553	6	0
+Baquedano	666	2159	5	0
+Antofagasta	349	1602	8	0

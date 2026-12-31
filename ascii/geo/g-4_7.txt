@@ -1,0 +1,14 @@
+Lualaba	Lunda Sul	Moxico
+Muriege	2093	215	0	1
+Chiluage	2481	796	0	1
+Muconda	1408	318	6	1
+Luau	1293	1225	7	2
+Luacano	782	645	0	2
+Lóvua do Zambeze	444	2546	0	2
+Lago Dilolo	496	1015	0	2
+Nana Candundo	484	2016	0	2
+Cazombo	101	1902	7	2
+Cassai-Sul	1411	970	0	1
+Caianda	994	2531	0	2
+Tshilenge	1033	1900	8	0
+Mwene	2183	1870	8	0

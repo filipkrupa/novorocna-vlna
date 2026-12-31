@@ -1,0 +1,88 @@
+Colón	Guna Yala	Panamá	Panamá Oeste Province
+Viento Frío	583	1593	4	0
+Tubualá	510	1955	5	1
+Tocumen	89	1617	7	2
+Sardinilla	303	1364	0	0
+Santa Isabel	539	1804	4	0
+Santa Clara	34	1247	5	3
+San Miguelito	50	1529	8	2
+San Miguel	226	1745	4	2
+San Ignacio de Tupile	295	2845	5	1
+Salud	207	868	0	0
+Salamanca	336	1397	5	0
+Sabanitas	345	1195	6	0
+Río Rita	309	1209	5	0
+Gatún	289	1232	5	0
+Río Duque	261	1321	5	0
+Arco Iris	338	1108	0	0
+Quebrada Bonita Adentro	296	1294	5	0
+Puerto Pilón	363	1207	6	0
+Puerto Escondido	194	904	6	0
+Portobelo	553	1343	5	0
+Playón Chico	311	2767	5	1
+Playa Chiquita	566	1708	3	0
+Paso Blanco	128	1755	5	2
+Paraíso	33	1373	5	2
+Palmira	547	1785	4	0
+Palmas Bellas	228	915	5	0
+Palenque	574	1642	4	0
+Palenque	209	1323	4	0
+Pacora	83	1710	6	2
+Nuevo Vigía	244	1391	5	0
+Nuevo San Juan	226	1334	5	0
+Nuevo Emperador	3	1270	5	3
+Nuevo Chagres	240	917	4	0
+Nueva Providencia	263	1184	0	0
+Nombre de Dios	582	1532	5	0
+Narganá	444	2413	5	1
+Naranjal	133	1771	4	2
+Miramar	575	1664	4	0
+Miguel de La Borda	154	694	0	0
+Mendoza	16	1151	5	3
+María Chiquita	443	1247	5	0
+Margarita	326	1110	5	0
+Los Lotes	125	1709	5	2
+Las Margaritas	192	1913	6	2
+La Mesa	176	1728	5	2
+La Laguna	44	1161	4	3
+Lagarterita	79	1086	0	3
+La Encantada	97	807	0	0
+La Boca del Guásimo	58	669	0	0
+Juan Gil	181	1744	4	2
+Juan Díaz	41	1559	8	2
+Isla Tigre	432	2479	5	1
+Icantí	214	2317	4	2
+Gobea	168	746	0	0
+Gatuncillo	245	1354	6	0
+Puerto Lindo	605	1414	0	0
+Escobal	148	1036	5	0
+El Valle de La Unión	238	1340	5	0
+El Progreso	257	1885	6	2
+El Porvenir	553	2048	2	1
+El Guabo	85	916	4	0
+El Giral	245	1307	5	0
+Cuipo	80	946	0	0
+Cuango	569	1689	0	0
+Cristóbal	352	1096	5	0
+Colón	360	1100	7	0
+Coclé del Norte	75	428	4	0
+Chilibre	154	1380	7	2
+Chepo	170	1899	6	2
+Cerro Cama	28	1093	5	3
+Cerro Azul	157	1579	5	2
+Cativá	362	1168	7	0
+Cartí Sugtupu	471	2039	5	1
+Cañita	222	2105	4	2
+Calzada Larga	174	1437	5	2
+Cacique	612	1384	0	0
+Buena Vista	274	1304	6	0
+Boca de Río Indio	193	809	0	0
+Betania	12	1472	0	2
+La Arenosa	42	1050	4	3
+Alcalde Díaz	123	1443	7	2
+Ailigandí	228	2972	5	1
+Achiote	222	981	0	0
+Santa Rita Arriba	333	1208	5	0
+Nuevo Tonosí	556	1387	4	0
+San Antonio	173	1453	5	2
+Unión de Azuero	158	1832	5	2

@@ -1,0 +1,9 @@
+Karas Region	Northern Cape
+Oranjemund	1448	1427	6	0
+Noordoewer	1282	2621	5	0
+Rosh Pinah	2034	1761	6	0
+Aussenkehr	1637	2413	6	0
+Springbok	336	2887	6	1
+Port Nolloth	748	1870	0	1
+Nababeep	408	2786	6	1
+Alexander Bay	1404	1485	5	1

@@ -1,0 +1,13 @@
+Central	Chobe	Matabeleland North	North-East	North-West	Sowa Town	Zambezi Region
+Sua	950	2200	5	0
+Pandamatenga	2472	1627	5	4
+Nata	783	2183	6	0
+Mosetse	250	2650	5	0
+Kavimba	2925	583	4	1
+Kachikau	2843	504	5	1
+Gweta	817	1233	6	0
+Dukwe	417	2417	5	3
+Sowa	436	2224	5	5
+Linyanti	2928	16	5	6
+Hwange	2636	2499	7	2
+Dete	2383	2867	5	2

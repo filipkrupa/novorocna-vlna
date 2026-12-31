@@ -1,0 +1,8 @@
+Ghardaia	Ouargla
+Rouissat	1924	2350	7	1
+Ouargla	1949	2325	8	1
+Metlili Chaamba	2267	633	7	0
+Guerara	2792	1499	7	0
+Ghardaïa	2491	673	8	0
+El Hadjira	2613	2513	7	1
+Berriane	2826	767	7	0

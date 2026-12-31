@@ -1,0 +1,93 @@
+Cordoba	Entre Rios	Santa Fe
+Villa Urquiza	1352	2625	5	1
+Villa Trinidad	2785	1124	5	2
+Villa Concepción del Tío	1678	186	5	0
+Victoria	382	2845	7	1
+Viale	1132	2992	6	1
+Umberto I	2132	1652	6	2
+Totoras	415	1832	6	2
+Sunchales	2055	1440	6	2
+Suardi	2466	1040	6	2
+Seguí	1044	2872	5	1
+Saturnino María Laspiur	1297	517	5	0
+Sastre	1233	1171	6	2
+Santo Tomé	1337	2235	7	2
+Santa Rosa de Calchines	1579	2667	6	2
+Santa Fe	1351	2291	8	2
+San Lorenzo	257	2264	0	2
+San Justo	2210	2407	7	2
+San José del Rincón	1396	2432	6	2
+San Jorge	1103	1140	6	2
+San Guillermo	2641	1083	6	2
+San Francisco	1575	916	7	0
+San Cristóbal	2690	1765	6	2
+San Carlos Centro	1271	1908	6	2
+San Benito	1217	2561	6	1
+San Antonio de Litín	786	369	5	0
+Rosario	53	2361	9	2
+Roldán	102	2093	6	2
+Recreo	1509	2267	6	2
+Rafaela	1747	1509	7	2
+Pozo del Molle	979	81	6	0
+Porteña	1986	938	6	0
+Pérez	2	2232	7	2
+Paraná	1267	2471	8	1
+Oro Verde	1175	2484	5	1
+Ordoñez	159	134	5	0
+Noetinger	634	693	6	0
+Morteros	2289	993	7	0
+Morrison	405	165	5	0
+Monte Vera	1482	2322	6	2
+Monte Buey	84	544	6	0
+Miramar	2085	325	5	0
+Marull	2006	175	5	0
+Marcos Juárez	302	893	7	0
+Los Surgentes	15	978	5	0
+Leones	342	702	6	0
+Las Varillas	1130	280	6	0
+Las Varas	1197	383	5	0
+Las Rosas	525	1423	6	2
+Las Parejas	315	1484	6	2
+La Para	2108	1	5	0
+Laguna Paiva	1693	2339	6	2
+La Francia	1594	367	5	0
+Justiniano Posse	117	320	6	0
+Inriville	56	770	6	0
+Hersilia	2996	1161	5	2
+Hernández	663	2969	5	1
+Helvecia	1899	2912	0	2
+Granadero Baigorria	143	2282	7	2
+Candioti	1599	2252	5	2
+General Roca	269	1084	5	0
+General Ramírez	823	2798	6	1
+Gálvez	970	1779	6	2
+Funes	84	2190	6	2
+Freyre	1835	904	6	0
+Fray Luis A. Beltrán	209	2272	6	2
+Franck	1413	2061	6	2
+Esperanza	1550	2068	7	2
+El Trébol	801	1298	6	2
+El Tío	1615	172	5	0
+El Arañado	1257	110	5	0
+Diamante	933	2357	7	1
+Devoto	1598	694	6	0
+Crespo	969	2694	6	1
+Coronda	1026	2081	6	2
+Colonia San Bartolomé	1472	276	5	0
+Colonia La Brava	2555	2860	4	2
+Cintra	694	348	5	0
+Carcarañá	143	1849	6	2
+Capitán Bermúdez	177	2281	7	2
+Cañada de Gómez	180	1605	7	2
+Brinkmann	2133	957	6	0
+Bell Ville	370	311	7	0
+Balnearia	1987	335	6	0
+Arrufo	2767	1272	5	2
+Armstrong	215	1397	6	2
+Aranguren	757	2839	5	1
+Altos de Chipión	2043	662	5	0
+Alto Alegre	655	117	5	0
+Alicia	1061	536	5	0
+Bella Italia	1718	1589	5	2
+Arroyo Leyes	1428	2469	6	2
+Ángel Gallardo	1439	2323	5	2

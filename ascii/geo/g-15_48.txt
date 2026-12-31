@@ -1,0 +1,6 @@
+Tasmania
+West Strahan	2848	1317	4	0
+Strahan	2848	1327	5	0
+Queenstown	2919	1556	5	0
+Glen Huon	1967	2967	4	0
+Geeveston	1837	2925	5	0

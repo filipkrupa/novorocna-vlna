@@ -1,0 +1,7 @@
+North Sulawesi
+Rainis	1233	867	0	0
+Miangas	2551	579	5	0
+Mangaran	815	747	0	0
+Lirung	937	696	0	0
+Essang	1458	732	0	0
+Beo	1227	792	0	0

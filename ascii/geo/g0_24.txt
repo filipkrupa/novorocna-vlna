@@ -1,0 +1,15 @@
+Dhaalu Atholhu	Gaafu Alif Atoll	Gaafu Dhaalu Atoll	Laamu	Meemu Atholhu	Thaa Atholhu
+Kudahuvadhoo	2671	894	5	0
+Viligili	759	1433	5	1
+Thinadhoo	531	1000	6	2
+Hithadhoo	1797	1388	4	3
+Muli	2922	1581	5	4
+Veymandoo	2188	1096	5	5
+Fonadhoo	1832	1503	5	3
+Buruni	2559	1107	4	0
+Vilufushi	2503	1309	5	5
+Madifushi	2356	1355	5	5
+Diyamigili	2340	1339	5	5
+Guraidhoo	2325	1318	5	5
+Gadhdhoo	290	1457	0	2
+Vaadhoo	227	1273	5	2

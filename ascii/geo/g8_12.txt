@@ -1,0 +1,5 @@
+Medina Region	Tabuk Region
+Yanbu	90	2062	8	0
+Umluj	1021	1269	7	1
+Al Wajh	2231	465	7	1
+Al-`Ula	2609	1923	7	0

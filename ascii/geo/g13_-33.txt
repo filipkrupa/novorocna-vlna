@@ -1,0 +1,148 @@
+Kansas	Nebraska
+Alma	17	2711	5	0
+Belleville	824	1367	5	0
+Beloit	456	894	6	0
+Bennington	31	1406	4	0
+Blue Rapids	682	2340	5	0
+Centralia	726	2873	4	0
+Clay Center	377	1875	6	0
+Clifton	567	1721	4	0
+Clyde	591	1601	4	0
+Concordia	571	1337	6	0
+Downs	499	458	5	0
+Frankfort	706	2583	4	0
+Grandview Plaza	29	2211	5	0
+Hanover	894	2121	4	0
+Junction City	29	2169	7	0
+Lincoln	41	855	5	0
+Manhattan	184	2428	7	0
+Mankato	787	790	5	0
+Maple Hill	85	2972	4	0
+Marysville	841	2353	5	0
+Milford	168	2087	4	0
+Miltonvale	348	1554	4	0
+Minneapolis	122	1293	5	0
+Ogden	111	2294	5	0
+Onaga	489	2830	4	0
+Osborne	439	304	5	0
+Riley	299	2169	5	0
+Saint George	191	2580	4	0
+Saint Marys	194	2929	5	0
+Seneca	834	2936	5	0
+Smith Center	779	215	5	0
+Wakefield	213	1994	5	0
+Wamego	202	2695	6	0
+Washington	818	1949	5	0
+Waterville	691	2252	4	0
+Westmoreland	394	2586	5	0
+Saint Edward	2570	1134	4	1
+Shelby	2192	1575	4	1
+Adams	1459	2490	4	1
+Albion	2691	996	5	1
+Arlington	2453	2649	5	1
+Ashland	2039	2632	5	1
+Aurora	1867	996	6	1
+Bartlett	2885	448	3	1
+Battle Creek	2999	1402	5	1
+Beatrice	1268	2253	6	1
+Beemer	2930	2188	4	1
+Bennet	1680	2494	5	1
+Bennington	2365	2842	5	1
+Blair	2544	2875	6	1
+Blue Hill	1333	551	5	1
+Cairo	2001	392	5	1
+Cedar Bluffs	2397	2389	4	1
+Central City	2116	998	5	1
+Ceresco	2057	2355	5	1
+Chalco	2184	2850	6	1
+Clarkson	2727	1878	4	1
+Clay Center	1522	945	5	1
+Columbus	2430	1632	7	1
+Crete	1628	2039	6	1
+David City	2253	1870	5	1
+De Witt	1394	2077	4	1
+Deshler	1141	1277	5	1
+Dodge	2721	2117	4	1
+Doniphan	1772	630	5	1
+Dorchester	1647	1887	4	1
+Eagle	1817	2570	5	1
+Elgin	2983	916	4	1
+Elkhorn	2345	2744	6	1
+Elmwood	1842	2706	4	1
+Exeter	1644	1550	4	1
+Fairbury	1137	1819	6	1
+Fairmont	1637	1415	4	1
+Firth	1532	2394	4	1
+Fort Calhoun	2456	2974	5	1
+Franklin	1096	47	5	1
+Fremont	2433	2502	7	1
+Friend	1654	1714	5	1
+Fullerton	2363	1031	5	1
+Geneva	1527	1404	5	1
+Genoa	2449	1269	5	1
+Gibbon	1748	155	5	1
+Grand Island	1925	658	7	1
+Greeley	2549	469	4	1
+Greenwood	1963	2559	4	1
+Gretna	2141	2760	6	1
+Harvard	1619	903	5	1
+Hastings	1586	612	7	1
+Hebron	1166	1414	5	1
+Henderson	1780	1188	5	1
+Hickman	1620	2371	5	1
+Hooper	2611	2452	5	1
+Howells	2725	1997	4	1
+Humphrey	2692	1516	5	1
+Juniata	1590	494	5	1
+Kenesaw	1621	342	5	1
+La Vista	2184	2969	6	1
+Lincoln	1800	2333	8	1
+Louisville	1998	2838	5	1
+Loup City	2276	33	5	1
+Lyons	2937	2523	5	1
+Madison	2828	1545	5	1
+Mead	2228	2512	4	1
+Milford	1774	1949	5	1
+Minden	1499	52	5	1
+Nelson	1202	932	4	1
+Newman Grove	2750	1225	5	1
+North Bend	2462	2220	5	1
+Oakland	2836	2533	5	1
+Ord	2603	74	5	1
+Osceola	2180	1452	5	1
+Palmyra	1704	2612	4	1
+Papillion	2154	2958	7	1
+Pawnee City	1108	2846	5	1
+Ralston	2205	2957	6	1
+Ravenna	2026	87	5	1
+Red Cloud	1089	481	5	1
+Saint Paul	2215	542	5	1
+Schuyler	2447	1941	6	1
+Scribner	2667	2334	5	1
+Seward	1907	1901	6	1
+Shelton	1779	269	5	1
+Springfield	2082	2866	5	1
+Stanton	2950	1776	5	1
+Stromsburg	2114	1401	5	1
+Superior	1021	930	5	1
+Sutton	1606	1141	5	1
+Syracuse	1657	2814	5	1
+Tecumseh	1367	2804	5	1
+Tekamah	2778	2779	5	1
+Utica	1896	1655	5	1
+Valley	2313	2654	5	1
+Valparaiso	2081	2168	4	1
+Wahoo	2211	2380	6	1
+Waterloo	2287	2714	5	1
+Waverly	1917	2472	6	1
+Weeping Water	1870	2859	5	1
+West Point	2842	2291	5	1
+Wilber	1481	2039	5	1
+Wisner	2987	2086	5	1
+Wood River	1821	400	5	1
+Wymore	1122	2337	5	1
+York	1868	1408	6	1
+Yutan	2245	2603	5	1
+Alda	1871	532	4	1
+Fort Riley North	111	2186	6	0
+Hillsborough	2300	2871	6	1

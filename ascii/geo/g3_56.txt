@@ -1,0 +1,6 @@
+Ailuk Atoll	Likiep Atoll	Mejit Island	Utrik Atoll	Wotje Atoll
+Likiep	825	1311	4	1
+Ailuk	1220	1980	4	0
+Utrik	2228	1847	4	3
+Mejit	1275	2865	4	2
+Wotje	454	2237	5	4

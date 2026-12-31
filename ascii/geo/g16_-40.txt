@@ -1,0 +1,75 @@
+British Columbia	Washington
+Armstrong	2450	798	6	0
+Blind Bay	2883	614	5	0
+Canoe	2750	767	5	0
+Castlegar	1323	2342	6	0
+Chase	2816	314	5	0
+Cherryville	2242	1381	4	0
+Christina Lake	1040	1792	5	0
+Coldstream	2216	798	6	0
+Eagle Bay	2933	781	4	0
+Ellison	1933	631	5	0
+Enderby	2550	848	5	0
+Falkland	2500	448	5	0
+Fruitvale	1117	2448	5	0
+Grand Forks	1033	1564	6	0
+Greenwood	1100	1314	4	0
+Grindrod	2633	881	5	0
+Kelowna	1883	514	8	0
+Keremeos	1200	164	5	0
+Lavington	2233	900	5	0
+Lumby	2250	1031	5	0
+Malakwa	2933	1198	4	0
+Midway	1016	1231	4	0
+Montrose	1083	2414	5	0
+Nakusp	2250	2198	5	0
+Nelson	1500	2714	6	0
+Okanagan Centre	2050	550	4	0
+Okanagan Falls	1350	433	5	0
+Oliver	1183	448	6	0
+Ootischenia	1283	2364	5	0
+Osoyoos	1032	532	6	0
+Oyama	2117	633	5	0
+Peachland	1769	254	6	0
+Penticton	1481	414	7	0
+Pritchard	2683	181	5	0
+Ranchero	2654	798	5	0
+Revelstoke	2997	1805	6	0
+Rossland	1083	2198	6	0
+Salmo	1196	2723	5	0
+Salmon Arm	2700	731	7	0
+Scotch Creek	2900	548	4	0
+Sicamous	2833	1014	5	0
+Sorrento	2878	529	5	0
+Summerland	1600	331	6	0
+Sunnybrae	2767	731	4	0
+Sun Peaks	2876	89	5	0
+Tappen	2783	664	5	0
+Traders Cove	1941	493	4	0
+Trail	1100	2298	6	0
+Vernon	2267	727	7	0
+Warfield	1096	2255	5	0
+White Lake	2883	698	4	0
+West Kelowna	1862	417	7	0
+Kaleden	1398	396	5	0
+Naramata	1595	406	5	0
+Genelle	1213	2309	5	0
+Cawston	1183	240	5	0
+Anglemont	2964	836	4	0
+Lake Country	2009	603	6	0
+Sion	1017	1508	4	0
+Spallumcheen	2401	780	6	0
+Brewster	96	219	5	1
+Bridgeport	8	329	5	1
+Chewelah	276	2284	5	1
+Colville	547	2094	6	1
+Kettle Falls	611	1944	5	1
+Loon Lake	62	2367	5	1
+Newport	180	2957	5	1
+North Omak	445	556	4	1
+Okanogan	361	417	5	1
+Omak	411	472	6	1
+Oroville	939	564	5	1
+Republic	648	1262	5	1
+Tonasket	705	561	5	1
+Pateros	51	97	4	1

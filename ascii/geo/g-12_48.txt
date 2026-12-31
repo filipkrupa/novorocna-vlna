@@ -1,0 +1,40 @@
+New South Wales	Victoria
+Yoogali	1701	2084	5	0
+Yenda	1755	2203	5	0
+Yarroweyah	76	1557	4	1
+Yanco	1401	2410	5	0
+Walla Walla	238	2901	5	0
+Ungarie	2358	2975	4	0
+Tocumwal	188	1569	5	0
+Strathmerton	75	1479	5	1
+Narrandera	1252	2551	6	0
+Mulwala	15	2005	5	0
+Mathoura	185	901	5	0
+Lockhart	777	2718	5	0
+Leitchville	96	302	4	1
+Leeton	1449	2405	6	0
+Lake Cargelligo	2701	2373	5	0
+Koondrook	368	125	5	1
+Jindera	45	2889	5	0
+Jerilderie	642	1730	5	0
+Howlong	18	2632	5	0
+Hillston	2517	1535	5	0
+Hay	1491	843	5	0
+Hanwood	1669	2041	5	0
+Gunbower	44	369	4	1
+Griffith	1711	2051	7	0
+Gerogery	166	2993	4	0
+Finley	345	1571	5	0
+Deniliquin	468	954	6	0
+Darlington Point	1431	1999	5	0
+Corowa	3	2386	6	0
+Cohuna	193	219	5	1
+Cobram	79	1641	6	1
+Berrigan	341	1811	5	0
+Barooga	94	1696	5	0
+Barham	374	129	5	0
+Barellan	1715	2572	4	0
+Ardlethan	1643	2902	4	0
+Coleambally	1196	1880	5	0
+Bilbul	1728	2141	4	0
+Tharbogang	1734	1993	4	0

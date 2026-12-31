@@ -1,0 +1,1251 @@
+Aragón	Cataluña	Comunidad Valenciana	las Islas Baleares
+Valldemossa	710	2622	5	3
+Son Verí Nou	492	2741	0	3
+Son Sardina	620	2657	5	3
+Son Rapinya	589	2619	6	3
+Son Espanyol	630	2639	4	3
+Son Curt	583	2417	0	3
+Son Anglada	600	2617	4	3
+Sóller	766	2715	6	3
+Selva	755	2901	5	3
+s'Arracó	578	2393	0	3
+Sant Jordi	555	2779	5	3
+Sant Elm	579	2351	0	3
+Santa Maria del Camí	651	2773	6	3
+Santa Agnès de Corona	33	1333	0	3
+Santa Eugènia	624	2839	5	3
+Sant Miquel de Balansat	54	1437	0	3
+Sant Joan de Labritja	79	1514	6	3
+Sant Francesc	517	2750	0	3
+Sencelles	646	2898	5	3
+Sant Carles de Peralta	35	1565	5	3
+Randa	527	2915	0	3
+Puigpunyent	625	2528	5	3
+Port d'Andratx	544	2389	0	3
+Porto Pi	551	2623	0	3
+Pont d'Inca	598	2694	0	3
+Pla de na Tesa	598	2711	0	3
+Pina	599	2924	0	3
+Palma	569	2650	8	3
+Moscari	765	2936	0	3
+Montuïri	567	2982	5	3
+Marratxí	621	2725	7	3
+Mancor de la Vall	750	2873	5	3
+Los Ángeles	517	2767	0	3
+Llucmajor	491	2891	7	3
+Lloseta	718	2867	6	3
+Lloret de Vistalegre	618	2975	5	3
+sa Sorda	400	2967	0	3
+ses Olleries	617	2833	0	3
+La Figuera	800	2733	0	3
+S'Esgleieta	659	2642	0	3
+sa Cabaneta	622	2746	0	3
+La Bonanova	550	2600	0	3
+La Indioteria	600	2683	0	3
+Inca	721	2911	7	3
+Galilea	609	2505	4	3
+Fornalutx	782	2741	4	3
+Estellencs	653	2481	4	3
+Establiments	619	2627	5	3
+Esporles	668	2579	6	3
+Escorca	821	2869	4	3
+sa Calobra	851	2800	0	3
+Llucalcari	766	2656	0	3
+Port de Sóller	797	2696	5	3
+El Grao	974	13	6	2
+s'Estanyol de Migjorn	362	2918	0	3
+s'Arenal	500	2750	6	3
+Deià	748	2648	4	3
+Creu Vermella	580	2715	0	3
+Costitx	657	2950	5	3
+Consell	669	2813	5	3
+Colònia de Sant Jordi	318	2992	5	3
+Castellitx	551	2937	0	3
+Es Capdellà	578	2470	3	3
+Campanet	775	2965	5	3
+Calvià	566	2506	7	3
+Caimari	771	2903	0	3
+Bunyola	696	2700	6	3
+Búger	758	2983	5	3
+Binissalem	687	2844	6	3
+Binibona	784	2920	0	3
+Biniaraix	771	2735	0	3
+Biniali	641	2859	0	3
+Banyalbufar	687	2514	4	3
+Andratx	576	2420	6	3
+Algaida	559	2895	6	3
+Alaró	704	2792	6	3
+Zaidín	2604	264	5	0
+Viver	2958	1815	0	1
+Vistabella	2210	1265	0	1
+Vinyols i els Arcs	2117	1033	0	1
+Vinebre	2185	589	4	1
+Vinaròs	1470	476	7	2
+Vinaixa	2433	983	4	1
+Vimbodí	2401	1051	5	1
+Vilobí d'Onyar	2883	2750	0	1
+Vilobí del Penedès	2383	1650	0	1
+el Vilosell	2383	950	0	1
+Vilanova i la Geltrú	2224	1725	7	1
+Vilanova de la Barca	2683	733	0	1
+Villanueva de Alcolea	1232	74	0	2
+Vilalba Sasserra	2650	2450	0	1
+Vilalba dels Arcs	2117	417	0	1
+Vilafranca del Penedès	2346	1697	7	1
+Vilers	2990	2949	0	1
+la Vilella Baixa	2217	767	0	1
+la Vilella Alta	2217	783	0	1
+Vilaverd	2333	1183	0	1
+Vila-seca	2111	1148	7	1
+Vilarrodona	2312	1359	0	1
+Vilardida	2286	1363	0	1
+Vilaplana	2228	1033	4	1
+Vilanoveta	2604	643	0	1
+Vilanova de Segrià	2717	617	5	1
+Vilanova de Sau	2947	2384	4	1
+Vilanova de Prades	2349	957	4	1
+Vilanova de Meià	2996	1025	4	1
+Vilanova del Camí	2572	1638	6	1
+Vilanova de la Roca	2553	2286	0	1
+Vilanova de l'Aguda	2917	1250	4	1
+Vilanova d'Escornalbou	2117	933	0	1
+Vilanova de Bellpuig	2614	964	5	1
+Vilanna	2971	2704	0	1
+Vilallonga del Camp	2209	1205	0	1
+Vilagrassa	2650	1150	0	1
+Viladrau	2847	2390	5	1
+Viladordis	2725	1863	0	1
+Viladecans	2314	2014	7	1
+Viladecavalls	2550	1950	0	1
+Vilablareix	2957	2774	5	1
+Vilabella	2248	1330	5	1
+Vidreres	2783	2783	0	1
+Vic	2930	2255	7	1
+Vespella	2967	2217	0	1
+Vespella de Gaià	2200	1367	4	1
+Verdú	2611	1143	5	1
+El Vendrell	2217	1533	7	1
+Vilella de Cinca	2587	260	4	0
+Veïnat de Sant Llorenç	2824	2895	0	1
+Veïnat de Montroig	2867	2867	0	1
+Vehinat de Lliors	2817	2433	0	1
+Veïnat de Llabrés	2900	2867	0	1
+Veïnat de les Ferreries	2900	2833	0	1
+Vehinat de Esclet	2850	2867	0	1
+Vehinat de Cerdans	2843	2432	0	1
+Vandellós	2020	831	0	1
+Valonga	2721	253	0	0
+Valmanyá	2674	2660	0	1
+Vallverd de Queralt	2467	1317	0	1
+Vallvert	2697	952	0	1
+Valls	2286	1250	7	1
+Vallromanes	2533	2300	0	1
+Vallmoll	2243	1249	5	1
+Vallmanya	2831	1588	0	1
+Vall-Llebrera	2933	1083	0	1
+Vallirana	2387	1932	6	1
+Vallibona	1603	46	3	2
+Vallgorguina	2648	2510	5	1
+Vallfogona de Riucorb	2563	1237	0	1
+Vallfogona de Balaguer	2752	814	5	1
+Vallespinosa	2445	1349	0	1
+Valldoreix	2460	2044	0	1
+Vallclara	2380	983	3	1
+Vallcarca	2240	1861	0	1
+Vallcanera	2833	2750	0	1
+Vallbona de les Monges	2526	1089	0	1
+Vallbona d'Anoia	2517	1717	0	1
+Valjunquera	1953	26	4	0
+Els Valentins	1617	367	4	1
+Valderrobres	1872	154	5	0
+Valdeltormo	1987	83	4	0
+Valcarca	2837	237	0	0
+Vacarisses	2600	1917	0	1
+Utxafaba	2667	933	0	1
+Ulldemolins	2322	876	4	1
+Ulldecona	1597	447	6	1
+Ullastrell	2526	1955	5	1
+Traiguera	1525	290	5	2
+Tragó de Noguera	2945	610	0	1
+Tossa de Mar	2717	2933	6	1
+Tortosa	1812	522	7	1
+Torroja del Priorat	2217	817	0	1
+Torre-serona	2667	633	0	1
+Torres de Segre	2534	514	5	1
+Torrent de Cinca / Torrente de Cinca	2474	335	5	0
+Torrenostra	1194	222	0	2
+Torrelletas	2277	1652	0	1
+Torrelles de Llobregat	2350	1983	6	1
+Torrelles de Foix	2383	1567	0	1
+Torrelameu	2700	700	0	1
+Torregrosa	2580	829	0	1
+Torregassa	2290	1522	4	1
+Torrefeta	2754	1274	0	1
+Torrefarrera	2673	607	5	1
+Torredembarra	2145	1399	6	1
+la Torre de l'Espanyol	2183	633	0	1
+Torre del Compte	1936	109	4	0
+Torre de la Sal	1135	166	0	2
+la Torre de Fontaubella	2117	867	0	1
+Torre de Endoménech	1264	70	0	2
+Torreblanca	1220	196	6	2
+Torrebesses	2433	600	0	1
+Tornabous	2701	1054	5	1
+els Torms	2383	717	0	1
+Tordera	2699	2719	6	1
+Torà de Riubregós	2817	1400	5	1
+Tona	2848	2228	6	1
+Tivissa	2033	733	0	1
+Tivenys	1908	512	5	1
+Tiurana	2975	1256	3	1
+Tirig	1423	78	4	2
+Tiana	2482	2267	6	1
+Teià	2498	2322	6	1
+Terrasola	2448	1725	0	1
+Térmens	2717	767	5	1
+Tavertet	2996	2419	4	1
+Tartareu	2921	717	0	1
+El Tarròs	2700	1033	0	1
+Tarroja de Segarra	2733	1283	0	1
+Tarrés	2423	1022	3	1
+Tàrrega	2647	1140	6	1
+Terrassa	2567	2017	8	1
+Tarragona	2119	1245	8	1
+Taradell	2875	2287	6	1
+Tamarit de Llitera / Tamarite de Litera	2869	422	5	0
+Talladell	2650	1167	0	1
+Talamanca	2737	1978	3	1
+Tagamanent	2737	2267	4	1
+Tavèrnoles	2956	2325	0	1
+Susqueda	2978	2517	3	1
+Súria	2833	1750	6	1
+Sunyer	2523	592	0	1
+Sudanell	2557	567	5	1
+Sucs	2702	412	0	1
+Subirats	2400	1833	5	1
+Subiráns	2617	2550	0	1
+Soses	2533	483	5	1
+Solsona	2994	1517	6	1
+Solivella	2455	1178	0	1
+Solíus	2815	2962	0	1
+el Soleràs	2417	683	0	1
+Sitges	2235	1812	7	1
+Sils	2808	2745	6	1
+Sidamon	2633	833	0	1
+Seva	2838	2280	5	1
+Serrateix	2948	1781	0	1
+Serra de Almós	2081	744	0	1
+Seròs	2467	417	5	1
+Seriñá	2867	2883	0	1
+Sentmenat	2609	2135	6	1
+Sentfores	2917	2217	0	1
+Senan	2470	1085	0	1
+Selgua	2929	120	0	0
+Segura	2544	1265	0	1
+Seana	2675	1017	0	1
+Savallà del Comtat	2533	1300	0	1
+Sarroca de Lleida	2450	567	0	1
+Sarral	2445	1248	0	1
+Sarratella	1313	32	3	2
+Cerdanyola del Vallès	2491	2141	7	1
+Sant Vicenç de Montalt	2579	2509	6	1
+Sant Vicenç dels Horts	2393	2007	7	1
+Sant Vicenç de Castellet	2667	1867	6	1
+Sant Vicenç de Calders	2200	1517	0	1
+Sant Salvador	2456	1862	0	1
+Sant Romà de Sau	2967	2400	0	1
+Sant Pau d'Ordal	2384	1796	0	1
+Sant Martí de Maldà	2561	1055	0	1
+Sant Just Desvern	2384	2068	6	1
+Sant Just d'Ardèvol	2900	1517	0	1
+Sant Julià Sassorba	2950	2183	0	1
+Sant Julià de Vilatorta	2922	2324	0	1
+Sant Joan de Vilatorrada	2745	1805	6	1
+Sant Jaume Sas Oliveras	2467	1750	0	1
+Sant Guim de la Plana	2763	1324	4	1
+Sant Genís	2974	2131	0	1
+Sant Climenç	2950	1417	0	1
+Santa Susanna	2733	2400	0	1
+Santa Susanna	2633	2717	5	1
+Santes Creus	2346	1363	0	1
+Santa Perpètua de Mogoda	2533	2183	7	1
+Santa Perpètua de Gaià	2467	1400	0	1
+Santa Pellaya	2920	2918	0	1
+Santa Oliva	2254	1551	5	1
+Sant Antolí i Vilanova	2617	1350	0	1
+Santa Maria de Vilalba	2511	1932	0	1
+Santa Maria de Palautordera	2694	2446	6	1
+Santa Maria d'Oló	2867	2033	5	1
+Santa Maria de Montcada	2467	2167	0	1
+Santa Maria de Martorelles	2517	2250	0	1
+Santa María del Camí	2629	1474	0	1
+Horta d'Avinyó	2833	1967	0	1
+Barberà del Vallès	2516	2125	7	1
+Santa Margarida de Montbui	2550	1617	0	1
+Santa Magdalena de Pulpis	1356	303	5	2
+Santalecina	2780	113	0	0
+Santa Fe del Penedès	2383	1717	0	1
+Santa Fe	2783	2467	0	1
+Santa Eulàlia de Ronçana	2650	2233	6	1
+Santa Eulàlia de Riuprimer	2911	2189	5	1
+Santa Eugènia de Ter	2983	2800	0	1
+Santa Eugènia de Berga	2900	2283	5	1
+Santa Coloma de Queralt	2533	1383	0	1
+Santa Coloma de Gramenet	2452	2208	8	1
+Santa Coloma de Farners	2867	2667	6	1
+Santa Coloma de Cervelló	2367	2014	6	1
+Santa Ceclina	2799	2845	0	1
+Santa Bárbara	1715	493	5	1
+Sant Sebastià de Montmajor	2667	2133	0	1
+Sant Sadurní d'Osormort	2900	2383	0	1
+Sant Sadurní d'Anoia	2426	1785	6	1
+San Sadurní	2956	2991	0	1
+Sant Rafel del Maestrat	1600	350	4	2
+Sant Quirze Safaja	2733	2150	0	1
+Sant Quirze del Vallès	2533	2083	6	1
+Sant Quintí de Mediona	2462	1664	0	1
+Sant Pol de Mar	2602	2617	6	1
+Sant Pere de Vilamajor	2683	2383	0	1
+Sant Pere de Riudebitlles	2450	1700	5	1
+Sant Pere de Ribes	2260	1774	7	1
+Premià de Dalt	2500	2350	6	1
+Sant Pau de Pinós	2967	1967	0	1
+Sant Mateu de Bages	2800	1733	0	1
+San Mateo	1465	178	0	2
+Sant Martí Sesgueioles	2683	1500	0	1
+Sant Martí Sarroca	2386	1611	5	1
+San Martín Sapresa	2920	2654	0	1
+Sant Martí de Tous	2550	1517	0	1
+Calldetenes	2925	2284	0	1
+Sant Martí de Centelles	2766	2206	5	1
+Sant Llorenç Savall	2680	2058	0	1
+Sant Llorenç d'Hortons	2467	1833	0	1
+Sant Julià del Llor	2963	2655	0	1
+Vilassar de Mar	2505	2392	7	1
+Sant Joan Despí	2367	2057	7	1
+Sant Jordi	1510	332	4	2
+Sant Jaume dels Domenys	2300	1567	0	1
+Sant Hilari Sacalm	2883	2517	0	1
+Sant Gregori	2983	2733	0	1
+Vilassar de Dalt	2517	2367	0	1
+Sant Genís de Palafolls	2650	2717	0	1
+Sant Fruitós de Bages	2750	1867	0	1
+Sant Feliu Sasserra	2950	2033	0	1
+Sant Feliu del Racó	2617	2067	0	1
+Sant Feliu de Llobregat	2383	2050	7	1
+Sant Feliu de Codines	2700	2167	0	1
+Sant Feliu de Buixalleu	2783	2583	0	1
+Sant Fost de Campsentelles	2517	2233	0	1
+Sant Esteve Sesrovires	2493	1883	0	1
+Sant Esteve de Palautordera	2706	2432	0	1
+San Esteban de Litera (Sant Esteve de Llitera)	2905	327	4	0
+Sant Daniel	2983	2850	0	1
+San Dalmay	2913	2733	0	1
+Sant Cugat Sesgarrigues	2367	1750	0	1
+Sant Cugat del Vallès	2471	2086	7	1
+San Cristóbal	2914	2879	0	1
+Sant Climent de Llobregat	2333	2000	0	1
+Sant Cebrià de Vallalta	2617	2600	0	1
+Sant Cebrià de Lledó	2917	2967	0	1
+Sant Celoni	2689	2490	6	1
+Sant Carles de la Ràpita	1617	600	6	1
+Sant Boi de Llobregat	2344	2037	7	1
+Sant Bartomeu del Grau	2983	2183	0	1
+Sant Bartomeu de la Quadra	2417	2033	0	1
+Sant Antoni de Vilamajor	2667	2400	0	1
+Sant Andreu Salou	2867	2833	0	1
+Sant Andreu de Llavaneres	2567	2483	6	1
+Sant Andreu de la Barca	2447	1972	7	1
+Sanaüja	2883	1317	0	1
+Sant Adrià de Besòs	2431	2219	7	1
+Sant Iscle de Vallalta	2617	2567	0	1
+Santpedor	2783	1847	0	1
+Salt	2975	2793	7	1
+Salsadella	1418	175	5	2
+Salou	2077	1142	7	1
+Salomó	2230	1374	4	1
+Salmellà	2417	1333	0	1
+Sallent	2826	1896	6	1
+Salitja	2908	2747	3	1
+Sant Pere Sallavinera	2733	1583	0	1
+Saiforas	2264	1550	0	1
+Sabadell	2543	2109	8	1
+Rubí	2492	2033	7	1
+El Rourell	2217	1217	0	1
+Rosselló	2694	595	5	1
+Rosell	1618	221	5	2
+Roquetes	1820	503	0	1
+Romanyà de la Selva	2850	2983	0	1
+Rojals	2338	1112	0	1
+Rodonyà	2283	1400	0	1
+Roda de Ter	2982	2311	0	1
+Roda de Barà	2186	1459	6	1
+Rocallaura	2507	1148	0	1
+Rocafort de Vallbona	2554	1095	0	1
+Rocafort de Queralt	2467	1283	0	1
+Rocafort	2716	1935	0	1
+Riudoms	2133	1050	6	1
+Riudellots de la Selva	2893	2805	5	1
+Riudecols	2169	976	5	1
+Riudecanyes	2133	967	0	1
+Riudarenes	2817	2717	0	1
+Ripollet	2497	2157	7	1
+Riells del Fai	2700	2200	0	1
+Riells i Viabrea	2783	2517	0	1
+Riba-roja d'Ebre	2250	483	0	1
+Reus	2156	1107	8	1
+Renau	2224	1311	3	1
+Remullá	2033	833	0	1
+Rellinars	2633	1917	0	1
+Sant Pere de Reixac	2483	2200	0	1
+Regués	1839	449	0	1
+Raimat	2678	478	4	1
+Rasquera	2003	600	5	1
+Rajadell	2728	1706	4	1
+Ráfales	1838	19	4	0
+Querol	2423	1397	4	1
+Quart d'Onyar	2940	2841	5	1
+Pujalt	2717	1421	4	1
+Puigverd de Lleida	2533	733	0	1
+Puigverd d'Agramunt	2767	1133	0	1
+Puig-reig	2967	1883	0	1
+Puigpelat	2279	1297	5	1
+Puigmoltó	2250	1769	0	1
+Puiggròs	2550	900	0	1
+Puigdelfí	2195	1236	0	1
+Puigdàlber	2400	1700	0	1
+Pueyo de Santa Cruz	2858	157	4	0
+Puebla de Benifasar	1656	158	4	2
+Premià de Mar	2492	2365	7	1
+Preixens	2796	1051	4	1
+Preixana	2607	1038	4	1
+Els Prats de Rei	2706	1543	0	1
+Pratdip	2052	871	4	1
+Prat de Comte	1983	400	0	1
+Prades	2310	989	0	1
+Pradell	2797	1032	0	1
+Pradell de la Teixeta	2157	876	0	1
+Posada San Miguel	1227	61	0	2
+la Portella	2733	650	0	1
+Portell	2742	1384	0	1
+Porrera	2189	856	4	1
+Pontóns	2413	1515	4	1
+Pontils	2477	1388	0	1
+El Pont d'Armentera	2383	1367	0	1
+Ponts	2916	1185	5	1
+Pomar de Cinca	2851	130	0	0
+Polinyà	2550	2150	6	1
+Poboleda	2235	845	4	1
+la Pobla de Montornès	2178	1414	0	1
+la Pobla de Massaluca	2183	350	0	1
+Bellaguarda	2337	736	4	1
+Pobla de Ciérvoles	2367	915	0	1
+el Poal	2683	867	0	1
+Palau-solità i Plegamans	2586	2177	0	1
+el Pla del Penedès	2417	1717	0	1
+El Pla de Santa Maria	2363	1292	5	1
+Pira	2423	1202	4	1
+Piñeras	2126	210	0	0
+Pinell de Bray	2017	515	0	1
+Pineda de Mar	2628	2689	7	1
+El Pinetell	2312	1126	0	1
+Piera	2522	1751	6	1
+Picamoíxons	2303	1202	0	1
+Permisán	2972	73	0	0
+El Perelló	1874	711	5	1
+Peralta de la Sal	2992	386	0	0
+Perafort	2192	1256	5	1
+Peracamps	2914	1443	0	1
+Peníscola	1357	407	6	2
+Penelles	2750	967	0	1
+Peñarroya de Tastavíns	1756	40	4	0
+Peñarroa	2742	245	0	0
+Paüls	1917	400	4	1
+Passanant	2532	1197	0	1
+Parets del Vallès	2575	2233	6	1
+Papiolet	2282	1528	0	1
+El Papiol	2433	2017	0	1
+Palou	2581	2283	0	1
+Palol d'Onyar	2954	2842	0	1
+Pallejà	2424	1995	6	1
+les Pallargues	2767	1200	0	1
+els Pallaresos	2175	1271	6	1
+Palausolità	2583	2167	0	1
+Palau Sacosta	2958	2821	0	1
+el Palau d'Anglesola	2650	883	0	1
+Palafolls	2667	2750	0	1
+Ossó de Sió	2755	1159	4	1
+Osso de Cinca	2666	191	5	0
+Osor	2946	2555	4	1
+Os de Balaguer	2873	720	5	1
+Hortsavinyà	2667	2633	0	1
+Òrrius	2550	2350	4	1
+Orpí	2519	1575	4	1
+Oropesa del Mar	1091	141	6	2
+Oristà	2933	2067	4	1
+Ordal	2397	1851	0	1
+Ontiñena	2677	89	4	0
+els Omells de na Gaia	2500	1075	4	1
+els Omellons	2500	967	0	1
+Olzinellas	2663	2510	0	1
+Olvena	1100	267	0	0
+Les Oluges	2700	1333	0	1
+Olost	2985	2095	5	1
+Ollers	2433	1217	0	1
+Olivella	2317	1817	5	1
+Oliola	2876	1176	4	1
+Olesa de Montserrat	2544	1894	7	1
+Olesa de Bonesvalls	2354	1849	5	1
+Òdena	2600	1650	5	1
+Nulles	2249	1295	4	1
+Nonaspe	2209	248	5	0
+Nin	2917	2700	0	1
+Navès	2992	1639	0	1
+Navàs	2900	1878	6	1
+Navarcles	2752	1904	6	1
+Nalec	2550	1117	0	1
+Natjà	2957	492	0	0
+Mosqueroles	2733	2450	0	1
+Mura	2699	1976	4	1
+Moià	2811	2098	6	1
+Morilla	2941	41	0	0
+el Morell	2200	1217	0	1
+Móra la Nova	2100	650	0	1
+Móra d'Ebre	2083	633	6	1
+Monzón	2911	194	6	0
+Montseny	2757	2399	4	1
+Mont-roig	2750	1183	0	1
+Mont-roig del Camp	2087	959	6	1
+Mont-ral	2283	1100	0	1
+Montornès del Vallès	2542	2267	6	1
+Montornès de Segarra	2600	1233	0	1
+Montoliu de Lleida	2567	600	4	1
+Montnegre	2955	2932	0	1
+Montmeló	2550	2242	6	1
+Gallicant	2715	2270	0	1
+Montmaneu	2626	1415	4	1
+Montfullá	2968	2761	0	1
+Montferri	2265	1365	4	1
+Montclar d'Urgell	2850	1050	3	1
+Montbrió del Camp	2117	1000	0	1
+Montbrió de la Marca	2467	1300	0	1
+Montblanquet	2494	1114	0	1
+Montblanc	2376	1162	6	1
+Muntanyola	2883	2183	0	1
+Monistrol de Noya	2447	1785	0	1
+Monistrol de Calders	2760	2017	4	1
+Monistrol de Montserrat	2617	1850	5	1
+Montgai	2800	967	5	1
+Montgat	2469	2280	6	1
+Monesma	2924	62	0	0
+Monells	2975	2999	0	1
+Montcada i Reixac	2483	2183	7	1
+Monnars	2134	1307	0	1
+Mollet del Vallès	2540	2213	7	1
+Mollerussa	2633	900	6	1
+Molins de Rei	2417	2017	7	1
+el Molar	2163	706	4	1
+Moja	2326	1691	0	1
+Miravet	2039	597	5	1
+Miralsot de Dalt	2563	283	0	0
+Miralsot	2553	293	0	0
+Miralcamp	2605	880	5	1
+Millás	2990	2971	0	1
+el Milà	2250	1200	0	1
+Mequinensa / Mequinenza	2372	302	5	0
+Menàrguens	2733	750	5	1
+Mediona	2478	1612	5	1
+Mazaleón	2051	103	4	0
+Maials	2367	500	0	1
+Mataró	2542	2444	8	1
+Matamargó	2850	1617	0	1
+Matadepera	2599	2026	6	1
+Maçanet de la Selva	2783	2733	0	1
+Massanes	2765	2653	0	1
+el Masroig	2133	733	0	1
+Mas Riudoms	2021	884	0	1
+Masquefa	2504	1811	6	1
+Maspujols	2182	1045	4	1
+Massoteres	2800	1317	0	1
+El Masnou	2480	2319	7	1
+Masllorenç	2267	1417	0	1
+Mas de la Font Nova	1510	25	0	2
+Masía de Ramona	1370	116	0	2
+Masía de Moliner	1283	83	0	2
+Masdenverge	1716	530	5	1
+Mas d'en Romeu	1376	113	0	2
+Mas d'en Rieres	1383	150	0	2
+Mas de la Mola	1700	100	0	2
+Mas de Barberans	1733	367	4	1
+Mas Boquera	2020	858	0	1
+Masarbonés	2260	1438	0	1
+Masalcoreig	2450	367	0	1
+Martorelles	2533	2233	0	1
+Martorell	2474	1931	7	1
+Marsá	2127	803	0	1
+Margalef	2285	753	3	1
+Manresa	2728	1824	7	1
+Malla	2895	2244	4	1
+Malgrat de Mar	2647	2741	6	1
+Maldà	2550	1033	4	1
+Maella	2123	139	5	0
+Madrona	2968	1338	0	1
+Madremanya	2983	2967	0	1
+Lloret de Mar	2700	2846	7	1
+Llorenç del Penedès	2283	1550	0	1
+Lloréns	2535	1068	0	1
+el Llor	2750	1317	0	1
+Lloá	2187	750	0	1
+Lliçà de Vall	2591	2241	0	1
+Lliçà d'Amunt	2617	2233	6	1
+Llinars del Vallès	2633	2400	0	1
+Lletger	2294	1578	0	1
+Llerona	2647	2298	0	1
+Lledó	1955	277	4	0
+Llaberia	2086	842	0	1
+Llardecáns	2374	550	4	1
+Llanera	2868	1481	0	1
+Llambilles	2921	2851	0	1
+Llagostera	2827	2894	6	1
+Linyola	2700	917	5	1
+Lilla	2349	1212	0	1
+Les Fonts	2526	2034	0	1
+Lleida	2617	622	8	1
+Lavit	2446	1731	0	1
+Lavern	2390	1772	0	1
+La Vallençana	2476	2214	0	1
+La Valenciana	2433	1861	0	1
+La Torre d'Oristà	2950	2050	0	1
+Las Villas	1067	50	0	2
+Las Poblas	2361	1402	0	1
+Les Piles	2500	1350	0	1
+Les Peces	2250	1500	0	1
+les Mates	2510	1903	0	1
+Las Masucas	2295	1641	0	1
+Les Mallorquines	2817	2733	0	1
+La Selva del Camp	2215	1139	6	1
+la Cellera de Ter	2969	2624	0	1
+La Secuita	2205	1280	5	1
+Las Casetas Oliveró	2499	1967	0	1
+Las Casetas d'en Montaner	2378	1910	0	1
+Les Cases del Riu	1634	275	0	2
+Les Cases d'Alcanar	1554	530	5	1
+Las Canteras	2653	2154	0	1
+Les Cabanyes	2367	1700	0	1
+La Salut	2567	2133	0	1
+la Sala de Comalats	2519	1218	0	1
+La Roca del Vallès	2583	2333	6	1
+La Rierada	2436	2046	0	1
+la Riera de Gaià	2167	1367	0	1
+La Riba	2320	1175	4	1
+La Ràpita	2300	1650	0	1
+La Portellada	1882	55	4	0
+la Pobla de Mafumet	2183	1217	5	1
+La Pobla de Claramunt	2554	1677	5	1
+La Platja de Calafell	2187	1573	0	1
+La Plana Rodona	2319	1705	0	1
+La Plana	2295	1196	0	1
+La Pineda	2077	1179	6	1
+La Palma de Ebro	2283	667	0	1
+La Palma	2413	1969	0	1
+La Nou de Gaia	2183	1383	0	1
+la Morera de Montsant	2265	842	4	1
+La Miliana	1633	417	3	1
+L'Ametlla de Merola	2833	1883	0	1
+la Masó	2233	1217	4	1
+La Marina	2150	1418	0	1
+La Llagosta	2514	2193	6	1
+La Llacuna	2471	1532	5	1
+La Guardiola	2415	1651	0	1
+La Guàrdia	2721	1056	0	1
+La Granada	2378	1719	5	1
+Glorieta	2520	1204	0	1
+la Garriga	2683	2283	6	1
+La Galera	1681	463	5	1
+La Fuliola	2714	1017	5	1
+La Fresneda	1928	74	4	0
+La Florida	2520	2190	0	1
+La Floresta Pearson	2443	2071	0	1
+La Figuera	2216	731	3	1
+La Estación	1211	198	0	2
+La Estación	1155	160	0	2
+la Creueta	2967	2850	0	1
+La Costa	2747	2417	0	1
+la Coromina	2909	1694	0	1
+la Sènia	1633	283	0	1
+la Cava	1717	733	0	1
+La Carroña	2317	1567	0	1
+La Canonja	2121	1181	6	1
+La Beguda Alta	2499	1838	0	1
+La Bauma	2617	1917	0	1
+La Batlloria	2717	2548	0	1
+L'Ampolla	1812	710	5	1
+l'Ametlla de Mar	1900	800	0	1
+L'Ametlla del Vallès	2667	2267	6	1
+La Almunia de San Juan	2937	245	0	0
+La Múnia	2317	1617	0	1
+l'Abella	2763	2250	0	1
+Juneda	2548	825	5	1
+Juncosa	2370	776	0	1
+Juncosa	2315	1453	0	1
+Jorba	2602	1548	4	1
+Joanet	2844	2528	0	1
+Jafra	2282	1834	0	1
+Ilche	2957	57	4	0
+Igualada	2581	1617	7	1
+Ivorra	2767	1400	0	1
+Ivars d'Urgell	2680	987	0	1
+Ivars de Noguera	2850	600	4	1
+Hostalric	2750	2633	5	1
+Hostafrancs	2733	1250	0	1
+L'Hospitalet de Llobregat	2360	2100	8	1
+l'Hospitalet de l'Infant	1993	921	0	1
+Horta de Sant Joan	1950	317	0	1
+Guñolas	2217	1253	0	1
+Guissona	2783	1300	6	1
+Guimerà	2565	1185	4	1
+els Guiamets	2100	750	0	1
+Guialmons	2512	1366	0	1
+Sant Salvador de Guardiola	2683	1767	5	1
+La Guàrdia dels Prats	2397	1171	0	1
+la Serra de Rialb	2949	1176	0	1
+Gualba de Dalt	2733	2500	5	1
+Gualba de Baix	2709	2526	0	1
+Gratallops	2193	777	4	1
+Granollers	2608	2288	7	1
+la Granja d'Escarp	2417	367	0	1
+Granera	2727	2059	3	1
+Granyena de les Garrigues	2433	650	0	1
+Granyena de Segarra	2617	1250	0	1
+la Granadella	2350	667	5	1
+La Gornal	2250	1600	0	1
+Golmés	2634	931	5	1
+Godall	1655	469	5	1
+Ginestar	2042	633	5	1
+Gerb	2823	804	0	1
+Girona	2983	2825	8	1
+Gelida	2433	1867	6	1
+Gaià	2917	1933	0	1
+Gavà	2306	2001	7	1
+Garraf	2253	1902	0	1
+els Garidells	2200	1250	0	1
+Garcia	2133	650	4	1
+Gandesa	2054	438	5	1
+Gallifa	2692	2113	4	1
+Fulleda	2463	1024	3	1
+Fuentespalda	1807	65	4	0
+Freixinet	2922	1568	0	1
+Freginals	1671	520	4	1
+Fredes	1705	171	0	2
+Franciac	2867	2783	0	1
+Fraga	2523	349	6	0
+Fornillos	2977	64	0	0
+Fornells de la Selva	2932	2809	5	1
+Forès	2483	1233	0	1
+Fonollosa	2763	1669	5	1
+Fondarella	2635	873	5	1
+Folgueroles	2939	2317	0	1
+Fogars de Tordera	2725	2674	0	1
+Fogars de Montclús	2733	2450	0	1
+la Floresta	2517	917	0	1
+Florejacs	2800	1217	0	1
+Flix	2231	550	6	1
+la Figuerosa	2700	1167	0	1
+Figuerola	2372	1265	4	1
+Ferrán	2145	1359	0	1
+la Febró	2267	1000	0	1
+Fayón	2239	333	4	0
+Fatgés	2032	797	0	1
+la Fatarella	2167	483	0	1
+Farena	2312	1086	0	1
+Falset	2146	820	5	1
+Fabara	2178	169	5	0
+Estopanyà / Estopiñán del Castillo	2997	543	0	0
+Estiche de Cinca	2818	124	0	0
+l'Estany	2869	2112	4	1
+Estanyol	2933	2750	0	1
+Esplús	2799	276	5	0
+Esplugues de Llobregat	2377	2088	7	1
+L' Espluga de Francolí	2395	1098	0	1
+L' Espluga Calba	2496	1005	0	1
+Espinelves	2867	2417	0	1
+Espiells	2440	1810	0	1
+Esparreguera	2538	1870	7	1
+Esblada	2445	1440	0	1
+Els Taronjers	2440	1868	0	1
+Els Monjos	2322	1665	0	1
+els Hostalets de Balenyà	2817	2237	0	1
+els Hostalets de Pierola	2534	1770	0	1
+El Serrat	2873	2510	0	1
+El Rebato	2521	1896	0	1
+El Puig	2436	1847	0	1
+El Prat de Llobregat	2328	2095	7	1
+el Pont de Vilomara	2701	1873	0	1
+El Perelló	2953	2794	0	1
+El Pasteral	2986	2616	0	1
+El Hospital	2347	1847	0	1
+Gurb	2954	2235	5	1
+El Guix	2740	1851	0	1
+Figaró	2721	2273	5	1
+L'Espelt	2600	1600	0	1
+El Coll	2958	2525	0	1
+El Carrer de Dalt	2596	2179	0	1
+El Carrer d'Abaix	2580	2179	0	1
+El Canyet	2454	1999	0	1
+El Brull	2817	2305	4	1
+El Bruc	2583	1783	0	1
+El Borseral	1139	136	0	2
+El Arrabal de Coll d'Arbós	2678	1786	0	1
+El Amunt	2415	1902	0	1
+Dosrius	2583	2417	6	1
+Duesaigües	2150	933	0	1
+Domeny	2992	2790	0	1
+Darmós	2098	707	0	1
+Cunit	2198	1636	6	1
+Cuevas de Vinromá	1310	121	5	2
+Cuch	2950	2633	0	1
+Cubells	2851	959	4	1
+Cubelles	2208	1673	6	1
+Cretas	1928	212	4	0
+Creixell	2166	1440	5	1
+Corró de Vall	2632	2303	0	1
+Cornudella de Montsant	2266	905	5	1
+Cornudella	2266	905	0	1
+Cornellà de Llobregat	2350	2083	7	1
+Corbins	2683	700	5	1
+Corbera de Llobregat	2417	1920	6	1
+Corbera	2077	477	0	1
+Corachar	1690	85	0	2
+Copóns	2637	1518	4	1
+Constantins, Contestins	2983	2690	3	1
+Constantí	2154	1213	6	1
+Conesa	2517	1300	0	1
+Conchel	2883	144	0	0
+Concabella	2751	1235	0	1
+Collsuspina	2826	2175	4	1
+Colldejou	2100	887	4	1
+Collbató	2570	1827	6	1
+el Cogul	2467	683	0	1
+Cofita	2989	195	0	0
+Clariana de Cardener	2933	1633	4	1
+Claravalls	2703	1125	0	1
+Clarà	2150	1417	0	1
+Cladells	2857	2564	0	1
+Ciutadilla	2561	1139	4	1
+Siurana de Prades	2250	933	0	1
+Xerta	1909	492	0	1
+Chert/Xert	1519	158	5	2
+Chalamera	2666	163	4	0
+Cervià de les Garrigues	2417	867	0	1
+Cervera del Maestre	1454	277	4	2
+Cervera	2670	1272	6	1
+Cervelló	2396	1959	6	1
+Centelles	2797	2219	6	1
+Cedó	2732	1260	0	1
+Cavestany	2580	1279	0	1
+Caulés	2767	2850	0	1
+el Catllar	2167	1317	0	1
+Catí	1472	23	5	2
+Castellonroi / Castillonroy	2885	515	4	0
+Castellví de Rosanes	2450	1900	5	1
+Castellvell del Camp	2175	1102	0	1
+Castellterçol	2750	2117	0	1
+Castellserà	2750	1000	5	1
+Castellolí	2598	1701	4	1
+Castelló de Farfanya	2817	733	0	1
+Castelló	2011	849	0	1
+Castellnou de Seana	2648	971	5	1
+Castellnou d'Oluges	2700	1300	0	1
+Castellfollit de Riubregós	2767	1433	0	1
+Castellfollit del Boix	2667	1700	0	1
+Castellet	2263	1634	6	1
+Castelldefels	2278	1970	7	1
+Castell de Cabres	1661	42	2	2
+Castelldans	2500	767	5	1
+Castellcir	2761	2161	4	1
+Castellbisbal	2475	1982	6	1
+Castellar de la Selva	2948	2880	0	1
+Castellar del Vallès	2617	2083	7	1
+Castelladral	2899	1780	0	1
+Castejón del Puente	2962	159	4	0
+Cassà de la Selva	2888	2875	6	1
+Caserío de Ca'n Rosell	2398	1806	0	1
+Caserío de Canaletas	2478	1704	0	1
+Caserío de Ca'l Batista	2410	1775	0	1
+Caseres	2033	250	0	1
+Casafort	2256	1302	0	1
+Carme	2532	1621	5	1
+Cardona	2914	1679	6	1
+Cardell	2496	206	0	0
+Cardedeu	2640	2357	6	1
+Capçanes	2100	783	0	1
+Capellades	2530	1687	6	1
+Capafonts	2300	1033	0	1
+El Canyet	2468	2234	0	1
+Canyelles	2283	1733	0	1
+Canyamars	2600	2450	0	1
+C'an Torras	2505	1928	0	1
+Ca'n Prats	2484	1889	0	1
+Cànoves i Samalús	2683	2350	5	1
+Canovelles	2617	2283	6	1
+Ca'n Margarit	2473	1880	0	1
+Canet lo Roig	1551	243	5	2
+Canet de Mar	2591	2581	6	1
+Candasnos	2502	64	4	0
+Ca'n Bros	2497	1922	0	1
+Ca'n Bargalló	2459	1882	0	1
+Campredó	1761	553	0	1
+Camporrells	2959	521	4	0
+Campins	2717	2467	4	1
+Campdessens	2252	1868	0	1
+Cambrils	2070	1059	7	1
+Camarasa	2875	878	5	1
+Ca'l Rubió	2332	1650	0	1
+Càlig	1463	355	5	2
+Calella	2614	2654	6	1
+Calders	2789	1987	5	1
+Caldes de Montbui	2633	2167	6	1
+Caldes de Malavella	2833	2817	0	1
+Caldes d'Estrac	2567	2533	0	1
+Calafell	2200	1568	7	1
+Calaf	2733	1514	5	1
+Calaceite	2016	189	5	0
+Cabrils	2528	2370	6	1
+Cabrianes	2800	1917	0	1
+Cabrera de Mar	2517	2400	6	1
+Cabrera d'Igualada	2517	1700	0	1
+Cabra del Camp	2400	1283	0	1
+Cabanes	1156	43	5	2
+Cabanabona	2852	1216	3	1
+Cabacés	2249	735	4	1
+Brunyola	2900	2683	0	1
+Breda	2748	2560	5	1
+Bràfim	2267	1333	4	1
+Botarell	2136	989	5	1
+Bot	2009	384	5	1
+les Borges del Camp	2167	1017	5	1
+Les Borges Blanques	2517	867	0	1
+Bonmatí	2971	2669	0	1
+Bonastre	2220	1439	4	1
+Boldú	2719	1005	0	1
+Bojar	1680	120	0	2
+Bovera	2317	650	0	1
+Blanes	2674	2790	7	1
+Biure de Gaià	2483	1350	0	1
+Bítem	1851	532	0	1
+la Bisbal del Penedès	2283	1483	0	1
+la Bisbal de Falset	2280	723	4	1
+Biosca	2842	1359	4	1
+Binéfar	2851	294	6	0
+Binaced	2826	201	5	0
+Bigues i Riells	2683	2233	6	1
+Bescanó	2966	2739	6	1
+Benlloch	1211	27	5	2
+Benissanet	2050	633	0	1
+Benifallet	1974	518	5	1
+Benicàssim	1050	67	6	2
+Benicarló	1416	427	7	2
+Benavent de Segrià	2696	634	0	1
+Benasques	1193	61	0	2
+Belver de Cinca	2693	178	5	0
+Bellvís	2673	818	5	1
+Bellvei	2233	1583	0	1
+Bellveí	2750	1300	0	1
+Belltall	2500	1183	0	1
+Bellpuig	2626	1011	6	1
+Bellprat	2517	1433	3	1
+Bellmunt de Priorat	2150	767	0	1
+Bellmunt d'Urgell	2583	1400	0	1
+Bell-Lloch	2833	2983	0	1
+Bell-lloc d'Urgell	2633	783	0	1
+Bellcaire d'Urgell	2750	917	5	1
+Bellavista	2261	1276	0	1
+Belianes	2560	1016	4	1
+Bel	1624	163	0	2
+Begues	2333	1933	6	1
+Beseit / Beceite	1832	183	4	0
+Batea	2094	311	5	1
+Gualter	2932	1195	4	1
+Barcelona	2389	2159	9	1
+Barbens	2678	1017	5	1
+Barberà de la Conca	2400	1233	0	1
+Banyeres del Penedès	2283	1583	0	1
+Balsareny	2863	1874	5	1
+Ballobar	2621	192	5	0
+Ballestar	1664	176	0	2
+Sant Miquel de Balenyà	2842	2251	0	1
+Valldellou / Baldellou	2918	547	3	0
+Balaguer	2791	811	6	1
+Baells	2953	460	0	0
+Badalona	2450	2247	8	1
+Azanuy	2973	311	0	0
+Aitona	2483	467	5	1
+Aiguafreda	2768	2251	5	1
+Avinyonet del Penedès	2350	1783	0	1
+Avinyó	2864	1971	5	1
+Aspa	2495	673	4	1
+Ascó	2183	567	5	1
+Artesa de Segre	2895	1046	5	1
+Artesa de Lleida	2550	700	0	1
+Artés	2798	1954	6	1
+Arrabal de la Leche	1791	533	0	1
+Jesús	1827	508	0	1
+Arnes	1910	261	4	1
+Ariéstolas	2964	193	0	0
+Argilaga	2212	1294	0	1
+Argentona	2553	2401	6	1
+l' Argentera	2133	917	0	1
+Arenys de Munt	2614	2540	6	1
+Arenys de Mar	2582	2549	6	1
+Arenys de Lledó / Arens de Lledó	1992	271	4	0
+Ardèvol	2850	1517	0	1
+Ardenya	2170	1344	0	1
+Archs	2694	831	0	1
+Arbúcies	2817	2517	0	1
+l'Arbocet	2100	967	0	1
+L'Arboç	2267	1600	0	1
+Arbeca	2542	925	5	1
+Anroig	1513	118	0	2
+Anglesola	2656	1083	5	1
+Anglès	2956	2636	6	1
+Andamí	2833	583	0	1
+Amposta	1710	579	7	1
+Ametlla	2575	1239	0	1
+Altet	2684	1142	0	1
+Altafulla	2143	1373	6	1
+Alpicat	2666	556	6	1
+Alòs de Balaguer	2917	967	4	1
+Almudáfar	2644	206	0	0
+Almoster	2198	1112	5	1
+Almenar	2796	568	5	1
+Almatret	2306	424	0	1
+Almacelles	2732	437	6	1
+Alió	2294	1306	4	1
+Alguaire	2737	584	5	1
+Algerri	2815	636	4	1
+el Gaió	2833	379	4	0
+Alforja	2211	975	5	1
+Alfés	2521	620	4	1
+Alfarràs	2817	583	5	1
+Alfara de Carles	1874	400	4	1
+Alfar	2617	2433	0	1
+Alfántega	2828	148	3	0
+Alfages	2827	265	0	0
+Alentorn	2926	1062	0	1
+Alella	2494	2295	6	1
+l' Aleixar	2200	1050	0	1
+Aldover	1880	500	5	1
+Alcover	2263	1170	6	1
+Alcoletge	2648	694	5	1
+Alcolea de Cinca	2719	117	5	0
+Alcocéber	1251	284	6	2
+Alcarràs	2567	517	6	1
+Alcanó	2481	617	4	1
+Alcanar	1543	481	6	1
+el Campell / Alcampell	2906	432	5	0
+Alcalà de Xivert	1300	233	6	2
+Albocàsser	1350	33	5	2
+l' Albiol	2250	1100	0	1
+Albinyana	2250	1483	0	1
+l' Albi	2417	933	0	1
+Albesa	2753	659	5	1
+Albelda	2865	460	5	0
+Albatàrrec	2567	600	0	1
+Albarca	2301	913	0	1
+Albalate de Cinca	2725	152	5	0
+l' Albagés	2450	750	0	1
+Aiguaviva	2938	2762	4	1
+Aiguamúrcia	2333	1367	4	1
+Aguiló	2553	1418	0	1
+Aguilar de Segarra	2748	1629	4	1
+Agramunt	2787	1097	6	1
+Agell	2535	2404	0	1
+Abrera	2517	1901	6	1
+Vilafortuny	2073	1098	0	1
+Su	2889	1564	0	1
+Gàrzola	2963	1028	0	1
+Lluçars	2975	1057	0	1
+Blancafort	2437	1160	0	1
+Santa Ponsa	509	2477	6	3
+Gimenells	2651	390	0	1
+el Pla de la Font	2687	355	0	1
+la Lleitera	2536	417	0	0
+Mont-ral	2575	380	0	0
+Vensilló / Vencillón	2705	324	0	0
+San Miguel	2685	312	0	0
+Torre de Santolària	2760	403	0	0
+Molinot de Tamarit	2774	382	0	0
+la Melusa	2780	375	2	0
+el Torricó / Altorricon	2803	414	5	0
+Miporquet	2821	455	0	0
+Ventafarines	2745	368	0	0
+Pelegrinyó	2905	375	0	0
+Rocafort de Llitera	2904	386	0	0
+Seganta	2976	495	0	0
+Quatrecorts	2957	407	0	0
+Las Pueblas	2813	291	0	0
+Santa Anna	2882	574	0	0
+Sorita	2990	441	0	0
+Palmanova	525	2539	6	3
+Magaluf	511	2535	6	3
+Can Pastilla	536	2718	6	3
+Orient	734	2760	0	3
+Peguera	538	2448	6	3
+Portals Nous	534	2570	0	3
+Camp de Mar	538	2424	5	3
+Miami Platja	2010	939	0	1
+Riumar	1725	840	4	1
+ses Illetas	541	2593	0	3
+Coma-ruga	2180	1525	6	1
+Portals Vells	472	2520	0	3
+Pòrtol	617	2771	0	3
+Lluc	822	2885	0	3
+la Conreria	2501	2240	0	1
+San Carlos	34	1566	0	3
+Port de Sant Miquel	82	1441	0	3
+Cala Mayor	553	2607	0	3
+Costa d'en Blanes	527	2552	0	3
+Sant Ponç	2999	2818	0	1
+Sant Eloi	2729	2908	0	1
+Sa Torre	441	2754	0	3
+Sant Vicent de sa Cala	76	1591	0	3
+El Mas d'en Bosc	2089	1092	0	1
+El Mas Blau	2318	2074	0	1
+El Llac del Cigne	2859	2767	0	1
+Ardiaca	2062	1024	0	1
+Almeda i Can Mercader	2351	2090	0	1
+Son Vida	592	2596	0	3
+Cala de Portinatx	108	1517	4	3
+Ullaró	776	2986	0	3
+Puig de Ros	450	2751	0	3
+Playa de Palma	525	2742	0	3
+Segur de Calafell	2196	1606	0	1
+el Poble Nou del Delta	1644	687	0	1
+Deltebre	1719	708	6	1
+Cala Blava	484	2737	4	3
+Camarles	1782	655	0	1
+Sant Joan del Pas	1605	393	0	1
+Tolleric	417	2746	0	3
+San Lorenzo de Balafia	34	1473	0	3
+Es Pil-lari	528	2755	0	3
+Cala Llenya	18	1592	0	3
+Ruberts	622	2936	0	3
+Maioris	454	2750	0	3
+Port Adriano	495	2476	0	3
+Santa Fe del Montseny	2774	2462	0	1
+Masmolets	2316	1234	0	1
+Sant Guim de Freixenet	2656	1420	0	1
+Sant Joan de Mediona	2479	1612	5	1
+Santa Agnès de Malanyanes	2599	2348	0	1
+Las Maravillas	525	2743	0	3
+Sometimes	529	2733	0	3
+Marina d'Or	1111	154	0	2
+El Toro	485	2482	5	3
+San Salvador	2184	1543	0	1
+Pineda de Santa Cristina	2282	1436	0	1
+Campllong	2897	2832	3	1
+Sant Agustí	551	2597	6	3
+Can Codolar	7	1548	0	3
+Llefià	2438	2220	7	1
+Spanisches Dorf "Pueblo Espanol"	572	2627	0	3
+San Adrian de Besos	2433	2233	0	1
+Cala Pi	366	2849	0	3
+Cala Vinyes	492	2536	0	3
+Bellaterra	2503	2087	0	1
+Cala Fornells	539	2413	0	3
+Baix Llobregat	2430	1967	0	1
+Port des Canonge	699	2555	0	3
+La Mora	2129	1346	0	1
+El Mas Lluners	2950	2690	0	1
+El Mas de Bondia	2606	1192	0	1
+Masos de Vespella	2197	1363	0	1
+L'Ametlla de Segarra	2574	1242	0	1
+Cas Català	547	2596	0	3
+Sant Mateu d'Albarca	38	1382	0	3
+El Pla de Manlleu	2368	1501	0	1
+Costa de la Calma	526	2481	0	3
+Marratxinet	642	2754	0	3
+Cantallops	2367	1800	0	1
+Prenafeta	2377	1224	0	1
+Les Franqueses del Vallès	2619	2298	0	1
+Na Xamena	80	1421	0	3
+Xalets de la Solana	2861	832	0	1
+Casa Nova	2786	2997	0	1
+Roca de Malvet	2830	2998	0	1
+Els Escuts	2832	2911	0	1
+Sa Ràpita	365	2942	5	3
+Can Cartró	2396	1738	0	1
+L'Aldea	1742	612	0	1
+Sant Llorenç de Montgai	2868	841	0	1
+Sant Marçal	2309	1604	0	1
+Castellbell i el Vilar	2634	1864	0	1
+l'Arboçar De Baix	2329	1761	0	1
+Sant Ponç	2962	1602	0	1
+Calonge de Segarra	2761	1477	0	1
+Sant Jaume d'Enveja	1706	726	0	1
+l'Eucaliptus	1659	787	0	1
+Calafat	1925	843	0	1
+l'Almadrava	1938	857	0	1
+El lligallo del Gànguil	1757	652	0	1
+Bendinat	535	2579	0	3
+Viladellops	2306	1737	0	1
+Las Tres Cales	1912	809	0	1
+Son Serralta	617	2543	3	3
+Palmanyola	661	2673	0	3
+Ribera de Cabanes	1155	159	0	2
+Saló	2845	1643	0	1
+Vila-sana	2663	927	0	1
+Bonavista	2119	1192	0	1
+Les Roquetes	2229	1745	0	1
+Son Ferrer	497	2501	6	3
+Torreblanca	2932	1148	0	1
+Palouet	2797	1357	0	1
+Sol de Mallorca	481	2525	0	3
+Vallferosa	2845	1433	0	1
+Badia Blava	433	2753	0	3
+Sant Salvador	2157	1242	0	1
+Can Trabal	2319	1755	0	1
+La Gabarra	2366	2070	0	1
+Montbarbat	2751	2779	0	1
+Castellnou de Bages	2834	1837	0	1
+Escaladei	2248	811	0	1
+Vallivana	1540	54	0	2
+Ses Palmeres	473	2752	0	3
+Pelagalls	2752	1203	0	1
+Callús	2781	1784	0	1
+Font-Rubí	2434	1591	0	1
+Talavera	2582	1338	0	1
+Civit	2577	1381	0	1
+Martivell	2423	1844	0	1
+Casablanca	2423	1837	0	1
+Badia Gran	427	2750	0	3
+Vallgornera	365	2871	0	3
+Ses Covetes	355	2971	0	3
+Terrafortuna	2762	2784	0	1
+Niagara Parc	2717	2690	0	1
+Can Valls	2621	2190	0	1
+Sant Pere Molanta	2348	1740	4	1
+Monestir de Montserrat	2594	1839	0	1
+Montcortés de Segarra	2706	1230	0	1
+Arañó	2705	1218	0	1
+El Canós	2688	1205	0	1
+Muller	2708	1209	0	1
+Riudovelles	2714	1195	0	1
+Ratera	2752	1223	0	1
+Sisteró	2754	1208	0	1
+Tordera	2679	1223	0	1
+Odina	2910	47	0	0
+Monte Julia	2763	227	0	0
+Argensola	2598	1445	0	1
+Vilves	2918	1083	3	1
+Anya	2924	1107	3	1
+Cami Vell de Sant Mateu	14	1374	0	3
+Arbolí	2242	949	0	1
+Puigventós	2752	2796	0	1
+Fontscaldes	2332	1232	0	1
+Vallcàrquera	2726	2294	0	1
+el Palà de Torroella	2854	1720	0	1
+la Bassa Nova	2780	513	0	1
+Grions	2761	2609	0	1
+Olzinelles	2700	2500	0	1
+Tòrrec	2980	1074	0	1

@@ -1,0 +1,151 @@
+Azad Kashmir	Gilgit-Baltistan	Islamabad	Jammu and Kashmir	Khyber Pakhtunkhwa	Punjab
+Pūnch	770	2093	7	3
+Yechagām	987	2752	6	3
+Uri	1086	2032	6	3
+Tsrār Sharīf	863	2765	6	3
+Thanna Mandi	542	2381	6	3
+Tangdhār	1398	1860	6	3
+Sumbal	1231	2647	6	3
+Srinagar	1086	2806	9	3
+Sopur	1287	2472	7	3
+Sogām	1501	2382	6	3
+Shopian	717	2834	6	3
+Safāpūr	1261	2664	6	3
+Riāsi	81	2832	6	3
+Rāmgarh	404	2224	6	3
+Rajaori	375	2309	7	3
+Pulwama	874	2900	7	3
+Pattan	1161	2556	7	3
+Pāmpur	1015	2919	7	3
+Nāushahra	157	2240	6	3
+Māgām	1093	2590	6	3
+Khreuh	1019	2999	6	3
+Keran	1654	1953	6	3
+Handwāra	1397	2281	6	3
+Hājan	1299	2617	6	3
+Gulmarg	1054	2382	5	3
+Ganderbal	1226	2775	7	3
+Bāramūla	1209	2343	7	3
+Bandipura	1417	2643	7	3
+Badgām	1015	2721	6	3
+Dāra	1179	2908	5	3
+Faqir Gujri	1195	2915	5	3
+Sangam	1137	2771	5	3
+Gagarzoo	1108	2770	5	3
+Badāmibāgh	1074	2853	7	3
+Majhiāri	597	2225	6	3
+Hāmre	1211	2511	5	3
+Asham	1252	2626	6	3
+Takan Wari Pora	1159	2711	5	3
+Kunzar	1095	2500	5	3
+Soyībug	1077	2706	8	3
+Watargām	1319	2374	6	3
+Hanjishart	1393	2340	9	3
+Kupwāra	1031	2264	6	3
+Buna Hir	1524	2203	6	3
+Gulgam	1550	2217	6	3
+Solakut	1539	2255	6	3
+Kopawor	1529	2264	7	3
+Dārapur	1512	2414	6	3
+Surankōt	627	2275	6	3
+Khān Sāhib	933	2657	5	3
+Krālapur	1000	2813	6	3
+Chadoora	945	2797	6	3
+Beerwah	1012	2596	6	3
+Abbaspur	817	1976	6	3
+Khonmoh	1058	2950	5	3
+Marhi	110	2842	6	3
+Talwara	105	2793	6	3
+Nowangabra	1362	1845	6	3
+Sunderbani	48	2488	6	3
+Nagam	926	2792	6	3
+Wail	1271	2804	6	3
+Mehmood Pora	687	2995	6	3
+Drug Mulla	1485	2287	6	3
+Fārward Kahūta	882	2107	6	3
+Dever Inder Bug	1456	2451	6	3
+Shitlu	1237	2351	5	3
+Pariswani	1060	2486	5	3
+Lasjan	1042	2870	6	3
+Hanjishart	1393	2340	9	3
+Sharifabad	434	1363	7	5
+Rawalakot	858	1760	7	0
+Zaida	1060	467	7	4
+Tordher	990	286	8	4
+Topi	1070	621	7	4
+Thal	2478	244	7	4
+Swabi	1120	470	7	4
+Sehnsa	514	1755	6	0
+Sanjwal	761	433	6	5
+Saidu Sharif	1747	356	0	4
+Saidpur	742	1070	6	2
+Rawalpindi	597	1048	9	5
+Pindi Gheb	241	265	7	5
+Phulra	1335	1056	5	4
+Patan	2110	1008	0	4
+Pallandri	715	1684	7	0
+New Mirpur City	148	1752	8	0
+Muzaffarābād	1370	1471	9	0
+Murree	908	1390	7	5
+Mingora	1779	363	8	4
+Mardan	1198	50	8	4
+Mansehra	1330	1197	7	4
+Kuri Dulal	384	1264	7	5
+Kotli	518	1902	7	0
+Khuiratta	357	2028	6	0
+Kamra	747	1512	7	5
+Kahuta	592	1387	7	5
+Jattial	875	440	6	5
+Jand	433	19	6	5
+Jamgah	896	290	6	5
+Jahangira	964	221	7	4
+Jaglot	2688	2624	7	1
+Islamabad	721	1043	9	2
+Hazro City	910	492	7	5
+Havelian	1053	1160	7	4
+Hattiān Bāla	1170	1734	6	0
+Haripur	998	935	7	4
+Haji Shah	877	328	6	5
+Hajira	774	1894	7	0
+Gujar Khan	254	1304	7	5
+Gilgit	2919	2312	8	1
+Fatehjang	565	643	7	5
+Dursh Khela	2000	452	7	4
+Daultala	193	1141	6	5
+Daggar	1511	484	0	4
+Chilas	2413	2104	0	1
+Bhata	420	1301	6	5
+Battagram	1677	1023	9	4
+Bāgh	981	1776	7	0
+Baffa	1438	1224	6	4
+Attock City	767	360	8	5
+Alipur	649	1178	6	2
+Akora Khattak	1003	126	7	4
+Abbottabad	1146	1212	8	4
+Kamra	855	394	7	5
+Kotlai	1787	235	6	4
+Musa Banda/Musa khan kallay	1034	482	6	4
+Dregun	1598	1587	5	4
+Khai Gala	846	1827	6	0
+Charhoi	302	1955	6	0
+Islamgarh	190	1838	6	0
+Sarni	1317	1049	5	4
+Arbora	1462	1057	6	4
+Alpurai	1920	633	0	4
+Shingli Bala	1679	985	6	4
+Oghi	1498	1014	7	4
+Eidghah	2347	2856	0	1
+Dasu	2292	1291	0	4
+Athmuqam	1572	1897	0	0
+Nazir Town	306	1483	6	5
+Amirabad	1187	1091	5	4
+Kakad Wari Dir Upper	1998	73	5	4
+Dhirkot	1039	1577	8	0
+Garhi Dupatta	1226	1615	6	0
+Hattian Bala	1169	1743	0	0
+Fatehpur	492	2106	6	0
+Ashanagro Koto	1108	245	5	4
+Athhmuqam	1589	1913	6	0
+Chaksawari	264	1785	7	0
+Mughalabad	897	1425	6	5
+Kabal	1792	285	8	4

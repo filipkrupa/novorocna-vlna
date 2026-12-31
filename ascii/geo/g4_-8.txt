@@ -1,0 +1,9 @@
+Praia	Ribeira Grande de Santiago
+São Martinho Grande	2925	432	4	1
+Praia	2932	487	8	0
+São Francisco	2979	507	5	0
+Cidade Velha	2915	395	5	1
+Porto Mosquito	2951	315	5	1
+São Martinho Pequeno	2945	437	5	0
+Salineiro	2938	397	5	1
+Santana	2991	364	5	1

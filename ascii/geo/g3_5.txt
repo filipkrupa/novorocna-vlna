@@ -1,0 +1,20 @@
+Chari-Baguirmi	Far North	Guéra	Hadjer-Lamis	Mandoul	Mayo-Kebbi Est	Tandjilé
+Yagoua	1341	233	7	1
+Ngama	2787	2159	6	3
+Ngama	2783	2167	6	0
+Melfi	2060	2936	6	2
+Massenya	2403	1170	6	0
+Maro	223	2710	7	4
+Mandelia	2730	245	7	0
+Laï	397	1301	7	6
+Kelo	309	807	7	6
+Guelendeng	1918	550	7	5
+Gounou Gaya	629	513	7	5
+Goundi	363	2366	6	4
+Fianga	915	140	7	5
+Dourbali	2806	867	6	0
+Déressia	760	1270	7	6
+Bousso	1485	1711	6	0
+Bongor	1281	374	7	5
+Bodo	2787	715	6	0
+Béré	320	1155	6	6

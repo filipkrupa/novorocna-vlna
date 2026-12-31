@@ -1,0 +1,53 @@
+Chaco	Jujuy	Salta	Santiago del Estero	Tucuman
+Yerba Buena	187	705	7	4
+Vaqueros	2304	590	6	2
+Trancas	769	719	6	4
+Tafí Viejo	267	739	7	4
+Tafí del Valle	148	289	6	4
+Taco Pozo	1384	2733	6	0
+Santa Rosa de Tastil	2549	48	5	2
+Santa Clara	2690	1339	6	1
+San Salvador de Jujuy	2807	707	8	1
+San Pedro de Jujuy	2769	1134	7	1
+San Miguel de Tucumán	184	789	9	4
+San Lorenzo	2264	513	7	2
+San Carlos	1107	71	5	2
+San Antonio	2632	666	0	1
+Salta	2194	580	9	2
+Rosario de Lerma	2014	422	7	2
+Rosario de la Frontera	1201	1026	7	2
+Río Piedras	1686	1090	5	2
+Palpalá	2742	786	7	1
+Nueva Esperanza	801	1762	0	3
+Nuestra Señora de Talavera	1540	2221	5	2
+San José de Metán	1503	1029	7	2
+Lules	72	661	0	4
+La Viña	1533	433	5	2
+Las Lajitas	2272	1807	6	2
+La Merced	2033	511	6	2
+La Mendieta	2686	1033	6	1
+La Candelaria	873	949	0	2
+La Caldera	2395	618	5	2
+Joaquín V. González	1886	1874	6	2
+La Esperanza	2775	1162	6	1
+Guachipas	1478	491	5	2
+General Pizarro	2772	2011	6	2
+General Güemes	2326	953	7	2
+Gaona	1759	1960	5	2
+El Quebrachal	1717	1933	6	2
+El Galpón	1619	1348	6	2
+El Carril	1928	507	6	2
+El Carmen	2611	738	0	1
+Coronel Mollinedo	2460	1899	5	2
+Coronel Moldes	1720	522	6	2
+Chicoana	1895	465	6	2
+San José de los Cerrillos	2103	516	7	2
+Campo Quijano	2091	360	6	2
+Cafayate	927	22	6	2
+Villa Burruyacú	500	1256	5	4
+Banda del Río Salí	160	837	0	4
+Apolinario Saravia	2568	2004	6	2
+Animaná	1030	52	5	2
+El Quebachal	1667	1982	6	2
+El Bordo	2340	895	6	2
+Barrio La Rotonda	1917	462	5	2

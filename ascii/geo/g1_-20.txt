@@ -1,0 +1,8 @@
+East Berbice-Corentyne	Potaro-Siparuni	Roraima	Upper Demerara-Berbice	Upper Takutu-Upper Essequibo
+Bonfim	360	167	6	2
+Normandia	881	377	6	2
+Skeldon	2870	2853	6	0
+Mahdia	2285	850	6	1
+Lethem	373	200	6	4
+Ituni	2537	1744	4	3
+Corriverton	2933	2851	6	0

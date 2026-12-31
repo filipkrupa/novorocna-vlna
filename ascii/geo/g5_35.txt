@@ -1,0 +1,107 @@
+Amnat Charoen	Attapu	Champasak Province	Da Nang City	Khammouane Province	Quang Ngai	Quang Tri	Salavan Province	Savannakhet Province	Thừa Thiên Huế Province	Ubon Ratchathani	Xékong
+Salavan	717	1417	6	7
+Pakse	120	799	7	2
+Ban Xèpôn	1681	1239	5	8
+Ban Thatèng	433	1383	6	11
+Phônthong	101	654	0	2
+Muang Phin	1534	1024	0	8
+Pakxong	182	1230	6	2
+Ban Mahaxai	2417	198	5	4
+Ban Dônghén	1703	282	0	8
+Lamam	417	1695	6	11
+Ban Nakay-Tai	2751	127	5	4
+Ban Laongam	465	1167	7	7
+Ban Kèngkok	1444	198	6	8
+Ban Adon	914	1952	4	11
+Ban Achung	1283	1893	5	7
+Achiang (1)	1283	1917	5	7
+Ban Vangtat-Kang	41	2394	4	1
+Dak Cheung	467	2267	5	11
+Sanaxy	22	2260	0	1
+Sekong	346	1724	7	11
+Ban Ôkat-Noy	495	773	4	7
+Ban Bachiang	253	932	6	2
+Ban Dansavan	1625	1578	5	8
+Dark Man	449	2366	4	11
+Oudomsouk	2714	150	5	4
+Na Tan	897	293	0	10
+Trakan Phut Phon	612	21	0	10
+Tan Sum	316	155	0	10
+Si Mueang Mai	493	276	0	10
+Pho Sai	826	261	0	10
+Phibun Mangsahan	245	229	7	10
+Khong Chiam	319	495	0	10
+Khemarat	1043	218	0	10
+Chanuman	1234	1	0	0
+Sawang Wirawong	242	92	6	10
+Na Yia	64	60	0	10
+Don Mot Daeng	379	28	0	10
+Sirindhorn	201	392	0	10
+Xuân Sơn	2617	1317	6	6
+Thôn La Vang Chinh	1717	2233	6	6
+Ái Tử	1769	2165	0	6
+Quy Đạt	2805	970	0	6
+Ba Đồn	2754	1424	8	6
+Quán Hàu	2404	1641	7	6
+Phú Vang	1439	2714	0	9
+Phong Điền	1583	2364	8	9
+Thạnh Mỹ	749	2837	0	3
+Kiến Giang	2223	1790	0	6
+Lao Bảo	1614	1601	6	6
+Khe Sanh	1628	1739	6	6
+Hương Trà	1525	2475	7	9
+Hương Thủy	1422	2640	7	9
+Huế	1462	2595	9	9
+Hồ Xá	2068	2005	6	6
+Hải Lăng	1693	2251	0	6
+Gio Linh	1925	2084	6	6
+Giáo Liêm	1850	2150	5	6
+Đồng Hới	2469	1622	8	6
+Ðông Hà	1816	2100	8	6
+Cam Lộ	1808	1994	7	6
+Hoàn Lão	2584	1534	7	6
+Bà Nà	983	2983	6	3
+A Lưới	1272	2234	6	9
+Đồng Lê	2884	1025	0	6
+Krông Klang	1689	1887	6	6
+Khe Tre	1169	2718	0	9
+Sịa	1575	2511	0	9
+Hương Nguyên	1239	2441	5	9
+A Roàng Hai	1112	2397	5	9
+Prao	924	2648	6	3
+Khâm Đức	445	2793	0	3
+Đắk Glei	86	2736	0	5
+thị xã Quảng Trị	1751	2183	7	6
+A Ngo	1258	2244	5	9
+Đông Sơn	1113	2320	5	9
+Hồng Bắc	1277	2183	5	9
+Hồng Hạ	1301	2313	5	9
+Hồng Kim	1335	2237	5	9
+Hồng Thái	1184	2207	5	9
+Hồng Thượng	1186	2261	5	9
+Hồng Vân	1365	2122	5	9
+Phú Vinh	1228	2296	5	9
+Lâm Đớt	1076	2356	6	9
+Quảng Nhâm	1231	2184	6	9
+Sơn Thủy	1253	2273	5	9
+Trung Sơn	1325	2161	5	9
+A Rooi	875	2628	5	3
+A Ting	986	2827	5	3
+Ba	963	2906	6	3
+Ka Dăng	881	2808	5	3
+Jơ Ngây	929	2773	5	3
+Mà Cooi	836	2694	5	3
+Sông Kôn	994	2767	5	3
+Tà Lu	967	2688	5	3
+Tư	1017	2910	5	3
+Za Hung	892	2677	5	3
+A Nông	971	2472	5	3
+A Tiêng	906	2491	5	3
+A Vương	965	2549	5	3
+A Xan	808	2316	5	3
+Bha Lê	973	2510	5	3
+Ch’ Ơm	797	2269	5	3
+Dang	827	2579	5	3
+Ga Ri	747	2266	5	3
+Lăng	826	2456	5	3
+Tr'Hy	796	2366	5	3

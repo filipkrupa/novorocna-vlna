@@ -1,0 +1,4 @@
+Ailinglaplap Atoll	Jabat Island	Namu Atoll
+Airuk	1277	820	0	0
+Loen	1760	231	0	2
+Jabat	1750	975	3	1

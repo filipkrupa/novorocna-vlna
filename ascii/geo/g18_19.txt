@@ -1,0 +1,56 @@
+Bashkortostan Republic	Chelyabinsk	Perm Krai	Sverdlovsk Oblast
+Zlatoust	1172	2655	8	1
+Yuryuzan’	863	1422	6	1
+Vyazovaya	905	1356	5	1
+Verkhniye Sergi	2647	2556	6	3
+Verkhniye Kigi	1408	1601	6	0
+Ust’-Katav	937	1176	7	1
+Ufimskiy	2708	1052	5	3
+Uchaly	358	2436	7	0
+Tirlyanskiy	211	1581	6	0
+Syrostan	1063	2900	5	1
+Maloyaz	1178	1156	0	0
+Sim	993	698	6	1
+Satka	1041	2047	7	1
+Sars	2550	137	6	2
+Sarana	2477	726	5	3
+Revda	2802	2938	7	3
+Pervouralsk	2905	2944	8	3
+Oktyabr’skiy	2517	205	6	2
+Nyazepetrovsk	2037	2599	6	1
+Novoutkinsk	2993	2557	6	3
+Novobelokatay	1707	1957	6	0
+Nizhnyaya Irga	2867	422	5	3
+Nizhniy Ufaley	1915	2984	5	1
+Nizhniye Sergi	2661	2300	6	3
+Min’yar	1073	555	6	1
+Mindyak	23	1789	5	0
+Mikhaylovsk	2436	2120	6	3
+Mezhozërnyy	146	2374	6	1
+Mezhevoy	1171	1781	6	1
+Mesyagutovo	1532	1246	6	0
+Mariinsk	2616	2867	4	3
+Magnitka	1347	2696	6	1
+Leninsk	903	2867	5	1
+Kusa	1345	2440	7	1
+Kropachëvo	1011	990	6	1
+Krasnoufimsk	2614	769	7	3
+Katav-Ivanovsk	753	1201	7	1
+Karayar	1700	23	4	0
+Inzer	217	556	6	0
+Duvan	1695	902	5	0
+Druzhinino	2789	2514	5	3
+Bol’sheust’ikinskoye	1945	1263	6	0
+Bisert’	2859	2053	6	3
+Bilimbay	2969	2815	6	3
+Berdyaush	1162	2146	6	1
+Bakal	942	1808	7	1
+Atig	2693	2423	6	3
+Asha	1000	255	7	1
+Arti	2420	1539	6	3
+Akhunovo	208	2602	6	0
+Achit	2800	902	6	3
+Trëkhgornyy	817	1448	7	1
+Mezhgor’ye	240	964	0	0
+Mursalimkino	1038	1559	5	0
+Mezgor'e	50	817	6	0

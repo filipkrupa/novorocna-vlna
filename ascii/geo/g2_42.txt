@@ -1,0 +1,87 @@
+Caraga	Davao Region
+Unidad	2536	229	5	0
+Trento	2046	64	6	0
+Tidman	2299	339	5	0
+Tiblawan	478	108	5	1
+Tibanbang	632	105	6	1
+Taytayan	1734	502	6	1
+Tarragona	1049	447	6	1
+Tapia	1754	12	5	1
+Tamisan	844	298	5	1
+Talisay	720	100	5	1
+Tagbina	2452	171	7	0
+Surup	390	146	5	1
+Santiago	1289	573	5	1
+Santa Maria	2033	162	5	0
+Santa Maria	1992	445	5	0
+Santa Josefa	1991	30	6	0
+San Rafael	1764	456	5	1
+San Pedro	1342	517	6	1
+San Mariano	1500	0	6	1
+San Luis	1441	551	5	1
+Batobato	825	85	6	1
+San Ignacio	1119	488	6	1
+San Alfonso	1780	420	5	1
+Salvacion	2713	208	5	0
+Salvacion	2000	125	6	0
+Rosario	2387	3	0	0
+Pondaguitan	361	178	5	1
+Pasian	1928	67	6	1
+Panikian	1011	24	5	1
+Bantacan	1604	130	5	1
+Nangan	473	124	5	1
+Monkayo	1815	54	7	1
+Mayo	1002	332	5	1
+Mati	955	217	8	1
+Marihatag	2806	297	6	0
+Manikling	879	61	5	1
+Manay	1215	540	7	1
+Manat	1564	18	5	1
+Manat	1533	17	6	1
+Mahanob	1573	507	6	1
+Magdug	548	95	5	1
+Luzon	519	94	5	1
+Lupon	898	10	7	1
+Lukatan	1010	421	5	1
+Loyola	2335	334	5	0
+Lingig	2039	412	6	0
+Limot	1040	273	5	1
+Libertad	2108	26	6	0
+Lianga	2634	95	6	0
+La Union	704	88	6	1
+La Paz	2985	263	5	0
+Kinablangan	1693	549	6	1
+Jovellar	1064	456	5	1
+Javier	2489	85	5	0
+Ilangay	913	50	5	1
+Hinatuan	2372	334	7	0
+Sigaboy	654	73	6	1
+Gamut	2532	241	5	0
+Gabi	1622	92	6	1
+Davan	915	153	6	1
+Cuevas	2019	94	5	0
+Compostela	1673	89	7	1
+Cateel	1791	453	6	1
+Caraga	1330	567	6	1
+Cagwait	2919	301	0	0
+Cabinuangan	1683	33	6	1
+Boston	1871	364	5	1
+Bobon	868	328	6	1
+Bitaogan	768	77	5	1
+Bislig	2215	316	7	0
+Bigaan	2317	281	5	0
+Baylo	1855	56	5	1
+Bayabas	2970	286	0	0
+Batiano	1553	491	5	1
+Basa	2072	64	5	0
+Barobo	2535	121	6	0
+Barcelona	2159	434	5	0
+Baon	796	88	5	1
+Banaybanay	962	17	0	1
+Baganga	1574	560	6	1
+Baculin	1452	584	5	1
+Bacolod	2932	289	5	0
+Babag	1733	71	5	1
+Aras-asan	2888	311	6	0
+Amaga	2531	70	5	0
+Alegria	2507	12	6	0

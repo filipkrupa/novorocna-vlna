@@ -1,0 +1,67 @@
+Balochistan	Sindh
+Chuhar Jamali	394	1993	6	1
+Uthal	1807	622	6	0
+Thatta	747	1924	7	1
+Tharu Shah	2942	2118	6	1
+Tando Muhammad Khan	1124	2537	8	1
+Tando Jam	1428	2529	7	1
+Tando Bago	789	2965	8	1
+Tando Allahyar	1460	2717	8	1
+Tando Adam	1768	2662	8	1
+Talhar	885	2814	8	1
+Sinjhoro	2030	2809	8	1
+Goth Shams Pir	844	922	6	1
+Shahpur Chakar	2154	2650	7	1
+Shahdadpur	1925	2623	8	1
+Sehwan	2425	1861	7	1
+Sann	2040	2138	6	1
+Sanghar	2047	2949	7	1
+Sakrand	2138	2274	7	1
+Rajo Khanani	984	2854	6	1
+Goth Phulji	2881	1682	6	1
+Pad Idan	2775	2301	7	1
+Nawabshah	2239	2404	8	1
+Naushahro Firoz	2840	2123	6	1
+Moro	2663	2000	8	1
+Mirpur Sakro	547	1628	6	1
+Mirpur Bhtoro	729	2260	6	1
+Matli	1043	2656	7	1
+Matiari	1597	2447	6	1
+Manjhand	1908	2237	8	1
+Kotri	1366	2308	8	1
+Khadro	2147	2718	6	1
+Keti Bandar	144	1451	5	1
+Kario Ghanwar	808	2605	6	1
+Karaundi	2897	2406	6	1
+Karachi	861	1010	9	1
+Kandiari	2916	2522	6	1
+Kadhan	480	2986	6	1
+Johi	2692	1614	6	1
+Jhol	1955	2889	7	1
+Jati	355	2267	6	1
+Jamshoro	1436	2280	0	1
+Hyderabad	1397	2377	9	1
+Hala	1815	2422	7	1
+Gharo	742	1585	7	1
+Gadani	1119	732	6	0
+Dureji	1884	1303	6	0
+Daur	2455	2318	8	1
+Daulatpur	2502	1971	6	1
+Darya Khan Marri	2678	2287	6	1
+Daromehar	794	2180	6	1
+Dadu	2730	1777	8	1
+Chamber	1294	2812	6	1
+Bulri	867	2333	6	1
+Bhit Shah	1806	2491	7	1
+Bhiria	2910	2195	6	1
+Bhan	2558	1721	6	1
+Berani	1785	2808	6	1
+Bela	2227	312	7	0
+Bandhi	2588	2302	6	1
+Badin	656	2837	8	1
+Sakran	1064	958	7	0
+Kurkali Sindh Pakistan	1941	2818	7	1
+Jām Sāhib	2296	2629	6	1
+Nooriabad	1175	1800	5	1
+Arif Wala	2325	296	8	0
+Hub	1026	885	8	0

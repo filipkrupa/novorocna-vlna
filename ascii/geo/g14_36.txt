@@ -1,0 +1,8 @@
+East Gobi Aymag
+Töhöm	2400	250	0	0
+Senj	2717	2767	0	0
+Öldziyt	2683	1017	0	0
+Nüden	1583	2467	0	0
+Hövsgöl	1606	1638	0	0
+Ergel	1150	1133	5	0
+Saynshand	2882	2116	7	0

@@ -1,0 +1,25 @@
+Gansu	Qinghai
+Yongdeng Chengguanzhen	734	1259	0	0
+Yongchang Chengguanzhen	2271	20	0	0
+Yitiaoshan	1153	2062	0	0
+Gaolan Chengguanzhen	335	1946	0	0
+Nianbo	480	416	8	1
+Sanlei	2626	1088	0	0
+Wuwei	1927	632	9	0
+Lanzhou	57	1840	9	0
+Wulan	565	2684	0	0
+Jinchang	2501	194	8	0
+Huazangsi	977	1135	0	0
+Haishiwan	346	858	0	0
+Gulang	1467	894	0	0
+Baiyin	547	2170	8	0
+Fulilu	102	1616	0	0
+Wangjia	8	812	0	1
+Shalianbao	10	111	0	1
+Anning Xilu	103	1719	0	0
+Zhangyelu	58	1823	0	0
+Xihu	67	1777	0	0
+Dongdajie	1927	634	0	0
+Renminlu	551	2170	0	0
+Xingpinglu	728	2814	0	0
+Guangzhoulu	2499	168	0	0

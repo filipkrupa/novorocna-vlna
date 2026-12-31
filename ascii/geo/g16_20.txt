@@ -1,0 +1,4 @@
+Aktobe	Orenburg Oblast
+Yrghyz	620	1261	6	0
+Selo Temirbeka Zhurgenova	2433	500	0	0
+Svetlyy	2820	851	6	1

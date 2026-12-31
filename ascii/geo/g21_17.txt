@@ -1,0 +1,9 @@
+Komi
+Yarega	435	2577	6	0
+Vodnyy	505	2409	6	0
+Ust-Tsilma	2441	1150	6	0
+Ukhta	569	2691	8	0
+Sosnogorsk	597	2892	7	0
+Shudayag	527	2606	5	0
+Izhma	2008	2911	5	0
+Borovoy	230	1890	5	0

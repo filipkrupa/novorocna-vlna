@@ -1,0 +1,8 @@
+Cuvette	Likouala	Sangha	Sangha-Mbaéré
+Bayanga	2905	1260	6	3
+Ouesso	1614	1052	7	2
+Ntokou-Raymondville	0	1391	6	0
+Mokéko	1563	941	6	2
+Makoua	7	633	7	0
+Epéna	1352	2453	5	1
+Pokola	1405	1318	6	2

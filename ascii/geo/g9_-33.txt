@@ -1,0 +1,153 @@
+Texas
+Edna	1979	2354	6	0
+Natalia	2190	137	5	0
+Agua Dulce	782	1091	5	0
+Alice	752	930	7	0
+Aransas Pass	909	1850	6	0
+Banquete	806	1204	5	0
+Beeville	1401	1250	6	0
+Bellville	2950	2743	6	0
+Benavides	599	592	5	0
+Bishop	586	1201	5	0
+Blessing	1871	2782	5	0
+Bloomington	1648	2108	5	0
+Blue Berry Hill	1389	1218	5	0
+Boerne	2795	268	6	0
+Bulverde	2744	547	6	0
+Canyon Lake	2875	737	7	0
+Castroville	2356	121	5	0
+Charlotte	1862	294	5	0
+China Grove	2389	651	5	0
+Cibolo	2562	773	7	0
+Columbus	2707	2460	5	0
+Comfort	2968	95	5	0
+Converse	2518	684	7	0
+Corpus Christi	801	1604	8	0
+Coyote Acres	713	866	4	0
+Cross Mountain	2645	341	5	0
+Cuero	2094	1711	6	0
+Driscoll	674	1251	5	0
+Eagle Lake	2590	2666	5	0
+East Bernard	2531	2929	5	0
+El Campo	2197	2730	6	0
+Elmendorf	2256	667	5	0
+Fair Oaks Ranch	2746	357	6	0
+Falfurrias	227	856	6	0
+Falls City	1983	983	4	0
+Flatonia	2688	1891	5	0
+Floresville	2134	844	6	0
+Freer	883	382	5	0
+Fulton	1061	1959	5	0
+Ganado	2041	2486	5	0
+Garden Ridge	2635	695	6	0
+George West	1332	882	5	0
+Geronimo	2663	1033	5	0
+Glidden	2701	2414	4	0
+Goliad	1668	1612	5	0
+Gonzales	2502	1548	6	0
+Gregory	922	1710	5	0
+Grey Forest	2616	319	4	0
+Hackberry	2578	2120	4	0
+Hallettsville	2444	2059	5	0
+Hebbronville	307	320	6	0
+Helotes	2578	310	6	0
+Holiday Beach	1169	1990	4	0
+Inez	1904	2212	5	0
+Ingleside	878	1788	6	0
+Ingleside On-the-Bay	829	1777	4	0
+Jourdanton	1918	454	6	0
+Karnes City	1885	1099	5	0
+Kenedy	1819	1151	5	0
+Kingsbury	2649	1173	5	0
+Kingsville	516	1144	7	0
+Kyle	2989	1123	7	0
+La Coste	2311	190	5	0
+La Grange	2906	2123	6	0
+La Vernia	2356	884	5	0
+Lake City	1079	1114	4	0
+Lake Dunlap	2676	928	5	0
+Lakehills	2605	57	6	0
+Lamar	1139	1994	4	0
+Leming	2073	516	5	0
+Live Oak	2565	664	6	0
+Lockhart	2885	1330	6	0
+Lolita	1839	2458	4	0
+Louise	2111	2597	5	0
+Luling	2681	1353	6	0
+Lytle	2233	204	5	0
+Macdona	2326	309	4	0
+Marion	2571	860	5	0
+Markham	1960	2935	5	0
+Martindale	2846	1159	5	0
+Mathis	1094	1172	6	0
+McQueeney	2589	958	5	0
+Moulton	2575	1857	5	0
+New Berlin	2464	899	4	0
+New Braunfels	2703	876	7	0
+Nixon	2267	1236	5	0
+North San Pedro	803	1317	5	0
+Odem	951	1418	5	0
+Orange Grove	957	1063	5	0
+Palacios	1708	2783	6	0
+Pettus	1618	1198	4	0
+Placedo	1691	2172	4	0
+Pleasanton	1967	521	6	0
+Point Comfort	1680	2440	5	0
+Port Aransas	834	1939	6	0
+Port Lavaca	1615	2374	6	0
+Port O'Connor	1448	2594	5	0
+Portland	877	1676	6	0
+Poteet	2041	432	5	0
+Poth	2070	918	5	0
+Premont	361	876	5	0
+Rancho Alegre	742	905	5	0
+Redwood	2810	1089	6	0
+Refugio	1305	1725	5	0
+Ricardo	421	1149	5	0
+Riviera	299	1185	4	0
+Robstown	790	1331	6	0
+Rockport	1021	1944	6	0
+Runge	1883	1287	5	0
+Saint Hedwig	2414	800	5	0
+Saint Paul	1099	1444	4	0
+San Antonio	2424	506	9	0
+San Diego	764	761	6	0
+San Felipe	2793	2899	5	0
+San Marcos	2883	1059	7	0
+Santa Clara	2512	879	5	0
+Sarita	222	1211	4	0
+Scenic Oaks	2711	324	6	0
+Schertz	2552	730	7	0
+Schulenburg	2682	2097	5	0
+Seadrift	1415	2286	5	0
+Sealy	2781	2843	6	0
+Seguin	2569	1035	7	0
+Selma	2584	694	6	0
+Shiner	2429	1829	5	0
+Sinton	1037	1491	6	0
+Skidmore	1254	1314	5	0
+Smiley	2268	1364	4	0
+Somerset	2226	342	5	0
+Stockdale	2237	1040	5	0
+Taft	979	1601	5	0
+Taft Southwest (historical)	974	1597	5	0
+Three Rivers	1460	817	5	0
+Tilden	1462	451	4	0
+Timberwood Park	2694	503	6	0
+Uhland	2958	1214	5	0
+Universal City	2548	709	7	0
+Victoria	1805	1996	7	0
+Von Ormy	2289	356	5	0
+Waelder	2695	1701	5	0
+Weimar	2703	2219	5	0
+Wharton	2312	2897	6	0
+Wimberley	2997	901	5	0
+Windcrest	2516	620	6	0
+Woodsboro	1238	1680	5	0
+Yoakum	2288	1848	6	0
+Yorktown	1981	1497	5	0
+Devine	2140	95	6	0
+Wallis	2631	2935	5	0
+Lakeshore Gardens-Hidden Acres	1124	1139	4	0
+Spring Gardens	762	1259	4	0
+Quail Creek	1776	1918	5	0

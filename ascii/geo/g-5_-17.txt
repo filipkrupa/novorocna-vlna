@@ -1,0 +1,46 @@
+Goiás	Mato Grosso	Tocantins
+Uruaçu	475	1859	7	0
+Trombas	1491	2260	5	0
+Santa Terezinha de Goiás	562	1293	0	0
+São Miguel do Araguaia	1725	837	7	0
+Santa Tereza de Goiás	1282	1984	5	0
+Porangatu	1559	1851	7	0
+Pilar de Goiás	236	1422	5	0
+Peixe	2975	2461	6	2
+Niquelândia	526	2540	7	0
+Mutunópolis	1268	1725	5	0
+Mozarlândia	255	429	6	0
+Itapaci	49	1451	7	0
+Hidrolina	276	1535	5	0
+Guarinos	268	1298	5	0
+Formoso	1346	2118	6	0
+Estrela do Norte	1132	1928	5	0
+Crixás	451	1031	6	0
+Colinas do Sul	846	2926	0	0
+Cocalinho	603	4	6	1
+Campinorte	689	1849	6	0
+Barro Alto	29	2084	6	0
+Araguaçu	2069	1174	6	2
+Alvorada	2520	1875	6	2
+Figueirópolis	2869	1826	6	2
+Jaú do Tocantins	2345	2407	5	2
+Palmeirópolis	1956	2598	6	2
+Sandolândia	2463	1075	6	2
+São Salvador do Tocantins	2256	2764	5	2
+Alto Horizonte	804	1661	6	0
+Amaralina	1074	1703	5	0
+Bonópolis	1364	1190	5	0
+Campinaçu	1210	2429	5	0
+Campos Verdes	742	1343	6	0
+Mara Rosa	984	1823	6	0
+Minaçu	1467	2780	7	0
+Mundo Novo	1224	719	6	0
+Nova Crixás	901	673	6	0
+Nova Iguaçu de Goiás	712	1612	5	0
+Novo Planalto	1756	1496	5	0
+São Luiz do Norte	137	1671	6	0
+Talismã	2205	1907	5	2
+Uirapuru	715	1078	5	0
+Montividiu do Norte	1651	2312	6	0
+Novo Santo Antônio	2709	32	5	1
+Bonópolis	1349	1167	0	0

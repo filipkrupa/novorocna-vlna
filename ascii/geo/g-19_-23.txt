@@ -1,0 +1,4 @@
+Region of Magallanes	Tierra del Fuego
+Ushuaia	2189	684	7	1
+Tolhuin	2489	1805	5	1
+Puerto Williams	2066	1390	5	0

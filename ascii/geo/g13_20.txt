@@ -1,0 +1,25 @@
+Bukhara	Dasoguz	Karakalpakstan	Lebap	Xorazm Region
+Seýdi	482	2914	7	3
+Şabat	2833	129	7	1
+Lebap	2049	1882	5	3
+Gazojak	2187	1404	7	3
+Darganata	1482	2159	6	3
+Çarwadar	1857	1979	5	3
+Yangibozor	2712	534	0	4
+Yangiariq	2366	604	0	4
+Urganch	2552	631	8	4
+Uchkuduk	2050	2783	7	0
+Shovot	2658	295	7	4
+Qo’shko’pir	2533	347	6	4
+Novyy Turtkul’	2550	1017	7	2
+Xonqa	2478	781	0	4
+Xiva	2386	364	8	4
+Hazorasp	2319	1074	6	4
+Gurlan	2841	393	7	4
+Druzhba	2222	1307	6	4
+Beruniy	2691	752	7	2
+Bog’ot	2354	818	0	4
+Beruniy Shahri	2699	755	0	2
+To‘rtko‘l Shahri	2561	1002	0	2
+Bo‘ston Shahri	2846	947	0	2
+Qorovul	2554	582	0	4

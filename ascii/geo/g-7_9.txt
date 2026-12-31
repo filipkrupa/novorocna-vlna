@@ -1,0 +1,26 @@
+Bulawayo	Central	Mashonaland West	Matabeleland North	Matabeleland South Province	Midlands Province	North-East
+Sebina	169	219	5	6
+Mathambgwane	9	332	6	1
+Masunga	375	449	6	6
+Makaleng	200	270	5	6
+Kalakamate	408	311	5	6
+Maitengwe	871	210	6	6
+Tutume	506	35	6	1
+Siviya	141	676	5	6
+Mathangwane	0	333	6	1
+Shangani	1217	2367	6	5
+Redcliff	1967	2783	7	5
+Plumtree	517	817	6	4
+Lupane	2069	807	5	3
+Kwekwe	2072	2815	8	5
+Kamativi Mine	2684	57	5	3
+Kadoma	2667	2915	8	2
+Inyati	1324	1847	6	3
+Insiza	1217	2200	5	4
+Gweru	1550	2817	8	5
+Gwanda	64	2007	7	4
+Gokwe	2795	1935	7	5
+Filabusi	467	2285	5	4
+Esigodini	710	1923	5	4
+Chakari	2937	2892	6	2
+Bulawayo	850	1583	9	0

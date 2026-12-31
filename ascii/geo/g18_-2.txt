@@ -1,0 +1,533 @@
+Andreas	Arbory	Ballaugh	Braddan	Bride	Castletown	Douglas	England	Jurby	Laxey	Lezayre	Malew	Marown	Maughold	Michael	Northern Ireland	Onchan	Patrick	Peel	Port Erin	Port St Mary	Ramsey	Santon	Scotland
+Workington	642	2456	7	7
+Wishaw	1767	2083	7	23
+Wigtown	868	1555	5	23
+Wigton	825	2839	6	7
+Whithorn	732	1584	5	23
+Whitehead	754	291	5	15
+Whitehaven	549	2416	7	7
+Whitburn	1867	2317	6	23
+West Linton	1750	2644	5	23
+West Kilbride	1690	1142	6	23
+West Calder	1852	2430	5	23
+Wemyss Bay	1876	1110	5	23
+Walkerburn	1623	2985	5	23
+Uplawmoor	1765	1504	4	23
+Ulverston	196	2904	6	7
+Uddingston	1820	1916	6	23
+Troon	1544	1337	6	23
+Townhill	2089	2561	5	23
+Torphichen	1934	2345	4	23
+Tillicoultry	2153	2260	6	23
+Tighnabruaich	1906	766	4	23
+Thursby	843	2949	5	7
+Thornton	2167	2850	5	23
+Thornhill	2173	1849	4	23
+Thornhill	1233	2233	5	23
+Thankerton	1626	2367	4	23
+Tarbolton	1513	1514	5	23
+Tarbert	1863	584	5	23
+Symington	1598	2405	5	23
+Symington	1552	1442	5	23
+Strone	1986	1094	4	23
+Strathmiglo	2278	2729	5	23
+Strathblane	1986	1693	5	23
+Strathaven	1677	1933	6	23
+Stranraer	902	973	6	23
+Stonehouse	1694	2012	6	23
+Stirling	2119	2063	7	23
+Stewarton	1680	1486	6	23
+Stevenston	1640	1247	6	23
+Stepps	1889	1848	6	23
+Stanley	2485	2548	5	23
+Springside	1615	1409	5	23
+Springfield	2295	2939	5	23
+Spean Bridge	2892	1080	4	23
+Slamannan	1937	2167	5	23
+Skelmorlie	1870	1115	5	23
+Silloth	869	2616	5	7
+Seascale	398	2520	5	7
+Sauchie	2129	2234	6	23
+Sanquhar	1365	2078	5	23
+Sandbank	1982	1050	5	23
+Saltcoats	1636	1214	6	23
+Saline	2114	2430	5	23
+Saintfield	460	169	5	15
+Saint Bees	492	2410	5	7
+Rutherglen	1829	1786	7	23
+Rothesay	1836	945	6	23
+Rosyth	2037	2562	6	23
+Rosneath	2010	1198	5	23
+Rhu	2017	1233	5	23
+Renton	1972	1416	5	23
+Renfrew	1872	1607	7	23
+Ratho	1922	2620	5	23
+Queensferry	1991	2602	6	23
+Quarter	1738	1968	5	23
+Prestwick	1483	1383	6	23
+Portpatrick	841	883	4	23
+Port Glasgow	1935	1311	6	23
+Port Bannatyne	1857	935	5	23
+Portavogie	459	557	5	15
+Portaferry	381	454	5	15
+Polmont	1990	2293	6	23
+Plean	2065	2124	5	23
+Pitlochry	2705	2266	5	23
+Perth	2395	2569	7	23
+Penicuik	1831	2774	6	23
+Peebles	1652	2811	6	23
+Patna	1364	1494	5	23
+Paisley	1832	1567	7	23
+Overtown	1757	2084	5	23
+Old Kilpatrick	1922	1544	6	23
+Ochiltree	1460	1632	5	23
+Oban	2415	528	6	23
+Oakley	2084	2437	5	23
+North Queensferry	2009	2609	5	23
+Newtyle	2559	2854	5	23
+Newtownards	592	309	7	15
+Newtownabbey	660	91	7	15
+Newton Stewart	958	1517	6	23
+Newton Mearns	1773	1667	7	23
+Scone	2419	2595	6	23
+Newmilns	1608	1676	5	23
+Newmains	1785	2125	6	23
+Dailly	1276	1276	5	23
+New Cumnock	1396	1815	5	23
+Newburgh	2351	2764	5	23
+Newbridge	1933	2600	5	23
+Newarthill	1815	2063	6	23
+Netherburn	1709	2096	5	23
+Neilston	1786	1574	6	23
+Muthill	2332	2167	5	23
+Musselburgh	1942	2950	7	23
+Muirkirk	1523	1934	5	23
+Muirhead	2500	2933	5	23
+Motherwell	1789	2008	7	23
+Mossend	1817	2000	6	23
+Morningside	1776	2132	4	23
+Monkton	1514	1407	5	23
+Moffat	1335	2559	5	23
+Milngavie	1941	1677	6	23
+Milnathort	2227	2581	5	23
+Millport	1753	1074	5	23
+Millom	211	2728	6	7
+Millisle	606	470	5	15
+Mid Calder	1893	2520	5	23
+Methven	2417	2422	5	23
+Methil	2185	2978	6	23
+Meikle Earnock	1750	1967	7	23
+Maybole	1355	1320	6	23
+Mauchline	1516	1621	6	23
+Maryport	714	2505	6	7
+Markinch	2202	2865	5	23
+Maidens	1333	1183	4	23
+Luncarty	2453	2530	5	23
+Lowca	581	2430	5	7
+Longforgan	2457	2886	5	23
+Lockerbie	1123	2644	6	23
+Lochwinnoch	1795	1370	5	23
+Lochmaben	1130	2557	5	23
+Lochgilphead	2038	568	5	23
+Lochgelly	2128	2690	6	23
+Locharbriggs	1103	2416	6	23
+Loans	1550	1376	5	23
+Loanhead	1879	2841	6	23
+Livingston	1903	2477	7	23
+Linlithgow	1976	2396	6	23
+Lindal in Furness	173	2850	5	7
+Limekilns	2033	2523	5	23
+Liff	2486	2915	5	23
+Lesmahagow	1637	2113	6	23
+Leslie	2200	2783	5	23
+Lennoxtown	1973	1800	6	23
+Law	1750	2117	5	23
+Larne	850	183	6	15
+Larkhall	1733	2033	6	23
+Largs	1796	1137	6	23
+Larbert	2022	2171	6	23
+Langbank	1924	1407	5	23
+Lanark	1674	2218	6	23
+Lamlash	1534	870	5	23
+Ladybank	2274	2876	5	23
+Kirriemuir	2674	2997	6	23
+Kirknewton	1888	2581	5	23
+Kirkliston	1954	2597	6	23
+Kirkintilloch	1939	1847	7	23
+Kirkcudbright	838	1951	5	23
+Kirkconnel	1386	2002	5	23
+Kirkcaldy	2117	2840	7	23
+Kircubbin	487	466	5	15
+Kippen	2127	1829	5	23
+Kinross	2205	2579	6	23
+Kinlochleven	2712	1026	5	23
+Kingskettle	2262	2883	5	23
+Kingseat	2098	2594	5	23
+Kinglassie	2174	2758	5	23
+Kinghorn	2069	2824	5	23
+Kincardine	2069	2280	5	23
+Kilwinning	1653	1293	6	23
+Kilsyth	1976	1941	6	23
+Kilmaurs	1638	1473	5	23
+Kilmarnock	1612	1504	7	23
+Kilmacolm	1895	1374	6	23
+Killyleagh	401	352	5	15
+Killin	2467	1683	5	23
+Killearn	2042	1632	5	23
+Kilcreggan	1985	1179	5	23
+Kilbirnie	1751	1312	6	23
+Kilbarchan	1836	1446	5	23
+Keswick	599	2867	6	7
+Kennoway	2211	2951	6	23
+Kelty	2134	2613	6	23
+Jordanstown	683	100	6	15
+Johnstone	1829	1484	6	23
+Irvine	1619	1345	7	23
+Inverkip	1908	1129	5	23
+Inverkeithing	2033	2604	6	23
+Invergowrie	2461	2938	5	23
+Inveraray	2231	925	4	23
+Innerleithen	1619	2937	5	23
+Innellan	1892	1038	5	23
+Inchture	2446	2830	5	23
+Inchinnan	1890	1562	5	23
+Howwood	1811	1443	5	23
+Houston	1869	1448	6	23
+Holywood	639	175	6	15
+Holytown	1820	2027	6	23
+High Valleyfield	2064	2401	5	23
+High Blantyre	1784	1900	6	23
+Helensburgh	2006	1274	6	23
+Hawkhead	1833	1617	5	23
+Haverigg	200	2707	5	7
+Harthill	1861	2248	5	23
+Hamilton	1767	1967	7	23
+Haggs	1990	2062	4	23
+Greyabbey	535	440	5	15
+Gretna	994	2934	5	23
+Greenock	1948	1239	7	23
+Greenisland	701	125	6	15
+Grangemouth	2011	2278	6	23
+Gourock	1962	1182	6	23
+Gosforth	417	2566	5	7
+Gorebridge	1846	2954	6	23
+Glenrothes	2195	2827	7	23
+Glenluce	879	1190	4	23
+Glenfarg	2280	2600	5	23
+Glenboig	1894	1954	5	23
+Glassford	1700	1971	4	23
+Glasgow	1865	1742	9	23
+Girvan	1243	1144	6	23
+Giffnock	1804	1705	6	23
+Gatehouse of Fleet	882	1816	5	23
+Gargunnock	2125	1917	5	23
+Garelochhead	2082	1171	5	23
+Galston	1601	1618	6	23
+Frizington	542	2505	5	7
+Freuchie	2247	2841	5	23
+Fort William	2816	888	6	23
+Forth	1765	2311	5	23
+Forgandenny	2346	2522	4	23
+Flimby	690	2479	5	7
+Fenwick	1658	1557	5	23
+Fauldhouse	1827	2293	6	23
+Falkland	2253	2796	5	23
+Falkirk	2002	2215	7	23
+Fairlie	1756	1144	5	23
+Errol	2392	2787	5	23
+Elderslie	1833	1514	6	23
+Egremont	479	2472	6	7
+Edinburgh	1952	2804	8	23
+Ecclefechan	1059	2733	5	23
+East Wemyss	2160	2936	5	23
+East Kilbride	1764	1823	7	23
+East Calder	1892	2536	6	23
+Eaglesham	1741	1725	5	23
+Eaglesfield	1059	2803	4	23
+Duntocher	1924	1585	6	23
+Dunoon	1950	1073	6	23
+Dunning	2312	2414	5	23
+Dunlop	1712	1464	5	23
+Dunkeld	2566	2414	5	23
+Dunipace	2027	2085	5	23
+Dunfermline	2072	2541	7	23
+Dundrum	258	155	5	15
+Dundonald	1579	1405	5	23
+Dundonald	592	202	6	15
+Dunblane	2188	2036	6	23
+Dumfries	1070	2389	7	23
+Dumbarton	1944	1429	7	23
+Dullatur	1968	1989	5	23
+Drymen	2066	1547	5	23
+Dreghorn	1608	1378	5	23
+Downpatrick	328	285	6	15
+Doune	2190	1947	5	23
+Douglas	1550	2150	5	23
+Donaghadee	641	464	6	15
+Dollar	2162	2329	5	23
+Distington	597	2461	5	7
+Denny	2023	2092	6	23
+Dearham	712	2556	5	7
+Darvel	1610	1719	6	23
+Dalton in Furness	158	2820	6	7
+Dalserf	1733	2083	6	23
+Dalrymple	1398	1408	5	23
+Dalry	1710	1278	6	23
+Dalmuir	1911	1571	6	23
+Dalmellington	1324	1598	5	23
+Dalkeith	1893	2932	6	23
+Dalbeattie	933	2177	6	23
+Currie	1896	2692	6	23
+Cupar	2319	2988	6	23
+Cumnock	1454	1734	6	23
+Cumbernauld	1947	2009	7	23
+Crosshouse	1613	1449	5	23
+Crossgates	2084	2623	5	23
+Crossgar	397	239	5	15
+Crossford	2063	2503	5	23
+Crossford	1700	2133	4	23
+Crook of Devon	2185	2445	4	23
+Crieff	2373	2161	6	23
+Creetown	902	1620	4	23
+Coylton	1445	1481	5	23
+Cowie	2080	2132	5	23
+Cowdenbeath	2112	2656	6	23
+Coupar Angus	2546	2732	5	23
+Coniston	369	2925	4	7
+Comrie	2369	2021	5	23
+Comber	549	256	6	15
+Colinton	1907	2744	6	23
+Cockermouth	662	2639	6	7
+Coatbridge	1862	1975	7	23
+Coalburn	1593	2114	5	23
+Clydebank	1901	1594	7	23
+Cleland	1802	2086	5	23
+Cleator Moor	521	2484	6	7
+Clackmannan	2107	2249	5	23
+Chryston	1903	1892	5	23
+Chapelton	1712	1904	4	23
+Chapelhall	1843	2051	6	23
+Catrine	1504	1670	5	23
+Castlewellan	257	56	5	15
+Castlereagh	574	115	7	15
+Castle Douglas	941	2072	6	23
+Carstairs	1696	2309	5	23
+Carryduff	518	113	6	15
+Carron	2026	2207	5	23
+Carrickfergus	716	194	7	15
+Carnwath	1700	2374	5	23
+Carnmoney	683	50	5	15
+Carnlough	992	10	5	15
+Carmunnock	1791	1764	5	23
+Carluke	1736	2170	6	23
+Carfin	1805	2039	5	23
+Cardross	1962	1347	5	23
+Cardrona Mains	1638	2895	5	23
+Cardenden	2143	2743	6	23
+Campbeltown	1426	392	6	23
+Cambuslang	1810	1839	7	23
+Cambusbarron	2109	2032	5	23
+Callander	2244	1784	5	23
+Caldercruix	1889	2113	5	23
+Cairnryan	971	980	6	23
+Cairneyhill	2059	2465	5	23
+Busby	1780	1723	5	23
+Burntisland	2059	2763	6	23
+Burgh by Sands	922	2943	5	7
+Buckhaven	2171	2966	6	23
+Buchlyvie	2116	1705	4	23
+Broxburn	1934	2529	6	23
+Broughton Moor	687	2532	5	7
+Broughton in Furness	277	2789	4	7
+Brodick	1575	853	5	23
+Brigham	659	2584	5	7
+Bridge of Weir	1856	1421	6	23
+Bridge of Earn	2348	2594	5	23
+Bridge of Allan	2154	2054	6	23
+Braidwood	1710	2157	4	23
+Braco	2264	2121	4	23
+Bowling	1932	1510	4	23
+Bothwell	1803	1932	6	23
+Bonnyrigg	1873	2895	6	23
+Bonnybridge	2002	2111	6	23
+Bonhill	1979	1436	6	23
+Bo’ness	2017	2383	6	23
+Blairhall	2088	2398	5	23
+Blairgowrie and Rattray	2592	2660	6	23
+Blackwood	1667	2083	5	23
+Blackford	2260	2217	5	23
+Blackburn	1867	2367	6	23
+Bishopton	1910	1494	6	23
+Bishopbriggs	1907	1781	7	23
+Biggar	1623	2475	5	23
+Bellshill	1817	1983	7	23
+Belfast	597	75	8	15
+Beith	1749	1363	6	23
+Beckermet	450	2483	4	7
+Bearsden	1915	1667	7	23
+Bathgate	1902	2356	7	23
+Barrow in Furness	111	2772	7	7
+Barrhead	1799	1607	6	23
+Bannockburn	2090	2089	6	23
+Bankfoot	2501	2483	5	23
+Bangor	661	332	7	15
+Ballywalter	543	515	5	15
+Ballynahinch	402	103	6	15
+Ballygowan	502	208	5	15
+Ballyclare	751	1	6	15
+Balloch	2000	1417	5	23
+Ballingry	2164	2672	6	23
+Ballachulish	2676	861	4	23
+Balfron	2068	1664	5	23
+Balerno	1884	2660	6	23
+Ayr	1463	1366	7	23
+Avonbridge	1934	2255	4	23
+Auchtermuchty	2292	2766	5	23
+Auchterarder	2296	2293	6	23
+Auchinleck	1472	1707	6	23
+Aspatria	766	2672	5	7
+Askam in Furness	187	2795	5	7
+Armadale	1883	2300	6	23
+Arlecdon	554	2530	5	7
+Ardrossan	1650	1193	6	23
+Ardrishaig	2016	552	5	23
+Ardglass	263	390	5	15
+Annbank	1476	1478	5	23
+Annan	988	2744	6	23
+Annalong	108	100	5	15
+Annahilt	433	0	5	15
+Alyth	2622	2770	5	23
+Alva	2153	2195	6	23
+Almondbank	2417	2483	5	23
+Alloa	2116	2210	7	23
+Alexandria	1994	1414	6	23
+Airth	2070	2228	5	23
+Airdrie	1866	2020	7	23
+Abernethy	2332	2688	5	23
+Aberfoyle	2179	1616	5	23
+Aberfeldy	2622	2133	5	23
+Aberdour	2054	2699	5	23
+Caol	2837	899	5	23
+Rigside	1597	2219	5	23
+Muirhead	1898	1894	5	23
+Moodiesburn	1915	1917	6	23
+Erskine	1901	1550	6	23
+Clarkston	1786	1723	6	23
+Moor Row	515	2463	5	7
+Newcastle	218	110	6	15
+Milton of Campsie	1961	1835	6	23
+Roslin	1857	2831	5	23
+Bilston	1870	2822	5	23
+Carnock	2084	2461	5	23
+Gartcosh	1888	1918	5	23
+Portinscale	601	2838	4	7
+Isle Of Mull	2447	226	5	23
+Danderhall	1914	2889	5	23
+Whiting Bay	1492	903	4	23
+Shotts	1820	2203	6	23
+Burrelton	2521	2699	4	23
+Camelon	2003	2179	6	23
+Eastriggs	986	2819	5	23
+Isle of Bute	1837	944	6	23
+Isle of Arran	1581	788	6	23
+Menstrie	2151	2145	5	23
+Isle of Cumbrae	1769	1081	5	23
+Rosewell	1851	2864	5	23
+Kirkby-in-Furness	232	2813	4	7
+Dalgety Bay	2035	2650	6	23
+Windygates	2195	2947	5	23
+Swarthmoor	185	2883	5	7
+Carronshore	2031	2217	5	23
+Bellsbank	1313	1601	5	23
+Logan	1455	1765	5	23
+Linwood	1848	1507	6	23
+Cargenbridge	1056	2358	4	23
+Winchburgh	1958	2535	5	23
+Addiebrownhill	1843	2383	5	23
+Ashgill	1731	2070	5	23
+Banknock	1990	2044	5	23
+Bargeddie	1854	1922	5	23
+Blantyre	1796	1905	6	23
+Brightons	1980	2284	6	23
+Comrie	2085	2423	5	23
+Coalsnaughton	2141	2264	5	23
+Head of Muir	2006	2086	5	23
+Allanton	1799	2165	5	23
+Auchinloch	1910	1852	5	23
+Calderbank	1843	2029	5	23
+Blackridge	1885	2225	5	23
+Bridgend	1964	2464	5	23
+Murthly	2529	2533	4	23
+Brookfield	1846	1466	4	23
+Salsburgh	1843	2127	5	23
+California	1967	2250	5	23
+Carstairs Junction	1687	2337	5	23
+Coaltown of Wemyss	2151	2911	4	23
+Croy	1961	1961	5	23
+Drongan	1435	1544	5	23
+Dechmont	1921	2464	4	23
+Dunbeg	2445	559	4	23
+Fallin	2105	2124	5	23
+Longridge	1845	2322	5	23
+Glenmavis	1889	2013	5	23
+Gauldry	2405	2989	4	23
+Hallglen	1986	2215	5	23
+Hillhead	1447	1506	4	23
+Mossblown	1489	1472	5	23
+Plains	1880	2077	5	23
+Queenzieburn	1973	1909	4	23
+Quarrier's Village	1866	1377	5	23
+Ratho Station	1937	2611	5	23
+Seafield	1878	2412	5	23
+Thorntonhall	1769	1754	4	23
+Stoneyburn	1844	2361	5	23
+Twechar	1954	1918	5	23
+Waterfoot	1769	1716	5	23
+Tullibody	2134	2162	6	23
+Vale of Leven	1971	1421	7	23
+Whitecraig	1919	2958	5	23
+Whitecross	1973	2341	5	23
+Dennyloanhead	1999	2087	5	23
+East Whitburn	1869	2337	5	23
+Faifley	1929	1615	6	23
+Glenochil Village	2141	2186	5	23
+High Bonnybridge	1993	2124	4	23
+Laurieston	1996	2252	5	23
+Lenzie	1928	1846	6	23
+Maddiston	1974	2301	5	23
+Mayfield	1872	2961	6	23
+Milton	1937	1481	4	23
+New Stevenston	1817	2026	6	23
+Polbeth	1861	2451	5	23
+Redding	1989	2268	5	23
+Reddingmuirhead	1980	2251	5	23
+Rumford	1976	2288	5	23
+Wallacestone	1977	2266	4	23
+Stenhousemuir	2027	2185	6	23
+Thornliebank	1805	1683	6	23
+Viewpark	1827	1943	6	23
+Westquarter	1991	2260	5	23
+Torrance	1940	1790	5	23
+Shieldhill	1973	2232	5	23
+Kirkfieldbank	1675	2195	5	23
+Santon	117	1417	0	22
+Ramsey	323	1615	6	21
+Port Saint Mary	74	1261	0	20
+Port Erin	85	1249	5	19
+Peel	222	1309	6	18
+Patrick	204	1306	0	17
+Onchan	173	1547	0	16
+Maughold	299	1682	0	13
+Lezayre	317	1583	0	10
+Laxey	230	1600	5	9
+Kirkmichael	286	1413	0	14
+Kirk Braddan	167	1483	0	3
+Jurby	359	1478	0	8
+Douglas	150	1517	7	6
+Crosby	183	1433	0	12
+Castletown	74	1346	5	5
+Bride	383	1611	0	4
+Ballasalla	96	1370	0	11
+Ballabeg	100	1317	0	1
+Andreas	367	1567	0	0
+Ballaugh	312	1455	0	2

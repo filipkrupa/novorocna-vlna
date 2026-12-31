@@ -1,0 +1,4 @@
+Mai-Ndombe	Tshuapa
+Boende	2718	2881	7	1
+Kutu	275	148	7	0
+Inongo	1072	288	7	0

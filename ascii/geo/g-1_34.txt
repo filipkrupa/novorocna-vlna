@@ -1,0 +1,51 @@
+Jambi	Riau	Riau Islands	South Sumatra
+Tembilahan	2677	1160	0	1
+Talangbetutu	118	2694	0	3
+Surulangun Rawas	377	763	0	3
+Sungsang	637	2904	0	3
+Sungai Salak	2562	1007	0	1
+Sungaigerong	18	2848	0	3
+Sungai Bengkal	1464	721	0	0
+Simpang	1736	2097	7	0
+Sengeti	1523	1508	0	0
+Sekayu	118	1834	0	3
+Sekernan	1477	1568	0	0
+Sarolangun	688	727	0	0
+Sapat	2676	1310	0	1
+Rengat	2625	548	0	1
+Rantau Panjang	504	251	0	0
+Rantau Panjang	1155	308	0	0
+Pulau Kijang	2313	1184	0	1
+Pelabuhan Dagang	1854	1085	0	0
+Pauh	861	819	0	0
+Pangkalan Kasai	2411	390	0	1
+Pangkalan Balai	119	2394	0	3
+Palembang	83	2746	9	3
+Nipah Panjang	1925	2194	0	0
+Muara Tembesi	1289	1118	0	0
+Muara Tebo	1524	444	0	0
+Muara Siau	727	100	0	0
+Muara Sabak	1864	1850	0	0
+Muararupit	276	911	0	3
+Muara Limun	603	639	0	0
+Muaralakitan	141	1304	0	3
+Muara Bungo	1510	115	7	0
+Muara Bulian	1287	1259	0	0
+Mersam	1302	998	0	0
+Mendaha	1984	1593	7	0
+Kuala Tungkal	2184	1461	7	0
+Kuala Cenaku	2529	683	6	1
+Daik Lingga	2785	2618	0	2
+Dabo	2507	2563	6	2
+Jangkat	493	54	0	0
+Jambi City	1400	1617	9	0
+Enok	2485	1198	0	1
+Bingintelok	377	1117	0	3
+Bejubang Dua	1208	1317	6	0
+Bayunglincir	945	1683	0	3
+Bangko	920	257	0	0
+Babat	262	1640	0	3
+Air Molek	2630	292	0	1
+Teluk Pinang	2818	1359	0	1
+Pulau Temiang	1775	242	0	0
+Kenali Asam	1335	1620	0	0

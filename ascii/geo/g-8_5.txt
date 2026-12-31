@@ -1,0 +1,11 @@
+Erongo Region	Hardap Region	Khomas Region	Otjozondjupa Region
+Windhoek	1441	2083	8	2
+Usakos	1998	586	6	0
+Rehoboth	683	2090	7	1
+Otjimbingwe	1645	1129	6	0
+Omaruru	2576	946	6	0
+Okombahe	2642	377	5	0
+Okahandja	2019	1903	7	3
+Karibib	2064	857	6	0
+Groot Aub	1061	2195	5	2
+Osire	2926	2366	6	3

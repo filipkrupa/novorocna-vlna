@@ -1,0 +1,6 @@
+Baikonur	Kyzylorda
+Zhosaly	488	1078	7	1
+Terenozek	50	1983	6	1
+Baikonur	617	317	7	0
+Zhalagash	80	1682	6	1
+Tyuratam	650	312	6	0

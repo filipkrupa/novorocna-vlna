@@ -1,0 +1,42 @@
+Sarawak	West Kalimantan
+Sintang	67	500	7	1
+Putussibau	833	1933	0	1
+Mukah	2894	1091	7	0
+Tatau	2883	1850	7	0
+Balingian	2931	1541	6	0
+Pantu	1140	118	6	0
+Lingga	1350	167	6	0
+Sri Aman	1247	453	7	0
+Belawai	2233	217	5	0
+Sarikei	2117	517	7	0
+Maradong	2083	617	7	0
+Binatang	2167	633	6	0
+Julau	2017	917	6	0
+Sibu	2300	817	8	0
+Pakan	1883	683	6	0
+Spaoh	1500	500	6	0
+Roban	1917	333	6	0
+Pusa	1583	250	6	0
+Debak	1567	417	6	0
+Budu	1767	500	6	0
+Maludam	1650	33	6	0
+Saratok	1733	333	6	0
+Kampung Kuala Matu	2717	467	5	0
+Daro	2517	430	7	0
+Oya	2867	883	6	0
+Igan	2823	708	5	0
+Matu	2683	533	6	0
+Lubok Antu	1042	834	6	0
+Engkilili	1139	667	6	0
+Betong	1400	517	7	0
+Dalat	2667	1083	7	0
+Kanowit	2100	1150	7	0
+Song	2017	1550	6	0
+Kapit	1995	1933	7	0
+Belaga	2700	2783	7	0
+Mulu	1683	383	5	0
+Nanga Merit	2283	2133	5	0
+Empaong	1417	533	5	0
+Data Kakus	2655	2622	5	0
+Selangau	2525	1325	7	0
+Sibu Jaya	2240	971	7	0

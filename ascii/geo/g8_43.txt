@@ -1,0 +1,4 @@
+Okinawa
+Zaisho	1832	2230	5	0
+Nakano	1946	2311	4	0
+Minamidaito	1830	2232	5	0

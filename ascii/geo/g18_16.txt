@@ -1,0 +1,71 @@
+Chuvash Republic	Kirov Oblast	Mariy-El Republic	Samara Oblast	Tatarstan Republic	Ulyanovsk
+Zvenigovo	1975	18	6	2
+Zelenodolsk	1844	518	7	4
+Yeleyevo	2855	1419	5	2
+Vysokaya Gora	1910	1313	6	4
+Volzhsk	1867	359	7	2
+Verkhniy Uslon	1768	978	6	4
+Undory	608	393	5	5
+Ulyanovsk	328	387	9	5
+Tyulyachi	1889	2234	5	4
+Tsil’na	595	141	6	5
+Tetyushi	938	833	6	4
+Sviyazhsk	1773	661	5	4
+Suslonger	2316	253	5	2
+Stolbishchi	1647	1216	5	4
+Staraya Mayna	606	925	6	5
+Sovetskiy	2762	476	6	2
+Shemordan	2186	2397	6	4
+Sernur	2936	1149	6	2
+Rybnaya Sloboda	1462	2144	6	4
+Russkiy Kukmor	2672	141	5	2
+Pomary	1968	351	5	2
+Pestretsy	1754	1651	6	4
+Paran’ga	2704	1404	6	2
+Osinovo	1881	881	6	4
+Nurlat	429	2806	7	4
+Novoul’yanovsk	148	386	6	5
+Novaya Malykla	205	1932	5	5
+Novocheremshansk	357	2167	5	5
+Novaya Mayna	150	1750	6	5
+Nizhniye Vyazovyye	1799	525	6	4
+Nikol’skoye-na-Cheremshane	50	1233	5	5
+Mullovka	200	1400	6	5
+Morki	2432	999	6	2
+Mochalishche	2331	355	5	2
+Mirnyy	366	729	5	5
+Mariyets	2514	1838	5	2
+Mari-Turek	2790	1622	6	2
+Malmyzh	2520	2681	6	1
+Laishevo	1406	1552	6	4
+Kuzhener	2811	915	6	2
+Kuybyshevskiy Zaton	1159	1170	5	4
+Kukmor	2186	2894	6	4
+Krestovo-Gorodishche	184	623	5	5
+Krasnyy Gulyay	28	333	5	5
+Krasnogorskiy	2153	326	6	2
+Kozlovka	1843	249	6	0
+Koshki	209	2467	6	3
+Kazan	1789	1122	9	4
+Isheyevka	426	270	6	5
+Dimitrovgrad	214	1618	8	5
+Chistopol’	1366	2644	7	4
+Cherdakly	355	845	6	5
+Bolgar	974	1031	6	4
+Buinsk	974	291	7	4
+Bol’shiye Kaybitsy	1403	186	0	4
+Bol’shaya Atnya	2251	1452	0	4
+Bogatyye Saby	2009	2447	6	4
+Bilyarsk	984	2387	5	4
+Bazarnyye Mataki	907	1934	6	4
+Baltasi	2346	2207	6	4
+Azanovo	2718	224	5	2
+Aysha	1870	632	5	4
+Arsk	2093	1878	6	4
+Apastovo	1201	511	6	4
+Alekseyevskoye	1307	2119	6	4
+Aksubayevo	847	2796	6	4
+Vasil’yevo	1830	717	6	4
+Surok	2447	121	5	2
+Privolzhskiy	1961	415	6	2
+Staroye Arakchino	1804	971	6	4

@@ -1,0 +1,3 @@
+Isabel Province	Malaita Province
+Buala	855	592	5	0
+Auki	232	1698	6	1

@@ -1,0 +1,2207 @@
+Andorra la Vella	Aragón	Auvergne-Rhône-Alpes	Canillo	Cataluña	Encamp	Escaldes-Engordany	La Massana	New Aquitaine	Occitanie	Ordino	Sant Julià de Loria
+Yeba	526	16	0	1
+Biure	337	2895	0	4
+Víu	455	343	0	1
+Vío	545	57	0	1
+Vinyoles	50	2233	0	4
+Vilartolí	391	2972	0	4
+Viliella	416	1696	0	4
+Vilatenim	270	2994	0	4
+Vilaseca	62	2255	4	4
+Vilarnadal	342	2953	0	4
+Vilarig	287	2833	0	4
+Vilaplana	467	602	0	1
+Vilanant	255	2889	4	4
+Vilamós	748	727	4	4
+Vilamorell	224	2942	0	4
+Vilamitjana	348	1379	0	4
+Vilamitjana	147	919	0	4
+Vilamalla	217	2970	5	4
+Vilallovent	408	1953	0	4
+Vilallonga de Ter	330	2317	4	4
+Vilaller	476	717	4	4
+Vilajoan	166	2935	0	4
+Vilaür	144	2954	0	4
+Vilafant	247	2938	6	4
+Viladonja	165	2068	0	4
+Viladomíu Vella	8	1885	0	4
+Viladomíu	0	1867	0	4
+Viladasens	83	2933	0	4
+Vilademuls	139	2888	5	4
+Vilademires	229	2794	0	4
+Vilada	137	1932	0	4
+Vilac	717	800	0	4
+Vilabertran	283	2981	5	4
+Vielha	702	796	6	4
+Vidrà	123	2310	4	4
+Verí	469	525	0	1
+Ventajola	417	1912	0	4
+Baqueira-Beret	700	932	0	4
+Vallfogona	197	2303	0	4
+Vall de Bianya	217	2450	0	4
+Vallcebre	203	1818	0	4
+València d'Àneu	634	1109	0	4
+Usana	410	164	0	1
+Usall	150	2759	0	4
+Urriales	355	64	0	1
+Urmella	513	530	0	1
+Unarre	634	1149	0	4
+Unha	711	904	0	4
+Ubiergo	157	267	0	1
+Tuixén	233	1567	0	4
+Turbiás	381	1323	0	4
+Troncedo	306	298	0	1
+Trillo	297	260	0	1
+Tremp	167	895	6	4
+Tredós	702	915	0	4
+Travesseres	376	1688	0	4
+Tregurà de Baix	333	2283	0	4
+Toses	322	2016	0	4
+Tortellà	233	2633	5	4
+Torres del Obispo	131	379	0	1
+Torrelisa	460	186	0	1
+Torre de Obato	233	344	0	1
+Torre de Esera	213	354	0	1
+la Torre de Cabdella	422	982	0	4
+Torelló	46	2267	6	4
+Tor	571	1397	0	4
+Tonyà	206	2979	0	4
+Tolba / Tolva	115	565	4	1
+Toloriu	362	1628	5	4
+Tírvia	517	1250	3	4
+Tierrantona	370	272	0	1
+Terrades	310	2839	0	4
+Tella	574	182	0	1
+Taravaus	245	2890	0	4
+Tapis	380	2701	0	4
+Talltendre	403	1765	0	4
+Talarn	186	901	4	4
+Tahús	290	1193	0	4
+Taüll	520	847	0	4
+Tabescán	646	1258	0	4
+Suterraña	153	952	0	4
+Surri	565	1222	0	4
+Surp	453	1127	0	4
+Suils	474	602	0	1
+Suelves	215	108	0	1
+Sobrànigues	67	2967	0	4
+Soto	433	179	0	1
+Sos	540	482	0	1
+Sort	413	1130	5	4
+Sorré	453	1098	0	4
+Sorpe	652	1079	0	4
+Sora	112	2161	0	4
+Son	617	1100	0	4
+Solipueyo	376	298	0	1
+Ventolà	317	2133	0	4
+Sobremunt	36	2165	3	4
+Sin	579	276	0	1
+Silves	453	31	0	1
+Sieste	431	68	0	1
+Setcases	376	2302	0	4
+Sesué	551	472	3	1
+Servi	647	1149	0	4
+Serveto	581	295	0	1
+Serrate	383	494	0	1
+Serinyà	170	2744	0	4
+Sercué	568	42	0	1
+Cerc	340	1493	0	4
+La Seu d'Urgell	359	1461	6	4
+Senet	558	752	3	4
+Señés	585	288	0	1
+el Sallent	150	2617	3	4
+Seira	477	431	4	1
+Secastilla	181	267	4	1
+Saus	132	2977	5	4
+Sauri	446	1073	0	4
+Sarsa de Surta	318	15	0	1
+Sarroqueta	443	724	0	4
+Sarrià de Ter	17	2833	6	4
+Sarrià de Dalt	17	2817	0	4
+Sarrato	380	110	0	1
+Sarratillo	356	91	0	1
+Saravillo	555	259	0	1
+Sarahís	477	790	0	4
+Sapeira	254	789	0	4
+San Victorián	467	233	0	1
+Sant Vicenç de Torelló	63	2273	5	4
+San Vicente	469	108	0	1
+San Valero	476	567	0	1
+Sant Romà de La Clusa	187	1936	0	4
+Sant Romá de Abella	141	1040	0	4
+Sant Orenç	350	716	0	1
+Sant Joan les Fonts	212	2513	5	4
+Centenys	150	2800	0	4
+Sant Cerni	105	922	0	4
+Santa Pau	144	2571	5	4
+Sant Aniol de Finestres	90	2587	0	4
+Sant Andreu	395	1307	0	4
+Santa María Lanuez	299	34	0	1
+Santa Maria de Merlès	0	1983	0	4
+Santa Maria de Finestres	112	2593	0	4
+L'Esquirol	33	2367	5	4
+Santa María de Camós	78	2776	0	4
+Santa María de Buil	368	99	0	1
+Santa María	539	135	0	1
+Santa Margarida de Bianya	200	2450	3	4
+Santa Magdalena	208	2615	0	4
+Santa Lucía	228	354	0	1
+Santa Liestra y San Quílez	307	365	0	1
+Santa Leocadia del Terri	80	2835	0	4
+Santa Llogaia d'Àlguema	233	2952	0	4
+Santa Justa	554	149	0	1
+Santa Eulàlia de Puigoriol	67	2083	0	4
+Santa Creu dels Juglars	0	2067	0	4
+Santa Cecília de Voltregà	0	2233	4	4
+Santa Bàrbara de Pruneres	267	2567	0	4
+Sant Salvador de Bianya	250	2400	3	4
+Sant Quirze de Besora	100	2233	0	4
+Sant Privat d'en Bas	150	2409	5	4
+San Pelegrín	187	8	0	1
+Sant Pere de Torelló	76	2295	5	4
+Sant Pere Despuig	217	2433	3	4
+l'Herand	246	2167	0	4
+Sant Pau de Segúries	261	2366	4	4
+Sant Mori	156	2989	0	4
+Sant Miquel Sacot	133	2533	3	4
+Sant Miquel de Pera	283	2500	0	4
+Sant Miquel del Corb	150	2483	3	4
+Sant Miquel de Pineda	97	2494	0	4
+Sant Miquel de Fluvià	172	2993	0	4
+Sant Miquel de Campmajor	133	2683	0	4
+Sant Maurici de la Quar	83	1967	5	4
+Sant Martí Vell	17	2933	0	4
+Sant Martí Sesserres	260	2774	0	4
+Sant Martí Sacalm	14	2544	0	4
+Sant Martí de Vinyoles	137	2138	0	4
+Sant Martí de Llémana	33	2650	0	4
+Sant Martí d'Albars	33	2083	0	4
+San Martín	470	510	2	1
+Puimolar	302	657	0	1
+Sant Martí	250	2200	0	4
+Sant Martí	150	2583	4	4
+San Lorién	476	173	0	1
+Sant Llorenç de Morunys	133	1600	0	4
+Sant Llorenç de les Arenes	67	2983	0	4
+Sant Llorenç de la Muga	320	2789	0	4
+Sant Llorenç	233	2117	0	4
+Saltor	250	2200	0	4
+Sant Julià de Cerdanyola	224	1893	5	4
+San Juan de Torón	822	803	0	4
+San Juan de Plan	588	345	4	1
+Sant Joan de Mollet	50	2950	0	4
+Sant Joan de les Abadesses	233	2285	5	4
+Sant Joan de Fàbregues	17	2467	0	4
+San Juan	452	280	0	1
+Sant Jordi Desvalls	67	2950	0	4
+Rigolisa	447	1938	0	4
+Sant Jaume de Llierca	217	2617	5	4
+Sant Jaume de Frontanyà	187	2024	0	4
+Sant Hipòlit de Voltregà	14	2240	0	4
+Sant Ferriol	200	2667	3	4
+Sant Feliu de Pallerols	77	2509	0	4
+Sant Feliu de Lluelles	17	1683	0	4
+Sant Feliu	467	533	0	1
+Sant Esteve Vallespirans	185	2155	0	4
+Sant Esteve de Llémena	58	2631	0	4
+San Esteban de Guialbes	115	2878	0	4
+Sant Climent Sescebes	369	2980	0	4
+Amer	11	2602	0	4
+Sant Boi de Lluçanès	50	2150	0	4
+Sant Agustí de Lluçanès	83	2133	0	4
+Sant Iscle de Colltort	117	2533	0	4
+Sanavastre	385	1850	0	4
+Samper	429	289	0	1
+Sallent	179	1228	0	4
+Salinas de Trillo	303	275	0	1
+Salinas de Hoz	169	121	0	1
+Salinas de Bielsa	584	225	0	1
+Saldes	233	1733	0	4
+Salás de Pallás	213	931	0	4
+Sales de Llierca	233	2650	3	4
+Salas Bajas	100	83	4	1
+Salas Altas	114	68	4	1
+Salardú	707	901	0	4
+Sagàs	50	1967	3	4
+Sagaró	241	2747	0	4
+Saderra	86	2247	0	4
+Sadernes	270	2596	2	4
+Rupit	24	2466	4	4
+Romanyà	183	2900	0	4
+Roda de Isábena	291	528	0	1
+Rocabruna	339	2451	3	4
+Riudellots de la Creu	60	2814	0	4
+Riudaura	188	2409	4	4
+Ripoll	201	2190	6	4
+Ribera de Cardós	564	1225	0	4
+Ribes de Freser	304	2168	5	4
+Ribes Altes	317	2183	0	4
+Rialp	444	1135	4	4
+Revilla	599	147	0	1
+Requesens	450	2939	0	4
+Raset	72	2924	0	4
+Rañín	380	312	0	1
+Rabós del Terri	72	2836	0	4
+Púy de Cinca	221	244	0	1
+Puyarruego	507	127	0	1
+Pujarnol	101	2712	0	4
+Pujals dels Pagesos	111	2819	0	4
+Pujals dels Cavallers	105	2819	0	4
+Puigcerver	319	946	0	4
+Puigcerdà	432	1928	6	4
+Pueyo de Marguillén	142	362	0	1
+Puértolas	547	132	4	1
+Púbol	14	2983	4	4
+Prullans	379	1738	4	4
+Pruit	43	2455	0	4
+Prats de Lluçanès	17	2033	0	4
+Pozán de Vero	82	31	4	1
+Porqueres	117	2741	0	4
+Pontós	187	2917	4	4
+el Pont de Suert	408	742	5	4
+Pont de Molins	314	2930	4	4
+Pobleta de Bellvehí	344	960	0	4
+la Pobla de Segur	250	967	0	4
+Pobellá	398	989	0	4
+Planoles	317	2100	0	4
+Plan	581	337	4	1
+Pla de Sant Tirs	312	1383	0	4
+Peruny	414	1142	0	4
+Perarvúa	267	351	0	1
+Peramola	58	1268	4	4
+Peramera	421	815	0	4
+Perafita	42	2107	4	4
+Pedrinyà	17	2967	0	4
+Paúls	397	983	0	4
+Paúles	306	40	0	1
+Parzán	661	208	0	1
+Parets de Dalt	170	2880	0	4
+Parets d'Empordà	167	2900	0	4
+Pardines	313	2214	0	4
+Pano	258	282	0	1
+Panillo	237	301	0	1
+Palol de Revardit	67	2800	0	4
+Palo	323	244	3	1
+Palmerola	157	2034	0	4
+Palera	224	2699	2	4
+Palau-surroca	298	2872	0	4
+Palau de Noguera	147	895	0	4
+Os de Civís	511	1441	0	4
+Ortoneda	246	1043	0	4
+Orriols	125	2907	0	4
+Orís	60	2221	0	4
+Organyà	217	1333	0	4
+Ordis	218	2907	4	4
+Oncins	465	207	0	1
+Olsón	273	127	0	1
+Olp	430	1114	0	4
+Olot	181	2490	7	4
+Olopte	393	1814	0	4
+Ollés	154	2833	0	4
+Olius	10	1565	4	4
+Oliana	69	1314	5	4
+Olvan	67	1900	0	4
+Oix	272	2529	3	4
+Ogern	24	1341	0	4
+Ogassa	272	2231	4	4
+Oveix	394	949	0	4
+Nuestra Señora de Vida	264	2840	0	4
+Novés de Segre	294	1342	0	4
+Noales	459	662	0	1
+Nerín	574	17	0	1
+Navata	224	2861	5	4
+Navarri	382	390	0	1
+Naval	195	152	4	1
+Nevà	317	2083	0	4
+Musa	378	1669	0	4
+Muro de Roda	360	231	0	1
+Muro de Bellas	491	131	0	1
+Murillo de Liena	379	392	0	1
+Morillo de Tou	377	154	0	1
+Morillo de San Pietro	496	76	0	1
+Morillo de Monclús	350	283	0	1
+Morcat	399	25	0	1
+Montmajor	17	1735	4	4
+Montgrony	266	2086	0	4
+Montferrer	342	1429	0	4
+Montesquiu	117	2217	0	4
+Montescladó	505	1245	0	4
+Montenastró	449	1225	0	4
+Montellá	355	1705	0	4
+Montardit	395	1104	0	4
+Montanui	465	694	4	1
+Montant	231	1391	0	4
+Montanyana	161	678	0	1
+Montagut	230	2596	5	4
+Mont	727	796	0	4
+Monrós	402	987	0	4
+Molló	347	2405	4	4
+Mipanas	214	214	0	1
+Ministerio	347	227	0	1
+Mieres	122	2638	0	4
+Miànigues	100	2767	0	4
+Mesull	420	876	0	4
+Medinyà	50	2867	0	4
+Mediano	311	193	0	1
+Maçanet de Cabrenys	386	2748	0	4
+Maçaners	233	1783	0	4
+Masarac	351	2973	0	4
+Martinet	360	1696	0	4
+Margudgued	433	85	0	1
+Meranges	445	1788	0	4
+Manlleu	2	2285	7	4
+Mallolís	495	1258	0	4
+el Mallol	150	2440	4	4
+Lluçars	156	577	0	1
+Luján	376	252	0	1
+Los Molinos	451	203	0	1
+Los Molinos	405	974	0	4
+Lluçà	50	2033	0	4
+Lliurona	297	2686	0	4
+Llorà	17	2717	0	4
+Llívia	465	1981	5	4
+Llimiana	75	916	4	4
+Lligordà	217	2717	2	4
+Llesúy	452	1075	0	4
+Llesp	457	758	0	4
+Lles de Cerdanya	390	1687	4	4
+Llert	435	464	0	1
+Llers	296	2912	5	4
+Lleret	619	1236	0	4
+Llavorsí	495	1211	4	4
+Llanars	317	2350	4	4
+Llampaies	121	2937	0	4
+Lladrós	605	1241	0	4
+Lladorre	621	1249	4	4
+Lladó	248	2814	4	4
+Llaborre	609	1152	0	4
+Lirí	536	506	0	1
+Ligüerre de Cinca	286	215	0	1
+Les	811	710	5	4
+Lecina	229	36	0	1
+Lavilla	354	332	0	1
+La Valle	430	70	0	1
+la Vall del Bac	267	2467	0	4
+la Vall	365	2924	0	4
+Latorrecilla	403	86	0	1
+Latorre	347	334	0	1
+Latorre	313	156	0	1
+Les Serres	0	2683	0	4
+Laspuña	504	154	4	1
+les Preses	145	2460	4	4
+les Planes d'Hostoles	57	2541	5	4
+Laspaúles	471	597	4	1
+les Llosses	150	2117	0	4
+Las Euras	77	2005	0	4
+les Escaules	320	2882	0	4
+Lascuarre	196	520	4	1
+Lascorz	399	317	0	1
+Lascambras	402	173	0	1
+es Bòrdes	733	717	0	4
+Las Bordas	200	850	0	4
+Les Encies	67	2583	0	4
+Las Angladas	167	2833	0	4
+La Roca	322	2333	0	4
+La Ral	280	2371	3	4
+la Quar	100	1983	0	4
+La Puebla de Roda	303	542	0	1
+La Puebla de Fantova	260	397	0	1
+La Puebla de Castro	146	288	4	1
+La Pobla de Lillet	245	1974	0	4
+La Pinya	174	2444	4	4
+La Pera	21	2974	4	4
+Lapenilla	251	244	0	1
+La Pardina	417	183	0	1
+l'Oliva	247	2995	0	4
+la Nou de Berguedà	167	1883	0	4
+La Muria	457	533	0	1
+La Muera	457	222	0	1
+La Mota	51	2789	0	4
+Lamiana	584	170	0	1
+La Miana	181	2629	0	4
+Lamata	279	177	0	1
+La Mambla	74	2241	0	4
+Alueza	385	279	0	1
+La Lecina	374	38	0	1
+la Jonquera	417	2874	0	4
+La Gleva	0	2250	0	4
+La Fortunada	544	198	0	1
+l'Estela	283	2782	0	4
+la Canya	205	2497	4	4
+La Cabezonada	436	303	0	1
+Labuerda	452	136	4	1
+La Bolla	45	2960	0	4
+La Blava	44	2070	0	4
+la Vajol	404	2800	0	4
+La Atiart	437	277	0	1
+l'Ametlla del Vallès	50	1867	0	4
+Juià	17	2917	0	4
+Juseu	93	377	0	1
+Juinyà	183	2717	0	4
+Joanetes	121	2420	4	4
+Jou	599	1114	0	4
+Jabierre	287	154	0	1
+Isona	118	1046	0	4
+Isòvol	378	1818	0	4
+Isil	679	1085	0	4
+Irgo	445	772	0	4
+Irán	459	780	0	4
+Huerta de Vero	115	15	0	1
+Hoz de Barbastro	140	133	0	1
+els Hostalets d'en Bas	102	2450	4	4
+Hospital	547	161	0	1
+Guingueta	594	1133	0	4
+Guils de Cerdanya	447	1880	0	4
+Guaso	417	97	0	1
+Guardiola de Berguedà	235	1877	0	4
+Guàrdia de Tremp	92	877	0	4
+Guardia	112	157	0	1
+Grustán	210	314	0	1
+Griébal	382	202	0	1
+Graus	189	337	5	1
+Graugés	64	1844	0	4
+Granollers de Rocacorba	68	2652	0	4
+Gósol	237	1660	4	4
+Gombrèn	250	2100	0	4
+Glorieta de Montescladó	506	1256	0	4
+Gistaín	591	335	4	1
+Girult	449	1777	0	4
+Gironella	34	1880	6	4
+Ginestarre	597	1263	0	4
+Ginestar	15	2718	0	4
+Ginasté	495	714	2	1
+Gessa	706	890	0	4
+Gerri	324	1067	0	4
+Ger	411	1845	0	4
+Gausac	708	792	0	4
+Garrigàs	193	2954	4	4
+Garòs	700	847	0	4
+Gallisué	516	84	0	1
+Gaüses	100	2967	0	4
+Gabet	123	921	4	4
+Gavàs	633	1167	0	4
+Gabás	483	490	0	1
+Gabarret	416	709	0	1
+Fuendecampo	412	266	0	1
+Freixenet de Dalt	333	2383	0	4
+Freixenet	333	2367	3	4
+Fosado	428	251	0	1
+Fornells de la Montanya	317	2050	0	4
+Formigales	333	297	0	1
+Foradada de Toscar	412	351	4	1
+Fonz	10	259	5	1
+Fontcoberta	133	2800	0	4
+Flaçà	67	2967	0	4
+Figuerola de Orcau	133	999	0	4
+Figueres	266	2962	7	4
+Farrera	497	1272	3	4
+La Farga de Moles	431	1467	0	4
+Faras	185	2738	0	4
+Fallinas	95	2904	0	4
+Falgons	100	2667	0	4
+Fabert	377	2416	2	4
+Estet	523	715	0	1
+Esterri de Cardós	593	1263	3	4
+Esterri d'Àneu	633	1133	0	4
+Estaronillo	586	153	0	1
+Estarón	530	1191	0	4
+Estahón	588	1210	0	4
+Estadilla	57	243	5	1
+Estada	72	232	4	1
+Espúy	459	989	0	4
+Espot	578	1087	4	4
+Esponellà	167	2800	4	4
+Espluga	382	448	0	1
+Espinavessa	189	2844	0	4
+Espinavell	379	2400	3	4
+Espierba	655	159	0	1
+Espés Alto	448	588	0	1
+Espés	439	586	0	1
+Escunhau	697	824	0	4
+Escuaín	596	129	0	1
+Escart	543	1132	0	4
+Escapa	302	141	0	1
+Escanilla	268	198	0	1
+Escané	456	676	0	1
+Escalona	498	142	0	1
+Escaló	551	1155	0	4
+Escalarre	617	1139	0	4
+Erta	426	843	0	4
+Eriste	590	493	0	1
+Erill-Castell	414	809	0	4
+Erill la Vall	525	826	0	4
+Eresué	551	483	0	1
+Enviny	402	1104	0	4
+Enate	80	220	0	1
+El Torn	160	2646	0	4
+els Vilars	410	2997	0	4
+Molins	316	2922	0	4
+els Hostalets	291	2945	0	4
+Vilaplana	301	668	0	1
+El Run	503	477	0	1
+El Pueyo de Araguás	442	161	4	1
+El Plano	453	218	0	1
+Santa Maria de Besora	127	2258	0	4
+El Pamporciello	361	249	0	1
+Éller	416	1792	5	4
+El Humo	384	299	0	1
+El Humo	335	241	0	1
+El Grado	411	106	0	1
+El Grado	152	222	0	1
+Durro	499	821	0	4
+Dòrria	333	2067	0	4
+Dorbé	592	1149	0	4
+Denúy	497	633	0	1
+Das	361	1871	0	4
+Darnius	367	2833	4	4
+Crespià	183	2800	4	4
+Costeán	86	176	0	1
+Coscojuela de Sobrarbe	361	156	0	1
+Coscojuela de Fantova	143	168	0	1
+Cortalaviña	564	170	0	1
+Cors	96	2788	0	4
+Cornellà del Terri	83	2817	0	4
+Conques	119	1012	0	4
+Conanglell	46	2246	0	4
+Colungo	171	68	3	1
+Colomers	83	2983	0	4
+Coll de Nargó	175	1317	4	4
+Coll	473	771	0	4
+Cogolls	86	2541	0	4
+Clot del Moro	265	1978	0	4
+Clocalou	209	2484	0	4
+Clamosa	265	235	0	1
+Civís	465	1423	0	4
+Siurana	209	2994	4	4
+Cistella	269	2848	4	4
+Chisagüés	665	186	0	1
+Chía	521	466	3	1
+Xerallo	370	865	0	4
+Charo	389	259	0	1
+Cervià de Ter	66	2907	5	4
+Ceresuela	551	4	0	1
+Ceresa	509	178	0	1
+Central	467	991	0	4
+Celrà	33	2883	5	4
+Castillazuelo	68	65	4	1
+Castigaleu	204	579	3	1
+Castellnou de Avellanós	404	914	0	4
+Castellfollit de la Roca	220	2549	5	4
+Castell de l'Areny	173	1945	0	4
+Castellciutat	353	1442	0	4
+Castellbó	373	1358	0	4
+Castellazo	333	59	0	1
+Castellar de N'Hug	283	2017	4	4
+Castellar de la Muntanya	233	2500	2	4
+Castejón de Sos	512	492	5	1
+Castejón de Sobrarbe	320	138	0	1
+Castanesa	498	662	0	1
+Casserres del Castell	35	557	0	1
+Casserres	13	1844	0	4
+Cartellà	17	2767	0	4
+Caregné	470	1104	0	4
+Queralbs	349	2163	4	4
+Capsec	233	2483	3	4
+Capmany	374	2920	4	4
+Capella	196	396	4	1
+Cabdella	474	992	0	4
+Cantallops	422	2925	4	4
+Canet d'Adri	33	2733	0	4
+Cañellas	195	2882	0	4
+Caneján	838	739	3	4
+Camprodon	312	2365	5	4
+Camporrotuno	346	161	0	1
+Campodarbe	422	16	0	1
+Campo	410	396	0	1
+Campelles	295	2141	0	4
+Campdurà	17	2850	0	4
+Campdevànol	224	2169	5	4
+Camós	88	2763	4	4
+Camallera	123	2963	0	4
+Calbinyà	378	1468	0	4
+Calvera	388	614	0	1
+Calasanz	21	374	4	1
+Caladrones	73	525	0	1
+Calabuig	152	2925	0	4
+Cajigosa	446	158	0	1
+Cajigar	260	597	0	1
+Queixans	398	1921	0	4
+Queixàs	214	2798	0	4
+Cabanelles	231	2820	0	4
+Caballera	311	341	0	1
+Buyelgas	471	541	0	1
+Burch	505	1271	0	4
+Burceat	81	112	0	1
+Buetas	368	286	0	1
+Buerba	538	49	0	1
+Buera	141	41	0	1
+Boadella d'Empordà	330	2856	0	4
+Bruguera	278	2186	0	4
+Bossòst	783	700	0	4
+Borredà	136	1994	0	4
+Borrassà	223	2926	4	4
+Borgonyà	65	2243	0	4
+Borgonyà	100	2800	0	4
+Bordils	43	2911	5	4
+Bono	536	725	0	1
+Bonestarre	575	1217	0	4
+Bonayre	45	1953	0	4
+Bonansa	427	667	3	1
+Bolvir	418	1880	0	4
+Bolturina	163	255	0	1
+Boltaña	446	68	5	1
+Boldis-Subirá	614	1272	0	4
+Boldis-Josa	614	1267	0	4
+Boixols	171	1163	0	4
+Boí	522	836	0	4
+Biscarri	106	1099	0	4
+Bisaurri	497	506	4	1
+Biescas	418	422	0	1
+Biert	80	2708	0	4
+Bielsa	633	219	4	1
+Bíbiles	440	673	0	1
+Beuda	237	2709	3	4
+Betren	697	810	0	4
+Betorz	260	25	0	1
+Betlán	728	787	0	4
+Bestué	561	109	0	1
+Besiáns	282	354	0	1
+Besalú	199	2700	5	4
+Berrós Sobirà	576	1167	0	4
+Berrós Jussà	575	1153	2	4
+Bernúy	448	1083	0	4
+Berga	104	1846	6	4
+Benos	740	728	0	4
+Benés	405	862	3	4
+Benasque	605	523	5	1
+Benavarri / Benabarre	106	482	5	1
+Belsierre	512	133	0	1
+Bellver de Cerdanya	367	1783	5	4
+Bayasca	510	1142	0	4
+Bausén	835	717	3	4
+Bàscara	160	2910	5	4
+Sant Esteve d'en Bas	118	2457	5	4
+Barruera	505	801	4	4
+Bárcabo	242	69	3	1
+Barbastro	36	127	6	1
+Barbaruéns	502	396	0	1
+Banyoles	117	2767	7	4
+Beget	321	2481	3	4
+Baguerge	719	915	0	4
+Bagà	253	1861	5	4
+Badaín	543	194	0	1
+Bacamorta	362	413	0	1
+Aydí	522	1198	0	4
+Avinyonet de Puigventós	250	2915	0	4
+Avià	67	1850	0	4
+Aubert	731	778	0	4
+Astell	403	965	0	4
+Asque	175	53	0	1
+Asnurri	445	1422	0	4
+Ascaso	478	48	0	1
+Arués	273	319	0	1
+Artiés	701	871	0	4
+Artasona	135	241	0	1
+Arrós	738	762	0	4
+Arrós	593	1249	0	4
+Arró	745	713	0	4
+Arro	407	224	0	1
+Arres	750	733	0	4
+Aristot	379	1623	0	4
+Arinzué	582	172	0	1
+Argolell	436	1447	0	4
+Argestues	327	1311	0	4
+Argelaguer	216	2642	4	4
+Arfa	331	1415	0	4
+Arestúy	508	1167	0	4
+Areo	588	1327	0	4
+Arenys d'Empordà	168	2955	0	4
+Arcusa	321	77	0	1
+Arcavell	431	1482	0	4
+Arasanz	346	205	0	1
+Arasán	524	511	0	1
+Aransís	86	955	0	4
+Arànser	408	1663	0	4
+Arahós	535	1261	0	4
+Araguás	474	162	0	1
+Anserall	379	1457	0	4
+Aneto	558	746	0	1
+Anciles	593	510	0	1
+Anás	576	1212	0	4
+Altrón	450	1104	0	4
+Alquézar	173	26	4	1
+Alpens	119	2101	0	4
+Alp	373	1887	5	4
+Alós de Isil	700	1098	0	4
+Almazorre	264	59	0	1
+Alíns del Monte	19	336	0	1
+Alíns	435	628	4	1
+el Far d'Empordà	252	2996	0	4
+Albanyà	304	2720	0	4
+Alàs i Cerc	350	1517	5	4
+Age	419	1947	0	4
+Aínsa	415	140	5	1
+Aiguabella	443	992	0	4
+Agullana	394	2847	5	4
+Aguiró	399	943	0	4
+Aguinalíu	96	340	0	1
+Aguascaldas	414	444	0	1
+Àger	0	767	4	4
+Adri	52	2738	0	4
+Adrall	326	1401	0	4
+Abizanda	242	197	3	1
+Abi	471	430	0	1
+Abella de la Conca	162	1092	4	4
+Abella	319	2315	0	4
+el Pont de Montanyana / Puente de Montañana	151	695	0	1
+Areny de Noguera / Arén	258	721	0	1
+el Campament d'Areny	253	732	0	1
+Sobrecastell	268	720	0	1
+Berganui	256	682	0	1
+Ribera d'Avall	290	674	0	1
+el Sas	307	666	0	1
+Suerri	266	664	0	1
+Soliva	229	679	0	1
+Colls	204	689	0	1
+Puifel	215	698	0	1
+Sant Martí del Sas	304	672	0	1
+Soperuny	329	640	0	1
+Ovís	355	669	0	1
+Betesa	352	692	0	1
+Santa Olària	354	683	0	1
+Els Molins	347	706	0	1
+Pallerol	338	706	0	1
+Sopeira	316	746	0	1
+Gavasa	7	417	0	1
+Girbeta	115	693	0	1
+Estanya	32	518	0	1
+Castilló del Pla	28	454	0	1
+Purroi de la Solana	49	460	0	1
+Purroi Vell	58	461	0	1
+Pilzà	52	486	0	1
+Aler	112	426	0	1
+Castarlenas	152	402	0	1
+La Puebla del Mon	159	368	0	1
+Ciscar	76	549	0	1
+Entença	68	554	0	1
+Segarres Baixes	129	536	0	1
+Corones	129	551	0	1
+Segarres Altes	140	525	0	1
+Lliterà	127	642	0	1
+Viacamp	128	616	0	1
+Escadarchs	385	1892	0	4
+el Vilar d'Urtx	384	1901	0	4
+Urtx	387	1911	0	4
+Quès	480	1863	0	4
+All	397	1840	0	4
+Riu de Cerdanya	345	1826	0	4
+Urús	351	1853	0	4
+Pedra	344	1809	0	4
+Bor	347	1803	0	4
+Beders	356	1806	0	4
+Baltarga	364	1808	0	4
+Prats	365	1837	0	4
+Soriguerola	397	1882	0	4
+Saga	416	1860	0	4
+Ordén	401	1774	0	4
+Ardòvol	388	1718	0	4
+el Pont de Bar	371	1605	0	4
+Arsèguel	350	1584	0	4
+Ortedó	336	1514	0	4
+el Quer Foradat	323	1636	0	4
+Cortàs	398	1802	0	4
+Pi	352	1762	3	4
+Coborriu	356	1780	0	4
+Masella	351	1901	0	4
+La Molina	345	1956	0	4
+Gerbe	384	184	2	1
+Bassegoda	312	2649	0	4
+Can Genís	381	2831	0	4
+Carbonills	336	2723	0	4
+Corsavell	313	2665	0	4
+Pincaró	335	2675	0	4
+els Horts	361	2681	0	4
+Ribelles	333	2592	0	4
+Sous	256	2708	0	4
+l'Estrada	392	2868	0	4
+Veïnat de Mont-roig	346	2874	0	4
+Veïnat de Ricardell	366	2849	0	4
+Barri del Pantà	343	2836	0	4
+Veïnat d'Amunt	385	2807	0	4
+Arnera	373	2788	0	4
+les Salines	421	2749	0	4
+Oliveda	365	2754	0	4
+els Vilars	369	2726	0	4
+Veïnat de Canadal	409	2890	0	4
+Ullastre	364	2972	0	4
+Bosquerós	372	2865	0	4
+Cagaloca	368	2999	0	4
+el Morassac	334	2997	0	4
+les Olives	319	2996	0	4
+Cabanes	308	2978	0	4
+l'Aigüeta	297	2969	0	4
+el Forn d'en Gestí	299	2961	0	4
+les Masies de Dalt	310	2968	0	4
+el Pla	318	2964	0	4
+els Cellers	319	2930	0	4
+el Poblenou	291	2913	0	4
+la Vall	298	2921	0	4
+la Guàrdia	309	2875	0	4
+la Riberada d'Amunt	312	2767	0	4
+Santa Anna	355	2828	0	4
+Manol	260	2817	0	4
+Llavanera	244	2833	0	4
+el Pujol	254	2809	0	4
+Mare de Déu de Vida	267	2838	0	4
+Sant Baldiri	305	2797	0	4
+el Mas Pau	239	2906	0	4
+la Timba	245	2922	0	4
+Santa Eugènia	240	2918	0	4
+Ca l'Almar	261	2886	0	4
+Coquells	276	2867	0	4
+les Cases Noves	255	2897	0	4
+Torremirona	235	2865	0	4
+Can Miró	216	2867	0	4
+Colomer	214	2857	0	4
+Pols	226	2892	0	4
+Romanyà d'Empordà	177	2908	0	4
+Palol de Sabaldòria	243	2947	0	4
+Creixell	211	2935	0	4
+la Casa Marroca	121	2903	0	4
+el Priorat	351	2980	0	4
+el Pont del Príncep	227	2967	0	4
+el Barri de l'Estació	216	2977	0	4
+les Cases Noves	164	2958	0	4
+Ermedàs	187	2939	0	4
+el Barri de l'Església	197	2949	0	4
+Estanyet	193	2983	0	4
+Palau	177	2969	0	4
+Santa Eulàlia	174	2965	0	4
+la palma	191	2855	0	4
+Vinya Gran	297	2951	0	4
+Puigpardines	141	2428	3	4
+Begudà	202	2539	4	4
+Sant Cristòfol de les Fonts	170	2499	6	4
+Batet de la Serra	180	2516	4	4
+Bosc de Tosca	159	2469	4	4
+Pocafarina	155	2474	3	4
+l'Hostalnou de Bianya	212	2454	3	4
+Sant Andreu de Socarrats	209	2453	3	4
+Llocalou	211	2484	3	4
+Cerler	593	538	0	1
+Pla de l'Ermita	513	860	0	4
+Bonabé	731	1102	0	4
+La Zona Residencial del Golf	415	1900	0	4
+Cereja	476	1969	3	4
+Endo	367	899	0	4
+Cierco	517	725	0	4
+Artiga	515	728	0	4
+Casós	483	733	2	4
+Gorguja	457	2001	3	4
+Sant Grau d'Entreperes	273	2620	0	4
+Bescaran	401	1544	0	4
+Les Valls de Valira	376	1452	0	4
+La Coma	175	1590	0	4
+El Grado	151	223	4	1
+Sahún	576	465	4	1
+Terradelles	241	1874	0	4
+Cellers	68	882	0	4
+Mata	104	2776	0	4
+Casau	706	785	0	4
+Castellar del Riu	123	1774	0	4
+Senterada	325	936	0	4
+Capolat	77	1754	0	4
+Cambrils	140	1390	0	4
+Candet	498	785	0	4
+Baro	359	1081	0	4
+Gotarta	421	764	0	4
+Aravell	359	1406	0	4
+Tavascan	644	1256	0	4
+Ars	445	1394	0	4
+Figols	181	1836	0	4
+Canalda	123	1518	0	4
+Reperós	366	527	0	1
+Visalibóns	368	569	0	1
+Pujal	416	1111	0	4
+Buira	384	877	0	4
+Castell nou de Carcolze	387	1582	0	4
+Vilas del Turbon	397	535	0	1
+Maià de Montcal	221	2745	0	4
+Renanué	490	521	0	1
+Forcat	509	718	0	1
+Sant Andreu del Terri	65	2846	0	4
+Santa Eugènia de Nerellà	359	1736	0	4
+L'Espunyola	53	1772	0	4
+Gramós	319	1336	0	4
+Pont d'Arrós	738	754	0	4
+Claverol	245	987	0	4
+Era Bordeta	750	700	0	4
+Estamariu	373	1523	0	4
+Rodés	455	1148	0	4
+El Castellet	273	827	0	4
+Les Pereres	401	1933	0	4
+Víllec	338	1682	0	4
+Viñal	505	714	0	1
+Montcortès	329	1005	0	4
+Lladurs	43	1509	0	4
+Borén	660	1082	0	4
+Peramea	329	1048	0	4
+Villanova	547	462	0	1
+Sant Julià de Ramis	29	2853	0	4
+Ainet de Besan	538	1297	0	4
+Olives	99	2872	0	4
+Les Olives	99	2872	0	4
+Vall de Núria	397	2153	0	4
+Egea	380	477	0	1
+La Plana de Mont-Ros	382	965	0	4
+Vilamolat de Mur	123	839	0	4
+Llagunes	369	1191	0	4
+Ansovell	325	1584	0	4
+Caneto	286	258	0	1
+Moro	79	835	0	4
+Puig	53	1185	0	4
+L'Alsina	84	807	0	4
+Vilafreser	84	2882	0	4
+Vilamarí	113	2852	0	4
+Terradelles	118	2889	0	4
+Orfes	172	2867	0	4
+Sant Martí de Canals	225	991	0	4
+Samitier	302	200	2	1
+Ventas de Santa Lucía	228	355	0	1
+La Torre de Tamurcia	293	796	0	4
+Els Masos de Tamúrcia	280	762	0	4
+El Pont d'Orrit	254	737	0	4
+Espluga de Serra	284	843	0	4
+Esplugafreda	243	783	0	4
+Biascas de Obarra	339	567	0	1
+Veracruz	340	574	0	1
+Pardinella	353	577	0	1
+Beranuy	367	594	0	1
+Moréns	373	602	0	1
+Herrerías de Calvera	378	598	0	1
+Ballabriga	398	587	0	1
+Villacarli	353	550	0	1
+Serraduy	323	584	0	1
+Riguala de Serraduy	316	597	0	1
+La Vileta de Serraduy	321	587	0	1
+San Esteban de Mall	293	573	0	1
+Els Angles	210	2579	0	4
+Padarniú	391	483	0	1
+Pueyo	385	499	0	1
+Sala	364	483	0	1
+Beleder	422	397	0	1
+Sant-Nicolau dels Pontells	626	763	0	4
+Benavent	74	1096	0	4
+Claramunt	179	783	1	4
+Useu	310	1085	0	4
+Vilert	173	2822	0	4
+Sant Pere d'Aüira	247	2146	0	4
+Vila	532	1567	5	5
+Soldeu	577	1668	4	3
+Sispony	534	1516	5	7
+El Tarter	580	1654	5	3
+Sant Julià de Lòria	464	1491	6	11
+Santa Coloma	495	1499	5	0
+Pas de la Casa	543	1734	5	5
+Ordino	556	1533	5	10
+les Escaldes	507	1534	6	6
+Les Bons	539	1586	5	5
+la Massana	545	1515	6	7
+l'Aldosa	544	1523	4	7
+La Cortinada	574	1518	5	10
+Erts	562	1497	4	7
+Encamp	535	1580	6	5
+Canillo	568	1598	5	3
+Arinsal	572	1485	5	7
+Anyós	535	1525	5	7
+Andorra la Vella	508	1521	7	0
+Aixirivall	462	1502	5	11
+Ytrac	2912	2362	5	2
+Viviez	2557	2216	5	9
+Viviers-lès-Montagnes	1555	2177	5	9
+Vitrac	2831	1226	5	8
+Virazeil	2507	220	5	8
+Vingrau	849	2778	4	9
+Vinça	645	2528	5	9
+Villeton	2375	288	4	8
+Villesèquelande	1238	2232	4	9
+Villeréal	2637	743	5	8
+Villepinte	1282	2087	5	9
+Villenouvelle	1436	1663	5	9
+Villeneuve-Tolosane	1523	1341	6	9
+Villeneuve-sur-Lot	2409	704	7	8
+Villeneuve-Minervois	1315	2462	5	9
+Villeneuve-lès-Bouloc	1769	1426	5	9
+Villeneuve-la-Rivière	694	2801	5	9
+Villeneuve-la-Comptal	1287	1921	5	9
+Villeneuve-du-Paréage	1154	1637	4	9
+Villeneuve-d'Olmes	908	1821	5	9
+Villeneuve-de-Rivière	1121	666	5	9
+Villeneuve-de-la-Raho	637	2917	6	9
+Villeneuve	2437	2031	5	9
+Villemur-sur-Tarn	1867	1503	6	9
+Villemoustaussou	1253	2364	5	9
+Villemolaque	589	2838	5	9
+Villematier	1829	1509	5	9
+Villemade	2075	1288	4	9
+Vilallonga dels Monts	526	2904	5	9
+Villelongue-de-la-Salanque	727	2982	5	9
+Villegly	1287	2440	5	9
+Villegailhenc	1269	2355	5	9
+Villefranche-du-Périgord	2631	1076	5	8
+Villefranche-de-Rouergue	2352	2037	6	9
+Villefranche-de-Panat	2089	2705	5	9
+Villefranche-de-Lonchat	2949	56	5	8
+Villefranche-de-Lauragais	1400	1717	5	9
+Villefranche-d'Albigeois	1896	2330	5	9
+Villecomtal-sur-Arros	1400	200	5	9
+Villebrumier	1908	1456	5	9
+Villaudric	1830	1432	5	9
+Villasavary	1221	2038	5	9
+Villariès	1751	1491	4	9
+Villalier	1257	2413	5	9
+Vigoulet	1507	1459	5	9
+Vielmur-sur-Agout	1617	2100	5	9
+Vieille-Toulouse	1524	1442	5	9
+Vic-sur-Cère	2980	2625	5	2
+Vic-Fezensac	1759	303	6	9
+Vic-en-Bigorre	1387	55	6	9
+Vicdessos	770	1498	4	9
+Vianne	2197	321	5	8
+Viane	1737	2584	4	9
+Viala-du-Tarn	2072	2877	4	9
+Vézins-de-Lévézou	2279	2953	4	9
+Vézac	2834	1164	4	8
+Verniolle	1082	1648	5	9
+Vernet-les-Bains	549	2387	5	9
+Vernajoul	987	1606	4	9
+Verfeil	1658	1663	5	9
+Verdun-sur-Garonne	1854	1234	5	9
+Verdalle	1511	2161	5	9
+Ventenac-en-Minervois	1249	2859	4	9
+Ventenac-Cabardès	1268	2285	5	9
+Vénès	1728	2192	4	9
+Venerque	1434	1443	5	9
+Vélines	2859	107	5	8
+Vazerac	2191	1285	4	9
+Vayrac	2953	1703	5	9
+Varilhes	1046	1628	5	9
+Varès	2428	356	5	8
+Varen	2158	1893	5	9
+Valentine	1095	704	5	9
+Valence-sur-Baïse	1882	381	5	9
+Valence-d'Albigeois	2020	2404	5	9
+Valence	2108	891	6	9
+Valdurenque	1569	2308	4	9
+Valderiès	2012	2232	5	9
+Valady	2456	2427	5	9
+Vaïssac	2033	1569	4	9
+Vailhourles	2305	1907	4	9
+Vacquiers	1777	1481	5	9
+Vabre	1693	2425	5	9
+Tuchan	889	2720	5	9
+Trouillas	611	2808	5	9
+Trie-sur-Baïse	1321	371	5	9
+Tresserre	564	2830	4	9
+Trespoux	2413	1378	5	9
+Trentels	2435	863	5	8
+Trémouilles	2245	2644	4	9
+Trémolat	2876	830	4	8
+Trébons	1102	120	5	9
+Trèbes	1210	2442	6	9
+Tournefeuille	1589	1319	7	9
+Tournay	1185	245	5	9
+Toulouse	1604	1444	8	9
+Toulouges	671	2832	6	9
+Toulonjac	2381	2000	4	9
+Touget	1690	915	4	9
+Torreilles	755	2994	5	9
+Tonneins	2395	310	6	8
+Thuir	632	2756	6	9
+Thil	1712	1160	5	9
+Thézan-des-Corbières	1100	2767	4	9
+Théza	639	2951	5	9
+Terssac	1928	2072	5	9
+Terrats	609	2772	4	9
+Técou	1844	1950	4	9
+Tautavel	814	2746	5	9
+Taussac	2829	2642	4	9
+Tarbes	1234	71	7	9
+Tarascon-sur-Ariège	847	1606	5	9
+Tanus	2101	2316	4	9
+Sousceyrac	2874	2034	5	9
+Souillac	2898	1474	6	9
+Soues	1207	99	5	9
+Soueich	1047	779	4	9
+Soual	1556	2117	5	9
+Soturac	2489	1016	5	9
+Sos	2043	141	4	8
+Sorèze	1453	2067	5	9
+Sorède	531	2957	5	9
+Siran	2955	2128	4	2
+Siran	1314	2661	4	9
+Siorac-en-Périgord	2821	987	5	8
+Simorre	1450	734	5	9
+Sigoulès	2759	410	5	8
+Sigean	1028	2978	6	9
+Seysses	1498	1311	6	9
+Seyches	2550	306	5	8
+Serviès	1660	2027	4	9
+Serres-sur-Arget	969	1519	5	9
+Sérignac-sur-Garonne	2214	485	5	8
+Sérignac	1923	1021	4	9
+Septfonds	2178	1618	5	9
+Senouillac	1942	1949	5	9
+Sénergues	2606	2485	4	9
+Séméac	1228	105	6	9
+Sémalens	1591	2110	5	9
+Seix	864	1200	5	9
+Seissan	1492	592	5	9
+Seilh	1695	1355	5	9
+Ségur	2293	2834	4	9
+Ségoufielle	1631	1132	4	9
+Sébazac-Concourès	2405	2603	5	9
+Savignac	2359	1965	4	9
+Saverdun	1235	1574	6	9
+Savenès	1832	1199	4	9
+Sauveterre-la-Lémance	2590	1014	4	8
+Sauveterre-de-Rouergue	2220	2318	5	9
+Saurat	878	1538	4	9
+Saubens	1478	1354	5	9
+Sarrouilles	1235	126	4	9
+Sarrancolin	967	377	5	9
+Sarlat-la-Canéda	2889	1217	6	8
+Saramon	1523	763	5	9
+Sanvensa	2292	2049	4	9
+Sansac-de-Marmiesse	2884	2348	5	2
+Samazan	2434	112	5	8
+Samatan	1493	931	5	9
+Salviac	2681	1265	5	9
+Salvagnac	1906	1688	5	9
+Salmiech	2182	2571	5	9
+Salles-sur-l'Hers	1294	1785	4	9
+Salles-la-Source	2436	2515	5	9
+Salles-Curan	2183	2787	5	9
+Salignac-Eyvigues	2975	1324	5	8
+Salies-du-Salat	1102	958	5	9
+Saliès	1892	2129	4	9
+Saleilles	654	2952	6	9
+Salses-le-Château	833	2917	5	9
+Saïx	1581	2183	5	9
+Saissac	1361	2167	5	9
+Saint-Ybars	1238	1386	4	9
+Saint-Vite	2473	940	5	8
+Saint-Thomas	1515	1082	4	9
+Saint-Sylvestre-sur-Lot	2399	805	5	8
+Saint-Sulpice-sur-Lèze	1329	1322	5	9
+Saint-Sulpice-la-Pointe	1775	1685	6	9
+Saint-Simon	2963	2490	5	2
+Saint-Seurin-de-Prats	2828	74	4	8
+Saint-Sernin-sur-Rance	1885	2604	4	9
+Saint-Sauveur	2868	586	4	8
+Saint-Sauveur	1749	1400	5	9
+Saint-Sardos	1900	1133	4	9
+Saint-Santin	2650	2217	4	9
+Saint-Salvy-de-la-Balme	1611	2398	4	9
+Saint-Rome-de-Tarn	2048	2896	5	9
+Saint-Rome-de-Cernon	2013	2964	5	9
+Saint-Puy	1876	462	4	9
+Saint-Porquier	2005	1177	5	9
+Saint-Pons-de-Thomières	1483	2767	5	9
+Saint-Pierre-de-Trivisy	1761	2434	4	9
+Saint-Pierre-de-Rivière	963	1556	4	9
+Saint-Pierre-de-Clairac	2180	761	5	8
+Saint-Paul-des-Landes	2944	2314	5	2
+Saint-Paul-de-Jarrat	914	1660	5	9
+Saint-Paul-de-Fenouillet	811	2504	5	9
+Saint-Paul-Cap-de-Joux	1647	1975	5	9
+Saint-Pardoux-Isaac	2612	373	5	8
+Saint-Pardoux-du-Breuil	2477	193	4	8
+Saint-Papoul	1331	2037	5	9
+Saint-Orens-de-Gameville	1552	1534	6	9
+Saint-Nicolas-de-la-Grave	2064	1023	5	9
+Saint-Nexans	2804	547	5	8
+Saint-Nazaire-d'Aude	1245	2894	5	9
+Saint-Nazaire	667	2991	5	9
+Saint-Nauphary	1965	1428	5	9
+Saint-Méard-de-Gurçon	2909	183	5	8
+Saint-Martory	1143	930	5	9
+Saint-Martin-Lalande	1300	2018	5	9
+Saint-Martial-de-Nabirat	2745	1258	4	8
+Saint-Marcel-sur-Aude	1250	2933	5	9
+Saint-Mamet-la-Salvetat	2858	2307	5	2
+Saint-Lys	1514	1177	6	9
+Saint-Loup-Cammas	1698	1481	5	9
+Saint-Lizier	1002	1137	5	9
+Saint-Lieux-lès-Lavaur	1766	1759	4	9
+Saint-Léon	1401	1561	5	9
+Saint-Laurent-les-Tours	2877	1896	5	9
+Saint-Laurent-des-Vignes	2816	454	5	8
+Saint-Laurent-de-Neste	1078	482	5	9
+Saint-Laurent-de-la-Salanque	774	2990	6	9
+Saint-Laurent-de-la-Cabrerisse	1085	2699	5	9
+Sant Llorenç de Cerdans	385	2613	5	9
+Saint-Lary-Soulan	817	322	5	9
+Saint-Julien-de-Lampon	2861	1363	4	8
+Saint-Juéry	1948	2209	6	9
+Saint-Jory	1741	1371	6	9
+St. Jean-Pla-de-Corts	511	2791	5	9
+Saint-Jean-Lasseille	581	2867	4	9
+Saint-Jean-du-Falga	1086	1628	5	9
+Saint-Jean-de-Verges	1014	1611	5	9
+Saint-Jean	1665	1505	6	9
+Saint-Hippolyte	785	2967	5	9
+Saint-Hilaire	2533	717	5	8
+Saint-Hilaire	1422	1278	5	9
+Saint-Hilaire	1094	2309	5	9
+Saint-Girons	985	1146	6	9
+Saint-Germain-du-Bel-Air	2647	1440	4	9
+Saint-Germain-des-Prés	1562	2065	4	9
+Saint-Georges-de-Luzençon	2065	2985	5	9
+Saint-Georges	2442	935	4	8
+Saint-Génis-des-Fontaines	543	2921	5	9
+Saint-Geniez-d'Olt	2466	2974	5	9
+Saint-Geniès-Bellevue	1683	1486	5	9
+Saint-Geniès	2994	1251	5	8
+Saint-Gauzens	1747	1899	4	9
+Saint-Gaudens	1108	723	6	9
+Saint-Front-sur-Lémance	2576	971	4	8
+Saint-Félix-Lauragais	1449	1888	5	9
+Saint-Féliu-d'Avall	682	2738	5	9
+Saint-Féliu-d'Amont	686	2722	5	9
+Sainte-Valière	1273	2842	4	9
+Saint-Eutrope-de-Born	2579	691	4	8
+Saint-Etienne-de-Tulmont	2050	1467	5	9
+Saint-Étienne-de-Maurs	2716	2207	4	2
+Saint-Étienne-de-Fougères	2419	556	5	8
+Saint-Estève	713	2842	6	9
+Sainte-Radegonde	2338	2627	5	9
+Saint-Élix-le-Château	1279	1139	4	9
+Sainte-Livrade-sur-Lot	2398	589	6	8
+Sainte-Geneviève-sur-Argence	2803	2758	5	9
+Sainte-Gemme	2089	2200	5	9
+Sainte-Foy-la-Grande	2841	217	5	8
+Sainte-Foy-de-Peyrolières	1493	1146	5	9
+Sainte-Croix-Volvestre	1125	1175	4	9
+Sainte-Colombe-en-Bruilhois	2178	515	5	8
+Sainte-Bazeille	2531	94	5	8
+Saint-Cyprien-sur-Dourdou	2547	2413	5	9
+Saint-Cyprien	2869	1042	5	8
+Saint-Constant	2685	2231	4	2
+Saint-Clar-de-Rivière	1466	1215	5	9
+Saint-Clar	1891	770	5	9
+Saint-Christophe-Vallon	2471	2412	5	9
+Saint-Chinian	1422	2947	5	9
+Saint-Céré	2859	1891	6	9
+Saint-Capraise-de-Lalinde	2842	653	4	8
+Saint-Benoît-de-Carmaux	2052	2129	5	9
+Saint-Beauzély	2166	2958	4	9
+Saint-Antoine-de-Ficalba	2333	717	4	8
+Saint-Antoine-de-Breuilh	2844	154	5	8
+Saint-André-de-Roquelongue	1114	2837	5	9
+Sant Andreu de Sureda	552	2971	5	9
+Saint-Amans-Valtoret	1482	2491	5	9
+Saint-Amans-Soult	1477	2487	5	9
+Saint-Amans-des-Cots	2689	2659	5	9
+Sainte-Alvère	2947	809	5	8
+Saint-Alban	1693	1410	6	9
+Saint-Affrique	1956	2889	6	9
+Saint-Affrique-les-Montagnes	1537	2206	4	9
+Saillagouse	459	2039	5	9
+Saiguède	1529	1144	4	9
+Roumagne	2619	338	4	8
+Rouffiac-Tolosan	1666	1525	5	9
+Rouffiac	1883	2068	4	9
+Rosières	2046	2185	4	9
+Roquettes	1497	1368	5	9
+Roquesérière	1735	1637	4	9
+Roquelaure	1720	579	4	9
+Roquefort-sur-Soulzon	1976	2991	4	9
+Roquefort-sur-Garonne	1165	974	5	9
+Roquefort-des-Corbières	992	2952	5	9
+Roquefort	2174	559	5	8
+Roquecourbe	1665	2291	5	9
+Rodez	2353	2573	7	9
+Rodès	657	2562	4	9
+Rodelle	2491	2627	5	9
+Rocamadour	2800	1619	4	9
+Roannes-Saint-Mary	2857	2391	5	2
+Rivières	1914	1963	5	9
+Rivesaltes	769	2874	6	9
+Riols	1506	2793	5	9
+Rimont	995	1281	4	9
+Rignac	2409	2290	5	9
+Rieux-Minervois	1282	2587	5	9
+Rieux-de-Pelleport	1058	1610	5	9
+Rieux-Volvestre	1258	1196	5	9
+Rieupeyroux	2308	2236	5	9
+Rieumes	1412	1118	5	9
+Ria-Sirach	617	2400	5	9
+Reyniès	1918	1398	5	9
+Reynès	477	2707	5	9
+Revel	1459	2004	6	9
+Réquista	2033	2535	5	9
+Reilhac	2974	2421	5	2
+Réalville	2115	1480	5	9
+Réalmont	1778	2189	5	9
+Ramonville-Saint-Agne	1546	1475	6	9
+Rabastens-de-Bigorre	1388	151	5	9
+Rabastens	1825	1724	6	9
+Quins	2233	2374	4	9
+Quillan	875	2181	6	9
+Queyssac	2905	549	4	8
+Quarante	1347	2963	5	9
+Puymirol	2187	796	5	8
+Puymiclan	2512	315	4	8
+Puy-l'Évêque	2505	1138	5	9
+Puylaurens	1572	2011	5	9
+Puylaroque	2252	1611	4	9
+Puygouzon	1899	2170	5	9
+Puycornet	2161	1348	4	9
+Puybrun	2919	1786	5	9
+Pujols	2394	688	6	8
+Pujo	1348	65	4	9
+Pujaudran	1591	1149	5	9
+Puichéric	1224	2624	5	9
+Prunet	2820	2463	4	2
+Prudhomat	2899	1826	4	9
+Proissans	2935	1253	5	8
+Prigonrieux	2855	403	6	8
+Preignan	1713	628	5	9
+Prayssas	2273	472	5	8
+Prayssac	2504	1188	5	9
+Prats de Molló	404	2479	5	9
+Prat-Bonrepaux	1033	1017	5	9
+Pradines	2479	1404	5	9
+Prades	618	2422	6	9
+Pouzac	1086	134	5	9
+Pouyastruc	1268	171	4	9
+Poucharramet	1417	1173	5	9
+Port-Sainte-Marie	2251	393	5	8
+Port-Sainte-Foy-et-Ponchapt	2844	210	5	8
+Portet-sur-Garonne	1523	1405	6	9
+Portel-des-Corbières	1050	2917	5	9
+Ponteilla	627	2814	5	9
+Pont-du-Casse	2230	677	6	8
+Pont-de-Salars	2281	2727	5	9
+Pont-de-Larn	1504	2406	5	9
+Ponlat-Taillebourg	1111	600	4	9
+Pomport	2780	418	5	8
+Pompignan	1818	1312	5	9
+Pompertuzat	1491	1517	5	9
+Pomas	1112	2292	4	9
+Polminhac	2952	2578	5	2
+Pollestres	638	2867	6	9
+Pointis-Inard	1086	811	5	9
+Pointis-de-Rivière	1087	617	5	9
+Plaisance-du-Touch	1566	1296	6	9
+Plaisance	1606	46	5	9
+Pinsaguel	1510	1388	5	9
+Pinsac	2856	1514	5	9
+Hauterive	2430	581	4	8
+Pin-Balma	1628	1534	5	9
+Pieusse	1080	2232	5	9
+Pierrerue	1428	2977	4	9
+Pierrefort	2922	2838	5	2
+Pibrac	1620	1285	6	9
+Pia	745	2920	6	9
+Pézilla-la-Rivière	695	2770	5	9
+Pezens	1254	2269	5	9
+Peyriac-Minervois	1291	2566	5	9
+Peyriac-de-Mer	1087	2957	5	9
+Peyrestortes	754	2851	5	9
+Pexiora	1268	2036	5	9
+Pessan	1621	648	4	9
+Perpignan	698	2895	8	9
+Pépieux	1298	2678	5	9
+Penne	2077	1730	4	9
+Pennautier	1246	2319	5	9
+Pellegrue	2743	75	5	8
+Pechbusque	1528	1459	5	9
+Pechbonnieu	1704	1467	5	9
+Péchabou	1501	1508	5	9
+Paziols	859	2719	4	9
+Payrin-Augmontel	1544	2354	5	9
+Payrignac	2756	1351	4	9
+Payrac	2796	1472	4	9
+Pavie	1610	589	5	9
+Paulinet	1849	2432	4	9
+Paulhac	1756	1557	5	9
+Pauilhac	1876	613	4	9
+Passa	579	2812	4	9
+Parleboscq	1933	0	4	8
+Parisot	1800	1829	4	9
+Pampelonne	2123	2244	4	9
+Pamiers	1117	1611	6	9
+Palau-del-Vidre	572	2961	5	9
+Palau-de-Cerdagne	415	1968	4	9
+Palaminy	1203	1070	4	9
+Palaja	1173	2388	5	9
+Ouveillan	1289	2970	5	9
+Oust	875	1215	4	9
+Oursbelille	1287	37	5	9
+Osséja	414	1982	5	9
+Ortaffa	580	2925	5	9
+Ornaisons	1181	2837	5	9
+Orleix	1279	120	5	9
+Orgueil	1906	1411	5	9
+Ordan-Larroque	1687	461	5	9
+Opoul-Périllos	867	2883	4	9
+Ondes	1782	1308	5	9
+Olonzac	1284	2730	5	9
+Olemps	2346	2551	5	9
+Olargues	1556	2914	4	9
+Odos	1196	57	5	9
+Odars	1523	1589	4	9
+Nohic	1890	1438	5	9
+Noé	1354	1274	5	9
+Noailhac	1574	2351	5	9
+Névian	1212	2902	5	9
+Neuvéglise	2928	2983	5	2
+Nérac	2136	338	6	8
+Nègrepelisse	2075	1521	5	9
+Néfiach	693	2666	5	9
+Navès	1566	2223	5	9
+Naucelles	2959	2419	5	2
+Naucelle	2198	2342	5	9
+Najac	2220	1979	5	9
+Nailloux	1356	1623	5	9
+Muret	1460	1325	7	9
+Mur-de-Barrez	2843	2661	5	9
+Murat-sur-Vèbre	1685	2855	5	9
+Moyrazès	2343	2439	5	9
+Moux	1181	2650	4	9
+Moussoulens	1280	2230	5	9
+Moussan	1232	2949	5	9
+Moulis	962	1092	5	9
+Mouleydier	2855	595	5	8
+Morlhon-le-Haut	2325	2062	4	9
+Montsalvy	2707	2501	5	2
+Montricoux	2076	1620	5	9
+Montréjeau	1086	568	5	9
+Montredon-Labessonnié	1720	2326	5	9
+Montredon-des-Corbières	1183	2933	5	9
+Montréal	1950	202	5	9
+Montréal	1200	2141	5	9
+Montrabé	1645	1524	5	9
+Montpouillan	2468	105	4	8
+Montpezat-de-Quercy	2239	1477	5	9
+Montpezat	2347	524	4	8
+Montpeyroux	2642	2824	4	9
+Montolieu	1309	2215	5	9
+Montlaur	1881	2832	4	9
+Montlaur	1489	1568	5	9
+Montlaur	1130	2558	4	9
+Montjoire	1769	1534	5	9
+Montjoie-en-Couserans	1002	1160	5	9
+Montgiscard	1458	1573	5	9
+Montgaillard-Lauragais	1432	1698	4	9
+Montgaillard	1124	108	5	9
+Montgaillard	935	1634	5	9
+Montferrier	895	1794	4	9
+Montfaucon	2688	1561	4	9
+Montestruc-sur-Gers	1793	629	4	9
+Montesquiou	1578	329	4	9
+Montesquieu-Volvestre	1208	1230	5	9
+Montesquieu-Lauragais	1417	1629	5	9
+Montesquieu	2196	1058	4	9
+Montesquieu	2202	438	5	8
+Montesquiu d'Albera	518	2882	5	9
+Montescot	608	2932	5	9
+Monteils	2266	1997	4	9
+Monteils	2169	1576	5	9
+Montech	1957	1230	6	9
+Montcuq	2339	1209	5	9
+Montcaret	2859	64	5	8
+Montbrun-Lauragais	1456	1522	4	9
+Montbeton	2011	1285	5	9
+Montberon	1716	1480	5	9
+Montbazens	2478	2230	5	9
+Montbartier	1913	1275	5	9
+Montazels	945	2246	4	9
+Montayral	2480	984	5	8
+Montaut	1188	1644	4	9
+Montauban	2018	1354	7	9
+Montastruc-la-Conseillère	1720	1590	5	9
+Montans	1867	1886	5	9
+Montalzat	2208	1500	4	9
+Montaigut-sur-Save	1689	1231	5	9
+Montaigu-de-Quercy	2340	1018	5	9
+Montagnac-sur-Auvignon	2161	460	4	8
+Monsempron	2491	941	5	8
+Monségur	2651	81	5	8
+Mons	1612	1572	5	9
+Mons	1572	2956	4	9
+Monpazier	2682	894	4	8
+Monléon-Magnoac	1252	518	4	9
+Mongauzy	2567	34	4	8
+Monflanquin	2531	767	5	8
+Monferran-Savès	1598	981	5	9
+Monestiés	2071	2097	5	9
+Mondonville	1673	1286	5	9
+Mondavezan	1239	1034	5	9
+Moncrabeau	2034	371	5	8
+Monclar-de-Quercy	1966	1585	5	9
+Monclar	2447	526	5	8
+Monbazillac	2794	491	5	8
+Monbahus	2548	535	5	8
+Momères	1178	90	4	9
+Molières	2193	1364	5	9
+Moissac	2105	1085	6	9
+Mirepoix-sur-Tarn	1814	1571	4	9
+Mirepoix	1088	1874	5	9
+Mirepeisset	1284	2897	5	9
+Miremont	1370	1417	5	9
+Mirandol-Bourgnounac	2142	2167	5	9
+Mirande	1514	404	6	9
+Miramont-de-Guyenne	2602	361	5	8
+Miramont-de-Comminges	1094	747	5	9
+Miradoux	1998	756	4	9
+Mirabel	2144	1420	5	9
+Millas	692	2695	6	9
+Miélan	1429	308	5	9
+Mézin	2057	259	5	8
+Merville	1724	1297	5	9
+Mercus-Garrabet	878	1629	5	9
+Mercuès	2497	1386	5	9
+Meilhan-sur-Garonne	2521	33	5	8
+Meauzac	2089	1239	5	9
+Mazères	1252	1678	5	9
+Mazamet	1493	2374	6	9
+Mauzac	2864	797	5	8
+Mauzac	1375	1293	5	9
+Mauvezin	1730	878	5	9
+Maury	812	2593	5	9
+Maurs	2711	2198	5	2
+Maurens	2935	484	5	8
+Maureillas-las-Illas	490	2808	5	9
+Maubourguet	1468	35	5	9
+Masseube	1430	579	5	9
+Massat	889	1347	4	9
+Mas-Saintes-Puelles	1313	1876	5	9
+Mas-Grenier	1892	1196	5	9
+Martres-Tolosane	1199	1011	5	9
+Martiel	2376	1922	5	9
+Martel	2937	1609	5	9
+Marssac-sur-Tarn	1918	2029	5	9
+Marseillette	1203	2542	5	9
+Marquixanes	641	2485	4	9
+Marquefave	1317	1246	5	9
+Marquay	2943	1134	4	8
+Marmande	2504	165	6	8
+Marignac	1844	912	4	9
+Marcorignan	1226	2922	5	9
+Marcolès	2782	2353	4	2
+Marcillac-Vallon	2475	2465	5	9
+Marcillac-Saint-Quentin	2950	1214	5	8
+Marciac	1524	161	5	9
+Marcellus	2480	78	5	8
+Manhac	2254	2469	4	9
+Mane	1082	951	5	9
+Manciet	1800	41	5	9
+Malves-en-Minervois	1250	2450	5	9
+Maleville	2397	2102	5	9
+Malause	2090	973	5	9
+Luzenac	764	1762	4	9
+Luzech	2478	1287	5	9
+L'Union	1660	1483	6	9
+Luc-sur-Orbieu	1177	2786	5	9
+Luc-la-Primaube	2314	2536	6	9
+Loures-Barousse	1024	605	5	9
+Louey	1175	20	5	9
+Los Masos	633	2450	4	9
+Longages	1355	1240	5	9
+Lombez	1475	910	5	9
+Lombers	1805	2150	5	9
+Llupia	621	2769	5	9
+Livinhac-le-Haut	2592	2231	5	9
+Livernon	2647	1843	4	9
+Lisse	2108	235	4	8
+Lisle-sur-Tarn	1853	1810	6	9
+L'Isle-Jourdain	1612	1087	6	9
+L'Isle-en-Dodon	1382	835	5	9
+Limoux	1055	2222	6	9
+Limogne-en-Quercy	2400	1783	5	9
+Lherm	1430	1222	5	9
+Lézignan-Corbières	1201	2757	6	9
+Lézat-sur-Lèze	1276	1347	5	9
+Leyme	2785	1900	5	9
+Lévignac	1666	1194	5	9
+Lévignac-de-Guyenne	2629	199	4	8
+Le Vigan-en-Quercy	2741	1439	5	9
+Vernet	1433	1417	5	9
+Le Vernet	1185	1602	4	9
+Leuc	1147	2323	4	9
+Le Temple-sur-Lot	2379	525	5	8
+Les Pujols	1088	1719	4	9
+Lespinasse	1712	1385	5	9
+Le Soler	682	2793	6	9
+Les Eyzies-de-Tayac-Sireuil	2936	1013	5	8
+Les Bordes-sur-Arize	1105	1370	4	9
+Les Angles	578	2075	4	9
+Le Rouget	2855	2232	5	2
+Léran	989	1910	4	9
+el Pertús	465	2862	4	9
+Le Passage	2201	603	6	8
+Léojac	2017	1450	5	9
+Le Nayrac	2613	2663	4	9
+Lempaut	1528	2065	4	9
+Le Montat	2380	1448	5	9
+Le Monastère	2342	2580	5	9
+Lembras	2885	524	5	8
+Le Mas-d'Agenais	2411	217	5	8
+Léguevin	1600	1232	6	9
+Le Garric	2010	2162	5	9
+Le Fousseret	1282	1066	5	9
+Le Fossat	1174	1408	5	9
+Le Fleix	2875	251	5	8
+Le Fauga	1397	1294	5	9
+Lédergues	2089	2441	4	9
+Lédat	2454	668	5	8
+Lectoure	1934	621	6	9
+Le Castéra	1673	1141	4	9
+Le Buisson-de-Cadouin	2850	917	5	8
+Le Bugue	2918	927	5	8
+Le Boulou	524	2833	6	9
+Le Bez	1608	2475	5	9
+Layrac	2134	660	5	8
+Lavit	1957	920	5	9
+Lavernose-Lacasse	1397	1262	5	9
+Lavergne	2592	397	4	8
+Lavelanet-de-Comminges	1255	1118	4	9
+Lavelanet	933	1848	6	9
+Lavaur	1699	1812	6	9
+Lavardac	2180	298	5	8
+Lavalette	1638	1596	4	9
+Lavalette	1184	2268	5	9
+Lauzun	2630	460	5	8
+Lauzerville	1556	1565	5	9
+Lauzerte	2256	1138	5	9
+Lautrec	1706	2138	5	9
+Laure-Minervois	1271	2520	5	9
+Launaguet	1678	1456	6	9
+Launac	1744	1182	5	9
+Laugnac	2307	606	4	8
+Latronquière	2800	2078	4	9
+La Tour-du-Crieu	1104	1654	5	9
+Latour-de-France	769	2653	5	9
+Lasserre	1639	1169	5	9
+La Selve	2112	2535	5	9
+Lasbordes	1295	2046	5	9
+La Salvetat-Peyralès	2220	2203	5	9
+La Salvetat-Belmontet	1964	1533	4	9
+La Salvetat-sur-Agout	1600	2703	5	9
+La Salvetat-Saint-Gilles	1576	1272	6	9
+Larrazet	1932	1082	4	9
+La Rouquette	2303	1974	4	9
+Laroque-Timbaut	2284	762	5	8
+Laroque-d'Olmes	970	1871	5	9
+Laroque-des-Arcs	2476	1468	4	9
+Laroque-des-Albères	521	2934	5	9
+Laroquebrou	2969	2192	5	2
+La Romieu	1982	498	4	9
+Laplume	2113	530	5	8
+Lapeyrouse-Fossat	1700	1510	5	9
+Lanzac	2874	1483	4	9
+Lanuéjouls	2425	2160	4	9
+Lanta	1561	1654	5	9
+Lanquais	2823	670	4	8
+Lannepax	1799	227	4	9
+Lannemezan	1125	384	6	9
+Lanne	1165	14	4	9
+Landorthe	1132	783	5	9
+Lamothe-Montravel	2852	25	5	8
+Lamothe-Capdeville	2078	1373	5	9
+Lamonzie	2847	391	5	8
+Lamonzie-Montastruc	2896	594	4	8
+Lamasquère	1484	1244	5	9
+Lamagistère	2125	824	5	9
+La Magdelaine-sur-Tarn	1811	1544	4	9
+Lamagdelaine	2468	1490	5	9
+La Loubière	2371	2667	5	9
+Laloubère	1204	73	5	9
+La Livinière	1316	2637	4	9
+Lalinde	2837	738	5	8
+Lalbenque	2338	1545	5	9
+Laissac	2381	2823	5	9
+Lagupie	2555	114	4	8
+Laguiole	2684	2847	5	9
+Laguépie	2144	1971	5	9
+Lagrave	1898	1993	5	9
+Lagrasse	1091	2619	4	9
+Lagarrigue	1577	2276	5	9
+Lagardelle-sur-Lèze	1412	1388	5	9
+Lafrançaise	2128	1240	5	9
+Lafox	2168	701	5	8
+La Fouillade	2231	2042	5	9
+La Force	2869	375	5	8
+Lafitte-Vigordane	1300	1162	5	9
+Lafitte-sur-Lot	2352	430	5	8
+Lafeuillade-en-Vézie	2789	2460	4	2
+Lacrouzette	1663	2348	5	9
+Lacroix-Falgarde	1500	1410	5	9
+La Croix-Blanche	2295	692	5	8
+Lacroix-Barrez	2778	2636	4	9
+Lacourt-Saint-Pierre	1986	1263	5	9
+Lachapelle-Auzac	2929	1492	5	9
+Lacaune	1709	2692	5	9
+Lacasse	1399	1270	5	9
+Lacapelle-Marival	2729	1925	5	9
+La Cabanasse	501	2115	5	9
+Labruguière	1539	2263	6	9
+Labessière-Candeil	1802	2005	4	9
+Labège	1529	1530	5	9
+Labastidette	1461	1246	5	9
+La Bastide-sur-l'Hers	956	1909	5	9
+Labastide-Saint-Sernin	1737	1470	5	9
+Labastide-Saint-Pierre	1919	1367	5	9
+Labastide-Saint-Georges	1700	1846	5	9
+Labastide-Rouairoux	1476	2639	5	9
+Labastide-Murat	2647	1567	5	9
+Labastide-Marnhac	2388	1400	5	9
+Labastide-du-Temple	2085	1195	5	9
+La Bastide-de-Sérou	1012	1428	5	9
+Labastide-de-Lévis	1928	2010	5	9
+Labastide-d'Anjou	1347	1852	5	9
+Labastide-Beauvoir	1482	1665	5	9
+Labarthe-sur-Lèze	1452	1400	6	9
+Labarthe-Rivière	1080	672	5	9
+Labarthe-Inard	1108	836	5	9
+La Barthe-de-Neste	1080	384	5	9
+Jussac	2988	2423	5	2
+Juillan	1201	23	6	9
+Jegun	1757	459	5	9
+Issigeac	2730	607	4	8
+Ille-sur-Têt	671	2621	6	9
+Ibos	1233	1	5	9
+Houeillès	2196	34	4	8
+Horgues	1188	88	5	9
+Homps	1268	2720	4	9
+Hèches	1016	372	4	9
+Hautefage-la-Tour	2323	784	4	8
+Groléjac	2817	1295	4	8
+Grisolles	1829	1297	5	9
+Grépiac	1405	1448	5	9
+Grenade	1771	1293	6	9
+Graulhet	1767	1989	6	9
+Gratentour	1724	1432	5	9
+Granges-sur-Lot	2376	465	4	8
+Gramat	2779	1725	6	9
+Gragnague	1681	1585	5	9
+Goyrans	1481	1432	5	9
+Gourdon	2736	1381	6	9
+Gourdan-Polignan	1071	575	5	9
+Goudourville	2115	928	5	9
+Gontaud-de-Nogaret	2450	300	5	8
+Gondrin	1885	237	5	9
+Golfech	2114	851	5	9
+Giroussens	1762	1776	5	9
+Giou-de-Mamou	2932	2514	4	2
+Ginestet	2911	430	5	8
+Ginestas	1268	2872	5	9
+Gimont	1626	876	5	9
+Gerde	1055	167	5	9
+Gensac	2806	73	5	8
+Garidech	1711	1560	5	9
+Gargas	1757	1468	4	9
+Garganvillar	1979	1068	4	9
+Gardouch	1391	1684	5	9
+Gardonne	2836	333	5	8
+Ganac	947	1563	4	9
+Galan	1222	408	5	9
+Gaillac-Toulza	1255	1471	5	9
+Gaillac	1902	1897	6	9
+Gagnac-sur-Garonne	1700	1375	5	9
+Gabarret	1986	11	5	8
+Fumel	2499	967	6	8
+Frouzins	1515	1325	6	9
+Fronton	1840	1389	6	9
+Fréjeville	1611	2142	4	9
+Fréjairolles	1881	2232	5	9
+Francescas	2064	428	5	8
+Fourquevaux	1507	1617	5	9
+Fourques-sur-Garonne	2449	158	5	8
+Fourques	582	2779	5	9
+Foulayronnes	2240	645	6	8
+Fougax-et-Barrineuf	880	1894	4	9
+Font-Romeu-Odeillo-Via	506	2040	5	9
+Fontenilles	1553	1191	5	9
+Fonsorbes	1539	1229	6	9
+Fongrave	2533	400	4	8
+Fonbeauzard	1678	1434	5	9
+Foix	965	1607	6	9
+Flourens	1593	1563	5	9
+Florentin	1888	2033	4	9
+Fleurance	1849	663	6	9
+Flavin	2289	2605	5	9
+Flaujagues	2827	36	4	8
+Flaujac-Poujols	2406	1499	4	9
+Flagnac	2605	2248	5	9
+Fitou	893	2977	4	9
+Firmi	2541	2308	5	9
+Finhan	1913	1221	5	9
+Figeac	2609	2032	6	9
+Fiac	1702	1907	5	9
+Feugarolles	2221	346	5	8
+Ferrières-sur-Ariège	943	1616	5	9
+Ferrals-les-Corbières	1148	2728	5	9
+Fenouillet	1680	1392	6	9
+Faycelles	2566	1986	4	9
+Fauillet	2426	289	5	8
+Fauguerolles	2440	249	4	8
+Fanjeaux	1187	2034	5	9
+Fabrezan	1136	2697	5	9
+Eyvigues-et-Eybènes	2933	1350	5	8
+Eymet	2667	399	5	8
+Eycheil	969	1163	4	9
+Estillac	2157	564	5	8
+Estancarbon	1105	786	4	9
+Estaing	2555	2672	4	9
+Estagel	773	2698	5	9
+Espère	2512	1376	5	9
+Espéraza	935	2221	5	9
+Espalion	2522	2763	6	9
+Escoussens	1501	2213	4	9
+Escornebœuf	1650	900	4	9
+Escatalens	1985	1189	5	9
+Escassefort	2548	237	4	8
+Escalquens	1518	1561	6	9
+Err	442	2033	4	9
+Ercé	850	1289	4	9
+Enveig	461	1913	4	9
+Entraygues-sur-Truyère	2646	2567	5	9
+Endoufielle	1551	1023	4	9
+Elne	604	2972	6	9
+Eauze	1861	101	6	9
+Eaunes	1425	1353	6	9
+Durfort-Lacapelette	2183	1133	5	9
+Durenque	2110	2617	4	9
+Durban-Corbières	996	2817	4	9
+Duravel	2516	1079	5	9
+Duras	2676	182	5	8
+Duran	1668	566	5	9
+Dunes	2088	770	5	9
+Dun	1028	1798	4	9
+Druelle	2360	2505	5	9
+Drémil-Lafage	1596	1601	5	9
+Douzens	1186	2598	4	9
+Dourgne	1485	2138	5	9
+Douelle	2470	1360	5	9
+Donzac	2111	819	5	9
+Donneville	1472	1549	5	9
+Domme	2802	1215	5	8
+Dolmayrac	2362	590	4	8
+Dieupentale	1863	1269	5	9
+Deyme	1480	1526	5	9
+Dénat	1847	2205	4	9
+Dégagnac	2665	1316	4	9
+Decazeville	2560	2251	6	9
+Daux	1695	1269	5	9
+Daumazan-sur-Arize	1144	1307	4	9
+Damiatte	1653	1977	5	9
+Damazan	2291	275	5	8
+Dalou	1034	1641	4	9
+Daglan	2742	1193	4	8
+Cuzorn	2545	948	5	8
+Cuxac-Cabardès	1371	2283	5	9
+Curvalle	1927	2545	4	9
+Cuq-Toulza	1550	1883	4	9
+Cunac	1928	2221	5	9
+Cugnaux	1536	1344	6	9
+Cruzy	1355	2941	5	9
+Creysse	2855	566	5	8
+Cransac-les-Thermes	2524	2284	5	9
+Crampagna	1029	1607	4	9
+Couze-et-Saint-Front	2827	706	5	8
+Le Coux	2834	973	5	8
+Cours-de-Pile	2841	545	5	8
+Courniou	1474	2711	4	9
+Cournanel	1033	2234	4	9
+Coupiac	1954	2582	4	9
+Couiza	943	2256	5	9
+Coufouleux	1817	1731	5	9
+Couffoulens	1155	2307	4	9
+Coubisou	2553	2731	4	9
+Corronsac	1475	1498	4	9
+Corneilla-la-Rivière	697	2730	5	9
+Corneilla-del-Vercol	625	2952	5	9
+Cornebarrieu	1650	1326	6	9
+Cordes-sur-Ciel	2067	1950	5	9
+Corbère-les-Cabanes	658	2675	5	9
+Corbère	653	2661	4	9
+Corbarieu	1944	1368	5	9
+Conques-sur-Orbiel	1267	2417	5	9
+Conilhac-Corbières	1189	2715	4	9
+Condom	1958	372	6	9
+Condezaygues	2487	917	5	8
+Colomiers	1611	1335	7	9
+Colombiès	2344	2337	5	9
+Cologne	1722	977	5	9
+Colayrac-Saint-Cirq	2220	553	5	8
+Cocumont	2449	25	5	8
+Clermont-le-Fort	1458	1433	4	9
+Clermont-Dessous	2247	420	5	8
+Clarac	1096	626	4	9
+Clairac	2360	378	5	8
+Claira	760	2956	5	9
+Cintegabelle	1314	1531	5	9
+Cieutat	1122	215	4	9
+Cierp-Gaud	917	633	5	9
+Chalabre	984	2006	5	9
+Ceret	485	2748	6	9
+Cépie	1105	2244	4	9
+Cépet	1750	1431	5	9
+Centrès	2164	2409	4	9
+Cendrieux	2996	824	4	8
+Cénac	2800	1204	5	8
+Cazilhac	1184	2362	5	9
+Cazes-Mondenard	2227	1202	5	9
+Cazères	1207	1086	6	9
+Cazals	2644	1226	4	9
+Caylus	2236	1771	5	9
+Caves	932	2975	4	9
+Cavanac	1170	2323	5	9
+Caux-et-Sauzens	1225	2256	5	9
+Caussens	1943	424	4	9
+Caussade	2161	1537	6	9
+Caunes-Minervois	1328	2527	5	9
+Caumont-sur-Garonne	2439	181	4	8
+Caudiès-de-Fenouillèdes	812	2376	4	9
+Caudecoste	2116	737	5	8
+Catus	2556	1336	5	9
+Catllar	634	2422	4	9
+Castres	1605	2241	7	9
+Castillonnès	2653	592	5	8
+Castéra-Verduzan	1806	431	5	9
+Castelsarrasin	2040	1107	6	9
+Castelsagrat	2184	947	4	9
+Castelnau-sur-Gupie	2559	134	5	8
+Castelnau-Magnoac	1295	507	5	9
+Castelnau-d'Estrétefonds	1784	1359	5	9
+Castelnau-Montratier	2269	1353	5	9
+Castelnau-de-Montmiral	1966	1820	5	9
+Castelnau-de-Mandailles	2536	2886	4	9
+Castelnau-de-Lévis	1940	2085	5	9
+Castelnau-de-Brassac	1649	2514	5	9
+Castelnaud-de-Gratecambe	2497	668	4	8
+Castelnaudary	1318	1953	6	9
+Castelmoron-sur-Lot	2397	495	5	8
+Castelmayran	2029	1039	5	9
+Casteljaloux	2315	88	6	8
+Castelginest	1694	1434	6	9
+Castelculier	2176	691	5	8
+Castanet-Tolosan	1516	1499	6	9
+Casseneuil	2443	621	5	8
+Cassaniouze	2691	2383	4	2
+Cassagnes-Bégonhès	2169	2530	5	9
+Cassagne	1124	989	4	9
+Cases-de-Pène	779	2786	4	9
+Carsac-Aillac	2840	1275	5	8
+Carmaux	2050	2158	6	9
+Carlux	2884	1353	4	8
+Carlus	1888	2109	4	9
+Carla-Bayle	1150	1394	5	9
+Cardaillac	2680	1997	4	9
+Carcassonne	1216	2349	7	9
+Carbonne	1297	1219	6	9
+Caraman	1530	1758	5	9
+Capvern	1102	317	5	9
+Capendu	1187	2556	5	9
+Capdenac	2581	2070	5	9
+Capdrot	2681	922	4	8
+Capdenac-Gare	2576	2081	5	9
+Canohès	652	2834	6	9
+Canet	1228	2847	5	9
+Cancon	2536	625	5	8
+Canals	1852	1292	4	9
+Campsas	1896	1327	5	9
+Campan	1017	177	5	9
+Campagne-sur-Aude	916	2207	4	9
+Camjac	2181	2379	4	9
+Cambounet-sur-le-Sor	1577	2112	4	9
+Camarès	1822	2880	5	9
+Calonges	2374	241	4	8
+Calmont	2249	2512	5	9
+Calmont	1287	1633	5	9
+Cajarc	2485	1843	5	9
+Caillac	2488	1357	4	9
+Cahuzac-sur-Vère	1983	1910	5	9
+Cahors	2449	1437	7	9
+Cagnac-les-Mines	1985	2141	5	9
+Cadours	1729	1051	5	9
+Cadalen	1850	1981	5	9
+Cabestany	681	2941	6	9
+Buzet-sur-Tarn	1780	1633	5	9
+Buzet-sur-Baïse	2258	299	5	8
+Busque	1782	1960	4	9
+Burlats	1636	2318	5	9
+Bruniquel	2055	1664	4	9
+Bruguières	1727	1408	6	9
+Bruch	2205	412	5	8
+Brouilla	567	2903	4	9
+Broquiès	2005	2696	4	9
+Brommat	2830	2685	5	9
+Briatexte	1752	1909	5	9
+Bretenoux	2915	1838	5	9
+Bressols	1968	1338	5	9
+Brens	1887	1907	5	9
+Brax	2203	551	5	8
+Brax	1618	1240	5	9
+Brassac	1630	2498	5	9
+Brassac	946	1538	4	9
+Bram	1244	2113	5	9
+Bozouls	2472	2725	5	9
+Boutenac	1148	2791	4	9
+Bout-du-Pont-de-Larn	1501	2404	5	9
+Boussens	1176	972	5	9
+Bours	1277	93	5	9
+Bourret	1944	1168	4	9
+Bourran	2343	394	4	8
+Bourg-Saint-Bernard	1602	1713	5	9
+la Guingueta d'Ix	434	1944	5	9
+Bouniagues	2759	526	4	8
+Boulogne-sur-Gesse	1288	648	5	9
+Bouloc	1782	1405	5	9
+Bouleternère	650	2587	4	9
+Bouglon	2393	97	4	8
+Boudou	2096	1014	4	9
+Bordes	1201	225	4	9
+Bonrepos-sur-Aussonnelle	1546	1149	4	9
+Bonnac	1166	1592	4	9
+Bon-Encontre	2186	671	6	8
+Bompas	731	2933	6	9
+Bolquère	503	2076	5	9
+Boisset	2783	2254	4	2
+Boisse-Penchot	2592	2207	4	9
+Boé	2160	628	6	8
+Blaye-les-Mines	2031	2131	5	9
+Blanquefort-sur-Briolance	2600	970	4	8
+Blan	1528	2008	5	9
+Blajan	1260	643	4	9
+Blagnac	1637	1390	7	9
+Bize-Minervois	1318	2871	5	9
+Bizanet	1165	2870	5	9
+Birac-sur-Trec	2486	265	4	8
+Bioule	2090	1539	5	9
+Bias	2416	669	5	8
+Biars-sur-Cère	2928	1846	5	9
+Beynac-et-Cazenac	2840	1144	4	8
+Bétaille	2944	1733	5	9
+Bessières	1799	1606	5	9
+Bessens	1879	1254	4	9
+Bertholène	2394	2778	5	9
+Berriac	1217	2413	4	9
+Bernac-Debat	1167	109	4	9
+Bergerac	2852	482	7	8
+Bérat	1378	1176	5	9
+Bénac	1154	26	4	9
+Belvèze-du-Razès	1125	2095	5	9
+Belvès	2776	1007	5	8
+Belpech	1198	1752	5	9
+Belmont-sur-Rance	1818	2754	5	9
+Belfort-du-Quercy	2268	1544	4	9
+Bélesta	904	1934	5	9
+Belberaud	1508	1569	5	9
+Béduer	2581	1948	4	9
+Beauzelle	1667	1375	6	9
+Beauville	2277	882	4	8
+Beaupuy	2535	149	5	8
+Beaupuy	1647	1555	5	9
+Beaumont-sur-Lèze	1381	1357	5	9
+Beaumont-du-Périgord	2770	767	5	8
+Beaumont-de-Lomagne	1883	988	5	9
+Beaumarchés	1586	90	4	9
+Beaulieu-sur-Dordogne	2978	1838	5	8
+Bazus	1736	1516	4	9
+Baziège	1455	1614	5	9
+Bazet	1291	71	5	9
+Bazens	2263	423	4	8
+Barran	1617	443	4	9
+Barbazan-Debat	1196	121	5	9
+Barbaste	2169	286	5	8
+Barbaira	1185	2512	4	9
+Baraqueville	2277	2432	5	9
+Banyuls-dels-Aspres	566	2866	5	9
+Balsac	2403	2445	4	9
+Balma	1611	1499	6	9
+Baixas	750	2809	5	9
+Baho	701	2822	5	9
+Bagnères-de-Luchon	791	593	5	9
+Bagnères-de-Bigorre	1065	149	6	9
+Bagnac-sur-Célé	2667	2167	5	9
+Bages	1123	2991	5	9
+Bages	606	2893	5	9
+Badens	1219	2508	5	9
+Azille	1278	2659	5	9
+Ayrens	2985	2327	4	2
+Aynac	2785	1851	4	9
+Ayguesvives	1437	1598	5	9
+Ax-les-Thermes	720	1839	5	9
+Axat	804	2235	5	9
+Avignonet-Lauragais	1367	1786	5	9
+Avezac-Prat-Lahitte	1067	333	4	9
+Auzits	2506	2329	5	9
+Auzielle	1542	1566	5	9
+Auzeville-Tolosane	1528	1483	5	9
+Auzat	766	1481	4	9
+Auvillar	2069	900	5	9
+Auterive	1583	614	4	9
+Auterive	1351	1475	6	9
+Aussonne	1684	1319	6	9
+Ausson	1083	595	4	9
+Aussillon	1499	2363	6	9
+Aurillac	2925	2440	7	2
+Aurignac	1217	882	5	9
+Auriac-sur-Vendinelle	1524	1827	5	9
+Aureville	1482	1452	4	9
+Aurensan	1306	86	4	9
+Aureilhan	1244	96	6	9
+Auradé	1566	1058	4	9
+Auch	1646	589	7	9
+Aucamville	1803	1215	5	9
+Aucamville	1671	1428	6	9
+Aubin	2528	2244	6	9
+Aubiet	1646	784	5	9
+Aubiac	2141	561	5	8
+Asté	1041	168	4	9
+Astaffort	2063	651	5	8
+Assier	2675	1877	4	9
+Aspet	1015	801	5	9
+Arzens	1199	2210	5	9
+Arvieu	2191	2662	5	9
+Artigat	1136	1440	4	9
+Arthès	1956	2208	5	9
+Arreau	905	360	5	9
+Arpajon-sur-Cère	2904	2457	6	2
+Arles	457	2635	5	9
+Arignac	871	1600	4	9
+Argeliers	1312	2910	5	9
+Arcambal	2457	1514	5	9
+Angostrina	483	1959	4	9
+Anglès	1564	2561	4	9
+Anglars	2423	2218	4	9
+Andrest	1317	61	5	9
+els Banys d'Arles	473	2669	6	9
+Ambres	1732	1813	5	9
+Alzonne	1254	2176	5	9
+Alvignac	2827	1693	4	9
+Altillac	2978	1848	5	8
+Allez-et-Cazeneuve	2400	617	4	8
+Alet-les-Bains	994	2256	4	9
+Alénya	640	2981	5	9
+Albine	1459	2539	4	9
+Albias	2090	1449	5	9
+Albi	1930	2148	7	9
+Albefeuille-Lagarde	2048	1262	4	9
+Albas	2468	1237	4	9
+Alban	1888	2461	5	9
+Alairac	1185	2241	5	9
+Aiguillon	2299	339	6	8
+Aigues-Vives	997	1876	4	9
+Aiguefonde	1494	2317	5	9
+Aigrefeuille	1568	1589	4	9
+Aignan	1698	83	5	9
+Agen	2202	621	7	8
+Castelmaurou	1678	1532	5	9
+Le Sequestre	1911	2118	5	9
+Roques	1501	1371	6	9

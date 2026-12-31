@@ -1,0 +1,94 @@
+New Mexico
+Mora	2974	2670	4	0
+Adelino	1716	1269	5	0
+Agua Fria	2654	1978	5	0
+Alamo	1421	489	5	0
+Albuquerque	2084	1349	9	0
+Algodones	2381	1521	5	0
+Belen	1663	1224	6	0
+Bernalillo	2300	1449	6	0
+Bosque Farms	1855	1295	6	0
+Capitan	545	2428	5	0
+Carnuel	2064	1543	5	0
+Carrizozo	642	2123	5	0
+Cedar Crest	2108	1627	5	0
+Cedar Grove	2171	1810	5	0
+Cochiti	2609	1650	4	0
+Cochiti Lake	2648	1662	4	0
+Corrales	2238	1393	6	0
+East Pecos	2574	2336	5	0
+Edgewood	2061	1809	6	0
+El Cerro	1774	1296	5	0
+El Rancho	2889	1920	5	0
+El Valle de Arroyo Seco	2963	1971	5	0
+Eldorado at Santa Fe	2526	2065	6	0
+Elephant Butte	149	815	5	0
+Española	2991	1919	6	0
+Estancia	1758	1944	5	0
+Grants	2148	147	6	0
+Jarales	1613	1236	5	0
+Jemez Pueblo	2614	1272	5	0
+La Cienega	2563	1869	6	0
+La Mesilla	2948	1929	5	0
+La Puebla	2989	2004	5	0
+Laguna	2037	617	5	0
+Las Vegas	2594	2776	6	0
+Lee Acres	2149	1353	6	0
+Los Alamos	2888	1693	6	0
+Los Chavez	1726	1243	6	0
+Los Lunas	1806	1267	6	0
+Los Ranchos de Albuquerque	2162	1357	6	0
+Madrone	1594	1267	4	0
+Magdalena	1117	756	5	0
+McIntosh	1865	1948	5	0
+Meadow Lake	1801	1456	6	0
+Mescalero	158	2226	5	0
+Mesita	2018	687	5	0
+Milan	2170	109	5	0
+Moriarty	1990	1951	5	0
+Mountainair	1520	1759	5	0
+Nambe	2893	2017	5	0
+North Valley	2173	1377	6	0
+Paradise Hills	2201	1299	6	0
+Paraje	2055	524	5	0
+Pecos	2574	2325	5	0
+Peña Blanca	2571	1662	4	0
+Peralta	1837	1309	5	0
+Placitas	2307	1575	6	0
+Ponderosa Pine	1977	1676	5	0
+Pueblitos	1623	1222	5	0
+Rio Rancho	2233	1336	7	0
+Ruidoso	332	2327	6	0
+Ruidoso Downs	329	2396	5	0
+San Antonito	2163	1652	5	0
+San Felipe Pueblo	2434	1553	5	0
+San Ildefonso Pueblo	2892	1882	4	0
+San Rafael	2113	117	5	0
+Sandia Heights	2177	1509	5	0
+Sandia Knolls	2164	1689	5	0
+Santa Ana Pueblo	2429	1381	4	0
+Santa Clara Pueblo	2966	1911	5	0
+Santa Fe	2687	2062	7	0
+Santo Domingo Pueblo	2515	1634	5	0
+Sedillo	2100	1704	5	0
+Socorro	1058	1109	6	0
+South Valley	2010	1322	7	0
+Tesuque	2762	2067	5	0
+Tijeras	2081	1612	4	0
+Tome	1741	1272	5	0
+Truth or Consequences	128	747	6	0
+Tularosa	74	1981	5	0
+Valencia	1800	1300	5	0
+White Rock	2828	1796	6	0
+Zia Pueblo	2507	1280	5	0
+Pojoaque	2893	1977	5	0
+Las Maravillas	1738	1331	5	0
+Monterey Park	1754	1357	5	0
+Rio Communities	1650	1266	6	0
+El Cerro Mission	1762	1356	6	0
+Skyline-Ganipa	2033	386	5	0
+Bluewater Village	2227	17	4	0
+Indian Hills	1983	1860	5	0
+Highland Meadows	1941	833	4	0
+Pajarito Mesa	1979	1202	4	0
+Enchanted Hills	2337	1407	7	0

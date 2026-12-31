@@ -1,0 +1,5 @@
+Amazonas Department	Guaviare Department	Vaupés
+Mitú	1257	1764	7	2
+Miraflores	1337	49	6	1
+Pacoa	55	778	4	0
+Carurú	1014	704	0	2

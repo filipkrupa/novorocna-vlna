@@ -1,0 +1,306 @@
+Arkansas	Illinois	Missouri
+Ash Flat	224	1392	5	0
+Black Rock	108	1903	4	0
+Bull Shoals	384	418	5	0
+Calico Rock	120	864	5	0
+Cherokee Village	298	1484	6	0
+College City	125	2061	4	0
+Corning	408	2420	5	0
+Cotter	271	465	5	0
+Diamond City	465	80	5	0
+Flippin	279	403	5	0
+Gassville	283	506	5	0
+Hardy	316	1517	5	0
+Highland	276	1476	5	0
+Horseshoe Bend	229	1236	5	0
+Hoxie	50	2025	5	0
+Imboden	203	1825	4	0
+Lakeview	369	455	5	0
+Mammoth Spring	496	1459	5	0
+Marmaduke	187	2617	5	0
+Melbourne	60	1092	5	0
+Midway	385	538	5	0
+Mountain Home	335	615	6	0
+Oak Grove Heights	121	2489	5	0
+Oxford	221	1071	4	0
+Paragould	58	2503	7	0
+Piggott	383	2809	5	0
+Pocahontas	261	2029	6	0
+Rector	263	2707	5	0
+Salem	371	1177	5	0
+Summit	252	309	4	0
+Walnut Ridge	68	2044	6	0
+Yellville	226	315	5	0
+Alorton	2590	2880	5	1
+Alton	2891	2816	7	1
+Bethalto	2909	2959	6	1
+Brooklyn	2659	2834	4	1
+Cahokia	2571	2810	6	1
+Caseyville	2637	2974	6	1
+Centreville	2583	2875	6	1
+Columbia	2444	2799	6	1
+Dupo	2516	2790	6	1
+East Alton	2880	2889	6	1
+East Saint Louis	2624	2849	7	1
+Elsah	2956	2640	4	1
+Fairmont City	2650	2907	5	1
+Godfrey	2956	2813	6	1
+Grafton	2970	2568	4	1
+Granite City	2701	2851	7	1
+Hartford	2833	2904	5	1
+Madison	2683	2843	6	1
+Millstadt	2461	2908	6	1
+Mitchell	2762	2915	5	1
+Pontoon Beach	2732	2920	6	1
+Prairie du Rocher	2083	2904	4	1
+Rosewood Heights	2887	2922	6	1
+Roxana	2848	2924	5	1
+South Roxana	2829	2937	5	1
+Upper Alton	2911	2849	7	1
+Valmeyer	2306	2723	5	1
+Venice	2672	2830	5	1
+Washington Park	2635	2907	6	1
+Waterloo	2336	2850	6	1
+Wood River	2861	2902	6	1
+Affton	2551	2667	7	2
+Alton	694	1601	5	2
+Arcadia	1588	2371	4	2
+Arnold	2433	2622	7	2
+Ashland	2774	743	6	2
+Ava	952	340	5	2
+Ballwin	2595	2454	7	2
+Barnhart	2344	2607	6	2
+Bel-Nor	2702	2683	5	2
+Bel-Ridge	2709	2675	5	2
+Bella Villa	2541	2720	5	2
+Belle	2286	1280	5	2
+Bellefontaine Neighbors	2740	2773	6	2
+Benton	2619	2697	5	2
+Berkeley	2754	2669	6	2
+Beverly Hills	2700	2708	4	2
+Birch Tree	991	1507	4	2
+Bismarck	1769	2375	5	2
+Black Jack	2793	2733	6	2
+Bland	2302	1367	4	2
+Bloomsdale	2010	2782	4	2
+Bonne Terre	1923	2445	6	2
+Boonville	2974	257	6	2
+Bourbon	2155	1756	5	2
+Breckenridge Hills	2715	2633	6	2
+Brentwood	2618	2651	6	2
+Bridgeton	2767	2588	6	2
+Byrnes Mill	2438	2418	5	2
+Cabool	1124	899	5	2
+California	2628	433	6	2
+Calverton Park	2765	2686	5	2
+Camdenton	2008	255	6	2
+Campbell	493	2925	5	2
+Cardwell	47	2707	4	2
+Castle Point	2758	2752	6	2
+Cedar Hill	2353	2359	5	2
+Centerville	1435	2042	4	2
+Charlack	2703	2657	5	2
+Chesterfield	2663	2423	7	2
+Clarkson Valley	2618	2411	5	2
+Clayton	2643	2676	6	2
+Columbia	2952	666	8	2
+Concord	2525	2643	6	2
+Conway	1502	179	5	2
+Cool Valley	2728	2690	5	2
+Cottleville	2746	2346	6	2
+Country Club Hills	2721	2725	5	2
+Crestwood	2557	2618	6	2
+Creve Coeur	2661	2577	6	2
+Crocker	1949	736	5	2
+Crystal City	2221	2621	6	2
+Cuba	2063	1597	5	2
+Dardenne Prairie	2770	2271	6	2
+De Soto	2139	2445	6	2
+Dellwood	2749	2714	6	2
+Des Peres	2601	2567	6	2
+Desloge	1871	2473	6	2
+Dixon	1992	906	5	2
+Doe Run	1743	2502	5	2
+Doniphan	621	2177	5	2
+Doolittle	1940	1119	4	2
+Edmundson	2736	2636	5	2
+Eldon	2348	418	6	2
+Ellington	1242	2031	5	2
+Ellisville	2593	2413	6	2
+Elvins	1837	2467	5	2
+Eminence	1151	1642	4	2
+Esther	1850	2501	5	2
+Eureka	2503	2372	6	2
+Fairdealing	663	2383	4	2
+Farmington	1781	2578	6	2
+Fenton	2513	2564	6	2
+Ferguson	2744	2695	7	2
+Festus	2221	2604	6	2
+Flat River	1850	2483	6	2
+Flint Hill	2855	2139	4	2
+Flordell Hills	2718	2734	5	2
+Florissant	2789	2677	7	2
+Fordland	1158	59	5	2
+Foristell	2815	2044	4	2
+Four Seasons	2198	289	5	2
+Fredericktown	1560	2706	6	2
+Frontenac	2636	2585	5	2
+Fulton	2847	1052	6	2
+Gainesville	603	572	5	2
+Gerald	2400	1669	5	2
+Glasgow Village	2754	2802	6	2
+Glendale	2596	2623	6	2
+Grantwood Village	2550	2645	5	2
+Gray Summit	2490	2183	5	2
+Green Park	2524	2662	5	2
+Greendale	2695	2687	4	2
+Greenville	1127	2550	4	2
+Hanley Hills	2686	2676	5	2
+Hartville	1251	490	4	2
+Hawk Point	2971	1869	4	2
+Hazelwood	2771	2629	7	2
+Herculaneum	2268	2620	6	2
+Hermann	2704	1563	5	2
+High Ridge	2459	2463	6	2
+Hillsboro	2232	2437	5	2
+Hillsdale	2683	2716	5	2
+Holcomb	399	2976	4	2
+Holts Summit	2640	878	5	2
+Horine	2267	2575	5	2
+Hornersville	42	2886	4	2
+Houston	1326	1044	5	2
+Iberia	2090	707	5	2
+Imperial	2370	2622	6	2
+Innsbrook	2769	1948	4	2
+Iron Mountain Lake	1693	2377	4	2
+Ironton	1597	2373	5	2
+Jefferson City	2577	826	7	2
+Jennings	2719	2740	6	2
+Jonesburg	2853	1694	5	2
+Kennett	236	2944	6	2
+Kirkwood	2583	2593	7	2
+Ladue	2650	2619	6	2
+Lake Ozark	2199	361	5	2
+Lake Saint Louis	2798	2214	6	2
+Lakeshire	2539	2665	5	2
+Laurie	2199	166	5	2
+Leadwood	1867	2407	5	2
+Lebanon	1681	336	6	2
+Lemay	2533	2721	6	2
+Licking	1499	1143	5	2
+Manchester	2597	2491	6	2
+Mansfield	1107	419	5	2
+Maplewood	2613	2675	6	2
+Marlborough	2570	2663	5	2
+Marshfield	1339	93	6	2
+Marthasville	2628	1942	5	2
+Maryland Heights	2713	2570	7	2
+Mehlville	2508	2677	7	2
+Moline Acres	2747	2760	5	2
+Montgomery City	2978	1495	5	2
+Moscow Mills	2948	2082	5	2
+Mountain Grove	1131	737	6	2
+Mountain View	995	1296	5	2
+Murphy	2490	2513	6	2
+Naylor	575	2396	4	2
+New Bloomfield	2720	909	4	2
+New Florence	2910	1552	5	2
+New Haven	2608	1781	5	2
+Normandy	2721	2703	6	2
+Northwoods	2704	2717	6	2
+Norwood	1108	585	4	2
+Norwood Court	2718	2708	5	2
+O'Fallon	2811	2300	7	2
+Oakland	2576	2614	5	2
+Oakville	2470	2695	7	2
+Olivette	2665	2624	6	2
+Olympian Village	2136	2542	5	2
+Osage Beach	2130	347	6	2
+Overland	2701	2638	6	2
+Owensville	2346	1498	5	2
+Pacific	2482	2258	6	2
+Pagedale	2683	2692	5	2
+Park Hills	1854	2482	6	2
+Pasadena Hills	2708	2707	5	2
+Pevely	2283	2605	6	2
+Piedmont	1154	2304	5	2
+Pilot Grove	2875	88	5	2
+Pilot Knob	1621	2360	4	2
+Pine Lawn	2696	2725	5	2
+Pomona	867	1086	4	2
+Poplar Bluff	757	2607	6	2
+Potosi	1936	2212	5	2
+Puxico	950	2842	5	2
+Richland	1857	596	5	2
+Richmond Heights	2629	2680	6	2
+Riverside	2287	2620	5	2
+Riverview	2748	2788	5	2
+Rock Hill	2608	2622	6	2
+Rolla	1951	1229	7	2
+Russellville	2512	560	5	2
+Saint Ann	2727	2617	6	2
+Saint Charles	2784	2519	7	2
+Saint Clair	2345	2019	6	2
+Saint George	2537	2685	5	2
+Saint James	1997	1386	6	2
+Saint John	2715	2654	6	2
+Saint Johns	2713	2657	6	2
+St. Louis	2627	2802	8	2
+Saint Martins	2594	663	5	2
+Saint Paul	2861	2258	5	2
+Saint Peters	2800	2373	7	2
+Saint Robert	1828	822	6	2
+Sainte Genevieve	1981	2958	6	2
+Salem	1646	1464	6	2
+Sappington	2537	2620	6	2
+Senath	134	2840	5	2
+Seymour	1146	231	5	2
+Shrewsbury	2590	2663	6	2
+South Van Buren	988	1986	5	2
+Spanish Lake	2788	2784	7	2
+Steelville	1968	1645	5	2
+Stover	2441	8	5	2
+Sullivan	2208	1840	6	2
+Sunset Hills	2539	2593	6	2
+Sycamore Hills	2701	2650	4	2
+Taos	2506	929	5	2
+Terre du Lac	1912	2375	5	2
+Thayer	525	1462	5	2
+Tipton	2656	220	5	2
+Town and Country	2612	2537	6	2
+Troy	2979	2019	6	2
+Truesdale	2812	1870	5	2
+Tuscumbia	2233	541	4	2
+Union	2450	1992	6	2
+University City	2656	2691	7	2
+Valley Park	2549	2507	6	2
+Van Buren	996	1985	5	2
+Velda Village	2690	2706	5	2
+Velda Village Hills	2691	2713	5	2
+Versailles	2431	159	5	2
+Viburnum	1715	1865	4	2
+Vienna	2187	1053	4	2
+Vinita Park	2690	2657	5	2
+Wardsville	2489	826	5	2
+Warrenton	2811	1858	6	2
+Warson Woods	2607	2617	5	2
+Washington	2558	1988	6	2
+Waynesville	1829	799	6	2
+Webster Groves	2593	2643	7	2
+Weldon Spring	2713	2311	6	2
+Wellston	2673	2701	5	2
+Wentzville	2811	2147	7	2
+West Alton	2865	2777	4	2
+West Plains	728	1148	6	2
+Wildwood	2583	2337	7	2
+Willow Springs	992	1030	5	2
+Winchester	2590	2472	5	2
+Winfield	2997	2262	5	2
+Winona	1010	1677	5	2
+Woodson Terrace	2725	2642	6	2
+Wright City	2828	1980	5	2
+Linn	2486	1150	5	2
+Villa Ridge	2473	2113	5	2
+Fort Leonard Wood	1706	843	6	2
+LaBarque Creek	2417	2320	5	2
+Old Jamestown	2835	2715	6	2
