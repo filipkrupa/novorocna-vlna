@@ -12,7 +12,7 @@ footer,#act{position:fixed;z-index:3;left:8px;right:8px;bottom:calc(8px + env(sa
 footer.row{flex-wrap:nowrap}footer button{flex:0 1 128px}#act{bottom:auto;top:calc(54px + env(safe-area-inset-top));gap:6px}#act button{font-size:13px;padding:0 10px;flex:0 1 auto;overflow:hidden;text-overflow:ellipsis}#act:empty{display:none}
 .rec{color:var(--red);border-color:var(--red)}body[data-rec="1"] .rec{background:var(--red);color:#0a0b10}
 #start{position:fixed;z-index:4;left:0;right:0;top:36%;padding:0 20px;display:grid;gap:14px;justify-items:center;text-align:center;text-shadow:0 0 8px #000}#line{font-size:19px;max-width:24ch;text-wrap:balance}#why{max-width:38ch}#langs button{border:0;min-width:44px;padding:0}
-#langs button[aria-pressed=true]{background:none;color:var(--hot);text-decoration:underline}
+#langs button[aria-pressed=true]{background:rgba(4,5,9,.82);color:var(--hot);text-decoration:underline}
 body[data-phase=start] footer,body[data-phase=start] #act{display:none}body[data-phase=live] #start{display:none}
 #sheet{position:fixed;z-index:6;left:50%;transform:translateX(-50%);bottom:0;width:min(100%,520px);max-height:88dvh;overflow:auto;background:#07090f;border:1px solid #58617c;border-bottom:0;padding:14px 14px calc(14px + env(safe-area-inset-bottom));display:grid;gap:12px;grid-template-columns:minmax(0,1fr);-webkit-overflow-scrolling:touch}
 #sheet h2{font-size:16px;font-weight:600;display:flex;justify-content:space-between;align-items:center}#sheet h2 button{border:0;padding:0 4px}
@@ -24,3 +24,5 @@ video,#sheet img{display:block;margin:auto;max-height:46dvh;max-width:100%}
 #toast{position:fixed;z-index:8;left:50%;transform:translateX(-50%);bottom:24%;background:var(--ink);color:var(--bg);padding:10px 14px;width:max-content;max-width:90vw;text-align:center}
 @media(max-width:360px){button{padding:0 8px;font-size:14px}}
 @media(max-height:480px){#start{top:30%}}
+.seek{width:100%;min-height:44px;font:inherit;font-size:16px;background:#000;color:var(--ink);border:1px solid #58617c;border-radius:0;padding:0 12px;-webkit-appearance:none;appearance:none;-webkit-user-select:text;user-select:text}
+#why:not(:empty){background:rgba(4,5,9,.84);padding:4px 8px}#sheet:has(.seek){height:88dvh;align-content:start}
